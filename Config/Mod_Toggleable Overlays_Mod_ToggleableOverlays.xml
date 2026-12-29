@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="ToggleableOverlays.ModSettings_ToggleableOverlays">
+		<hideItems>False</hideItems>
+		<hideStorageBuilding>False</hideStorageBuilding>
+		<hideFriendlyPawns>True</hideFriendlyPawns>
+		<hideHostilePawns>True</hideHostilePawns>
+		<hidePowerWarnings>True</hidePowerWarnings>
+	</ModSettings>
+</SettingsBlock>

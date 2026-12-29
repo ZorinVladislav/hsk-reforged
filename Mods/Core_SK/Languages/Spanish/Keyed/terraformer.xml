@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited by Hardcore-SK team -->
+<LanguageData>
+
+  <Terraformer.Label>terraformador mecanoide</Terraformer.Label>
+  <Terraformer.ArtifactLetter>Artefacto extraño</Terraformer.ArtifactLetter>
+  <Terraformer.ArtifactArrived>Has detectado un objeto extraño cayendo del cielo. Es mucho más grande que una cápsula de descenso y no emite la llamada de socorro habitual de la federación comercial.\n\nEnvía a alguien a explorarlo, pero ten cuidado: esto huele a tecnología mecanoide...</Terraformer.ArtifactArrived>
+  <Terraformer.CrushedLetter>Aplastado por el artefacto</Terraformer.CrushedLetter>
+  <Terraformer.Crushed>Este extraño edificio aplastó todo lo que había debajo al aterrizar.\n\nHan sido aplastados:</Terraformer.Crushed>
+  <Terraformer.CrushedPawn>Pobre {PAWN_labelShort}. No te molestes en buscar, ya está bajo tierra. Descanse en paz.</Terraformer.CrushedPawn>
+  <Terraformer.DropPodsLetter>Cápsulas de descenso</Terraformer.DropPodsLetter>
+  <Terraformer.DropPods>{PAWN_nameDef} acababa de llegar al extraño edificio cuando oyó el fuerte ruido de cápsulas de descenso acercándose.\n\nMás vale que pongas a {PAWN_nameDef} a salvo... ¡y rápido!</Terraformer.DropPods>
+  <Terraformer.SecuredLetter>Artefacto asegurado</Terraformer.SecuredLetter>
+  <Terraformer.Secured>Has asegurado el extraño edificio.\n\nAhora hay algo seguro: es un dispositivo mecanoide. Como siempre con la tecnología mecanoide, ten mucho cuidado y prepárate para cualquier cosa...</Terraformer.Secured>
+  <Terraformer.StudyReportLetter>Informe del estudio</Terraformer.StudyReportLetter>
+  <Terraformer.StudyFinished>{PAWN_nameDef} ha terminado de estudiar el artefacto extraño. ¡El informe es bastante alarmante!\n\n### Referencias del estudio ###\n\nFecha: {DATE}\nInvestigador: {PAWN_nameFull}</Terraformer.StudyFinished>
+  <Terraformer.StudyReport>### Informe del estudio ###\n\nObjeto de estudio: artefacto mecanoide extraño\n\n- Ubicación del artefacto: {0}\n\n- Observaciones:\n  1. El artefacto ha desplegado cimientos subterráneos.\n  2. Se han levantado pilones cerca de la estructura principal.\n  3. El artefacto parece generar potentes tormentas eléctricas artificiales.\n\n- Conclusiones:\n  1. Este dispositivo parece ser un terraformador mecanoide.\n  2. Su propósito es transformar la superficie de este planeta para preparar una invasión a gran escala.\n\n- Recomendaciones:\n  1. ¡Proceder con *extrema* precaución al intentar cualquier cosa con el artefacto!\n  2. Desactivar su baliza debe ser una prioridad para evitar una futura invasión.\n  3. Considerar redirigir la energía generada durante las tormentas artificiales.\n  4. Más investigación podría permitirnos aprovechar esas tormentas artificiales.</Terraformer.StudyReport>
+  <Terraformer.InvasionLetter>Invasión mecanoide</Terraformer.InvasionLetter>
+  <Terraformer.Invasion>¡Cuidado! La invasión mecanoide ha comenzado. ¡Este mundo pronto se convertirá en una nueva colmena mecanoide!</Terraformer.Invasion>
+  <Terraformer.Attacked>Atacar el artefacto parece haber sido una mala idea. Has detectado una especie de llamada de socorro emitida desde él.\nSea lo que sea, no suena nada bien...</Terraformer.Attacked>
+  <Terraformer.ExtractionDetected>Antes de su extracción, la IA del terraformador mecanoide detectó de algún modo tus intentos de apagarlo y tuvo tiempo de emitir una llamada de socorro.\n\nPrepárate para recibir a la fuerza de defensa del terraformador que se acerca.</Terraformer.ExtractionDetected>
+  <Terraformer.BeaconDisabledLetter>Baliza desactivada</Terraformer.BeaconDisabledLetter>
+  <Terraformer.BeaconUnskilled>{PAWN_nameDef} intentó desactivar la baliza del terraformador, pero la tecnología no es lo suyo... Al final pulsó todos los botones, alertando de paso a todas las naves mecanoides cercanas.\n\n¡Prepárate para recibir a numerosos y desagradables visitantes de las colmenas mecanoides cercanas!</Terraformer.BeaconUnskilled>
+  <Terraformer.BeaconFailed>{PAWN_nameDef} sabe algo de tecnología alienígena, pero aun así no logró desactivar bien la baliza del terraformador.\n\nPrepárate para recibir a la fuerza de defensa del terraformador que se acerca.</Terraformer.BeaconFailed>
+  <Terraformer.BeaconExpert>{PAWN_nameDef} es {PAWN_gender ? todo un experto : toda una experta} en tecnología alienígena; desactivar la baliza del terraformador fue un juego de niños.\n\nYa no tienes nada que temer del terraformador.</Terraformer.BeaconExpert>
+  <Terraformer.BeaconDisabled>Aunque la tecnología alienígena no es el fuerte de {PAWN_nameDef}, ¡logró desactivar la baliza del terraformador!\n\nYa no tienes nada que temer del terraformador.</Terraformer.BeaconDisabled>
+  <Terraformer.ReroutedLetter>Energía redirigida</Terraformer.ReroutedLetter>
+  <Terraformer.Rerouted>Has redirigido la red eléctrica del terraformador mecanoide.\n\nRecuerda que necesitas baterías para almacenar los breves picos de energía que generan las tormentas.</Terraformer.Rerouted>
+  <Terraformer.ExtractedLetter>Controlador climático extraído</Terraformer.ExtractedLetter>
+  <Terraformer.Extracted>Has extraído el controlador climático del terraformador mecanoide.\n\nAhora puedes construir tu propio controlador de la ira del cielo para desatar la ira del cielo sobre tus enemigos.</Terraformer.Extracted>
+  <Terraformer.CannotUseIncapacitated>No se puede usar: incapacitado</Terraformer.CannotUseIncapacitated>
+  <Terraformer.Scout>Explorar artefacto extraño</Terraformer.Scout>
+  <Terraformer.Secure>Asegurar artefacto extraño</Terraformer.Secure>
+  <Terraformer.Study>Estudiar artefacto extraño</Terraformer.Study>
+  <Terraformer.PauseStudy>Pausar estudio</Terraformer.PauseStudy>
+  <Terraformer.ChooseReroute>Redirigir red eléctrica (conserva el terraformador)</Terraformer.ChooseReroute>
+  <Terraformer.ChooseExtract>Extraer controlador climático (destruye el terraformador)</Terraformer.ChooseExtract>
+  <Terraformer.ReroutePower>Redirigir red eléctrica</Terraformer.ReroutePower>
+  <Terraformer.PauseRerouting>Pausar redirección de energía</Terraformer.PauseRerouting>
+  <Terraformer.ExtractController>Extraer controlador climático</Terraformer.ExtractController>
+  <Terraformer.PauseExtraction>Pausar extracción del controlador climático</Terraformer.PauseExtraction>
+  <Terraformer.DisableBeacon>Desactivar baliza</Terraformer.DisableBeacon>
+  <Terraformer.NotSkilled>{PAWN_nameDef} necesita la habilidad {SKILL} en nivel {LEVEL} o superior para esto.</Terraformer.NotSkilled>
+  <Terraformer.ShowStudyReport>Mostrar informe del estudio</Terraformer.ShowStudyReport>
+  <Terraformer.ShowStudyReportDesc>Vuelve a mostrar el informe del estudio del artefacto extraño.</Terraformer.ShowStudyReportDesc>
+  <Terraformer.StudyProgress>Progreso del estudio: {0}</Terraformer.StudyProgress>
+  <Terraformer.RerouteProgress>Progreso de la redirección: {0}</Terraformer.RerouteProgress>
+  <Terraformer.ExtractionProgress>Progreso de la extracción: {0}</Terraformer.ExtractionProgress>
+  <Terraformer.ReroutingGerund>redirigiendo la red eléctrica de</Terraformer.ReroutingGerund>
+  <Terraformer.ExtractingGerund>extrayendo el controlador climático de</Terraformer.ExtractingGerund>
+  <Skywrath.NotReady>El controlador de la ira del cielo no está listo.</Skywrath.NotReady>
+  <Skywrath.TargetFogged>No se puede apuntar a una posición oculta.</Skywrath.TargetFogged>
+  <Skywrath.NoSupervisor>Alguien debe supervisar el controlador de la ira del cielo para apuntarlo.</Skywrath.NoSupervisor>
+  <Skywrath.SupervisorUnskilled>El supervisor necesita la habilidad {0} en nivel {1} o superior.</Skywrath.SupervisorUnskilled>
+  <Skywrath.State>Estado: {0}</Skywrath.State>
+  <Skywrath.ChargeProgress>Carga: {0}</Skywrath.ChargeProgress>
+  <Skywrath.Offline>desconectado</Skywrath.Offline>
+  <Skywrath.Charging>cargando</Skywrath.Charging>
+  <Skywrath.Ready>listo</Skywrath.Ready>
+  <Skywrath.Channeling>canalizando</Skywrath.Channeling>
+  <Skywrath.Supervisor>Supervisor: {0}</Skywrath.Supervisor>
+  <Skywrath.SupervisorNone>Supervisor: ninguno</Skywrath.SupervisorNone>
+  <Skywrath.SupervisorUnskilledInspect>Supervisor: {0} (necesita {1} {2})</Skywrath.SupervisorUnskilledInspect>
+  <Skywrath.ChangeMode>Cambiar modo</Skywrath.ChangeMode>
+  <Skywrath.ChangeModeDesc>Alterna entre tormentas eléctricas y tornados.</Skywrath.ChangeModeDesc>
+
+</LanguageData>
+<!-- edited by Hardcore-SK team -->

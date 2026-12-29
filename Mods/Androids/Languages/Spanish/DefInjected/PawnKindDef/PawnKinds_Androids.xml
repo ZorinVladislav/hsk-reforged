@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Player -->
+
+  <ChjAndroidColonist.label>colono androide</ChjAndroidColonist.label>
+  <ChjAndroidColonist.labelPlural>colonos androides</ChjAndroidColonist.labelPlural>
+  <ChjAndroidColonist.labelMale>colono androide</ChjAndroidColonist.labelMale>
+  <ChjAndroidColonist.labelMalePlural>colonos androides</ChjAndroidColonist.labelMalePlural>
+  <ChjAndroidColonist.labelFemale>colona androide</ChjAndroidColonist.labelFemale>
+  <ChjAndroidColonist.labelFemalePlural>colonas androides</ChjAndroidColonist.labelFemalePlural>
+
+  <!-- Outlanders -->
+
+  <ChjAndroidVillager.label>aldeano</ChjAndroidVillager.label>
+  <ChjAndroidVillager.labelPlural>aldeanos</ChjAndroidVillager.labelPlural>
+  <ChjAndroidVillager.labelMale>aldeano</ChjAndroidVillager.labelMale>
+  <ChjAndroidVillager.labelMalePlural>aldeanos</ChjAndroidVillager.labelMalePlural>
+  <ChjAndroidVillager.labelFemale>aldeana</ChjAndroidVillager.labelFemale>
+  <ChjAndroidVillager.labelFemalePlural>aldeanas</ChjAndroidVillager.labelFemalePlural>
+
+  <ChjAndroidTownCouncilman.label>concejal</ChjAndroidTownCouncilman.label>
+  <ChjAndroidTownCouncilman.labelPlural>concejales</ChjAndroidTownCouncilman.labelPlural>
+  <ChjAndroidTownCouncilman.labelMale>concejal</ChjAndroidTownCouncilman.labelMale>
+  <ChjAndroidTownCouncilman.labelMalePlural>concejales</ChjAndroidTownCouncilman.labelMalePlural>
+  <ChjAndroidTownCouncilman.labelFemale>concejala</ChjAndroidTownCouncilman.labelFemale>
+  <ChjAndroidTownCouncilman.labelFemalePlural>concejalas</ChjAndroidTownCouncilman.labelFemalePlural>
+
+  <ChjAndroidTownTrader.label>comerciante urbano</ChjAndroidTownTrader.label>
+  <ChjAndroidTownTrader.labelPlural>comerciantes urbanos</ChjAndroidTownTrader.labelPlural>
+  <ChjAndroidTownTrader.labelMale>comerciante urbano</ChjAndroidTownTrader.labelMale>
+  <ChjAndroidTownTrader.labelMalePlural>comerciantes urbanos</ChjAndroidTownTrader.labelMalePlural>
+  <ChjAndroidTownTrader.labelFemale>comerciante urbana</ChjAndroidTownTrader.labelFemale>
+  <ChjAndroidTownTrader.labelFemalePlural>comerciantes urbanas</ChjAndroidTownTrader.labelFemalePlural>
+
+  <ChjAndroidTownGuard.label>guardia urbano</ChjAndroidTownGuard.label>
+  <ChjAndroidTownGuard.labelPlural>guardias urbanos</ChjAndroidTownGuard.labelPlural>
+  <ChjAndroidTownGuard.labelMale>guardia urbano</ChjAndroidTownGuard.labelMale>
+  <ChjAndroidTownGuard.labelMalePlural>guardias urbanos</ChjAndroidTownGuard.labelMalePlural>
+  <ChjAndroidTownGuard.labelFemale>guardia urbana</ChjAndroidTownGuard.labelFemale>
+  <ChjAndroidTownGuard.labelFemalePlural>guardias urbanas</ChjAndroidTownGuard.labelFemalePlural>
+
+  <!-- Mercenaries -->
+
+  <ChjAndroidGrenadierDestructive.label>granadero</ChjAndroidGrenadierDestructive.label>
+  <ChjAndroidGrenadierDestructive.labelPlural>granaderos</ChjAndroidGrenadierDestructive.labelPlural>
+  <ChjAndroidGrenadierDestructive.labelMale>granadero</ChjAndroidGrenadierDestructive.labelMale>
+  <ChjAndroidGrenadierDestructive.labelMalePlural>granaderos</ChjAndroidGrenadierDestructive.labelMalePlural>
+  <ChjAndroidGrenadierDestructive.labelFemale>granadera</ChjAndroidGrenadierDestructive.labelFemale>
+  <ChjAndroidGrenadierDestructive.labelFemalePlural>granaderas</ChjAndroidGrenadierDestructive.labelFemalePlural>
+
+  <ChjAndroidGrenadierEMP.label>granadero de PEM</ChjAndroidGrenadierEMP.label>
+  <ChjAndroidGrenadierEMP.labelPlural>granaderos de PEM</ChjAndroidGrenadierEMP.labelPlural>
+  <ChjAndroidGrenadierEMP.labelMale>granadero de PEM</ChjAndroidGrenadierEMP.labelMale>
+  <ChjAndroidGrenadierEMP.labelMalePlural>granaderos de PEM</ChjAndroidGrenadierEMP.labelMalePlural>
+  <ChjAndroidGrenadierEMP.labelFemale>granadera de PEM</ChjAndroidGrenadierEMP.labelFemale>
+  <ChjAndroidGrenadierEMP.labelFemalePlural>granaderas de PEM</ChjAndroidGrenadierEMP.labelFemalePlural>
+
+  <ChjAndroidMercenaryGunner.label>artillero mercenario</ChjAndroidMercenaryGunner.label>
+  <ChjAndroidMercenaryGunner.labelPlural>artilleros mercenarios</ChjAndroidMercenaryGunner.labelPlural>
+  <ChjAndroidMercenaryGunner.labelMale>artillero mercenario</ChjAndroidMercenaryGunner.labelMale>
+  <ChjAndroidMercenaryGunner.labelMalePlural>artilleros mercenarios</ChjAndroidMercenaryGunner.labelMalePlural>
+  <ChjAndroidMercenaryGunner.labelFemale>artillera mercenaria</ChjAndroidMercenaryGunner.labelFemale>
+  <ChjAndroidMercenaryGunner.labelFemalePlural>artilleras mercenarias</ChjAndroidMercenaryGunner.labelFemalePlural>
+
+  <ChjAndroidMercenarySniper.label>francotirador mercenario</ChjAndroidMercenarySniper.label>
+  <ChjAndroidMercenarySniper.labelPlural>francotiradores mercenarios</ChjAndroidMercenarySniper.labelPlural>
+  <ChjAndroidMercenarySniper.labelMale>francotirador mercenario</ChjAndroidMercenarySniper.labelMale>
+  <ChjAndroidMercenarySniper.labelMalePlural>francotiradores mercenarios</ChjAndroidMercenarySniper.labelMalePlural>
+  <ChjAndroidMercenarySniper.labelFemale>francotiradora mercenaria</ChjAndroidMercenarySniper.labelFemale>
+  <ChjAndroidMercenarySniper.labelFemalePlural>francotiradoras mercenarias</ChjAndroidMercenarySniper.labelFemalePlural>
+
+  <ChjAndroidMercenarySlasher.label>mercenario asesino</ChjAndroidMercenarySlasher.label>
+  <ChjAndroidMercenarySlasher.labelPlural>mercenarios asesinos</ChjAndroidMercenarySlasher.labelPlural>
+  <ChjAndroidMercenarySlasher.labelMale>mercenario asesino</ChjAndroidMercenarySlasher.labelMale>
+  <ChjAndroidMercenarySlasher.labelMalePlural>mercenarios asesinos</ChjAndroidMercenarySlasher.labelMalePlural>
+  <ChjAndroidMercenarySlasher.labelFemale>mercenaria asesina</ChjAndroidMercenarySlasher.labelFemale>
+  <ChjAndroidMercenarySlasher.labelFemalePlural>mercenarias asesinas</ChjAndroidMercenarySlasher.labelFemalePlural>
+
+  <ChjAndroidMercenaryHeavy.label>mercenario pesado</ChjAndroidMercenaryHeavy.label>
+  <ChjAndroidMercenaryHeavy.labelPlural>mercenarios pesados</ChjAndroidMercenaryHeavy.labelPlural>
+  <ChjAndroidMercenaryHeavy.labelMale>mercenario pesado</ChjAndroidMercenaryHeavy.labelMale>
+  <ChjAndroidMercenaryHeavy.labelMalePlural>mercenarios pesados</ChjAndroidMercenaryHeavy.labelMalePlural>
+  <ChjAndroidMercenaryHeavy.labelFemale>mercenaria pesada</ChjAndroidMercenaryHeavy.labelFemale>
+  <ChjAndroidMercenaryHeavy.labelFemalePlural>mercenarias pesadas</ChjAndroidMercenaryHeavy.labelFemalePlural>
+
+</LanguageData>

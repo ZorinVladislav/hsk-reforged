@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Consumables -->
+
+  <!-- EN: droid battery -->
+  <ChjAndroidBattery.label>батарея дроида</ChjAndroidBattery.label>
+  <!-- EN: Consumable batteries compatible for use for Androids and Droids. -->
+  <ChjAndroidBattery.description>Расходуемые батареи совместимы для использования в андроидах и дроидах.</ChjAndroidBattery.description>
+
+  <!-- Chemfuel generator -->
+
+  <!-- EN: droid fuel generator belt -->
+  <ChjAndroid_ChemfuelGenerator.label>топливный генератор</ChjAndroid_ChemfuelGenerator.label>
+  <!-- EN: A portable fuel generator which can be worn by Droids and Androids alike. Lasts for days on a single tank. -->
+  <ChjAndroid_ChemfuelGenerator.description>Портативный топливный генератор, который могут носить и дроиды, и андроиды. Одной заправки хватает на несколько дней.</ChjAndroid_ChemfuelGenerator.description>
+
+</LanguageData>

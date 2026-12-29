@@ -1,0 +1,27 @@
+<Patch>
+
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/WorkGiverDef[defName="QRY_MineQuarry"]</xpath>
+		<value>
+			<li Class="SurvivalToolsLite.WorkGiverExtension">
+				<requiredStats>
+					<li>MiningSpeed</li>
+					<li>MiningYieldDigging</li>
+				</requiredStats>
+			</li>
+		</value>
+	</Operation>
+	
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>Defs/WorkGiverDef[defName="DoBillsUseSaltMine"]</xpath>
+		<value>
+			<li Class="SurvivalToolsLite.WorkGiverExtension">
+				<requiredStats>
+					<li>MiningSpeed</li>
+					<li>MiningYieldDigging</li>
+				</requiredStats>
+			</li>
+		</value>
+	</Operation>
+
+</Patch>

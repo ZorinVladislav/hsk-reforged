@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Darkness.label>그림자</Darkness.label>
+  <Darkness.description>이 빠르고 무자비한 존재들은 은하의 가장 어두운 공허에서 왔다. 그림자에서 태어나며 빛을 두려워한다. 얼음 같은 이빨로 생명의 밝은 불꽃을 끄려 한다.</Darkness.description>
+  <Darkness.pawnSingular>그림자</Darkness.pawnSingular>
+  <Darkness.fixedName>그림자</Darkness.fixedName>
+  <Darkness.pawnsPlural>그림자들</Darkness.pawnsPlural>
+
+</LanguageData>

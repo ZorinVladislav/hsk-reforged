@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <DarknessComesA>Darkness will swallow the world of RimWorld in 60.</DarknessComesA>
+  <DarknessComesB>Darkness will swallow the world of RimWorld in 30.</DarknessComesB>
+  <DarknessComesC>Darkness will swallow the world of RimWorld in 15.</DarknessComesC>
+  <DarknessComesD>Darkness will swallow the world of RimWorld in 5.</DarknessComesD>
+  <DarknessComesE>Darkness will swallow the world of RimWorld in 4.</DarknessComesE>
+  <DarknessComesF>Darkness will swallow the world of RimWorld in 3.</DarknessComesF>
+  <DarknessComesG>Darkness will swallow the world of RimWorld in 2.</DarknessComesG>
+  <DarknessComesH>Darkness will swallow the world of RimWorld in 1.</DarknessComesH>
+  <DarknessComes>The darkness has come for you!</DarknessComes>
+  <OmniousDarkLabel>The darkness retreats</OmniousDarkLabel>
+  <OmniousDarkDesc>The darkness is retreating, but do not feel safe...\n\nThe darkness will come back for you later...</OmniousDarkDesc>
+  <TakenDC>The shadow took {PAWN_nameDef} into the darkness.</TakenDC>
+
+  <DarkestNightSK.ModVersion>Installed mod version: {0}</DarkestNightSK.ModVersion>
+
+  <!-- {0} = event label, {1} = default weight, {2} = current weight -->
+  <DarkestNightSK.eventOnly>{0}: this event only</DarkestNightSK.eventOnly>
+  <DarkestNightSK.eventWeight>{0} (default: {1}): {2}</DarkestNightSK.eventWeight>
+  <DarkestNightSK.eventDisabled>{0}: disabled</DarkestNightSK.eventDisabled>
+
+  <DarkestNightSK.voidCountMax>Maximum shadows (default: 150): {0}</DarkestNightSK.voidCountMax>
+  <DarkestNightSK.voidCountMaxDesc>How many shadows can exist at once. Lower this if the event causes lag.</DarkestNightSK.voidCountMaxDesc>
+  <DarkestNightSK.voidSpawnInterval>Shadow spawn interval (default: 20): {0}</DarkestNightSK.voidSpawnInterval>
+  <DarkestNightSK.voidSpawnIntervalDesc>Maximum ticks between spawn attempts. The actual wait is random from 1 to this value. Higher is easier and cheaper.</DarkestNightSK.voidSpawnIntervalDesc>
+
+</LanguageData>

@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- edited by Hardcore-SK team -->
+<LanguageData>
+
+  <Terraformer.Label>메카노이드 테라포머</Terraformer.Label>
+  <Terraformer.ArtifactLetter>이상한 유물</Terraformer.ArtifactLetter>
+  <Terraformer.ArtifactArrived>하늘에서 이상한 물체가 떨어지는 것을 감지했습니다. 드롭 포드보다 훨씬 크고, 무역 연합의 표준 조난 신호도 보내지 않습니다.\n\n누군가를 보내 정찰하되 조심하십시오. 메카노이드 기술의 냄새가 납니다...</Terraformer.ArtifactArrived>
+  <Terraformer.CrushedLetter>유물에 깔림</Terraformer.CrushedLetter>
+  <Terraformer.Crushed>이 이상한 건물이 착륙하면서 아래에 있던 모든 것을 깔아뭉갰습니다.\n\n깔려서 파괴된 것:</Terraformer.Crushed>
+  <Terraformer.CrushedPawn>불쌍한 {PAWN_labelShort}. 찾을 필요 없습니다. 이미 땅속 깊이 묻혔습니다. 명복을 빕니다.</Terraformer.CrushedPawn>
+  <Terraformer.DropPodsLetter>드롭 포드</Terraformer.DropPodsLetter>
+  <Terraformer.DropPods>{PAWN_nameDef}이(가) 이상한 건물 근처에 막 도착했을 때 다가오는 드롭 포드의 요란한 소리를 들었습니다.\n\n{PAWN_nameDef}을(를) 안전한 곳으로 대피시키십시오... 서둘러야 합니다!</Terraformer.DropPods>
+  <Terraformer.SecuredLetter>유물 확보</Terraformer.SecuredLetter>
+  <Terraformer.Secured>이상한 건물을 확보했습니다.\n\n이제 한 가지는 확실합니다. 이것은 메카노이드 장치입니다. 메카노이드 기술을 다룰 때는 늘 그렇듯 매우 조심하고 무슨 일이든 대비하십시오...</Terraformer.Secured>
+  <Terraformer.StudyReportLetter>연구 보고서</Terraformer.StudyReportLetter>
+  <Terraformer.StudyFinished>{PAWN_nameDef}이(가) 이상한 유물의 연구를 마쳤습니다. 보고서의 내용이 매우 우려스럽습니다!\n\n### 연구 참고 사항 ###\n\n날짜: {DATE}\n연구원: {PAWN_nameFull}</Terraformer.StudyFinished>
+  <Terraformer.StudyReport>### 연구 보고서 ###\n\n연구 대상: 이상한 메카노이드 유물\n\n- 유물 위치: {0}\n\n- 관찰:\n  1. 유물이 지하 기반을 설치했습니다.\n  2. 주 구조물 근처에 철탑이 세워졌습니다.\n  3. 유물이 강력한 인공 뇌우를 일으키는 것으로 보입니다.\n\n- 결론:\n  1. 이 장치는 메카노이드 테라포머로 보입니다.\n  2. 그 목적은 대규모 침공을 준비하기 위해 이 행성의 지표를 바꾸는 것입니다.\n\n- 권고:\n  1. 유물에 무엇을 시도하든 *극도로* 신중하게 진행하십시오!\n  2. 향후 침공을 막으려면 신호기 비활성화를 최우선으로 해야 합니다.\n  3. 인공 뇌우 동안 생성되는 전력을 우회시키는 것을 고려하십시오.\n  4. 추가 연구를 통해 인공 뇌우를 활용할 수 있을지도 모릅니다.</Terraformer.StudyReport>
+  <Terraformer.InvasionLetter>메카노이드 침공</Terraformer.InvasionLetter>
+  <Terraformer.Invasion>주의! 메카노이드 침공이 시작되었습니다. 이 세계는 곧 새로운 메카노이드 군락이 될 것입니다!</Terraformer.Invasion>
+  <Terraformer.Attacked>유물을 공격한 것은 좋지 않은 생각이었던 것 같습니다. 유물에서 일종의 조난 신호가 발신되는 것을 감지했습니다.\n그게 무엇이든 전혀 좋은 징조가 아닙니다...</Terraformer.Attacked>
+  <Terraformer.ExtractionDetected>추출 직전, 메카노이드 테라포머의 AI 코어가 어떻게든 정지 시도를 감지하고 조난 신호를 보냈습니다.\n\n다가오는 테라포머 방어 병력을 맞이할 준비를 하십시오.</Terraformer.ExtractionDetected>
+  <Terraformer.BeaconDisabledLetter>신호기 비활성화</Terraformer.BeaconDisabledLetter>
+  <Terraformer.BeaconUnskilled>{PAWN_nameDef}이(가) 테라포머 신호기를 끄려 했지만 기술에는 영 소질이 없었습니다... 결국 모든 버튼을 눌러 버렸고, 그 바람에 근처의 모든 메카노이드 함선에 경보가 울렸습니다.\n\n근처 메카노이드 군락에서 몰려올 수많은 불청객을 맞이할 준비를 하십시오!</Terraformer.BeaconUnskilled>
+  <Terraformer.BeaconFailed>{PAWN_nameDef}은(는) 외계 기술에 대해 어느 정도 알고 있지만, 테라포머 신호기를 제대로 끄지 못했습니다.\n\n다가오는 테라포머 방어 병력을 맞이할 준비를 하십시오.</Terraformer.BeaconFailed>
+  <Terraformer.BeaconExpert>{PAWN_nameDef}은(는) 외계 기술의 진정한 전문가입니다. 테라포머 신호기를 끄는 것은 식은 죽 먹기였습니다.\n\n이제 테라포머를 두려워할 필요가 없습니다.</Terraformer.BeaconExpert>
+  <Terraformer.BeaconDisabled>{PAWN_nameDef}은(는) 외계 기술에 그리 밝지 않지만, 테라포머 신호기를 끄는 데 성공했습니다!\n\n이제 테라포머를 두려워할 필요가 없습니다.</Terraformer.BeaconDisabled>
+  <Terraformer.ReroutedLetter>전력망 우회 완료</Terraformer.ReroutedLetter>
+  <Terraformer.Rerouted>메카노이드 테라포머의 전력망을 우회시켰습니다.\n\n뇌우가 만드는 짧은 전력 급증을 저장하려면 배터리가 필요하다는 것을 잊지 마십시오.</Terraformer.Rerouted>
+  <Terraformer.ExtractedLetter>기상 제어 장치 추출 완료</Terraformer.ExtractedLetter>
+  <Terraformer.Extracted>메카노이드 테라포머에서 기상 제어 장치를 추출했습니다.\n\n이제 직접 스카이레스 컨트롤러를 건설해 적에게 하늘의 분노를 내릴 수 있습니다.</Terraformer.Extracted>
+  <Terraformer.CannotUseIncapacitated>사용 불가: 행동 불능</Terraformer.CannotUseIncapacitated>
+  <Terraformer.Scout>이상한 유물 정찰</Terraformer.Scout>
+  <Terraformer.Secure>이상한 유물 확보</Terraformer.Secure>
+  <Terraformer.Study>이상한 유물 연구</Terraformer.Study>
+  <Terraformer.PauseStudy>연구 일시 중지</Terraformer.PauseStudy>
+  <Terraformer.ChooseReroute>전력망 우회 (테라포머 유지)</Terraformer.ChooseReroute>
+  <Terraformer.ChooseExtract>기상 제어 장치 추출 (테라포머 파괴)</Terraformer.ChooseExtract>
+  <Terraformer.ReroutePower>전력망 우회</Terraformer.ReroutePower>
+  <Terraformer.PauseRerouting>전력망 우회 일시 중지</Terraformer.PauseRerouting>
+  <Terraformer.ExtractController>기상 제어 장치 추출</Terraformer.ExtractController>
+  <Terraformer.PauseExtraction>기상 제어 장치 추출 일시 중지</Terraformer.PauseExtraction>
+  <Terraformer.DisableBeacon>신호기 끄기</Terraformer.DisableBeacon>
+  <Terraformer.NotSkilled>{PAWN_nameDef}의 {SKILL} 기술이 {LEVEL} 이상이어야 합니다.</Terraformer.NotSkilled>
+  <Terraformer.ShowStudyReport>연구 보고서 보기</Terraformer.ShowStudyReport>
+  <Terraformer.ShowStudyReportDesc>이상한 유물의 연구 보고서를 다시 봅니다.</Terraformer.ShowStudyReportDesc>
+  <Terraformer.StudyProgress>연구 진행도: {0}</Terraformer.StudyProgress>
+  <Terraformer.RerouteProgress>우회 진행도: {0}</Terraformer.RerouteProgress>
+  <Terraformer.ExtractionProgress>추출 진행도: {0}</Terraformer.ExtractionProgress>
+  <Terraformer.ReroutingGerund>의 전원 네트워크 개조</Terraformer.ReroutingGerund>
+  <Terraformer.ExtractingGerund>의 날씨 컨트롤러 추출</Terraformer.ExtractingGerund>
+  <Skywrath.NotReady>스카이레스 컨트롤러가 준비되지 않았습니다.</Skywrath.NotReady>
+  <Skywrath.TargetFogged>안개 낀 위치는 조준할 수 없습니다.</Skywrath.TargetFogged>
+  <Skywrath.NoSupervisor>조준하려면 누군가 스카이레스 컨트롤러를 감독해야 합니다.</Skywrath.NoSupervisor>
+  <Skywrath.SupervisorUnskilled>감독자의 {0} 기술이 {1} 이상이어야 합니다.</Skywrath.SupervisorUnskilled>
+  <Skywrath.State>상태: {0}</Skywrath.State>
+  <Skywrath.ChargeProgress>충전: {0}</Skywrath.ChargeProgress>
+  <Skywrath.Offline>오프라인</Skywrath.Offline>
+  <Skywrath.Charging>충전 중</Skywrath.Charging>
+  <Skywrath.Ready>준비됨</Skywrath.Ready>
+  <Skywrath.Channeling>유도 중</Skywrath.Channeling>
+  <Skywrath.Supervisor>감독자: {0}</Skywrath.Supervisor>
+  <Skywrath.SupervisorNone>감독자: 없음</Skywrath.SupervisorNone>
+  <Skywrath.SupervisorUnskilledInspect>감독자: {0} ({1} {2} 필요)</Skywrath.SupervisorUnskilledInspect>
+  <Skywrath.ChangeMode>모드 변경</Skywrath.ChangeMode>
+  <Skywrath.ChangeModeDesc>뇌우와 토네이도 사이에서 모드를 전환합니다.</Skywrath.ChangeModeDesc>
+  <State>상태 : </State>
+
+  <!--<isalreadysixRIP>가 완성되었습니다RIP</isalreadysixRIP>-->
+  <!--<Dontbotherlookforfor>'. 찾고있는 것을 괴롭히지 마십시오</Dontbotherlookforfor>-->
+
+</LanguageData>
+<!-- edited by Hardcore-SK team -->

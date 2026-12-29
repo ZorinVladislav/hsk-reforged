@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Core -->
+
+  <!-- EN: Drone Mentality -->
+  <Upgrade_DroneCore.label>бездушный робот</Upgrade_DroneCore.label>
+  <!-- EN: Turns the Android almost completely into a drone. Their capability to learn is greatly lowered and they are not affected by mood so much.\n- "Ignorance is bliss." -->
+  <Upgrade_DroneCore.description>Превращает андроида почти в дрона. Способность к обучению сильно снижается, а настроение влияет на него гораздо меньше.\n-- "Невежество — это блаженство."</Upgrade_DroneCore.description>
+
+  <!-- EN: Lover Mentality -->
+  <Upgrade_LoverCore.label>бессмертный любовник</Upgrade_LoverCore.label>
+  <!-- EN: Turns the Android into a love slave. They will spend the majority of their time looking for a relationship, and you can force them to love someone. Unfortunately this got the side effect that capability to work and learn suffers.\n- "Re: Immortal Lover." -->
+  <Upgrade_LoverCore.description>Превращает андроида в раба любви. Большую часть времени такой андроид проводит в поисках отношений, и вы можете заставить его полюбить кого-либо. К сожалению, из-за этого страдает способность работать и учиться.\n-- "Re: Бессмертный любовник."</Upgrade_LoverCore.description>
+
+</LanguageData>

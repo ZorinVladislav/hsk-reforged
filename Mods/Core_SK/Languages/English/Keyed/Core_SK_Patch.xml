@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <CSP_StackLimit>Stack limit</CSP_StackLimit>
+  <CSP_StackLimitDesc>Maximum number of items in one stack.</CSP_StackLimitDesc>
+  <CSP_ConversionRate>Nutrition conversion rate</CSP_ConversionRate>
+  <CSP_NutritionNeeded>Total nutrition needed:</CSP_NutritionNeeded>
+  <CSP_NutritionProduced>Nutrition produced:</CSP_NutritionProduced>
+  <CSP_ConversionRateText>Conversion rate:</CSP_ConversionRateText>
+  <CSP_UsableFuels>Usable fuels</CSP_UsableFuels>
+  <CSP_UsableFuelsDesc>Fuels that this building can burn.</CSP_UsableFuelsDesc>
+  <HSK_ZoneGrowsAdjacentPlant>The growing zone is growing {0_label} and will not cut this tree.</HSK_ZoneGrowsAdjacentPlant>
+  <HSK_AllowHarvest>Allow harvesting</HSK_AllowHarvest>
+  <HSK_AllowHarvestDesc>If this is off, colonists will not harvest crops here on their own. They will still sow, and you can still order a harvest with the Harvest tool.</HSK_AllowHarvestDesc>
+
+</LanguageData>

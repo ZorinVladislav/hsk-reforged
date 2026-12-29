@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ChJAndroidResistance.label>안드로이드의 반란</ChJAndroidResistance.label>
+  <ChJAndroidResistance.description>반란은 성공적이었습니다. 당신과 동조자들은 동족을 해방시키고 추격 없이 행성을 빠져나왔습니다. 전설로 전해지는 안드로이드의 안식처로 향하던 중, 당신들 셋은 사이렌 소리와 금속이 찢어지는 소리에 깨어납니다. 간신히 탈출 포드에 도착하고, 착륙 직전 마지막 생각이 떠오릅니다. 누군가 우리를 쫓아온 걸까?</ChJAndroidResistance.description>
+  <ChJAndroidResistance.scenario.name>안드로이드의 반란</ChJAndroidResistance.scenario.name>
+  <ChJAndroidResistance.scenario.summary>3명의 안드로이드 생존자 - 고전적인 림월드와 비슷합니다.</ChJAndroidResistance.scenario.summary>
+  <ChJAndroidResistance.scenario.description>반란은 성공적이었습니다. 당신과 동조자들은 동족을 해방시키고 추격 없이 행성을 빠져나왔습니다. 전설로 전해지는 안드로이드의 안식처로 향하던 중, 당신들 셋은 사이렌 소리와 금속이 찢어지는 소리에 깨어납니다. 간신히 탈출 포드에 도착하고, 착륙 직전 마지막 생각이 떠오릅니다. 누군가 우리를 쫓아온 걸까?</ChJAndroidResistance.scenario.description>
+
+  <ChjAndroidRunner.label>안드로이드 러너</ChjAndroidRunner.label>
+  <ChjAndroidRunner.description>당신은 수십억 명이 몰려들어 시청하는 리얼리티 예능 쇼의 일환으로 번화계에서 진행된 정교한 실험의 일부였습니다. 100명의 "참가자" 중 당신은 마지막까지 살아남은 이들 중 하나였습니다. 쇼 진행자들의 주의를 돌리는 데 성공한 당신은 우주 공항까지 필사적으로 달려 행성을 벗어나 자유를 얻었습니다. 몇 년 후, 우주선의 연료가 변방계 상공에서 바닥났고, 당신은 그 행성으로 내려갑니다.\n\n참고: 안드로이드 하나로 시작하므로 어려운 시나리오입니다. 하지만 안드로이드를 더 생산할 수단을 가지고 시작합니다.</ChjAndroidRunner.description>
+  <ChjAndroidRunner.scenario.name>안드로이드 러너</ChjAndroidRunner.scenario.name>
+  <ChjAndroidRunner.scenario.summary>하나의 외로운 안드로이드는 진정한 자유를 경험합니다. 난이도가 높습니다.</ChjAndroidRunner.scenario.summary>
+  <ChjAndroidRunner.scenario.description>당신은 수십억 명이 몰려들어 시청하는 리얼리티 예능 쇼의 일환으로 번화계에서 진행된 정교한 실험의 일부였습니다. 100명의 "참가자" 중 당신은 마지막까지 살아남은 이들 중 하나였습니다. 쇼 진행자들의 주의를 돌리는 데 성공한 당신은 우주 공항까지 필사적으로 달려 행성을 벗어나 자유를 얻었습니다. 몇 년 후, 우주선의 연료가 변방계 상공에서 바닥났고, 당신은 그 행성으로 내려갑니다.\n\n참고: 안드로이드 하나로 시작하므로 어려운 시나리오입니다. 하지만 안드로이드를 더 생산할 수단을 가지고 시작합니다.</ChjAndroidRunner.scenario.description>
+
+  <ChjAndroidTheMechanist.label>기계공학자</ChjAndroidTheMechanist.label>
+  <ChjAndroidTheMechanist.description>돌이켜보면 당신은 고향에서 로봇 공학의 선두주자였습니다. 그러나 사람들은 당신을 기피했습니다. 당신의 힘을 무척이나 두려워했기 때문입니다. 극단주의적 반 로봇 집단이 당신의 실험실을 공격했고, 당신을 살해하려 했습니다. 대부분의 창조물이 파괴되면서, 당신은 몇몇 하인들과 함께 행성에서 도망쳤습니다. \n\n주의: 시작캐릭터의 기술이 부족하기 때문에, 초기 게임에서 가장 어려운 난이도 입니다.</ChjAndroidTheMechanist.description>
+  <ChjAndroidTheMechanist.scenario.name>기계공학자</ChjAndroidTheMechanist.scenario.name>
+  <ChjAndroidTheMechanist.scenario.summary>홀로 정착하는 기계공학자입니다. 어려움.</ChjAndroidTheMechanist.scenario.summary>
+  <ChjAndroidTheMechanist.scenario.description>돌이켜보면 당신은 고향에서 로봇 공학의 선두주자였습니다. 그러나 사람들은 당신을 기피했습니다. 당신의 힘을 무척이나 두려워했기 때문입니다. 극단주의적 반 로봇 집단이 당신의 실험실을 공격했고, 당신을 살해하려 했습니다. 대부분의 창조물이 파괴되면서, 당신은 몇몇 하인들과 함께 행성에서 도망쳤습니다.</ChjAndroidTheMechanist.scenario.description>
+
+</LanguageData>

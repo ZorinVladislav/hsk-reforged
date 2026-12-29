@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <AsariPawn.label>部眾</AsariPawn.label>
+  <AsariPawn.labelPlural>部眾</AsariPawn.labelPlural>
+  <AsariPawn.labelMale>部眾</AsariPawn.labelMale>
+  <AsariPawn.labelMalePlural>部眾</AsariPawn.labelMalePlural>
+  <AsariPawn.labelFemale>部眾</AsariPawn.labelFemale>
+  <AsariPawn.labelFemalePlural>部眾</AsariPawn.labelFemalePlural>
+
+  <AsariColonist.label>殖民者</AsariColonist.label>
+  <AsariColonist.labelPlural>殖民者</AsariColonist.labelPlural>
+
+  <AsariHunterPlayer.label>阿薩瑞獵人</AsariHunterPlayer.label>
+  <AsariHunterPlayer.labelPlural>阿薩瑞獵人</AsariHunterPlayer.labelPlural>
+
+</LanguageData>

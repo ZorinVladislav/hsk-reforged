@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+
+
+	<Operation Class="SK.PatchOperationReplaceExtended">
+		<xpath>Defs/ThingCategoryDef[defName="Fish"]</xpath>
+		<value>
+			<label>small fish</label>
+			<parent>Corpses</parent>
+		</value>
+	</Operation>
+	
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/WorkGiverDef[defName="Fish"]/workType</xpath>
+		<value>
+			<workType>Handling</workType>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/WorkTypeDef[defName="Fishing"]</xpath>
+		<value>
+			<visible>false</visible>
+			<alwaysStartActive>true</alwaysStartActive>
+		</value>
+	</Operation>
+	
+</Patch>

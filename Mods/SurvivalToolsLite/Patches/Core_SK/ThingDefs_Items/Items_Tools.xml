@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<Operation Class="PatchOperationSequence">
+		<operations>
+            <li Class="SK.PatchOperationReplaceExtended">
+				<xpath>Defs/ThingDef[
+                defName="Tool_Woodcutting_Handaxe" or
+                defName="Tool_Mining_Pickaxe" or
+                defName="Tool_Building_Hammer" or
+                defName="Tool_Sickle" or
+                defName="Tool_Broom" or
+                defName="Tool_Hoe" or
+                defName="Tool_Broom" or
+                defName="Tool_Multitool" or
+                defName="Tool_Paxe" or
+                defName="Tool_PrimitivePickaxe" or
+                defName="Tool_PrimitiveHandaxe" or
+                defName="Tool_PrimitiveHammer" or
+                defName="Tool_PrimitiveSickle" or
+                defName="MeleeWeapon_Schiv" or
+                defName="MeleeWeapon_Knife" or
+                defName="MeleeWeapon_Dagger" or
+                defName="MeleeWeapon_Tanto" or
+                defName="MeleeWeapon_Cleaver" or
+                defName="MeleeWeapon_Bonesaw" or
+                defName="MeleeWeapon_Monkeywrench" or
+                defName="MeleeWeapon_Sledgehammer"]</xpath>
+				<value>
+                    <thingClass>SurvivalToolsLite.SurvivalTool</thingClass>
+                    <statBases Merge="True">
+                        <ToolEffectivenessFactor>1</ToolEffectivenessFactor>
+                    </statBases>
+				</value>
+            </li>
+            
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_PrimitivePickaxe"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <MiningSpeed>1.0</MiningSpeed>
+                            <MiningYieldDigging>0.9</MiningYieldDigging>
+                            <PlantWorkSpeed>1.0</PlantWorkSpeed>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>Miner</li>
+                        </defaultSurvivalToolAssignmentTags>
+                        <toolWearFactor>3</toolWearFactor>
+                    </li>
+				</value>
+			</li>
+            
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_PrimitiveHandaxe"]</xpath>
+				<value>
+                    <li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <TreeFellingSpeed>1.1</TreeFellingSpeed>
+                            <PlantHarvestingSpeed>0.7</PlantHarvestingSpeed>
+                            <PruningSpeed MayRequire="ludeon.rimworld.ideology">1.0</PruningSpeed>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>PlantWorker</li>
+                        </defaultSurvivalToolAssignmentTags>
+                        <toolWearFactor>3</toolWearFactor>
+                    </li>
+				</value>
+			</li>
+            
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_PrimitiveHammer"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <ConstructionSpeed>1.0</ConstructionSpeed>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>Constructor</li>
+                            <li>Crafter</li>
+                        </defaultSurvivalToolAssignmentTags>
+                        <toolWearFactor>3</toolWearFactor>
+                    </li>
+				</value>
+			</li>
+            
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_PrimitiveSickle"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <PlantWorkSpeed>1.0</PlantWorkSpeed>
+                            <PlantHarvestingSpeed>1.0</PlantHarvestingSpeed>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>PlantWorker</li>
+                        </defaultSurvivalToolAssignmentTags>
+                        <toolWearFactor>3</toolWearFactor>
+                    </li>
+				</value>
+			</li>
+            
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Woodcutting_Handaxe"]/equippedStatOffsets/PlantWorkSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Woodcutting_Handaxe"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<TreeFellingSpeed>1.4</TreeFellingSpeed>
+							<PlantHarvestingSpeed>0.7</PlantHarvestingSpeed>
+							<PruningSpeed MayRequire="ludeon.rimworld.ideology">1.3</PruningSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>PlantWorker</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Mining_Pickaxe"]/equippedStatOffsets/MiningSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Mining_Pickaxe"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<MiningSpeed>1.2</MiningSpeed>
+							<MiningYieldDigging>1</MiningYieldDigging>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Miner</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Building_Hammer"]/equippedStatOffsets/ConstructionSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Building_Hammer"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<ConstructionSpeed>1.2</ConstructionSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Constructor</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Sickle"]/equippedStatOffsets/PlantWorkSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Sickle"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<PlantWorkSpeed>1.1</PlantWorkSpeed>
+							<PlantHarvestingSpeed>1.3</PlantHarvestingSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>PlantWorker</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Broom"]/equippedStatOffsets/CleaningSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Broom"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<CleaningSpeed>1</CleaningSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Cleaning</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li> <!--
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Broom"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolHelper">
+						<purpose>Cleaning</purpose>
+					</li>
+				</value>
+			</li>-->
+
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Hoe"]/equippedStatOffsets/PlantWorkSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Hoe"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<PlantWorkSpeed>1.3</PlantWorkSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>PlantWorker</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Multitool"]/equippedStatOffsets</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Multitool"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<TreeFellingSpeed>1.3</TreeFellingSpeed>
+							<MiningSpeed>1.3</MiningSpeed>
+							<MiningYieldDigging>1.1</MiningYieldDigging>
+							<ConstructionSpeed>1.3</ConstructionSpeed>
+							<PlantHarvestingSpeed>1.3</PlantHarvestingSpeed>
+							<PlantWorkSpeed>1.2</PlantWorkSpeed>
+							<MedicalOperationSpeed>1.1</MedicalOperationSpeed>
+							<MedicalSurgerySuccessChance>1</MedicalSurgerySuccessChance>
+							<PruningSpeed MayRequire="ludeon.rimworld.ideology">1.5</PruningSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Constructor</li>
+							<li>Miner</li>
+							<li>PlantWorker</li>
+							<li>Tend</li>
+						</defaultSurvivalToolAssignmentTags>
+						<toolWearFactor>0.15</toolWearFactor>
+					</li>
+				</value>
+			</li>
+
+            <!--Monkeywrench-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Monkeywrench"]/equippedStatOffsets/ConstructionSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Monkeywrench"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<ConstructionSpeed>1.4</ConstructionSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Constructor</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+            <!--Shiv-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Schiv"]/equippedStatOffsets/CookSpeed</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Schiv"]/equippedStatOffsets/ButcheryFleshSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Schiv"]</xpath>
+				<value>
+                    <li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <CookSpeed>1.0</CookSpeed>
+                            <ButcheryFleshSpeed>1.0</ButcheryFleshSpeed>
+                            <ButcheryFleshEfficiency>0.9</ButcheryFleshEfficiency>
+                            <MedicalOperationSpeed>0.8</MedicalOperationSpeed>
+                            <MedicalSurgerySuccessChance>0.8</MedicalSurgerySuccessChance>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>Cook</li>
+                            <li>Tend</li>
+                        </defaultSurvivalToolAssignmentTags>
+                    </li>
+				</value>
+			</li>
+
+            <!--Knife-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Knife"]/equippedStatOffsets/CookSpeed</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Knife"]/equippedStatOffsets/ButcheryFleshSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Knife"]</xpath>
+				<value>
+                    <li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <CookSpeed>1.2</CookSpeed>
+                            <ButcheryFleshSpeed>1.2</ButcheryFleshSpeed>
+                            <ButcheryFleshEfficiency>1.1</ButcheryFleshEfficiency>
+                            <PlantHarvestingSpeed>1.0</PlantHarvestingSpeed>
+                            <MedicalOperationSpeed>0.9</MedicalOperationSpeed>
+                            <MedicalSurgerySuccessChance>0.95</MedicalSurgerySuccessChance>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>Cook</li>
+                            <li>PlantWorker</li>
+                            <li>Tend</li>
+                        </defaultSurvivalToolAssignmentTags>
+                    </li>
+				</value>
+			</li>
+
+            <!--Dagger-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Dagger"]/equippedStatOffsets/CookSpeed</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Dagger"]/equippedStatOffsets/ButcheryFleshSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Dagger"]</xpath>
+				<value>
+                    <li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <CookSpeed>1.1</CookSpeed>
+                            <ButcheryFleshSpeed>1.1</ButcheryFleshSpeed>
+                            <ButcheryFleshEfficiency>1.1</ButcheryFleshEfficiency>
+                            <MedicalOperationSpeed>0.85</MedicalOperationSpeed>
+                            <MedicalSurgerySuccessChance>0.85</MedicalSurgerySuccessChance>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>Cook</li>
+                            <li>Tend</li>
+                        </defaultSurvivalToolAssignmentTags>
+                    </li>
+				</value>
+			</li>
+
+            <!--Cleaver-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Cleaver"]/equippedStatOffsets/CookSpeed</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Cleaver"]/equippedStatOffsets/ButcheryFleshSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Cleaver"]</xpath>
+				<value>
+                    <li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <CookSpeed>1.2</CookSpeed>
+                            <ButcheryFleshSpeed>1.35</ButcheryFleshSpeed>
+                            <ButcheryFleshEfficiency>1.15</ButcheryFleshEfficiency>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>Cook</li>
+                        </defaultSurvivalToolAssignmentTags>
+                    </li>
+				</value>
+			</li>
+
+            <!--Sledgehammer-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Sledgehammer"]/equippedStatOffsets</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Sledgehammer"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<ConstructionSpeed>1.8</ConstructionSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Constructor</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+            <!--Tanto-->
+            <li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Tanto"]/equippedStatOffsets/CookSpeed</xpath>
+			</li>
+            <li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Tanto"]/equippedStatOffsets/ButcheryFleshSpeed</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Tanto"]</xpath>
+				<value>
+                    <li Class="SurvivalToolsLite.SurvivalToolProperties">
+                        <baseWorkStatFactors>
+                            <CookSpeed>1.15</CookSpeed>
+                            <ButcheryFleshSpeed>1.25</ButcheryFleshSpeed>
+                            <ButcheryFleshEfficiency>1.1</ButcheryFleshEfficiency>
+                            <PlantHarvestingSpeed>1.0</PlantHarvestingSpeed>
+                            <MedicalOperationSpeed>0.9</MedicalOperationSpeed>
+                            <MedicalSurgerySuccessChance>0.95</MedicalSurgerySuccessChance>
+                        </baseWorkStatFactors>
+                        <defaultSurvivalToolAssignmentTags>
+                            <li>Cook</li>
+                            <li>PlantWorker</li>
+                            <li>Tend</li>
+                        </defaultSurvivalToolAssignmentTags>
+                    </li>
+				</value>
+			</li>
+
+            <!--Bonesaw-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Bonesaw"]/equippedStatOffsets/MedicalOperationSpeed</xpath>
+			</li>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Bonesaw"]/equippedStatOffsets/MedicalSurgerySuccessChance</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="MeleeWeapon_Bonesaw"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<MedicalOperationSpeed>1.2</MedicalOperationSpeed>
+							<MedicalSurgerySuccessChance>1</MedicalSurgerySuccessChance>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Tend</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+
+            <!--Paxe-->
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Tool_Paxe"]/equippedStatOffsets</xpath>
+			</li>
+			<li Class="PatchOperationAddModExtension">
+				<xpath>Defs/ThingDef[defName="Tool_Paxe"]</xpath>
+				<value>
+					<li Class="SurvivalToolsLite.SurvivalToolProperties">
+						<baseWorkStatFactors>
+							<TreeFellingSpeed>1.1</TreeFellingSpeed>
+							<MiningSpeed>1.1</MiningSpeed>
+							<MiningYieldDigging>1</MiningYieldDigging>
+							<ConstructionSpeed>1</ConstructionSpeed>
+							<PlantHarvestingSpeed>0.5</PlantHarvestingSpeed>
+							<PlantWorkSpeed>1.2</PlantWorkSpeed>
+							<PruningSpeed MayRequire="ludeon.rimworld.ideology">1</PruningSpeed>
+						</baseWorkStatFactors>
+						<defaultSurvivalToolAssignmentTags>
+							<li>Constructor</li>
+							<li>Miner</li>
+							<li>PlantWorker</li>
+						</defaultSurvivalToolAssignmentTags>
+					</li>
+				</value>
+			</li>
+		</operations>
+	</Operation>
+
+</Patch>

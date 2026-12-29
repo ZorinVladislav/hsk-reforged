@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Stargate.AddColonistLabel>Add colonist</Stargate.AddColonistLabel>
+  <Stargate.AddColonistDesc>Select a nearby colonist and load them into the Stargate buffer.</Stargate.AddColonistDesc>
+  <Stargate.EjectLabel>Unload buffer</Stargate.EjectLabel>
+  <Stargate.EjectDesc>Return every buffered colonist to the map without sending them.</Stargate.EjectDesc>
+  <Stargate.DialOutLabel>Send transfer</Stargate.DialOutLabel>
+  <Stargate.DialOutDesc>Send the buffered colonists. They wait in the transfer until a Stargate in any save recalls them.</Stargate.DialOutDesc>
+  <Stargate.RecallLabel>Recall transfer</Stargate.RecallLabel>
+  <Stargate.RecallDesc>Choose a waiting transfer and recall it into this save.</Stargate.RecallDesc>
+  <Stargate.IncreasePowerLabel>Increase charging rate</Stargate.IncreasePowerLabel>
+  <Stargate.IncreasePowerDesc>Increase power draw to charge the Stargate faster.</Stargate.IncreasePowerDesc>
+  <Stargate.DecreasePowerLabel>Decrease charging rate</Stargate.DecreasePowerLabel>
+  <Stargate.DecreasePowerDesc>Reduce the Stargate charging rate and power draw.</Stargate.DecreasePowerDesc>
+
+  <Stargate.MaximumChargingRate>The maximum charging rate is selected.</Stargate.MaximumChargingRate>
+  <Stargate.MinimumChargingRate>The charging rate is already zero.</Stargate.MinimumChargingRate>
+  <Stargate.InsufficientConnectionCharge>Insufficient charge to establish a connection.</Stargate.InsufficientConnectionCharge>
+  <Stargate.NoPawn>No pawns are loaded in the Stargate.</Stargate.NoPawn>
+  <Stargate.NoPawnNearby>No eligible player pawns are near the Stargate.</Stargate.NoPawnNearby>
+  <Stargate.NoInboundTransfer>No inbound Stargate transfer was found.</Stargate.NoInboundTransfer>
+  <Stargate.WaitingTransfer>{0} (from {1})</Stargate.WaitingTransfer>
+  <Stargate.UnreadableTransfer>The transfer is damaged or was made by another version of the Stargate.</Stargate.UnreadableTransfer>
+  <Stargate.TransferPublished>The colonists were sent. Any Stargate can recall them now.</Stargate.TransferPublished>
+  <Stargate.RecallSucceeded>The Stargate transfer arrived successfully.</Stargate.RecallSucceeded>
+  <Stargate.BufferedPawnsInspect>Buffered pawns: {0}</Stargate.BufferedPawnsInspect>
+  <Stargate.CapacitorChargeInspect>Capacitor charge: {0} / {1}</Stargate.CapacitorChargeInspect>
+  <Stargate.ChargingRateInspect>Charging rate: {0}</Stargate.ChargingRateInspect>
+
+  <Stargate.PlayerPawnOnly>Only player-controlled colonists can use the Stargate.</Stargate.PlayerPawnOnly>
+  <Stargate.DeadOrDown>Dead or downed pawns cannot use the Stargate.</Stargate.DeadOrDown>
+  <Stargate.NotSuitable>Babies, prisoners, and slaves cannot use the Stargate.</Stargate.NotSuitable>
+  <Stargate.NoQuestLodger>Quest lodgers cannot use the Stargate.</Stargate.NoQuestLodger>
+  <Stargate.LordControlled>Pawns controlled by a Lord cannot use the Stargate.</Stargate.LordControlled>
+
+  <Stargate.NoArrivalSpace>There is not enough clear space around the Stargate for every arriving pawn.</Stargate.NoArrivalSpace>
+  <Stargate.MissingPawnDef>A colonist has race {0} and kind {1}, which this game does not have. Enable the mods of the source save before recalling this transfer.</Stargate.MissingPawnDef>
+  <Stargate.SaveFailed>Could not save the Stargate transfer: {0}</Stargate.SaveFailed>
+  <Stargate.RecallFailed>Stargate recall failed: {0}\nThe transfer is kept at {1}</Stargate.RecallFailed>
+
+  <Stargate.AncientGateLabel>Stargate</Stargate.AncientGateLabel>
+  <Stargate.AncientGateRequiresPlayer>The ancient Stargate must belong to the player before it can receive a transfer.</Stargate.AncientGateRequiresPlayer>
+  <Stargate.DisplayStudyReportLabel>Display study report</Stargate.DisplayStudyReportLabel>
+  <Stargate.DisplayStudyReportDesc>Open the completed study report for the ancient Stargate.</Stargate.DisplayStudyReportDesc>
+  <Stargate.PausedSuffix> (paused)</Stargate.PausedSuffix>
+  <Stargate.StudyProgressInspect>Study progress{0}: {1}</Stargate.StudyProgressInspect>
+  <Stargate.StudyReportTitle>Study report</Stargate.StudyReportTitle>
+  <Stargate.StudyCompletedReport>{PAWN_labelShort} has completed the study of the strange artifact. The report is remarkable!\n\n### Study references ###\n\nDate: {0}\nResearcher: {PAWN_nameFull}\n\n</Stargate.StudyCompletedReport>
+  <Stargate.StudyReportBody>### Study report ###\n\nStudy subject: Interdimensional ancient artifact.\n\n- Artifact location: {0}</Stargate.StudyReportBody>
+  <Stargate.StudyReportObservation>\n- Observations:\n  1. It consists of several rings measuring 3.14 meters in diameter.\n  2. It is made from an unknown exotic material by an ancient civilization.\n  3. Rotating the inner ring creates a stable one-way wormhole to another ring.\n\n- Conclusions:\n  1. We will call this structure a Stargate.\n  2. Missing components limit the artifact to receiving transfers.\n\n- Recommendations:\n  1. Exercise extreme caution around the artifact.\n  2. Further study may permit interdimensional travel.\n  3. Its exceptionally strong material may also be useful.</Stargate.StudyReportObservation>
+  <Stargate.CannotUseNoPath>Cannot use: no path.</Stargate.CannotUseNoPath>
+  <Stargate.ResearchSkillTooLow>{PAWN_labelShort} needs Intellectual level {0} to study the ancient Stargate.</Stargate.ResearchSkillTooLow>
+  <Stargate.StartStudy>Start study</Stargate.StartStudy>
+  <Stargate.PauseStudy>Pause study</Stargate.PauseStudy>
+
+</LanguageData>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Syndicate.label>группировка Синдикат</Syndicate.label>
+	<Syndicate.pawnsPlural>члены группировки Синдикат</Syndicate.pawnsPlural>
+	<Syndicate.leaderTitle>супервизор</Syndicate.leaderTitle>
+
+	<!-- EN: syndicate faction -->
+	<Syndicate.pawnSingular>член группировки Синдикат</Syndicate.pawnSingular>
+</LanguageData>

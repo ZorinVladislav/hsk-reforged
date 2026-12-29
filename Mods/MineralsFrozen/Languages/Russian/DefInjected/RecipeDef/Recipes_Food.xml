@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Make_Snowcone.label>Снежный рожок</Make_Snowcone.label>
+  <Make_Snowcone.description>Приготовить снежные рожки. Производит 5 штук.</Make_Snowcone.description>
+  <Make_Snowcone.jobString>Готовит снежные рожки. Кто хочет добавки?</Make_Snowcone.jobString>
+
+
+</LanguageData>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Consumables -->
+
+  <ChjAndroidBattery.label>드로이드 배터리</ChjAndroidBattery.label>
+  <ChjAndroidBattery.description>안드로이드와 드로이드가 사용할 수 있는 소모성 배터리입니다.</ChjAndroidBattery.description>
+
+  <!-- Solar Apparell -->
+
+  <ChjAndroid_ChemfuelGenerator.label>드로이드 연료 발전기 벨트</ChjAndroid_ChemfuelGenerator.label>
+  <ChjAndroid_ChemfuelGenerator.description>드로이드와 안드로이드 모두 착용할 수 있는 휴대용 연료 발전기입니다. 연료 한 통으로 며칠 동안 작동합니다.</ChjAndroid_ChemfuelGenerator.description>
+
+</LanguageData>

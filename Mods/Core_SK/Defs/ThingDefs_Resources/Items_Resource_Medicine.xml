@@ -1,0 +1,432 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>Bandagekitcrude</defName>
+		<label>Crude Bandage Kit</label>
+		<description>A pack of makeshift bandages. Looks bad, probably bad for your wounds. Good for stopping bleeding but nothing more.</description>
+		<thingClass>Medicine</thingClass>
+		<graphicData>
+			<texPath>Things/Item/Bandagekit</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<MarketValue>5</MarketValue>
+			<Flammability>1.0</Flammability>
+			<MedicalPotency>0.3</MedicalPotency>
+			<DeteriorationRate>20</DeteriorationRate>
+			<WorkToMake>250</WorkToMake>
+			<Bulk>0.3</Bulk>
+			<Mass>0.2</Mass>
+		</statBases>
+		<thingCategories>
+			<li>Medicine</li>
+		</thingCategories>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>30</daysToRotStart>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>Bandagekit</defName>
+		<label>Bandage Kit</label>
+		<description>A pack of bandages made from cloth. Less potent than medical kits.</description>
+		<thingClass>Medicine</thingClass>
+		<graphicData>
+			<texPath>Things/Item/Bandagekit</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<MarketValue>5</MarketValue>
+			<Flammability>1.0</Flammability>
+			<MedicalPotency>0.4</MedicalPotency>
+			<DeteriorationRate>20</DeteriorationRate>
+			<WorkToMake>350</WorkToMake>
+			<Bulk>0.4</Bulk>
+			<Mass>0.25</Mass>
+		</statBases>
+		<thingCategories>
+			<li>Medicine</li>
+		</thingCategories>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>30</daysToRotStart>
+			</li>
+		</comps>
+		<thingSetMakerTags>
+			<li>HSKhumanitarianSuppliesTierTwo</li>
+		</thingSetMakerTags>
+	</ThingDef>
+
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>Herbmedicine</defName>
+		<label>basic medicine kit</label>
+		<description>A pack of mix herbs. Less potent than industrial pharmaceuticals. \n\nMade from aloe and cloth.</description>
+		<thingClass>Medicine</thingClass>
+		<graphicData>
+			<texPath>Things/Item/Herbmeds</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<MarketValue>10</MarketValue>
+			<Flammability>1.0</Flammability>
+			<MedicalPotency>0.85</MedicalPotency>
+			<DeteriorationRate>20</DeteriorationRate>
+			<WorkToMake>600</WorkToMake>
+			<Bulk>3</Bulk>
+			<Mass>2</Mass>
+		</statBases>
+		<thingCategories>
+			<li>Medicine</li>
+		</thingCategories>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>25</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+		</comps>
+		<thingSetMakerTags>
+			<li>HSKhumanitarianSuppliesTierThree</li>
+		</thingSetMakerTags>
+	</ThingDef>
+
+	<ThingDef ParentName="MealBeverage">
+		<defName>MedicalDrink</defName>
+		<label>Antibiotics</label>
+		<description>A concentrated extract of Healroot and some hops. Tastes awful but boosts the immune system.</description>
+		<thingClass>ThingWithComps</thingClass>
+		<graphicData>
+			<texPath>Things/Item/Drug/MedicalDrink</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<rotatable>false</rotatable>
+		<stackLimit>25</stackLimit>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<DeteriorationRate>5</DeteriorationRate>
+			<MarketValue>15</MarketValue>
+			<Nutrition>0.01</Nutrition>
+			<Bulk>0.5</Bulk>
+			<Mass>0.2</Mass>
+		</statBases>
+		<thingCategories>
+			<li>MedicalDrugs</li>
+		</thingCategories>
+		<tickerType>Rare</tickerType>
+		<ingestible>
+			<foodType>Fluid, Processed</foodType>
+			<maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+			<drugCategory>Medical</drugCategory>
+			<preferability>NeverForNutrition</preferability>
+			<ingestSound>Ingest_Drink</ingestSound>
+			<outcomeDoers>
+				<li Class="IngestionOutcomeDoer_GiveHediff">
+					<hediffDef>MedicalDrink</hediffDef>
+					<severity>0.25</severity>
+				</li>
+			</outcomeDoers>
+		</ingestible>
+		<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<listOrder>1000</listOrder>
+				<overdoseSeverityOffset>0.08~0.14</overdoseSeverityOffset>
+			</li>
+		</comps>
+	</ThingDef>
+	
+	<ThingDef ParentName="ResourceBase">
+		<defName>MushroomTincture</defName>
+		<label>mushroom tincture</label>
+		<description>A concentrated extract from mushrooms. A good, natural medicine source.</description>
+		<thingClass>ThingWithComps</thingClass>
+		<graphicData>
+			<texPath>Things/Food/Drugs/Tincture</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<color>(5,110,5)</color>
+		</graphicData>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<DeteriorationRate>12</DeteriorationRate>
+			<MarketValue>20</MarketValue>
+			<Flammability>5</Flammability>
+			<Bulk>0.8</Bulk>
+			<Mass>0.4</Mass>		
+			<Nutrition>0.01</Nutrition>			
+		</statBases>
+		<stackLimit>25</stackLimit>
+		<thingCategories>
+			<li>MedicalDrugs</li>
+		</thingCategories>
+		<ingestible>
+			<foodType>Fluid, Processed</foodType>
+			<defaultNumToIngestAtOnce>2</defaultNumToIngestAtOnce>
+			<maxNumToIngestAtOnce>2</maxNumToIngestAtOnce>
+			<drugCategory>Medical</drugCategory>
+			<preferability>NeverForNutrition</preferability>
+			<ingestSound>Ingest_Drink</ingestSound>
+			<outcomeDoers>
+				<li Class="SK.IngestionOutcomeDoer_AddHediffSeverity">
+					<hediffDef>MedicalDrink</hediffDef>
+					<severity>0.15</severity>
+				</li>
+			</outcomeDoers>
+		</ingestible>
+		<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<listOrder>1000</listOrder>
+				<overdoseSeverityOffset>0.08~0.14</overdoseSeverityOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>HealrootTincture</defName>
+		<label>healroot tincture</label>
+		<description>A concentrated extract from healroot. A good, natural medicine source.</description>
+		<thingClass>ThingWithComps</thingClass>
+		<graphicData>
+			<texPath>Things/Food/Drugs/Tincture</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<color>(130,110,190)</color>
+		</graphicData>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<DeteriorationRate>12</DeteriorationRate>
+			<MarketValue>20</MarketValue>
+			<Flammability>5</Flammability>
+			<Bulk>0.8</Bulk>
+			<Mass>0.4</Mass>
+			<Nutrition>0.01</Nutrition>				
+		</statBases>
+		<stackLimit>25</stackLimit>
+		<thingCategories>
+			<li>MedicalDrugs</li>
+		</thingCategories>
+		<ingestible>
+			<foodType>Fluid, Processed</foodType>
+			<defaultNumToIngestAtOnce>2</defaultNumToIngestAtOnce>
+			<maxNumToIngestAtOnce>2</maxNumToIngestAtOnce>
+			<drugCategory>Medical</drugCategory>
+			<preferability>NeverForNutrition</preferability>
+			<ingestSound>Ingest_Drink</ingestSound>
+			<outcomeDoers>
+				<li Class="SK.IngestionOutcomeDoer_AddHediffSeverity">
+					<hediffDef>MedicalDrink</hediffDef>
+					<severity>0.20</severity>
+				</li>
+			</outcomeDoers>
+		</ingestible>
+		<comps>
+			<li Class="CompProperties_Drug">
+				<addictiveness>0</addictiveness>
+				<listOrder>1000</listOrder>
+				<overdoseSeverityOffset>0.08~0.14</overdoseSeverityOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- <ThingDef ParentName="ResourceBase">
+		<defName>MedicineHerbal</defName>
+		<label>Raw herbal medicine</label>
+		<description>A pack of herbal concoctions extracted from the healroot plant. It is less potent than industrial pharmaceuticals, but much better than nothing.</description>
+		<thingClass>Medicine</thingClass>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<possessionCount>4</possessionCount>
+		<graphicData>
+			<texPath>Things/Item/Resource/RawXerigium</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<techLevel>Neolithic</techLevel>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>60</MaxHitPoints>
+			<MarketValue>8</MarketValue>
+			<Mass>0.1</Mass>
+			<Bulk>0.1</Bulk>
+			<Flammability>1.3</Flammability>
+			<DeteriorationRate>15</DeteriorationRate>
+			<MedicalPotency>0.30</MedicalPotency>
+			<MedicalQualityMax>0.60</MedicalQualityMax>
+		</statBases>
+		<stackLimit>75</stackLimit>
+		<thingCategories>
+			<li>PlantMatter</li>
+			<li>Medicine</li>
+		</thingCategories>
+		<tickerType>Rare</tickerType>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>30</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+		</comps>
+		<allowedArchonexusCount>20</allowedArchonexusCount>
+		<thingSetMakerTags>
+			<li>HSKhumanitarianSuppliesTierOne</li>
+		</thingSetMakerTags>
+	</ThingDef> -->
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>HerbMedicine</defName>
+		<label>Herbal Medicine</label>
+		<description>Herbal Medicine is a basic collection of plant-based supplies that medical staff use to treat the wounded.</description>
+		<thingClass>Medicine</thingClass>
+		<possessionCount>3</possessionCount>
+		<graphicData>
+			<texPath>Things/Item/Resource/Medicine/MedicineHerbal</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<techLevel>Medieval</techLevel>
+		<tickerType>Rare</tickerType>
+		<statBases>
+			<MaxHitPoints>60</MaxHitPoints>
+			<MarketValue>10</MarketValue>
+			<Mass>0.35</Mass>
+			<Bulk>0.4</Bulk>
+			<Flammability>1.0</Flammability>
+			<MedicalPotency>0.60</MedicalPotency>
+			<MedicalQualityMax>0.70</MedicalQualityMax>
+			<DeteriorationRate>15</DeteriorationRate>
+		</statBases>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>60</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+		</comps>		
+		<stackLimit>25</stackLimit>
+		<thingCategories>
+			<li>Medicine</li>
+		</thingCategories>
+		<allowedArchonexusCount>10</allowedArchonexusCount>
+	</ThingDef>
+
+	<!-- <ThingDef ParentName="ResourceBase">
+		<defName>MedicineIndustrial</defName>
+		<label>Medicine</label>
+		<description>A kit of industrial-era medical equipment. It contains basic drugs, tools for suturing and bone setting, diagnostic devices, and various pads and fluids.</description>
+		<thingClass>Medicine</thingClass>
+		<possessionCount>2</possessionCount>
+		<graphicData>
+			<texPath>Things/Item/Resource/Medicine/MedicineIndustrial</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<techLevel>Industrial</techLevel>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<tickerType>Rare</tickerType>
+		<statBases>
+			<MaxHitPoints>60</MaxHitPoints>
+			<MarketValue>35</MarketValue>
+			<Mass>0.5</Mass>
+			<Bulk>0.6</Bulk>
+			<MedicalPotency>1.00</MedicalPotency>
+			<MedicalQualityMax>1.00</MedicalQualityMax>
+			<DeteriorationRate>10</DeteriorationRate>
+			<Flammability>1</Flammability>
+		</statBases>
+		<stackLimit>25</stackLimit>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>120</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+		</comps>		
+		<thingCategories>
+			<li>Medicine</li>
+		</thingCategories>
+		<allowedArchonexusCount>10</allowedArchonexusCount>
+		<thingSetMakerTags>
+			<li>HSKhumanitarianSuppliesTierFour</li>
+		</thingSetMakerTags>
+	</ThingDef> -->
+
+
+	<!-- <ThingDef ParentName="ResourceBase">
+		<defName>MedicineUltratech</defName>
+		<label>Advanced Medicine</label>
+		<description>A kit of advanced ultra-tech medical supplies, probably manufactured on a distant glitterworld. It contains advanced polymorphic drugs, nanite diagnostic and healing assisters, a mini-imager, and various multi-use tools.</description>
+		<thingClass>Medicine</thingClass>
+		<possessionCount>1</possessionCount>
+		<graphicData>
+			<texPath>Things/Item/Resource/Medicine/MedicineUltratech</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<techLevel>Ultra</techLevel>
+		<soundInteract>Standard_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>60</MaxHitPoints>
+			<MarketValue>130</MarketValue>
+			<Mass>0.4</Mass>
+			<Bulk>0.5</Bulk>
+			<Flammability>1.0</Flammability>
+			<MedicalPotency>1.3</MedicalPotency>
+			<MedicalQualityMax>1.30</MedicalQualityMax>
+			<DeteriorationRate>2</DeteriorationRate>
+		</statBases>
+		<stackLimit>25</stackLimit>
+		<thingCategories>
+			<li>Medicine</li>
+		</thingCategories>
+		<tradeTags>
+			<li>Exotic</li>
+			<li>ExoticMisc</li>
+		</tradeTags>
+		<thingSetMakerTags>
+			<li>RewardStandardHighFreq</li>
+		</thingSetMakerTags>
+		<allowedArchonexusCount>5</allowedArchonexusCount>
+	</ThingDef> -->
+
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>Synchronite</defName>
+		<label>unrefined synchronisity</label>
+		<description>Unrefined synchronisty. Likely harvested from a desiri. Useless in this form, but it can be refined into a psychoactive sunstance.</description>
+		<possessionCount>10</possessionCount>
+		<graphicData>
+			<texPath>Things/Item/Resource/Synchronite</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+			<drawSize>0.7</drawSize>
+		</graphicData>
+		<statBases>
+			<MarketValue>3</MarketValue>
+			<Flammability>1.3</Flammability>
+			<Mass>0.03</Mass>
+			<Bulk>0.08</Bulk>
+		</statBases>
+		<tradeTags>
+			<li>Exotic</li>
+			<li>ExoticMisc</li>
+		</tradeTags>
+		<thingCategories>
+			<li>MedicalMaterials</li>
+		</thingCategories>
+	</ThingDef>
+
+</Defs>

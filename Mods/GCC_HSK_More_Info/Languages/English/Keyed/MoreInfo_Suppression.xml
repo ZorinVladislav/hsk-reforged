@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HMI_MoveSpeed>Move speed</HMI_MoveSpeed>
+  <HMI_MoveSpeedValue>{0} c/s ({1})</HMI_MoveSpeedValue>
+  <HMI_NotMoving>not moving</HMI_NotMoving>
+  <HMI_Locomotion_None>none</HMI_Locomotion_None>
+  <HMI_Locomotion_Amble>amble</HMI_Locomotion_Amble>
+  <HMI_Locomotion_Walk>walk</HMI_Locomotion_Walk>
+  <HMI_Locomotion_Jog>jog</HMI_Locomotion_Jog>
+  <HMI_Locomotion_Sprint>sprint</HMI_Locomotion_Sprint>
+
+  <HMI_Suppression>Suppression</HMI_Suppression>
+  <HMI_Suppressability>Suppressability</HMI_Suppressability>
+  <HMI_SuppressionThreshold>Suppression threshold</HMI_SuppressionThreshold>
+  <HMI_AccumulatedSuppression>Accumulated suppression</HMI_AccumulatedSuppression>
+
+  <HMI_RecipeProducts>Products: {0}</HMI_RecipeProducts>
+
+</LanguageData>

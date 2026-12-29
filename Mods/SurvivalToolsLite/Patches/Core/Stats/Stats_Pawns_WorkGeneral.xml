@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+    <!-- Plant Work Speed -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="PlantWorkSpeed"]/label</xpath>
+        <value>
+            <label>plant sowing speed</label>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="PlantWorkSpeed"]/description</xpath>
+        <value>
+            <description>The speed at which this person sows plants.</description>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/StatDef[defName="PlantWorkSpeed"]/parts</xpath>
+                <success>Invert</success>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/StatDef[defName="PlantWorkSpeed"]</xpath>
+                <value>
+                    <parts/>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="PlantWorkSpeed"]/parts</xpath>
+        <value>
+            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                <noToolStatFactor>0.4</noToolStatFactor>
+                <noToolStatFactorHardcore>0.2</noToolStatFactorHardcore>
+            </li>
+        </value>
+    </Operation>
+
+    <!-- Construction Speed -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="ConstructionSpeed"]/minValue</xpath>
+        <value>
+            <minValue>0</minValue>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/StatDef[defName="ConstructionSpeed"]/parts</xpath>
+                <success>Invert</success>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/StatDef[defName="ConstructionSpeed"]</xpath>
+                <value>
+                    <parts/>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="ConstructionSpeed"]/parts</xpath>
+        <value>
+            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                <noToolStatFactor>0.5</noToolStatFactor>
+                <noToolStatFactorHardcore>0.3</noToolStatFactorHardcore>
+            </li>
+        </value>
+    </Operation>
+
+    <!-- Mining Speed -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="MiningSpeed"]/description</xpath>
+        <value>
+            <description>The speed at which this person digs at walls.</description>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="MiningSpeed"]/minValue</xpath>
+        <value>
+            <minValue>0.1</minValue>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="MiningSpeed"]</xpath>
+        <value>
+            <parts>
+                <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                    <noToolStatFactor>0.4</noToolStatFactor>
+                    <noToolStatFactorHardcore>0.25</noToolStatFactorHardcore>
+                </li>
+            </parts>
+            <postProcessCurve>
+                <points>
+                    <li>(0, 0)</li>
+                    <li>(0.00001, 0.10)</li>
+                    <li>(0.04, 0.10)</li>
+                    <li>(0.10, 0.10)</li>
+                    <li>(99999, 99999)</li>
+                </points>
+            </postProcessCurve>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="MiningSpeed"]/displayPriorityInCategory</xpath>
+        <value>
+            <displayPriorityInCategory>4903</displayPriorityInCategory>
+        </value>
+    </Operation>
+
+    <!-- Mining Yield -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="MiningYield"]/label</xpath>
+        <value>
+            <label>deep drilling yield</label>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/StatDef[defName="MiningYield"]/description</xpath>
+        <value>
+            <description>The percentage of mined resources a miner will produce. This applies to deep drill mining. This doesn't affect the production rate of rock chunks.</description>
+        </value>
+    </Operation>
+	
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/StatDef[defName="DeepDrillingSpeed"]/parts</xpath>
+                <success>Invert</success>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/StatDef[defName="DeepDrillingSpeed"]</xpath>
+                <value>
+                    <parts/>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="DeepDrillingSpeed"]/parts</xpath>
+        <value>
+            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                <noToolStatFactor>1</noToolStatFactor>
+                <noToolStatFactorHardcore>1</noToolStatFactorHardcore>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/StatDef[defName="CleaningSpeed"]/parts</xpath>
+                <success>Invert</success>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/StatDef[defName="CleaningSpeed"]</xpath>
+                <value>
+                    <parts/>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="CleaningSpeed"]/parts</xpath>
+        <value>
+            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                <noToolStatFactor>0.5</noToolStatFactor>
+                <noToolStatFactorHardcore>0.2</noToolStatFactorHardcore>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/StatDef[defName="MedicalOperationSpeed"]/parts</xpath>
+                <success>Invert</success>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/StatDef[defName="MedicalOperationSpeed"]</xpath>
+                <value>
+                    <parts/>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="MedicalOperationSpeed"]/parts</xpath>
+        <value>
+            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                <noToolStatFactor>0.65</noToolStatFactor>
+                <noToolStatFactorHardcore>0.05</noToolStatFactorHardcore>
+            </li>
+        </value>
+    </Operation>
+	
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/StatDef[defName="MedicalSurgerySuccessChance"]/parts</xpath>
+                <success>Invert</success>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/StatDef[defName="MedicalSurgerySuccessChance"]</xpath>
+                <value>
+                    <parts/>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="MedicalSurgerySuccessChance"]/parts</xpath>
+        <value>
+            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                <noToolStatFactor>0.65</noToolStatFactor>
+                <noToolStatFactorHardcore>0</noToolStatFactorHardcore>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationSequence">
+        <operations>
+
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/StatDef[defName="CookSpeed"]/minValue</xpath>
+                <value>
+                    <minValue>0</minValue>
+                </value>
+            </li>
+            <li Class="PatchOperationSequence">
+                <operations>
+                    <li Class="PatchOperationTest">
+                        <xpath>Defs/StatDef[defName="CookSpeed"]/parts</xpath>
+                        <success>Invert</success>
+                    </li>
+                    <li Class="PatchOperationAdd">
+                        <xpath>Defs/StatDef[defName="CookSpeed"]</xpath>
+                        <value>
+                            <parts/>
+                        </value>
+                    </li>
+                    <li Class="PatchOperationAdd">
+                        <xpath>Defs/StatDef[defName="CookSpeed"]/parts</xpath>
+                        <value>
+                            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                                <noToolStatFactor>0.8</noToolStatFactor>
+                                <noToolStatFactorHardcore>0.6</noToolStatFactorHardcore>
+                            </li>
+                        </value>
+                    </li>
+					
+                </operations>
+            </li>
+
+            <li Class="PatchOperationSequence">
+                <operations>
+                    <li Class="PatchOperationTest">
+                        <xpath>Defs/StatDef[defName="ButcheryFleshSpeed"]/parts</xpath>
+                        <success>Invert</success>
+                    </li>
+                    <li Class="PatchOperationAdd">
+                        <xpath>Defs/StatDef[defName="ButcheryFleshSpeed"]</xpath>
+                        <value>
+                            <parts/>
+                        </value>
+                    </li>
+                    <li Class="PatchOperationAdd">
+                        <xpath>Defs/StatDef[defName="ButcheryFleshSpeed"]/parts</xpath>
+                        <value>
+                            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                                <noToolStatFactor>0.35</noToolStatFactor>
+                                <noToolStatFactorHardcore>0.3</noToolStatFactorHardcore>
+                            </li>
+                        </value>
+                    </li>
+                </operations>
+            </li>
+			
+            <li Class="PatchOperationSequence">
+                <operations>
+                    <li Class="PatchOperationTest">
+                        <xpath>Defs/StatDef[defName="ButcheryFleshEfficiency"]/parts</xpath>
+                        <success>Invert</success>
+                    </li>
+                    <li Class="PatchOperationAdd">
+                        <xpath>Defs/StatDef[defName="ButcheryFleshEfficiency"]</xpath>
+                        <value>
+                            <parts/>
+                        </value>
+                    </li>
+                    <li Class="PatchOperationAdd">
+                        <xpath>Defs/StatDef[defName="ButcheryFleshEfficiency"]/parts</xpath>
+                        <value>
+                            <li Class="SurvivalToolsLite.StatPart_SurvivalTool">
+                                <noToolStatFactor>0.7</noToolStatFactor>
+                                <noToolStatFactorHardcore>0.5</noToolStatFactorHardcore>
+                            </li>
+                        </value>
+                    </li>
+                </operations>
+            </li>
+	
+        </operations>
+    </Operation>
+
+</Patch>

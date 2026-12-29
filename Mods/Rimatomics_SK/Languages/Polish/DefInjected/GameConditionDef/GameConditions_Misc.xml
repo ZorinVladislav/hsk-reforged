@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <RadioactiveFallout.label>opad ze stopionego rdzenia</RadioactiveFallout.label>
+  <RadioactiveFallout.description>Strumień radioaktywnego dymu i popiołu ze stopionego rdzenia został wyrzucony w powietrze i opadnie w okolicy.</RadioactiveFallout.description>
+  <RadioactiveFallout.endMessage>Najgorszy radioaktywy pył został zmyty.</RadioactiveFallout.endMessage>
+
+  <NuclearFallout.label>opad z wybuchu jądrowego</NuclearFallout.label>
+  <NuclearFallout.description>Strumień radioaktywnego dymu i popiołu z wybuchu jądrowego został wyrzucony w powietrze i opadnie w okolicy.</NuclearFallout.description>
+  <NuclearFallout.endMessage>Najgorszy radioaktywy pył został zmyty.</NuclearFallout.endMessage>
+  
+</LanguageData>

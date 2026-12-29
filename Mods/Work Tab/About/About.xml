@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ModMetaData>
+	<name>Work Tab</name>
+	<author>Fluffy,Jia</author>
+	<packageId>Fluffy.WorkTab</packageId>
+	<url>https://github.com/JiaRG/WorkTab</url>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+	<incompatibleWith>
+		<li>Mlie.CompactWorkTab</li>
+	</incompatibleWith>
+	<description>A vastly more customizable work tab, ported to RimWorld 1.7 for Hardcore SK. Based on Work Tab by Fluffy and its fork by Jia.
+
+Work Tab takes over work priorities from the vanilla game. Other mods that set priorities without knowing about the scheduler or detailed priorities set them for the whole day and for every task in the work type.
+
+Features:
+- Expand a work type (Ctrl+click its header) to set priorities for each task in it.
+- Time scheduler: set priorities for chosen hours only, for example a cleaning hour or cooking right before dinner.
+- Up to 9 priority levels (configurable in mod options).
+- Header layouts: horizontal, inclined, vertical or vertical stacked (mod options).
+- Search box to filter work types, and the tasks of expanded work types.
+- Current job and mood columns. Job icons come from the WorkTab.JobExt def extension, so any mod can give its jobs an icon.
+- Favourites: save a set of priorities and assign it to several colonists.
+- Shift+click or Shift+scroll on a column header or a colonist's name to raise, lower or toggle a whole column or row.
+- Cells of the work a colonist is doing right now are highlighted.
+
+All controls are explained in the tooltips.
+
+Changing the priorities of individual tasks can lead to deadlocks; the default order within a work type exists for a reason.
+
+Incompatible with Compact Work Tab: the header layouts are built in.
+
+Contributors: Bronytamin, MrClon, Bugo, Arex-rus (Russian), Duduluu (Chinese), mora145 (Spanish), Suh. Junmin (Korean), rw-chaos (German), Eric Swanson, DoctorVanGogh, mercutiodesign, Alex TD, Mehni, Silverside.</description>
+	<modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
+</ModMetaData>

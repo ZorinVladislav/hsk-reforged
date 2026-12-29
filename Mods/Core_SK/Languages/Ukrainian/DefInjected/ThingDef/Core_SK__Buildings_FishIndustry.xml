@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!--<FishingPier.label>Пірс для риболовлі</FishingPier.label>-->
+  <!--<FishingPier.description>Простий пірс для риболовлі. Тримає ваші ноги сухими, коли рибаєте.</FishingPier.description>-->
+  <HSK_FishingSpot.label>Місце для риболовлі</HSK_FishingSpot.label>
+  <HSK_FishingSpot.description>Просте місце для риболовлі. Тримає ваші ноги сухими, коли рибаєте. Для кращого улову слід будувати на мосту.</HSK_FishingSpot.description>
+  <HSK_FishTrap.label>Пастка для риби</HSK_FishTrap.label>
+  <HSK_FishTrap.description>Пастка для пасивного лову невеликої риби. Наживка може бути використана для значного прискорення лову.\n\nРекомендується встановлювати на відстані щонайменше 18 клітин один від одного.</HSK_FishTrap.description>
+  <AquacultureBasin.label>Басейн для риби</AquacultureBasin.label>
+  <AquacultureBasin.description>Басейн призначений для розведення риби. Температура та якість води автоматично регулюються. Необхідний корм для розведення риби, який необхідно завантажувати в спеціальний хопер.</AquacultureBasin.description>
+  
+  
+</LanguageData>

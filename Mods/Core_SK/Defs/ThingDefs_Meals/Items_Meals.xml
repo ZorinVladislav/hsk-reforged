@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!--
+    DefOverwrite list:
+    MealSurvivalPack
+    MealSimple
+    MealFine
+    MealLavish
+    MealLuxury
+    MealSurvivalPack
+    MealSurvivalPack
+    MealSurvivalPack
+    MealSurvivalPack
+    -->
+
+	<ThingDef Name="OrganicMeals" ParentName="ResourceBase" Abstract="True">
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Flammability>1.0</Flammability>
+			<DeteriorationRate>5</DeteriorationRate>
+			<Mass>0.03</Mass>
+			<Bulk>0.02</Bulk>
+		</statBases>
+		<tickerType>Rare</tickerType>
+	</ThingDef>
+
+	<ThingDef Name="EdibleBase" ParentName="ResourceBase" Abstract="True">
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+			<Flammability>1.0</Flammability>
+			<Beauty>0</Beauty>
+			<Bulk>0.25</Bulk>
+			<Mass>0.35</Mass>
+			<DeteriorationRate>10</DeteriorationRate>
+		</statBases>
+		<stackLimit>10</stackLimit>
+		<tickerType>Rare</tickerType>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<comps>
+			<li Class="CompProperties_FoodPoisonable" />
+			<li MayRequire="Ludeon.RimWorld.Anomaly" Class="CompProperties_MetalhorrorInfectible" />
+		</comps>
+		<allowedArchonexusCount>40</allowedArchonexusCount>
+		<resourceReadoutPriority>Last</resourceReadoutPriority>
+		<uiIconForStackCount>1</uiIconForStackCount>
+		<ingestible>
+			<foodType>Meal</foodType>
+			<maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+			<defaultNumToIngestAtOnce>1</defaultNumToIngestAtOnce>
+			<optimalityOffsetHumanlikes>16</optimalityOffsetHumanlikes>
+		</ingestible>
+	</ThingDef>
+
+	<ThingDef Name="SK_MealBaseIngredientless" ParentName="EdibleBase" Abstract="True">
+		<thingCategories>
+			<li>FoodMeals</li>
+		</thingCategories>
+	</ThingDef>
+
+	<ThingDef Name="SK_MealBase" ParentName="SK_MealBaseIngredientless" Abstract="True">
+		<comps>
+			<li Class="CompProperties_Ingredients">
+				<splitTransferableFoodKind>true</splitTransferableFoodKind>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef Name="SweetMealBaseIngredientless" ParentName="EdibleBase" Abstract="True">
+		<thingCategories>
+			<li>SweetMeals</li>
+		</thingCategories>
+	</ThingDef>
+
+	<ThingDef Name="SweetMealBase" ParentName="SweetMealBaseIngredientless" Abstract="True">
+		<comps>
+			<li Class="CompProperties_Ingredients">
+				<splitTransferableFoodKind>true</splitTransferableFoodKind>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef Name="MealBeverageIngredientless" ParentName="EdibleBase" Abstract="True">
+		<statBases>
+			<Beauty>-6</Beauty>
+			<Bulk>1.0</Bulk>
+			<Mass>0.70</Mass>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef Name="MealBeverage" ParentName="MealBeverageIngredientless" Abstract="True">
+		<comps>
+			<li Class="CompProperties_Ingredients">
+				<splitTransferableFoodKind>true</splitTransferableFoodKind>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef Name="SK_MealFineBase" ParentName="SK_MealBaseIngredientless" Abstract="True">
+		<statBases>
+			<DeteriorationRate>10</DeteriorationRate>
+			<MarketValue>20</MarketValue>
+			<WorkToMake>450</WorkToMake>
+			<Bulk>1.30</Bulk>
+			<Mass>1.00</Mass>
+			<Nutrition>0.8</Nutrition>
+		</statBases>
+		<ingestible>
+			<preferability>MealFine</preferability>
+			<tasteThought>AteFineMeal</tasteThought>
+			<ingestEffect>EatVegetarian</ingestEffect>
+			<ingestSound>Meal_Eat</ingestSound>
+		</ingestible>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>4</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef Name="SK_MealLavishBase" ParentName="SK_MealBaseIngredientless" Abstract="True">
+		<description>A masterpiece of the culinary arts, this meal nourishes the body, mind, and soul.</description>
+		<statBases>
+			<DeteriorationRate>10</DeteriorationRate>
+			<MarketValue>34</MarketValue>
+			<WorkToMake>800</WorkToMake>
+			<Bulk>1.50</Bulk>
+			<Mass>0.5</Mass>
+			<Nutrition>0.85</Nutrition>
+		</statBases>
+		<ingestible>
+			<preferability>MealLavish</preferability>
+			<tasteThought>AteLavishMeal</tasteThought>
+			<ingestEffect>EatVegetarian</ingestEffect>
+			<ingestSound>Meal_Eat</ingestSound>
+		</ingestible>
+		<comps>
+			<li Class="CompProperties_Rottable">
+				<daysToRotStart>4</daysToRotStart>
+				<rotDestroys>true</rotDestroys>
+			</li>
+		</comps>
+	</ThingDef>
+
+</Defs>

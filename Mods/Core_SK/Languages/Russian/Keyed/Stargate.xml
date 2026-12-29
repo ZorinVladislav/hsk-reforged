@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Stargate.AddColonistLabel>Загрузить поселенца</Stargate.AddColonistLabel>
+  <Stargate.AddColonistDesc>Выбрать ближайшего поселенца и поместить его в буфер Звёздных врат.</Stargate.AddColonistDesc>
+  <Stargate.EjectLabel>Выгрузить буфер</Stargate.EjectLabel>
+  <Stargate.EjectDesc>Вернуть всех поселенцев из буфера на карту, никуда их не отправляя.</Stargate.EjectDesc>
+  <Stargate.DialOutLabel>Отправить</Stargate.DialOutLabel>
+  <Stargate.DialOutDesc>Отправить поселенцев из буфера. Они будут ждать, пока их не примут Звёздные врата в любом сохранении.</Stargate.DialOutDesc>
+  <Stargate.RecallLabel>Принять</Stargate.RecallLabel>
+  <Stargate.RecallDesc>Выбрать одно из ожидающих перемещений и принять его в это сохранение.</Stargate.RecallDesc>
+  <Stargate.IncreasePowerLabel>Увеличить скорость зарядки</Stargate.IncreasePowerLabel>
+  <Stargate.IncreasePowerDesc>Увеличить потребление энергии, чтобы быстрее зарядить Звёздные врата.</Stargate.IncreasePowerDesc>
+  <Stargate.DecreasePowerLabel>Уменьшить скорость зарядки</Stargate.DecreasePowerLabel>
+  <Stargate.DecreasePowerDesc>Уменьшить скорость зарядки и потребление энергии.</Stargate.DecreasePowerDesc>
+
+  <Stargate.MaximumChargingRate>Уже выбрана максимальная скорость зарядки.</Stargate.MaximumChargingRate>
+  <Stargate.MinimumChargingRate>Скорость зарядки уже равна нулю.</Stargate.MinimumChargingRate>
+  <Stargate.InsufficientConnectionCharge>Недостаточно заряда для установки соединения.</Stargate.InsufficientConnectionCharge>
+  <Stargate.NoPawn>В Звёздные врата не загружены поселенцы.</Stargate.NoPawn>
+  <Stargate.NoPawnNearby>Рядом со Звёздными вратами нет подходящих поселенцев игрока.</Stargate.NoPawnNearby>
+  <Stargate.NoInboundTransfer>Входящее перемещение через Звёздные врата не найдено.</Stargate.NoInboundTransfer>
+  <Stargate.WaitingTransfer>{0} (колония: {1})</Stargate.WaitingTransfer>
+  <Stargate.UnreadableTransfer>Перемещение повреждено или создано другой версией Звёздных врат.</Stargate.UnreadableTransfer>
+  <Stargate.TransferPublished>Поселенцы отправлены. Теперь их можно принять любыми Звёздными вратами.</Stargate.TransferPublished>
+  <Stargate.RecallSucceeded>Перемещение через Звёздные врата успешно завершено.</Stargate.RecallSucceeded>
+  <Stargate.BufferedPawnsInspect>Поселенцев в буфере: {0}</Stargate.BufferedPawnsInspect>
+  <Stargate.CapacitorChargeInspect>Заряд конденсатора: {0} / {1}</Stargate.CapacitorChargeInspect>
+  <Stargate.ChargingRateInspect>Скорость зарядки: {0}</Stargate.ChargingRateInspect>
+
+  <Stargate.PlayerPawnOnly>Звёздными вратами могут пользоваться только подконтрольные игроку поселенцы.</Stargate.PlayerPawnOnly>
+  <Stargate.DeadOrDown>Мёртвые или упавшие персонажи не могут пользоваться Звёздными вратами.</Stargate.DeadOrDown>
+  <Stargate.NotSuitable>Младенцы, заключённые и рабы не могут пользоваться Звёздными вратами.</Stargate.NotSuitable>
+  <Stargate.NoQuestLodger>Временные участники задания не могут пользоваться Звёздными вратами.</Stargate.NoQuestLodger>
+  <Stargate.LordControlled>Персонажи под управлением группового ИИ не могут пользоваться Звёздными вратами.</Stargate.LordControlled>
+
+  <Stargate.NoArrivalSpace>Вокруг Звёздных врат недостаточно свободного места для всех прибывающих поселенцев.</Stargate.NoArrivalSpace>
+  <Stargate.MissingPawnDef>У поселенца раса {0} и вид {1}, которых нет в этой игре. Включите моды исходного сохранения перед приёмом.</Stargate.MissingPawnDef>
+  <Stargate.SaveFailed>Не удалось сохранить перемещение Звёздных врат: {0}</Stargate.SaveFailed>
+  <Stargate.RecallFailed>Не удалось принять перемещение через Звёздные врата: {0}\nФайл перемещения сохранён: {1}</Stargate.RecallFailed>
+
+  <Stargate.AncientGateLabel>Звёздные врата</Stargate.AncientGateLabel>
+  <Stargate.AncientGateRequiresPlayer>Древние Звёздные врата должны принадлежать игроку, чтобы принимать перемещения.</Stargate.AncientGateRequiresPlayer>
+  <Stargate.DisplayStudyReportLabel>Показать отчёт исследования</Stargate.DisplayStudyReportLabel>
+  <Stargate.DisplayStudyReportDesc>Открыть завершённый отчёт об исследовании древних Звёздных врат.</Stargate.DisplayStudyReportDesc>
+  <Stargate.PausedSuffix> (приостановлено)</Stargate.PausedSuffix>
+  <Stargate.StudyProgressInspect>Прогресс исследования{0}: {1}</Stargate.StudyProgressInspect>
+  <Stargate.StudyReportTitle>Отчёт исследования</Stargate.StudyReportTitle>
+  <Stargate.StudyCompletedReport>{PAWN_labelShort} завершает исследование странного артефакта. Отчёт впечатляет!\n\n### Заметки ###\n\nДата: {0}\nИсследователь: {PAWN_nameFull}\n\n</Stargate.StudyCompletedReport>
+  <Stargate.StudyReportBody>### Отчёт исследования ###\n\nОбъект: древний межпространственный артефакт.\n\n- Местоположение артефакта: {0}</Stargate.StudyReportBody>
+  <Stargate.StudyReportObservation>\n- Наблюдения:\n  1. Артефакт состоит из нескольких колец диаметром 3,14 метра.\n  2. Он изготовлен древней цивилизацией из неизвестного экзотического материала.\n  3. Вращение внутреннего кольца создаёт стабильную одностороннюю червоточину к другому кольцу.\n\n- Выводы:\n  1. Мы назовём это сооружение Звёздными вратами.\n  2. Из-за отсутствующих компонентов артефакт пока способен только принимать перемещения.\n\n- Рекомендации:\n  1. Соблюдать предельную осторожность рядом с артефактом.\n  2. Дальнейшее исследование может открыть межпространственные путешествия.\n  3. Необычайно прочный материал артефакта также может оказаться полезным.</Stargate.StudyReportObservation>
+  <Stargate.CannotUseNoPath>Невозможно использовать: нет пути.</Stargate.CannotUseNoPath>
+  <Stargate.ResearchSkillTooLow>Для исследования древних Звёздных врат персонажу {PAWN_labelShort} требуется уровень интеллекта {0}.</Stargate.ResearchSkillTooLow>
+  <Stargate.StartStudy>Начать исследование</Stargate.StartStudy>
+  <Stargate.PauseStudy>Приостановить исследование</Stargate.PauseStudy>
+
+</LanguageData>

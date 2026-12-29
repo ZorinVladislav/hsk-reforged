@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>HMC Biomes</name>
+	<author>arpomo6</author>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<packageId>arpomo6.hmc.biomes</packageId>
+	<description>
+(ENG)
+Added few new biomes and some new plants:
+- ironwood forest;
+- redwood forest;
+- savanna;
+- flooded bamboo grove.
+This mod also added buckwheat plant.
+
+(RUS)
+Добавляет несколько новых биомов и связанные с ними новые растения:
+- лес железодрев;
+- лес красных древ;
+- саванна;
+- затопленная бамбуковая роща.
+Также добавляет гречиху.
+	</description>
+	<modDependencies>
+	</modDependencies>
+	<loadBefore>
+		<li>GhostRolly.Rim73</li>
+		<li>experimental.optimizations</li>
+		<li>notooshabby.rocketman</li>
+		<li>Krkr.RocketMan</li>
+	</loadBefore>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>UnlimitedHugs.HugsLib</li>
+		<li>CETeam.CombatExtended</li>
+		<li>skyarkhangel.HSK</li>
+		<li>xenomacabre.HSKBiomes</li>
+	</loadAfter>
+</ModMetaData>

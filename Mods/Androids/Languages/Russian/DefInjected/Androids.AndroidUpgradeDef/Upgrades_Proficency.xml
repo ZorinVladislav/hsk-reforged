@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Proficency -->
+
+  <!-- EN: Fighting Module -->
+  <Upgrade_FightingModule.label>боевой модуль</Upgrade_FightingModule.label>
+  <!-- EN: This module is utilized mostly by soldier Androids on glitterworlds. It enhances the combat capabilities of the user way beyond human limits.\n- "The way of the warrior." -->
+  <Upgrade_FightingModule.description>Этот модуль используют в основном андроиды-солдаты в утопических мирах. Он усиливает боевые способности владельца далеко за пределы человеческих возможностей.\n-- "Путь воина."</Upgrade_FightingModule.description>
+
+  <!-- EN: Medical Module -->
+  <Upgrade_MedicalModule.label>медицинский модуль</Upgrade_MedicalModule.label>
+  <!-- EN: This module is designed for Androids who accompany glitterworld parties offworld. Contains the most cutting edge doctoring software and micro implants to help with first aid and surgery.\n- "Hello nurse~" -->
+  <Upgrade_MedicalModule.description>Этот модуль предназначен для андроидов, сопровождающих экспедиции из утопических миров на другие планеты. Содержит новейшее медицинское ПО и микроимплантаты для первой помощи и хирургии.\n-- "Здравствуйте, медсестра~"</Upgrade_MedicalModule.description>
+
+  <!-- EN: Construction Module -->
+  <Upgrade_ConstructionModule.label>строительный модуль</Upgrade_ConstructionModule.label>
+  <!-- EN: Designed for new colonies this module greatly help settlers to setup their new dwellings. Whether inside a mountain or atop a skyscraper this module helps.\n- "Can we fix it?" -->
+  <Upgrade_ConstructionModule.description>Этот модуль разработан для новых колоний и очень помогает поселенцам обустраивать новые жилища. Внутри горы или на вершине небоскрёба — этот модуль поможет везде.\n-- "Мы сможем это починить?"</Upgrade_ConstructionModule.description>
+
+  <!-- EN: Craftmanship Module -->
+  <Upgrade_CrafterModule.label>инженерный модуль</Upgrade_CrafterModule.label>
+  <!-- EN: Helps the Android to craft and cook much faster than their unupgraded kin. Used in premium crafter Android models in artisan workshops.\n- "Mine and craft." -->
+  <Upgrade_CrafterModule.description>Помогает андроиду создавать вещи и готовить намного быстрее, чем его неулучшенные собратья. Используется в премиальных моделях андроидов-ремесленников в мастерских.\n-- "Копай и крафти."</Upgrade_CrafterModule.description>
+
+  <!-- EN: Agricultural Module -->
+  <Upgrade_AgriculturalModule.label>земледельческий модуль</Upgrade_AgriculturalModule.label>
+  <!-- EN: Outfitted with the latest plant and animal farming software this module with the help of a few menial laborers can run a farm on their own. Widely utilized by new glitterworld colonies.\n- "Old MacDonald had a farm~" -->
+  <Upgrade_AgriculturalModule.description>Оснащённый новейшим ПО для растениеводства и животноводства, этот модуль с помощью нескольких чернорабочих способен самостоятельно управлять фермой. Широко используется в новых колониях утопических миров.\n-- "У старого Макдональда была ферма~"</Upgrade_AgriculturalModule.description>
+
+  <!-- EN: Science Module -->
+  <Upgrade_ScienceModule.label>научный модуль</Upgrade_ScienceModule.label>
+  <!-- EN: Augments the Androids reasoning and problem solving abilities beyond human comprehension. Installed on assistant laboratory Androids on glitterworlds all over the galaxy.\n- "Big day today, Freeman." -->
+  <Upgrade_ScienceModule.description>Расширяет способности андроида к рассуждению и решению задач до пределов, недоступных человеческому пониманию. Устанавливается на андроидов-лаборантов в утопических мирах по всей галактике.\n-- "Сегодня важный день, Фримен."</Upgrade_ScienceModule.description>
+
+  <!-- EN: Diplomacy Module -->
+  <Upgrade_DiplomacyModule.label>дипломатический модуль</Upgrade_DiplomacyModule.label>
+  <!-- EN: Gives the Android diplomatic and trading capabilities that seem supernatural. Widely installed on Androids who work on defusing hostage situations.\n- "My name is Connor. I’m the android sent by CyberLife." -->
+  <Upgrade_DiplomacyModule.description>Даёт андроиду почти сверхъестественные дипломатические и торговые способности. Широко устанавливается на андроидов, которые ведут переговоры об освобождении заложников.\n-- "Меня зовут Коннор. Я андроид, присланный CyberLife."</Upgrade_DiplomacyModule.description>
+
+</LanguageData>

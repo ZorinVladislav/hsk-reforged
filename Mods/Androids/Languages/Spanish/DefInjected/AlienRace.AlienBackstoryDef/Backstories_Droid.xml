@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <ChJAndroid_Droid.title>Droide trabajador</ChJAndroid_Droid.title>
+  <ChJAndroid_Droid.titleShort>Trabajadroide</ChJAndroid_Droid.titleShort>
+  <ChJAndroid_Droid.description>[PAWN_nameDef] es un droide fabricado en la colonia. Hechos para el trabajo manual, estos trabajadores son excelentes para las tareas pesadas de la colonia.</ChJAndroid_Droid.description>
+
+  <ChJAndroid_BattleDroid.title>Droide de batalla</ChJAndroid_BattleDroid.title>
+  <ChJAndroid_BattleDroid.titleShort>Droide asesino</ChJAndroid_BattleDroid.titleShort>
+  <ChJAndroid_BattleDroid.description>[PAWN_nameDef] es un droide de batalla fabricado en la colonia. Hechos para la batalla, estos droides no hacen mucho más que luchar y transportar.</ChJAndroid_BattleDroid.description>
+
+</LanguageData>

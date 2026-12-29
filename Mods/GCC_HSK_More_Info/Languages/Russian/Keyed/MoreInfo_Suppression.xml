@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HMI_MoveSpeed>Скорость передвижения</HMI_MoveSpeed>
+  <HMI_MoveSpeedValue>{0} кл/с ({1})</HMI_MoveSpeedValue>
+  <HMI_NotMoving>на месте</HMI_NotMoving>
+  <HMI_Locomotion_None>нет</HMI_Locomotion_None>
+  <HMI_Locomotion_Amble>прогулка</HMI_Locomotion_Amble>
+  <HMI_Locomotion_Walk>ходьба</HMI_Locomotion_Walk>
+  <HMI_Locomotion_Jog>бег</HMI_Locomotion_Jog>
+  <HMI_Locomotion_Sprint>рывок</HMI_Locomotion_Sprint>
+
+  <HMI_Suppression>Подавление</HMI_Suppression>
+  <HMI_Suppressability>Подавляемость</HMI_Suppressability>
+  <HMI_SuppressionThreshold>Порог подавления</HMI_SuppressionThreshold>
+  <HMI_AccumulatedSuppression>Накопленное подавление</HMI_AccumulatedSuppression>
+
+  <HMI_RecipeProducts>Продукты: {0}</HMI_RecipeProducts>
+
+</LanguageData>

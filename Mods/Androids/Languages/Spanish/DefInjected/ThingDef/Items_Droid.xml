@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Consumables -->
+
+  <ChjAndroidBattery.label>batería droide</ChjAndroidBattery.label>
+  <ChjAndroidBattery.description>Baterías consumibles compatibles con androides y droides.</ChjAndroidBattery.description>
+
+  <!-- Chemfuel generator -->
+
+  <ChjAndroid_ChemfuelGenerator.label>cinturón generador de combustible droide</ChjAndroid_ChemfuelGenerator.label>
+  <ChjAndroid_ChemfuelGenerator.description>Un generador de combustible químico portátil que puede ser usado tanto por droides como por androides. Dura días con un solo tanque.</ChjAndroid_ChemfuelGenerator.description>
+
+</LanguageData>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <AsariCrewMember.label>艦隊成員</AsariCrewMember.label>
+  <AsariCrewMember.labelPlural>艦隊成員</AsariCrewMember.labelPlural>
+  <AsariCrewMember.labelMale>艦隊成員</AsariCrewMember.labelMale>
+  <AsariCrewMember.labelMalePlural>艦隊成員</AsariCrewMember.labelMalePlural>
+  <AsariCrewMember.labelFemale>艦隊成員</AsariCrewMember.labelFemale>
+  <AsariCrewMember.labelFemalePlural>艦隊成員</AsariCrewMember.labelFemalePlural>
+
+  <AsariSupremeAdmiral.label>至高上將</AsariSupremeAdmiral.label>
+  <AsariSupremeAdmiral.labelPlural>至高上將</AsariSupremeAdmiral.labelPlural>
+  <AsariSupremeAdmiral.labelMale>至高上將</AsariSupremeAdmiral.labelMale>
+  <AsariSupremeAdmiral.labelMalePlural>至高上將</AsariSupremeAdmiral.labelMalePlural>
+  <AsariSupremeAdmiral.labelFemale>至高上將</AsariSupremeAdmiral.labelFemale>
+  <AsariSupremeAdmiral.labelFemalePlural>至高上將</AsariSupremeAdmiral.labelFemalePlural>
+
+  <AsariCommando.label>突擊隊員</AsariCommando.label>
+  <AsariCommando.labelPlural>突擊隊員</AsariCommando.labelPlural>
+  <AsariCommando.labelMale>突擊隊員</AsariCommando.labelMale>
+  <AsariCommando.labelMalePlural>突擊隊員</AsariCommando.labelMalePlural>
+  <AsariCommando.labelFemale>突擊隊員</AsariCommando.labelFemale>
+  <AsariCommando.labelFemalePlural>突擊隊員</AsariCommando.labelFemalePlural>
+
+  <AsariVanguard.label>前鋒</AsariVanguard.label>
+  <AsariVanguard.labelPlural>前鋒</AsariVanguard.labelPlural>
+  <AsariVanguard.labelMale>前鋒</AsariVanguard.labelMale>
+  <AsariVanguard.labelMalePlural>前鋒</AsariVanguard.labelMalePlural>
+  <AsariVanguard.labelFemale>前鋒</AsariVanguard.labelFemale>
+  <AsariVanguard.labelFemalePlural>前鋒</AsariVanguard.labelFemalePlural>
+
+  <AsariInfiltrator.label>滲透者</AsariInfiltrator.label>
+  <AsariInfiltrator.labelPlural>滲透者</AsariInfiltrator.labelPlural>
+  <AsariInfiltrator.labelMale>滲透者</AsariInfiltrator.labelMale>
+  <AsariInfiltrator.labelMalePlural>滲透者</AsariInfiltrator.labelMalePlural>
+  <AsariInfiltrator.labelFemale>滲透者</AsariInfiltrator.labelFemale>
+  <AsariInfiltrator.labelFemalePlural>滲透者</AsariInfiltrator.labelFemalePlural>
+
+  <AsariWallDestroyer.label>破牆襲擊者</AsariWallDestroyer.label>
+  <AsariWallDestroyer.labelPlural>破牆襲擊者</AsariWallDestroyer.labelPlural>
+
+</LanguageData>

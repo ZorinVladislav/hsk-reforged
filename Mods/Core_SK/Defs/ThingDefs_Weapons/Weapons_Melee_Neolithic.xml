@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+	<!--
+    DefOverwrite list:
+    MeleeWeapon_Ikwa
+    MeleeWeapon_Spear
+    MeleeWeapon_Mace
+    MeleeWeapon_Club
+    MeleeWeapon_BreachAxe
+    -->
+
+	<ThingDef ParentName="WeaponNeoliticBase">
+		<defName>MeleeWeapon_Schiv</defName>
+		<label>Shiv</label>
+		<description>An improvised knife-like weapon.</description>
+		<graphicData>
+			<texPath>Things/Weapons/Melee/Shiv</texPath>
+			<drawSize>(0.9,0.9)</drawSize>
+			<graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<soundInteract>InteractMelee</soundInteract>
+		<tradeability>Sellable</tradeability>
+		<stuffCategories>
+			<li>Metallic</li>
+			<li>Glass</li>
+		</stuffCategories>
+		<costStuffCount>25</costStuffCount>
+		<statBases>
+			<WorkToMake>3500</WorkToMake>
+			<DeteriorationRate>1</DeteriorationRate>
+			<Bulk>0.25</Bulk>
+			<Mass>0.25</Mass>
+			<MeleeCounterParryBonus>1.0</MeleeCounterParryBonus>
+		</statBases>
+		<equippedAngleOffset>-65</equippedAngleOffset>
+		<equippedStatOffsets>
+			<CookSpeed>0.15</CookSpeed>
+			<ButcheryFleshSpeed>0.15</ButcheryFleshSpeed>
+			<MeleeCritChance>0.35</MeleeCritChance>
+			<MeleeDodgeChance>0.1</MeleeDodgeChance>
+			<MeleeParryChance>0.1</MeleeParryChance>
+		</equippedStatOffsets>
+		<weaponTags>
+			<li>MidworldMelee</li>
+			<li>CE_Sidearm_Melee</li>
+			<li>CE_OneHandedWeapon</li>
+		</weaponTags>
+		<tools>
+			<li Class="CombatExtended.ToolCE">
+				<label>handle</label>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>6</power>
+				<cooldownTime>1.1</cooldownTime>
+				<chanceFactor>0.1</chanceFactor>
+				<armorPenetrationBlunt>4</armorPenetrationBlunt>
+				<linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+			</li>
+			<li Class="CombatExtended.ToolCE">
+				<label>point</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>9.5</power>
+				<cooldownTime>1.1</cooldownTime>
+				<armorPenetrationBlunt>1.1</armorPenetrationBlunt>
+				<armorPenetrationSharp>3</armorPenetrationSharp>
+				<linkedBodyPartsGroup>Point</linkedBodyPartsGroup>
+			</li>
+		</tools>
+		<weaponClasses>
+			<li>MeleePiercer</li>
+			<li>Neolithic</li>
+		</weaponClasses>
+		<thingCategories>
+			<li>AgileMelee</li>
+			<li>SharpMelee</li>
+		</thingCategories>
+        <modExtensions>
+            <li Class="CombatExtended.GunDrawExtension">
+                <DrawSize>0.65,0.65</DrawSize>
+            </li>
+        </modExtensions>
+	</ThingDef>
+
+</Defs>

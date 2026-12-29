@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <DarknessComesA>Тьма поглотит мир RimWorld'a через 60.</DarknessComesA>
+  <DarknessComesB>Тьма поглотит мир RimWorld'a через 30.</DarknessComesB>
+  <DarknessComesC>Тьма поглотит мир RimWorld'a через 15.</DarknessComesC>
+  <DarknessComesD>Тьма поглотит мир RimWorld'a через 5.</DarknessComesD>
+  <DarknessComesE>Тьма поглотит мир RimWorld'a через 4.</DarknessComesE>
+  <DarknessComesF>Тьма поглотит мир RimWorld'a через 3.</DarknessComesF>
+  <DarknessComesG>Тьма поглотит мир RimWorld'a через 2.</DarknessComesG>
+  <DarknessComesH>Тьма поглотит мир RimWorld'a через 1.</DarknessComesH>
+  <DarknessComes>Тьма пришла за вами!</DarknessComes>
+  <OmniousDarkLabel>Тьма отступает</OmniousDarkLabel>
+  <OmniousDarkDesc>Тьма отступает, но не чувствуйте себя в безопасности...\n\nТьма вернётся за вами позже...</OmniousDarkDesc>
+  <TakenDC>Тень забрала {PAWN_nameDef} во тьму.</TakenDC>
+
+  <DarkestNightSK.ModVersion>Установленная мод-версия: {0}</DarkestNightSK.ModVersion>
+
+  <!-- {0} = название события, {1} = вес по умолчанию, {2} = текущий вес -->
+  <DarkestNightSK.eventOnly>{0}: только это событие</DarkestNightSK.eventOnly>
+  <DarkestNightSK.eventWeight>{0} (по умолчанию: {1}): {2}</DarkestNightSK.eventWeight>
+  <DarkestNightSK.eventDisabled>{0}: отключено</DarkestNightSK.eventDisabled>
+
+  <DarkestNightSK.voidCountMax>Максимум теней (по умолчанию: 150): {0}</DarkestNightSK.voidCountMax>
+  <DarkestNightSK.voidCountMaxDesc>Сколько теней может существовать одновременно. Уменьшите, если событие вызывает лаги.</DarkestNightSK.voidCountMaxDesc>
+  <DarkestNightSK.voidSpawnInterval>Интервал появления теней (по умолчанию: 20): {0}</DarkestNightSK.voidSpawnInterval>
+  <DarkestNightSK.voidSpawnIntervalDesc>Максимум тиков между попытками появления. Фактическая пауза случайна от 1 до этого значения. Больше — легче и дешевле для производительности.</DarkestNightSK.voidSpawnIntervalDesc>
+
+</LanguageData>

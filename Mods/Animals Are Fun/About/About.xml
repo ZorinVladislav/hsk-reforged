@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Animals are fun!</name>
+    <author>ColossalFossil</author>
+    <packageId>ColossalFossil.AnimalsAreFunContinued</packageId>
+    <modVersion IgnoreIfNoMatchingField="True">1.6.5</modVersion>
+    <url>https://steamcommunity.com/workshop/filedetails/?id=3245454244</url>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <loadAfter>
+        <li>Ludeon.RimWorld</li>
+    </loadAfter>
+    <description>Spend time and have fun with your pets! This mod lets your pawns play fetch or go for a walk for recreation. Your pawns will gain a little animal skill as well. This mod is a continuation of the Animals are fun mod by Revolus.</description>
+</ModMetaData>

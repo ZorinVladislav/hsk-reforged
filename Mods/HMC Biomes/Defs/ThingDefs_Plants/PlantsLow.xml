@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+	<ThingDef ParentName="PlantBase">
+		<defName>PlantSavannaGrass</defName>
+		<label>savanna grass</label>
+		<description>Wild tall grass. Significantly slows down anyone moving over it.</description>
+		<statBases>
+			<MaxHitPoints>85</MaxHitPoints>
+			<Beauty>0</Beauty>
+			<Nutrition>0.27</Nutrition>
+		</statBases>
+		<pathCost>15</pathCost>
+		<graphicData>
+			<texPath>Things/Plant/PlantSavannaGrass</texPath>
+			<graphicClass>Graphic_Random</graphicClass>
+		</graphicData>
+		<hideAtSnowOrSandDepth>0.4</hideAtSnowOrSandDepth>
+		<fillPercent>0</fillPercent>
+		<plant>
+			<leaflessGraphicPath>Things/Plant/PlantSavannaGrass_Leafless</leaflessGraphicPath>
+			<dieIfLeafless>false</dieIfLeafless>
+			<harvestWork>50</harvestWork>
+			<fertilityMin>0.07</fertilityMin>
+			<maxMeshCount>16</maxMeshCount>
+			<harvestTag>Standard</harvestTag>
+			<harvestedThingDef>Hay</harvestedThingDef>
+			<harvestYield>5</harvestYield>
+			<sowTags>
+				<li>Ground</li>
+			</sowTags>
+			<sowMinSkill>1</sowMinSkill>
+			<growDays>2.7</growDays>
+			<topWindExposure>0.4</topWindExposure>
+			<fertilitySensitivity>0.30</fertilitySensitivity>
+			<wildOrder>1</wildOrder>
+		</plant>
+	</ThingDef>
+
+</Defs>

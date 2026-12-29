@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- Production -->
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Sawmills</defName>
+		<label>sawmill</label>
+		<description>Workbench with saw for cutting logs into planks and kindling.</description>
+		<defNames>
+			<li>TableSawmillElectric</li>
+			<li>TableSawmillHand</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>110</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Furnaces</defName>
+		<label>furnace</label>
+		<description>Previously furnace used for smelting.</description>
+		<defNames>
+			<li>EAF</li>
+			<li>GlassworkTable</li>
+			<li>ElectricSmelter</li>
+			<li>TableFurnace</li>
+			<li>Kiln</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>120</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Machining</defName>
+		<label>stonecutting</label>
+		<description>Worktable primarily used with the rocks, stone chunks, rubble or sand.</description>
+		<defNames>
+			<li>TableMachining</li>
+			<li>TableSculpting</li>
+			<li>TableStonecutter</li>
+			<li>TableStonecutterNeolithic</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>130</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Smithy</defName>
+		<label>smithy</label>
+		<description>Used to craft various weapons, apparel and devices.</description>
+		<defNames>
+			<li>ElectricSmithy</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">BioferriteShaper</li>
+			<li>FueledSmithy</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>140</order>
+		<types>
+			<li>Weapons</li>
+			<li>Apparel</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_AssemblyBench</defName>
+		<label>assembling benches</label>
+		<description>A table for the assembling of components, wires, mechanisms and advanced mechanisms.</description>
+		<defNames>
+			<li>RobAssem</li>
+			<li>AdvToolBench</li>
+			<li>TableElectronics</li>
+			<li>FabricationBench</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>150</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Conversion</defName>
+		<label>processing</label>
+		<description>Special building for processing things.</description>
+		<defNames>
+			<li>RockCrusher</li>
+			<li>BiofuelRefinery</li>
+			<li>ElectricCrematorium</li>
+			<li MayRequire="Dubwise.DubsBadHygiene">BiosolidsComposter</li>
+			<li>CompostBarrel</li>
+			<li>CharcoalPit</li>
+			<li>Saltpeter_pit</li>
+			<li>SilagePile</li>
+			<li MayRequire="Dubwise.DubsBadHygiene">BurnPit</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>160</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Mining</defName>
+		<label>mining</label>
+		<description>Accessories for mineral product mining.</description>
+		<defNames>
+			<li>RareExtractor</li>
+			<li>Extractor</li>
+			<li>SulfurExtractor</li>
+			<li>DeepDrill</li>
+			<li MayRequire="ogliss.thewhitecrayon.quarry">QRY_Quarry</li>
+			<li MayRequire="ogliss.thewhitecrayon.quarry">QRY_MediQuarry</li>
+			<li MayRequire="ogliss.thewhitecrayon.quarry">QRY_MiniQuarry</li>
+			<li MayRequire="ogliss.thewhitecrayon.quarry">QRY_Platform</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>170</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Sewing</defName>
+		<label>sewing</label>
+		<description>Worktables for crafting various apparel stuff.</description>
+		<defNames>
+			<li>HyperTailoringBench</li>
+			<li>ElectricTailoringBench</li>
+			<li>TableLoom</li>
+			<li>HandTailoringBench</li>
+			<li>LeatherworkerTable</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>180</order>
+		<types>
+			<li>Apparel</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_CraftWeapons</defName>
+		<label>weapon crafts</label>
+		<description>A workbenches with crafting weapons and ammo.</description>
+		<defNames>
+			<li>MechWeaponCraftingWorkTable</li>
+			<li>HeavyArmsBench</li>
+			<li>AdvWeaponCraftingWorkTable</li>
+			<li>TableHeavyAmmunition</li>
+			<li>AmmoBench</li>
+			<li>WeaponCraftingWorkTable</li>
+			<li>CraftingSpot</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>190</order>
+		<types>
+			<li>Weapons</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Repair</defName>
+		<label>repair and recycle</label>
+		<description>A workbenches for repairing or recycling your old weapons and apparel.</description>
+		<defNames>
+			<li>TableRecycling</li>
+			<li>TableMending</li>
+			<li>HandMendingWorkbench</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>200</order>
+		<types>
+			<li>Apparel</li>
+			<li>Weapons</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_ConcreteMixers</defName>
+		<label>concrete mixers</label>
+		<description>Concrete is mixed from rubble and sand.</description>
+		<defNames>
+			<li>EConcreteMixer</li>
+			<li>ConcreteMixer</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>210</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Medicine</defName>
+		<label>medicine</label>
+		<description>Tables that is used to craft various medicine and other devices.</description>
+		<defNames>
+			<li>TableOrganvat</li>
+			<li>DrugLab</li>
+			<li>meditable</li>
+			<li MayRequire="Ludeon.RimWorld.Anomaly">SerumCentrifuge</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>220</order>
+		<types>
+			<li>Medicine</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Prosthetics</defName>
+		<label>prosthetics bench</label>
+		<description>A workbench equipped for production of various prosthetics.</description>
+		<defNames>
+			<li>UpgradingStation</li>
+			<li>TableBionics</li>
+			<li>TableSynthetics</li>
+			<li>TableBasicProsthetic</li>
+			<li>TablePrimitiveProsthetic</li>
+			<li MayRequire="spoonshortage.ADogSaidAnimalProsthetics">TableAnimalProsthetics</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>230</order>
+		<types>
+			<li>Medicine</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+	<ArchitectSense.DesignationSubCategoryDef>
+		<defName>SubCategory_Hightech</defName>
+		<label>hightech devices</label>
+		<description>To build better worlds.</description>
+		<defNames>
+			<li>Matterfab</li>
+			<li>HadronColliderFeeder</li>
+			<li>HadronCollider</li>
+			<li>MatterConverter</li>
+			<li MayRequire="ChJees.Androids">ChJAndroidPrinter</li>
+			<li MayRequire="ChJees.Androids">ChJDroidPrinter</li>
+			<li MayRequire="dubwise.rimatomics">GasCentrifuge</li>
+			<li>TableChemlab</li>
+		</defNames>
+		<designationCategory>Production</designationCategory>
+		<debug>false</debug>
+		<order>240</order>
+		<types>
+			<li>Resources</li>
+		</types>
+	</ArchitectSense.DesignationSubCategoryDef>
+
+</Defs>

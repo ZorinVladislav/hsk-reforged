@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Player -->
+
+  <ChjDroidColonist.label>droide colono</ChjDroidColonist.label>
+  <ChjDroidColonist.labelPlural>droides colonos</ChjDroidColonist.labelPlural>
+  <ChjDroidColonist.labelMale>droide colono</ChjDroidColonist.labelMale>
+  <ChjDroidColonist.labelMalePlural>droides colonos</ChjDroidColonist.labelMalePlural>
+  <ChjDroidColonist.labelFemale>droide colona</ChjDroidColonist.labelFemale>
+  <ChjDroidColonist.labelFemalePlural>droides colonas</ChjDroidColonist.labelFemalePlural>
+
+  <ChjBattleDroidColonist.label>droide de combate</ChjBattleDroidColonist.label>
+  <ChjBattleDroidColonist.labelPlural>droides de combate</ChjBattleDroidColonist.labelPlural>
+  <ChjBattleDroidColonist.labelMale>droide de combate</ChjBattleDroidColonist.labelMale>
+  <ChjBattleDroidColonist.labelMalePlural>droides de combate</ChjBattleDroidColonist.labelMalePlural>
+  <ChjBattleDroidColonist.labelFemale>droide de combate</ChjBattleDroidColonist.labelFemale>
+  <ChjBattleDroidColonist.labelFemalePlural>droides de combate</ChjBattleDroidColonist.labelFemalePlural>
+
+</LanguageData>

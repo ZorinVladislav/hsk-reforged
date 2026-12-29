@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Droid -->
+  <ChjDroid.label>дроид</ChjDroid.label>
+  <!-- EN: A race of rudimentary humanlike worker robots.\n\nUsually found toiling around in colonies around the rim which got a resident tinkerer.\n\nNot capable of sapience, however their relative cheap cost and ability to work around the clock make them valuable workers. -->
+  <ChjDroid.description>Раса простейших человекоподобных рабочих роботов.\n\nОбычно трудятся в колониях на окраине, где есть свой умелец-механик.\n\nНе обладают разумом, но благодаря относительной дешевизне и способности работать круглосуточно ценятся как работники.</ChjDroid.description>
+
+  <!-- EN: skin -->
+
+  <!--<ChjDroid.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>кожа</ChjDroid.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>-->
+
+  <!-- EN: left fist -->
+  <ChjDroid.tools.left_fist.label>левый кулак</ChjDroid.tools.left_fist.label>
+  <!-- EN: right fist -->
+  <ChjDroid.tools.right_fist.label>правый кулак</ChjDroid.tools.right_fist.label>
+  <!-- EN: head -->
+  <ChjDroid.tools.head.label>голова</ChjDroid.tools.head.label>
+
+  <!-- EN: Battle droid -->
+  <ChjBattleDroid.label>боевой дроид</ChjBattleDroid.label>
+  <!-- EN: A race of rudimentary humanlike warrior robots.\n\nUsually found guarding the homes of the wealthy and offices of mega corporations. They show no mercy upon targets who fail to identify themselves. Are traditionally armed with miniguns and core launchers. -->
+  <ChjBattleDroid.description>Раса простейших человекоподобных боевых роботов.\n\nОбычно охраняют дома богачей и офисы крупных корпораций. Не знают пощады к тем, кто не может себя идентифицировать. Традиционно вооружены миниганами и ракетными установками.</ChjBattleDroid.description>
+
+  <!-- EN: skin -->
+
+  <!--<ChjBattleDroid.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>кожа</ChjBattleDroid.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>-->
+
+  <!-- EN: left bladed fist -->
+  <ChjBattleDroid.tools.left_bladed_fist.label>левое лезвие</ChjBattleDroid.tools.left_bladed_fist.label>
+  <!-- EN: right bladed fist -->
+  <ChjBattleDroid.tools.right_bladed_fist.label>правое лезвие</ChjBattleDroid.tools.right_bladed_fist.label>
+  <!-- EN: head -->
+  <ChjBattleDroid.tools.head.label>голова</ChjBattleDroid.tools.head.label>
+
+</LanguageData>
