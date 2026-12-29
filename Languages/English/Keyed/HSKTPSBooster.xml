@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <HSKTPS.Experimental.Header>I want more TPS and I'm willing to take a little risk. AT ANY COST — BUT FOR FREE</HSKTPS.Experimental.Header>
+  <HSKTPS.Recording.Note>Performance capture: Ctrl+F9, report viewer: Ctrl+F11.</HSKTPS.Recording.Note>
+
+  <HSKTPS.RotStorage.Label>Fast storage lookup for rotting items</HSKTPS.RotStorage.Label>
+  <HSKTPS.RotStorage.Desc>HSK Core searched for the storage of every rotting item by scanning all stockpiles. Now it is a single cell lookup.</HSKTPS.RotStorage.Desc>
+
+  <HSKTPS.PawnEffects.Label>No cosmetic effects at high speed</HSKTPS.PawnEffects.Label>
+  <HSKTPS.PawnEffects.Desc>At the second game speed and above, footprints, breath vapour, water ripples and the smoke of crashed pods and ships are not created. Furnace smoke, campfires and real fires stay. No effect on gameplay, only on looks.</HSKTPS.PawnEffects.Desc>
+
+  <HSKTPS.Mothball.Label>Mothball world pawns with chronic diseases</HSKTPS.Mothball.Label>
+  <HSKTPS.Mothball.Desc>Affects only a specific set of conditions — chronic diseases from the Cybranian Diseases+ mod (DimonSever000_*) and vanilla malnutrition and drug needs; the list is editable in config.txt (mothball_hediffs). Such pawns stop ticking every tick (only a rare age tick remains). Side effect: while a pawn is mothballed its health is paused — diseases do not progress, do not kill and do not heal; everything resumes when it arrives on a map. Mothballing is not instant (a pass every ~6 in-game hours) and does not touch caravans, pawns in transport pods or pawns with other active conditions — those tick and die as usual.</HSKTPS.Mothball.Desc>
+
+  <HSKTPS.FarMap.Label>Interactive map</HSKTPS.FarMap.Label>
+  <HSKTPS.FarMap.Desc>When zoomed far out, instead of the normal map it draws walls, rock and deep water on a single background. Pawns, animals and enemies stay. Blueprints and unfinished frames are shown as bright blue cells (terraforming and floors are not shown). Fresh animal corpses outside storage are pink dots, projectiles in flight are yellow, tornadoes, whirlwinds and ice vortices are drawn in full. Rain, snow and lightning are not drawn while the map is active (the weather itself keeps going).\n\nCamera+ markers are filled by status: colonists green (selected, downed and in a mental break keep Camera+'s own colours), guests light blue, prisoners orange, slaves yellow, predators not of your colony red. The name of a selected pawn is drawn under its marker, and the first Pawn Badge icon of a colonist is drawn at the top left of its marker (if that mod is loaded). Hovering a marker no longer replaces it with the real pawn — only the name is shown. Greatly reduces load when zoomed out.</HSKTPS.FarMap.Desc>
+  <HSKTPS.FarMap.Slider>Activate when a cell is smaller than {0} px (now {1} px). A higher number activates it at a closer zoom.</HSKTPS.FarMap.Slider>
+
+  <HSKTPS.Badges.Label>Pawn Badge icons on colonist markers</HSKTPS.Badges.Label>
+  <HSKTPS.Badges.Desc>The colonist's first Pawn Badge icon is drawn at the top left of its Camera+ marker. Does nothing if the Pawn Badge mod is not loaded.</HSKTPS.Badges.Desc>
+
+  <HSKTPS.CameraCache.Label>Camera+ cache (zoom and marker colours)</HSKTPS.CameraCache.Label>
+  <HSKTPS.CameraCache.Desc>Camera+ recomputes the camera zoom and marker colours thousands of times per frame. With the cache this is computed once per frame and the rest is read from memory (~26 ms/s of CPU). Only worth turning off to compare captures.</HSKTPS.CameraCache.Desc>
+
+  <HSKTPS.FpsTps.Label>FPS / TPS counter in the corner</HSKTPS.FpsTps.Label>
+  <HSKTPS.FpsTps.Desc>A small frames and ticks counter in the top-right corner (like Dubs Performance Analyzer). Automatically hidden when Dubs Performance Analyzer is enabled.</HSKTPS.FpsTps.Desc>
+  <HSKTPS.FpsTps.HiddenSuffix>Currently hidden: Dubs Performance Analyzer is active.</HSKTPS.FpsTps.HiddenSuffix>
+
+  <HSKTPS.LogVerbose.Label>Verbose console log</HSKTPS.LogVerbose.Label>
+  <HSKTPS.LogVerbose.Desc>By default the mod writes only errors to the console. Enable if you want the informational messages (fix status at startup, capture progress).</HSKTPS.LogVerbose.Desc>
+
+  <HSKTPS.SurvivalTool.Label>Survival tool cache (Survival Tools Lite)</HSKTPS.SurvivalTool.Label>
+  <HSKTPS.SurvivalTool.Desc>Survival Tools Lite recomputes the best tool for a stat on every lookup (scanning inventory and equipment). The cache keeps the result for ~1 second. The result is the same, just without the recompute; the first calls are checked against the original, and the cache disables itself on a mismatch. Does nothing if Survival Tools Lite is not loaded.</HSKTPS.SurvivalTool.Desc>
+
+  <HSKTPS.StatCache.Label>Expensive stat cache (+13% TPS measured — but read the description)</HSKTPS.StatCache.Label>
+  <HSKTPS.StatCache.Desc>The most expensive pawn stats are recomputed from scratch on every lookup: comfortable temperature (walks all apparel), psychic sensitivity, global work speed, CE carry capacity and others — tens of ms/s together. The game can cache them, but trusts the cache for at most 1 tick. This fix raises that trust to ~2 seconds: a change of apparel, bionics or genes shows in the stat with that delay, otherwise the values are the same. The stat list is editable in config.txt (stat_cache_stats); move speed and market value are deliberately excluded.</HSKTPS.StatCache.Desc>
+
+  <HSKTPS.Multiplayer.Restricted>While Multiplayer is active, interactive map settings remain available. Other switches use their original default values and cannot be changed.</HSKTPS.Multiplayer.Restricted>
+
+  <!-- Profiler report viewer (Ctrl+F11) -->
+  <HSKTPS.Viewer.AutoOpen.Label>Open the report viewer after a capture</HSKTPS.Viewer.AutoOpen.Label>
+  <HSKTPS.Viewer.AutoOpen.Desc>When a Ctrl+F9 capture is finished and saved, a window with charts opens. Ctrl+F11 opens it by hand.</HSKTPS.Viewer.AutoOpen.Desc>
+  <HSKTPS.Viewer.OpenButton>Open the report viewer (Ctrl+F11)</HSKTPS.Viewer.OpenButton>
+  <HSKTPS.Viewer.NoReports>No reports yet. Start a capture in game with Ctrl+F9 and the charts will show up here.</HSKTPS.Viewer.NoReports>
+  <HSKTPS.Viewer.NoReportSelected>No report selected</HSKTPS.Viewer.NoReportSelected>
+  <HSKTPS.Viewer.LoadFailed>The report was not read completely: {0}</HSKTPS.Viewer.LoadFailed>
+  <HSKTPS.Viewer.OpenFolder>Open folder</HSKTPS.Viewer.OpenFolder>
+  <HSKTPS.Viewer.Hotkeys>Ctrl+F9 - new capture, Ctrl+F11 - open/close this window</HSKTPS.Viewer.Hotkeys>
+  <HSKTPS.Viewer.Captured>{0} s recorded, {1} frames, {2} ticks</HSKTPS.Viewer.Captured>
+  <HSKTPS.Viewer.Speed>speed {0}</HSKTPS.Viewer.Speed>
+  <HSKTPS.Viewer.StoppedBy>stopped by: {0}</HSKTPS.Viewer.StoppedBy>
+
+  <HSKTPS.Viewer.Tab.Overview>Overview</HSKTPS.Viewer.Tab.Overview>
+  <HSKTPS.Viewer.Tab.Mods>Mods</HSKTPS.Viewer.Tab.Mods>
+  <HSKTPS.Viewer.Tab.Methods>Methods</HSKTPS.Viewer.Tab.Methods>
+  <HSKTPS.Viewer.Tab.Defs>Things (defs)</HSKTPS.Viewer.Tab.Defs>
+
+  <HSKTPS.Viewer.Tile.Tps>TPS (ticks per second)</HSKTPS.Viewer.Tile.Tps>
+  <HSKTPS.Viewer.Tile.Fps>FPS</HSKTPS.Viewer.Tile.Fps>
+  <HSKTPS.Viewer.Tile.FrameAvg>average frame, ms</HSKTPS.Viewer.Tile.FrameAvg>
+  <HSKTPS.Viewer.Tile.FrameP99>worst 1% of frames, ms</HSKTPS.Viewer.Tile.FrameP99>
+  <HSKTPS.Viewer.Tile.TickAvg>average tick, ms</HSKTPS.Viewer.Tile.TickAvg>
+  <HSKTPS.Viewer.Tile.TickWorst>worst tick, ms</HSKTPS.Viewer.Tile.TickWorst>
+  <HSKTPS.Viewer.Tile.Overhead>capture cost, ms/s</HSKTPS.Viewer.Tile.Overhead>
+  <HSKTPS.Viewer.TileTip.0>How many simulation ticks the game managed per second. At 1x speed the target is 60; at top speed, whatever the CPU can do.</HSKTPS.Viewer.TileTip.0>
+  <HSKTPS.Viewer.TileTip.1>Frames per second during the capture.</HSKTPS.Viewer.TileTip.1>
+  <HSKTPS.Viewer.TileTip.2>Average frame time. 16.7 ms = 60 FPS, 33.3 ms = 30 FPS.</HSKTPS.Viewer.TileTip.2>
+  <HSKTPS.Viewer.TileTip.3>99th percentile: 1% of frames took longer than this. These are the stutters you feel. Yellow - over 33 ms, orange - over 50, red - over 100.</HSKTPS.Viewer.TileTip.3>
+  <HSKTPS.Viewer.TileTip.4>Average time of one tick with everything that runs in it (capture overhead included).</HSKTPS.Viewer.TileTip.4>
+  <HSKTPS.Viewer.TileTip.5>The longest single tick of the capture.</HSKTPS.Viewer.TileTip.5>
+  <HSKTPS.Viewer.TileTip.6>How many milliseconds per second the capture itself cost. It is already subtracted from the method and mod tables, but the game ran slower than usual while recording.</HSKTPS.Viewer.TileTip.6>
+
+  <HSKTPS.Viewer.Budget.Title>What an average frame is made of ({0} ms)</HSKTPS.Viewer.Budget.Title>
+  <HSKTPS.Viewer.Budget.Ticks>ticks</HSKTPS.Viewer.Budget.Ticks>
+  <HSKTPS.Viewer.Budget.Update>frame logic</HSKTPS.Viewer.Budget.Update>
+  <HSKTPS.Viewer.Budget.Gui>interface</HSKTPS.Viewer.Budget.Gui>
+  <HSKTPS.Viewer.Budget.Rest>rendering, GPU, engine</HSKTPS.Viewer.Budget.Rest>
+  <HSKTPS.Viewer.Budget.Hint>If the grey part is large and the others are small, the limit is rendering or the graphics card, not mods.</HSKTPS.Viewer.Budget.Hint>
+
+  <HSKTPS.Viewer.Chart.Frames>Time of every frame, ms ({0} frames; yellow - twice the average or more, red - over 100 ms, a white cap marks a frame above the scale)</HSKTPS.Viewer.Chart.Frames>
+  <HSKTPS.Viewer.Chart.FramesFallback>Frame time per second, ms: gray - average, orange - worst frame</HSKTPS.Viewer.Chart.FramesFallback>
+  <HSKTPS.Viewer.Chart.Tps>Ticks in each second</HSKTPS.Viewer.Chart.Tps>
+  <HSKTPS.Viewer.Chart.Load>Where each second went, ms</HSKTPS.Viewer.Chart.Load>
+  <HSKTPS.Viewer.WholeSecond>the whole second</HSKTPS.Viewer.WholeSecond>
+  <HSKTPS.Viewer.Gc2>full garbage collection (GC2)</HSKTPS.Viewer.Gc2>
+  <HSKTPS.Viewer.Hover.Frame>Frame {0}: {1} ms (at {2} s)</HSKTPS.Viewer.Hover.Frame>
+  <HSKTPS.Viewer.Hover.Second>Second {0}: {1} ticks, {2} frames, average frame {3} ms, worst {4} ms</HSKTPS.Viewer.Hover.Second>
+  <HSKTPS.Viewer.Hover.SecondLoad>Ticks {0} ms, frame logic {1} ms, interface {2} ms</HSKTPS.Viewer.Hover.SecondLoad>
+  <HSKTPS.Viewer.Hover.SecondGc>Garbage collections GC0/1/2: {0}, memory {1} MB, speed {2}</HSKTPS.Viewer.Hover.SecondGc>
+  <HSKTPS.Viewer.Context>Game state at the start of the capture</HSKTPS.Viewer.Context>
+
+  <HSKTPS.Viewer.Cat.Tick>Tick (simulation)</HSKTPS.Viewer.Cat.Tick>
+  <HSKTPS.Viewer.Cat.Update>Frame (Update, drawing)</HSKTPS.Viewer.Cat.Update>
+  <HSKTPS.Viewer.Cat.GUI>Interface (GUI)</HSKTPS.Viewer.Cat.GUI>
+  <HSKTPS.Viewer.Cat.Harmony>Harmony patches</HSKTPS.Viewer.Cat.Harmony>
+
+  <HSKTPS.Viewer.Col.MsS>ms/s</HSKTPS.Viewer.Col.MsS>
+  <HSKTPS.Viewer.Col.Pct>share</HSKTPS.Viewer.Col.Pct>
+  <HSKTPS.Viewer.Col.CallsS>calls/s</HSKTPS.Viewer.Col.CallsS>
+  <HSKTPS.Viewer.Col.UsCall>us/call</HSKTPS.Viewer.Col.UsCall>
+  <HSKTPS.Viewer.Col.Worst>worst, ms</HSKTPS.Viewer.Col.Worst>
+  <HSKTPS.Viewer.Col.Content>content</HSKTPS.Viewer.Col.Content>
+
+  <HSKTPS.Viewer.Mods.Hint>Each mod's own code time in ms per real second (1000 = the whole second). "Content" is the time spent on things and hediffs from that mod (it overlaps with the rest, do not add them up). Click a mod to see its methods. The bar is yellow when the mod has a method over 3 ms/s, red over 6.</HSKTPS.Viewer.Mods.Hint>
+  <HSKTPS.Viewer.Mods.Tip>{0}\n\nTotal: {1} ms/s\nTick: {2}, frame: {3}, interface: {4}, Harmony: {5}\nCalls per second: {6}\nWorst call: {7} ms\nContent (this mod's things): {8} ms/s\nMost expensive method: {9}\n\nClick to show the mod's methods.</HSKTPS.Viewer.Mods.Tip>
+
+  <HSKTPS.Viewer.Search>Search: method, mod, type, def...</HSKTPS.Viewer.Search>
+  <HSKTPS.Viewer.ExpandAll>Expand all</HSKTPS.Viewer.ExpandAll>
+  <HSKTPS.Viewer.CollapseAll>Collapse all</HSKTPS.Viewer.CollapseAll>
+  <HSKTPS.Viewer.ClearSearch>Clear</HSKTPS.Viewer.ClearSearch>
+  <HSKTPS.Viewer.Methods.Hint>Category → mod → method. Times are exclusive (nested measured methods excluded), so rows add up; {0} ms/s in total. Click a method to copy its name. Click a column header to change the sort. Method bars: yellow over 3 ms/s, red over 6; a category or mod takes the colour of its most expensive method.</HSKTPS.Viewer.Methods.Hint>
+  <HSKTPS.Viewer.Defs.Hint>Kind → mod → def: which things, hediffs and jobs the tick and frame time went to (all mods' code together); {0} ms/s in total. Click a def to copy its name. Def bars: yellow over 3 ms/s, red over 6; a kind or mod takes the colour of its most expensive def.</HSKTPS.Viewer.Defs.Hint>
+  <HSKTPS.Viewer.Empty>This report has no such data.</HSKTPS.Viewer.Empty>
+  <HSKTPS.Viewer.NothingFound>Nothing found.</HSKTPS.Viewer.NothingFound>
+  <HSKTPS.Viewer.LeafTip>Mod: {0}\nHook group: {1}\n{2} ms/s, {3} calls/s, {4} us per call, worst call {5} ms\n\nClick to copy the name.</HSKTPS.Viewer.LeafTip>
+
+  <HSKTPS.Temporary.Header>Temporary (only for the current version of another mod; they switch themselves off when it is updated)</HSKTPS.Temporary.Header>
+  <HSKTPS.StratumRoof.Label>Stratum: no roof building redraw every frame</HSKTPS.StratumRoof.Label>
+  <HSKTPS.StratumRoof.Desc>While exactly one of the two toggles is on - the roof overlay or "show roof buildings" - Stratum walks every thing of the map and rebuilds the roof building meshes on every frame (~1 ms per frame in a large colony, about +1.5% TPS). On a real toggle Stratum redraws them anyway, now one frame later. Rendering only, the game is not affected. Works only with the Stratum build it was checked against.</HSKTPS.StratumRoof.Desc>
+  <HSKTPS.StratumRoof.Unavailable>  Unavailable: {0}</HSKTPS.StratumRoof.Unavailable>
+  <HSKTPS.MendingPause.Label>Mend and recycle: pause after a failed search</HSKTPS.MendingPause.Label>
+  <HSKTPS.MendingPause.Desc>MendAndRecycle searches the whole map for something to mend or recycle on every work scan of every crafter, even when there is nothing to do: it lacks the pause that ordinary bills have. The fix adds the vanilla pause: after a failed search the bill is not checked for 500-600 ticks (~9 s). As with ordinary bills, the pause is per bill: if a low-skill pawn could not take an item, a skilled one takes it up to ~9 s later. Always on in Multiplayer, the same for everyone. Works only with the Mending.dll build it was checked against.</HSKTPS.MendingPause.Desc>
+
+  <HSKTPS.Topic.All>All settings</HSKTPS.Topic.All>
+  <HSKTPS.Topic.All.Desc>Hover over any setting to see its description here. Everything applies instantly, no restart needed.</HSKTPS.Topic.All.Desc>
+  <HSKTPS.Topic.Fixes>Fixes</HSKTPS.Topic.Fixes>
+  <HSKTPS.Topic.Fixes.Desc>Proven fixes for HSK lag. They change nothing in the game but its speed; on by default.</HSKTPS.Topic.Fixes.Desc>
+  <HSKTPS.Topic.FarMap>Interactive map</HSKTPS.Topic.FarMap>
+  <HSKTPS.Topic.FarMap.Desc>A simplified map when zoomed far out: walls, mountains and water on one background, pawns as coloured Camera+ markers. Greatly reduces the load when zoomed out. Off by default.</HSKTPS.Topic.FarMap.Desc>
+  <HSKTPS.Topic.Risky>Risky</HSKTPS.Topic.Risky>
+  <HSKTPS.Topic.Risky.Desc>More TPS, but the game behaves slightly differently: some values update with a delay. Read the description of each. Off by default.</HSKTPS.Topic.Risky.Desc>
+  <HSKTPS.Topic.Temporary>Temporary</HSKTPS.Topic.Temporary>
+  <HSKTPS.Topic.Temporary.Desc>Fixes for other mods, checked against one build of each. When that mod is updated, the fix becomes unavailable by itself until it is checked again. On by default.</HSKTPS.Topic.Temporary.Desc>
+  <HSKTPS.Topic.Interface>Counter and log</HSKTPS.Topic.Interface>
+  <HSKTPS.Topic.Interface.Desc>The FPS and TPS counter on screen and how much goes to the console.</HSKTPS.Topic.Interface.Desc>
+  <HSKTPS.Topic.Reports>Capture and reports</HSKTPS.Topic.Reports>
+  <HSKTPS.Topic.Reports.Desc>Ctrl+F9 starts and stops a performance capture, Ctrl+F11 opens the report viewer: frame and tick charts, cost per mod, method and def trees.</HSKTPS.Topic.Reports.Desc>
+  <HSKTPS.Settings.Reset>Reset settings</HSKTPS.Settings.Reset>
+  <HSKTPS.Settings.Reset.Desc>Returns every switch of this window and the interactive map threshold to the defaults. Colours, lists and the rest of config.txt are left as they are.</HSKTPS.Settings.Reset.Desc>
+  <HSKTPS.Settings.ResetConfirm>Return every HSK TPS Booster switch to its default?</HSKTPS.Settings.ResetConfirm>
+  <HSKTPS.Settings.LockedInMultiplayer>Fixed at the default in Multiplayer: it changes which job is picked, and every player must pick the same.</HSKTPS.Settings.LockedInMultiplayer>
+  <HSKTPS.ShieldStation.Label>Fast pawn search for the nanite shield station</HSKTPS.ShieldStation.Label>
+  <HSKTPS.ShieldStation.Desc>With charging on, HSK Core's nanite shield station looks for colonists within 2 cells every 10 ticks and walks the contents of every storage on the map for it (about 7 ms/s per station). Now the same pawns come from the list of pawns on the map, in the same order. One difference: shields of pawns inside a casket or pod next to the station, or of a downed pawn being carried past it, are not charged. The first 100 searches are compared with the original; on a mismatch the fix switches itself off. If HSK Core fixes this itself, the fix does not install.</HSKTPS.ShieldStation.Desc>
+</LanguageData>
