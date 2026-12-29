@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationSequence">
+		<success>Normal</success>
+		<operations>
+			<li Class="PatchOperationConditional">
+				<xpath>Defs/ThingDef[defName="ThingDefFishTailteeth"]/statBases/LeatherAmount</xpath>
+				<match Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="ThingDefFishTailteeth"]/statBases/LeatherAmount</xpath>
+					<value>
+						<LeatherAmount>3</LeatherAmount>
+					</value>
+				</match>
+				<nomatch Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="ThingDefFishTailteeth"]/statBases</xpath>
+					<value>
+						<LeatherAmount>3</LeatherAmount>
+					</value>
+				</nomatch>
+			</li>
+
+		<li Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="ThingDefFishTailteeth"]/race/leatherDef</xpath>
+			<value>
+				<leatherDef>RK_Tailteeth_Leather</leatherDef>
+			</value>
+		</li>
+
+		</operations>
+	</Operation>
+
+</Patch>    
