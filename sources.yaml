@@ -7,22 +7,28 @@ mods:
   - repository: linyaDev/HSKMoreBalanceQuests
     branch: master
     packageId: linya.hskmorebalance.quests
-    method: watch
-    observed: "07cc67a24e3a89521e3952151499f68c065e62e9"
-    permission: required
+    method: subtree
+    activation: optional
+    path: Mods/HSKMoreBalanceQuests
+    commit: "07cc67a24e3a89521e3952151499f68c065e62e9"
+    permission: author_granted
     incompatibleWith: [zuoyao.simplemonumentquest]
   - repository: linyaDev/CEQuickLoadout
     branch: master
     packageId: linya.cequickloadout
-    method: watch
-    observed: "c0120eda0bf995739d21b5f407a25d5b420227d4"
-    permission: required
+    method: subtree
+    activation: optional
+    path: Mods/CEQuickLoadout
+    commit: "c0120eda0bf995739d21b5f407a25d5b420227d4"
+    permission: author_granted
   - repository: linyaDev/HSKMoreBalanceEconomy
     branch: master
     packageId: linya.hskmorebalance.core
-    method: watch
-    observed: "17c7c5520a24a717c2b384e74c08c11c4334196f"
-    permission: required
+    method: subtree
+    activation: optional
+    path: Mods/HSKMoreBalanceEconomy
+    commit: "17c7c5520a24a717c2b384e74c08c11c4334196f"
+    permission: author_granted
     requires: [linya.hskmorebalance.quests]
   - repository: kebabebak/HSK-kebab-tweaks
     branch: main
@@ -47,17 +53,22 @@ mods:
     license: MPL-2.0
   - repository: ArpoMo6/HMC-project
     branch: master
-    method: watch
-    observed: "6616c64ec51cc16b0fc1be3dba62eabfda2453ad"
-    permission: unconfirmed
+    method: subtree
+    activation: optional
+    commit: "6616c64ec51cc16b0fc1be3dba62eabfda2453ad"
+    permission: author_granted
     packages:
       - packageId: arpomo6.hmc.project
-        path: HSK more content
+        source: HSK more content
+        path: Mods/HSKMoreContent
       - packageId: arpomo6.hmc.bizmat
-        path: HMC bizarre materials
+        source: HMC bizarre materials
+        path: Mods/HMCBizarreMaterials
   - repository: linyaDev/HSKTPSBooster
     branch: master
     packageId: linya.hsktpsbooster
-    method: watch
-    observed: "68f4c16e370b0d6b91c35f5d7b78f4c609eac571"
-    permission: required
+    method: subtree
+    activation: optional
+    path: Mods/HSKTPSBooster
+    commit: "68f4c16e370b0d6b91c35f5d7b78f4c609eac571"
+    permission: author_granted

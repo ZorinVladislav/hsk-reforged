@@ -10,9 +10,17 @@
 
 [HSK kebab tweaks](https://github.com/kebabebak/HSK-kebab-tweaks) и [HSK kebab limits](https://github.com/kebabebak/HSK-kebab-limits) включены без изменений с лицензиями автора. Оба отключены по умолчанию. Для теста включите нужный мод в конце списка после его зависимостей. Используйте копию сохранения.
 
-Четыре репозитория linyaDev отслеживаются только для сравнения версий. Для включения требуется письменное разрешение автора. HSK More Balance Quests указывает несовместимость с активным SimpleMonumentQuest. HSK More Balance Economy требует Quests.
+С разрешения linyaDev и ArpoMo6 добавлены шесть опциональных модов. По умолчанию они отключены. Условия авторов сохранены. Разрешение на включение в HSK Reforged не означает разрешения на дальнейшее распространение.
 
-Для [Paca’s Even More Content](https://github.com/pacas/Pacas-Even-More-Content) отслеживаем изменения с прицелом на выборочный перенос инструментов и огнестрельного оружия. В [HMC-project](https://github.com/ArpoMo6/HMC-project/tree/master) проверяем оба модуля — HSK more content и HMC bizarre materials. Эти моды и [HSK TPS Booster](https://github.com/linyaDev/HSKTPSBooster) пока не входят в игровой профиль.
+| Автор | Моды | Перед включением |
+|---|---|---|
+| [linyaDev](https://github.com/linyaDev) | HSK More Balance Quests, HSK More Balance Economy | Отключите SimpleMonumentQuest. Сначала загрузите Quests, затем Economy. |
+| [linyaDev](https://github.com/linyaDev) | CE Quick Loadout, HSK TPS Booster | Загружайте после Harmony, а CE Quick Loadout также после Combat Extended. |
+| [ArpoMo6](https://github.com/ArpoMo6/HMC-project/tree/master) | HSK more content, HMC bizarre materials | HSK more content требует активный Misc. Bees'n'Honey. |
+
+У четырёх модов linyaDev в About.xml указана 1.7, но последняя секция LoadFolders.xml и каталог DLL относятся к 1.6. Перед использованием проверьте загрузку сборок в Player.log на тестовом профиле.
+
+Для [Paca’s Even More Content](https://github.com/pacas/Pacas-Even-More-Content) отслеживаем изменения с прицелом на выборочный перенос инструментов и огнестрельного оружия.
 
 ### Проверка обновлений
 
@@ -20,6 +28,7 @@
 
 - `merge` — основная сборка HSK.
 - `subtree` — отдельный каталог мода. Для обновления получите выбранный коммит через `git fetch`, затем выполните `git subtree merge --prefix=<путь> --squash <SHA>` и обновите `commit` после проверки.
+- Для HMC-project сначала выделите каждый каталог в полном клоне авторского репозитория командой `git subtree split --prefix="<source>" <SHA>`. Получите оба результата через `git fetch` в сборке и выполните `git subtree merge --prefix="<path>" --squash <SHA выделенного каталога>` для каждого. В реестре укажите общий исходный SHA после обновления обоих каталогов.
 - `watch` — только наблюдение. В `observed` хранится последняя рассмотренная версия. Файлы мода не поставляются.
 
 ## Документация авторов Hardcore SK
