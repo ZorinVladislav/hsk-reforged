@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<InstallIgufFirmware.label>Имплантировать прошивку И.Г.У.Ф.</InstallIgufFirmware.label>
+	<InstallIgufFirmware.description>Имплантировать прошивку И.Г.У.Ф. в мозг.</InstallIgufFirmware.description>
+	<InstallIgufFirmware.jobString>Имплантирует прошивку И.Г.У.Ф. в мозг.</InstallIgufFirmware.jobString>
+
+	<RemoveIgufFirmware.label>Извлечь прошивку И.Г.У.Ф.</RemoveIgufFirmware.label>
+	<RemoveIgufFirmware.description>Извлечь прошивку И.Г.У.Ф. из мозга.</RemoveIgufFirmware.description>
+	<RemoveIgufFirmware.jobString>Извлекает прошивку И.Г.У.Ф. из мозга.</RemoveIgufFirmware.jobString>
+
+	<InstallHMC_HomunculusClaws.label>Имплантировать лапку гомункула</InstallHMC_HomunculusClaws.label>
+	<InstallHMC_HomunculusClaws.description>Имплантировать лапку гомункула в мозг.</InstallHMC_HomunculusClaws.description>
+	<InstallHMC_HomunculusClaws.jobString>лапку гомункула в мозг.</InstallHMC_HomunculusClaws.jobString>
+  
+	<InstallArchotechArm.label>вживить полисиловую архоруку</InstallArchotechArm.label>
+	<InstallArchotechArm.description>Вживить полисиловую архоруку.</InstallArchotechArm.description>
+	<InstallArchotechArm.jobString>Вживляет полисиловую архоруку</InstallArchotechArm.jobString>
+  
+</LanguageData>
