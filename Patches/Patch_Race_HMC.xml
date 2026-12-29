@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Androids</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<success>Normal</success>
+			<operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/PawnKindDef[@Name="HMCIgufBase"]/race</xpath>
+					<value>
+						<race>ChjAndroid</race>
+					</value>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/HediffDef[defName="ChjAndroidLike"]/stages/li[1]/capMods/li[2]</xpath>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>

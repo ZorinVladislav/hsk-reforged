@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <GeneDef Name="HMC_BodyAttachmentGeneBase" Abstract="True">
+        <biostatCpx>0</biostatCpx>
+        <biostatMet>0</biostatMet>
+        <randomChosen>true</randomChosen>
+        <displayCategory>HMC_Genes</displayCategory>
+        <displayOrderInCategory>110</displayOrderInCategory>
+        <iconColor>(0.75, 0.75, 0.75)</iconColor>
+        <exclusionTags>
+            <li>Tail</li>
+        </exclusionTags>
+        
+    </GeneDef>
+
+    <GeneDef ParentName = "HMC_BodyAttachmentGeneBase">
+        <defName>HMC_BA_SpikedLizardTail</defName>
+        <label>Spiked lizard tail</label>
+        <description>Carriers of this gene grow spiked lizard-like tails.</description>
+        <iconPath>UI/Icons/Genes/Gene_SpikedLizardTail</iconPath>
+		<displayOrderInCategory>111</displayOrderInCategory>
+		<renderNodeProperties>
+		  <li>
+			<workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
+			<texPaths>
+				<li>Things/Pawn/Humanlike/BodyAttachments/SpikedLizardTail/SpikedLizardTailA</li>
+				<li>Things/Pawn/Humanlike/BodyAttachments/SpikedLizardTail/SpikedLizardTailB</li>
+			</texPaths>
+			<colorType>Skin</colorType>
+			<overrideMeshSize>(1, 1)</overrideMeshSize>
+			<parentTagDef>Body</parentTagDef>
+			<rotDrawMode>Fresh, Rotting</rotDrawMode>
+			<useRottenColor>true</useRottenColor>
+			<useSkinShader>false</useSkinShader>
+			<visibleFacing>
+				<li>East</li>
+				<li>North</li>
+				<li>West</li>
+				<li>South</li>
+			</visibleFacing>
+			<drawData>
+				<defaultData>
+					<layer>-2</layer>
+				</defaultData>
+				<dataEast>
+					<layer>1</layer>
+					<offset>(-0.2, 0, -0.1)</offset>
+				</dataEast>
+				<dataWest>
+					<layer>1</layer>
+					<offset>(0.2, 0, -0.1)</offset>
+				</dataWest>
+				<dataNorth>
+					<layer>90</layer>
+					<offset>(0, 0, -0.2)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, -0.2)</offset>
+				</dataSouth>
+			</drawData>
+		  </li>
+		</renderNodeProperties>
+    </GeneDef>
+
+    <GeneDef ParentName = "HMC_BodyAttachmentGeneBase">
+        <defName>HMC_BA_SnakeTail</defName>
+        <label>Snake tail</label>
+        <description>Carriers of this gene grow snake-like tails.</description>
+        <iconPath>UI/Icons/Genes/Gene_SnakeTail</iconPath>
+		<displayOrderInCategory>112</displayOrderInCategory>
+		<renderNodeProperties>
+		  <li>
+			<workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
+			<texPaths>
+				<li>Things/Pawn/Humanlike/BodyAttachments/SnakeTail/SnakeTailA</li>
+				<li>Things/Pawn/Humanlike/BodyAttachments/SnakeTail/SnakeTailB</li>
+			</texPaths>
+			<colorType>Skin</colorType>
+			<overrideMeshSize>(1, 1)</overrideMeshSize>
+			<parentTagDef>Body</parentTagDef>
+			<useRottenColor>true</useRottenColor>
+			<useSkinShader>false</useSkinShader>
+			<rotDrawMode>Fresh, Rotting</rotDrawMode>
+			<visibleFacing>
+				<li>East</li>
+				<li>North</li>
+				<li>West</li>
+				<li>South</li>
+			</visibleFacing>
+			<drawData>
+				<defaultData>
+					<layer>-2</layer>
+				</defaultData>
+				<dataEast>
+					<layer>1</layer>
+					<offset>(-0.2, 0, -0.1)</offset>
+				</dataEast>
+				<dataWest>
+					<layer>1</layer>
+					<offset>(0.2, 0, -0.1)</offset>
+				</dataWest>
+				<dataNorth>
+					<layer>90</layer>
+					<offset>(0, 0, -0.2)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, -0.2)</offset>
+				</dataSouth>
+			</drawData>
+		  </li>
+		</renderNodeProperties>
+    </GeneDef>
+
+    <GeneDef ParentName = "HMC_BodyAttachmentGeneBase">
+        <defName>HMC_BA_DevilTail</defName>
+        <label>Devil tail</label>
+        <description>Carriers of this gene grow devil tails.</description>
+        <iconPath>UI/Icons/Genes/Gene_DevilTail</iconPath>
+		<displayOrderInCategory>113</displayOrderInCategory>
+		<renderNodeProperties>
+		  <li>
+			<workerClass>PawnRenderNodeWorker_AttachmentBody</workerClass>
+			<texPaths>
+                <li>Things/Pawn/Humanlike/BodyAttachments/DevilTail/DevilTailA</li>
+                <li>Things/Pawn/Humanlike/BodyAttachments/DevilTail/DevilTailB</li>
+				<li>Things/Pawn/Humanlike/BodyAttachments/DevilTail/DevilTailC</li>
+				<li>Things/Pawn/Humanlike/BodyAttachments/DevilTail/DevilTailD</li>
+			</texPaths>
+			<colorType>Skin</colorType>
+			<overrideMeshSize>(1, 1)</overrideMeshSize>
+			<parentTagDef>Body</parentTagDef>
+			<rotDrawMode>Fresh, Rotting</rotDrawMode>
+			<useRottenColor>true</useRottenColor>
+			<useSkinShader>false</useSkinShader>
+			<visibleFacing>
+				<li>East</li>
+				<li>North</li>
+				<li>West</li>
+			</visibleFacing>
+			<drawData>
+				<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+				<defaultData>
+					<layer>-2</layer>
+				</defaultData>
+				<dataEast>
+					<layer>1</layer>
+					<offset>(-0.2, 0, -0.25)</offset>
+				</dataEast>
+				<dataWest>
+					<layer>1</layer>
+					<offset>(0.2, 0, -0.25)</offset>
+				</dataWest>
+				<dataNorth>
+					<layer>90</layer>
+					<offset>(0, 0, -0.35)</offset>
+				</dataNorth>
+				<dataSouth>
+					<offset>(0, 0, -0.35)</offset>
+				</dataSouth>
+			</drawData>
+		  </li>
+		</renderNodeProperties>
+    </GeneDef>
+
+</Defs>
