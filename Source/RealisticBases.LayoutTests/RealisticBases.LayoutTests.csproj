@@ -1,0 +1,89 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(LivePlannerFixture)' != ''">
+    <Compile Include="$(LivePlannerFixture)" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(LegacyCapturedStageTables)' == 'true' and '$(LivePlannerFixture)' != ''">
+    <DefineConstants>$(DefineConstants);RB_CAPTURED_LEGACY_RESEARCH</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../RealisticBases/Planning/P5Readiness.cs" Link="Planning/P5Readiness.cs" />
+    <Compile Include="../RealisticBases/Planning/P4DQuestContract.cs" Link="Planning/P4DQuestContract.cs" />
+    <Content Include="flat-rejected-traits.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="p4e-ten-rejected-traits.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="p4e-flat-cooler-traits.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="p5-native-trade-rejected-traits.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="gl-peninsula-rejected-traits.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="ice-sheet-33970-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="oasis-candidate-35518-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="swamp-candidate-15155-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="crater-candidate-47593-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="swamp-candidate-18364-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="swamp-candidate-110256-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="cliff-coast-92330-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="cliff-corner-3810-terrain.rle" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="coastalisland-field-route.json" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../RealisticBases/Planning/P1Model.cs" Link="Planning/P1Model.cs" />
+    <Compile Include="../RealisticBases/Planning/P4ChunkRelocation.cs" Link="Planning/P4ChunkRelocation.cs" />
+    <Compile Include="../RealisticBases/Planning/P1Planner.cs" Link="Planning/P1Planner.cs" />
+    <Compile Include="../RealisticBases/Planning/P2Profiles.cs" Link="Planning/P2Profiles.cs" />
+    <Compile Include="../RealisticBases/Planning/OrdinarySettlementBudget.cs" Link="Planning/OrdinarySettlementBudget.cs" />
+    <Compile Include="../RealisticBases/Planning/P2Layout.cs" Link="Planning/P2Layout.cs" />
+    <Compile Include="../RealisticBases/Planning/P4Terrain.cs" Link="Planning/P4Terrain.cs" />
+    <Compile Include="../RealisticBases/Planning/P4TerrainMutation.cs" Link="Planning/P4TerrainMutation.cs" />
+    <Compile Include="../RealisticBases/Planning/P4Connectivity.cs" Link="Planning/P4Connectivity.cs" />
+    <Compile Include="../RealisticBases/Planning/ProceduralLayoutModel.cs" Link="Planning/ProceduralLayoutModel.cs" />
+    <Compile Include="../RealisticBases/Planning/ProceduralLayoutPlanner.cs" Link="Planning/ProceduralLayoutPlanner.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutStyle.cs" Link="Planning/LayoutStyle.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutClusterPacking.cs" Link="Planning/LayoutClusterPacking.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutRibs.cs" Link="Planning/LayoutRibs.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutAccessRepair.cs" Link="Planning/LayoutAccessRepair.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutCandidateScore.cs" Link="Planning/LayoutCandidateScore.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutExposure.cs" Link="Planning/LayoutExposure.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutBonusFields.cs" Link="Planning/LayoutBonusFields.cs" />
+    <Compile Include="../RealisticBases/Planning/ProceduralLayoutValidator.cs" Link="Planning/ProceduralLayoutValidator.cs" />
+    <Compile Include="../RealisticBases/Planning/SettlementTechStage.cs" Link="Planning/SettlementTechStage.cs" />
+    <Compile Include="../RealisticBases/Planning/DerivedResearchStages.cs" Link="Planning/DerivedResearchStages.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BLayerPolicy.cs" Link="Planning/P4BLayerPolicy.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BPerimeterDepth.cs" Link="Planning/P4BPerimeterDepth.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BFireLane.cs" Link="Planning/P4BFireLane.cs" />
+    <Compile Include="../RealisticBases/Planning/CellSet.cs" Link="Planning/CellSet.cs" />
+    <Compile Include="../RealisticBases/Planning/CellMap.cs" Link="Planning/CellMap.cs" />
+    <Compile Include="../RealisticBases/Planning/TurretPlanningContext.cs" Link="Planning/TurretPlanningContext.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BTurretPlanner.cs" Link="Planning/P4BTurretPlanner.cs" />
+    <Compile Include="../RealisticBases/Planning/P4PowerConduitPlanner.cs" Link="Planning/P4PowerConduitPlanner.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BStaffing.cs" Link="Planning/P4BStaffing.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BFieldFallback.cs" Link="Planning/P4BFieldFallback.cs" />
+    <Compile Include="../RealisticBases/Planning/P3DefenderRoute.cs" Link="Planning/P3DefenderRoute.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BFieldPostPath.cs" Link="Planning/P4BFieldPostPath.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BDefenderArea.cs" Link="Planning/P4BDefenderArea.cs" />
+    <Compile Include="../RealisticBases/Planning/P3Doctrine.cs" Link="Planning/P3Doctrine.cs" />
+    <Compile Include="../RealisticBases/Planning/P3Encounter.cs" Link="Planning/P3Encounter.cs" />
+    <Compile Include="../RealisticBases/Planning/P4GeometryEncounter.cs" Link="Planning/P4GeometryEncounter.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BFinalPathAuditScope.cs" Link="Planning/P4BFinalPathAuditScope.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BApproachDefense.cs" Link="Planning/P4BApproachDefense.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BCoverNest.cs" Link="Planning/P4BCoverNest.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BAccessFrontage.cs" Link="Planning/P4BAccessFrontage.cs" />
+    <Compile Include="../RealisticBases/Planning/P4CFinishes.cs" Link="Planning/P4CFinishes.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BFieldWall.cs" Link="Planning/P4BFieldWall.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BFieldWallPlanner.cs" Link="Planning/P4BFieldWallPlanner.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BJointSite.cs" Link="Planning/P4BJointSite.cs" />
+    <Compile Include="../RealisticBases/Planning/TechCatalog.cs" Link="Planning/TechCatalog.cs" />
+    <Compile Include="../RealisticBases/Planning/SettlementRoles.cs" Link="Planning/SettlementRoles.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutEquipment.cs" Link="Planning/LayoutEquipment.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutPower.cs" Link="Planning/LayoutPower.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutRoomLighting.cs" Link="Planning/LayoutRoomLighting.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutFoodSupply.cs" Link="Planning/LayoutFoodSupply.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutHydroponicsPacking.cs" Link="Planning/LayoutHydroponicsPacking.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutRoomPartition.cs" Link="Planning/LayoutRoomPartition.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutLoadout.cs" Link="Planning/LayoutLoadout.cs" />
+    <Compile Include="../RealisticBases/Planning/LayoutStockCells.cs" Link="Planning/LayoutStockCells.cs" />
+    <Compile Include="../RealisticBases/Api/PlanningApi.cs" Link="Api/PlanningApi.cs" />
+    <Compile Include="../RealisticBases/Generation/P4BProceduralSpawnPreflight.cs" Link="Generation/P4BProceduralSpawnPreflight.cs" />
+  </ItemGroup>
+</Project>

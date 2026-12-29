@@ -1,0 +1,94 @@
+# v2-clusters-town-joint (synthetic terrain; planner evidence only, not a live map)
+legend: '#' built wall  '^' intact rock  'G' gate  'D' door  '=' street  ',' public yard  '.' room floor  'i' interaction/access
+        B bed  P prison bed  H medical bed  S stove  W workbench  T table  c chair  R recreation  _ stockpile  h heater
+        f campfire  C wall cooler  p passive cooler  L lamp  t torch  E generator  A battery  M mortar court  V vitals monitor  k shelf
+        Y power yard (solar/wind/geothermal)  w wind clear zone  x cooler exhaust pocket (sealed, unroofed)
+        g band door  | band wall  v outer vestibule  s staging  * exterior route  X injected obstacle  " inner-yard crops
+        F field crops  @ defender slot  b cover (barricade/sandbags)  U turret
+        outside: ' ' open ground  ':' roofed floor  '~' water  'o' occupied  '%' other unusable
+roof view: 'R' retained thick rock roof  'r' constructed roof  '^' intact rock  'O' roof cleared over an exhaust pocket  ' ' open sky
+
+digest=6BB75CD23F9D6AB6 doctrine=OpenGround gates=2 wallLayers=1 court=False excavated=0 retainedRoof=0 enclosure=592
+  barracks-1  bounds=122,143,5x10 door=124,143 7/7 beds
+  dining      bounds=122,132,6x9  door=123,140 8/7 seats
+  jail        bounds=128,147,6x5  door=133,150 1/1 beds
+  kitchen     bounds=114,136,5x5  door=116,140 1/1 stoves
+  laboratory  bounds=135,132,6x5  door=135,134 1/1 benches
+  medical     bounds=128,143,6x5  door=130,143 2/2 beds
+  pantry      bounds=113,142,7x7  door=116,142 50/42 stockpile-cells
+  storage     bounds=135,136,9x5  door=135,138 46/42 stockpile-cells
+  workshop    bounds=129,136,5x5  door=133,138 2/2 benches
+  note: fieldApproachReserved=104,141 terminal=111,141
+  note: engine=Clusters style=Town typicalDepth=3 branchSpacing=10 front=147,141
+  note: excavated=0/305 retainedThickRoof=0
+  note: gates=2 desired=2
+  note: outerSections=0/0 outerWallCells=0
+  note: materials walls=311 doors=11 stuff=WoodLog:2585 constructionWood=2585 fuelWood=84 generatorFuel=:0/imported 0 localWood=2669 importedWood=0 importValue=0
+  note: fieldWall=7E79CC8EDAC35678 materials walls=410 doors=13 stuff=WoodLog:3130 constructionWood=3130 fuelWood=84 generatorFuel=:0/imported 0 localWood=3214 importedWood=0 importValue=0
+  note: approachDefense=927513AC88BB29D3
+  *
+  *
+  *
+  *                                      #########
+  *                              bbbbbb  #,,,,,,,########
+  *   #####################      b@@@@   #,#####,,,,,,,,##
+  *   #                  ##      b bb    #,#BBB#,######,,#
+  *   # FFFFFFFFFFFFFFFF ##     ######G###,#BBB#,#....D=,##bb
+  *   # FFFFFFFFFFFFFFFF ##     #,,,,,,,,,,#...#,#....#=,# @b
+  *   # FFFFFFFFFFFFFFFF ##     #,#######,,#BB.#,#PP.t#=,# @b       bbbbbb
+  *   # FFFFFFFFFFFFFFFF ##     #,#kkkkk#,,#tB.#,######=,# @b        @@@@b
+  *   # FFFFFFFFFFFFFFFF ##     #,#_____#,,#BB.#,#HHk.#=,# @b          bbb
+  *   # FFFFFFFFFFFFFFFF ##     #,#t_k_k#,,#BB.#,#HH..#=,G         #G####
+  *   # FFFFFFFFFFFFFFFF ##   ###,#k_k_k#,,#...#,#t...#=,###########,,,,#
+  *   # FFFFFFFFFFFFFFFF ##   #,,,#k_._k#,,##D##,##D###=,,,,,,,,,,,,,,,,#
+  *   # FFFFFFFFFFFFFFFF ######,=,###D###,,==========================,,,#
+  ****G******************G***sG,=====================================,,,Gs***
+      # FFFFFFFFFFFFFFFF #   ##,=,,##D##,,,#D####,#####=#########,,,,,,,#
+      # FFFFFFFFFFFFFFFF #   ##,,,,#..t#,,,#.c..#,#...#=#kktkk_k#,##,,,,#
+      # FFFFFFFFFFFFFFFF #   #####,#..c#,#,#.TTc#,#Wc.D=D._____k#,##G####
+   b  G FFFFFFFFFFFFFFFF #   #   #,#..S#,#,#cTT.#,#Wct#=#kkkkk_k#,#    bbb
+   b@ # FFFFFFFFFFFFFFFF #   #   #,#####,#,#.cct#,#####=#########,#  @@@@b
+   b@ # FFFFFFFFFFFFFFFF #   #   #,,,,,,,#,#.TTc#,,,,,,=#t.WW#,,,,# bbbbbb
+   b@b#                  #   #   ###G#####,#cTT.#,####,=D.cWW#,####
+   b@b########################           #,#..cR#,#  #,,#..WW#,#
+   bbb                          b@@@     #,######,#  ##,######,#
+                                bbbbb    #,,,,,,,,#   #,,,,,,,,#
+                                         ##########   ##########
+
+
+
+
+roof view:
+
+
+
+
+
+                                           rrrrr
+                                           rrrrr rrrrrr
+                                           rrrrr rrrrrr
+                                           rrrrr rrrrrr
+                                  rrrrrrr  rrrrr rrrrrr
+                                  rrrrrrr  rrrrr rrrrrr
+                                  rrrrrrr  rrrrr rrrrrr
+                                  rrrrrrr  rrrrr rrrrrr
+                                  rrrrrrr  rrrrr rrrrrr
+                                  rrrrrrr  rrrrr rrrrrr
+                                  rrrrrrr
+
+                                   rrrrr   rrrrrr rrrrr rrrrrrrrr
+                                   rrrrr   rrrrrr rrrrr rrrrrrrrr
+                                   rrrrr   rrrrrr rrrrr rrrrrrrrr
+                                   rrrrr   rrrrrr rrrrr rrrrrrrrr
+                                   rrrrr   rrrrrr rrrrr rrrrrrrrr
+                                           rrrrrr       rrrrrr
+                                           rrrrrr       rrrrrr
+                                           rrrrrr       rrrrrr
+                                           rrrrrr       rrrrrr
+
+
+
+
+
+
+metrics: rooms=9 enclosure=592 roomCells=326 sharedWallCells=12 compactness=1.82 pockets=0 gates=2 sites=1 attempts=6 evaluations=37756 repairs=0 routeNodes=212034 budgetExhausted=False

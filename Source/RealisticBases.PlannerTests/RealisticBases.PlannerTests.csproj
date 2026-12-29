@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../RealisticBases/Planning/P5Stock.cs" Link="Planning/P5Stock.cs" />
+    <Compile Include="../RealisticBases/Planning/P5Readiness.cs" Link="Planning/P5Readiness.cs" />
+    <Compile Include="../RealisticBases/Planning/P5ReserveLedger.cs" Link="Planning/P5ReserveLedger.cs" />
+    <Compile Include="../RealisticBases/Planning/P5EncounterArchive.cs" Link="Planning/P5EncounterArchive.cs" />
+    <Compile Include="../RealisticBases/Planning/P1Model.cs" Link="Planning/P1Model.cs" />
+    <Compile Include="../RealisticBases/Planning/P1Planner.cs" Link="Planning/P1Planner.cs" />
+    <Compile Include="../RealisticBases/Planning/P2Profiles.cs" Link="Planning/P2Profiles.cs" />
+    <Compile Include="../RealisticBases/Planning/P2Layout.cs" Link="Planning/P2Layout.cs" />
+    <Compile Include="../RealisticBases/Planning/P3Doctrine.cs" Link="Planning/P3Doctrine.cs" />
+    <Compile Include="../RealisticBases/Planning/P3PerimeterThreat.cs" Link="Planning/P3PerimeterThreat.cs" />
+    <Compile Include="../RealisticBases/Planning/P3DefenderRoute.cs" Link="Planning/P3DefenderRoute.cs" />
+    <Compile Include="../RealisticBases/Planning/P3ServiceRetry.cs" Link="Planning/P3ServiceRetry.cs" />
+    <Compile Include="../RealisticBases/Planning/P4BFireLane.cs" Link="Planning/P4BFireLane.cs" />
+    <Compile Include="../RealisticBases/Planning/CellSet.cs" Link="Planning/CellSet.cs" />
+    <Compile Include="../RealisticBases/Planning/P3Encounter.cs" Link="Planning/P3Encounter.cs" />
+    <Compile Include="../RealisticBases/Planning/P4GeometryEncounter.cs" Link="Planning/P4GeometryEncounter.cs" />
+    <Compile Include="../RealisticBases/Planning/P4Terrain.cs" Link="Planning/P4Terrain.cs" />
+    <Compile Include="../RealisticBases/Planning/P4TerrainMutation.cs" Link="Planning/P4TerrainMutation.cs" />
+    <Compile Include="../RealisticBases/Planning/P4Connectivity.cs" Link="Planning/P4Connectivity.cs" />
+    <Compile Include="../RealisticBases/Planning/P4FieldPlacement.cs" Link="Planning/P4FieldPlacement.cs" />
+  </ItemGroup>
+</Project>
