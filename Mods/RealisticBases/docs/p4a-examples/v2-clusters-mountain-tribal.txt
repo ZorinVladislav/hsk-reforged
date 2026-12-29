@@ -1,0 +1,103 @@
+# v2-clusters-mountain-tribal (synthetic terrain; planner evidence only, not a live map)
+legend: '#' built wall  '^' intact rock  'G' gate  'D' door  '=' street  ',' public yard  '.' room floor  'i' interaction/access
+        B bed  P prison bed  H medical bed  S stove  W workbench  T table  c chair  R recreation  _ stockpile  h heater
+        f campfire  C wall cooler  p passive cooler  L lamp  t torch  E generator  A battery  M mortar court  V vitals monitor  k shelf
+        Y power yard (solar/wind/geothermal)  w wind clear zone  x cooler exhaust pocket (sealed, unroofed)
+        g band door  | band wall  v outer vestibule  s staging  * exterior route  X injected obstacle  " inner-yard crops
+        F field crops  @ defender slot  b cover (barricade/sandbags)  U turret
+        outside: ' ' open ground  ':' roofed floor  '~' water  'o' occupied  '%' other unusable
+roof view: 'R' retained thick rock roof  'r' constructed roof  '^' intact rock  'O' roof cleared over an exhaust pocket  ' ' open sky
+
+digest=A76A5B807EF5082E doctrine=RockProtected gates=1 wallLayers=1 court=False excavated=230 retainedRoof=230 enclosure=475
+  barracks-1  bounds=67,17,8x6    door=70,22   6/6 beds rock-protected
+  dining      bounds=60,9,7x9     door=60,16   8/6 seats rock-protected
+  jail        bounds=60,30,6x5    door=60,32   1/1 beds rock-protected
+  kitchen     bounds=53,18,6x5    door=58,20   1/1 stoves rock-protected
+  laboratory  bounds=53,32,6x6    door=58,34   1/1 benches rock-protected
+  medical     bounds=66,25,6x5    door=70,25   1/1 beds rock-protected
+  pantry      bounds=60,17,8x6    door=60,20   47/36 stockpile-cells rock-protected
+  storage     bounds=53,25,6x8    door=55,25   47/36 stockpile-cells rock-protected
+  workshop    bounds=49,25,5x6    door=51,25   1/1 benches
+  note: engine=Clusters style=Mountain typicalDepth=3 branchSpacing=10 front=47,23
+  note: excavated=230/270 retainedThickRoof=230
+  note: gates=1 desired=2
+  note: outerSections=0/0 outerWallCells=0
+  note: materials walls=41 doors=10 stuff=WoodLog:1165 constructionWood=1165 fuelWood=300 generatorFuel=:0/imported 0 localWood=1465 importedWood=0 importValue=0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^fi..^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^WW..^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^WWc.D=^^^^^^^^^^^^^^^^^^^
+         ^^^^^WW.t^=^t.PP^^^^^^^^^^^^^^
+       ##^^^^^^^^^^=D..if^^^^^^^^^^^^^^
+       #,^^^^^kkkk^=^....^^^^^^^^^^^^^^
+       #,^^^^^____^=^^^^^^^^^^^^^^^^^^^
+       #,^Wf.^k__k^=^^^^^^^^^^^^^^^^^^^
+       #,^ci.^t__k^=^^^^^^^Hkf.^^^^^^^^
+   #####,#...^k__k^=^^^^^^^H.i.^^^^^^^^
+   #,,,,,#t..^k._k^=^^^^^^^t...^^^^^^^^
+   #,,,,,##D##^D^^^=^^^^^^^^^^D^^^^^^^^
+   #,,,==========================^^^^^^
+   #,,,==========================^^^^^^
+   #,,,,,,,,^^^^^^^=^^^^^^^^^^D^^^^^^^^
+   #,,,,####^^....^=^kktk_k^...tif^^^^^
+   #G####  #,^fi..D=D.____k^......^^^^^
+    s      #,^Sc.t^=^_____k^BBBBBB^^^^^
+    *      #,#^^^^^=^kkkk_k^BBBBBB^^^^^
+    *      #,,^^^^^=^^^^^^^^^^^^^^^^^^^
+    *      ####^^^^=D..c.R^^^^^^^^^^^^^
+    *          ^^^^^^..TTc^^^^^^^^^^^^^
+    *          ^^^^^^.cTTt^^^^^^^^^^^^^
+    *          ^^^^^^t.cc.^^^^^^^^^^^^^
+    *          ^^^^^^..TTc^^^^^^^^^^^^^
+    *          ^^^^^^.cTT.^^^^^^^^^^^^^
+    *          ^^^^^^...if^^^^^^^^^^^^^
+    *          ^^^^^^^^^^^^^^^^^^^^^^^^
+    *          ^^^^^^^^^^^^^^^^^^^^^^^^
+    *          ^^^^^^^^^^^^^^^^^^^^^^^^
+    *          ^^^^^^^^^^^^^^^^^^^^^^^^
+    *         ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+roof view:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^RRRR^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^RRRR^^^^^^^^^^^^^^^^^^^^^
+         ^^^^^RRRRRR^^^^^^^^^^^^^^^^^^^
+         ^^^^^RRRR^R^RRRR^^^^^^^^^^^^^^
+         ^^^^^^^^^^RRRRRR^^^^^^^^^^^^^^
+         ^^^^^RRRR^R^RRRR^^^^^^^^^^^^^^
+         ^^^^^RRRR^R^^^^^^^^^^^^^^^^^^^
+         ^RRR^RRRR^R^^^^^^^^^^^^^^^^^^^
+         ^RRR^RRRR^R^^^^^^^RRRR^^^^^^^^
+         rRRR^RRRR^R^^^^^^^RRRR^^^^^^^^
+         rrrr^RRRR^R^^^^^^^RRRR^^^^^^^^
+         rrrrr^R^^^R^^^^^^^^^^R^^^^^^^^
+              RRRRRRRRRRRRRRRRRRR^^^^^^
+               RRRRRRRRRRRRRRRRRR^^^^^^
+            ^^^^^^^R^^^^^^^^^^R^^^^^^^^
+            ^^RRRR^R^RRRRRR^RRRRRR^^^^^
+             ^RRRRRRRRRRRRR^RRRRRR^^^^^
+             ^RRRR^R^RRRRRR^RRRRRR^^^^^
+             r^^^^^R^RRRRRR^RRRRRR^^^^^
+              ^^^^^R^^^^^^^^^^^^^^^^^^^
+               ^^^^RRRRRRR^^^^^^^^^^^^^
+               ^^^^^^RRRRR^^^^^^^^^^^^^
+               ^^^^^^RRRRR^^^^^^^^^^^^^
+               ^^^^^^RRRRR^^^^^^^^^^^^^
+               ^^^^^^RRRRR^^^^^^^^^^^^^
+               ^^^^^^RRRRR^^^^^^^^^^^^^
+               ^^^^^^RRRRR^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+metrics: rooms=9 enclosure=475 roomCells=338 sharedWallCells=25 compactness=1.41 pockets=0 gates=1 sites=1 attempts=3 evaluations=13738 repairs=0 routeNodes=17773 budgetExhausted=False

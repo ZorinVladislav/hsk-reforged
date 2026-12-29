@@ -1,0 +1,7 @@
+bin/
+obj/
+Assemblies/
+*.user
+.DS_Store
+.runtime/
+artifacts/
