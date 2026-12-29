@@ -1,0 +1,41 @@
+name: Import unmodified Pacas mod and XML Extensions
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-pacas.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pin original mod trees
+        run: |
+          set -euo pipefail
+          git init -b main
+          git remote add origin https://github.com/ZorinVladislav/hsk-reforged.git
+          git fetch --depth=1 --no-tags origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          git reset --hard origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          p=fc1903404574c3a37630c32102ab0694bf15bc0b
+          x=98dda5530448bec78ea623f01896131da5b66761
+          git fetch --no-tags https://github.com/pacas/Pacas-Even-More-Content.git "$p"
+          git read-tree --prefix='Mods/[custom] Pacas Even More Content/' "$p:Pacas Even More Content"
+          git read-tree --prefix='Reforged/Pacas/Source/' "$p:Source"
+          mkdir -p Reforged/Pacas
+          git show "$p:LICENSE" > Reforged/Pacas/LICENSE
+          git show "$p:README.md" > Reforged/Pacas/README.md
+          git add Reforged/Pacas/LICENSE Reforged/Pacas/README.md
+          git fetch --no-tags https://github.com/15adhami/XmlExtensions.git "$x"
+          git read-tree --prefix='Mods/[custom] XML Extensions/' "$x^{tree}"
+          git commit -m "Import Pacas v1.2.0 and XML Extensions for 1.7 without modifying either module"
+          test "$(git rev-parse 'HEAD:Mods/[custom] Pacas Even More Content')" = "$(git rev-parse "$p:Pacas Even More Content")"
+          test "$(git rev-parse 'HEAD:Mods/[custom] XML Extensions')" = "$(git rev-parse "$x^{tree}")"
+      - name: Publish only to Reforged
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git push origin HEAD:main
