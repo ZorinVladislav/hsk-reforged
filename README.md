@@ -10,7 +10,9 @@
 
 [HSK kebab tweaks](https://github.com/kebabebak/HSK-kebab-tweaks) и [HSK kebab limits](https://github.com/kebabebak/HSK-kebab-limits) включены без изменений с лицензиями автора. Оба отключены по умолчанию. Для теста включите нужный мод в конце списка после его зависимостей. Используйте копию сохранения.
 
-Три репозитория linyaDev отслеживаются только для сравнения версий. Для включения требуется письменное разрешение автора. HSK More Balance Quests указывает несовместимость с активным SimpleMonumentQuest. HSK More Balance Economy требует Quests.
+Четыре репозитория linyaDev отслеживаются только для сравнения версий. Для включения требуется письменное разрешение автора. HSK More Balance Quests указывает несовместимость с активным SimpleMonumentQuest. HSK More Balance Economy требует Quests.
+
+Для [Paca’s Even More Content](https://github.com/pacas/Pacas-Even-More-Content) отслеживаем изменения с прицелом на выборочный перенос инструментов и огнестрельного оружия. В [HMC-project](https://github.com/ArpoMo6/HMC-project/tree/master) проверяем оба модуля — HSK more content и HMC bizarre materials. Эти моды и [HSK TPS Booster](https://github.com/linyaDev/HSKTPSBooster) пока не входят в игровой профиль.
 
 ### Проверка обновлений
 

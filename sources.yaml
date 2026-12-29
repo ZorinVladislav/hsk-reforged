@@ -38,3 +38,26 @@ mods:
     path: Mods/HSK-kebab-limits
     commit: "aa3508ff614d19e9c175112b5a4116b06b064ae1"
     activation: optional
+  - repository: pacas/Pacas-Even-More-Content
+    branch: master
+    packageId: hmc.pacas.evenmorecontent
+    method: watch
+    observed: "fc1903404574c3a37630c32102ab0694bf15bc0b"
+    scope: [tools, firearms]
+    license: MPL-2.0
+  - repository: ArpoMo6/HMC-project
+    branch: master
+    method: watch
+    observed: "6616c64ec51cc16b0fc1be3dba62eabfda2453ad"
+    permission: unconfirmed
+    packages:
+      - packageId: arpomo6.hmc.project
+        path: HSK more content
+      - packageId: arpomo6.hmc.bizmat
+        path: HMC bizarre materials
+  - repository: linyaDev/HSKTPSBooster
+    branch: master
+    packageId: linya.hsktpsbooster
+    method: watch
+    observed: "68f4c16e370b0d6b91c35f5d7b78f4c609eac571"
+    permission: required
