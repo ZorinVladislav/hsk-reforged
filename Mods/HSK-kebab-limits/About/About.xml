@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>kebabebak.hsk.kebab.limits</packageId>
+  <name>HSK kebab limits</name>
+  <modVersion>1.33</modVersion>
+  <author>kebabebak</author>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Mod is designed for RimWorld HSK 1.7 Alpha. Other versions are only partially supported.
+Disabling this mod will not cause problems to your save.
+
+- Setting limits of the number of items in storages
+- Setting modes of limits: limit for the entire storage, or a limit per stack, with the option to specify the number of stacks
+- Option to hide unwanted items and categories in storages
+- Optimization of item hauling in HSK
+
+Поддерживает HSK 1.7 Alpha. Другие версии поддерживаются лишь частично.
+Отключение этого мода не вызовет проблем с вашим сохранением.
+
+- Настройка лимитов на количество предметов в складах
+- Режимы настройки лимитов: лимит на весь склад, либо лимит на стак с выбором количества стаков
+- Возможность скрыть ненужные предметы и категории в складах
+- Оптимизация переноски предметов в HSK
+  
+https://github.com/kebabebak/HSK-kebab-limits</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>dubwise.dubsMintMenus</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>Andromeda.StackGap</li>
+    <li>ChinesePackage.Andromeda.StackGap</li>
+  </incompatibleWith>
+</ModMetaData>
