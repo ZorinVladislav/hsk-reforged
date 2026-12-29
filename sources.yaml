@@ -1,0 +1,6 @@
+base:
+  repository: HardcoreSK/Hardcore-SK
+  branch: alpha
+  commit: "b93189e0dd270663f3e80071097164c317716b4e"
+  method: merge
+mods: []

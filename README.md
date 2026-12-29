@@ -1,3 +1,13 @@
+# HSK Reforged
+
+Неофициальная сборка RimWorld 1.7 на основе [Hardcore SK alpha](https://github.com/HardcoreSK/Hardcore-SK/tree/alpha). Ветка разработки — `main`. На первом этапе сохранён исходный набор модов HSK.
+
+Для установки этой версии используйте файлы из [main](https://github.com/ZorinVladislav/hsk-reforged/archive/refs/heads/main.zip) и инструкцию по ручной установке ниже. Лаунчер оригинального проекта обновляет базовую HSK. Перед сменой сборки сохраните копию конфигурации и сохранений.
+
+В [sources.yaml](sources.yaml) указан последний интегрированный коммит. Обновления подключаются вручную. После слияния запустите `python3 Reforged/validate.py` из корня проекта. Скрипт проверяет версию конфигурации, повторы и наличие активных модов по packageId. Для проверки совместимости нужен запуск игры.
+
+## Документация авторов Hardcore SK
+
 # Rimworld Hardcore SK 1.7
 
 [![Logo](https://i.imgur.com/WP7w2sM.png)](https://github.com/skyarkhangel/Hardcore-SK)
