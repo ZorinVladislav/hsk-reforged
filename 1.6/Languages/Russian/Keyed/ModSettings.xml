@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <KebabTweaks.SettingsCategory>HSK kebab tweaks</KebabTweaks.SettingsCategory>
+  <KebabTweaks.RequiresRestartTooltip>Включение/выключение этого патча применяется только после перезапуска игры - отмечено желтым, если не применено.</KebabTweaks.RequiresRestartTooltip>
+  <KebabTweaks.SupersededStandaloneTooltip>Эта фича тихо пропущена, потому что старый отдельный мод/патч всё ещё включён. Выключите его в списке модов и перезапустите игру.</KebabTweaks.SupersededStandaloneTooltip>
+  <KebabTweaks.MissingDependenciesTooltip>*Эта часть отключена из-за недостающих зависимостей, подробнее в логе.</KebabTweaks.MissingDependenciesTooltip>
+  <KebabTweaks.ResetAll>Полный сброс всех настроек</KebabTweaks.ResetAll>
+  <KebabTweaks.ResetAllConfirm>Сбросить все настройки HSK kebab tweaks к значениям по умолчанию?</KebabTweaks.ResetAllConfirm>
+  <KebabTweaks.ResetFeature>Сброс</KebabTweaks.ResetFeature>
+  <KebabTweaks.ResetFeatureConfirm>Сбросить настройки для {FEATURE} к значениям по умолчанию?</KebabTweaks.ResetFeatureConfirm>
+  <KebabTweaks.EnableLoggingConfirmTitle>Включить логирование?</KebabTweaks.EnableLoggingConfirmTitle>
+  <KebabTweaks.EnableLoggingConfirm>Подробное логирование пишет диагностические сообщения в Player.log. Включайте только если нужно разбираться с этой функцией.\n\nНе включайте логирование, если не знаете, что делаете.</KebabTweaks.EnableLoggingConfirm>
+  <KebabTweaks.KebabSwitches.Header>Уведомления</KebabTweaks.KebabSwitches.Header>
+  <KebabTweaks.Tab.Notifications>Уведомления</KebabTweaks.Tab.Notifications>
+  <KebabTweaks.Tab.Patches>Патчи</KebabTweaks.Tab.Patches>
+  <KebabTweaks.Tab.Fixes>Фиксы</KebabTweaks.Tab.Fixes>
+  <KebabTweaks.ObsoleteFixes>Устаревшие</KebabTweaks.ObsoleteFixes>
+  <KebabTweaks.EnableObsoleteFixesConfirmTitle>Включить устаревшие фиксы?</KebabTweaks.EnableObsoleteFixesConfirmTitle>
+  <KebabTweaks.EnableObsoleteFixesConfirm>Вы уверены? Настоятельно не рекомендуется включать устаревшие фиксы.\n\nНе включайте этот раздел, если не знаете, что делаете.</KebabTweaks.EnableObsoleteFixesConfirm>
+  <KebabTweaks.DoNotResetObsoleteFixesOnReload>Не сбрасывать при перезагрузке</KebabTweaks.DoNotResetObsoleteFixesOnReload>
+  <KebabTweaks.DoNotResetObsoleteFixesOnReload.Tooltip>Не отключать устаревшие фиксы после перезапуска игры. Без этого при старте игры они выключаются.</KebabTweaks.DoNotResetObsoleteFixesOnReload.Tooltip>
+  <KebabTweaks.RelevancePercentTooltip>Процент актуальности - это значение показывает насколько полезен фикс / сколько в фиксе решено проблем, которые не были закрыты в текущей сборке Hardcore SK.\n\nЧем меньше процент, тем больше шансов что проблему не получится воспроизвести по ранее описанному сценарию. Отсутствие значения подразумевает 100%. Если фикс не в разделе устаревших, то его включение безопасно.</KebabTweaks.RelevancePercentTooltip>
+  <KebabTweaks.HeaderSuffix.Only15>(только 1.5)</KebabTweaks.HeaderSuffix.Only15>
+
+  <KebabTweaks.Patch.CatCrazyTime>Cat Crazy Time Fix</KebabTweaks.Patch.CatCrazyTime>
+  <KebabTweaks.Patch.CatCrazyTime.Tooltip>Исправляет проблемы загрузки/возобновления toil CrazyTime у кошек.</KebabTweaks.Patch.CatCrazyTime.Tooltip>
+
+  <KebabTweaks.Patch.CatFloorSleep>Cat Floor Sleep Fix</KebabTweaks.Patch.CatFloorSleep>
+  <KebabTweaks.Patch.CatFloorSleep.Tooltip>Исправляет конфликты резервации floor LayDown у домашних кошек.</KebabTweaks.Patch.CatFloorSleep.Tooltip>
+
+  <KebabTweaks.Patch.ArmorRacksAssignFix>Armor Racks Assign Fix</KebabTweaks.Patch.ArmorRacksAssignFix>
+  <KebabTweaks.Patch.ArmorRacksAssignFix.Tooltip>Исправляет Set Owner / назначение Armor Racks, когда колонист в криптосне или другом контейнере (pawn.Map == null).</KebabTweaks.Patch.ArmorRacksAssignFix.Tooltip>
+
+  <KebabTweaks.Patch.CeRunForCoverDestFix>CE Run For Cover Dest Fix</KebabTweaks.Patch.CeRunForCoverDestFix>
+  <KebabTweaks.Patch.CeRunForCoverDestFix.Tooltip>Исправляет очистку резервации цели RunForCover в Combat Extended.</KebabTweaks.Patch.CeRunForCoverDestFix.Tooltip>
+
+  <KebabTweaks.Patch.CeProjectileNullSoundFix>CE Projectile Null Sound Fix</KebabTweaks.Patch.CeProjectileNullSoundFix>
+  <KebabTweaks.Patch.CeProjectileNullSoundFix.Tooltip>Пропускает звук снаряда CE, если launcher или sound def отсутствует.</KebabTweaks.Patch.CeProjectileNullSoundFix.Tooltip>
+
+  <KebabTweaks.Patch.CeExtendedLoadoutMedicineLabelFix>CE Extended Loadout Medicine Label Fix</KebabTweaks.Patch.CeExtendedLoadoutMedicineLabelFix>
+  <KebabTweaks.Patch.CeExtendedLoadoutMedicineLabelFix.Tooltip>При запуске Combat Extended Extended Loadout может показать ошибку, задавая названия медицинских наборов, и наборы не создаются. Фикс задаёт названия без этой ошибки.</KebabTweaks.Patch.CeExtendedLoadoutMedicineLabelFix.Tooltip>
+
+  <KebabTweaks.Patch.FishTableTypeListFix>Fish Table Type List Fix</KebabTweaks.Patch.FishTableTypeListFix>
+  <KebabTweaks.Patch.FishTableTypeListFix.Tooltip>Защита от порчи type-list Performance Fish ListerThings.</KebabTweaks.Patch.FishTableTypeListFix.Tooltip>
+
+  <KebabTweaks.Patch.GetActiveRitualsFix>Get Active Rituals Fix</KebabTweaks.Patch.GetActiveRitualsFix>
+  <KebabTweaks.Patch.GetActiveRitualsFix.Tooltip>Возвращает свежий список из IdeoManager.GetActiveRituals.</KebabTweaks.Patch.GetActiveRitualsFix.Tooltip>
+
+  <KebabTweaks.Patch.GrowerCutTrees>Grower Cut Trees Patch</KebabTweaks.Patch.GrowerCutTrees>
+  <KebabTweaks.Patch.GrowerCutTrees.Tooltip>Отдельная фермерская под-работа: рубить деревья в зонах выращивания перед посевом.</KebabTweaks.Patch.GrowerCutTrees.Tooltip>
+
+  <KebabTweaks.Patch.StartingCorpsesNoHaul>Starting Corpses Patch</KebabTweaks.Patch.StartingCorpsesNoHaul>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>На карте новой колонии трупы на земле помечаются, чтобы колонисты не таскали их издалека. Один раз для новой колонии, не при загрузке сохранения. По умолчанию их просто не носят на склад.</KebabTweaks.Patch.StartingCorpsesNoHaul.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode>Режим ограничения</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>Вместо этого запретить трупы: колонисты не будут с ними взаимодействовать, пока вы их не разрешите.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode1.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>И не носить на склад, и запретить.</KebabTweaks.Patch.StartingCorpsesNoHaul.Mode2.Tooltip>
+  <KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>Стандартное поведение</KebabTweaks.Patch.StartingCorpsesNoHaul.ModeX.Tooltip>
+
+  <KebabTweaks.Patch.IdleErrorWanderFix>Idle Error Wander Fix</KebabTweaks.Patch.IdleErrorWanderFix>
+  <KebabTweaks.Patch.IdleErrorWanderFix.Tooltip>Исправляет IdleError wait-job, когда wander под lord не находит цель.</KebabTweaks.Patch.IdleErrorWanderFix.Tooltip>
+
+  <KebabTweaks.Patch.AllowToolHaulUrgentlyNreFix>Allow Tool Haul Urgently NRE Fix</KebabTweaks.Patch.AllowToolHaulUrgentlyNreFix>
+  <KebabTweaks.Patch.AllowToolHaulUrgentlyNreFix.Tooltip>Защита Allow Tool HaulUrgentlyCacheHandler, когда designationManager карты null в HugsLib FixedUpdate.</KebabTweaks.Patch.AllowToolHaulUrgentlyNreFix.Tooltip>
+
+  <KebabTweaks.Patch.DubsAnalyzerBeginUpdateFix>Dubs Analyzer BeginUpdate Fix</KebabTweaks.Patch.DubsAnalyzerBeginUpdateFix>
+  <KebabTweaks.Patch.DubsAnalyzerBeginUpdateFix.Tooltip>Закрывает застрявший цикл Dubs Performance Analyzer до CRITICAL BeginUpdate (часто при открытии UI анализатора).</KebabTweaks.Patch.DubsAnalyzerBeginUpdateFix.Tooltip>
+
+  <KebabTweaks.Patch.DebugLogSplitterDragFix>Debug Log Splitter Drag Fix</KebabTweaks.Patch.DebugLogSplitterDragFix>
+  <KebabTweaks.Patch.DebugLogSplitterDragFix.Tooltip>Сбрасывает застрявший drag сплиттера стека Debug Log после Alt+Tab, если ЛКМ уже не зажата.</KebabTweaks.Patch.DebugLogSplitterDragFix.Tooltip>
+
+  <KebabTweaks.Patch.LowTpsPawnDump>Low TPS Pawn Dump Patch</KebabTweaks.Patch.LowTpsPawnDump>
+  <KebabTweaks.Patch.LowTpsPawnDump.Tooltip>Пишет в лог задачи пешек, когда экранный TPS HSK падает ниже порога.</KebabTweaks.Patch.LowTpsPawnDump.Tooltip>
+
+  <KebabTweaks.Patch.IdleWorkSearchCooldown>Idle Work Search Cooldown Patch</KebabTweaks.Patch.IdleWorkSearchCooldown>
+  <KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>Назначает дополнительную задержку на поиск работы незанятому колонисту. Функция призвана уменьшить нагрузку при большом количестве незанятых колонистов. По умолчанию значение задержки 6000, что равняется 1/10 игрового дня - так пешка будет проходить по тяжелому списку всех своих работ не больше 10 раз в день.</KebabTweaks.Patch.IdleWorkSearchCooldown.Tooltip>
+
+  <KebabTweaks.Patch.AllowedAreaLock>Allowed Area Lock Patch</KebabTweaks.Patch.AllowedAreaLock>
+  <KebabTweaks.Patch.AllowedAreaLock.Tooltip>Запрещает колонистам прокладывать путь за пределами назначенной зоны. Призыв колониста, нервный срыв и другие исключения по-прежнему позволяют выйти.</KebabTweaks.Patch.AllowedAreaLock.Tooltip>
+  <AllowedAreaLock.FleeAttack>Игнорировать реакции колонистов на угрозу</AllowedAreaLock.FleeAttack>
+  <AllowedAreaLock.FleeAttackTooltip>Любая реакция на угрозу, назначенная колонистам, не позволит выйти из назначенной зоны.</AllowedAreaLock.FleeAttackTooltip>
+  <AllowedAreaLock.Achtung>Учитывать приказы Achtung</AllowedAreaLock.Achtung>
+  <AllowedAreaLock.AchtungTooltip>Пока выполняется принудительный приказ Achtung, колонист может выходить из зоны до конца этого приказа.</AllowedAreaLock.AchtungTooltip>
+
+  <KebabTweaks.Patch.ParanoidPerfectionist>Paranoid Perfectionist Patch</KebabTweaks.Patch.ParanoidPerfectionist>
+  <KebabTweaks.Patch.ParanoidPerfectionist.Tooltip>Когда одна и та же ошибка повторяется снова и снова, мод, из-за которого она возникает, выключается к следующему запуску. Текущая сессия продолжается. В лог пишется жёлтое предупреждение. Базовая игра, её дополнения, Core SK, Combat Extended, Harmony и HugsLib остаются включены. Одна ошибка или много разных ошибок мод не выключают.</KebabTweaks.Patch.ParanoidPerfectionist.Tooltip>
+  <ParanoidPerfectionist.CatchCritical>Отлавливать и отключать критические несовместимости</ParanoidPerfectionist.CatchCritical>
+  <ParanoidPerfectionist.CatchCriticalTooltip>После 20 одинаковых исключений подряд этот мод выключается к следующему запуску.</ParanoidPerfectionist.CatchCriticalTooltip>
+  <ParanoidPerfectionist.CatchAny>Отлавливать и отключать любой мод, вызывающий ошибку</ParanoidPerfectionist.CatchAny>
+  <ParanoidPerfectionist.CatchAnyTooltip>После 8 одинаковых ошибок подряд этот мод выключается к следующему запуску. Одна ошибка мод не выключает.</ParanoidPerfectionist.CatchAnyTooltip>
+
+  <KebabTweaks.Patch.DrillLimit>Drill Limit Patch</KebabTweaks.Patch.DrillLimit>
+  <KebabTweaks.Patch.DrillLimit.Tooltip>Позволяет задать предмет в «{0}» отдельно от «{1}» в буровых установках.</KebabTweaks.Patch.DrillLimit.Tooltip>
+
+  <KebabTweaks.Patch.PtgMedicalCare>PTG Medical Care Fix</KebabTweaks.Patch.PtgMedicalCare>
+  <KebabTweaks.Patch.PtgMedicalCare.Tooltip>Исправляет IndexOutOfRange заголовка MedicalCare при расширенных категориях медицины.</KebabTweaks.Patch.PtgMedicalCare.Tooltip>
+
+  <KebabTweaks.Patch.SeedsPleaseSowFix>SeedsPlease Sow Fix</KebabTweaks.Patch.SeedsPleaseSowFix>
+  <KebabTweaks.Patch.SeedsPleaseSowFix.Tooltip>Колонисты не сажают в зоне выращивания, если посев там выключен, даже когда рядом зона с той же культурой и включённым посевом. Также исправляет NRE TargetB в SeedsPlease и clamp toil SowWithSeeds.</KebabTweaks.Patch.SeedsPleaseSowFix.Tooltip>
+
+  <KebabTweaks.Patch.TakeFromMending>Take From Mending Fix</KebabTweaks.Patch.TakeFromMending>
+  <KebabTweaks.Patch.TakeFromMending.Tooltip>Исправляет кнопку Take from для MendAndRecycle / заданий.</KebabTweaks.Patch.TakeFromMending.Tooltip>
+
+  <KebabTweaks.Patch.TradeCaravanLordFix>Trade Caravan Lord Fix</KebabTweaks.Patch.TradeCaravanLordFix>
+  <KebabTweaks.Patch.TradeCaravanLordFix.Tooltip>Исправляет NRE TradeWithColony / FindTrader / гигиену stamp.</KebabTweaks.Patch.TradeCaravanLordFix.Tooltip>
+
+  <KebabTweaks.Patch.TraderCaravanStayFix>Trader Caravan Stay Fix</KebabTweaks.Patch.TraderCaravanStayFix>
+  <KebabTweaks.Patch.TraderCaravanStayFix.Tooltip>Если торговому каравану негде подождать у поселения, он остаётся на карте там, где появился, и не уходит за край сразу.</KebabTweaks.Patch.TraderCaravanStayFix.Tooltip>
+
+  <KebabTweaks.Patch.RatkinMercenaryAgeFix>Ratkin Mercenary Age Fix</KebabTweaks.Patch.RatkinMercenaryAgeFix>
+  <KebabTweaks.Patch.RatkinMercenaryAgeFix.Tooltip>Наёмники в караване крысиного отряда приходят взрослыми. Пропадают красные ошибки про их возраст и про одежду, которую им нельзя надеть.</KebabTweaks.Patch.RatkinMercenaryAgeFix.Tooltip>
+
+  <KebabTweaks.Patch.CompressibleOverlapFix>Overlapping Save Objects Fix</KebabTweaks.Patch.CompressibleOverlapFix>
+  <KebabTweaks.Patch.CompressibleOverlapFix.Tooltip>Если несколько окаменелостей, камней или похожих объектов занимают одну клетку, при каждом сохранении в лог пишется ошибка. На новых картах такие объекты больше не ставятся друг на друга. В уже созданном поселении лишние переносятся на свободную клетку рядом или удаляются, если места нет.</KebabTweaks.Patch.CompressibleOverlapFix.Tooltip>
+
+  <KebabTweaks.Patch.ApparelPolicyLoad>Apparel Policy Load Patch</KebabTweaks.Patch.ApparelPolicyLoad>
+  <KebabTweaks.Patch.ApparelPolicyLoad.Tooltip>При загрузке сохранённой политики одежды через Save Storage Settings создаёт новую политику с именем файла вместо перезаписи выбранной.</KebabTweaks.Patch.ApparelPolicyLoad.Tooltip>
+
+  <KebabTweaks.Patch.BillRenamePrefill>Bill Rename Prefill Patch</KebabTweaks.Patch.BillRenamePrefill>
+  <KebabTweaks.Patch.BillRenamePrefill.Tooltip>Подставляет текущее имя работы в диалог переименования Better Workbench Management и выделяет весь текст.</KebabTweaks.Patch.BillRenamePrefill.Tooltip>
+
+  <KebabTweaks.Patch.NumbersLoadDefaultFallback>Numbers Load Default Patch</KebabTweaks.Patch.NumbersLoadDefaultFallback>
+  <KebabTweaks.Patch.NumbersLoadDefaultFallback.Tooltip>Во вкладке «Цифры» пункт «Шаблоны» → «Загрузить шаблон по умолчанию» восстанавливает набор колонок со старта игры, если для этого типа пешек ещё нет сохранённого шаблона по умолчанию. Если уже выбран «Установить текущий шаблон по умолчанию», загружается он.</KebabTweaks.Patch.NumbersLoadDefaultFallback.Tooltip>
+
+  <KebabTweaks.Patch.StorageSettingsAllowedToAcceptFix>Storage AllowedToAccept Fix</KebabTweaks.Patch.StorageSettingsAllowedToAcceptFix>
+  <KebabTweaks.Patch.StorageSettingsAllowedToAcceptFix.Tooltip>Защищает StorageSettings.AllowedToAccept при null filter/parent.</KebabTweaks.Patch.StorageSettingsAllowedToAcceptFix.Tooltip>
+
+  <KebabTweaks.Patch.SaveSettingsLoadFix>Save Settings Load Fix</KebabTweaks.Patch.SaveSettingsLoadFix>
+  <KebabTweaks.Patch.SaveSettingsLoadFix.Tooltip>При загрузке сохранённого списка заданий через Save Storage Settings пешка может взять материалы у станка - и они пропадают, вместо того чтобы началась работа. В устаревшем файле часть рецептов может уже не существовать. Фикс оставляет загруженные задания рабочими у станка, пропускает исчезнувшие рецепты и предупреждает, если могли быть загружены не все настройки.</KebabTweaks.Patch.SaveSettingsLoadFix.Tooltip>
+  <KebabTweaks.SaveSettingsLoad.PartialLoadWarning>Часть записей из этого файла пропущена. Могли быть загружены не все настройки.</KebabTweaks.SaveSettingsLoad.PartialLoadWarning>
+
+  <KebabTweaks.Patch.HospitalityGuestApparelOptimizeFix>Hospitality Guest Apparel Optimize Fix</KebabTweaks.Patch.HospitalityGuestApparelOptimizeFix>
+  <KebabTweaks.Patch.HospitalityGuestApparelOptimizeFix.Tooltip>Исправляет NRE optimize guest apparel Hospitality при битых записях одежды.</KebabTweaks.Patch.HospitalityGuestApparelOptimizeFix.Tooltip>
+
+  <KebabTweaks.Patch.TribalLeaderFix>Tribal Leader Fix</KebabTweaks.Patch.TribalLeaderFix>
+  <KebabTweaks.Patch.TribalLeaderFix.Tooltip>При создании мира у племенных фракций (особенно неандертальцев) может не появиться вождь - фракция ломается. Фикс не даёт требованиям Combat Extended к ближнему бою блокировать неандертальских вождей, не сажает пацифистские истории жизни на боевых вождей и повторяет создание вождя, если игра его всё равно не сделала.</KebabTweaks.Patch.TribalLeaderFix.Tooltip>
+
+  <KebabTweaks.Patch.CraftStuffFix>Craft Stuff Fix</KebabTweaks.Patch.CraftStuffFix>
+  <KebabTweaks.Patch.CraftStuffFix.Tooltip>Если в рецепте нужен и материал изделия, и дополнительные ингредиенты, игра может взять дополнительный ингредиент как материал. Фикс всегда берёт материал, из которого изделие вообще можно сделать.</KebabTweaks.Patch.CraftStuffFix.Tooltip>
+
+  <KebabTweaks.Patch.StartingPawnChildAgeFix>Starting Pawn Child Age Fix</KebabTweaks.Patch.StartingPawnChildAgeFix>
+  <KebabTweaks.Patch.StartingPawnChildAgeFix.Tooltip>Если на экране стартовых колонистов переключить взрослого на ребёнка, игра может не подобрать возраст и показать ошибку. Типы поселенцев заданы как взрослые, поэтому детский возраст не принимается. Фикс выбирает допустимый детский возраст, чтобы колониста можно было создать.</KebabTweaks.Patch.StartingPawnChildAgeFix.Tooltip>
+
+  <KebabTweaks.Patch.StartingPawnNameFix>Starting Pawn Name Fix</KebabTweaks.Patch.StartingPawnNameFix>
+  <KebabTweaks.Patch.StartingPawnNameFix.Tooltip>У стартового колониста может оказаться только прозвище. Игра не даст основать колонию, пока у каждого не будет имени и фамилии - в том числе у оставленных. Фикс заполняет пустые поля из прозвища при создании и перегенерации.</KebabTweaks.Patch.StartingPawnNameFix.Tooltip>
+
+  <KebabTweaks.Patch.AnomalyEspFleeFix>Anomaly Injured Fleeing Fix</KebabTweaks.Patch.AnomalyEspFleeFix>
+  <KebabTweaks.Patch.AnomalyEspFleeFix.Tooltip>Существа Anomaly, которые никогда не сбегают, все равно могут выводить сообщение о побеге. Фикс убирает это ложное уведомление.</KebabTweaks.Patch.AnomalyEspFleeFix.Tooltip>
+
+  <KebabTweaks.Patch.StratumSolarRoofEnergyTabFix>Stratum Solar Roof Energy Tab Fix</KebabTweaks.Patch.StratumSolarRoofEnergyTabFix>
+  <KebabTweaks.Patch.StratumSolarRoofEnergyTabFix.Tooltip>Вкладка энергии считает выработку только по зданиям. Солнечная крыша Stratum заряжает батареи, но это не учитывается в списке. Фикс добавляет крыши одной строкой выработки.</KebabTweaks.Patch.StratumSolarRoofEnergyTabFix.Tooltip>
+
+  <KebabTweaks.Patch.ArchitectInfoBoxFpsFix>Architect Info Box Frame Rate Fix</KebabTweaks.Patch.ArchitectInfoBoxFpsFix>
+  <KebabTweaks.Patch.ArchitectInfoBoxFpsFix.Tooltip>Выбор постройки с длинным описанием может снизить число кадров, пока эта постройка выбрана. Укороченное описание остаётся тем же.</KebabTweaks.Patch.ArchitectInfoBoxFpsFix.Tooltip>
+
+  <KebabTweaks.Patch.RimatomicsHelFpsFix>High-Energy Laser Frame Rate Fix</KebabTweaks.Patch.RimatomicsHelFpsFix>
+  <KebabTweaks.Patch.RimatomicsHelFpsFix.Tooltip>Включённый высокоэнергетический лазер может оставлять колонию медленной, даже когда небо пустое. Миномётные снаряды, метеоры и стальной дождь он по-прежнему сбивает.</KebabTweaks.Patch.RimatomicsHelFpsFix.Tooltip>
+
+  <KebabTweaks.Patch.AndroidEnlightenFix>Android Lighting Environment Patch</KebabTweaks.Patch.AndroidEnlightenFix>
+  <KebabTweaks.Patch.AndroidEnlightenFix.Tooltip>В ярком или тёмном освещении колонисты получают эффект, который влияет на зрение - не действует на Андроидов. Этот патч позволяет Андроидам получать эффекты от освещения.\n\nОтключите, если считаете, что зрение у Андроидов должно отличаться от органических рас.</KebabTweaks.Patch.AndroidEnlightenFix.Tooltip>
+
+  <KebabTweaks.Patch.ArchitectSearchResearch>Architect Search Patch</KebabTweaks.Patch.ArchitectSearchResearch>
+  <KebabTweaks.Patch.ArchitectSearchResearch.Tooltip>Поиск архитектора подсвечивает вкладку только если в ней есть проект, который вы видите. Проект не находится поиском, пока его исследование не закрыто. В режиме разработчика и в режиме бога находятся все проекты.</KebabTweaks.Patch.ArchitectSearchResearch.Tooltip>
+
+  <KebabTweaks.Patch.MonumentMaterialOnMap>Monument Material Patch</KebabTweaks.Patch.MonumentMaterialOnMap>
+  <KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>При выборе материалов монумента пол или материал скрывается, если каждого нужного предмета на карте нет совсем. Если есть хотя бы один из нужных предметов, вариант остаётся в списке, даже когда этого не хватает на одну клетку.</KebabTweaks.Patch.MonumentMaterialOnMap.Tooltip>
+
+  <KebabTweaks.Patch.WorkTabSearch>Work Tab Search Patch</KebabTweaks.Patch.WorkTabSearch>
+  <KebabTweaks.Patch.WorkTabSearch.Tooltip>На вкладке Работа набранный текст скрывает столбцы работ, которые ему не соответствуют. Столбец работы остаётся, если совпало его название, текст при наведении или одна из подработ. Столбцы, которые не являются работой, остаются видимыми.</KebabTweaks.Patch.WorkTabSearch.Tooltip>
+  <KebabTweaks.WorkTabSearch.ClearHotkey>Добавить горячие клавиши на обнуление приоритета поселенца или работы</KebabTweaks.WorkTabSearch.ClearHotkey>
+  <KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>Добавляет комбинацию Ctrl+ПКМ, которая работает только при наведении на колониста поселения или столбец работы во вкладке «Работа», убирая все приоритеты. Также добавляет строку в подсказку к заголовкам Work Tab.</KebabTweaks.WorkTabSearch.ClearHotkey.Tooltip>
+  <KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>Ctrl+ПКМ удалит приоритет с этого столбца или строки</KebabTweaks.WorkTabSearch.ClearHotkey.TipLine>
+  <KebabTweaks.WorkTabSearch.ScrollHotkey>Исправить нерабочие горячие клавиши</KebabTweaks.WorkTabSearch.ScrollHotkey>
+  <KebabTweaks.WorkTabSearch.ScrollHotkey.Tooltip>Возвращает работоспособность комбинаций Shift+прокрутка при наведении на колониста поселения или заголовок работы. Также отменяет необходимость зажимать Shift при прокрутке таблицы вбок во вкладке «Работа».</KebabTweaks.WorkTabSearch.ScrollHotkey.Tooltip>
+
+  <KebabTweaks.CompatibilityPatches>Патчи совместимости</KebabTweaks.CompatibilityPatches>
+  <KebabTweaks.Patch.WikiRim>ComP: [O21] WikiRim (Continued)</KebabTweaks.Patch.WikiRim>
+  <KebabTweaks.Patch.WikiRim.PackageSuffix>Mlie.WikiRim</KebabTweaks.Patch.WikiRim.PackageSuffix>
+  <KebabTweaks.Patch.WikiRim.PackageSuffixTooltip>Патч применяется исключительно к этому моду по соответствию в ModsConfig.xml.</KebabTweaks.Patch.WikiRim.PackageSuffixTooltip>
+  <KebabTweaks.WikiRim.MultilingualSearch>Включить мультиязыковой поиск</KebabTweaks.WikiRim.MultilingualSearch>
+  <KebabTweaks.WikiRim.MultilingualSearch.Tooltip>Поле поиска WikiRim находит элемент и по английскому, и по русскому символу.</KebabTweaks.WikiRim.MultilingualSearch.Tooltip>
+
+  <KebabTweaks.Patch.CombatExtended>Leave Idle Gun Patch</KebabTweaks.Patch.CombatExtended>
+  <KebabTweaks.Patch.CombatExtended.Tooltip>Ванильное поведение: Если колонисту назначен приказ «Занять» на орудие, то он не уходит с него без обратного приказа.
+
+Если этот патч включён, тогда колонист может уйти самостоятельно, если следующие условия выполнены:
+1. Орудие не находит цель по истечении задержки.
+2. Колонист не в режиме призыва игроком.
+3. На орудии не активен приказ «Остановить огонь».</KebabTweaks.Patch.CombatExtended.Tooltip>
+  <KebabTweaks.CombatExtended.LeaveGun>Задержка перед уходом (в тиках)</KebabTweaks.CombatExtended.LeaveGun>
+  <KebabTweaks.CombatExtended.IgnoreHoldFire>Игнорировать «Остановить огонь»</KebabTweaks.CombatExtended.IgnoreHoldFire>
+  <KebabTweaks.CombatExtended.IgnoreHoldFire.Tooltip>Отключает условие "3. На орудии не активен приказ «Остановить огонь»"</KebabTweaks.CombatExtended.IgnoreHoldFire.Tooltip>
+
+  <KebabTweaks.Patch.MapPreviewRngBaselineFix>Map Preview RNG Baseline Fix</KebabTweaks.Patch.MapPreviewRngBaselineFix>
+  <KebabTweaks.Patch.MapPreviewRngBaselineFix.Tooltip>Убирает ложные Error точности Map Preview при плавающем vanilla RNG baseline HSK 1.6 Alpha и синхронизирует SkipIterations превью с измеренным значением.</KebabTweaks.Patch.MapPreviewRngBaselineFix.Tooltip>
+
+  <KebabTweaks.Patch.UnifiedXmlPathFix>Unified Xml Path Fix</KebabTweaks.Patch.UnifiedXmlPathFix>
+  <KebabTweaks.Patch.UnifiedXmlPathFix.Tooltip>Переписывает относительные пути ./Mods Unified Xml Export на GenFilePaths.ModsFolderPath при запуске через HSK Launcher.</KebabTweaks.Patch.UnifiedXmlPathFix.Tooltip>
+
+  <KebabTweaks.Patch.MainMenuBgFitFix>Main Menu Background Fit Fix</KebabTweaks.Patch.MainMenuBgFitFix>
+  <KebabTweaks.Patch.MainMenuBgFitFix.Tooltip>Исправляет обрезание анимированного фона RimThemesLite на главном меню при UI Scale &gt; 1.</KebabTweaks.Patch.MainMenuBgFitFix.Tooltip>
+
+  <KebabTweaks.Patch.RimatomicsGuidancePanelFix>Rimatomics Guidance Panel Fix</KebabTweaks.Patch.RimatomicsGuidancePanelFix>
+  <KebabTweaks.Patch.RimatomicsGuidancePanelFix.Tooltip>Исправляет панель исследований Rimatomics для проектов без иконок разблокировок (Guidance System): рисуются шаги и кнопки, прекращается спам BeginScrollView/EndScrollView.</KebabTweaks.Patch.RimatomicsGuidancePanelFix.Tooltip>
+
+  <KebabTweaks.Patch.ToggleableReadoutsGuiFix>Resource Readout Fix</KebabTweaks.Patch.ToggleableReadoutsGuiFix>
+  <KebabTweaks.Patch.ToggleableReadoutsGuiFix.Tooltip>На RimWorld 1.7 список ресурсов справа на карте перестаёт рисоваться каждый кадр, и остальной интерфейс этого кадра не дорисовывается. Фикс снова рисует список, его иконки и кнопки категорий.</KebabTweaks.Patch.ToggleableReadoutsGuiFix.Tooltip>
+
+  <KebabTweaks.Patch.DiseaseComplicationFix>Disease Complication Fix</KebabTweaks.Patch.DiseaseComplicationFix>
+  <KebabTweaks.Patch.DiseaseComplicationFix.Tooltip>Тяжёлый грипп, чума, малярия, сонная болезнь или раневая инфекция не переходят в пневмонию, сепсис и отёк лёгких. Фикс позволяет этим осложнениям появиться, когда болезнь уже достаточно сильная.</KebabTweaks.Patch.DiseaseComplicationFix.Tooltip>
+
+  <KebabTweaks.Patch.TraitGainFix>Trait Gain Fix</KebabTweaks.Patch.TraitGainFix>
+  <KebabTweaks.Patch.TraitGainFix.Tooltip>Человеческое мясо не делало поселенца каннибалом, долгое хорошее или плохое настроение не меняло характер, и случайная черта не появлялась. С этим фиксом такие черты снова могут появиться, и колония получает письмо, когда это случается.</KebabTweaks.Patch.TraitGainFix.Tooltip>
+
+  <KebabTweaks.Patch.SoldPawnExitGoodwillFix>Sold Prisoner Relations Fix</KebabTweaks.Patch.SoldPawnExitGoodwillFix>
+  <KebabTweaks.Patch.SoldPawnExitGoodwillFix.Tooltip>Вылеченный пленник, проданный торговцу, всё ещё повышает отношения с фракцией торговца, когда этот караван уходит с карты. Сборщик подати по-прежнему даёт честь за пленника. Этот фикс убирает эту лишнюю прибавку к отношениям. Отпуск пленника по-прежнему повышает отношения с фракцией пленника.</KebabTweaks.Patch.SoldPawnExitGoodwillFix.Tooltip>
+
+  <KebabTweaks.Patch.FactionBombardmentOneSideFix>Faction Bombardment One Side</KebabTweaks.Patch.FactionBombardmentOneSideFix>
+  <KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>Исправляет ошибку Factional War, когда событие «Фракционная бомбардировка» не могла правильно собрать группы для сражения.</KebabTweaks.Patch.FactionBombardmentOneSideFix.Tooltip>
+  <KebabTweaks.Patch.TurretUndraftLastShotFix>Turret Undraft Last Shot Fix</KebabTweaks.Patch.TurretUndraftLastShotFix>
+  <KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>Исправляет поведение, при котором колонисты могли отправлять дополнительный снаряд при отмене приказа на управление статичным орудием, в том числе игнорируя приказ «Остановить огонь».</KebabTweaks.Patch.TurretUndraftLastShotFix.Tooltip>
+
+  <KebabTweaks.Patch.HugsLibLogPathFix>Log Copy Fix</KebabTweaks.Patch.HugsLibLogPathFix>
+  <KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>Исправляет ошибку, при которой лог формируется неправильно и не копируется в буфер обмена.</KebabTweaks.Patch.HugsLibLogPathFix.Tooltip>
+
+  <KebabTweaks.Patch.WikiRimRecipeCountFix>WikiRim Recipe Count Fix</KebabTweaks.Patch.WikiRimRecipeCountFix>
+  <KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>На страницах рецептов количество прилипает к названию продукта, например стальx1. Фикс ставит пробел перед количеством.</KebabTweaks.Patch.WikiRimRecipeCountFix.Tooltip>
+
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix>Terrain Under Buildings Fix</KebabTweaks.Patch.TerrainUnderBuildingsFix>
+  <KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>Исправляет возможность терраформировать поверхность в другую, не способную выдерживать уже стоящую на этой клетке постройку.</KebabTweaks.Patch.TerrainUnderBuildingsFix.Tooltip>
+
+  <KebabTweaks.Patch.HandlerFoodDropFix>Handler Food Drop Fix</KebabTweaks.Patch.HandlerFoodDropFix>
+  <KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>Исправляет ошибку с подбором корма у животноводов.</KebabTweaks.Patch.HandlerFoodDropFix.Tooltip>
+
+  <KebabTweaks.Patch.RoofDamageAndFireFix>Roof Damage And Fire Fix</KebabTweaks.Patch.RoofDamageAndFireFix>
+  <KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>При выключенном Enable damage крыша всё равно теряет прочность, и выстрелы всё равно её поджигают. Фикс оставляет прочность крыши. Выключенный Enable roof fires не даёт новому пожару крыши начаться и тушит уже горящий.</KebabTweaks.Patch.RoofDamageAndFireFix.Tooltip>
+  <KebabTweaks.Patch.CraftableArmorsResearchFix>Craftable Armors Research Fix</KebabTweaks.Patch.CraftableArmorsResearchFix>
+  <KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>Во вкладке технологий указаны одежда и броня, которые нельзя изготовить, пока HMC craftable all armors выключен. Фикс убирает эти строки.</KebabTweaks.Patch.CraftableArmorsResearchFix.Tooltip>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>Skyfaller Open Landing Fix</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix>
+  <KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>Исправляет лишний урон по области, когда объекты падают в открытую клетку без крыши.</KebabTweaks.Patch.SkyfallerOpenLandingRoofFix.Tooltip>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix>Logging Wood Leave Fix</KebabTweaks.Patch.LoggingWoodLeaveFix>
+  <KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>Исправляет рейд лесорубов, которые не забирают дерево после рубки.</KebabTweaks.Patch.LoggingWoodLeaveFix.Tooltip>
+  <KebabTweaks.Patch.ThickRoofRepairFix>Thick Roof Repair Fix</KebabTweaks.Patch.ThickRoofRepairFix>
+  <KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>Исправляет поведение, при котором колонисты чинят уже целую крышу.</KebabTweaks.Patch.ThickRoofRepairFix.Tooltip>
+  <KebabTweaks.Patch.PrisonerCaravanWeaponFix>Prisoner Caravan Weapon Fix</KebabTweaks.Patch.PrisonerCaravanWeaponFix>
+  <KebabTweaks.Patch.PrisonerCaravanWeaponFix.Tooltip>Исправляет поведение, при котором пленные берут оружие, когда их добавляют в караван.</KebabTweaks.Patch.PrisonerCaravanWeaponFix.Tooltip>
+  <KebabTweaks.Patch.FishingBaitPickupFix>Fishing Bait Pickup Fix</KebabTweaks.Patch.FishingBaitPickupFix>
+  <KebabTweaks.Patch.FishingBaitPickupFix.Tooltip>Исправляет поведение, при котором колонист стоит у наживки, берёт её и кладёт обратно.</KebabTweaks.Patch.FishingBaitPickupFix.Tooltip>
+  <KebabTweaks.Patch.LocksPetDoorFix>Pets Door Fix</KebabTweaks.Patch.LocksPetDoorFix>
+  <KebabTweaks.Patch.LocksPetDoorFix.Tooltip>Исправляет поведение, при котором крупное животное поселения проходит через дверь, когда на двери установлен режим «Дверь для питомцев», что разрешает животное не больше среднего размера (0.86).</KebabTweaks.Patch.LocksPetDoorFix.Tooltip>
+  <KebabTweaks.Patch.FormingCaravanDoorFix>Forming Caravan Door Fix</KebabTweaks.Patch.FormingCaravanDoorFix>
+  <KebabTweaks.Patch.FormingCaravanDoorFix.Tooltip>Исправляет поведение, при котором животное проходит через дверь во время сбора каравана, даже если дверь закрыта для животных режимом Locks.</KebabTweaks.Patch.FormingCaravanDoorFix.Tooltip>
+  <KebabTweaks.Patch.CellDoorFix>Cell Door Fix</KebabTweaks.Patch.CellDoorFix>
+  <KebabTweaks.Patch.CellDoorFix.Tooltip>Исправляет поведение, при котором животное, которое не проходит через ограду, само открывает дверь камеры.</KebabTweaks.Patch.CellDoorFix.Tooltip>
+  <KebabTweaks.Patch.DevToolbarIconFix>Dev Toolbar Icon Fix</KebabTweaks.Patch.DevToolbarIconFix>
+  <KebabTweaks.Patch.DevToolbarIconFix.Tooltip>Исправляет ширину верхней панели режима разработчика.</KebabTweaks.Patch.DevToolbarIconFix.Tooltip>
+
+  <KebabTweaks.Patch.BurnWeaponBillFix>Burn Weapon Bill Fix</KebabTweaks.Patch.BurnWeaponBillFix>
+  <KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>Задания «сжечь оружие», «сжечь одежду» и «сжечь наркотики» на горне, крематории, костре или яме для сжигания могут висеть без работы, даже если вещи на складе и радиус поиска задан. Фильтр эти вещи всё равно показывает. Красное число ингредиентов рядом с объёмом работ считает складские материалы и не учитывает оружие; из‑за него задание не считается пустым. Фикс даёт колонистам, которые уже работают на этих постройках, брать задания на сжигание.</KebabTweaks.Patch.BurnWeaponBillFix.Tooltip>
+
+  <KebabTweaks.Patch.BreachAxeWorkAmountFix>Breach Axe Work Amount Fix</KebabTweaks.Patch.BreachAxeWorkAmountFix>
+  <KebabTweaks.Patch.BreachAxeWorkAmountFix.Tooltip>У задания «изготовить штурмовой топор» объём работ может быть 1, поэтому ковка заканчивается почти сразу. У оружия пропало обычное время ковки. Фикс возвращает нормальный объём работ для этого задания.</KebabTweaks.Patch.BreachAxeWorkAmountFix.Tooltip>
+
+  <KebabTweaks.Patch.RawFungusBillFix>Raw Fungus Bill Fix</KebabTweaks.Patch.RawFungusBillFix>
+  <KebabTweaks.Patch.RawFungusBillFix.Tooltip>Задания, которым нужны грибы («Получить дрожжи», грибные блюда), не берут обычные «Грибы», даже если справа в списке виден складской счёт. Другие виды грибов по-прежнему подходят. Фикс относит обычные грибы к той же группе, что и эти задания.</KebabTweaks.Patch.RawFungusBillFix.Tooltip>
+
+  <KebabTweaks.Patch.UfFillExtraIngredientsFix>Fermenter Fill Amounts Fix</KebabTweaks.Patch.UfFillExtraIngredientsFix>
+  <KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>Позволяет грузчикам (в том числе грузовому дрону) завершать загрузку ферментера, даже если они могут нести больше, чем нужно заданию. Если включено «Переносить только норму задания», лишнее остаётся в складе, откуда его взяли. Если выключено - лишнее остаётся на земле у ферментера. Без фикса грузчик подходит, ничего не делает и пробует снова.</KebabTweaks.Patch.UfFillExtraIngredientsFix.Tooltip>
+  <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickup>Переносить только норму задания</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickup>
+  <KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>Грузчик берёт только нужное количество для заполнения ферментера. Если выключить, берёт весь стак.</KebabTweaks.Patch.UfFillExtraIngredientsFix.CapPickupTooltip>
+
+  <KebabSwitches.EnableLogging>Включить логирование</KebabSwitches.EnableLogging>
+  <KebabSwitches.IgnoreAll>Игнорировать все</KebabSwitches.IgnoreAll>
+  <KebabSwitches.IgnoreAll.ConfirmOn>Включить все пункты</KebabSwitches.IgnoreAll.ConfirmOn>
+  <KebabSwitches.IgnoreAll.ConfirmOff>Отключить все пункты</KebabSwitches.IgnoreAll.ConfirmOff>
+  <KebabSwitches.SectionMaster.Tooltip>Включает или выключает все пункты этого списка.</KebabSwitches.SectionMaster.Tooltip>
+  <KebabSwitches.Search.NoMatches>Не найдено</KebabSwitches.Search.NoMatches>
+  <KebabSwitches.ScreenMessagesHeader>Сообщения (лента слева вверху)</KebabSwitches.ScreenMessagesHeader>
+  <KebabSwitches.Ignore.FilledTheMap>Игнорировать «Карта заполнена»</KebabSwitches.Ignore.FilledTheMap>
+  <KebabSwitches.Ignore.GaveBirth>Игнорировать «Поселенец родил»</KebabSwitches.Ignore.GaveBirth>
+  <KebabSwitches.Ignore.AnimalIsPregnant>Игнорировать «Животное беременно»</KebabSwitches.Ignore.AnimalIsPregnant>
+  <KebabSwitches.Ignore.MiscarriedStarvation>Игнорировать «Выкидыш от голода»</KebabSwitches.Ignore.MiscarriedStarvation>
+  <KebabSwitches.Ignore.MiscarriedPoorHealth>Игнорировать «Выкидыш из-за плохого здоровья»</KebabSwitches.Ignore.MiscarriedPoorHealth>
+  <KebabSwitches.Ignore.SeasonBegun>Игнорировать «Начался новый сезон»</KebabSwitches.Ignore.SeasonBegun>
+  <KebabSwitches.Ignore.BillComplete>Игнорировать «Задача завершена»</KebabSwitches.Ignore.BillComplete>
+  <KebabSwitches.Ignore.FullyHealed>Игнорировать «Поселенец полностью здоров»</KebabSwitches.Ignore.FullyHealed>
+  <KebabSwitches.Ignore.SocialFight>Игнорировать «Социальная драка»</KebabSwitches.Ignore.SocialFight>
+  <KebabSwitches.Ignore.ShipChunkDrop>Игнорировать «Обломки корабля»</KebabSwitches.Ignore.ShipChunkDrop>
+  <KebabSwitches.Ignore.StruckMineable>Игнорировать «Мы обнаружили»</KebabSwitches.Ignore.StruckMineable>
+  <KebabSwitches.Ignore.BedLostAssignment>Игнорировать «Более не назначена»</KebabSwitches.Ignore.BedLostAssignment>
+  <KebabSwitches.Ignore.BedDestroyed>Игнорировать «Назначенная уничтожена»</KebabSwitches.Ignore.BedDestroyed>
+  <KebabSwitches.Ignore.SleepingPawnsWokenUp>Игнорировать «Пробудились»</KebabSwitches.Ignore.SleepingPawnsWokenUp>
+  <KebabSwitches.Ignore.NoLongerSocialFighting>Игнорировать «Прекратили драку»</KebabSwitches.Ignore.NoLongerSocialFighting>
+  <KebabSwitches.Ignore.NoLongerTargetedInsult>Игнорировать «Больше не оскорбляет»</KebabSwitches.Ignore.NoLongerTargetedInsult>
+  <KebabSwitches.Ignore.InsultingSpreeEnded>Игнорировать «Больше не оскорбляет всех»</KebabSwitches.Ignore.InsultingSpreeEnded>
+  <KebabSwitches.Ignore.TargetedInsultStreamEnded>Игнорировать «Прекращает поток оскорблений»</KebabSwitches.Ignore.TargetedInsultStreamEnded>
+  <KebabSwitches.Ignore.FoodBingeEnded>Игнорировать «Перестаёт объедаться»</KebabSwitches.Ignore.FoodBingeEnded>
+  <KebabSwitches.Ignore.NoLongerBingingOnDrug>Игнорировать «Прекратил употреблять»</KebabSwitches.Ignore.NoLongerBingingOnDrug>
+  <KebabSwitches.Ignore.BerserkEnded>Игнорировать «Ярость прошла»</KebabSwitches.Ignore.BerserkEnded>
+  <KebabSwitches.Ignore.FireStartingEnded>Игнорировать «Больше не поджигает»</KebabSwitches.Ignore.FireStartingEnded>
+  <KebabSwitches.Ignore.JailbreakerEnded>Игнорировать «Больше не подстрекает к побегу»</KebabSwitches.Ignore.JailbreakerEnded>
+  <KebabSwitches.Ignore.SlaughtererEnded>Игнорировать «Больше не убивает животных»</KebabSwitches.Ignore.SlaughtererEnded>
+  <KebabSwitches.Ignore.MurderousRageEnded>Игнорировать «Больше не испытывает гнев»</KebabSwitches.Ignore.MurderousRageEnded>
+  <KebabSwitches.Ignore.GiveUpReturned>Игнорировать «Возвращается в поселение»</KebabSwitches.Ignore.GiveUpReturned>
+  <KebabSwitches.Ignore.TantrumEnded>Игнорировать «Больше не бьётся в истерике»</KebabSwitches.Ignore.TantrumEnded>
+  <KebabSwitches.Ignore.RedirectedAnger>Игнорировать «Направляет свою ярость»</KebabSwitches.Ignore.RedirectedAnger>
+  <KebabSwitches.Ignore.SadisticRageEnded>Игнорировать «Прекращает издеваться»</KebabSwitches.Ignore.SadisticRageEnded>
+  <KebabSwitches.Ignore.CorpseObsessionEnded>Игнорировать «Больше не разоряет могилы»</KebabSwitches.Ignore.CorpseObsessionEnded>
+  <KebabSwitches.Ignore.WanderSadEnded>Игнорировать «Больше не грустит»</KebabSwitches.Ignore.WanderSadEnded>
+  <KebabSwitches.Ignore.HideInRoomEnded>Игнорировать «Больше не прячется в комнате»</KebabSwitches.Ignore.HideInRoomEnded>
+  <KebabSwitches.Ignore.PsychoticWanderEnded>Игнорировать «Больше не растерян»</KebabSwitches.Ignore.PsychoticWanderEnded>
+  <KebabSwitches.Ignore.ConfusedEnded>Игнорировать «Оправляется и возвращается»</KebabSwitches.Ignore.ConfusedEnded>
+  <KebabSwitches.Ignore.PanicFleeEnded>Игнорировать «Больше не паникует»</KebabSwitches.Ignore.PanicFleeEnded>
+  <KebabSwitches.Ignore.ManhunterEnded>Игнорировать «Агрессия проходит»</KebabSwitches.Ignore.ManhunterEnded>
+  <KebabSwitches.Ignore.NewBondRelation>Игнорировать «Новая привязанность»</KebabSwitches.Ignore.NewBondRelation>
+  <KebabSwitches.Ignore.NewBondRelationNewName>Игнорировать «Новая привязанность (с именем)»</KebabSwitches.Ignore.NewBondRelationNewName>
+  <KebabSwitches.Ignore.FoodPoisoning>Игнорировать «Пищевое отравление»</KebabSwitches.Ignore.FoodPoisoning>
+  <KebabSwitches.Ignore.RoamerLeaving>Игнорировать «Животное уходит бродить»</KebabSwitches.Ignore.RoamerLeaving>
+  <KebabSwitches.Ignore.HiveReproduced>Игнорировать "Улей насекомых расплодился."</KebabSwitches.Ignore.HiveReproduced>
+  <KebabSwitches.Ignore.TraderCaravanLeaving>Игнорировать «Торговый караван уходит»</KebabSwitches.Ignore.TraderCaravanLeaving>
+  <KebabSwitches.Ignore.TraderCaravanDismissed>Игнорировать «Торговый караван отпущен»</KebabSwitches.Ignore.TraderCaravanDismissed>
+  <KebabSwitches.Ignore.CompSpawnerSpawnedItem>Игнорировать «Произведён предмет»</KebabSwitches.Ignore.CompSpawnerSpawnedItem>
+  <KebabSwitches.Ignore.FishCaughtInTrap>Игнорировать «Рыба поймана в ловушку»</KebabSwitches.Ignore.FishCaughtInTrap>
+  <KebabSwitches.Ignore.PlantDiedOfCold>Игнорировать «Растение погибло от холода»</KebabSwitches.Ignore.PlantDiedOfCold>
+  <KebabSwitches.Ignore.PlantDiedOfRotUnharvested>Игнорировать «Растение погибло от старости»</KebabSwitches.Ignore.PlantDiedOfRotUnharvested>
+  <KebabSwitches.Ignore.PlantDiedOfRotLight>Игнорировать «Растение погибло на свету»</KebabSwitches.Ignore.PlantDiedOfRotLight>
+  <KebabSwitches.Ignore.PlantDiedOfRot>Игнорировать «Растение сгнило»</KebabSwitches.Ignore.PlantDiedOfRot>
+  <KebabSwitches.Ignore.PlantDiedOfPoison>Игнорировать «Растение погибло от яда»</KebabSwitches.Ignore.PlantDiedOfPoison>
+  <KebabSwitches.Ignore.PlantDiedOfBlight>Игнорировать «Растение погибло от болезни»</KebabSwitches.Ignore.PlantDiedOfBlight>
+  <KebabSwitches.Ignore.PlantDiedOfPollution>Игнорировать «Растение погибло от загрязнения»</KebabSwitches.Ignore.PlantDiedOfPollution>
+  <KebabSwitches.Ignore.PlantDiedOfNoPollution>Игнорировать «Растение погибло без загрязнения»</KebabSwitches.Ignore.PlantDiedOfNoPollution>
+  <KebabSwitches.Ignore.PlantDiedOfRotPollutedTerrain>Игнорировать «Растение сгнило на загрязнённой почве»</KebabSwitches.Ignore.PlantDiedOfRotPollutedTerrain>
+  <KebabSwitches.Ignore.PlantDiedOfVacuum>Игнорировать «Растение погибло в вакууме»</KebabSwitches.Ignore.PlantDiedOfVacuum>
+  <KebabSwitches.Ignore.MinifiedTreeDied>Игнорировать "Извлечённое дерево погибло."</KebabSwitches.Ignore.MinifiedTreeDied>
+  <KebabSwitches.Ignore.RottedAwayInStorage>Игнорировать «Предмет сгнил на складе»</KebabSwitches.Ignore.RottedAwayInStorage>
+  <KebabSwitches.Ignore.DeterioratedAway>Игнорировать «Предмет пришёл в негодность на складе»</KebabSwitches.Ignore.DeterioratedAway>
+  <KebabSwitches.Ignore.WornApparelDeterioratedAway>Игнорировать «Одежда износилась и рассыпалась»</KebabSwitches.Ignore.WornApparelDeterioratedAway>
+  <KebabSwitches.Ignore.EspInjured>Игнорировать «Ранен и бежит»</KebabSwitches.Ignore.EspInjured>
+  <KebabSwitches.LettersHeader>Оповещения (лента справа)</KebabSwitches.LettersHeader>
+  <KebabSwitches.AlertsHeader>Оповещения (список справа на HUD)</KebabSwitches.AlertsHeader>
+  <KebabSwitches.IgnoreAlert>Игнорировать «{QUOTE}»</KebabSwitches.IgnoreAlert>
+  <KebabSwitches.ToolNeed.Tooltip>Эта работа не учитывается в «Поселенцы нуждаются в инструменте». Оповещение остаётся, если не хватает инструмента, который не отмечен.</KebabSwitches.ToolNeed.Tooltip>
+  <KebabSwitches.IgnoreLetter>Игнорировать "{QUOTE}"</KebabSwitches.IgnoreLetter>
+  <KebabSwitches.SurgeryFailedLetterQuote>Провал операции</KebabSwitches.SurgeryFailedLetterQuote>
+  <KebabSwitches.LetterQuote.BladelinkWeaponBondedLabel>Связь с клинковым оружием</KebabSwitches.LetterQuote.BladelinkWeaponBondedLabel>
+  <KebabSwitches.LetterQuote.CraftedLegendaryLabel>Легендарное изделие</KebabSwitches.LetterQuote.CraftedLegendaryLabel>
+  <KebabSwitches.LetterQuote.CraftedMasterworkLabel>Шедевр</KebabSwitches.LetterQuote.CraftedMasterworkLabel>
+  <KebabSwitches.LetterQuote.FriendlyTrapSprungLabel>Сработала своя ловушка</KebabSwitches.LetterQuote.FriendlyTrapSprungLabel>
+  <KebabSwitches.LetterQuote.HealthComplicationsLabel>Осложнение при лечении</KebabSwitches.LetterQuote.HealthComplicationsLabel>
+  <KebabSwitches.LetterQuote.HediffFromRandomHediffGiverLabel>Случайное состояние здоровья</KebabSwitches.LetterQuote.HediffFromRandomHediffGiverLabel>
+  <KebabSwitches.LetterQuote.JoinOfferLabel>Предложение присоединиться</KebabSwitches.LetterQuote.JoinOfferLabel>
+  <KebabSwitches.LetterQuote.AcceptedProposal>Скоро свадьба!</KebabSwitches.LetterQuote.AcceptedProposal>
+  <KebabSwitches.LetterQuote.Affair>Интрижка</KebabSwitches.LetterQuote.Affair>
+  <KebabSwitches.LetterQuote.AgentRevealed>Шпион</KebabSwitches.LetterQuote.AgentRevealed>
+  <KebabSwitches.LetterQuote.AICoreOffer>Координаты ядра ИИ</KebabSwitches.LetterQuote.AICoreOffer>
+  <KebabSwitches.LetterQuote.AllCaravanColonistsDied>Караван уничтожен</KebabSwitches.LetterQuote.AllCaravanColonistsDied>
+  <KebabSwitches.LetterQuote.AmbushInExistingMap>Засада</KebabSwitches.LetterQuote.AmbushInExistingMap>
+  <KebabSwitches.LetterQuote.AncientShrineWarning>Древняя опасность</KebabSwitches.LetterQuote.AncientShrineWarning>
+  <KebabSwitches.LetterQuote.AnimalInsanityMultiple>Животные сходят с ума</KebabSwitches.LetterQuote.AnimalInsanityMultiple>
+  <KebabSwitches.LetterQuote.AnimalInsanitySingle>Животное сходит с ума</KebabSwitches.LetterQuote.AnimalInsanitySingle>
+  <KebabSwitches.LetterQuote.AnimalManhunterRevenge>Животное мстит</KebabSwitches.LetterQuote.AnimalManhunterRevenge>
+  <KebabSwitches.LetterQuote.AnimalSelfTame>Животное приручается</KebabSwitches.LetterQuote.AnimalSelfTame>
+  <KebabSwitches.LetterQuote.AreaRevealed>Открыта область</KebabSwitches.LetterQuote.AreaRevealed>
+  <KebabSwitches.LetterQuote.BeaversArrived>Бобры!</KebabSwitches.LetterQuote.BeaversArrived>
+  <KebabSwitches.LetterQuote.Birthday>День рождения</KebabSwitches.LetterQuote.Birthday>
+  <KebabSwitches.LetterQuote.Breakup>Разрыв</KebabSwitches.LetterQuote.Breakup>
+  <KebabSwitches.LetterQuote.CaravanEnteredEnemyBase>Атака началась</KebabSwitches.LetterQuote.CaravanEnteredEnemyBase>
+  <KebabSwitches.LetterQuote.CaravanEnteredMap>Караван прибыл на карту</KebabSwitches.LetterQuote.CaravanEnteredMap>
+  <KebabSwitches.LetterQuote.CaravanRequest>Запрос торгового каравана</KebabSwitches.LetterQuote.CaravanRequest>
+  <KebabSwitches.LetterQuote.CaravansBattlefieldVictory>Победа!</KebabSwitches.LetterQuote.CaravansBattlefieldVictory>
+  <KebabSwitches.LetterQuote.CargoPodCrash>Грузовые контейнеры</KebabSwitches.LetterQuote.CargoPodCrash>
+  <KebabSwitches.LetterQuote.CropBlight>Болезнь урожая</KebabSwitches.LetterQuote.CropBlight>
+  <KebabSwitches.LetterQuote.DeepScannerFoundLump>Найдены подземные залежи</KebabSwitches.LetterQuote.DeepScannerFoundLump>
+  <KebabSwitches.LetterQuote.DefeatAllEnemiesQuestCompleted>Задание выполнено</KebabSwitches.LetterQuote.DefeatAllEnemiesQuestCompleted>
+  <KebabSwitches.LetterQuote.DrugBinge>Срыв на наркотики</KebabSwitches.LetterQuote.DrugBinge>
+  <KebabSwitches.LetterQuote.FactionBaseDefeated>Поселение разбито</KebabSwitches.LetterQuote.FactionBaseDefeated>
+  <KebabSwitches.LetterQuote.FactionBaseProximity>Близость к чужому поселению</KebabSwitches.LetterQuote.FactionBaseProximity>
+  <KebabSwitches.LetterQuote.FarmAnimalsWanderIn>Скот прибыл в колонию</KebabSwitches.LetterQuote.FarmAnimalsWanderIn>
+  <KebabSwitches.LetterQuote.FirstSummerWarning>Лето</KebabSwitches.LetterQuote.FirstSummerWarning>
+  <KebabSwitches.LetterQuote.FoundPreciousLump>Найдены далёкие залежи</KebabSwitches.LetterQuote.FoundPreciousLump>
+  <KebabSwitches.LetterQuote.GroupVisitorsArrive>Гости</KebabSwitches.LetterQuote.GroupVisitorsArrive>
+  <KebabSwitches.LetterQuote.HibernateComplete>Реактор запущен</KebabSwitches.LetterQuote.HibernateComplete>
+  <KebabSwitches.LetterQuote.ManhunterPackArrived>Агрессивные животные</KebabSwitches.LetterQuote.ManhunterPackArrived>
+  <KebabSwitches.LetterQuote.MechClusterArrived>Механоиды прибыли</KebabSwitches.LetterQuote.MechClusterArrived>
+  <KebabSwitches.LetterQuote.RecruitSuccess>Новый поселенец</KebabSwitches.LetterQuote.RecruitSuccess>
+  <KebabSwitches.LetterQuote.MiracleHeal>Чудо</KebabSwitches.LetterQuote.MiracleHeal>
+  <KebabSwitches.LetterQuote.NewDisease>Инфекция</KebabSwitches.LetterQuote.NewDisease>
+  <KebabSwitches.LetterQuote.NewLovers>Новая пара</KebabSwitches.LetterQuote.NewLovers>
+  <KebabSwitches.LetterQuote.NewlyAddicted>Новая зависимость</KebabSwitches.LetterQuote.NewlyAddicted>
+  <KebabSwitches.LetterQuote.NoticedRelatedPawns>Знакомые</KebabSwitches.LetterQuote.NoticedRelatedPawns>
+  <KebabSwitches.LetterQuote.PawnLeaving>Поселенец уходит</KebabSwitches.LetterQuote.PawnLeaving>
+  <KebabSwitches.LetterQuote.PawnsArrive>Люди прибыли</KebabSwitches.LetterQuote.PawnsArrive>
+  <KebabSwitches.LetterQuote.PawnsArriveAndJoin>Люди присоединяются</KebabSwitches.LetterQuote.PawnsArriveAndJoin>
+  <KebabSwitches.LetterQuote.PawnsKidnapped>Похищение поселенцев</KebabSwitches.LetterQuote.PawnsKidnapped>
+  <KebabSwitches.LetterQuote.PawnsLeaving>Поселенцы уходят</KebabSwitches.LetterQuote.PawnsLeaving>
+  <KebabSwitches.LetterQuote.PawnsLostBecauseMapClosed_Caravan>Караван потерян</KebabSwitches.LetterQuote.PawnsLostBecauseMapClosed_Caravan>
+  <KebabSwitches.LetterQuote.PawnsLostBecauseMapClosed_Home>Поселенцы брошены</KebabSwitches.LetterQuote.PawnsLostBecauseMapClosed_Home>
+  <KebabSwitches.LetterQuote.PeaceTalks_Backfire>Переговоры прошли неудачно</KebabSwitches.LetterQuote.PeaceTalks_Backfire>
+  <KebabSwitches.LetterQuote.PeaceTalks_Disaster>Переговоры провалились</KebabSwitches.LetterQuote.PeaceTalks_Disaster>
+  <KebabSwitches.LetterQuote.PeaceTalks_Success>Переговоры прошли успешно</KebabSwitches.LetterQuote.PeaceTalks_Success>
+  <KebabSwitches.LetterQuote.PeaceTalks_TalksFlounder>Переговоры зашли в тупик</KebabSwitches.LetterQuote.PeaceTalks_TalksFlounder>
+  <KebabSwitches.LetterQuote.PeaceTalks_Triumph>Переговоры завершились триумфом</KebabSwitches.LetterQuote.PeaceTalks_Triumph>
+  <KebabSwitches.LetterQuote.PredatorHuntingColonist>Хищник охотится на поселенца</KebabSwitches.LetterQuote.PredatorHuntingColonist>
+  <KebabSwitches.LetterQuote.PrisonBreak>Побег</KebabSwitches.LetterQuote.PrisonBreak>
+  <KebabSwitches.LetterQuote.PsychicDroneLevelIncreased>Гул усилился</KebabSwitches.LetterQuote.PsychicDroneLevelIncreased>
+  <KebabSwitches.LetterQuote.QuestAskerCaptured>Задание провалено</KebabSwitches.LetterQuote.QuestAskerCaptured>
+  <KebabSwitches.LetterQuote.QuestAskerDied>Задание провалено</KebabSwitches.LetterQuote.QuestAskerDied>
+  <KebabSwitches.LetterQuote.QuestAskerFactionHostile>Задание провалено</KebabSwitches.LetterQuote.QuestAskerFactionHostile>
+  <KebabSwitches.LetterQuote.QuestDropPodsArrived>Капсулы прибыли</KebabSwitches.LetterQuote.QuestDropPodsArrived>
+  <KebabSwitches.LetterQuote.QuestItemsAddedToCaravanInventory>Караван получил предметы задания</KebabSwitches.LetterQuote.QuestItemsAddedToCaravanInventory>
+  <KebabSwitches.LetterQuote.RefugeeJoins>Беженец присоединяется</KebabSwitches.LetterQuote.RefugeeJoins>
+  <KebabSwitches.LetterQuote.RefugeePodCrash>Крушение капсулы</KebabSwitches.LetterQuote.RefugeePodCrash>
+  <KebabSwitches.LetterQuote.RejectedProposal>Предложение отклонено</KebabSwitches.LetterQuote.RejectedProposal>
+  <KebabSwitches.LetterQuote.RelationsChange_Ally>Фракция стала союзником</KebabSwitches.LetterQuote.RelationsChange_Ally>
+  <KebabSwitches.LetterQuote.RelationsChange_Hostile>Фракция стала врагом</KebabSwitches.LetterQuote.RelationsChange_Hostile>
+  <KebabSwitches.LetterQuote.RelationsChange_NeutralFromAlly>Союзник стал нейтральным</KebabSwitches.LetterQuote.RelationsChange_NeutralFromAlly>
+  <KebabSwitches.LetterQuote.RelationsChange_NeutralFromHostile>Враг стал нейтральным</KebabSwitches.LetterQuote.RelationsChange_NeutralFromHostile>
+  <KebabSwitches.LetterQuote.RescueeJoins>Спасённый присоединяется</KebabSwitches.LetterQuote.RescueeJoins>
+  <KebabSwitches.LetterQuote.RescueQuestFinished>Спасённый присоединяется</KebabSwitches.LetterQuote.RescueQuestFinished>
+  <KebabSwitches.LetterQuote.RoofCollapsed>Обрушение крыши</KebabSwitches.LetterQuote.RoofCollapsed>
+  <KebabSwitches.LetterQuote.ShortCircuit>Бзззт...</KebabSwitches.LetterQuote.ShortCircuit>
+  <KebabSwitches.LetterQuote.SingleVisitorArrives>Гость</KebabSwitches.LetterQuote.SingleVisitorArrives>
+  <KebabSwitches.LetterQuote.SiteCountdownStarted>Караван замечен</KebabSwitches.LetterQuote.SiteCountdownStarted>
+  <KebabSwitches.LetterQuote.SiteNoLongerHostile>Задание больше не доступно</KebabSwitches.LetterQuote.SiteNoLongerHostile>
+  <KebabSwitches.LetterQuote.SiteNoLongerHostileMulti>Задания больше не доступны</KebabSwitches.LetterQuote.SiteNoLongerHostileMulti>
+  <KebabSwitches.LetterQuote.SpeechCancelled>Речь отменена</KebabSwitches.LetterQuote.SpeechCancelled>
+  <KebabSwitches.LetterQuote.SuffixBondedAnimalDied>Погиб привязанный питомец</KebabSwitches.LetterQuote.SuffixBondedAnimalDied>
+  <KebabSwitches.LetterQuote.ThrumboPasses>Редкие трумбо на карте</KebabSwitches.LetterQuote.ThrumboPasses>
+  <KebabSwitches.LetterQuote.TraderCaravanArrival>Прибыл торговый караван</KebabSwitches.LetterQuote.TraderCaravanArrival>
+  <KebabSwitches.LetterQuote.TraitDisease>Болезнь от черты характера</KebabSwitches.LetterQuote.TraitDisease>
+  <KebabSwitches.LetterQuote.TransportPodsLandedInEnemyBase>Атака началась</KebabSwitches.LetterQuote.TransportPodsLandedInEnemyBase>
+  <KebabSwitches.LetterQuote.UnrecruitablePawnCaptured>Невозможно завербовать пленника</KebabSwitches.LetterQuote.UnrecruitablePawnCaptured>
+  <KebabSwitches.LetterQuote.VisitorsGaveGift>Подарок от посетителей</KebabSwitches.LetterQuote.VisitorsGaveGift>
+  <KebabSwitches.LetterQuote.WandererJoins>Странник присоединяется</KebabSwitches.LetterQuote.WandererJoins>
+  <KebabSwitches.LetterQuote.LeaderChangedLabel>Смена лидера фракции</KebabSwitches.LetterQuote.LeaderChangedLabel>
+  <KebabSwitches.LetterQuote.LeadersDeathLabel>Лидер фракции умер</KebabSwitches.LetterQuote.LeadersDeathLabel>
+  <KebabSwitches.LetterQuote.QuestCompletedLabel>Задание выполнено</KebabSwitches.LetterQuote.QuestCompletedLabel>
+  <KebabSwitches.LetterQuote.QuestConcludedLabel>Задание завершено</KebabSwitches.LetterQuote.QuestConcludedLabel>
+  <KebabSwitches.LetterQuote.QuestFailedLabel>Задание провалено</KebabSwitches.LetterQuote.QuestFailedLabel>
+  <KebabSwitches.LetterQuote.TechprintAppliedLabel>Применён чертёж</KebabSwitches.LetterQuote.TechprintAppliedLabel>
+  <KebabSwitches.LetterQuote.ColonistPregnancyLaborLabel>Начались схватки!</KebabSwitches.LetterQuote.ColonistPregnancyLaborLabel>
+  <KebabSwitches.LetterQuote.Adopted>Принят в поселение</KebabSwitches.LetterQuote.Adopted>
+  <KebabSwitches.LetterQuote.ArchonexusStructureResearched>Изучено</KebabSwitches.LetterQuote.ArchonexusStructureResearched>
+  <KebabSwitches.LetterQuote.ArchonexusWealthReached>Задание доступно</KebabSwitches.LetterQuote.ArchonexusWealthReached>
+  <KebabSwitches.LetterQuote.ArchotechStructuresAbandoned>Сооружения архотеков покинуты</KebabSwitches.LetterQuote.ArchotechStructuresAbandoned>
+  <KebabSwitches.LetterQuote.BecameAdult>Становится взрослым</KebabSwitches.LetterQuote.BecameAdult>
+  <KebabSwitches.LetterQuote.BecameChild>Становится ребёнком</KebabSwitches.LetterQuote.BecameChild>
+  <KebabSwitches.LetterQuote.BestowingCeremonyExpired>Время церемонии истекло</KebabSwitches.LetterQuote.BestowingCeremonyExpired>
+  <KebabSwitches.LetterQuote.BestowingCeremonyTitleUpdated>Титул изменён</KebabSwitches.LetterQuote.BestowingCeremonyTitleUpdated>
+  <KebabSwitches.LetterQuote.BossgroupArrived>Прибытие</KebabSwitches.LetterQuote.BossgroupArrived>
+  <KebabSwitches.LetterQuote.BossgroupCallerUnlocked>Доступен призыв</KebabSwitches.LetterQuote.BossgroupCallerUnlocked>
+  <KebabSwitches.LetterQuote.BossgroupSummoned>Призыв</KebabSwitches.LetterQuote.BossgroupSummoned>
+  <KebabSwitches.LetterQuote.CommsConsoleSpawned>Доступен призыв</KebabSwitches.LetterQuote.CommsConsoleSpawned>
+  <KebabSwitches.LetterQuote.ConnectedTreeDestroyed>Связанное древо уничтожено</KebabSwitches.LetterQuote.ConnectedTreeDestroyed>
+  <KebabSwitches.LetterQuote.ConvertIdeoAttempt_Success>Обращение</KebabSwitches.LetterQuote.ConvertIdeoAttempt_Success>
+  <KebabSwitches.LetterQuote.EnslavementSuccess>Порабощение</KebabSwitches.LetterQuote.EnslavementSuccess>
+  <KebabSwitches.LetterQuote.EntityDiscovery>Доступны новые исследования</KebabSwitches.LetterQuote.EntityDiscovery>
+  <KebabSwitches.LetterQuote.GainedRoyalTitle>Принят титул</KebabSwitches.LetterQuote.GainedRoyalTitle>
+  <KebabSwitches.LetterQuote.GenesImplanted>Гены вживлены</KebabSwitches.LetterQuote.GenesImplanted>
+  <KebabSwitches.LetterQuote.GrandSlaveEscape>Массовый побег рабов</KebabSwitches.LetterQuote.GrandSlaveEscape>
+  <KebabSwitches.LetterQuote.GrandSlaveRebellion>Массовое восстание рабов</KebabSwitches.LetterQuote.GrandSlaveRebellion>
+  <KebabSwitches.LetterQuote.InvoluntaryDeathrest>Непроизвольный торпор</KebabSwitches.LetterQuote.InvoluntaryDeathrest>
+  <KebabSwitches.LetterQuote.LastHackerLost>Последний хакер потерян</KebabSwitches.LetterQuote.LastHackerLost>
+  <KebabSwitches.LetterQuote.LocalSlaveEscape>Побег рабов</KebabSwitches.LetterQuote.LocalSlaveEscape>
+  <KebabSwitches.LetterQuote.LocalSlaveRebellion>Восстание рабов</KebabSwitches.LetterQuote.LocalSlaveRebellion>
+  <KebabSwitches.LetterQuote.LostRoyalTitle>Потерян титул</KebabSwitches.LetterQuote.LostRoyalTitle>
+  <KebabSwitches.LetterQuote.MechanitorCasketFound>Найден саркофаг механитора</KebabSwitches.LetterQuote.MechanitorCasketFound>
+  <KebabSwitches.LetterQuote.MechanitorCasketOpened>Обнаружен мехлинк</KebabSwitches.LetterQuote.MechanitorCasketOpened>
+  <KebabSwitches.LetterQuote.MechlinkAvailable>Доступен мехлинк</KebabSwitches.LetterQuote.MechlinkAvailable>
+  <KebabSwitches.LetterQuote.MechlinkInstalled>Мехлинк установлен</KebabSwitches.LetterQuote.MechlinkInstalled>
+  <KebabSwitches.LetterQuote.MechsFeral>Механоиды одичали</KebabSwitches.LetterQuote.MechsFeral>
+  <KebabSwitches.LetterQuote.NewPrimaryIdeo>Основная идеолигия изменена</KebabSwitches.LetterQuote.NewPrimaryIdeo>
+  <KebabSwitches.LetterQuote.PawnConnected>Связь с древом</KebabSwitches.LetterQuote.PawnConnected>
+  <KebabSwitches.LetterQuote.PsylinkLevelGained>Установлена пси-связь</KebabSwitches.LetterQuote.PsylinkLevelGained>
+  <KebabSwitches.LetterQuote.RandomDecree>Издаёт указ</KebabSwitches.LetterQuote.RandomDecree>
+  <KebabSwitches.LetterQuote.ReformIdeo>Реформация идеолигии</KebabSwitches.LetterQuote.ReformIdeo>
+  <KebabSwitches.LetterQuote.RegenerationComa>Регенеративная кома</KebabSwitches.LetterQuote.RegenerationComa>
+  <KebabSwitches.LetterQuote.RelicDestroyed>Реликвия уничтожена</KebabSwitches.LetterQuote.RelicDestroyed>
+  <KebabSwitches.LetterQuote.RelicFound>Реликвия найдена</KebabSwitches.LetterQuote.RelicFound>
+  <KebabSwitches.LetterQuote.RelicLost>Реликвия потеряна</KebabSwitches.LetterQuote.RelicLost>
+  <KebabSwitches.LetterQuote.RelicsCollected>Коллекция собрана</KebabSwitches.LetterQuote.RelicsCollected>
+  <KebabSwitches.LetterQuote.RewardsForNewTitle>Награда за титул</KebabSwitches.LetterQuote.RewardsForNewTitle>
+  <KebabSwitches.LetterQuote.RoleActive>Роль доступна</KebabSwitches.LetterQuote.RoleActive>
+  <KebabSwitches.LetterQuote.RoleActiveDesc>Можно назначить роль</KebabSwitches.LetterQuote.RoleActiveDesc>
+  <KebabSwitches.LetterQuote.RoleInactive>Роль недоступна</KebabSwitches.LetterQuote.RoleInactive>
+  <KebabSwitches.LetterQuote.RoleInactiveDesc>Роль больше не доступна</KebabSwitches.LetterQuote.RoleInactiveDesc>
+  <KebabSwitches.LetterQuote.RoleLost>Роль потеряна</KebabSwitches.LetterQuote.RoleLost>
+  <KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>Вживление ксеносемени</KebabSwitches.LetterQuote.SanguophageWaitingToReimplant>
+  <KebabSwitches.LetterQuote.ShamblerAnimalsArrived>Шамблеры</KebabSwitches.LetterQuote.ShamblerAnimalsArrived>
+  <KebabSwitches.LetterQuote.ShamblerArrived>Приближается шамблер</KebabSwitches.LetterQuote.ShamblerArrived>
+  <KebabSwitches.LetterQuote.ShamblerSwarmArrived>Приближаются шамблеры</KebabSwitches.LetterQuote.ShamblerSwarmArrived>
+  <KebabSwitches.LetterQuote.ShuttleCrashed>Разбился челнок</KebabSwitches.LetterQuote.ShuttleCrashed>
+  <KebabSwitches.LetterQuote.SingleSlaveEscape>Побег раба</KebabSwitches.LetterQuote.SingleSlaveEscape>
+  <KebabSwitches.LetterQuote.SingleSlaveRebellion>Восстание раба</KebabSwitches.LetterQuote.SingleSlaveRebellion>
+  <KebabSwitches.LetterQuote.SpacedroneIncoming>Приближается космический дрон</KebabSwitches.LetterQuote.SpacedroneIncoming>
+  <KebabSwitches.LetterQuote.SurpriseReinforcements>Подкрепления!</KebabSwitches.LetterQuote.SurpriseReinforcements>
+  <KebabSwitches.LetterQuote.ThirdTrimester>Скоро родит</KebabSwitches.LetterQuote.ThirdTrimester>
+  <KebabSwitches.LetterQuote.TributeCollectorArrival>Имперский сборщик податей</KebabSwitches.LetterQuote.TributeCollectorArrival>
+  <KebabSwitches.LetterQuote.WandererJoinsAbasia>Крушение капсулы</KebabSwitches.LetterQuote.WandererJoinsAbasia>
+  <KebabSwitches.LetterQuote.XenogermOrderedImplanted>Назначено вживление ксеносемени</KebabSwitches.LetterQuote.XenogermOrderedImplanted>
+  <KebabSwitches.LetterQuote.LawViolationDetectedLabel>Нарушитель</KebabSwitches.LetterQuote.LawViolationDetectedLabel>
+  <KebabSwitches.LetterQuote.PsychicBondCreatedLovinLabel>Психическая связь</KebabSwitches.LetterQuote.PsychicBondCreatedLovinLabel>
+  <KebabSwitches.LetterQuote.TitleHeirLostLabel>Наследник умер</KebabSwitches.LetterQuote.TitleHeirLostLabel>
+  <KebabSwitches.LetterQuote.ChimerasAttackingLabel>Химеры атакуют</KebabSwitches.LetterQuote.ChimerasAttackingLabel>
+  <KebabSwitches.LetterQuote.GrayFleshDiscoveredLabel>Серая плоть</KebabSwitches.LetterQuote.GrayFleshDiscoveredLabel>
+  <KebabSwitches.LetterQuote.CorpseDisappeared>Исчезновение трупа</KebabSwitches.LetterQuote.CorpseDisappeared>
+  <KebabSwitches.LetterQuote.CorpseReappeared>Появление трупа</KebabSwitches.LetterQuote.CorpseReappeared>
+  <KebabSwitches.LetterQuote.DeathPallEnded>Пелена смерти спадает</KebabSwitches.LetterQuote.DeathPallEnded>
+  <KebabSwitches.LetterQuote.DreadmeldWarning>Звуки шевеления</KebabSwitches.LetterQuote.DreadmeldWarning>
+  <KebabSwitches.LetterQuote.EscapingFromHoldingPlatform>Побег твари</KebabSwitches.LetterQuote.EscapingFromHoldingPlatform>
+  <KebabSwitches.LetterQuote.FleshmassHeartDestroyed>Сердце биомассы побеждено</KebabSwitches.LetterQuote.FleshmassHeartDestroyed>
+  <KebabSwitches.LetterQuote.FleshTentacleAttack>Атака щупальца из биомассы</KebabSwitches.LetterQuote.FleshTentacleAttack>
+  <KebabSwitches.LetterQuote.FloorEtchingRamblings>Надпись на земле</KebabSwitches.LetterQuote.FloorEtchingRamblings>
+  <KebabSwitches.LetterQuote.FloorEtchings>Надпись на земле</KebabSwitches.LetterQuote.FloorEtchings>
+  <KebabSwitches.LetterQuote.GateClosing>Хтонические врата закрываются</KebabSwitches.LetterQuote.GateClosing>
+  <KebabSwitches.LetterQuote.GateEntered>Логово биошматов</KebabSwitches.LetterQuote.GateEntered>
+  <KebabSwitches.LetterQuote.GoldenCubeComa>Кубическая кома</KebabSwitches.LetterQuote.GoldenCubeComa>
+  <KebabSwitches.LetterQuote.GrayPallDescending>Серая пелена</KebabSwitches.LetterQuote.GrayPallDescending>
+  <KebabSwitches.LetterQuote.LabyrinthExit>Поселенцы вернулись</KebabSwitches.LetterQuote.LabyrinthExit>
+  <KebabSwitches.LetterQuote.LinkingRitualCompleted>Ритуал связывания завершён</KebabSwitches.LetterQuote.LinkingRitualCompleted>
+  <KebabSwitches.LetterQuote.ObeliskDiscovered>Кривой обелиск</KebabSwitches.LetterQuote.ObeliskDiscovered>
+  <KebabSwitches.LetterQuote.PawnHypnotized>Под гипнозом</KebabSwitches.LetterQuote.PawnHypnotized>
+  <KebabSwitches.LetterQuote.RevenantEmergence>Появление ревенанта</KebabSwitches.LetterQuote.RevenantEmergence>
+  <KebabSwitches.LetterQuote.RevenantKilled>Ревенант убит</KebabSwitches.LetterQuote.RevenantKilled>
+  <KebabSwitches.LetterQuote.RevenantRevealed>Атака ревенанта</KebabSwitches.LetterQuote.RevenantRevealed>
+  <KebabSwitches.LetterQuote.RevenantSmearDiscovered>Найдено пятно ревенанта</KebabSwitches.LetterQuote.RevenantSmearDiscovered>
+  <KebabSwitches.LetterQuote.SightstealerHowl>Крик взглядокрада</KebabSwitches.LetterQuote.SightstealerHowl>
+  <KebabSwitches.LetterQuote.SightstealerHowlBig>Вой взглядокрадов</KebabSwitches.LetterQuote.SightstealerHowlBig>
+  <KebabSwitches.LetterQuote.SightstealerRevealed>Взглядокрад раскрыт</KebabSwitches.LetterQuote.SightstealerRevealed>
+  <KebabSwitches.LetterQuote.UndercaveCollapsing>Подвратная пещера неустойчива</KebabSwitches.LetterQuote.UndercaveCollapsing>
+  <KebabSwitches.LetterQuote.MetalhorrorReawakeningLabel>Пробуждение металлической жути</KebabSwitches.LetterQuote.MetalhorrorReawakeningLabel>
+  <KebabSwitches.LetterQuote.RevenantFleshChunkLabel>Кусок плоти ревенанта</KebabSwitches.LetterQuote.RevenantFleshChunkLabel>
+  <KebabSwitches.LetterQuote.RevenantSeenLabel>Ревенант замечен</KebabSwitches.LetterQuote.RevenantSeenLabel>
+  <KebabSwitches.LetterQuote.SurgicallyInspectedLabel>Результаты хирургической диагностики</KebabSwitches.LetterQuote.SurgicallyInspectedLabel>
+  <KebabSwitches.LetterQuote.UnnaturalHealingLabel>Неестественное исцеление</KebabSwitches.LetterQuote.UnnaturalHealingLabel>
+  <KebabSwitches.LetterQuote.Accident>Инцидент</KebabSwitches.LetterQuote.Accident>
+  <KebabSwitches.LetterQuote.FallenMonolith>Упавший монолит</KebabSwitches.LetterQuote.FallenMonolith>
+  <KebabSwitches.LetterQuote.StorytellerFrenzy>{0} в ярости</KebabSwitches.LetterQuote.StorytellerFrenzy>
+  <KebabSwitches.LetterQuote.AncientGravEngineDiscoveredLabel>Древний гравидвигатель</KebabSwitches.LetterQuote.AncientGravEngineDiscoveredLabel>
+  <KebabSwitches.LetterQuote.OdysseyTurretDisabled>Турель отключена</KebabSwitches.LetterQuote.OdysseyTurretDisabled>
+  <KebabSwitches.LetterQuote.OdysseyBlastDoorOpened>Бронированная дверь открыта</KebabSwitches.LetterQuote.OdysseyBlastDoorOpened>
+  <KebabSwitches.LetterQuote.SkipAbduction>Похищение скипом</KebabSwitches.LetterQuote.SkipAbduction>
+  <KebabSwitches.LetterQuote.FleshbeastsEmerging>Выход плотозверей</KebabSwitches.LetterQuote.FleshbeastsEmerging>
+
+
+  <GrowerCutTreesPatch.EnableLogging>Включить логирование</GrowerCutTreesPatch.EnableLogging>
+
+  <LowTpsPawnDump.EnableLogging>Включить логирование</LowTpsPawnDump.EnableLogging>
+  <LowTpsPawnDump.EnableLoggingTooltip>При падении TPS ниже порога записывает в лог пешек с их задачами.</LowTpsPawnDump.EnableLoggingTooltip>
+  <LowTpsPawnDump.ColonistsOnly>Только колонисты</LowTpsPawnDump.ColonistsOnly>
+  <LowTpsPawnDump.ColonistsOnlyTooltip>Дампить только колонистов игрока (pawn.IsColonist). Без животных, гостей и диких пешек.</LowTpsPawnDump.ColonistsOnlyTooltip>
+  <LowTpsPawnDump.SkipWhenPaused>Пропускать на паузе</LowTpsPawnDump.SkipWhenPaused>
+  <LowTpsPawnDump.SkipWhenPausedTooltip>Не записывать дамп на паузе или когда ожидаемый TPS равен 0.</LowTpsPawnDump.SkipWhenPausedTooltip>
+  <LowTpsPawnDump.TpsThreshold>Порог TPS (тот же счётчик, что N на экране)</LowTpsPawnDump.TpsThreshold>
+  <LowTpsPawnDump.LogCooldownSeconds>Пауза между логами (сек)</LowTpsPawnDump.LogCooldownSeconds>
+
+  <IdleWorkSearchCooldown.EnableLogging>Включить логирование</IdleWorkSearchCooldown.EnableLogging>
+  <IdleWorkSearchCooldown.EnableLoggingTooltip>Записывать в лог, когда полный поиск работы пропущен из‑за активного cooldown idle work search.</IdleWorkSearchCooldown.EnableLoggingTooltip>
+  <IdleWorkSearchCooldown.CooldownTicks>Задержка поиска работы (в тиках)</IdleWorkSearchCooldown.CooldownTicks>
+
+  <DrillLimit.ValueField>Заменить значение на поле ввода</DrillLimit.ValueField>
+  <DrillLimit.ValueFieldTooltip>В строке текущего лимита появляется небольшое поле. Введённое число сдвигает ползунок.</DrillLimit.ValueFieldTooltip>
+  <DrillLimit.Max>Максимальное значение лимита буровой установки</DrillLimit.Max>
+  <DrillLimit.AnyResource>Позволить выбрать любой ресурс как индикатор лимита</DrillLimit.AnyResource>
+  <DrillLimit.AnyResourceTooltip>Позволяет назначить любой предмет для лимита буровой установки.</DrillLimit.AnyResourceTooltip>
+  <KebabTweaks.DrillLimit.CurrentLimit>Текущий лимит: {0}</KebabTweaks.DrillLimit.CurrentLimit>
+  <KebabTweaks.DrillLimit.CurrentLimitTooltip>При -1 лимит на ресурс у этой буровой установки отключается. Верхний лимит можно увеличить в разделе {0} настроек HSK kebab tweaks.</KebabTweaks.DrillLimit.CurrentLimitTooltip>
+  <KebabTweaks.DrillLimit.SetLimit>Задать лимит</KebabTweaks.DrillLimit.SetLimit>
+  <KebabTweaks.DrillLimit.SetLimitDesc>Задать лимит для «{0}»: {1}</KebabTweaks.DrillLimit.SetLimitDesc>
+  <KebabTweaks.DrillLimit.CannotDrill>Невозможно бурить, используя {0}. Лимит был достигнут: {1} {2}</KebabTweaks.DrillLimit.CannotDrill>
+  <KebabTweaks.DrillLimit.DrillResource>Ресурс буровой установки: {0}</KebabTweaks.DrillLimit.DrillResource>
+
+
+</LanguageData>
