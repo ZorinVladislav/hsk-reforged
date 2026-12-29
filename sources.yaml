@@ -98,21 +98,21 @@ mods:
     commit: "87372066302538834998cf332b41e758d59585bc"
   - repository: ThisIsSP4RTAN/RimWorld-LWM.DeepStorage
     branch: master
-    method: download
+    method: snapshot
+    permission: author_granted
     activation: required
     packageId: lwm.deepstorage
     path: Mods/[custom] LWM.DeepStorage
     source: _Mod/LWM.DeepStorage
     commit: "3b834d5de2d3997275a26363e70e2d0ffa00d873"
-    sha256: 83e4d42be6a34718d2b9a70a103fb32be85cc4b280d54264e7c6efaee2cec453
   - repository: Elldar112/Simple-Storage-HSK
     branch: main
-    method: download
+    method: snapshot
+    permission: author_granted
     activation: required
     packageId: jangodsoul.simplestorage
     path: Mods/[custom] Simple-Storage-HSK
     commit: "890271f8dfa0813ec20e660548e7d6c8f3fe37c3"
-    sha256: 7ec6e991d7b2caa6fd3494ac9c45dcb4592689ccdca7adc6bc2902d41a817190
   - repository: Blakil/HSK-Vehicles-Bridge
     branch: main
     method: subtree
@@ -128,6 +128,7 @@ mods:
   - repository: mmortall/HSK-Russian-Localization-extended
     branch: main
     method: release
+    permission: author_granted
     activation: required
     packageId: local.hsk.russian.supplement
     path: Mods/[custom] Local-HSK-Russian-Supplement

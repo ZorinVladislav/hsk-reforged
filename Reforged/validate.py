@@ -48,9 +48,14 @@ for mod in sources["mods"]:
         else:
             about = folder / "About/About.xml"
             if not about.exists():
-                errors.append(f"Missing {folder.name}. Run Reforged/install.py")
+                errors.append(f"Missing bundled mod: {folder.name}")
             elif ET.fromstring(about.read_text(encoding="utf-8-sig")).findtext("packageId", "").lower() != item["packageId"].lower():
                 errors.append(f"Unexpected package ID in {folder}")
+for dll in ("[custom] LWM.DeepStorage/1.7/Assemblies/LWM.DeepStorage.dll",
+            "[custom] Local-HSK-Russian-Supplement/Assemblies/LocalHskRussian.dll"):
+    file = root / "Mods" / dll
+    if not file.is_file() or file.read_bytes()[:2] != b"MZ":
+        errors.append(f"Missing or invalid assembly: {dll}")
 order = {key: i for i, key in enumerate(active)}
 for key in sorted(required - order.keys()):
     errors.append(f"Required mod missing: {key}")
