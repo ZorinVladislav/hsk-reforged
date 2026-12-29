@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>定居点威胁</ST_SettingsTitle>
+  <ST_EnableTribute>索要贡品与威胁定居点</ST_EnableTribute>
+  <ST_MinDays>定居后第 {0} 天起（每年 60 天）</ST_MinDays>
+  <ST_MinWealth>殖民地最低财富：{0}</ST_MinWealth>
+  <ST_Cooldown>两次索要的最短间隔：{0} 天</ST_Cooldown>
+  <ST_MeanDemand>满足条件后，平均 {0} 天会收到索要</ST_MeanDemand>
+  <ST_TileRange>候选定居点距殖民地最多 {0} 个世界地块</ST_TileRange>
+  <ST_TravelRange>同时，远行队行程不超过 {0} 天</ST_TravelRange>
+  <ST_TributeRate>贡品：殖民地财富 × {0}（{1} 至 {2} 白银）。延后支付：× {3}</ST_TributeRate>
+  <ST_ProblemDuration>威胁持续 {0} 天</ST_ProblemDuration>
+  <ST_AttackIntervals>炮击间隔：{0} 天。袭击者据点袭击间隔：{1} 天</ST_AttackIntervals>
+  <ST_RaidFactors>袭击者袭击点数 × {0}。食人者袭击点数 × {1}</ST_RaidFactors>
+  <ST_CannibalMin>出现食人者威胁所需的最低殖民者人数：{0}</ST_CannibalMin>
+  <ST_CaptiveDuration>食人者将在 {0} 天后吃掉俘虏</ST_CaptiveDuration>
+  <ST_EnableBadge>在世界地图上显示威胁图标</ST_EnableBadge>
+  <ST_EnableCrusades>宗教裁判</ST_EnableCrusades>
+  <ST_CrusadeSolo>宗教裁判：与领袖派系保持和平的派系可以加入。领袖派系也可单独出征。</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>至少需要 {0} 个彼此和平的敌对派系才能发动宗教裁判。</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>宗教裁判：第 {0} 天起，最低财富 {1}，最短间隔 {2} 天，平均等待 {3} 天</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>宗教裁判袭击点数 × {0}。行军时间：远行队行程 × {1}</ST_CrusadeFactors>
+  <ST_LootFactor>威胁定居点战利品 × {0}</ST_LootFactor>
+  <ST_EnableExpansion>派系建立新定居点</ST_EnableExpansion>
+  <ST_ExpansionRate>平均每 {0} 天建立一个新定居点。上限：初始定居点数量 × {1}</ST_ExpansionRate>
+  <ST_EnableLog>记录决策（开发者）</ST_EnableLog>
+  <ST_WarningBattery>他们会炮击你的殖民地</ST_WarningBattery>
+  <ST_WarningBeacon>他们会架设心灵干扰器折磨你的居民</ST_WarningBeacon>
+  <ST_WarningLair>他们的袭击者会反复袭击</ST_WarningLair>
+  <ST_WarningCannibals>他们会前来掳走并吃掉你的居民</ST_WarningCannibals>
+  <ST_DemandPerson>一个人：殖民者、奴隶或囚犯</ST_DemandPerson>
+  <ST_DemandSilver>{0} 白银</ST_DemandSilver>
+  <ST_DemandTitle>索要贡品：{0}</ST_DemandTitle>
+  <ST_DemandBody>{0}派来的使者从{1}抵达了你的殖民地（路程 {2} 天）。{3}要求进贡：{4}。
+
+如果拒绝，{5}。威胁会持续 {6} 天，摧毁该定居点也可解除威胁。
+
+使者会等半天。伤害使者视为拒绝。</ST_DemandBody>
+  <ST_MessengerDied>使者死亡</ST_MessengerDied>
+  <ST_NoAnswer>未答复</ST_NoAnswer>
+  <ST_AttackedMessenger>你攻击了使者</ST_AttackedMessenger>
+  <ST_Refused>你拒绝了要求</ST_Refused>
+  <ST_Refuse>拒绝</ST_Refuse>
+  <ST_HandOver>交出{0}</ST_HandOver>
+  <ST_HandOverPrisoner>交出{0}（囚犯）</ST_HandOverPrisoner>
+  <ST_HandOverSlave>交出{0}（奴隶）</ST_HandOverSlave>
+  <ST_PaySilver>支付 {0} 白银</ST_PaySilver>
+  <ST_NeedMapSilver>地图上需要有 {0} 白银</ST_NeedMapSilver>
+  <ST_NeedColonySilver>殖民地地图上需要有 {0} 白银</ST_NeedColonySilver>
+  <ST_TributeTaken>{0}收下了贡品。</ST_TributeTaken>
+  <ST_VictimTaken>{0}带走了{1}。</ST_VictimTaken>
+  <ST_ProblemTitle>威胁定居点：{0}</ST_ProblemTitle>
+  <ST_ProblemBody>{0}已收到答复（{1}）。{2}现在是威胁定居点。{3}
+
+威胁持续 {4} 天。{5}你也可以稍后通过世界地图上该定居点的按钮支付贡品。</ST_ProblemBody>
+  <ST_DestroySettlement>摧毁定居点可提前解除威胁。</ST_DestroySettlement>
+  <ST_DestroyEither>摧毁定居点或其设施（{0}）可提前解除威胁。</ST_DestroyEither>
+  <ST_SettlementGone>定居点已消失</ST_SettlementGone>
+  <ST_FactionPacified>{0}不再敌对</ST_FactionPacified>
+  <ST_TimeExpired>威胁已到期</ST_TimeExpired>
+  <ST_ProblemFallback>威胁定居点</ST_ProblemFallback>
+  <ST_ProblemEnded>{0}的威胁已解除。原因：{1}。</ST_ProblemEnded>
+  <ST_PaidLate>已支付 {0} 白银</ST_PaidLate>
+  <ST_ProblemInspect>威胁定居点：{0}，剩余 {1} 天</ST_ProblemInspect>
+  <ST_LatePayTooltip>现在向{0}支付贡品（最初要价的 {1} 倍）即可解除威胁。白银从殖民地地图扣除。</ST_LatePayTooltip>
+  <ST_SourceFound>{1}的设施（{0}）就在这里。摧毁它即可解除威胁。</ST_SourceFound>
+  <ST_SettlementDestroyed>定居点已摧毁</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>设施已摧毁（{0}）</ST_SourceDestroyed>
+  <ST_SourceActive>摧毁设施即可解除威胁（剩余 {0} 天）。</ST_SourceActive>
+  <ST_SourceInactive>未激活。</ST_SourceInactive>
+  <ST_BatteryEffect>这里的火炮会不时炮击你的殖民地。</ST_BatteryEffect>
+  <ST_BeaconEffect>这里的心灵干扰器只要还在，就会影响殖民者的心情。</ST_BeaconEffect>
+  <ST_LairEffect>这里的袭击者会更频繁地袭击。</ST_LairEffect>
+  <ST_CannibalEffect>这里的战团正冲着你的居民而来。</ST_CannibalEffect>
+  <ST_BatteryShort>炮台</ST_BatteryShort>
+  <ST_BeaconShort>心灵干扰器</ST_BeaconShort>
+  <ST_LairShort>袭击者据点</ST_LairShort>
+  <ST_CannibalShort>食人者战团</ST_CannibalShort>
+  <ST_ShellingTitle>来自{0}的炮击</ST_ShellingTitle>
+  <ST_ShellingBody>{0}（{1}）的火炮正在轰击你的殖民地。快找掩护。</ST_ShellingBody>
+  <ST_RaidTitle>来自{0}的袭击</ST_RaidTitle>
+  <ST_CannibalsLeaving>{0}的食人者已经得手，正在撤离。</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0}被带往{1}</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>{0}将{1}带到了{2}。食人者将在 {3} 天后吃掉俘虏。
+
+及时抵达定居点，把{1}带回家。</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0}被吃掉了</ST_EatenTitle>
+  <ST_EatenBody>{0}在{2}吃掉了{1}。</ST_EatenBody>
+  <ST_CaptiveLocationFallback>自己的定居点</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>找到{0}</ST_FoundTitle>
+  <ST_FoundBody>{0}还活着，被{2}关在{1}。快去救人。</ST_FoundBody>
+  <ST_CrusadeTitle>宗教裁判</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>他们的大祭司称，{0}是背离{1}的异端。</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>他们认定你的殖民地是必须用烈火清除的异端。</ST_CrusadeHeresy>
+  <ST_CrusadeBody>{0}宣布对你的殖民地发动宗教裁判。{1}
+
+大军从{2}出发，参战派系：{3}。预计约 {4} 天后抵达，将倾尽全力攻打殖民地、掠夺基地并杀死居民。
+
+你可以在世界地图上追踪他们的行进。</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>{0}的宗教裁判军已经解散。</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>宗教裁判军抵达</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>{0}率领的宗教裁判军已抵达你的殖民地。参战派系：{1}。</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>宗教裁判目标：{0}</ST_CrusadeInspect>
+  <ST_YourColony>你的殖民地</ST_YourColony>
+  <ST_CrusadeArmies>参战派系：{0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>{0} 天后到达</ST_CrusadeArrival>
+  <ST_NewSettlement>{0}建立了新定居点：{1}。</ST_NewSettlement>
+  <ST_Trophies>从废墟取得的战利品：{0}。</ST_Trophies>
+  <ST_CaptureReward>抓住他们。</ST_CaptureReward>
+  <ST_RescueReward>救出他们可改善与{0}的关系，也可以将他们俘虏。</ST_RescueReward>
+  <ST_RewardTitle>{0}的俘虏</ST_RewardTitle>
+  <ST_RewardBody>{0}在此关押了来自{2}的 {1} 名受伤俘虏：{3}。{4}</ST_RewardBody>
+  <ST_DebugNoSettlement>没有敌对定居点。</ST_DebugNoSettlement>
+  <ST_DebugEnded>调试操作</ST_DebugEnded>
+  <ST_DebugNoCrusade>无法发动宗教裁判：需要足够多彼此和平的敌对派系，还需要可通行的路线。请启用并查看调试日志。</ST_DebugNoCrusade>
+  <ST_EnableContraband>走私品空投</ST_EnableContraband>
+  <ST_EnableRaidMotives>在袭击信件中显示袭击动机</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>走私品：最早第 {0} 天，最短间隔 {1} 天，平均 {2} 天</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>货物价值 = 殖民地财富 × {0}；攻击巡逻队至少损失 {1} 好感度；袭击点数 × {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>器官</ST_CargoOrgans>
+  <ST_CargoCybernetics>仿生部件</ST_CargoCybernetics>
+  <ST_CargoDrugs>药物</ST_CargoDrugs>
+  <ST_CargoWeapons>武器</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>走私者的提议</ST_ContrabandOfferTitle>
+  <ST_ContrabandAccept>接受空投</ST_ContrabandAccept>
+  <ST_ContrabandDecline>拒绝</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>走私者把货物运去了别处。</ST_ContrabandDeclined>
+  <ST_ContrabandKeep>留下货物</ST_ContrabandKeep>
+  <ST_ContrabandOwnersRaid>{0}前来夺回被盗货物</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>不会有走私品：已有一次正在进行，或没有可作为货主的敌对派系。</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>猎巫</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>追猎血巫</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>针对机械异端的宗教裁判</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>他们称{0}是与虚空交谈的巫师，要来将其烧死。</ST_CrusadeWitch>
+  <ST_CrusadeBlood>他们称{0}饮活人之血，要来将这名血巫烧死。</ST_CrusadeBlood>
+  <ST_CrusadeMech>他们称{0}驱使无魂的机械，要来将这名异端烧死。</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>他们的传令官要求你放弃异端信仰，并缴纳 {0} 白银的赎罪金。宗教裁判者带着火而来：燃烧瓶、燃烧弹发射器，以及强攻前的燃烧炮击。</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>他们的传令官要求你交出{0}上火刑柱，或者放弃异端信仰并缴纳 {1} 白银的赎罪金。宗教裁判者带着火而来：燃烧瓶、燃烧弹发射器，以及强攻前的燃烧炮击。</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>交出{0}处以火刑</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>{0}不在殖民地</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>放弃异端并支付 {0} 白银</ST_CrusadePenance>
+  <ST_CrusadeDefy>抗拒到底</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>{0}烧死了{1}，随后撤回。</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>{0}收下了 {1} 白银的赎罪金，随后撤回。</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>{0}被烧死</ST_BurnedTitle>
+  <ST_BurnedBody>{0}将{1}绑上火刑柱烧死了。</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>宗教裁判军追来了</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>殖民地虽已迁走，但{0}的宗教裁判军没有放弃：{1}。预计约 {2} 天后抵达。</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>大军正向你的新家进发</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>大军乘运输舱追来</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>货物不齐：{0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>通缉殖民者：派系要求交出你的一名殖民者</ST_EnableWanted>
+  <ST_WantedSchedule>通缉：第 {0} 天后首次出现，最短间隔 {1} 天，平均每 {2} 天一次</ST_WantedSchedule>
+  <ST_WantedFactors>通缉：赏金为其身价的 {0}，好感度 {1}，赏金猎人袭击点数 ×{2}</ST_WantedFactors>
+  <ST_CrusadeBattleShare>远行队与宗教裁判军交战：其兵力的 {0} 会出场</ST_CrusadeBattleShare>
+  <ST_EnableImperial>帝国变体（皇权）：轨道轰炸、心灵干扰器、运输舱</ST_EnableImperial>
+  <ST_WantedTitle>{0}被通缉</ST_WantedTitle>
+  <ST_WantedBody>{0}的使者从{1}送来了消息。\n\n{2}\n\n他们要求交出{3}。交出去，你可得到 {4} 白银；或者支付 {5} 白银，他们就撤案。拒绝的话，好感度下降 {6}，赏金猎人将会前来。\n\n被交出的殖民者会被他们关押，日后仍有机会救回。</ST_WantedBody>
+  <ST_WantedDeserter>{0}曾为{1}效力，后来逃走。在那里这叫逃兵。</ST_WantedDeserter>
+  <ST_WantedCriminal>{0}有犯罪前科。{1}称此人抢过他们。</ST_WantedCriminal>
+  <ST_WantedGrudge>{1}因一桩旧怨对{0}怀恨在心。</ST_WantedGrudge>
+  <ST_WantedOptHandOver>交出{0}（+{1} 白银）</ST_WantedOptHandOver>
+  <ST_WantedOptPay>支付 {0} 白银撤案</ST_WantedOptPay>
+  <ST_WantedOptRefuse>拒绝</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0}不在家园地图上，或现在无法被带走</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0}已交给{1}。你得到了 {2} 白银。</ST_WantedHandedOver>
+  <ST_WantedPaidOff>{0}收下 {1} 白银，撤销了对{2}的指控。</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>你拒绝交出{0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>你拒绝交出{0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>{0}对你庇护{1}感到愤怒。{3} 白银的赏金已经公开：{2}会派猎人来抓{1}。他们想活捉。</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>赏金猎人：{0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>{0}的赏金猎人为{1}而来。他们会试图将目标打倒并带走，得手后便离开。</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>{0}的赏金猎人正在离开：对{1}的追猎结束了。</ST_HuntersLeaving>
+  <ST_ContrabandBuybackRefused>{0}将强行夺回货物。</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>{0}取回了货物，正在离开。</ST_OwnersGotCargo>
+  <ST_AttackCrusade>攻击{0}的宗教裁判军</ST_AttackCrusade>
+  <ST_AttackingCrusade>正在攻击{0}的宗教裁判军</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>这里没有能作战的殖民者</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>大军正在定居点内；请在路上截击</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>宗教裁判军已经继续前进。请在世界地图上追上它。</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>与宗教裁判军交战</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>你的远行队追上了{0}的宗教裁判军。其先锋 {1} 名战士迎面而来。大军兵力：{2}。\n\n每打倒一名战士都会削弱大军；战斗期间大军会停止行军。被击溃的大军将撤回。</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>{0}的宗教裁判军在战斗中损兵折将。兵力：{1}。</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>{0}的宗教裁判军在战斗中被击溃，正在撤回。</ST_CrusadeBroken>
+  <ST_CrusadeStrength>兵力：{0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>正与你的远行队交战；行军已停止。</ST_CrusadeFighting>
+  <ST_OrbitalTitle>来自{0}的轨道轰炸</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1}从{0}呼叫了轨道轰炸齐射，轰击你的殖民地。快让居民离开目标区域。</ST_OrbitalBody>
+  <ST_DebugNoWanted>目前没有合适的派系或殖民者可用于通缉事件。</ST_DebugNoWanted>
+  <ST_NewOutpost>{0}建立了一个新前哨站：{1}。它会随时间发展为完整的定居点。</ST_NewOutpost>
+  <ST_OutpostInspect>前哨站：{0}天后发展为完整定居点</ST_OutpostInspect>
+  <ST_OutpostGrown>{0}（{1}）已从前哨站发展为完整的定居点。</ST_OutpostGrown>
+  <ST_OutpostSettings>新定居点从前哨站开始：发展需{0}天（0 = 关闭），守卫和战利品{1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>走私者先行询问（旧版提议方式）</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>一名走私者通过通讯联系你：他需要把一批烫手的货物投放在殖民地附近，然后躲一阵子。货物是{0}，价值约 {1} 白银，从{2}（{3}）那里偷来的。{4}正在追查它。\n\n接受的话，密封板条箱立刻降落。警察巡逻队会来收缴；货主也会索要自己的那一份。走私者会等半天答复。</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>奇怪的通讯</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>通讯里传来断断续续的对话：有艘船正在找一个安静的地方，想把什么东西投放在附近。不管那是什么，还有别人也在找它。</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>无标记板条箱</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>有 {0} 个密封的无标记板条箱降落在殖民地附近。没人出来认领。先看看里面是什么，再决定怎么处置。</ST_CratesDroppedBody>
+  <ST_CrateContents>已密封。内有：{0}（约 {1} 白银）</ST_CrateContents>
+  <ST_CrateHunted>有人正在追查这个板条箱。现在打开它，只会让归还更难。</ST_CrateHunted>
+  <ST_CrateOpen>打开板条箱</ST_CrateOpen>
+  <ST_CrateOpenDesc>破开封条，把货物取出来。</ST_CrateOpenDesc>
+  <ST_CratesYours>再没有人来找这些板条箱了。它们归你了。</ST_CratesYours>
+  <ST_PatrolTitle>{0}的巡逻队</ST_PatrolTitle>
+  <ST_PatrolBody>{0}的巡逻队（{1} 人）前来收缴走私的板条箱。他们并无敌意。\n\n让他们带走板条箱，与他们的关系会提升 {2}。\n\n攻击他们，{0}会立刻转为敌对（至少损失 {3} 好感度）。留下板条箱，货主仍会索要自己的那一份。</ST_PatrolBody>
+  <ST_PatrolAttackedReason>攻击了警察巡逻队</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>{0}放弃搜查，离开了。</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>{0}带走了所有板条箱（约 {1} 白银）后离开。</ST_PatrolTookAll>
+  <ST_CourierTitle>{0}索要自己的货物</ST_CourierTitle>
+  <ST_CourierBody>{0}的信使找到了你手上的{1}。他们要自己的一半：{2} 个板条箱，约 {3} 白银。其余归你：{4} 个板条箱，约 {5} 白银。\n\n拒绝的话，他们会前来强行取走全部。</ST_CourierBody>
+  <ST_CourierGiveHalf>交出他们的一半（约 {0} 白银）</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>{0}取走了自己的那一份（约 {1} 白银）。其余归你。</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>来自旧版 Settlement Threats 的一桩走私旧事已经了结。此前空投的东西都归你。</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>本模组的所有事件：至少间隔 {0} 天</ST_VariantGap>
+  <ST_EventMtb>间隔结束后，平均 {0} 天内发生一个事件；类型随机选择，平均天数越短的类型越常出现</ST_EventMtb>
+  <ST_PhoebeFactor>讲述者菲比：间隔和平均天数延长为 {0} 倍</ST_PhoebeFactor>
+  <ST_StoryThreatGap>讲述者的袭击或其他重大威胁之后，本模组等待 {0} 天</ST_StoryThreatGap>
+  <ST_EnableTurncoats>大规模袭击中的叛变者</ST_EnableTurncoats>
+  <ST_TurncoatSettings>叛变者：每次袭击的概率 {0}，价格为其身价的 {1} 倍</ST_TurncoatSettings>
+  <ST_TurncoatTitle>叛变者</ST_TurncoatTitle>
+  <ST_TurncoatBody>{0}的部分袭击者对自己的分成不满。其中 {1} 人（{2}）喊话：付 {3} 白银，他们就加入你的殖民地；付 {4} 白银，他们就直接走开。\n\n提议在六小时内有效。</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>支付 {0} 白银：他们加入你</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>支付 {0} 白银：他们离开</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>拒绝</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>{0} 名袭击者以 {1} 白银的代价倒向了你。</ST_TurncoatJoined>
+  <ST_TurncoatLeft>{0} 名袭击者拿了 {1} 白银，退出了战斗。</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>夜间破坏者</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>破坏者：平均每 {0} 天一次，袭击点数 × {1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>破坏者</ST_SaboteursTitle>
+  <ST_SaboteursBody>{0}的破坏者（{1}）趁夜色潜入。他们的目标是你的电力和仓库，火一烧起来就会跑。</ST_SaboteursBody>
+  <ST_EnableBlockade>封锁</ST_EnableBlockade>
+  <ST_BlockadeSettings>封锁：平均每 {0} 天一次，持续 {1} 天，袭击点数 × {2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>{0}的封锁</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>{0}索要过路费</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>{0}在你的殖民地附近扎了营。只要他们守在那里，商队和访客都过不来。\n\n支付 {1} 白银，他们就离开。否则他们最多驻留 {2} 天，除非你打垮他们：损失一半人手后他们就会逃走，随后不久会有商队到来。</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>支付 {0} 白银</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>拒绝</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>{0}收下 {1} 白银，解除了封锁。</ST_BlockadePaid>
+  <ST_BlockadeBroken>{0}的封锁已被打破。商队很快会再来。</ST_BlockadeBroken>
+  <ST_BlockadeLifted>{0}解除封锁并离开。</ST_BlockadeLifted>
+  <ST_EnableRansom>赎回囚犯</ST_EnableRansom>
+  <ST_RansomSettings>赎金：平均每 {0} 天一次，价格为囚犯身价的 {1}</ST_RansomSettings>
+  <ST_RansomTitle>{0}的赎金</ST_RansomTitle>
+  <ST_RansomBody>{0}想要回{1}，派{3}带着 {2} 白银前来。\n\n接受的话，使者留下白银，把{1}带回家，与{0}的关系也会略有改善。拒绝的话，他们可能会前来强行带走{1}。</ST_RansomBody>
+  <ST_RansomOptAccept>接受 {0} 白银</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>拒绝</ST_RansomOptRefuse>
+  <ST_RansomNotReady>使者和囚犯必须都在这里</ST_RansomNotReady>
+  <ST_RansomPaid>{0}为{1}支付了 {2} 白银。</ST_RansomPaid>
+  <ST_RansomRefused>{0}无法要回{1}：{2}。</ST_RansomRefused>
+  <ST_RansomNo>你拒绝了</ST_RansomNo>
+  <ST_RansomAttacked>你攻击了使者</ST_RansomAttacked>
+  <ST_RansomRaid>{0}前来夺回{1}</ST_RansomRaid>
+  <ST_EnableScouts>侦察兵</ST_EnableScouts>
+  <ST_ScoutSettings>侦察兵：平均每 {0} 天一次；报告后发动袭击的概率 {1}，袭击点数 × {2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>{0}的侦察兵</ST_ScoutsTitle>
+  <ST_ScoutsBody>{0}的 {1} 名侦察兵正在监视你的殖民地。在他们回去报告之前赶走或杀死他们。</ST_ScoutsBody>
+  <ST_ScoutsLost>{0}的侦察兵没有回去报告。</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0}：侦察报告后的袭击</ST_ScoutsRaid>
+  <ST_DebugNoVariant>现在无法启动这个事件。</ST_DebugNoVariant>
+  <ST_CrateNoRoom>板条箱周围没有空位：部分物品仍留在箱内。清出空间后再次打开。</ST_CrateNoRoom>
+  <ST_VariantGates>最早第 {0} 天，冷却 {1} 天</ST_VariantGates>
+  <ST_RansomNoExit>{0} 无法从这里走出地图。请先打开一条出路。</ST_RansomNoExit>
+</LanguageData>

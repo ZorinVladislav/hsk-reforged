@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>Ameaças de assentamentos</ST_SettingsTitle>
+  <ST_EnableTribute>Exigências de tributo e assentamentos ameaçadores</ST_EnableTribute>
+  <ST_MinDays>A partir do dia {0} após a fundação (um ano tem 60 dias)</ST_MinDays>
+  <ST_MinWealth>Riqueza mínima da colônia: {0}</ST_MinWealth>
+  <ST_Cooldown>Intervalo mínimo entre exigências (dias): {0}</ST_Cooldown>
+  <ST_MeanDemand>Espera média após cumprir as condições (dias): {0}</ST_MeanDemand>
+  <ST_TileRange>Busca por assentamentos em até {0} células do mapa-múndi</ST_TileRange>
+  <ST_TravelRange>e até {0} dias de viagem em caravana</ST_TravelRange>
+  <ST_TributeRate>Tributo: riqueza da colônia × {0} ({1}–{2} de prata). Pagamento posterior: × {3}</ST_TributeRate>
+  <ST_ProblemDuration>Duração da ameaça (dias): {0}</ST_ProblemDuration>
+  <ST_AttackIntervals>A bateria dispara a cada {0} dias. O covil envia invasores a cada {1} dias.</ST_AttackIntervals>
+  <ST_RaidFactors>Pontos de ataque do covil × {0}. Pontos de ataque dos canibais × {1}</ST_RaidFactors>
+  <ST_CannibalMin>Mínimo de colonos para a ameaça canibal: {0}</ST_CannibalMin>
+  <ST_CaptiveDuration>Os canibais devoram o cativo após {0} dias</ST_CaptiveDuration>
+  <ST_EnableBadge>Ícone de ameaça no mapa-múndi</ST_EnableBadge>
+  <ST_EnableCrusades>Inquisições</ST_EnableCrusades>
+  <ST_CrusadeSolo>Inquisição: facções em paz com o líder podem se juntar a ele. O líder pode marchar sozinho.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>A inquisição exige pelo menos {0} facções hostis em paz entre si.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Inquisição: a partir do dia {0}, riqueza mínima {1}, intervalo mínimo {2} dias, espera média {3} dias</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Pontos de ataque da inquisição × {0}. Tempo de marcha: viagem de caravana × {1}</ST_CrusadeFactors>
+  <ST_LootFactor>Saque no assentamento ameaçador × {0}</ST_LootFactor>
+  <ST_EnableExpansion>Facções fundam novos assentamentos</ST_EnableExpansion>
+  <ST_ExpansionRate>Novo assentamento a cada {0} dias, em média. Limite: quantidade inicial × {1}</ST_ExpansionRate>
+  <ST_EnableLog>Registrar decisões (desenvolvimento)</ST_EnableLog>
+  <ST_WarningBattery>a artilharia deles bombardeará sua colônia</ST_WarningBattery>
+  <ST_WarningBeacon>eles instalarão um drenador psíquico para atormentar seu povo</ST_WarningBeacon>
+  <ST_WarningLair>os invasores deles atacarão repetidamente</ST_WarningLair>
+  <ST_WarningCannibals>eles virão, levarão seu povo à força e o devorarão</ST_WarningCannibals>
+  <ST_DemandPerson>uma pessoa da sua colônia: um colono, escravo ou prisioneiro</ST_DemandPerson>
+  <ST_DemandSilver>{0} de prata</ST_DemandSilver>
+  <ST_DemandTitle>Exigência de tributo: {0}</ST_DemandTitle>
+  <ST_DemandBody>Um mensageiro de {0} chegou à sua colônia vindo de {1} (a {2} dias de viagem). {3} exige o seguinte tributo: {4}.
+
+Se você recusar, {5}. O assentamento continuará sendo uma ameaça por {6} dias ou até ser destruído.
+
+O mensageiro esperará meio dia. Ferir o mensageiro conta como recusa.</ST_DemandBody>
+  <ST_MessengerDied>o mensageiro morreu</ST_MessengerDied>
+  <ST_NoAnswer>sem resposta</ST_NoAnswer>
+  <ST_AttackedMessenger>você atacou o mensageiro</ST_AttackedMessenger>
+  <ST_Refused>você recusou</ST_Refused>
+  <ST_Refuse>Recusar</ST_Refuse>
+  <ST_HandOver>Entregar {0}</ST_HandOver>
+  <ST_HandOverPrisoner>Entregar {0} (prisioneiro)</ST_HandOverPrisoner>
+  <ST_HandOverSlave>Entregar {0} (escravo)</ST_HandOverSlave>
+  <ST_PaySilver>Pagar {0} de prata</ST_PaySilver>
+  <ST_NeedMapSilver>É preciso ter {0} de prata no mapa</ST_NeedMapSilver>
+  <ST_NeedColonySilver>É preciso ter {0} de prata no mapa da colônia</ST_NeedColonySilver>
+  <ST_TributeTaken>{0} recolheu o tributo.</ST_TributeTaken>
+  <ST_VictimTaken>{0} levou {1}.</ST_VictimTaken>
+  <ST_ProblemTitle>Assentamento ameaçador: {0}</ST_ProblemTitle>
+  <ST_ProblemBody>{0} recebeu a resposta ({1}). Agora {2} é um assentamento ameaçador: {3}
+
+A ameaça dura {4} dias. {5} Você pode pagar depois pelo botão do assentamento no mapa-múndi.</ST_ProblemBody>
+  <ST_DestroySettlement>Destrua o assentamento para acabar com a ameaça mais cedo.</ST_DestroySettlement>
+  <ST_DestroyEither>Para acabar com a ameaça mais cedo, destrua o assentamento ou esta estrutura: {0}.</ST_DestroyEither>
+  <ST_SettlementGone>o assentamento deixou de existir</ST_SettlementGone>
+  <ST_FactionPacified>{0} não é mais hostil</ST_FactionPacified>
+  <ST_TimeExpired>o prazo da ameaça terminou</ST_TimeExpired>
+  <ST_ProblemFallback>O assentamento ameaçador</ST_ProblemFallback>
+  <ST_ProblemEnded>{0} não é mais uma ameaça: {1}.</ST_ProblemEnded>
+  <ST_PaidLate>você pagou {0} de prata</ST_PaidLate>
+  <ST_ProblemInspect>Ameaça: {0}. Dias restantes: {1}</ST_ProblemInspect>
+  <ST_LatePayTooltip>Pague agora o tributo a {0} (× {1} em relação à exigência original) para acabar com a ameaça. A prata sai do mapa da sua colônia.</ST_LatePayTooltip>
+  <ST_SourceFound>A estrutura {0} de {1} está aqui. Destrua-a para acabar com a ameaça.</ST_SourceFound>
+  <ST_SettlementDestroyed>o assentamento foi destruído</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>a estrutura {0} foi destruída</ST_SourceDestroyed>
+  <ST_SourceActive>Destrua a estrutura para acabar com a ameaça (restam {0} dias).</ST_SourceActive>
+  <ST_SourceInactive>Estrutura inativa.</ST_SourceInactive>
+  <ST_BatteryEffect>a artilharia de lá bombardeia sua colônia de tempos em tempos.</ST_BatteryEffect>
+  <ST_BeaconEffect>o drenador psíquico afeta o humor dos colonos enquanto estiver de pé.</ST_BeaconEffect>
+  <ST_LairEffect>os invasores de lá atacam com maior frequência.</ST_LairEffect>
+  <ST_CannibalEffect>o bando vem atrás do seu povo.</ST_CannibalEffect>
+  <ST_BatteryShort>bateria</ST_BatteryShort>
+  <ST_BeaconShort>drenador psíquico</ST_BeaconShort>
+  <ST_LairShort>covil de invasores</ST_LairShort>
+  <ST_CannibalShort>bando de canibais</ST_CannibalShort>
+  <ST_ShellingTitle>Bombardeio vindo de {0}</ST_ShellingTitle>
+  <ST_ShellingBody>A artilharia de {0} ({1}) está disparando contra sua colônia. Procure abrigo.</ST_ShellingBody>
+  <ST_RaidTitle>Ataque vindo de {0}</ST_RaidTitle>
+  <ST_CannibalsLeaving>Os canibais de {0} conseguiram o que queriam e estão indo embora.</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0}: cativeiro em {1}</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>{0} levou {1} para {2}. Os canibais vão devorar a vítima em {3} dias.
+
+Chegue ao assentamento a tempo de trazer {1} de volta.</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0}: vítima dos canibais</ST_EatenTitle>
+  <ST_EatenBody>{0} devorou {1} em {2}.</ST_EatenBody>
+  <ST_CaptiveLocationFallback>seu próprio assentamento</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>Localização de {0}</ST_FoundTitle>
+  <ST_FoundBody>{0} ainda está com vida em {1}, sob poder de {2}. Resgate essa pessoa.</ST_FoundBody>
+  <ST_CrusadeTitle>Inquisição</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>Seus sumos sacerdotes dizem que {0} é uma heresia contra {1}.</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>Eles chamam sua colônia de herética e querem reduzi-la a cinzas.</ST_CrusadeHeresy>
+  <ST_CrusadeBody>{0} declara uma inquisição contra sua colônia. {1}
+
+O exército parte de {2} com as seguintes facções: {3}. Em cerca de {4} dias, atacará com todas as forças para saquear a base e matar seu povo.
+
+Você pode acompanhar o avanço no mapa-múndi.</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>O exército da inquisição de {0} se dispersou.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>A inquisição chegou</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>O exército liderado por {0} chegou à sua colônia. Participantes: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>Inquisição contra {0}</ST_CrusadeInspect>
+  <ST_YourColony>sua colônia</ST_YourColony>
+  <ST_CrusadeArmies>Exércitos: {0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>Chegada em {0} dias</ST_CrusadeArrival>
+  <ST_NewSettlement>{0} fundou um novo assentamento: {1}.</ST_NewSettlement>
+  <ST_Trophies>Espólios dos destroços: {0}.</ST_Trophies>
+  <ST_CaptureReward>Capture-os.</ST_CaptureReward>
+  <ST_RescueReward>Resgate-os para melhorar as relações com {0} ou faça-os prisioneiros.</ST_RescueReward>
+  <ST_RewardTitle>Cativos em {0}</ST_RewardTitle>
+  <ST_RewardBody>{0} mantém aqui {1} cativos feridos de {2}: {3}. {4}</ST_RewardBody>
+  <ST_DebugNoSettlement>Nenhum assentamento hostil.</ST_DebugNoSettlement>
+  <ST_DebugEnded>depuração</ST_DebugEnded>
+  <ST_DebugNoCrusade>Sem inquisição: são necessárias facções hostis suficientes em paz entre si e uma rota. Ative e consulte o registro de depuração.</ST_DebugNoCrusade>
+  <ST_EnableContraband>Lançamentos de contrabando</ST_EnableContraband>
+  <ST_EnableRaidMotives>Motivos do ataque nas cartas de ataque</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>Contrabando: não antes do dia {0}, intervalo mínimo {1} dias, em média {2} dias</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>Valor da carga = riqueza da colônia × {0}; atacar a patrulha custa pelo menos {1} de boa vontade; pontos de ataque × {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>órgãos</ST_CargoOrgans>
+  <ST_CargoCybernetics>cibernética</ST_CargoCybernetics>
+  <ST_CargoDrugs>drogas</ST_CargoDrugs>
+  <ST_CargoWeapons>armas</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>Oferta de contrabandista</ST_ContrabandOfferTitle>
+  <ST_ContrabandAccept>Aceitar a entrega</ST_ContrabandAccept>
+  <ST_ContrabandDecline>Recusar</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>O contrabandista leva a carga para outro lugar.</ST_ContrabandDeclined>
+  <ST_ContrabandKeep>Ficar com a carga</ST_ContrabandKeep>
+  <ST_ContrabandOwnersRaid>{0} vem buscar a carga roubada</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>Sem contrabando: já existe um em andamento ou não há facção hostil para ser dona da carga.</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>Caça às bruxas</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>Caça à bruxa de sangue</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>Inquisição contra o herege das máquinas</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>Dizem que {0} é uma bruxa que fala com o vazio, e eles vêm queimar a bruxa.</ST_CrusadeWitch>
+  <ST_CrusadeBlood>Dizem que {0} bebe o sangue dos vivos, e eles vêm queimar a bruxa de sangue.</ST_CrusadeBlood>
+  <ST_CrusadeMech>Dizem que {0} comanda máquinas sem alma, e eles vêm queimar o herege.</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>O emissário deles exige que você renuncie à heresia e pague uma penitência de {0} de prata. Os inquisidores trazem fogo: coquetéis molotov, lançadores incendiários e um bombardeio incendiário antes do assalto.</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>O emissário deles exige que você entregue {0} para a fogueira, ou que renuncie à heresia e pague uma penitência de {1} de prata. Os inquisidores trazem fogo: coquetéis molotov, lançadores incendiários e um bombardeio incendiário antes do assalto.</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>Entregar {0} para a fogueira</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>{0} não está na colônia</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>Renunciar e pagar {0} de prata</ST_CrusadePenance>
+  <ST_CrusadeDefy>Enfrentá-los</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>{0} queimou {1} na fogueira e deu meia-volta.</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>{0} aceitou a penitência de {1} de prata e deu meia-volta.</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>Execução na fogueira: {0}</ST_BurnedTitle>
+  <ST_BurnedBody>{0} queimou {1} na fogueira.</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>A inquisição segue atrás</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>Sua colônia partiu, mas a inquisição de {0} não desistiu: {1}. Deve chegar em cerca de {2} dias.</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>marcha rumo ao seu novo lar</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>vai atrás de você em cápsulas de transporte</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>a carga não está completa: {0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>Colono procurado: uma facção exige a entrega de um dos seus colonos</ST_EnableWanted>
+  <ST_WantedSchedule>Procurado: o primeiro após {0} dias, intervalo {1} dias, em média a cada {2} dias</ST_WantedSchedule>
+  <ST_WantedFactors>Procurado: recompensa {0} do valor, boa vontade {1}, ataque dos caçadores ×{2}</ST_WantedFactors>
+  <ST_CrusadeBattleShare>Combate da caravana com um exército da inquisição: {0} da força dele entra em campo</ST_CrusadeBattleShare>
+  <ST_EnableImperial>Variantes imperiais (Royalty): bombardeios orbitais, drenadores psíquicos, cápsulas de transporte</ST_EnableImperial>
+  <ST_WantedTitle>{0} está na lista de procurados</ST_WantedTitle>
+  <ST_WantedBody>Um emissário de {0}, vindo de {1}, mandou uma mensagem.\n\n{2}\n\nEles exigem a entrega de {3}. Se entregar, você recebe {4} de prata. Ou pague {5} de prata e eles arquivam o caso. Se recusar, as relações caem {6} e caçadores de recompensas virão.\n\nO colono entregue fica preso com eles; você pode recuperá-lo mais tarde.</ST_WantedBody>
+  <ST_WantedDeserter>{0} serviu {1} no passado e fugiu. Para eles, isso é deserção.</ST_WantedDeserter>
+  <ST_WantedCriminal>{0} tem um passado criminoso. {1} afirma ter sido roubado por essa pessoa.</ST_WantedCriminal>
+  <ST_WantedGrudge>{1} guarda rancor de {0} por uma briga antiga.</ST_WantedGrudge>
+  <ST_WantedOptHandOver>Entregar {0} (+{1} de prata)</ST_WantedOptHandOver>
+  <ST_WantedOptPay>Pagar {0} de prata para encerrar o caso</ST_WantedOptPay>
+  <ST_WantedOptRefuse>Recusar</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0} não está em um mapa da colônia ou não pode ser levado agora</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0} foi entregue a {1}. Você recebeu {2} de prata.</ST_WantedHandedOver>
+  <ST_WantedPaidOff>{0} aceitou {1} de prata e encerrou o caso de {2}.</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>você se recusou a entregar {0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>Você se recusou a entregar {0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>A facção {0} está furiosa porque você protege {1}. A recompensa de {3} de prata está valendo: {2} enviará caçadores atrás de {1}. Eles querem capturar a pessoa viva.</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>Caçadores de recompensas: {0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>Os caçadores de {0} vieram buscar {1}. Vão tentar derrubar e carregar a pessoa embora, e partirão quando o trabalho estiver feito.</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>Os caçadores de {0} estão indo embora: a caça a {1} terminou.</ST_HuntersLeaving>
+  <ST_ContrabandBuybackRefused>{0} vai tomar a carga à força.</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>{0} recuperou sua carga e está indo embora.</ST_OwnersGotCargo>
+  <ST_AttackCrusade>Atacar a inquisição de {0}</ST_AttackCrusade>
+  <ST_AttackingCrusade>atacando a inquisição de {0}</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>nenhum colono aqui é capaz de lutar</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>o exército está dentro de um assentamento; intercepte-o na estrada</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>O exército da inquisição seguiu adiante. Alcance-o no mapa-múndi.</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>Combate com a inquisição</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>Sua caravana alcançou o exército da inquisição de {0}. A vanguarda dele, com {1} combatentes, vem ao seu encontro. Força do exército: {2}.\n\nCada combatente derrubado enfraquece o exército; enquanto o combate durar, ele fica parado. Um exército derrotado dá meia-volta.</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>A inquisição de {0} perdeu gente no combate. Força do exército: {1}.</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>A inquisição de {0} foi derrotada no combate e dá meia-volta.</ST_CrusadeBroken>
+  <ST_CrusadeStrength>Força: {0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>Em combate com sua caravana; a marcha está parada.</ST_CrusadeFighting>
+  <ST_OrbitalTitle>Bombardeio orbital de {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} chamou uma salva de bombardeio orbital de {0} contra sua colônia. Tire seu povo da área do alvo.</ST_OrbitalBody>
+  <ST_DebugNoWanted>Nenhuma facção ou colono serve para um caso de procurado agora.</ST_DebugNoWanted>
+  <ST_NewOutpost>{0} fundou um novo posto avançado: {1}. Com o tempo, ele vai virar um assentamento completo.</ST_NewOutpost>
+  <ST_OutpostInspect>Posto avançado: vira um assentamento completo em {0} dias</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) passou de posto avançado a assentamento completo.</ST_OutpostGrown>
+  <ST_OutpostSettings>Novos assentamentos começam como postos avançados: {0} dias para crescer (0 = desligado), defensores e saque {1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>O contrabandista pergunta primeiro (oferta à moda antiga)</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>Um contrabandista chama pelo rádio: ele precisa largar uma carga quente perto da sua colônia e desaparecer por um tempo. A carga é {0}, vale cerca de {1} de prata e foi roubada de {2} ({3}). {4} está atrás dela.\n\nSe aceitar, as caixas lacradas caem agora. Uma patrulha policial vai vir buscá-las, e os donos vão querer a parte deles. O contrabandista espera meio dia pela resposta.</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>Transmissões estranhas</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>Seu rádio capta uma conversa truncada: uma nave procura um lugar tranquilo para largar algo aqui perto. Seja o que for, tem mais alguém atrás disso.</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>Caixas sem identificação</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>Caíram {0} caixas lacradas e sem identificação perto da sua colônia. Ninguém as reclamou. Veja o que tem dentro antes de decidir o que fazer com elas.</ST_CratesDroppedBody>
+  <ST_CrateContents>Lacrada. Dentro: {0} (cerca de {1} de prata)</ST_CrateContents>
+  <ST_CrateHunted>Alguém está atrás desta caixa. Abri-la agora só tornaria mais difícil devolvê-la.</ST_CrateHunted>
+  <ST_CrateOpen>Abrir a caixa</ST_CrateOpen>
+  <ST_CrateOpenDesc>Romper o lacre e tirar a carga.</ST_CrateOpenDesc>
+  <ST_CratesYours>Ninguém procura mais as caixas. Elas são suas.</ST_CratesYours>
+  <ST_PatrolTitle>Patrulha de {0}</ST_PatrolTitle>
+  <ST_PatrolBody>Uma patrulha de {0} ({1} pessoas) veio apreender as caixas de contrabando. Eles não são hostis.\n\nDeixe que levem as caixas e as relações com eles sobem {2}.\n\nSe atacar, {0} fica hostil na hora (você perde pelo menos {3} de boa vontade). Se ficar com as caixas, os donos ainda vão querer a parte deles.</ST_PatrolBody>
+  <ST_PatrolAttackedReason>você atacou uma patrulha policial</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>{0} desiste da busca e vai embora.</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>{0} levou todas as caixas (cerca de {1} de prata) e foi embora.</ST_PatrolTookAll>
+  <ST_CourierTitle>{0} quer sua carga</ST_CourierTitle>
+  <ST_CourierBody>Um mensageiro de {0} descobriu a carga ({1}) que você guarda. Eles querem a metade deles: {2} caixas no valor de cerca de {3} de prata. O resto fica com você: {4} caixas no valor de cerca de {5} de prata.\n\nSe recusar, eles virão tomar tudo à força.</ST_CourierBody>
+  <ST_CourierGiveHalf>Entregar a metade deles (cerca de {0} de prata)</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>{0} levou a parte dele (cerca de {1} de prata). O resto é seu.</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>Um antigo caso de contrabando de uma versão anterior do Settlement Threats terminou. O que foi largado fica com você.</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>Todos os eventos do mod: pelo menos {0} dias de intervalo</ST_VariantGap>
+  <ST_EventMtb>Depois do intervalo, um evento chega em cerca de {0} dias; o tipo é escolhido ao acaso, e um tipo com média menor vem mais vezes</ST_EventMtb>
+  <ST_PhoebeFactor>Narradora Phoebe: o intervalo e a média ficam {0}× mais longos</ST_PhoebeFactor>
+  <ST_StoryThreatGap>Depois de um ataque ou outra grande ameaça do narrador, o mod espera {0} dias</ST_StoryThreatGap>
+  <ST_EnableTurncoats>Desertores nos ataques grandes</ST_EnableTurncoats>
+  <ST_TurncoatSettings>Desertores: chance {0} por ataque, preço × {1} do valor deles</ST_TurncoatSettings>
+  <ST_TurncoatTitle>Desertores</ST_TurncoatTitle>
+  <ST_TurncoatBody>Alguns invasores de {0} não estão satisfeitos com a parte que receberam. {1} deles ({2}) gritam: por {3} de prata eles se juntam à sua colônia. Por {4} de prata eles simplesmente vão embora.\n\nA oferta vale por seis horas.</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>Pagar {0} de prata: eles se juntam a você</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>Pagar {0} de prata: eles vão embora</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>Recusar</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>{0} invasores mudaram de lado por {1} de prata.</ST_TurncoatJoined>
+  <ST_TurncoatLeft>{0} invasores pegaram {1} de prata e saíram do combate.</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>Sabotadores noturnos</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>Sabotadores: em média a cada {0} dias, pontos de ataque × {1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>Sabotadores</ST_SaboteursTitle>
+  <ST_SaboteursBody>Sabotadores de {0} ({1}) entraram escondidos sob a proteção da noite. Eles querem sua energia e seus estoques, e vão fugir assim que o fogo começar.</ST_SaboteursBody>
+  <ST_EnableBlockade>Bloqueios</ST_EnableBlockade>
+  <ST_BlockadeSettings>Bloqueio: em média a cada {0} dias, dura {1} dias, pontos de ataque × {2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>Bloqueio de {0}</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>{0} exige pedágio</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>{0} montou acampamento perto da sua colônia. Enquanto eles o mantiverem, nenhum comerciante ou visitante passa.\n\nPague {1} de prata e eles vão embora. Caso contrário, ficam até {2} dias, a menos que você os quebre: se perderem metade da gente, fogem, e pouco depois chega uma caravana de comércio.</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>Pagar {0} de prata</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>Recusar</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>{0} aceitou {1} de prata e levanta o bloqueio.</ST_BlockadePaid>
+  <ST_BlockadeBroken>O bloqueio de {0} foi rompido. Os comerciantes voltarão em breve.</ST_BlockadeBroken>
+  <ST_BlockadeLifted>{0} levanta o bloqueio e vai embora.</ST_BlockadeLifted>
+  <ST_EnableRansom>Resgate de prisioneiros</ST_EnableRansom>
+  <ST_RansomSettings>Resgate: em média a cada {0} dias, preço {1} do valor do prisioneiro</ST_RansomSettings>
+  <ST_RansomTitle>Resgate por {0}</ST_RansomTitle>
+  <ST_RansomBody>{0} quer {1} de volta e manda {3} com {2} de prata.\n\nSe aceitar, o mensageiro deixa a prata e leva {1} para casa. As relações com {0} melhoram um pouco. Se recusar, eles podem vir buscar {1} à força.</ST_RansomBody>
+  <ST_RansomOptAccept>Aceitar {0} de prata</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>Recusar</ST_RansomOptRefuse>
+  <ST_RansomNotReady>o mensageiro e o prisioneiro precisam estar os dois aqui</ST_RansomNotReady>
+  <ST_RansomPaid>{0} pagou {2} de prata por {1}.</ST_RansomPaid>
+  <ST_RansomRefused>{0} não vai ter {1} de volta: {2}.</ST_RansomRefused>
+  <ST_RansomNo>você recusou</ST_RansomNo>
+  <ST_RansomAttacked>você atacou o mensageiro</ST_RansomAttacked>
+  <ST_RansomRaid>{0} vem buscar {1}</ST_RansomRaid>
+  <ST_EnableScouts>Batedores</ST_EnableScouts>
+  <ST_ScoutSettings>Batedores: em média a cada {0} dias; ataque depois de um relato {1}, pontos de ataque × {2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>Batedores de {0}</ST_ScoutsTitle>
+  <ST_ScoutsBody>{1} batedores de {0} estão vigiando sua colônia. Espante-os ou mate-os antes que eles levem o relato.</ST_ScoutsBody>
+  <ST_ScoutsLost>Os batedores de {0} não voltaram com o relato.</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0}: ataque depois de um relato dos batedores</ST_ScoutsRaid>
+  <ST_DebugNoVariant>Não é possível iniciar este evento agora.</ST_DebugNoVariant>
+  <ST_CrateNoRoom>Não há espaço ao redor da caixa: alguns itens ficaram dentro. Libere espaço e abra de novo.</ST_CrateNoRoom>
+  <ST_VariantGates>A partir do dia {0}, intervalo de {1} dias</ST_VariantGates>
+  <ST_RansomNoExit>{0} não consegue sair do mapa daqui. Abra primeiro um caminho para fora.</ST_RansomNoExit>
+</LanguageData>

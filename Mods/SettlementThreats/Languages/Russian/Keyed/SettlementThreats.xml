@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ST_SettingsTitle>Угрозы от поселений</ST_SettingsTitle>
+  <ST_EnableTribute>Требования дани и опасные поселения</ST_EnableTribute>
+  <ST_MinDays>Не раньше дня {0} с основания колонии (в году 60 дней)</ST_MinDays>
+  <ST_MinWealth>Минимальное богатство колонии: {0}</ST_MinWealth>
+  <ST_Cooldown>Минимальный интервал между требованиями (дн.): {0}</ST_Cooldown>
+  <ST_MeanDemand>Среднее ожидание требования после выполнения условий (дн.): {0}</ST_MeanDemand>
+  <ST_TileRange>Радиус поиска поселений на карте мира (клетки): {0}</ST_TileRange>
+  <ST_TravelRange>и не дальше {0} дн. пути караваном</ST_TravelRange>
+  <ST_TributeRate>Дань: богатство колонии × {0} ({1}–{2} ед. серебра). Поздняя оплата: × {3}</ST_TributeRate>
+  <ST_ProblemDuration>Длительность угрозы (дн.): {0}</ST_ProblemDuration>
+  <ST_AttackIntervals>Интервал обстрелов (дн.): {0}. Интервал вылазок из логова (дн.): {1}</ST_AttackIntervals>
+  <ST_RaidFactors>Очки налёта из логова × {0}. Очки налёта людоедов × {1}</ST_RaidFactors>
+  <ST_CannibalMin>Минимум колонистов для угрозы от людоедов: {0}</ST_CannibalMin>
+  <ST_CaptiveDuration>До гибели пленника у людоедов (дн.): {0}</ST_CaptiveDuration>
+  <ST_EnableBadge>Значок угрозы на карте мира</ST_EnableBadge>
+  <ST_EnableCrusades>Инквизиция</ST_EnableCrusades>
+  <ST_CrusadeSolo>Инквизиция: предводитель может выступить один, к нему присоединяются фракции, с которыми у него мир.</ST_CrusadeSolo>
+  <ST_CrusadeMinFactions>Для инквизиции нужно не менее {0} враждебных фракций, которые не воюют друг с другом.</ST_CrusadeMinFactions>
+  <ST_CrusadeSchedule>Инквизиция: не раньше дня {0}, богатство от {1}. Минимальный интервал (дн.): {2}, среднее ожидание (дн.): {3}</ST_CrusadeSchedule>
+  <ST_CrusadeFactors>Очки атаки инквизиции × {0}. Время марша: путь каравана × {1}</ST_CrusadeFactors>
+  <ST_LootFactor>Добыча в опасном поселении × {0}</ST_LootFactor>
+  <ST_EnableExpansion>Фракции основывают новые поселения</ST_EnableExpansion>
+  <ST_ExpansionRate>Новое поселение в среднем каждые {0} дн. Предел: исходное количество × {1}</ST_ExpansionRate>
+  <ST_EnableLog>Записывать решения в журнал (для разработчиков)</ST_EnableLog>
+  <ST_WarningBattery>они обстреляют вашу колонию</ST_WarningBattery>
+  <ST_WarningBeacon>они запустят пси-излучатель против ваших людей</ST_WarningBeacon>
+  <ST_WarningLair>их налётчики будут нападать снова и снова</ST_WarningLair>
+  <ST_WarningCannibals>они нападут, похитят ваших людей и съедят их</ST_WarningCannibals>
+  <ST_DemandPerson>одного человека: колониста, раба или пленника</ST_DemandPerson>
+  <ST_DemandSilver>{0} ед. серебра</ST_DemandSilver>
+  <ST_DemandTitle>Требование дани: {0}</ST_DemandTitle>
+  <ST_DemandBody>В колонию прибыл посланник фракции «{0}» из поселения «{1}» ({2} дн. пути). {3} требует дань: {4}.
+
+Если вы откажетесь, {5}. Поселение будет представлять угрозу в течение {6} дн. или пока вы его не уничтожите.
+
+Посланник подождёт полдня. Нападение на него будет считаться отказом.</ST_DemandBody>
+  <ST_MessengerDied>посланник погиб</ST_MessengerDied>
+  <ST_NoAnswer>ответа не было</ST_NoAnswer>
+  <ST_AttackedMessenger>вы напали на посланника</ST_AttackedMessenger>
+  <ST_Refused>вы отказались</ST_Refused>
+  <ST_Refuse>Отказать</ST_Refuse>
+  <ST_HandOver>Выдать: {0}</ST_HandOver>
+  <ST_HandOverPrisoner>Выдать: {0} (пленник)</ST_HandOverPrisoner>
+  <ST_HandOverSlave>Выдать: {0} (раб)</ST_HandOverSlave>
+  <ST_PaySilver>Заплатить {0} ед. серебра</ST_PaySilver>
+  <ST_NeedMapSilver>на карте нужно {0} ед. серебра</ST_NeedMapSilver>
+  <ST_NeedColonySilver>на карте колонии нужно {0} ед. серебра</ST_NeedColonySilver>
+  <ST_TributeTaken>Фракция «{0}» забрала дань.</ST_TributeTaken>
+  <ST_VictimTaken>Фракция «{0}» забрала пленника ({1}).</ST_VictimTaken>
+  <ST_ProblemTitle>Опасное поселение: {0}</ST_ProblemTitle>
+  <ST_ProblemBody>Фракция «{0}» получила ответ ({1}). Теперь поселение «{2}» представляет угрозу: {3}
+
+Угроза продлится {4} дн. {5} Вы также можете заплатить дань позже через кнопку поселения на карте мира.</ST_ProblemBody>
+  <ST_DestroySettlement>Уничтожьте поселение, чтобы устранить угрозу досрочно.</ST_DestroySettlement>
+  <ST_DestroyEither>Чтобы устранить угрозу досрочно, уничтожьте поселение или его сооружение: {0}.</ST_DestroyEither>
+  <ST_SettlementGone>поселения больше нет</ST_SettlementGone>
+  <ST_FactionPacified>фракция «{0}» больше не враждебна</ST_FactionPacified>
+  <ST_TimeExpired>срок угрозы истёк</ST_TimeExpired>
+  <ST_ProblemFallback>Опасное поселение</ST_ProblemFallback>
+  <ST_ProblemEnded>Угроза устранена — {0}. Причина: {1}.</ST_ProblemEnded>
+  <ST_PaidLate>вы заплатили {0} ед. серебра</ST_PaidLate>
+  <ST_ProblemInspect>Угроза: {0}. Осталось (дн.): {1}</ST_ProblemInspect>
+  <ST_LatePayTooltip>Заплатите дань фракции «{0}» (× {1} от первого требования), чтобы устранить угрозу. Серебро будет взято с карты колонии.</ST_LatePayTooltip>
+  <ST_SourceFound>Здесь находится сооружение поселения «{1}»: {0}. Уничтожьте его, чтобы устранить угрозу.</ST_SourceFound>
+  <ST_SettlementDestroyed>поселение уничтожено</ST_SettlementDestroyed>
+  <ST_SourceDestroyed>сооружение уничтожено ({0})</ST_SourceDestroyed>
+  <ST_SourceActive>Уничтожьте сооружение, чтобы устранить угрозу. Осталось (дн.): {0}.</ST_SourceActive>
+  <ST_SourceInactive>Неактивно.</ST_SourceInactive>
+  <ST_BatteryEffect>его орудия периодически обстреливают вашу колонию.</ST_BatteryEffect>
+  <ST_BeaconEffect>пси-излучатель ухудшает настроение колонистов, пока его не уничтожат.</ST_BeaconEffect>
+  <ST_LairEffect>его налётчики нападают чаще.</ST_LairEffect>
+  <ST_CannibalEffect>его отряд идёт за вашими людьми.</ST_CannibalEffect>
+  <ST_BatteryShort>батарея</ST_BatteryShort>
+  <ST_BeaconShort>пси-маяк</ST_BeaconShort>
+  <ST_LairShort>логово налётчиков</ST_LairShort>
+  <ST_CannibalShort>отряд людоедов</ST_CannibalShort>
+  <ST_ShellingTitle>Обстрел из поселения «{0}»</ST_ShellingTitle>
+  <ST_ShellingBody>Орудия поселения «{0}» (фракция «{1}») обстреливают вашу колонию. Укройтесь.</ST_ShellingBody>
+  <ST_RaidTitle>Налёт из поселения «{0}»</ST_RaidTitle>
+  <ST_CannibalsLeaving>Людоеды из фракции «{0}» забрали то, за чем пришли, и уходят.</ST_CannibalsLeaving>
+  <ST_CaptiveTakenTitle>{0} — плен в поселении «{1}»</ST_CaptiveTakenTitle>
+  <ST_CaptiveTakenBody>Фракция «{0}» увела пленника ({1}) в поселение «{2}». До того, как людоеды съедят пленника, осталось {3} дн.
+
+Доберитесь до поселения вовремя, чтобы вернуть {1} домой.</ST_CaptiveTakenBody>
+  <ST_EatenTitle>{0} — жертва людоедов</ST_EatenTitle>
+  <ST_EatenBody>Людоеды фракции «{0}» съели {1}. Место: {2}.</ST_EatenBody>
+  <ST_CaptiveLocationFallback>их поселение</ST_CaptiveLocationFallback>
+  <ST_FoundTitle>Пленник найден: {0}</ST_FoundTitle>
+  <ST_FoundBody>Пленник по имени {0} ещё жив. Фракция «{2}» удерживает его в поселении «{1}». Спасите пленника.</ST_FoundBody>
+  <ST_CrusadeTitle>Инквизиция</ST_CrusadeTitle>
+  <ST_CrusadeIdeology>Их верховные жрецы объявили, что учение «{0}» — ересь против веры «{1}».</ST_CrusadeIdeology>
+  <ST_CrusadeHeresy>Они объявили вашу колонию еретической и хотят сжечь её.</ST_CrusadeHeresy>
+  <ST_CrusadeBody>Фракция «{0}» объявляет инквизицию против вашей колонии. {1}
+
+Войско выступает из поселения «{2}». Участники: {3}. Примерно через {4} дн. оно атакует всеми силами, чтобы разграбить базу и перебить ваших людей.
+
+За войском можно следить на карте мира.</ST_CrusadeBody>
+  <ST_CrusadeDisbanded>Войско, которое вела фракция «{0}», распалось.</ST_CrusadeDisbanded>
+  <ST_CrusadeArrivedTitle>Войско инквизиции прибыло</ST_CrusadeArrivedTitle>
+  <ST_CrusadeArrivedBody>Войско во главе с фракцией «{0}» добралось до вашей колонии. Участники: {1}.</ST_CrusadeArrivedBody>
+  <ST_CrusadeInspect>Инквизиция идёт на цель «{0}»</ST_CrusadeInspect>
+  <ST_YourColony>ваша колония</ST_YourColony>
+  <ST_CrusadeArmies>Войска фракций: {0}</ST_CrusadeArmies>
+  <ST_CrusadeArrival>До прибытия (дн.): {0}</ST_CrusadeArrival>
+  <ST_NewSettlement>Фракция «{0}» основала новое поселение: {1}.</ST_NewSettlement>
+  <ST_Trophies>Добыча из развалин: {0}.</ST_Trophies>
+  <ST_CaptureReward>Возьмите их в плен.</ST_CaptureReward>
+  <ST_RescueReward>Освободите их, чтобы улучшить отношения с фракцией «{0}», или возьмите их в плен.</ST_RescueReward>
+  <ST_RewardTitle>Пленники в поселении «{0}»</ST_RewardTitle>
+  <ST_RewardBody>Фракция «{0}» держит здесь раненых пленников фракции «{2}». Количество: {1}. Имена: {3}. {4}</ST_RewardBody>
+  <ST_DebugNoSettlement>Нет враждебного поселения.</ST_DebugNoSettlement>
+  <ST_DebugEnded>отладка</ST_DebugEnded>
+  <ST_DebugNoCrusade>Инквизиция невозможна: нужен маршрут и достаточно враждебных фракций, которые не воюют друг с другом. Подробности в журнале отладки.</ST_DebugNoCrusade>
+  <ST_EnableContraband>Сброс контрабанды</ST_EnableContraband>
+  <ST_EnableRaidMotives>Мотивы нападения в письмах о рейдах</ST_EnableRaidMotives>
+  <ST_ContrabandSchedule>Контрабанда: не раньше дня {0}, не чаще раза в {1} дн., в среднем через {2} дн.</ST_ContrabandSchedule>
+  <ST_ContrabandFactors>Цена груза = богатство колонии x {0}; нападение на патруль стоит не меньше {1} отношений; очки набега x {2}</ST_ContrabandFactors>
+  <ST_CargoOrgans>органы</ST_CargoOrgans>
+  <ST_CargoCybernetics>кибернетика</ST_CargoCybernetics>
+  <ST_CargoDrugs>наркотики</ST_CargoDrugs>
+  <ST_CargoWeapons>оружие</ST_CargoWeapons>
+  <ST_ContrabandOfferTitle>Предложение контрабандиста</ST_ContrabandOfferTitle>
+  <ST_ContrabandAccept>Принять сброс</ST_ContrabandAccept>
+  <ST_ContrabandDecline>Отказаться</ST_ContrabandDecline>
+  <ST_ContrabandDeclined>Контрабандист увозит груз в другое место.</ST_ContrabandDeclined>
+  <ST_ContrabandKeep>Оставить груз себе</ST_ContrabandKeep>
+  <ST_ContrabandOwnersRaid>Фракция {0} идёт за украденным грузом</ST_ContrabandOwnersRaid>
+  <ST_DebugNoContraband>Контрабанды не будет: она уже идёт или нет враждебной фракции-хозяина груза.</ST_DebugNoContraband>
+  <ST_CrusadeTitleWitch>Охота на ведьм</ST_CrusadeTitleWitch>
+  <ST_CrusadeTitleBlood>Охота на кровавую ведьму</ST_CrusadeTitleBlood>
+  <ST_CrusadeTitleMech>Инквизиция против еретика машин</ST_CrusadeTitleMech>
+  <ST_CrusadeWitch>Говорят, {0} — ведьма, говорящая с пустотой. Ведьму идут сжечь.</ST_CrusadeWitch>
+  <ST_CrusadeBlood>Говорят, {0} пьёт кровь живых. Кровавую ведьму идут сжечь.</ST_CrusadeBlood>
+  <ST_CrusadeMech>Говорят, {0} повелевает бездушными машинами. Еретика идут сжечь.</ST_CrusadeMech>
+  <ST_CrusadeDemandPenance>Глашатай требует отречься от ереси и заплатить покаяние: {0} серебра. Инквизиторы несут огонь: коктейли Молотова, зажигательные гранатомёты и огненный обстрел перед штурмом.</ST_CrusadeDemandPenance>
+  <ST_CrusadeDemandAccused>Глашатай требует выдать на костёр: {0}. Или отречься от ереси и заплатить покаяние: {1} серебра. Инквизиторы несут огонь: коктейли Молотова, зажигательные гранатомёты и огненный обстрел перед штурмом.</ST_CrusadeDemandAccused>
+  <ST_CrusadeGiveUp>Выдать на костёр: {0}</ST_CrusadeGiveUp>
+  <ST_CrusadeAccusedAway>нет в колонии: {0}</ST_CrusadeAccusedAway>
+  <ST_CrusadePenance>Отречься и заплатить {0} серебра</ST_CrusadePenance>
+  <ST_CrusadeDefy>Дать отпор</ST_CrusadeDefy>
+  <ST_CrusadeSatisfied>Фракция «{0}» сожгла на костре: {1}. Инквизиция повернула назад.</ST_CrusadeSatisfied>
+  <ST_CrusadePenanceTaken>Фракция «{0}» взяла покаяние ({1} серебра). Инквизиция повернула назад.</ST_CrusadePenanceTaken>
+  <ST_BurnedTitle>Сожжение: {0}</ST_BurnedTitle>
+  <ST_BurnedBody>Фракция «{0}» сожгла на костре: {1}.</ST_BurnedBody>
+  <ST_CrusadeFollowTitle>Инквизиция идёт следом</ST_CrusadeFollowTitle>
+  <ST_CrusadeFollowBody>Колония ушла, но инквизиция фракции «{0}» не сдалась: {1}. Прибытие примерно через {2} дн.</ST_CrusadeFollowBody>
+  <ST_CrusadeFollowLand>войско идёт к вашему новому дому</ST_CrusadeFollowLand>
+  <ST_CrusadeFollowPods>войско летит за вами в капсулах</ST_CrusadeFollowPods>
+  <ST_ContrabandCargoMissing>груз собран не весь: {0}</ST_ContrabandCargoMissing>
+  <ST_EnableWanted>Беглый колонист: фракция требует выдать одного из колонистов</ST_EnableWanted>
+  <ST_WantedSchedule>Беглый: первый через {0} дн., перерыв {1} дн., в среднем раз в {2} дн.</ST_WantedSchedule>
+  <ST_WantedFactors>Беглый: награда {0} стоимости, отношения {1}, рейд охотников x{2}</ST_WantedFactors>
+  <ST_CrusadeBattleShare>Бой каравана с армией инквизиции: в поле выходит {0} её силы</ST_CrusadeBattleShare>
+  <ST_EnableImperial>Имперские варианты (Royalty): орбитальные удары, пси-излучатели, капсулы</ST_EnableImperial>
+  <ST_WantedTitle>{0} в розыске</ST_WantedTitle>
+  <ST_WantedBody>Посланник фракции {0} из поселения {1} передал весть.\n\n{2}\n\nОни требуют выдать {3}. Выдадите — получите {4} серебра. Или заплатите {5} серебра, и дело закроют. Откажете — отношения упадут на {6}, и придут охотники за головами.\n\nВыданный колонист будет у них в плену, его можно будет вернуть позже.</ST_WantedBody>
+  <ST_WantedDeserter>{0} когда-то служил фракции {1} и сбежал. Там это зовут дезертирством.</ST_WantedDeserter>
+  <ST_WantedCriminal>У {0} преступное прошлое. Поселение {1} говорит, что {0} его ограбил.</ST_WantedCriminal>
+  <ST_WantedGrudge>Поселение {1} держит зло на {0} за старую ссору.</ST_WantedGrudge>
+  <ST_WantedOptHandOver>Выдать {0} (+{1} серебра)</ST_WantedOptHandOver>
+  <ST_WantedOptPay>Заплатить {0} серебра и закрыть дело</ST_WantedOptPay>
+  <ST_WantedOptRefuse>Отказать</ST_WantedOptRefuse>
+  <ST_WantedNotHere>{0} не на домашней карте или его сейчас нельзя забрать</ST_WantedNotHere>
+  <ST_WantedHandedOver>{0} выдан фракции {1}. Получено {2} серебра.</ST_WantedHandedOver>
+  <ST_WantedPaidOff>{0} взяли {1} серебра и закрыли дело {2}.</ST_WantedPaidOff>
+  <ST_WantedProblemWhy>вы отказались выдать {0}</ST_WantedProblemWhy>
+  <ST_WantedRefusedTitle>Вы не выдали {0}</ST_WantedRefusedTitle>
+  <ST_WantedRefusedBody>{0} злится, что вы укрываете {1}. Награда в {3} серебра объявлена: {2} пришлёт охотников за {1}. Они хотят взять живым.</ST_WantedRefusedBody>
+  <ST_WantedHuntersTitle>Охотники за головами: {0}</ST_WantedHuntersTitle>
+  <ST_WantedHuntersBody>Охотники фракции {0} пришли за {1}. Они попробуют свалить и унести цель и уйдут, когда сделают дело.</ST_WantedHuntersBody>
+  <ST_HuntersLeaving>Охотники фракции {0} уходят: охота на {1} окончена.</ST_HuntersLeaving>
+  <ST_ContrabandBuybackRefused>{0} заберут груз силой.</ST_ContrabandBuybackRefused>
+  <ST_OwnersGotCargo>{0} забрали свой груз и уходят.</ST_OwnersGotCargo>
+  <ST_AttackCrusade>Атаковать инквизицию фракции {0}</ST_AttackCrusade>
+  <ST_AttackingCrusade>атакует инквизицию фракции {0}</ST_AttackingCrusade>
+  <ST_CrusadeNoFighters>здесь нет колониста, способного драться</ST_CrusadeNoFighters>
+  <ST_CrusadeInSettlement>армия стоит в поселении; перехватите её в пути</ST_CrusadeInSettlement>
+  <ST_CrusadeMovedOn>Армия инквизиции ушла дальше. Догоните её на карте мира.</ST_CrusadeMovedOn>
+  <ST_CrusadeBattleTitle>Бой с инквизицией</ST_CrusadeBattleTitle>
+  <ST_CrusadeBattleBody>Ваш караван настиг армию инквизиции фракции {0}. Навстречу выходит её авангард: {1} бойцов. Сила армии: {2}.\n\nКаждый сваленный боец ослабляет армию; пока идёт бой, она стоит. Разбитая армия поворачивает назад.</ST_CrusadeBattleBody>
+  <ST_CrusadeWeakened>Инквизиция фракции {0} потеряла людей в бою. Сила армии: {1}.</ST_CrusadeWeakened>
+  <ST_CrusadeBroken>Инквизиция фракции {0} разбита в бою и поворачивает назад.</ST_CrusadeBroken>
+  <ST_CrusadeStrength>Сила: {0}</ST_CrusadeStrength>
+  <ST_CrusadeFighting>Бьётся с вашим караваном; марш остановлен.</ST_CrusadeFighting>
+  <ST_OrbitalTitle>Орбитальный удар от {0}</ST_OrbitalTitle>
+  <ST_OrbitalBody>{1} вызвали орбитальный залп с {0} по вашей колонии. Уведите людей из зоны удара.</ST_OrbitalBody>
+  <ST_DebugNoWanted>Сейчас нет подходящей фракции или колониста для розыска.</ST_DebugNoWanted>
+  <ST_NewOutpost>Фракция «{0}» основала новый аванпост: {1}. Со временем он вырастет в полноценное поселение.</ST_NewOutpost>
+  <ST_OutpostInspect>Аванпост: станет полноценным поселением через {0} дн.</ST_OutpostInspect>
+  <ST_OutpostGrown>{0} ({1}) вырос из аванпоста в полноценное поселение.</ST_OutpostGrown>
+  <ST_OutpostSettings>Новые поселения начинают как аванпосты: рост {0} дн. (0 = выкл.), защитники и добыча {1}</ST_OutpostSettings>
+  <ST_ContrabandAsk>Контрабандист спрашивает заранее (старый вариант)</ST_ContrabandAsk>
+  <ST_ContrabandAskBody>Контрабандист выходит на связь: ему нужно сбросить горячий груз рядом с вашей колонией и залечь на дно. Это {0}, примерно на {1} серебра, украдено у фракции {2} ({3}). Груз ищет {4}.\n\nСогласитесь, и запечатанные ящики спустятся сейчас. За ними придёт патруль, а хозяева захотят свою долю. Контрабандист ждёт ответа полдня.</ST_ContrabandAskBody>
+  <ST_ContrabandHintTitle>Странные переговоры</ST_ContrabandHintTitle>
+  <ST_ContrabandHintBody>Связь ловит обрывки переговоров: какой-то корабль ищет тихое место, чтобы что-то сбросить неподалёку. Что бы это ни было, это ищет кто-то ещё.</ST_ContrabandHintBody>
+  <ST_CratesDroppedTitle>Ящики без маркировки</ST_CratesDroppedTitle>
+  <ST_CratesDroppedBody>Рядом с колонией спустились запечатанные ящики без маркировки: {0} шт. Никто их не заявил. Посмотрите, что внутри, прежде чем решать, что с ними делать.</ST_CratesDroppedBody>
+  <ST_CrateContents>Запечатан. Внутри: {0} (около {1} серебра)</ST_CrateContents>
+  <ST_CrateHunted>Этот ящик ищут. Если вскрыть его сейчас, вернуть груз будет уже нельзя.</ST_CrateHunted>
+  <ST_CrateOpen>Вскрыть ящик</ST_CrateOpen>
+  <ST_CrateOpenDesc>Сорвать пломбу и достать груз.</ST_CrateOpenDesc>
+  <ST_CratesYours>Ящики больше никто не ищет. Теперь они ваши.</ST_CratesYours>
+  <ST_PatrolTitle>Патруль: {0}</ST_PatrolTitle>
+  <ST_PatrolBody>Патруль фракции {0} ({1} чел.) пришёл изъять ящики контрабандиста. Они не враждебны.\n\nДайте им забрать ящики, и отношения с ними вырастут на {2}.\n\nНападёте, и {0} сразу станет враждебной (потеря не меньше {3} отношений). Оставите ящики себе, и хозяева всё равно потребуют свою долю.</ST_PatrolBody>
+  <ST_PatrolAttackedReason>напали на полицейский патруль</ST_PatrolAttackedReason>
+  <ST_PatrolGivesUp>{0} прекращает поиски и уходит.</ST_PatrolGivesUp>
+  <ST_PatrolTookAll>{0} забрала все ящики (около {1} серебра) и ушла.</ST_PatrolTookAll>
+  <ST_CourierTitle>{0} хочет свой груз</ST_CourierTitle>
+  <ST_CourierBody>Курьер фракции {0} нашёл груз ({1}), который вы держите. Они хотят свою половину: {2} ящ. примерно на {3} серебра. Остальное ваше: {4} ящ. примерно на {5} серебра.\n\nОткажете, и они придут забрать всё силой.</ST_CourierBody>
+  <ST_CourierGiveHalf>Отдать их половину (около {0} серебра)</ST_CourierGiveHalf>
+  <ST_CourierTookHalf>{0} забрала свою долю (около {1} серебра). Остальное ваше.</ST_CourierTookHalf>
+  <ST_ContrabandLegacyEnded>Старая история с контрабандой из прошлой версии Settlement Threats закончена. Всё, что было сброшено, остаётся у вас.</ST_ContrabandLegacyEnded>
+  <ST_VariantGap>События мода: не чаще раза в {0} дн.</ST_VariantGap>
+  <ST_EventMtb>После паузы событие приходит в среднем через {0} дн.; вид выбирается случайно, вид с меньшим средним приходит чаще</ST_EventMtb>
+  <ST_PhoebeFactor>Рассказчица Фиби: пауза и средний срок в {0} раза длиннее</ST_PhoebeFactor>
+  <ST_StoryThreatGap>После рейда или другой крупной угрозы рассказчика мод ждёт {0} дн.</ST_StoryThreatGap>
+  <ST_EnableTurncoats>Перебежчики в больших набегах</ST_EnableTurncoats>
+  <ST_TurncoatSettings>Перебежчики: шанс {0} на набег, цена x{1} от их стоимости</ST_TurncoatSettings>
+  <ST_TurncoatTitle>Перебежчики</ST_TurncoatTitle>
+  <ST_TurncoatBody>Часть налётчиков фракции {0} недовольна своей долей. {1} из них ({2}) кричат: за {3} серебра они перейдут к вам. За {4} серебра просто уйдут.\n\nПредложение действует шесть часов.</ST_TurncoatBody>
+  <ST_TurncoatOptJoin>Заплатить {0} серебра: перейдут к вам</ST_TurncoatOptJoin>
+  <ST_TurncoatOptLeave>Заплатить {0} серебра: уйдут</ST_TurncoatOptLeave>
+  <ST_TurncoatOptRefuse>Отказать</ST_TurncoatOptRefuse>
+  <ST_TurncoatJoined>Налётчики перешли на вашу сторону: {0}, за {1} серебра.</ST_TurncoatJoined>
+  <ST_TurncoatLeft>Налётчики взяли {1} серебра и вышли из боя: {0}.</ST_TurncoatLeft>
+  <ST_EnableSaboteurs>Ночные диверсанты</ST_EnableSaboteurs>
+  <ST_SaboteurSettings>Диверсанты: в среднем раз в {0} дн., очки набега x{1}</ST_SaboteurSettings>
+  <ST_SaboteursTitle>Диверсанты</ST_SaboteursTitle>
+  <ST_SaboteursBody>Диверсанты фракции {0} ({1}) проникли под покровом ночи. Им нужны ваше электричество и склады, и они сбегут, как только начнётся пожар.</ST_SaboteursBody>
+  <ST_EnableBlockade>Блокады</ST_EnableBlockade>
+  <ST_BlockadeSettings>Блокада: в среднем раз в {0} дн., длится {1} дн., очки набега x{2}</ST_BlockadeSettings>
+  <ST_BlockadeTitle>Блокада: {0}</ST_BlockadeTitle>
+  <ST_BlockadeTollTitle>{0} требует пошлину</ST_BlockadeTollTitle>
+  <ST_BlockadeTollBody>{0} разбила лагерь рядом с вашей колонией. Пока он стоит, ни торговцы, ни гости к вам не пройдут.\n\nЗаплатите {1} серебра, и они уйдут. Иначе они простоят до {2} дн., если вы их не разобьёте: потеряв половину людей, они бегут, а вскоре придёт торговый караван.</ST_BlockadeTollBody>
+  <ST_BlockadeOptPay>Заплатить {0} серебра</ST_BlockadeOptPay>
+  <ST_BlockadeOptRefuse>Отказать</ST_BlockadeOptRefuse>
+  <ST_BlockadePaid>{0} взяла {1} серебра и снимает блокаду.</ST_BlockadePaid>
+  <ST_BlockadeBroken>Блокада фракции {0} прорвана. Торговцы скоро снова придут.</ST_BlockadeBroken>
+  <ST_BlockadeLifted>{0} снимает блокаду и уходит.</ST_BlockadeLifted>
+  <ST_EnableRansom>Выкуп пленных</ST_EnableRansom>
+  <ST_RansomSettings>Выкуп: в среднем раз в {0} дн., цена {1} от стоимости пленника</ST_RansomSettings>
+  <ST_RansomTitle>Выкуп за {0}</ST_RansomTitle>
+  <ST_RansomBody>{0} хочет вернуть {1} и посылает {3} с {2} серебра.\n\nСогласитесь, и гонец оставит серебро и уведёт {1} домой. Отношения с фракцией {0} немного вырастут. Откажете, и они могут прийти за {1} силой.</ST_RansomBody>
+  <ST_RansomOptAccept>Взять {0} серебра</ST_RansomOptAccept>
+  <ST_RansomOptRefuse>Отказать</ST_RansomOptRefuse>
+  <ST_RansomNotReady>гонец и пленник должны быть здесь</ST_RansomNotReady>
+  <ST_RansomPaid>{0} заплатила {2} серебра за {1}.</ST_RansomPaid>
+  <ST_RansomRefused>{0} не получит {1}: {2}.</ST_RansomRefused>
+  <ST_RansomNo>вы отказали</ST_RansomNo>
+  <ST_RansomAttacked>вы напали на гонца</ST_RansomAttacked>
+  <ST_RansomRaid>{0} идёт за {1}</ST_RansomRaid>
+  <ST_EnableScouts>Разведчики</ST_EnableScouts>
+  <ST_ScoutSettings>Разведчики: в среднем раз в {0} дн.; набег после доклада {1}, очки набега x{2}</ST_ScoutSettings>
+  <ST_ScoutsTitle>Разведчики: {0}</ST_ScoutsTitle>
+  <ST_ScoutsBody>Разведчики фракции {0} ({1}) следят за вашей колонией. Прогоните или убейте их, пока они не доложили своим.</ST_ScoutsBody>
+  <ST_ScoutsLost>Разведчики фракции {0} не вернулись с докладом.</ST_ScoutsLost>
+  <ST_ScoutsRaid>{0}: набег после доклада разведчиков</ST_ScoutsRaid>
+  <ST_DebugNoVariant>Сейчас это событие не запустить.</ST_DebugNoVariant>
+  <ST_CrateNoRoom>Вокруг ящика нет места: часть вещей осталась внутри. Освободите место и откройте снова.</ST_CrateNoRoom>
+  <ST_VariantGates>Не раньше дня {0}, перерыв {1} дн.</ST_VariantGates>
+  <ST_RansomNoExit>{0} не может уйти с карты отсюда. Сначала откройте путь наружу.</ST_RansomNoExit>
+</LanguageData>
