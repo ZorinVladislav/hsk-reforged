@@ -3,4 +3,38 @@ base:
   branch: alpha
   commit: "b93189e0dd270663f3e80071097164c317716b4e"
   method: merge
-mods: []
+mods:
+  - repository: linyaDev/HSKMoreBalanceQuests
+    branch: master
+    packageId: linya.hskmorebalance.quests
+    method: watch
+    observed: "07cc67a24e3a89521e3952151499f68c065e62e9"
+    permission: required
+    incompatibleWith: [zuoyao.simplemonumentquest]
+  - repository: linyaDev/CEQuickLoadout
+    branch: master
+    packageId: linya.cequickloadout
+    method: watch
+    observed: "c0120eda0bf995739d21b5f407a25d5b420227d4"
+    permission: required
+  - repository: linyaDev/HSKMoreBalanceEconomy
+    branch: master
+    packageId: linya.hskmorebalance.core
+    method: watch
+    observed: "17c7c5520a24a717c2b384e74c08c11c4334196f"
+    permission: required
+    requires: [linya.hskmorebalance.quests]
+  - repository: kebabebak/HSK-kebab-tweaks
+    branch: main
+    packageId: kebabebak.hsk.kebab.tweaks
+    method: subtree
+    path: Mods/HSK-kebab-tweaks
+    commit: "2a2728c6d36c500aa5c1cf3c22490a4d6c4c53ae"
+    activation: optional
+  - repository: kebabebak/HSK-kebab-limits
+    branch: main
+    packageId: kebabebak.hsk.kebab.limits
+    method: subtree
+    path: Mods/HSK-kebab-limits
+    commit: "aa3508ff614d19e9c175112b5a4116b06b064ae1"
+    activation: optional
