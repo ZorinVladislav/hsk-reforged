@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods><li>Core SK - Medical Module</li></mods>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+				<!-- Leather_KirinHide: ImmunityGainSpeedFactor 1.35 -> 1.3 -->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="Leather_KirinHide"]/stuffProps/statFactors/ImmunityGainSpeedFactor</xpath>
+					<value><ImmunityGainSpeedFactor>1.3</ImmunityGainSpeedFactor></value>
+				</li>
+
+				<!-- Leather_FireDragonskin: ImmunityGainSpeedFactor 1.33 -> 1.25 -->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="Leather_FireDragonskin"]/stuffProps/statFactors/ImmunityGainSpeedFactor</xpath>
+					<value><ImmunityGainSpeedFactor>1.25</ImmunityGainSpeedFactor></value>
+				</li>
+
+				<!-- Leather_Lizard: ImmunityGainSpeedFactor 1.31 -> 1.22 -->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="Leather_Lizard"]/stuffProps/statFactors/ImmunityGainSpeedFactor</xpath>
+					<value><ImmunityGainSpeedFactor>1.22</ImmunityGainSpeedFactor></value>
+				</li>
+
+				<!-- HempCloth: ImmunityGainSpeedFactor 1.25 -> 1.19 -->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="HempCloth"]/stuffProps/statFactors/ImmunityGainSpeedFactor</xpath>
+					<value><ImmunityGainSpeedFactor>1.19</ImmunityGainSpeedFactor></value>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>
+</Patch>
