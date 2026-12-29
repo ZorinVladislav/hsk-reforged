@@ -23,6 +23,11 @@
 - JangoD’soul, Elldar, Little White Mouse и ThisIsSP4RTAN — хранение ресурсов.
 - [Blakil](https://github.com/Blakil/HSK-Vehicles-Bridge) — HSK Vehicles Bridge и Vehicles CE Overhaul ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). Оба модуля пока вне игрового профиля.
 
+### Исходники и лицензии
+
+- Pacas Even More Content — [исходники Pacas](https://github.com/pacas/Pacas-Even-More-Content/tree/fc1903404574c3a37630c32102ab0694bf15bc0b) · [MPL 2.0](https://github.com/pacas/Pacas-Even-More-Content/blob/fc1903404574c3a37630c32102ab0694bf15bc0b/LICENSE)
+- LWM’s Deep Storage — [исходники ThisIsSP4RTAN](https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/tree/3b834d5de2d3997275a26363e70e2d0ffa00d873) · [лицензия репозитория](https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage/blob/3b834d5de2d3997275a26363e70e2d0ffa00d873/LICENSE)
+
 ## Авторы Hardcore SK
 
 A big thank you to all those that help donate to those on the project!
