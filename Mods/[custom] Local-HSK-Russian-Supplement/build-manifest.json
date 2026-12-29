@@ -1,0 +1,828 @@
+{
+  "revision": "4b6e6306529296d869343f990e103486e44cff43",
+  "schemaVersion": 1,
+  "dirty": false,
+  "target": "hsk-russian-addon",
+  "files": [
+    {
+      "sha256": "76d904be34ab2c8786aa4208dab5ef839be19ff2b61a59e2fe5c297e8e5a6505",
+      "path": "About/About.xml"
+    },
+    {
+      "sha256": "19db76f90583ec1cd8e1cee42406cebfb477153c25499844d4d98010f9037750",
+      "path": "Assemblies/LocalHskRussian.dll"
+    },
+    {
+      "sha256": "06d2f76099e9868904aea7464a4ca30b046f6a4241a4294676fe4a39fd389724",
+      "path": "Compatibility/CompatibilityMod.cs"
+    },
+    {
+      "sha256": "1d2b88b43c88ba6e8ab5dadd1040cdec170d64c1854e3281e075702a5db211df",
+      "path": "Compatibility/DefCorrections.json"
+    },
+    {
+      "sha256": "4457f7ff4484d696025bb82e38b9dbb8181295aa900163186684c2a8da9a8c1a",
+      "path": "Compatibility/DefInjectionRepairs.json"
+    },
+    {
+      "sha256": "739871ffdf7fb78aa8b19a7acbd6c9ae93f225623093be1ca172ccd3f9f1e1e4",
+      "path": "Compatibility/ExistingRuleCorrections.json"
+    },
+    {
+      "sha256": "4e1e6f0db2269a3e236a2e4c6e6db9dfa061c412885a305e879ad88a325a2892",
+      "path": "Compatibility/KeyedCorrections.json"
+    },
+    {
+      "sha256": "90280cd3ccf0b1d1b32be72182837ef92d06b95d20b95fe44e24e02e3b03c429",
+      "path": "Compatibility/LateStrings.json"
+    },
+    {
+      "sha256": "501a932cbc745c223d11eb6c721787b21261be7af08287fa1d5e2dcb2429ae4a",
+      "path": "Compatibility/LocalHskRussian.csproj"
+    },
+    {
+      "sha256": "43db5f885c41be4637742671396fe058308ec87ff2c693d5a1c85c8393244779",
+      "path": "CREDITS.md"
+    },
+    {
+      "sha256": "1786fa6478e4d0a88a62030c4806bef42704d23e0ece0ab56808319ceccc2df7",
+      "path": "Languages/Russian/DefInjected/AbilityDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "7d5e5ebbca878d2ae9b0a4005429415da6a22dfa0c41547d6676b9df92df37bb",
+      "path": "Languages/Russian/DefInjected/AdaptiveStorage.ContentLabelStyleDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "7cb3adc1f807a46743bfe402ca05c87538da053449bf9a48c73e557f9d6d4fe4",
+      "path": "Languages/Russian/DefInjected/AlienRace.ThingDef_AlienRace/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "7fcbc68bace9743b6920dc220edbfcd0753f4805db330c49f883048072ec7357",
+      "path": "Languages/Russian/DefInjected/AlienRace.ThingDef_AlienRace/LocalLiveRussian.xml"
+    },
+    {
+      "sha256": "265b8a9fd05d8b0c137736347ca6d466a3b141bd0c27bb61b1236e6891ecf8cb",
+      "path": "Languages/Russian/DefInjected/AllowTool.ThingDesignatorDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "a68f23a39788261e1c47c5c8c6241d6da2bc6ad7ee7a55c16e2a61b1ecdac6a3",
+      "path": "Languages/Russian/DefInjected/AnimalTab.FilterDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "5474f0e3f68afd2ee4587ed7400c16a1089b899ad3e879dcbf557ae6a65b9dde",
+      "path": "Languages/Russian/DefInjected/ArchitectSense.DesignationSubCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "2e0948933df8e2fea491e4e6ab9363861c2b2c14e0986637d168d04c231190bc",
+      "path": "Languages/Russian/DefInjected/BackstoryDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "919421657d57b0ea28c72707849795439fc1c16b55a695f468d31a8345824a89",
+      "path": "Languages/Russian/DefInjected/BackstoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "554dfdca8402814889ec2faaf3f813c8a38b921d1266919b1c8bca3add7b8759",
+      "path": "Languages/Russian/DefInjected/BodyDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "3cdaa21e2a619988bc3572f5173623e36abd211b94c0f145ff67a8cc5e05bf7c",
+      "path": "Languages/Russian/DefInjected/BodyDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "7a4a584545025ef2c7146fb9069f20bafde898a97b0b073cef2924f18756453c",
+      "path": "Languages/Russian/DefInjected/BodyDef/LocalRestoredRussian.xml"
+    },
+    {
+      "sha256": "8ff0774f9f92ff16213b217d492774394a23674a41969203a6cd68a84121732f",
+      "path": "Languages/Russian/DefInjected/BodyPartDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "7068457998d8e9178c60754fc22f0db5527a075bc620f18ac6c9de755b6f96d1",
+      "path": "Languages/Russian/DefInjected/BodyPartGroupDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "65a6f0d01682a0fc20d3308a306fa0cc57fab542b9db4d4bc2e32404bc5e6e1d",
+      "path": "Languages/Russian/DefInjected/ChemicalDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "b84a7064632f96a21a188c7e08449ee90982b27a95d77e4b9921ca46bce0b261",
+      "path": "Languages/Russian/DefInjected/CombatExtended.AmmoCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "b2cef155f4341f61c661c0f0a90fcbb5732e7446db37665585edfa0cabaee6e6",
+      "path": "Languages/Russian/DefInjected/CombatExtended.AmmoSetDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "7673fda15773dfb9de0ca9cc93d9802aa1accf223a8e40c49162dfb77b4652a8",
+      "path": "Languages/Russian/DefInjected/CombatExtended.ApparelPatcherPresetDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "6645df33c5cc14eaa3535ebf786aa216faae83a293280b22299052d8d0b2f006",
+      "path": "Languages/Russian/DefInjected/CombatExtended.BipodCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "56e2c13b856d7bd80f0638bfe8eb872de9c643d0fe1f3dc7f030c740d9e0dc98",
+      "path": "Languages/Russian/DefInjected/CombatExtended.CustomWeaponTraitDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "2337de3880b52181dea69e0ccc871ae7d6815603bc116d77a87628f4bbd9567a",
+      "path": "Languages/Russian/DefInjected/CombatExtended.CustomWeaponTraitDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "ac36a012ab6a8edbfe1832a512719b566d81ac605e7470476dd0be9df108cb07",
+      "path": "Languages/Russian/DefInjected/ConceptDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "d37476a66b3a2a9b72ab900688af2f1a24beb5b02378e7c0b6e123d9014620b3",
+      "path": "Languages/Russian/DefInjected/CreepJoinerAggressiveDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "41a268d4c4d48994c6816a4d1b8d22071280989e621d852a453f6a365fc2b872",
+      "path": "Languages/Russian/DefInjected/CreepJoinerBenefitDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "d9851311caa5748b986dbbb7529b3c3ef7f334fe8d4732b5e293e50d84c788fe",
+      "path": "Languages/Russian/DefInjected/CreepJoinerDownsideDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "8841d20408cc79b0d8bca1780554cd2bf8f0e8584dfd85244e121deaa08622af",
+      "path": "Languages/Russian/DefInjected/CreepjoinerRejectionDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "a8b8d45711158a9c641a448f14331b6ab625622817e47d70c034e47abbdc8df2",
+      "path": "Languages/Russian/DefInjected/CultureDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "8a76e45f408663b8be0907433519629c5a16db71776a066d6020fa1995e52c40",
+      "path": "Languages/Russian/DefInjected/DamageDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "de4966b6925f8ae8dae0263ae025eac2532d2da3fc5fa22f81f0628d20d126c2",
+      "path": "Languages/Russian/DefInjected/DamageDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "76ba50138e3dce893151fb4c9661442a4b9b41d434557e5ab6f35a5dd7085b6c",
+      "path": "Languages/Russian/DefInjected/DesignationCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "8390658e18eca301a2cf3c0b240c8e9a4640a8826cbdb2234154a2b31d1e4408",
+      "path": "Languages/Russian/DefInjected/DesignationDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "13b980a9833fd27def9f660df4fb2bd3a1ed39edac020fde8d1d566bf323be53",
+      "path": "Languages/Russian/DefInjected/DesignatorDropdownGroupDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "6b17b31df34599d57d56c92735b1b67d519ed969a2df6e524464a07404b967b7",
+      "path": "Languages/Russian/DefInjected/DubsBadHygiene.DubsModOptions/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "c1995463c110e3af9dbe391aa4d50087b8f6c60771bc314a8ec410a19e68a28a",
+      "path": "Languages/Russian/DefInjected/DubsBadHygiene.WashingJobDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "171ff4dd14e2de4e207a5b8d66fd36fbf9d341f829a322b0bbc0e307dddc64ae",
+      "path": "Languages/Russian/DefInjected/DynamicTradeInterface.Defs.TradeColumnDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "01c5ccb9314d99ed9b4f27993a4edfc56086314f61e03ec4c5e4c9f9e0a74956",
+      "path": "Languages/Russian/DefInjected/DynamicTradeInterface.Defs.TradeColumnDef/LocalHSKSupplement.xml"
+    },
+    {
+      "sha256": "4e79b0ca3d9b7b6726d4c1222c4042cd0cce267ec603692541e2979ef55a8888",
+      "path": "Languages/Russian/DefInjected/DynamicTradeInterface.Defs.TradeColumnDef/LocalShortRussian.xml"
+    },
+    {
+      "sha256": "738fa40577dc89289595b18d0fc8dc3af0ffedc85a9c0778601f93c986861e56",
+      "path": "Languages/Russian/DefInjected/FactionDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "d5819cbd5ea5869c39c0c102105c240a7e53affb11f38aed5122de70fe322a98",
+      "path": "Languages/Russian/DefInjected/FactionDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "4ff36d1988919929c9db82de19244f4155138980926e986c3c1a94d32c7c6f52",
+      "path": "Languages/Russian/DefInjected/FollowMe.CinematicCamera/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "5237fb46b6419e26ed9f05b50d2e24809d634e552239a61574c6dfd05cc9203a",
+      "path": "Languages/Russian/DefInjected/GameConditionDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "41b48a68b41f4bd06ee75fa7589b0ec79b73c23d6bfd0521a99e9eae440cb158",
+      "path": "Languages/Russian/DefInjected/GameConditionDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "f9800c29209d22beb264ba0c49ce3a8d90a020d32bb805aabb97bf3a174fbb9b",
+      "path": "Languages/Russian/DefInjected/GeneCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "235b2f89046cb99519f6b4d8d11dae72f761f3cbe744e0c9b8f335c7952fe60b",
+      "path": "Languages/Russian/DefInjected/GeneDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "6e0df52eb3066a77926751ed74c03d50cbcdb029b605b1bce4958aca5823f657",
+      "path": "Languages/Russian/DefInjected/HairDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "5165ae8ce2a1edc0a296cf2eb02955abc14f80b54f7d7d357b989693f025037f",
+      "path": "Languages/Russian/DefInjected/HediffDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "8c91be32f0178942ea165dda7635aefd64a73cb8b5732dd837bfe42fd65b3794",
+      "path": "Languages/Russian/DefInjected/HediffDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "ae83f553b12a4adcc71930b1ea8879d864fc323e6796b08cadef8d7e125f62e1",
+      "path": "Languages/Russian/DefInjected/HediffDef/LocalLiveRussian.xml"
+    },
+    {
+      "sha256": "9892b9fa9cc648eacca50d0bef3ac5a972d9fae960ae58247cbeb3db4bf07ea1",
+      "path": "Languages/Russian/DefInjected/HediffDef/LocalRestoredRussian.xml"
+    },
+    {
+      "sha256": "5ef523e95d9d09d0d1117f3a839dae2674b0f07e5dba86bed2ef651149e6ef78",
+      "path": "Languages/Russian/DefInjected/HediffGiverSetDef/LocalRestoredRussian.xml"
+    },
+    {
+      "sha256": "3a233e8f4aaad5fad080307d96a87d8e7729b74e0efa3b90e3e6505b879cde64",
+      "path": "Languages/Russian/DefInjected/HistoryEventDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "2f3e4d00c552e3f6ac4212a25193625c2e0b89c1b96f670970c71faac3f5e9ad",
+      "path": "Languages/Russian/DefInjected/HSKMoreBalanceQuests.BalanceSettingsDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "dcc5ae9cdbd06a31ed16a976077fe63276b9f309610e664380763368ce42461f",
+      "path": "Languages/Russian/DefInjected/HSKMoreBalanceQuests.Events.EventSettingsDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "26e2c471e11b2d2dde2edaffcffba8e60875ec8a396549947730be2fccc23432",
+      "path": "Languages/Russian/DefInjected/HSKMoreHardcore.HardcoreSettingsDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "9e49a699c10e840525e1979312df0317c0dd4f3730aa8c5dc48e542627458f6a",
+      "path": "Languages/Russian/DefInjected/HugsLib.UpdateFeatureDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "1af0e08f81a107dec9a20e5fb8e96a1655aa2fe7c4ef4efb1cfb30d0ed7fccb3",
+      "path": "Languages/Russian/DefInjected/IncidentDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "798bf6abefcd0ce3a1f69043b2d7198a4ff1628857ddde1f8c5c674cb3704c73",
+      "path": "Languages/Russian/DefInjected/IncidentDef/LocalHSKSupplement.xml"
+    },
+    {
+      "sha256": "ec84c67d6e3b211c84871026544696c698991b53942483d7deee17bdffd97675",
+      "path": "Languages/Russian/DefInjected/IssueDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "71f5e9bda272db8a84764c54884eee1a21c09577099ec4cf78dfeb1c384c49f3",
+      "path": "Languages/Russian/DefInjected/JobDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "018366afdcd82fd9bd8157a407edb3b3db700546fbe976317c4331bb7c1f1d05",
+      "path": "Languages/Russian/DefInjected/JobDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "f26e6f8f1becfd804c3fbbe6532ca0c2cc19dca1b388c78004477ab8b186c4e2",
+      "path": "Languages/Russian/DefInjected/JobDef/LocalHSKSupplement.xml"
+    },
+    {
+      "sha256": "81bda39e205da62e1f7a53a2d970739926272a59d71faee1ba0da7f37941221c",
+      "path": "Languages/Russian/DefInjected/JoyKindDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "c6cdea95913cb18c1cdb28b6a912ea4861f28fc0501bb787b083ec93607d221b",
+      "path": "Languages/Russian/DefInjected/KeyBindingCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "f2cf50cbe10a6b24dd2705938b0da033515c284e11020b6c0a5ef4238fed4d59",
+      "path": "Languages/Russian/DefInjected/KeyBindingDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "3b2dfb94be1f00e5292adfee722679d44c1385809f28bdeead86a219a7fb525a",
+      "path": "Languages/Russian/DefInjected/LifeStageDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "23a58d32b5eb05d235fe8f4bd65d30d1f515a0148269adfc2fd3e55c86e7c014",
+      "path": "Languages/Russian/DefInjected/MainButtonDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "105b1d55963f7c0bbac813544d75d647e5cef0af570fc0eb967164ae9dd79ff0",
+      "path": "Languages/Russian/DefInjected/MechWorkModeDef/LocalHskWorkModes.xml"
+    },
+    {
+      "sha256": "bea316fb96a765c1961c771f6c56b07b0558c8fce0562e8ec22ae19cc8d7c6f5",
+      "path": "Languages/Russian/DefInjected/MemeDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "6313b8903563d44ac223de55de255dff1e3212bfd9e1b566f1a5526230a9b941",
+      "path": "Languages/Russian/DefInjected/MemeDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "823fdc19c6e3161e979437d6a7e16a32b0056ec1eec0428b1c5b0dcb4da4e589",
+      "path": "Languages/Russian/DefInjected/MemeDef/LocalVehicleIdeologiesRussian.xml"
+    },
+    {
+      "sha256": "242e190f088d868c44e49c7e8c7f95099e110f54b12dc767435c4af356be7c32",
+      "path": "Languages/Russian/DefInjected/MentalStateDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "0f3c06c8a6e294bcb7e995bbf5d5047c190ee6f0b1f90bab5f02a14646a32624",
+      "path": "Languages/Russian/DefInjected/MentalStateDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "0a4d051e46d618fbe4d89e8a863f82b0a84edcf0b0b155ea1ee4dc255301be51",
+      "path": "Languages/Russian/DefInjected/MutantDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "8ed61a1f424cc6d1c015914878f3e86b6bc91cbf41041995f3b8a3de8e325c67",
+      "path": "Languages/Russian/DefInjected/MutantDef/LocalLiveRussian.xml"
+    },
+    {
+      "sha256": "dfed35ca501ea6a6f30f9b2f780407411123067fcd54eaf183558c74ddca2f9f",
+      "path": "Languages/Russian/DefInjected/NeedDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "0f14779d054482fe8f1b8fc60d966a993cfac6b0b42869779f7e61d786e6726e",
+      "path": "Languages/Russian/DefInjected/PawnCapacityDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "9847a7b9bde3e38a480af61a14d116d940bffca59fa8eb884c2b8434c7e299a6",
+      "path": "Languages/Russian/DefInjected/PawnColumnDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "7db45185e1a1a5b7d3d03825f3841bb8f5101dfe3dfe42b6b0d7dac4938a1369",
+      "path": "Languages/Russian/DefInjected/PawnColumnDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "6c4a5d1a26559aca52dbbee72195caf5e001c5dd82eaf31c4d453a17ce8232a4",
+      "path": "Languages/Russian/DefInjected/PawnKindDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "22fefeb52a2359255a2cff4dfe0c997b3836dc8458fb2222474d3792af37ca35",
+      "path": "Languages/Russian/DefInjected/PawnKindDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "05e29e0b5a347e32871184ff6cd50513d666fb8ad0680c10e300d3ae0345187b",
+      "path": "Languages/Russian/DefInjected/PawnKindDef/LocalRestoredRussian.xml"
+    },
+    {
+      "sha256": "0f7366f9e3cbc7c774396d900203dd66ba69b4710c31ed7ae2038d334b3f7aa7",
+      "path": "Languages/Russian/DefInjected/PawnsArrivalModeDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "ac1dc537618a42bba5ade0ff71499c921dbb813213b7c15128fe8fd4cfe078ef",
+      "path": "Languages/Russian/DefInjected/PawnTableDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "867514f621d8e95b80b6d1e17057fdf3a6fdda902dcf8a0b1aecec4acc3e5105",
+      "path": "Languages/Russian/DefInjected/PreceptDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "cbacf17698de9e0abf969979c1f634c57ea41cd7eba50c5bff9983fdfac639ed",
+      "path": "Languages/Russian/DefInjected/PreceptDef/LocalLiveRussian.xml"
+    },
+    {
+      "sha256": "27ef6905919b331db4c6bb90940ce4c1b46eda02d74e6fa5e8cf69ca3b8f4f4a",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_BloodRain/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "71be75fb9db5658dfbe07ea5807262915167f6acc0183a63862a4c1343d9d393",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_Brainwipe/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "c08a8a252dc90063601389a2b0a410f6d151d6bf218614d37e1b621f947d33ec",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_Chronophagy/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "b4af3f7dbbeea976c2994c5fe7ab31b0bc3c219b2dfac0cbe13e8f12038ee767",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_ImbueDeathRefusal/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "36a7733ad8bc7bb192d1492a269a12487797df08c99d7eeda903eefe277f077a",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_NeurosisPulse/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "737070867e7eaaed716ac116bacf03949754c2247966f2906e808405e293fb7f",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_Philophagy/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "9701c3381a0744b0e172a51eaf260c0da8398ace99d76f445e618e67b4b489eb",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_PleasurePulse/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "c6d9f21ea3564bb4d4c4e686b21ea4f51c351fe1072a15aa79db0c2d516603d7",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_Psychophagy/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "c55053a6dc4b646e02612040841faa0ff15de7566f21a91f9ec22829aecd5b9f",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_SkipAbduction/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "2ebd64680395523ca4375d54560cd45d45c5494dcd2612c08acab69faa9d5648",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_SkipAbductionPlayer/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "dfcfa13b1c08abff25481281d244a393ad82c2cf620dc72085fdc56bbf1c7d00",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_SummonAnimals/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "292674b9c5e4f12891aff8f0b1119db3e7b686e8116e517c0813afb04f89f6dd",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_SummonFleshbeasts/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "61b176bfaafa362bf2022636f286d67c6ac3a9bb5d974f44f673f97cdca18497",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_SummonFleshbeastsPlayer/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "0f2e606e4ce05d96507196c000cae36918ef7bf12381cdc5d98c0391199a44df",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_SummonPitGate/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "ebea20f82da4f119e220a1d8f4277ebaeae310ba65821baafabbe551283fe967",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_SummonShamblers/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "c439542aa12990ada07f8644ad07f374f1ef2f780da9e5adb33ea0b2933de155",
+      "path": "Languages/Russian/DefInjected/PsychicRitualDef_VoidProvocation/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "4672811c298c0e8c93964a3caf155f709170ddc70ddf7476bb396f272d0d011d",
+      "path": "Languages/Russian/DefInjected/PsychicRitualRoleDef_DeathRefusalTarget/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "352e7645255e5eaed5a28ee514e6c28ca0ee3600fc2abafb3ace1a02fc06d2c1",
+      "path": "Languages/Russian/DefInjected/QuestScriptDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "a7bfee0563c530ba888c8225073a1e8023e5dfe11aebd8f1a98578335cef86e1",
+      "path": "Languages/Russian/DefInjected/RaidStrategyDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "ec571f5dec4aa1a7013d3f97f755c27402b249e90e3e6253cf3392bc9f520f0c",
+      "path": "Languages/Russian/DefInjected/RecipeDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "96aefe56ce949669794125739764eb423bd4858dfe8809ed36484fe4a4883720",
+      "path": "Languages/Russian/DefInjected/RecipeDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "86486417da9025a25f662615535f0930547ce272196b8997c392d702069f9773",
+      "path": "Languages/Russian/DefInjected/RecipeDef/LocalHskConnMake.xml"
+    },
+    {
+      "sha256": "12c7b49d5ee270a9ea9775e5db824d98f87a7ddbcf2e970679d413060ebdcccd",
+      "path": "Languages/Russian/DefInjected/RecipeDef/LocalLiveRussian.xml"
+    },
+    {
+      "sha256": "8bcfc494327f400a71850f1be9d5b6c972ce44982ad1e35fea38e15f878579ac",
+      "path": "Languages/Russian/DefInjected/RecipeDef/LocalWoodenWeaponRecycling.xml"
+    },
+    {
+      "sha256": "c0954a269c95a10eaa17ebdb0d4f56be521bdb6a20df65793884ec9d65ab9f24",
+      "path": "Languages/Russian/DefInjected/ResearchProjectDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "a3cadf1f40c63e85b99b740a6dae4caa654b15037d4989167b61977aa2793b2a",
+      "path": "Languages/Russian/DefInjected/ResearchProjectDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "921ab0db1ca59660a52a9f49d5ff1c2e3abc453f4ba456d9ce74a286d9a2f88c",
+      "path": "Languages/Russian/DefInjected/ResearchProjectDef/LocalVehicleResearchRulesRussian.xml"
+    },
+    {
+      "sha256": "56e0c261e8fe070a248bc935b99a99fa9cf8cca44dc1b64c59c9c5dffe091a5f",
+      "path": "Languages/Russian/DefInjected/ResearchTabDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "2341070aca8aaf287febe4e7e53f9fdcdd75decffe03c5183338df4462f9966a",
+      "path": "Languages/Russian/DefInjected/Rimatomics.DubsModOptions/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "af6c9c40322f79779e245ddd8bbb6e7844eb8143ffd4cd3b7d5dc37dc54f15a0",
+      "path": "Languages/Russian/DefInjected/Rimatomics.DubsModOptions/LocalShortRussian.xml"
+    },
+    {
+      "sha256": "e11741a753df111a025a04054d926eae90f1bbfcc0dd09a6625ea42e881df848",
+      "path": "Languages/Russian/DefInjected/Rimatomics.ResearchStepDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "afcf6dd2afccca0ebe16747c33d1a624bf93e209d45515cbcbfa7d39ec8f98ec",
+      "path": "Languages/Russian/DefInjected/Rimatomics.RimatomicResearchDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "640769ff20d426efdd9126149e396cb4ef323d63859e39e2a47f4b81d949f260",
+      "path": "Languages/Russian/DefInjected/Rimatomics.RimatomicResearchDef/LocalListRussian.xml"
+    },
+    {
+      "sha256": "d7e402223d59029c3e0379b34fa30987f5b49a1779d60470c10c04cb499a2546",
+      "path": "Languages/Russian/DefInjected/RimWorld.QuestScriptDef/LocalListRussian.xml"
+    },
+    {
+      "sha256": "8a9ef14bef8a04fb6093e97c1c894b3f3c8cdc0ef8a3108e4c21bdc3370cbcf9",
+      "path": "Languages/Russian/DefInjected/RoomRoleDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "feacaa0934452cb6574ff453e6fbd020ce75d45de4b597559e59b0e74fffd895",
+      "path": "Languages/Russian/DefInjected/RoomStatDef/LocalShortRussian.xml"
+    },
+    {
+      "sha256": "f1f065054818be82e975c4645cbcc67000b55a4903f7e420d7bd59b1166197cf",
+      "path": "Languages/Russian/DefInjected/RulePackDef/LocalDamageLogRussian.xml"
+    },
+    {
+      "sha256": "13460b4fd5c0958ecf24132d2d9a75d7a264f1b2c7bd02849e7d72e80e7f18c4",
+      "path": "Languages/Russian/DefInjected/RulePackDef/LocalGeneratedNamesRussian.xml"
+    },
+    {
+      "sha256": "0e0884ede6e398632800cd19450de1f9be069b2fde9850c7fc57509d62f6c0d1",
+      "path": "Languages/Russian/DefInjected/RulePackDef/LocalListRussian.xml"
+    },
+    {
+      "sha256": "16159c112039e52251fe5912d3a04b880d95060ebd4c0b5e2df6ec331a5c589c",
+      "path": "Languages/Russian/DefInjected/RulePackDef/LocalMonsterDescriptionsRussian.xml"
+    },
+    {
+      "sha256": "8a5f270288c9e08e97117bc66f56addd8ab6aa3bacd96fdf508920a195cd7ca1",
+      "path": "Languages/Russian/DefInjected/RulePackDef/LocalStratumRadioRussian.xml"
+    },
+    {
+      "sha256": "24cfc83238d020e30a8fe82282780ccd06ce496eaa38833b19306e64faf00b32",
+      "path": "Languages/Russian/DefInjected/Sandy_Detailed_RPG_Inventory.ItemSlotDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "14929b55e6b0d81600193e01d66b53e1d549cff2a3a665731dd3ca6680403c74",
+      "path": "Languages/Russian/DefInjected/ScenarioDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "49857d293a5406de88a704a543cef326743a0d0fbc7bf31f3edca5da016ee7de",
+      "path": "Languages/Russian/DefInjected/ScenarioDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "3e00ba9ef2d6f5bebc558666dc8fbebef776509da1c307a413b0b46550fbf86a",
+      "path": "Languages/Russian/DefInjected/ScenPartDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "6dc881ddedb8d05fcae5ce615c3e172aa00df10e117dc393dcff1c3dff797562",
+      "path": "Languages/Russian/DefInjected/SeedsPlease.SeedDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "44accb2a72c307f17652b1bbaba5cd03bece1bcb0d2aa0cae784184b4745867f",
+      "path": "Languages/Russian/DefInjected/SitePartDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "d65dfc9dc80b839120cdbecbdedbe2795ef4003b3d9e806981de80a1d6bb5c89",
+      "path": "Languages/Russian/DefInjected/SmashTools.Animations.AnimationParameterDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "245fa90566ef918fe7067a289dcdba75207c1146819c643cb1a447c7edb4651c",
+      "path": "Languages/Russian/DefInjected/SolarWeb.Stratum.Defs.StratumRoofDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "1e587699ce4010f36e16f8aa9b6281b9c6b847b89e67ea85b2174d53f75df7e7",
+      "path": "Languages/Russian/DefInjected/SpecialThingFilterDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "a95eeaf787df84c53db0b7cdf307085c1d6ee62d7cca6997db5d15531e0eaac2",
+      "path": "Languages/Russian/DefInjected/StatCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "0e608f43d453617c78d6aaa71679830738b3cd97de6d103101b1350c4e351369",
+      "path": "Languages/Russian/DefInjected/StatDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "f986336bf412112c60864dbe9e88ad5900b568e1010be12d9ea4aac0e115aa2d",
+      "path": "Languages/Russian/DefInjected/StatDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "84067412a3d234cb11221c5b57bfd3172023a62e4b2d4d49f532b232049c4026",
+      "path": "Languages/Russian/DefInjected/StuffCategoryDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "7f8595ce2d05712ae52fdc13adff96e3d8dd1eff3be061a67dd5358386c32e15",
+      "path": "Languages/Russian/DefInjected/StuffCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "d81832203f85c66bb12d4aa17fdaeb1bb3039566bf7cd115aa9619de30648041",
+      "path": "Languages/Russian/DefInjected/TaleDef/LocalListRussian.xml"
+    },
+    {
+      "sha256": "a558ee0ce8e22b0cc95fced05b1e38f077417c02a7e83e6e8c405b39718fd75f",
+      "path": "Languages/Russian/DefInjected/TD_Find_Lib.ThingQueryCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "fc5b0ef79b2b294e69a72eacd71287d46a2afcd85cdb4c2b790672b2d94ebe31",
+      "path": "Languages/Russian/DefInjected/TD_Find_Lib.ThingQueryDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "1e15b5374627dbc6edde3ed2f5db31916dcf7158160c813e6a2b7840f478b37f",
+      "path": "Languages/Russian/DefInjected/TD_Find_Lib.ThingQueryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "f9cefb9cf7e580a122c566feed0c9172d884a3a6dd3b183a34857c2b68c90380",
+      "path": "Languages/Russian/DefInjected/TD_Find_Lib.ThingQueryPreselectDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "4d12caac5906ed0a35a637b2f726f9c872900b137021413411d3c3c1ad5513b0",
+      "path": "Languages/Russian/DefInjected/TerrainDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "119f4decf3f1f3b2349919e202cfff15fb37e6699a13a174a01df86b3a449760",
+      "path": "Languages/Russian/DefInjected/TerrainTemplateDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "320406fef8073b171c0408b8685dfa2d1b690b69df4bbda0e6e6b219cb6f2889",
+      "path": "Languages/Russian/DefInjected/ThingCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "44b3cf22196dfd92772def5a1ad4b4663812427a68ed8b1907d46142bee6d09e",
+      "path": "Languages/Russian/DefInjected/ThingDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "d45cbf5bb33310054c1f3389ac1edf52a2990f290bd56b97f3842d13d44c7c5b",
+      "path": "Languages/Russian/DefInjected/ThingDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "cd58998ede52a3b05b076a4c48378de291826ed02319960ccf1b8d4199236e07",
+      "path": "Languages/Russian/DefInjected/ThingDef/LocalHskSettlementThreats.xml"
+    },
+    {
+      "sha256": "8585e0d251af12d98cc97675d639d1c809244f6e46ca681f77cba794cd40ef99",
+      "path": "Languages/Russian/DefInjected/ThingDef/LocalListRussian.xml"
+    },
+    {
+      "sha256": "da65d019e2fb1c8d2fea3621f31c73bc480d200f851279fafd72c34ae411b259",
+      "path": "Languages/Russian/DefInjected/ThingDef/LocalLiveRussian.xml"
+    },
+    {
+      "sha256": "0d91e4dfea9cd3537c2877d26a8919d0994967bd2e534254a51cf9c170b7e852",
+      "path": "Languages/Russian/DefInjected/ThingDef/LocalRestoredRussian.xml"
+    },
+    {
+      "sha256": "b71a7df04d07220c31bc05c8373912a107e72c958997b9634795b6776e779027",
+      "path": "Languages/Russian/DefInjected/ThinkTreeDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "b97da49251067f78284356c019b773ea4449d77be746fee9389467870e08c2b3",
+      "path": "Languages/Russian/DefInjected/ThoughtDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "70368b221f283b2dc8f53b854c7d2c1b8ffcd429152b3f94b79e56683d85182c",
+      "path": "Languages/Russian/DefInjected/ThoughtDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "3b22a510a2e43ec1f5dcae7454e192af377a26ad1aed34cdd1dae7780e7dc581",
+      "path": "Languages/Russian/DefInjected/ToolCapacityDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "967ada6fcd213118e704a2735f9f1f016129ce229e0c4e9d5a7802465bc29e33",
+      "path": "Languages/Russian/DefInjected/TraderKindDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "18c7a6aad2b58fcb338b9099da07b041a26f5f533de18d23e6e1f8936c79d5c2",
+      "path": "Languages/Russian/DefInjected/TrainableDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "078f3d556bc652166b55d78431d2f76c318a1dbed733f49073f406ac28d6b338",
+      "path": "Languages/Russian/DefInjected/TransferableSorterDef/CaravanItemSelectionEnhanced.xml"
+    },
+    {
+      "sha256": "d44df9f17aa0b88fa16fba783a64e5c38bebf0e6ad054e2e11c5bd32b7b2f4c5",
+      "path": "Languages/Russian/DefInjected/VEF.Monsters.MonsterAttributeCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "359f7a75a83df9feaf79015e3b4536e7aa99bf9d450942d69c2d12af101c6e67",
+      "path": "Languages/Russian/DefInjected/VEF.OptionalFeatures.OptionalFeaturesDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "bce57494ba0873d50c7d5056daf336078c0fd87c2e68908721644a8a61139d4e",
+      "path": "Languages/Russian/DefInjected/Vehicles.AerialVehicleArrivalModeDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "542a18d0eead58544a2b44c0fa8ba327af4651b93b2f122d48540b195d1f7382",
+      "path": "Languages/Russian/DefInjected/Vehicles.AntiAircraftDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "5c21812867560282e08c47be8540872dc9fa4c6afd2f56a105fb28d74ef07ddf",
+      "path": "Languages/Russian/DefInjected/Vehicles.IndicatorDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "87582638cebebf1c840645d1e2cde04b88ba057ca5dff171724151f9732b8bea",
+      "path": "Languages/Russian/DefInjected/Vehicles.PatternDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "c5e8a8e2216a36e59fb2235fcabb115f6135db03754b57d272bb392e9885567f",
+      "path": "Languages/Russian/DefInjected/Vehicles.SkinDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "b19168600378cbde9f1b5bc49baddfdd9902481ce24f88bfac3303a905d827ca",
+      "path": "Languages/Russian/DefInjected/Vehicles.StatUpgradeCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "dcab766a8a60ada5372511b92771386b36414ed9fc8bd0de9abec552a9c6149e",
+      "path": "Languages/Russian/DefInjected/Vehicles.TransferableVehicleSorterDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "2d8e023b7a1c6743ee8883cb772080f1fba6cbfcac149cca4169b2ef7c9ee151",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleBuildDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "99eaa42ea116f8c023feed59d350a5de11275df649ea04114087eb9485c2f468",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "0ec9565c5be75f0ad77c1bb57ac8d8b9a3fe21915f77c0b78cc40c56f9d72f45",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "d6cced78c0d078c7e1e01d91b4b686e763cdae16d07b0611666320e924784680",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleDef/LocalLiveRussian.xml"
+    },
+    {
+      "sha256": "8c06bb3d7b6d1980b518cacadbc30616826fa1c940e3aa116272ac10385bfab6",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleDef/LocalShortRussian.xml"
+    },
+    {
+      "sha256": "82fea984997e8fc378706a877c281b40a9713260261d0a4370ede3f9441025cd",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleStatDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "4d7ad94ad71e63fad4858d9d34b4c6b92dbfb64a2faf5843689517b51991b232",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleTurretDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "bb3be8bc03ecff54a8b959221eb7807bb8bf17ea9e249155d9a695c801edeb93",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleTurretDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "0adfd164af53fd226b275bb8a9d68be1c486f005e16dc6f9b908ca1fa8dda8a8",
+      "path": "Languages/Russian/DefInjected/Vehicles.VehicleTurretDef/LocalShortRussian.xml"
+    },
+    {
+      "sha256": "e430575968c7ba4c02b13f69bc19473bb2b6c1436f82a06c758628153b5f31d4",
+      "path": "Languages/Russian/DefInjected/VehiclesCEOverhaul.ArmorScaleProfileDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "71136d640710e3522ad3031fdb6574d9384c90a2a8b78186947dcedb6a3f804b",
+      "path": "Languages/Russian/DefInjected/VehiclesCEOverhaul.VehicleRaidTuningDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "ebad13868b341fb7dbd1b8070b8a5d567d2b0dee0f20bd3b8d7c532c9c12a9ae",
+      "path": "Languages/Russian/DefInjected/WeatherDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "160a0145a6c0ee36e3624bd3aac3dd65cae942812c8a83adc4e9bfafd739bdd9",
+      "path": "Languages/Russian/DefInjected/WorkGiverDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "25e35e7d3b21244f909586aa5e734704d2e258ed63c3b9be0252ebe85de0f579",
+      "path": "Languages/Russian/DefInjected/WorkGiverDef/LocalHSKSupplement.xml"
+    },
+    {
+      "sha256": "67e39c6d251dbcb6a1546d59da987eae25fa68340bd7a8a96a42027d0b380336",
+      "path": "Languages/Russian/DefInjected/WorkTypeDef/LocalCuratedRussian.xml"
+    },
+    {
+      "sha256": "cad29f53b2dee267092a3db94bd8a576f24ae2bc3c21d1a33270253189deac81",
+      "path": "Languages/Russian/DefInjected/WorkTypeDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "5956ea67730a2c18066995c5fba2d084b45c05b68daffb6b5dd281f56a7d4a77",
+      "path": "Languages/Russian/DefInjected/WorldObjectDef/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "425f06d6c7cfd0760894b0b1595b5367de2557dcd79ce1d4b6022bfda26c3ebb",
+      "path": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml"
+    },
+    {
+      "sha256": "697c8ab8538f91dea7e5c193fff1d11f7c7b77f02ff8612315b6ee69ad170226",
+      "path": "Languages/Russian/Keyed/LocalFullRussian.xml"
+    },
+    {
+      "sha256": "67bd76b34cf68b7afe1f504cbd516a4fe8be9f3b1e33a6797fecbc61c43fd535",
+      "path": "Languages/Russian/Keyed/LocalGeneratedRussian.xml"
+    },
+    {
+      "sha256": "777548cd47a319307aeff1852f0596ada482f24c4ee5120f2b21dd8938be294a",
+      "path": "Languages/Russian/Keyed/LocalHskConn.xml"
+    },
+    {
+      "sha256": "add64ac3e497fe1150577ce985b08861969548328d97e29791545d204882b662",
+      "path": "Languages/Russian/Keyed/LocalHskMapTools.xml"
+    },
+    {
+      "sha256": "b0b9ee7491a4502cb3b578b668c148d3482a0e664132809ea7a8ba0d943d7c02",
+      "path": "Languages/Russian/Keyed/LocalHskSeedsPlease.xml"
+    },
+    {
+      "sha256": "e67aa9a80e3c8865eae5901efe952fb83dee35be892d0f81feb4ecf32489c33f",
+      "path": "Languages/Russian/Keyed/LocalHSKSupplement.xml"
+    },
+    {
+      "sha256": "58261c8ea0ac516f1f496a9df70512908ba8ed944c6a744caf170115a798cc7c",
+      "path": "README.md"
+    }
+  ]
+}

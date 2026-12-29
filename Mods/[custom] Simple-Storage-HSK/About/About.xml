@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<ModMetaData>
+		<name>[JDS] Simple Storage HSK</name>
+		<authors>
+			<li>JangoD'soul</li>
+			<li>Elldar</li>
+		</authors>
+		<supportedVersions>
+			<li>1.4</li>
+			<li>1.5</li>
+			<li>1.6</li>
+			<li>1.7</li>
+		</supportedVersions>
+		<packageId>JangoDsoul.SimpleStorage</packageId>
+		<modDependencies>
+  			<li>
+				<packageId>LWM.DeepStorage</packageId>
+				<displayName>LWM's Deep Storage</displayName>
+				<steamWorkshopUrl>steam://url/CommunityFilePage/3532608331</steamWorkshopUrl>
+ 			</li>
+		</modDependencies>
+		<description>
+Hate how your stockpile is overflowing of useless thing or just the fact it just a sore eye. I have a simply solutions by using my "Simply Storage"
+a compact way to storage all of your useless Junk that you don't need into my Storage contains, no more of that over size stockpile take away space 
+that you can use for more important things. Now you can have a compack base, Call 1-800-Simply-Storage.
+
+Important: Due to Deep Storage and Architect Sense conflict, You have to disable "Put all storage units here" in LWM's Deep Storage mod options and restart the game, opening Deep Storage options will break it again putting things inside and outside subcategories until next restart.
+
+[h1]Credits:[/h1]
+- lilwhitemouse for the awesome mod "LWM's Deep Storage"
+- JangoD'soul for the original Simple Storage mod
+
+Remake for HSK by Elldar
+		</description>
+	</ModMetaData>
