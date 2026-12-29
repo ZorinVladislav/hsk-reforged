@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>HMC bizarre materials</name>
+	<author>arpomo6</author>
+	<supportedVersions>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<packageId>arpomo6.hmc.bizmat</packageId>
+	<description>Version 0.21. Added few new materials and recipes.</description>
+	<modDependencies>
+	</modDependencies>
+	<loadBefore>
+		<li>experimental.optimizations</li>
+		<li>notooshabby.rocketman</li>
+	</loadBefore>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>UnlimitedHugs.HugsLib</li>
+		<li>CETeam.CombatExtended</li>
+		<li>skyarkhangel.HSK</li>
+		<li>skyarkhangel.SurvivalToolsLite</li>
+		<li>arpomo6.hmc.project</li>
+	</loadAfter>
+	<incompatibleWith>
+	</incompatibleWith>
+</ModMetaData>
