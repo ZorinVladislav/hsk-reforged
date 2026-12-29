@@ -1,0 +1,38 @@
+name: Import optional Kebab mods
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-kebab.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'ZorinVladislav/hsk-reforged'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Import pinned trees and preserve licenses
+        run: |
+          set -euo pipefail
+          git init -b main
+          git remote add origin https://github.com/ZorinVladislav/hsk-reforged.git
+          git fetch --depth=1 --no-tags origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          git reset --hard origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          import_mod() {
+            git fetch --no-tags "https://github.com/kebabebak/$1.git" "$2"
+            test "$(git rev-parse FETCH_HEAD)" = "$2"
+            git subtree add --prefix="Mods/$1" --squash "$2"
+            test "$(git rev-parse HEAD:Mods/$1)" = "$(git rev-parse "$2^{tree}")"
+            test -f "Mods/$1/LICENSE"
+          }
+          import_mod HSK-kebab-tweaks 2a2728c6d36c500aa5c1cf3c22490a4d6c4c53ae
+          import_mod HSK-kebab-limits aa3508ff614d19e9c175112b5a4116b06b064ae1
+          git diff --exit-code origin/main HEAD -- ModsConfig.xml
+      - name: Publish both imports together
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git push origin HEAD:main
