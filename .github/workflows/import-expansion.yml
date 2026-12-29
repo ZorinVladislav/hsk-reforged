@@ -17,7 +17,8 @@ jobs:
           git clone -q --single-branch -b release/1.7 https://github.com/SmashPhil/Vehicle-Framework.git .
           git checkout --detach 026420b564328bf25106b96cb9427330319158b5
           git submodule update --init --recursive
-          dotnet build Source/Vehicles/Vehicles.csproj -c Release -p:UseKrafsPackageRef=true -p:IncrementVersion=false -p:UpdateLocalization=false
+          bash Build/IncrementVersion.sh 1 7 07-DEC-2019 true true
+          dotnet build Source/Vehicles/Vehicles.sln -c Debug -p:UseKrafsPackageRef=true -p:IncrementVersion=false -p:UpdateLocalization=false
           test -s 1.7/Assemblies/Vehicles.dll
       - uses: actions/upload-artifact@v4
         with:
