@@ -8,6 +8,8 @@
 |---|---|
 | Realistic Bases · Settlement Threats | Вражеские базы получают укрепления и гарнизоны. Соседи основывают новые поселения и угрожают колонии. |
 | HSK More Balance Quests · HSK More Balance Economy | Задания и награды учитывают уровень технологий. Пересмотрены цены, добыча и производство. |
+| [Pacas Even More Content](https://github.com/pacas/Pacas-Even-More-Content) | Полный мод Pacas. Инструменты, оружие, одежда, укреплённые мосты, переработка нефти и ритуалы. |
+| [XML Extensions](https://github.com/15adhami/XmlExtensions) | Библиотека Imranfish для настроек и XML-патчей, необходимая Pacas Even More Content. |
 | HSK More Content · HMC Bizarre Materials | Новое оружие, боеприпасы, черты персонажей, материалы и рецепты. |
 | Simple Storage HSK · LWM’s Deep Storage · HSK Kebab Limits | Больше видов складов, несколько стопок в одной клетке и лимиты запасов. |
 | CE Quick Loadout · HSK Kebab Tweaks | Быстрая настройка снаряжения и фильтров хранения, управление уведомлениями и исправления HSK. |

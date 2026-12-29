@@ -45,12 +45,21 @@ mods:
     path: Mods/[custom] HSK-kebab-limits
     commit: "aa3508ff614d19e9c175112b5a4116b06b064ae1"
     activation: required
+  - repository: 15adhami/XmlExtensions
+    branch: main
+    packageId: imranfish.xmlextensions
+    method: snapshot
+    activation: required
+    path: Mods/[custom] XML Extensions
+    commit: "98dda5530448bec78ea623f01896131da5b66761"
   - repository: pacas/Pacas-Even-More-Content
     branch: master
     packageId: hmc.pacas.evenmorecontent
-    method: watch
-    observed: "fc1903404574c3a37630c32102ab0694bf15bc0b"
-    scope: [tools, firearms]
+    method: snapshot
+    activation: required
+    source: Pacas Even More Content
+    path: Mods/[custom] Pacas Even More Content
+    commit: "fc1903404574c3a37630c32102ab0694bf15bc0b"
     license: MPL-2.0
   - repository: ArpoMo6/HMC-project
     branch: master
