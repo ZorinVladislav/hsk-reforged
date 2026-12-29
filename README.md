@@ -1,135 +1,27 @@
 # HSK Reforged
 
-Неофициальная сборка RimWorld 1.7 на основе [Hardcore SK alpha](https://github.com/HardcoreSK/Hardcore-SK/tree/alpha). Ветка разработки — `main`. Восемь модов Reforged включены по умолчанию. Simple Monument Quest отключён из-за конфликта с HSK More Balance Quests.
+Сборка для RimWorld 1.7 на базе [Hardcore SK Alpha](https://github.com/HardcoreSK/Hardcore-SK/tree/alpha). Соседние поселения могут потребовать дань или начать обстрел, а планировка их баз зависит от рельефа. В самой колонии больше вариантов хранения, производства и снаряжения.
 
-Для установки этой версии используйте файлы из [main](https://github.com/ZorinVladislav/hsk-reforged/archive/refs/heads/main.zip) и инструкцию по ручной установке ниже. Лаунчер оригинального проекта обновляет базовую HSK. Перед сменой сборки сохраните копию конфигурации и сохранений.
+## Что добавлено к HSK
 
-В [sources.yaml](sources.yaml) указан последний интегрированный коммит. Обновления подключаются вручную. Для проверки установите PyYAML. После слияния запустите `python3 Reforged/validate.py` из корня проекта. Скрипт проверяет версию конфигурации, повторы и наличие активных модов по packageId. Для проверки совместимости нужен запуск игры.
-
-## Обязательные моды Reforged
-
-При обновлении скопируйте папку Mods и замените ModsConfig.xml в каталоге Config игры файлом из корня сборки. Проверьте загрузку на копии сохранения. Файлы Simple Monument Quest остаются на диске для синхронизации с HSK.
-
-| Автор | Моды в профиле |
+| Моды | Что меняется |
 |---|---|
-| [kebabebak](https://github.com/kebabebak) | HSK kebab tweaks, HSK kebab limits |
-| [linyaDev](https://github.com/linyaDev) | CE Quick Loadout, HSK More Balance Quests, HSK More Balance Economy, HSK TPS Booster |
-| [ArpoMo6](https://github.com/ArpoMo6/HMC-project/tree/master) | HSK more content, HMC bizarre materials |
+| Realistic Bases · Settlement Threats | Вражеские базы получают укрепления и гарнизоны. Соседи основывают новые поселения и угрожают колонии. |
+| HSK More Balance Quests · HSK More Balance Economy | Задания и награды учитывают уровень технологий. Пересмотрены цены, добыча и производство. |
+| HSK More Content · HMC Bizarre Materials | Новое оружие, боеприпасы, черты персонажей, материалы и рецепты. |
+| Simple Storage HSK · LWM’s Deep Storage · HSK Kebab Limits | Больше видов складов, несколько стопок в одной клетке и лимиты запасов. |
+| CE Quick Loadout · HSK Kebab Tweaks | Быстрая настройка снаряжения и фильтров хранения, управление уведомлениями и исправления HSK. |
+| HSK TPS Booster | Оптимизация симуляции и интерактивный режим карты. |
+| HSK Russian Localization Extended | Дополнительные русские переводы и исправления описаний. |
 
-Сначала загружается HSK more content, затем HMC bizarre materials. Quests загружается перед Economy. Для четырёх модов linyaDev профиль загрузки 1.7 использует поставляемые автором каталоги 1.6. Загрузку DLL нужно проверить в Player.log.
+## Авторы дополнений
 
-Моды linyaDev и ArpoMo6 включены с разрешения авторов. Условия дальнейшего распространения уточняйте у них.
+- [linyaDev](https://github.com/linyaDev), [ArpoMo6](https://github.com/ArpoMo6) и [kebabebak](https://github.com/kebabebak) — баланс, контент, интерфейс и оптимизация.
+- Alexey Nikitin, Roman Golovin, Sergii Taraban, rim_modding и [mmortall](https://github.com/mmortall) — поселения, угрозы и адаптация под HSK. Русская локализация — mmortall и команда переводчиков HSK.
+- JangoD’soul, Elldar, Little White Mouse и ThisIsSP4RTAN — хранение ресурсов.
+- [Blakil](https://github.com/Blakil/HSK-Vehicles-Bridge) — HSK Vehicles Bridge и Vehicles CE Overhaul ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). Оба модуля пока вне игрового профиля.
 
-Для [Paca’s Even More Content](https://github.com/pacas/Pacas-Even-More-Content) отслеживаем изменения с прицелом на выборочный перенос инструментов и огнестрельного оружия.
-
-### Проверка обновлений
-
-Установите Git, Python 3 и PyYAML. Запустите `python3 Reforged/check.py` из корня репозитория. Команда сравнивает ветки из `sources.yaml` с сохранёнными коммитами, печатает ссылки на изменения и не изменяет файлы.
-
-- `merge` — основная сборка HSK.
-- `subtree` — отдельный каталог мода. Для обновления получите выбранный коммит через `git fetch`, затем выполните `git subtree merge --prefix=<путь> --squash <SHA>` и обновите `commit` после проверки.
-- Для HMC-project сначала выделите каждый каталог в полном клоне авторского репозитория командой `git subtree split --prefix="<source>" <SHA>`. Получите оба результата через `git fetch` в сборке и выполните `git subtree merge --prefix="<path>" --squash <SHA выделенного каталога>` для каждого. В реестре укажите общий исходный SHA после обновления обоих каталогов.
-- `watch` — только наблюдение. В `observed` хранится последняя рассмотренная версия. Файлы мода не поставляются.
-
-## Документация авторов Hardcore SK
-
-# Rimworld Hardcore SK 1.7
-
-[![Logo](https://i.imgur.com/WP7w2sM.png)](https://github.com/skyarkhangel/Hardcore-SK)
-<!-- you cant center markdown images -->
-
-**Discord:** <https://discord.gg/FMPRSKr> **(Validated Account Required)**
-**Website:** <https://hardcore-sk.com>
-
-First, I would like to thank the artists and developers of all the mods used in Hardcore SK.
-
-Rimworld is about telling a story - about overcoming difficulties which your colonists will encounter on a mostly-untamed planet. The more variety of challenges they face, the more interesting your story will be, and this is what makes Rimworld worth playing again and again.
-
-The idea for this project came to me after playing with mod packs. I discovered that although there are many great mods out there, game balance becomes messy and there are often bugs and incompatabilities when they're all played together. Hardcore SK offers a carefully curated list of mods which are optimized, balanced and maintained by myself and a team of modders, in additional to an abundance of original content which we continuously create.
-
-The focus of Hardcore SK is to add a growing complexity to gameplay while immersing the player deep in the story. What awaits you is an improved and elaborate production chain, over 100 technologies to research, new events and challenges to face, impressive new foods, wardrobe and arsenal, enhanced AI features, quality of life options, and virtually everything retextured. As soon as you make landfall, you'll understand immediately that this is no longer just modded Rimworld - this is Hardcore SK. The campfire welcomes you.
-
-This project has language support for English, Russian, and partial support for Spanish, Korean, Ukrainian and Portuguese.
-Outdated Chinese translation available via separate mods: [Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2469653495) & [Everything else](https://steamcommunity.com/sharedfiles/filedetails/?id=2469654237).
-
-## DOWNLOADING
-
-### Project launcher (Windows only)
-
-* **Download:** <https://github.com/HardcoreSK/HSK-Launcher/releases/latest>
-
-#### Features
-
-* Update HSK (Hardcore SK) in just a few clicks!
-* Built-in proxy if github is unavailable.
-* Optional ModsConfig update if needed.
-* Launch game via Steam or from custom location.
-* Install HSK from archive (if you need some specific version).
-* Library of community addons with auto updates.
-* Lightweight mod manager.
-
-#### Requirements
-
-- Launch Rimworld once to generate necessary folders and configuration files.
-- .Net 6 Desktop Runtime (installed by windows Update Center starting with Windows 10).
-
-Launcher will ask for the RimWorld executable location.
-
-For Windows users:
-
-* Steam usually stores it in `C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorld.exe`
-
-### Manual installation
-
-[Master](https://github.com/HardcoreSK/Hardcore-SK/tree/master) - Stable version/branch of the project usually a version behind the latest Rimworld. Currently for version 1.6.
-
-[Development](https://github.com/HardcoreSK/Hardcore-SK/tree/development) - Work-in-progress version for 1.7. Development branch gets regular updates and usually less stable than Master.
-
-1. Install [master](https://github.com/HardcoreSK/Hardcore-SK/tree/master) for Rimworld version 1.6, or [development](https://github.com/HardcoreSK/Hardcore-SK/tree/development) for Rimworld version 1.7.
-
-2. Go to the folder you installed the game in and delete all mods inside your `Rimworld\Mods\` folder.
-
-3. Open up the downloaded Hardcore SK .zip file. Extract everything in the `Hardcore-SK-master\Mods\` OR `Hardcore-SK-Development\Mods\` OR `Hardcore-SK-Alpha\Mods\` folder into your empty `Rimworlds\Mods\` folder.
-
-4. Go to the RimWorld config folder and delete all the files that exist in that folder. And Copy all config files inside the `Config` Folder we provide into that folder too. Do also copy the `Character Editor` folder into the same directory the `Config` folder is in.
-
-For Windows users:
-
-* `C:\Users\your user name\AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios`
-* Or `windows button + R` -> the Run dialog will appear and then type `%APPDATA%\..\LocalLow` -> this will open the appdata folder
-
-For Linux users: `/home/your user name/.config/unity3d/Ludeon Studios/RimWorld`
-
-For Mac users: `/Users/your user name/Library/Application Support/RimWorld`
-
-6. Copy folders `Config` and `Character Editor` from the root of the archive into `%userprofile%\appdata\locallow\Ludeon Studios\RimWorld by Ludeon Studios` or whatever directory is your Rimworld config folder. 
-
-7. Copy `ModsConfig.xml` from the root of the archive into `Config` folder. 
-
-7. Check mods at the title screen - turn on optional mods or disable ones you don't want. Switch Language if needed. Play!
-
-8. Have fun 😀  
-
-## Older versions
-
-For older versions, check [here](https://github.com/skyarkhangel/Hardcore-SK/releases).
-
-## Looking for even more content?
-
-These are some extensive and unique mods which are not derivative of others and are specifically designed to work alongside HSK:
-
-* Vile's Mods <https://github.com/xenomacabre/VilesMods> (several overhaul mods)
-* Parabellum <https://github.com/Xx-Nelson-xX/Parabellum> (combat mod by Xx-Nelson-xX)
-* Minerals Extra <https://github.com/zachary-foster?tab=repositories&q=Minerals&type=&language=&sort=> (more minerals content by Dusty Breeches)
-
-The HSK community also manages a list of mods which can be found on our Discord channel:
-
-* **Known Compatible Optional Mods:** <https://discord.com/channels/272340793174392832/1029866379974803468>
-* **Patched Optional Mods:** <https://discord.com/channels/272340793174392832/1029833992385597522>
-
-Other mods which are not included in this project are not recommended.
-
-## Credits
+## Авторы Hardcore SK
 
 A big thank you to all those that help donate to those on the project!
 
@@ -152,8 +44,8 @@ A big thank you to all those that help donate to those on the project!
 
 ### Special thanks to
 
-SpoonShortage, Mrofa, Fluffy, Zhentar, Brrainz, Dubwise, Erdelf, Greeny, Hunt3rKill3r, 
-Lambert2191, Vuursteen, Tuvia, Dunkhan, jnkyacc, Jalordon, Varmonger, funs777, olizit, 
+SpoonShortage, Mrofa, Fluffy, Zhentar, Brrainz, Dubwise, Erdelf, Greeny, Hunt3rKill3r,
+Lambert2191, Vuursteen, Tuvia, Dunkhan, jnkyacc, Jalordon, Varmonger, funs777, olizit,
 Quelling, pongvin, lex1975, evgeny-k, Moon, Leiarr, Voker57, Pardonius,
  Sonsalt, Rhyssia, Adenia, Abhay (artwork), ApelAirplane (artwork),
 SomethingCrunchy (dev), NotFood (dev), Murdantiks, Soyaman, Tombomcbombo, LimeTreeSnake, Raseri13

@@ -1,4 +1,5 @@
 """Read-only comparison of tracked branches with sources.yaml. Requires PyYAML."""
+import urllib.request
 import re
 import subprocess
 import sys
@@ -8,9 +9,20 @@ import yaml
 
 
 def check(source):
+    if source["method"] == "manual":
+        print(f"{source['path']}: manual")
+        return
     repo, branch = source["repository"], source["branch"]
     if not re.fullmatch(r"[\w.-]+/[\w.-]+", repo):
         raise ValueError(f"Invalid GitHub repository: {repo}")
+    if source["method"] == "release":
+        prefix = f"https://github.com/{repo}/releases/tag/"
+        with urllib.request.urlopen(f"https://github.com/{repo}/releases/latest", timeout=60) as response:
+            url = response.geturl()
+        if not url.startswith(prefix):
+            raise ValueError(f"No latest release for {repo}")
+        print(f"{repo} (release):", "unchanged" if url == prefix + source["tag"] else url)
+        return
     ref = f"refs/heads/{branch}"
     subprocess.run(["git", "check-ref-format", ref], check=True)
     remote = f"https://github.com/{repo}.git"
@@ -31,6 +43,6 @@ if __name__ == "__main__":
         try:
             check(item)
         except (OSError, ValueError, KeyError, StopIteration, subprocess.SubprocessError) as error:
-            print(f"{item.get('repository')}: check failed: {error}", file=sys.stderr)
+            print(f"{item.get('repository', item.get('path'))}: check failed: {error}", file=sys.stderr)
             failed = True
     sys.exit(int(failed))

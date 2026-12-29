@@ -26,6 +26,7 @@
     <li>notfood.mendandrecycle</li>
     <li>solarweb.stratum</li>
     <li>skyarkhangel.rimthemeslite</li>
+    <li>lwm.deepstorage</li>
     <li>skyarkhangel.hsk</li>
     <li>skyarkhangel.hsk.core</li>
     <li>skyarkhangel.hsk.dlc</li>
@@ -162,6 +163,7 @@
     <li>dra.stylechangeanytime</li>
     <li>hsk.extendedresearchrequirements</li>
     <li>savestoragesettings.kv.rw.fishtmp</li>
+    <li>jangodsoul.simplestorage</li>
     <li>hsk.module.mods</li>
     <li>mlie.wikirim</li>
     <li>linya.cequickloadout</li>
@@ -170,6 +172,9 @@
     <li>kebabebak.hsk.kebab.tweaks</li>
     <li>kebabebak.hsk.kebab.limits</li>
     <li>linya.hsktpsbooster</li>
+    <li>romangr.realisticbases</li>
+    <li>rimmodding.settlementthreats</li>
+    <li>local.hsk.russian.supplement</li>
   </activeMods>
   <knownExpansions>
     <li>ludeon.rimworld.royalty</li>

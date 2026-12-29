@@ -10,7 +10,7 @@ mods:
     packageId: linya.hskmorebalance.quests
     method: subtree
     activation: required
-    path: Mods/HSKMoreBalanceQuests
+    path: Mods/[custom] HSKMoreBalanceQuests
     commit: "07cc67a24e3a89521e3952151499f68c065e62e9"
     permission: author_granted
     incompatibleWith: [zuoyao.simplemonumentquest]
@@ -19,7 +19,7 @@ mods:
     packageId: linya.cequickloadout
     method: subtree
     activation: required
-    path: Mods/CEQuickLoadout
+    path: Mods/[custom] CEQuickLoadout
     commit: "c0120eda0bf995739d21b5f407a25d5b420227d4"
     permission: author_granted
   - repository: linyaDev/HSKMoreBalanceEconomy
@@ -27,7 +27,7 @@ mods:
     packageId: linya.hskmorebalance.core
     method: subtree
     activation: required
-    path: Mods/HSKMoreBalanceEconomy
+    path: Mods/[custom] HSKMoreBalanceEconomy
     commit: "17c7c5520a24a717c2b384e74c08c11c4334196f"
     permission: author_granted
     requires: [linya.hskmorebalance.quests]
@@ -35,14 +35,14 @@ mods:
     branch: main
     packageId: kebabebak.hsk.kebab.tweaks
     method: subtree
-    path: Mods/HSK-kebab-tweaks
+    path: Mods/[custom] HSK-kebab-tweaks
     commit: "2a2728c6d36c500aa5c1cf3c22490a4d6c4c53ae"
     activation: required
   - repository: kebabebak/HSK-kebab-limits
     branch: main
     packageId: kebabebak.hsk.kebab.limits
     method: subtree
-    path: Mods/HSK-kebab-limits
+    path: Mods/[custom] HSK-kebab-limits
     commit: "aa3508ff614d19e9c175112b5a4116b06b064ae1"
     activation: required
   - repository: pacas/Pacas-Even-More-Content
@@ -61,15 +61,68 @@ mods:
     packages:
       - packageId: arpomo6.hmc.project
         source: HSK more content
-        path: Mods/HSKMoreContent
+        path: Mods/[custom] HSKMoreContent
       - packageId: arpomo6.hmc.bizmat
         source: HMC bizarre materials
-        path: Mods/HMCBizarreMaterials
+        path: Mods/[custom] HMCBizarreMaterials
   - repository: linyaDev/HSKTPSBooster
     branch: master
     packageId: linya.hsktpsbooster
     method: subtree
     activation: required
-    path: Mods/HSKTPSBooster
+    path: Mods/[custom] HSKTPSBooster
     commit: "68f4c16e370b0d6b91c35f5d7b78f4c609eac571"
     permission: author_granted
+  - repository: mmortall/realistic-bases-hsk
+    branch: main
+    method: subtree
+    activation: required
+    packageId: romangr.realisticbases
+    path: Mods/[custom] RealisticBases
+    commit: "5bb906e1005ab1f482dc5b7227a52f5f6a3135b6"
+  - repository: mmortall/settlement-threats-hsk
+    branch: main
+    method: subtree
+    activation: required
+    packageId: rimmodding.settlementthreats
+    path: Mods/[custom] SettlementThreats
+    commit: "87372066302538834998cf332b41e758d59585bc"
+  - repository: ThisIsSP4RTAN/RimWorld-LWM.DeepStorage
+    branch: master
+    method: download
+    activation: required
+    packageId: lwm.deepstorage
+    path: Mods/[custom] LWM.DeepStorage
+    source: _Mod/LWM.DeepStorage
+    commit: "3b834d5de2d3997275a26363e70e2d0ffa00d873"
+    sha256: 83e4d42be6a34718d2b9a70a103fb32be85cc4b280d54264e7c6efaee2cec453
+  - repository: Elldar112/Simple-Storage-HSK
+    branch: main
+    method: download
+    activation: required
+    packageId: jangodsoul.simplestorage
+    path: Mods/[custom] Simple-Storage-HSK
+    commit: "890271f8dfa0813ec20e660548e7d6c8f3fe37c3"
+    sha256: 7ec6e991d7b2caa6fd3494ac9c45dcb4592689ccdca7adc6bc2902d41a817190
+  - repository: Blakil/HSK-Vehicles-Bridge
+    branch: main
+    method: subtree
+    activation: pending
+    commit: "5bdde6fe7e54d553b15fb9eff34f24f836d420c3"
+    packages:
+      - packageId: blakil.vehiclesceoverhaul
+        source: Vehicles_CE_Overhaul
+        path: Reforged/Pending/[custom] Vehicles_CE_Overhaul
+      - packageId: blakil.hsk.vehiclesbridge
+        source: HSK_Vehicles_Bridge
+        path: Reforged/Pending/[custom] HSK_Vehicles_Bridge
+  - repository: mmortall/HSK-Russian-Localization-extended
+    branch: main
+    method: release
+    activation: required
+    packageId: local.hsk.russian.supplement
+    path: Mods/[custom] Local-HSK-Russian-Supplement
+    commit: "4b6e6306529296d869343f990e103486e44cff43"
+    tag: build-4b6e630652
+    asset: HSK-Russian-Addon-4b6e630652.zip
+    sha256: e2863e110185753fd575062820a673194da45ebbf5b1ae7a51199709c2283be4

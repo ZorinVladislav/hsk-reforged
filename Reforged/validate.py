@@ -20,7 +20,7 @@ packages = Counter()
 metadata = {}
 for path in (root / "Mods").glob("*/*/*.xml"):
     if path.parent.name.lower() == "about" and path.name.lower() == "about.xml":
-        tree = ET.parse(path)
+        tree = ET.ElementTree(ET.fromstring(path.read_text(encoding="utf-8-sig"))) if path.parent.parent.name.startswith("[custom] ") else ET.parse(path)
         package = tree.findtext("packageId", "").strip().lower()
         if package:
             packages[package] += 1
@@ -36,6 +36,21 @@ required = {item["packageId"].lower() for mod in sources["mods"]
             if mod.get("activation") == "required"
             for item in mod.get("packages", [mod])}
 disabled = {key.lower() for key in sources["disabled"]}
+for mod in sources["mods"]:
+    if mod.get("activation") not in ("required", "pending"):
+        continue
+    for item in mod.get("packages", [mod]):
+        folder = root / item["path"]
+        if not folder.name.startswith("[custom] "):
+            errors.append(f"Missing [custom] prefix: {folder}")
+        if mod["activation"] == "pending":
+            disabled.add(item["packageId"].lower())
+        else:
+            about = folder / "About/About.xml"
+            if not about.exists():
+                errors.append(f"Missing {folder.name}. Run Reforged/install.py")
+            elif ET.fromstring(about.read_text(encoding="utf-8-sig")).findtext("packageId", "").lower() != item["packageId"].lower():
+                errors.append(f"Unexpected package ID in {folder}")
 order = {key: i for i, key in enumerate(active)}
 for key in sorted(required - order.keys()):
     errors.append(f"Required mod missing: {key}")
