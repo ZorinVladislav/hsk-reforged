@@ -1,24 +1,24 @@
 # HSK Reforged
 
-Неофициальная сборка RimWorld 1.7 на основе [Hardcore SK alpha](https://github.com/HardcoreSK/Hardcore-SK/tree/alpha). Ветка разработки — `main`. На первом этапе сохранён исходный набор модов HSK.
+Неофициальная сборка RimWorld 1.7 на основе [Hardcore SK alpha](https://github.com/HardcoreSK/Hardcore-SK/tree/alpha). Ветка разработки — `main`. Восемь модов Reforged включены по умолчанию. Simple Monument Quest отключён из-за конфликта с HSK More Balance Quests.
 
 Для установки этой версии используйте файлы из [main](https://github.com/ZorinVladislav/hsk-reforged/archive/refs/heads/main.zip) и инструкцию по ручной установке ниже. Лаунчер оригинального проекта обновляет базовую HSK. Перед сменой сборки сохраните копию конфигурации и сохранений.
 
-В [sources.yaml](sources.yaml) указан последний интегрированный коммит. Обновления подключаются вручную. После слияния запустите `python3 Reforged/validate.py` из корня проекта. Скрипт проверяет версию конфигурации, повторы и наличие активных модов по packageId. Для проверки совместимости нужен запуск игры.
+В [sources.yaml](sources.yaml) указан последний интегрированный коммит. Обновления подключаются вручную. Для проверки установите PyYAML. После слияния запустите `python3 Reforged/validate.py` из корня проекта. Скрипт проверяет версию конфигурации, повторы и наличие активных модов по packageId. Для проверки совместимости нужен запуск игры.
 
-## Дополнительные моды
+## Обязательные моды Reforged
 
-[HSK kebab tweaks](https://github.com/kebabebak/HSK-kebab-tweaks) и [HSK kebab limits](https://github.com/kebabebak/HSK-kebab-limits) включены без изменений с лицензиями автора. Оба отключены по умолчанию. Для теста включите нужный мод в конце списка после его зависимостей. Используйте копию сохранения.
+При обновлении скопируйте папку Mods и замените ModsConfig.xml в каталоге Config игры файлом из корня сборки. Проверьте загрузку на копии сохранения. Файлы Simple Monument Quest остаются на диске для синхронизации с HSK.
 
-С разрешения linyaDev и ArpoMo6 добавлены шесть опциональных модов. По умолчанию они отключены. Условия авторов сохранены. Разрешение на включение в HSK Reforged не означает разрешения на дальнейшее распространение.
+| Автор | Моды в профиле |
+|---|---|
+| [kebabebak](https://github.com/kebabebak) | HSK kebab tweaks, HSK kebab limits |
+| [linyaDev](https://github.com/linyaDev) | CE Quick Loadout, HSK More Balance Quests, HSK More Balance Economy, HSK TPS Booster |
+| [ArpoMo6](https://github.com/ArpoMo6/HMC-project/tree/master) | HSK more content, HMC bizarre materials |
 
-| Автор | Моды | Перед включением |
-|---|---|---|
-| [linyaDev](https://github.com/linyaDev) | HSK More Balance Quests, HSK More Balance Economy | Отключите SimpleMonumentQuest. Сначала загрузите Quests, затем Economy. |
-| [linyaDev](https://github.com/linyaDev) | CE Quick Loadout, HSK TPS Booster | Загружайте после Harmony, а CE Quick Loadout также после Combat Extended. |
-| [ArpoMo6](https://github.com/ArpoMo6/HMC-project/tree/master) | HSK more content, HMC bizarre materials | HSK more content требует активный Misc. Bees'n'Honey. |
+Сначала загружается HSK more content, затем HMC bizarre materials. Quests загружается перед Economy. Для четырёх модов linyaDev профиль загрузки 1.7 использует поставляемые автором каталоги 1.6. Загрузку DLL нужно проверить в Player.log.
 
-У четырёх модов linyaDev в About.xml указана 1.7, но последняя секция LoadFolders.xml и каталог DLL относятся к 1.6. Перед использованием проверьте загрузку сборок в Player.log на тестовом профиле.
+Моды linyaDev и ArpoMo6 включены с разрешения авторов. Условия дальнейшего распространения уточняйте у них.
 
 Для [Paca’s Even More Content](https://github.com/pacas/Pacas-Even-More-Content) отслеживаем изменения с прицелом на выборочный перенос инструментов и огнестрельного оружия.
 

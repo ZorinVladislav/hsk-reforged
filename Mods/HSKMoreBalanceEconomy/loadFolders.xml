@@ -9,4 +9,9 @@
 		<li>1.6</li>
 		<li IfModNotActive="ViTech.MedievalOverhaul">1.6/NoVile</li>
 	</v1.6>
+	<v1.7>
+		<li>/</li>
+		<li>1.6</li>
+		<li IfModNotActive="ViTech.MedievalOverhaul">1.6/NoVile</li>
+	</v1.7>
 </loadFolders>

@@ -3,6 +3,8 @@ from collections import Counter
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
+import yaml
+
 root = Path(__file__).resolve().parents[1]
 config = ET.parse(root / "ModsConfig.xml")
 version = config.findtext("version", "")
@@ -15,17 +17,48 @@ if not active or active["ludeon.rimworld"] != 1:
     raise SystemExit("Missing or duplicate RimWorld Core")
 
 packages = Counter()
+metadata = {}
 for path in (root / "Mods").glob("*/*/*.xml"):
     if path.parent.name.lower() == "about" and path.name.lower() == "about.xml":
-        package = ET.parse(path).findtext("packageId", "").strip().lower()
+        tree = ET.parse(path)
+        package = tree.findtext("packageId", "").strip().lower()
         if package:
             packages[package] += 1
+            metadata[package] = tree
 
 game = {"ludeon.rimworld", "ludeon.rimworld.royalty", "ludeon.rimworld.ideology",
         "ludeon.rimworld.biotech", "ludeon.rimworld.anomaly", "ludeon.rimworld.odyssey"}
 errors = [f"{key}: active={count}, installed={packages[key]}"
           for key, count in active.items()
           if count != 1 or (key not in game and packages[key] != 1)]
+sources = yaml.safe_load((root / "sources.yaml").read_text(encoding="utf-8"))
+required = {item["packageId"].lower() for mod in sources["mods"]
+            if mod.get("activation") == "required"
+            for item in mod.get("packages", [mod])}
+disabled = {key.lower() for key in sources["disabled"]}
+order = {key: i for i, key in enumerate(active)}
+for key in sorted(required - order.keys()):
+    errors.append(f"Required mod missing: {key}")
+for key in sorted(disabled & order.keys()):
+    errors.append(f"Disabled mod active: {key}")
+
+# Check both directions, including constraints declared by upstream mods.
+for key in order.keys() & metadata.keys():
+    for tag in ("modDependencies", "incompatibleWith", "loadAfter", "loadBefore",
+                "forceLoadAfter", "forceLoadBefore"):
+        query = tag + "/li" + ("/packageId" if tag == "modDependencies" else "")
+        for node in metadata[key].findall(query):
+            other = (node.text or "").strip().lower()
+            if key not in required and other not in required and other not in disabled:
+                continue
+            if other not in order:
+                if tag == "modDependencies":
+                    errors.append(f"{key} requires {other}")
+                continue
+            if (tag == "incompatibleWith"
+                    or (tag.endswith("Before") and order[key] >= order[other])
+                    or (tag.endswith("After") and order[key] <= order[other])):
+                errors.append(f"{key}: {tag} {other}")
 if errors:
     raise SystemExit("\n".join(errors))
 print(f"RimWorld {version}: {len(active)} active entries, {len(active.keys() - game)} mods")

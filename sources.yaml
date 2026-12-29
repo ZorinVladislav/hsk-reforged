@@ -3,12 +3,13 @@ base:
   branch: alpha
   commit: "b93189e0dd270663f3e80071097164c317716b4e"
   method: merge
+disabled: [zuoyao.simplemonumentquest]
 mods:
   - repository: linyaDev/HSKMoreBalanceQuests
     branch: master
     packageId: linya.hskmorebalance.quests
     method: subtree
-    activation: optional
+    activation: required
     path: Mods/HSKMoreBalanceQuests
     commit: "07cc67a24e3a89521e3952151499f68c065e62e9"
     permission: author_granted
@@ -17,7 +18,7 @@ mods:
     branch: master
     packageId: linya.cequickloadout
     method: subtree
-    activation: optional
+    activation: required
     path: Mods/CEQuickLoadout
     commit: "c0120eda0bf995739d21b5f407a25d5b420227d4"
     permission: author_granted
@@ -25,7 +26,7 @@ mods:
     branch: master
     packageId: linya.hskmorebalance.core
     method: subtree
-    activation: optional
+    activation: required
     path: Mods/HSKMoreBalanceEconomy
     commit: "17c7c5520a24a717c2b384e74c08c11c4334196f"
     permission: author_granted
@@ -36,14 +37,14 @@ mods:
     method: subtree
     path: Mods/HSK-kebab-tweaks
     commit: "2a2728c6d36c500aa5c1cf3c22490a4d6c4c53ae"
-    activation: optional
+    activation: required
   - repository: kebabebak/HSK-kebab-limits
     branch: main
     packageId: kebabebak.hsk.kebab.limits
     method: subtree
     path: Mods/HSK-kebab-limits
     commit: "aa3508ff614d19e9c175112b5a4116b06b064ae1"
-    activation: optional
+    activation: required
   - repository: pacas/Pacas-Even-More-Content
     branch: master
     packageId: hmc.pacas.evenmorecontent
@@ -54,7 +55,7 @@ mods:
   - repository: ArpoMo6/HMC-project
     branch: master
     method: subtree
-    activation: optional
+    activation: required
     commit: "6616c64ec51cc16b0fc1be3dba62eabfda2453ad"
     permission: author_granted
     packages:
@@ -68,7 +69,7 @@ mods:
     branch: master
     packageId: linya.hsktpsbooster
     method: subtree
-    activation: optional
+    activation: required
     path: Mods/HSKTPSBooster
     commit: "68f4c16e370b0d6b91c35f5d7b78f4c609eac571"
     permission: author_granted
