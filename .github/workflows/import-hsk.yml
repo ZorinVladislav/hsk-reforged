@@ -1,0 +1,42 @@
+name: Import Hardcore SK alpha
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-hsk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'ZorinVladislav/hsk-reforged' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      BASE: b93189e0dd270663f3e80071097164c317716b4e
+    steps:
+      - name: Fetch pinned history and verify the build
+        run: |
+          set -euo pipefail
+          git init -b main
+          git remote add upstream https://github.com/HardcoreSK/Hardcore-SK.git
+          git remote add origin https://github.com/ZorinVladislav/hsk-reforged.git
+          git fetch --no-tags origin main
+          git reset --hard origin/main
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e Mods
+          git fetch --no-tags upstream alpha
+          git merge-base --is-ancestor "$BASE" upstream/alpha
+          git cat-file -e "$BASE:Mods"
+          git show "$BASE:ModsConfig.xml" | python3 -c 'import sys, xml.etree.ElementTree as ET; root=ET.parse(sys.stdin.buffer); assert root.findtext("version").startswith("1.7."); print(len(root.findall("activeMods/li")), "active entries")'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --allow-unrelated-histories --no-commit "$BASE"
+          git restore --source=HEAD --staged --worktree -- .github/workflows
+          git diff --cached --exit-code "$BASE" -- . ':(exclude).github/workflows'
+          git commit -m "Import Hardcore SK alpha for RimWorld 1.7 ($BASE)"
+      - name: Publish only main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git push origin HEAD:main
