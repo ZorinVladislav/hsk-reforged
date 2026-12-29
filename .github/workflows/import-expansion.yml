@@ -5,44 +5,11 @@ on:
     paths: ['.github/workflows/import-expansion.yml']
 permissions: {}
 jobs:
-  framework:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: 10.0.x
-      - name: Compile Vehicle Framework 1.7
-        run: |
-          set -eo pipefail
-          git clone -q --single-branch -b release/1.7 https://github.com/SmashPhil/Vehicle-Framework.git .
-          git checkout --detach 026420b564328bf25106b96cb9427330319158b5
-          git submodule update --init --recursive
-          bash Build/IncrementVersion.sh 1 7 07-DEC-2019 true true
-          dotnet build Source/Vehicles/Vehicles.sln -c Debug -p:UseKrafsPackageRef=true -p:IncrementVersion=false -p:UpdateLocalization=false
-          test -s 1.7/Assemblies/Vehicles.dll
-      - uses: actions/upload-artifact@v4
-        with:
-          name: vehicle-framework
-          path: |
-            1.7
-            About
-            LegacyTextures
-            Sounds
-            Updates
-            Version.txt
-            BuildDate.txt
-            LICENSE
-            LoadFolders.xml
   import:
-    needs: framework
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: vehicle-framework
-          path: ${{ runner.temp }}/vf
       - name: Import pinned mods
         run: |
           set -euo pipefail
@@ -60,7 +27,7 @@ jobs:
           }
           add mmortall/realistic-bases-hsk 5bb906e1005ab1f482dc5b7227a52f5f6a3135b6 RealisticBases
           add mmortall/settlement-threats-hsk 87372066302538834998cf332b41e758d59585bc SettlementThreats
-          add Vanilla-Expanded/VanillaExpandedFramework a4c3c60b4690e2a14f7386a9eee92d89ac2162bc VanillaExpandedFramework
+
           git clone -q --single-branch -b main https://github.com/Blakil/HSK-Vehicles-Bridge.git "$RUNNER_TEMP/bridge"
           cd "$RUNNER_TEMP/bridge"
           git checkout --detach 5bdde6fe7e54d553b15fb9eff34f24f836d420c3
@@ -68,16 +35,13 @@ jobs:
             git subtree split -q --prefix="$m" -b "$m" HEAD
             cd "$GITHUB_WORKSPACE"
             git fetch --no-tags "$RUNNER_TEMP/bridge" "$m"
-            git subtree add --prefix="Mods/$m" --squash "$(git rev-parse FETCH_HEAD)"
+            git subtree add --prefix="Reforged/Pending/$m" --squash "$(git rev-parse FETCH_HEAD)"
             cd "$RUNNER_TEMP/bridge"
           done
           cd "$GITHUB_WORKSPACE"
-          test -s "$RUNNER_TEMP/vf/1.7/Assemblies/Vehicles.dll"
-          test -f "$RUNNER_TEMP/vf/LICENSE"
-          mv "$RUNNER_TEMP/vf" Mods/VehicleFramework
           cp "$RUNNER_TEMP/bridge/README.md" Reforged/Blakil.md
-          git add -f Mods/VehicleFramework Reforged/Blakil.md
-          git commit -m 'Include Vehicle Framework 1.7 build and original Blakil credits'
+          git add -f Reforged/Blakil.md
+          git commit -m 'Include original Blakil credits'
       - name: Push main
         env:
           GH_TOKEN: ${{ github.token }}
