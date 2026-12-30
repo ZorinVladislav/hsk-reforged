@@ -162,11 +162,6 @@ mods:
     packageId: jaxe.rimhud
     path: Mods/[custom] RimHUD
   - method: manual
-    activation: optional
-    permission: author_granted
-    packageId: arandomkiwi.rimsaves
-    path: Mods/[custom] RimSaves
-  - method: manual
     activation: required
     permission: author_granted
     packageId: mlie.smarterdeconstructionandmining

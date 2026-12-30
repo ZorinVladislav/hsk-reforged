@@ -30,7 +30,7 @@
 
 ## Авторы дополнений
 
-- Jongsh — Endless Horizon. Lazy Friday Studio — UI Rethemed. aRandomKiwi — RimSaves, доступный в сборке как альтернативный интерфейс сохранений.
+- Jongsh — Endless Horizon. Lazy Friday Studio — UI Rethemed.
 - Nals — Facial Animation и Experimentals. Pacas, Mita и 161 センチ — адаптация для HSK.
 - joeyjoejoeshabidoo — Rimputers, [TheLoneTec](https://github.com/TheLoneTec/Rimputers-SK) — адаптация для HSK. В сборке используется локальный порт для 1.7.
 - [linyaDev](https://github.com/linyaDev), [ArpoMo6](https://github.com/ArpoMo6) и [kebabebak](https://github.com/kebabebak) — баланс, контент, интерфейс и оптимизация.
