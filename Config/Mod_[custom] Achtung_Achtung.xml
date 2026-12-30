@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="AchtungMod.AchtungSettings">
+		<positioningEnabled>True</positioningEnabled>
+		<forceCommandMenuMode>PressForPosition</forceCommandMenuMode>
+		<forceCommandMenuKey>Ctrl</forceCommandMenuKey>
+		<draftedColonistDraggingMode>Unselected</draftedColonistDraggingMode>
+		<buildingSmart>True</buildingSmart>
+	</ModSettings>
+</SettingsBlock>
