@@ -1,0 +1,37 @@
+name: Import optional UI Rethemed files
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-ui.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify and apply reviewed tree
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git init -b main
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=2 --no-tags origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          test "$(git rev-parse origin/main^)" = 72aee0a62780e503614c5c3065b8e3bc51aa3a65
+          cd "$RUNNER_TEMP"
+          for sha in fed5368ab9cacb9989ded594a62fe2cdd3007dfb 81dec5a397249607febf3699200190e0b9ed8bea 22d593feb022ad76f5900379d2370a932cc31279 cfcb06efbe0ebecd2760564a81b7785113df910c; do
+            curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/git/blobs/$sha" -o part
+            cat part >> ui.pack
+          done
+          echo "7f45b75c27fddfb9690890c3e015719fd9806c3b905f345c61ed2b529c51c586  ui.pack" | sha256sum -c -
+          cd "$GITHUB_WORKSPACE"
+          git index-pack --stdin < "$RUNNER_TEMP/ui.pack"
+          git read-tree b960648f62595875d326e6787f887fa5383e3d4e
+          git restore --source=origin/main --staged -- .github/workflows/import-ui.yml
+          git diff --cached --exit-code origin/main -- .github ModsConfig.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git update-ref refs/heads/main "$(git commit-tree "$(git write-tree)" -p "$GITHUB_SHA" -m 'Bundle UI Rethemed Core, Main Bar and Notifications for optional testing; keep all disabled')"
+          gh auth setup-git
+          git push origin HEAD:main
