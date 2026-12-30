@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RP_MechanicalCalculator.label>механический калькулятор</RP_MechanicalCalculator.label>
+  <RP_MechanicalCalculator.description>Шестерни и счётные колёса помогают исследователям быстрее проверять вычисления. Подключается к обычному исследовательскому столу. На один стол хватает одного калькулятора.</RP_MechanicalCalculator.description>
+  <RP_DifferenceEngine.label>разностная машина</RP_DifferenceEngine.label>
+  <RP_DifferenceEngine.description>Сложное устройство для построения математических таблиц. Работает без электричества. К обычному исследовательскому столу можно подключить одну такую машину.</RP_DifferenceEngine.description>
+  <RP_TapeStorage.label>ленточный накопитель</RP_TapeStorage.label>
+  <RP_TapeStorage.description>Хранит результаты вычислений на магнитной ленте. К обычному или высокотехнологичному исследовательскому столу можно подключить до 99 накопителей.</RP_TapeStorage.description>
+  <RP_Server.label>серверная стойка</RP_Server.label>
+  <RP_Server.description>Хранит и обрабатывает данные. Выделяет тепло. К высокотехнологичному исследовательскому столу можно подключить до четырёх стоек.</RP_Server.description>
+  <RP_SuperComputer.label>суперкомпьютер</RP_SuperComputer.label>
+  <RP_SuperComputer.description>Объединяет вычислительные узлы в одну систему. Для работы нужны электричество и вода из водопровода. К высокотехнологичному столу можно подключить до 99 суперкомпьютеров.</RP_SuperComputer.description>
+  <Rimputer_quantumcomputer.label>квантовый компьютер</Rimputer_quantumcomputer.label>
+  <Rimputer_quantumcomputer.description>Криогенная установка поддерживает рабочую температуру квантового процессора. Требует много электроэнергии и непрерывной подачи воды. К высокотехнологичному столу можно подключить один такой компьютер.</Rimputer_quantumcomputer.description>
+</LanguageData>

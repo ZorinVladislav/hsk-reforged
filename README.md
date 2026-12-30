@@ -11,6 +11,7 @@
 | [Pacas Even More Content](https://github.com/pacas/Pacas-Even-More-Content) | Полный мод Pacas. Инструменты, оружие, одежда, укреплённые мосты, переработка нефти и ритуалы. |
 | [XML Extensions](https://github.com/15adhami/XmlExtensions) | Библиотека Imranfish для настроек и XML-патчей, необходимая Pacas Even More Content. |
 | HSK More Content · HMC Bizarre Materials | Новое оружие, боеприпасы, черты персонажей, материалы и рецепты. |
+| Rimputers-SK 1.7 | Шесть вычислительных машин ускоряют исследования. Для суперкомпьютера и квантового компьютера нужна вода из сети Dubs Bad Hygiene. |
 | HSK Reforged Patches | Объединяет склады HSK, Simple Storage и Digital Storage Unit в одной вкладке «Хранение». |
 | Simple Storage HSK · LWM’s Deep Storage · HSK Kebab Limits | Больше видов складов, несколько стопок в одной клетке и лимиты запасов. |
 | CE Quick Loadout · HSK Kebab Tweaks | Быстрая настройка снаряжения и фильтров хранения, управление уведомлениями и исправления HSK. |
@@ -26,6 +27,7 @@
 
 ## Авторы дополнений
 
+- joeyjoejoeshabidoo — Rimputers, [TheLoneTec](https://github.com/TheLoneTec/Rimputers-SK) — адаптация для HSK. В сборке используется локальный порт для 1.7.
 - [linyaDev](https://github.com/linyaDev), [ArpoMo6](https://github.com/ArpoMo6) и [kebabebak](https://github.com/kebabebak) — баланс, контент, интерфейс и оптимизация.
 - Alexey Nikitin, Roman Golovin, Sergii Taraban, rim_modding и [mmortall](https://github.com/mmortall) — поселения, угрозы, переработка оружия и адаптация под HSK. Русская локализация — mmortall и команда переводчиков HSK.
 - JangoD’soul, Elldar, Little White Mouse и ThisIsSP4RTAN — хранение ресурсов.

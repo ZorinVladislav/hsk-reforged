@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Rimputers-SK 1.7</name>
+  <packageId>joeyjoejoeshabidoo.Rimputers</packageId>
+  <author>joeyjoejoeshabidoo, TheLoneTec — local 1.7 port</author>
+  <modVersion>1.7.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <url>https://github.com/TheLoneTec/Rimputers-SK</url>
+  <description>Шесть вычислительных устройств для исследовательских столов Hardcore SK, от механического калькулятора до квантового компьютера. Двум старшим моделям нужна вода из сети Dubs Bad Hygiene.
+
+Local port for Hardcore SK 1.7. Use after Core SK modules, Dubs Bad Hygiene and Research Tree SK. Use only one edition of Rimputers.</description>
+  <modDependencies>
+    <li>
+      <packageId>skyarkhangel.HSK</packageId>
+      <displayName>Core SK</displayName>
+      <downloadUrl>https://github.com/skyarkhangel/Hardcore-SK</downloadUrl>
+    </li>
+    <li>
+      <packageId>skyarkhangel.HSK.Core</packageId>
+      <displayName>Core SK - Core Module</displayName>
+      <downloadUrl>https://github.com/skyarkhangel/Hardcore-SK</downloadUrl>
+    </li>
+    <li>
+      <packageId>Dubwise.DubsBadHygiene</packageId>
+      <displayName>Dubs Bad Hygiene</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/836308268</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>skyarkhangel.HSK</li>
+    <li>skyarkhangel.HSK.Core</li>
+    <li>skyarkhangel.HSK.DLC</li>
+    <li>Dubwise.DubsBadHygiene</li>
+    <li>qwerty19106.researchtreesk</li>
+    <li>hsk.extendedresearchrequirements</li>
+    <li>hsk.module.mods</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>joeyjoejoeshabidoo.Rimputers1.4</li>
+  </incompatibleWith>
+</ModMetaData>

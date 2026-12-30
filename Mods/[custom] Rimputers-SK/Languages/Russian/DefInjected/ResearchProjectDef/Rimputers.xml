@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Rimputer_Calculator.label>Механический калькулятор</Rimputer_Calculator.label>
+  <Rimputer_Calculator.description>Научитесь собирать счётный механизм, который ускоряет расчёты и помогает избегать арифметических ошибок.</Rimputer_Calculator.description>
+  <Rimputer_Differenceengine.label>Разностная машина</Rimputer_Differenceengine.label>
+  <Rimputer_Differenceengine.description>Освойте механическое вычисление значений многочленов. Машина позволит составлять точные таблицы без электричества.</Rimputer_Differenceengine.description>
+  <Rimputer_tape.label>Ленточные накопители</Rimputer_tape.label>
+  <Rimputer_tape.description>Научитесь хранить результаты вычислений на магнитной ленте и повторно использовать их в исследованиях.</Rimputer_tape.description>
+  <Rimputer_server.label>Серверные стойки</Rimputer_server.label>
+  <Rimputer_server.description>Объедините процессоры и устройства хранения в компактные стойки для высокотехнологичных лабораторий.</Rimputer_server.description>
+  <Rimputer_supercomputer.label>Суперкомпьютеры</Rimputer_supercomputer.label>
+  <Rimputer_supercomputer.description>Научитесь распределять вычисления между множеством процессоров и отводить избыток тепла с помощью воды.</Rimputer_supercomputer.description>
+  <Rimputer_quantumcomputer.label>Квантовые компьютеры</Rimputer_quantumcomputer.label>
+  <Rimputer_quantumcomputer.description>Освойте управление квантовыми состояниями для решения задач, с которыми плохо справляются обычные компьютеры.</Rimputer_quantumcomputer.description>
+</LanguageData>

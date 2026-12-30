@@ -210,5 +210,11 @@ mods:
     # Keep only Russian recipe keys absent from LocalWoodenWeaponRecycling.xml.
   - method: manual
     activation: required
+    packageId: joeyjoejoeshabidoo.rimputers
+    path: Mods/[custom] Rimputers-SK
+    asset: Rimputers-SK-1.7.zip
+    sha256: c46337b19eb0ced8baa6ae686e4dfedb2f3183fbc53acd83f07b240fa0e5ebe3
+  - method: manual
+    activation: required
     packageId: hskreforged.patches
     path: Mods/[custom] HSK Reforged Patches
