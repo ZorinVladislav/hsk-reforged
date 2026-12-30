@@ -208,3 +208,7 @@ mods:
     asset: HSK-WoodenWeaponRecycling-1.3.1.zip
     sha256: 26ce2c47012767c1d65f3d36800b95c3198f81d938641862cdef91650aca8241
     # Keep only Russian recipe keys absent from LocalWoodenWeaponRecycling.xml.
+  - method: manual
+    activation: required
+    packageId: hskreforged.patches
+    path: Mods/[custom] HSK Reforged Patches

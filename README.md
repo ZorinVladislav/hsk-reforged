@@ -11,6 +11,7 @@
 | [Pacas Even More Content](https://github.com/pacas/Pacas-Even-More-Content) | Полный мод Pacas. Инструменты, оружие, одежда, укреплённые мосты, переработка нефти и ритуалы. |
 | [XML Extensions](https://github.com/15adhami/XmlExtensions) | Библиотека Imranfish для настроек и XML-патчей, необходимая Pacas Even More Content. |
 | HSK More Content · HMC Bizarre Materials | Новое оружие, боеприпасы, черты персонажей, материалы и рецепты. |
+| HSK Reforged Patches | Объединяет склады HSK, Simple Storage и Digital Storage Unit в одной вкладке «Хранение». |
 | Simple Storage HSK · LWM’s Deep Storage · HSK Kebab Limits | Больше видов складов, несколько стопок в одной клетке и лимиты запасов. |
 | CE Quick Loadout · HSK Kebab Tweaks | Быстрая настройка снаряжения и фильтров хранения, управление уведомлениями и исправления HSK. |
 | HSK TPS Booster | Оптимизация симуляции и интерактивный режим карты. |

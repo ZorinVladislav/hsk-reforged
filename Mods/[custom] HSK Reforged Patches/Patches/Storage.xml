@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Deep Storage looks up LWM_DS_Storage by name. Keep that category.
+       ASF's own patch only covers ThingDefs, before later HSK patches run. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[DesignationCategoryDef/defName="LWM_DS_Storage" and */designationCategory="ASFstorage"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/*/designationCategory[.="ASFstorage"]/text()</xpath>
+      <value>LWM_DS_Storage</value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[DesignationCategoryDef/defName="LWM_DS_Storage" and DesignationCategoryDef/defName="ASFstorage" and not(.//designationCategory="ASFstorage")]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/DesignationCategoryDef[defName="ASFstorage"]</xpath>
+    </match>
+  </Operation>
+</Patch>
