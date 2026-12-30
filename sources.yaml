@@ -1,7 +1,7 @@
 base:
   repository: HardcoreSK/Hardcore-SK
   branch: alpha
-  commit: "b93189e0dd270663f3e80071097164c317716b4e"
+  commit: "d47e10bd661b39c7c26c5ade44b594933d8de702"
   method: merge
 disabled: [zuoyao.simplemonumentquest]
 mods:
@@ -59,13 +59,13 @@ mods:
     activation: required
     source: Pacas Even More Content
     path: Mods/[custom] Pacas Even More Content
-    commit: "fc1903404574c3a37630c32102ab0694bf15bc0b"
+    commit: "80de742c0476132e67e7e1de6fa1e5bf7f9d83a0"
     license: MPL-2.0
   - repository: ArpoMo6/HMC-project
     branch: master
     method: subtree
     activation: required
-    commit: "6616c64ec51cc16b0fc1be3dba62eabfda2453ad"
+    commit: "e44cbe5a814f264ba3116dc4957f012ca2b5970f"
     permission: author_granted
     packages:
       - packageId: arpomo6.hmc.project
