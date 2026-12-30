@@ -4,6 +4,7 @@ on:
     paths:
       - 'Installer/**'
       - 'Reforged/Test-Installer.ps1'
+      - 'Reforged/Test-Package.ps1'
       - 'Reforged/manifest.py'
       - '.github/workflows/installer.yml'
       - 'Установить.bat'
@@ -15,7 +16,7 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
           sparse-checkout: |
@@ -35,8 +36,4 @@ jobs:
           7z x "$dir.zip" "-o$dir" -bso0
           if ($LASTEXITCODE) { throw 'Extraction failed' }
           $package = (Get-ChildItem -LiteralPath $dir -Directory)[0].FullName
-          if (!(Test-Path -LiteralPath "$package/Установить.bat")) { throw 'No launcher' }
-          . "$package/Installer/Install.ps1"
-          $files = Read-Inventory $inventory
-          $ids = Test-Source $files
-          Write-Host "Verified $($files.Count) files and $($ids.Count) packages"
+          & ./Reforged/Test-Package.ps1 $package
