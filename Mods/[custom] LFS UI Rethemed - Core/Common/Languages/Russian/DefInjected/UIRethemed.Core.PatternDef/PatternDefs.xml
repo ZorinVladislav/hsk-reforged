@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_Honeycomb.label>соты</UIRethemedCore_Honeycomb.label>
+  <UIRethemedCore_Honeycomb.description>Собственные шестиугольники темы.</UIRethemedCore_Honeycomb.description>
+  <UIRethemedCore_Glow.label>свечение</UIRethemedCore_Glow.label>
+  <UIRethemedCore_Glow.description>Мягкое свечение без линий. Начинается у левого края заголовка или в середине ячейки.</UIRethemedCore_Glow.description>
+  <UIRethemedCore_Lines.label>линии</UIRethemedCore_Lines.label>
+  <UIRethemedCore_Lines.description>Прекрасные диагональные линии, справа.</UIRethemedCore_Lines.description>
+  <UIRethemedCore_Crosshatch.label>сквозняк</UIRethemedCore_Crosshatch.label>
+  <UIRethemedCore_Crosshatch.description>Тонкие диагональные линии в обе стороны.</UIRethemedCore_Crosshatch.description>
+  <UIRethemedCore_Grid.label>сетка</UIRethemedCore_Grid.label>
+  <UIRethemedCore_Grid.description>Тонкие квадраты.</UIRethemedCore_Grid.description>
+  <UIRethemedCore_Dots.label>точки</UIRethemedCore_Dots.label>
+  <UIRethemedCore_Dots.description>Маленькие шаткие точки.</UIRethemedCore_Dots.description>
+  <UIRethemedCore_Stars.label>звезды</UIRethemedCore_Stars.label>
+  <UIRethemedCore_Stars.description>Разбросаны четырехконечные искры.</UIRethemedCore_Stars.description>
+  <UIRethemedCore_Waves.label>волны</UIRethemedCore_Waves.label>
+  <UIRethemedCore_Waves.description>Качающиеся волны, один за другим.</UIRethemedCore_Waves.description>
+  <UIRethemedCore_Woodgrain.label>древесный</UIRethemedCore_Woodgrain.label>
+  <UIRethemedCore_Woodgrain.description>Деревянное зерно, бегущее поперек, с узлами.</UIRethemedCore_Woodgrain.description>
+  <UIRethemedCore_Contours.label>контуры</UIRethemedCore_Contours.label>
+  <UIRethemedCore_Contours.description>Прекрасные контурные линии карты холмов.</UIRethemedCore_Contours.description>
+  <UIRethemedCore_Bamboo.label>бамбуковый</UIRethemedCore_Bamboo.label>
+  <UIRethemedCore_Bamboo.description>Бамбуковые стебли лежат поперек, с несколькими листьями.</UIRethemedCore_Bamboo.description>
+  <UIRethemedCore_Leaves.label>листья</UIRethemedCore_Leaves.label>
+  <UIRethemedCore_Leaves.description>Маленькие разбросанные листья.</UIRethemedCore_Leaves.description>
+  <UIRethemedCore_Snowflakes.label>снежинки</UIRethemedCore_Snowflakes.label>
+  <UIRethemedCore_Snowflakes.description>Разбросанные снежинки разных размеров.</UIRethemedCore_Snowflakes.description>
+  <UIRethemedCore_CircuitBoard.label>печатная плата</UIRethemedCore_CircuitBoard.label>
+  <UIRethemedCore_CircuitBoard.description>Линии трассы заканчиваются прокладками, рядом с ними курсирует автобус из трех человек.</UIRethemedCore_CircuitBoard.description>
+  <UIRethemedCore_Plain.label>простой</UIRethemedCore_Plain.label>
+  <UIRethemedCore_Plain.description>Прочесывание того, что не может быть использовано, все еще показывает, как линии, так как это что-то значит.</UIRethemedCore_Plain.description>
+</LanguageData>

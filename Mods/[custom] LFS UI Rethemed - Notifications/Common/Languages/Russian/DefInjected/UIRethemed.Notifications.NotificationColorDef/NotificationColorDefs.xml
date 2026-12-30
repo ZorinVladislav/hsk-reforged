@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedNotifications_Red.label>опасность (красный)</UIRethemedNotifications_Red.label>
+  <UIRethemedNotifications_Orange.label>серьезный (оранжевый)</UIRethemedNotifications_Orange.label>
+  <UIRethemedNotifications_Yellow.label>предупреждение (желтый)</UIRethemedNotifications_Yellow.label>
+  <UIRethemedNotifications_Green.label>хороший (зеленый)</UIRethemedNotifications_Green.label>
+  <UIRethemedNotifications_Blue.label>информация (синий)</UIRethemedNotifications_Blue.label>
+  <UIRethemedNotifications_Purple.label>необычный (пурпурный)</UIRethemedNotifications_Purple.label>
+  <UIRethemedNotifications_Gray.label>низкий (серый)</UIRethemedNotifications_Gray.label>
+</LanguageData>

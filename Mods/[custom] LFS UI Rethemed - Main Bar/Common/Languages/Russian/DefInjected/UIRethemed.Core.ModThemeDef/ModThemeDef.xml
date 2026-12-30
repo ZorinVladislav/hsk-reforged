@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedMainBar_Theme.label>нижняя панель</UIRethemedMainBar_Theme.label>
+  <UIRethemedMainBar_Theme.description>Нижняя панель с индикаторами и всплывающими панелями, а также главное меню.</UIRethemedMainBar_Theme.description>
+  <UIRethemedMainBar_Theme.colors.0.label>имена кнопок</UIRethemedMainBar_Theme.colors.0.label>
+  <UIRethemedMainBar_Theme.colors.0.description>Названия кнопок панели, когда их вкладка закрыта, и буквы на кнопке без значка. Также значки панели от UI Rethemed - Core, его собственные и выбранные, закрытые или открытые.</UIRethemedMainBar_Theme.colors.0.description>
+  <UIRethemedMainBar_Theme.colors.1.label>весна</UIRethemedMainBar_Theme.colors.1.label>
+  <UIRethemedMainBar_Theme.colors.1.description>Весенний отрезок года на датировке.</UIRethemedMainBar_Theme.colors.1.description>
+  <UIRethemedMainBar_Theme.colors.2.label>лето</UIRethemedMainBar_Theme.colors.2.label>
+  <UIRethemedMainBar_Theme.colors.2.description>Летний отрезок года на карточке с датами, постоянный летний тоже.</UIRethemedMainBar_Theme.colors.2.description>
+  <UIRethemedMainBar_Theme.colors.3.label>падение</UIRethemedMainBar_Theme.colors.3.label>
+  <UIRethemedMainBar_Theme.colors.3.description>Осенний отрезок года на карточке с датами.</UIRethemedMainBar_Theme.colors.3.description>
+  <UIRethemedMainBar_Theme.colors.4.label>зима</UIRethemedMainBar_Theme.colors.4.label>
+  <UIRethemedMainBar_Theme.colors.4.description>Зимний отрезок года на карточке даты, постоянная зима тоже.</UIRethemedMainBar_Theme.colors.4.description>
+  <UIRethemedMainBar_Theme.colors.5.label>имя весны</UIRethemedMainBar_Theme.colors.5.label>
+  <UIRethemedMainBar_Theme.colors.5.description>Весенний квадрум и названия сезонов, на считанной дате и его карточке.</UIRethemedMainBar_Theme.colors.5.description>
+  <UIRethemedMainBar_Theme.colors.6.label>название лета</UIRethemedMainBar_Theme.colors.6.label>
+  <UIRethemedMainBar_Theme.colors.6.description>Летний квадрум и названия сезонов, на считанной дате и его карточке.</UIRethemedMainBar_Theme.colors.6.description>
+  <UIRethemedMainBar_Theme.colors.7.label>имя Падения</UIRethemedMainBar_Theme.colors.7.label>
+  <UIRethemedMainBar_Theme.colors.7.description>Названия квадрумов и сезонов Фолла, дата индикаторы и его карта.</UIRethemedMainBar_Theme.colors.7.description>
+  <UIRethemedMainBar_Theme.colors.8.label>зимнее название</UIRethemedMainBar_Theme.colors.8.label>
+  <UIRethemedMainBar_Theme.colors.8.description>Зимний квадрум и названия сезонов, на считанной дате и его карточке.</UIRethemedMainBar_Theme.colors.8.description>
+  <UIRethemedMainBar_Theme.colors.0.group>Панель</UIRethemedMainBar_Theme.colors.0.group>
+  <UIRethemedMainBar_Theme.colors.1.group>Сезоны</UIRethemedMainBar_Theme.colors.1.group>
+  <UIRethemedMainBar_Theme.colors.2.group>Сезоны</UIRethemedMainBar_Theme.colors.2.group>
+  <UIRethemedMainBar_Theme.colors.3.group>Сезоны</UIRethemedMainBar_Theme.colors.3.group>
+  <UIRethemedMainBar_Theme.colors.4.group>Сезоны</UIRethemedMainBar_Theme.colors.4.group>
+  <UIRethemedMainBar_Theme.colors.5.group>Названия сезонов</UIRethemedMainBar_Theme.colors.5.group>
+  <UIRethemedMainBar_Theme.colors.6.group>Названия сезонов</UIRethemedMainBar_Theme.colors.6.group>
+  <UIRethemedMainBar_Theme.colors.7.group>Названия сезонов</UIRethemedMainBar_Theme.colors.7.group>
+  <UIRethemedMainBar_Theme.colors.8.group>Названия сезонов</UIRethemedMainBar_Theme.colors.8.group>
+  <UIRethemedMainBar_Theme.patterns.0.label>выбранная кнопка</UIRethemedMainBar_Theme.patterns.0.label>
+  <UIRethemedMainBar_Theme.patterns.0.description>Узор на кнопке открытой вкладки в панели и в группах.</UIRethemedMainBar_Theme.patterns.0.description>
+  <UIRethemedMainBar_Theme.patterns.0.group>Узоры</UIRethemedMainBar_Theme.patterns.0.group>
+  <UIRethemedMainBar_Theme.patterns.1.label>меню</UIRethemedMainBar_Theme.patterns.1.label>
+  <UIRethemedMainBar_Theme.patterns.1.description>Узор в заголовке меню.</UIRethemedMainBar_Theme.patterns.1.description>
+  <UIRethemedMainBar_Theme.patterns.1.group>Узоры</UIRethemedMainBar_Theme.patterns.1.group>
+</LanguageData>

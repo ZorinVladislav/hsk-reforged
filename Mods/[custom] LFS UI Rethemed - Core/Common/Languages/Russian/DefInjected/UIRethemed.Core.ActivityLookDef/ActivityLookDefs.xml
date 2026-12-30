@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_ActivityDowned.label>без сознания</UIRethemedCore_ActivityDowned.label>
+  <UIRethemedCore_ActivityDanger.label>опасность</UIRethemedCore_ActivityDanger.label>
+  <UIRethemedCore_ActivityWarning.label>предупреждение</UIRethemedCore_ActivityWarning.label>
+  <UIRethemedCore_ActivityDrafted.label>составленный</UIRethemedCore_ActivityDrafted.label>
+  <UIRethemedCore_ActivityRest.label>отдыхать</UIRethemedCore_ActivityRest.label>
+  <UIRethemedCore_ActivityRecovering.label>восстанавливаться</UIRethemedCore_ActivityRecovering.label>
+  <UIRethemedCore_ActivityRecreation.label>отдых</UIRethemedCore_ActivityRecreation.label>
+  <UIRethemedCore_ActivityEating.label>есть</UIRethemedCore_ActivityEating.label>
+  <UIRethemedCore_ActivityWork.label>работа</UIRethemedCore_ActivityWork.label>
+  <UIRethemedCore_ActivityIdle.label>простаивать</UIRethemedCore_ActivityIdle.label>
+</LanguageData>

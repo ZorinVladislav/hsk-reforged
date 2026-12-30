@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_HexField.label>хекс-поле</UIRethemedCore_HexField.label>
+  <UIRethemedCore_HexField.description>Сот, дышащий над баром, с мерцанием, проходящим вдоль него.</UIRethemedCore_HexField.description>
+  <UIRethemedCore_Mana.label>мана</UIRethemedCore_Mana.label>
+  <UIRethemedCore_Mana.description>Туман кружился над баром, через него поднимались мотыльки.</UIRethemedCore_Mana.description>
+  <UIRethemedCore_Heat.label>тепло</UIRethemedCore_Heat.label>
+  <UIRethemedCore_Heat.description>Свет поднимается и мерцает над баром, горячее на его передней части, с угли.</UIRethemedCore_Heat.description>
+  <UIRethemedCore_Fuel.label>топливо</UIRethemedCore_Fuel.label>
+  <UIRethemedCore_Fuel.description>Жидкость течет вдоль панели, свет на его поверхности, с пузырьками, поднимающимися.</UIRethemedCore_Fuel.description>
+  <UIRethemedCore_Barrel.label>баррель</UIRethemedCore_Barrel.label>
+  <UIRethemedCore_Barrel.description>Стальная бочка вдоль панели, ее нарезка медленно поворачивается.</UIRethemedCore_Barrel.description>
+  <UIRethemedCore_Ammo.label>патроны</UIRethemedCore_Ammo.label>
+  <UIRethemedCore_Ammo.description>Ряд раундов вдоль панели, с блеском, бегущим по нему.</UIRethemedCore_Ammo.description>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ShowModUpdates_ModUpdates.label>мод обновления кнопки в меню</ShowModUpdates_ModUpdates.label>
+  <ShowModUpdates_ModUpdates.description>Добавляет кнопку после опций в меню, которое открывает список обновлений Show Mod, с количеством обновленных модов, вместо собственной кнопки этого мода под ссылками.</ShowModUpdates_ModUpdates.description>
+</LanguageData>

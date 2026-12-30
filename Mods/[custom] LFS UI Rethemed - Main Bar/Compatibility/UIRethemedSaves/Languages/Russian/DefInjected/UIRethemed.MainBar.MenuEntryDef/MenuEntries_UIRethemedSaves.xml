@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedSaves_SaveAndQuitToMainMenu.label>сохранить и выйти в меню</UIRethemedSaves_SaveAndQuitToMainMenu.label>
+  <UIRethemedSaves_SaveAndQuitToMainMenu.description>Сохранение и выход на главную кнопку меню с помощью кнопок отказа. Сохраняет резервную копию колонии, а затем уходит.</UIRethemedSaves_SaveAndQuitToMainMenu.description>
+  <UIRethemedSaves_SaveAndQuitToOS.label>скачать и скачать OS</UIRethemedSaves_SaveAndQuitToOS.label>
+  <UIRethemedSaves_SaveAndQuitToOS.description>Сохранение и выход в ОС с помощью кнопок отказа. Сохраняет резервную копию этой колонии, а затем закрывает игру.</UIRethemedSaves_SaveAndQuitToOS.description>
+</LanguageData>

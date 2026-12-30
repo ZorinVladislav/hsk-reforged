@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_Slate.label>сланец</UIRethemedCore_Slate.label>
+  <UIRethemedCore_Slate.description>Собственная тема: темный сланец и зеленый.</UIRethemedCore_Slate.description>
+  <UIRethemedCore_Midnight.label>полночь</UIRethemedCore_Midnight.label>
+  <UIRethemedCore_Midnight.description>Поверхности военно-морского флота, тематический цвет.</UIRethemedCore_Midnight.description>
+  <UIRethemedCore_Ember.label>угли</UIRethemedCore_Ember.label>
+  <UIRethemedCore_Ember.description>Теплые коричневые поверхности, оранжевый цвет темы.</UIRethemedCore_Ember.description>
+  <UIRethemedCore_Forest.label>лес</UIRethemedCore_Forest.label>
+  <UIRethemedCore_Forest.description>Глубокие зеленые поверхности, зеленый цвет темы.</UIRethemedCore_Forest.description>
+  <UIRethemedCore_Amethyst.label>аметист</UIRethemedCore_Amethyst.label>
+  <UIRethemedCore_Amethyst.description>Поверхности сливы, фиолетовый цвет темы.</UIRethemedCore_Amethyst.description>
+  <UIRethemedCore_Graphite.label>графит</UIRethemedCore_Graphite.label>
+  <UIRethemedCore_Graphite.description>Нейтральный серый, серебристый цвет темы.</UIRethemedCore_Graphite.description>
+  <UIRethemedCore_Rose.label>роза</UIRethemedCore_Rose.label>
+  <UIRethemedCore_Rose.description>Поверхности вина, розовый цвет темы.</UIRethemedCore_Rose.description>
+  <UIRethemedCore_Abyss.label>бездна</UIRethemedCore_Abyss.label>
+  <UIRethemedCore_Abyss.description>Почти черные синие поверхности, голубой цвет темы.</UIRethemedCore_Abyss.description>
+  <UIRethemedCore_Mint.label>мята</UIRethemedCore_Mint.label>
+  <UIRethemedCore_Mint.description>Темные морско-зеленые поверхности, мятный цвет темы.</UIRethemedCore_Mint.description>
+  <UIRethemedCore_Lavender.label>лаванда</UIRethemedCore_Lavender.label>
+  <UIRethemedCore_Lavender.description>Поверхности индиго, перивинкловый цвет темы.</UIRethemedCore_Lavender.description>
+  <UIRethemedCore_Parchment.label>пергамент</UIRethemedCore_Parchment.label>
+  <UIRethemedCore_Parchment.description>Теплые коричнево-серые поверхности, кремовый цвет темы.</UIRethemedCore_Parchment.description>
+</LanguageData>

@@ -7,33 +7,23 @@
   <modDependencies><li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li></modDependencies>
   <supportedVersions><li>1.7</li></supportedVersions>
   <loadAfter><li>brrainz.harmony</li></loadAfter>
-  <description>Tired of staring at the gray void beyond your map? Built your colony too close to the edge? Want a bigger-looking world without sacrificing TPS?
+  <description>Продолжает пейзаж за краем игровой карты. Рельеф, реки, берега, растения, горы и снег уходят вдаль, постепенно скрываясь в тумане. Освещение следует за сменой дня и ночи.
 
-Then Endless Horizon is for you!
+Эффект визуальный. За краем карты нет игровых клеток, пешек и симуляции. Можно настроить дальность отрисовки, туман, растительность и снег. Мод можно добавлять в существующие сохранения и убирать из них.
 
-Let the landscape continue beyond the map edge. Terrain, rivers, coastlines, plants, mountains and snow extend into drifting edge fog, with matching day/night lighting.
-
-It's Visual only! no extra playable cells, pawns or simulation outside the map. Adjustable draw distance, fog, vegetation and snow. Safe to add to or remove from existing saves.
-
-Compatibility List (Not in fully support, e.g. weather overlay)
+Частичная совместимость (например, возможны ограничения погодных эффектов)
 - ReGrowth 2
 - Fog Color Changer
 - Weather Reimagined
 - Smooth Terrain
 - Realistic Rain
 
-Performance: cached terrain and vegetation meshes, view-based drawing and gradual seasonal updates. Wider draw distances and dense vegetation increase rendering cost; initial generation may briefly pause the game. No additional simulation runs on game ticks. (tbh The performance impact is barely noticeable in practice. Seriously. Even with a heavily modded game!)
+Мод сохраняет построенные модели рельефа и растительности, рисует видимую область и постепенно обновляет сезонные эффекты. Большая дальность и густая растительность увеличивают нагрузку на отрисовку. Первичная генерация может ненадолго приостановить игру. Дополнительная симуляция в игровых тиках не запускается.
 
-RimWorld 1.7 only. Requires Harmony.
+Требуются RimWorld 1.7 и Harmony.
 
-Changelog
-
-- 1.0.0.2
-Added compatibility with Waves, Living Waters, and Quiet Wonders, extended lighting beyond map edges, and fixed terrain generation and exception logging issues.
-- 1.0.0.3
-Added support for Odyssey water freezing, improved coastline generation, and various minor fixes.
-- 1.0.0.3hf
-Hotfix: Significantly reduced lag spikes during border updates, especially when mining mountains near the map edge.
-
-</description>
+Изменения
+- 1.0.0.2. Совместимость с Waves, Living Waters и Quiet Wonders, освещение за краем карты, исправления генерации рельефа и журнала ошибок.
+- 1.0.0.3. Поддержка замерзания воды из Odyssey, улучшение береговых линий и мелкие исправления.
+- 1.0.0.3hf. Уменьшены задержки при обновлении края карты, особенно при добыче породы у границы.</description>
 </ModMetaData>

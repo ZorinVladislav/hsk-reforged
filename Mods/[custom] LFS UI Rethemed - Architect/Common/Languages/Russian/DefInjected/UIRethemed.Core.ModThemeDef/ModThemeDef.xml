@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedArchitect_Theme.label>архитектор</UIRethemedArchitect_Theme.label>
+  <UIRethemedArchitect_Theme.description>Закладка «Архитектор»: ее панель заголовка, панели, карты, детали, меню и любимый циферблат, а также цвета, которые говорят, что колония может построить.</UIRethemedArchitect_Theme.description>
+  <UIRethemedArchitect_Theme.colors.0.label>может строить</UIRethemedArchitect_Theme.colors.0.label>
+  <UIRethemedArchitect_Theme.colors.0.description>Хранится достаточно, чтобы построить его в выбранном материале: контур карты, ее клин на любимом циферблате и стоимость, которая встречается в деталях.</UIRethemedArchitect_Theme.colors.0.description>
+  <UIRethemedArchitect_Theme.colors.1.label>другой материал</UIRethemedArchitect_Theme.colors.1.label>
+  <UIRethemedArchitect_Theme.colors.1.description>Недостаточно в выбранном материале, но достаточно в другом, или в качестве другого выпадающего вида: контур карты, ее клин и линия стоимости деталей.</UIRethemedArchitect_Theme.colors.1.description>
+  <UIRethemedArchitect_Theme.colors.2.label>короткий</UIRethemedArchitect_Theme.colors.2.label>
+  <UIRethemedArchitect_Theme.colors.2.description>Недостаточно храниться в каком-либо материале или виде: контур карты, ее клин и стоимость, которая коротка в деталях.</UIRethemedArchitect_Theme.colors.2.description>
+  <UIRethemedArchitect_Theme.colors.3.label>может строить</UIRethemedArchitect_Theme.colors.3.label>
+  <UIRethemedArchitect_Theme.colors.3.description>Текст для того, что можно построить.</UIRethemedArchitect_Theme.colors.3.description>
+  <UIRethemedArchitect_Theme.colors.4.label>другой материал</UIRethemedArchitect_Theme.colors.4.label>
+  <UIRethemedArchitect_Theme.colors.4.description>Текст для того, что может быть построено только в другом материале или виде: наконечник карты и линейка стоимости деталей.</UIRethemedArchitect_Theme.colors.4.description>
+  <UIRethemedArchitect_Theme.colors.5.label>короткий</UIRethemedArchitect_Theme.colors.5.label>
+  <UIRethemedArchitect_Theme.colors.5.description>Текст для того, что коротко: наконечник карты и счета в деталях затрат.</UIRethemedArchitect_Theme.colors.5.description>
+  <UIRethemedArchitect_Theme.colors.0.group>Запасы</UIRethemedArchitect_Theme.colors.0.group>
+  <UIRethemedArchitect_Theme.colors.1.group>Запасы</UIRethemedArchitect_Theme.colors.1.group>
+  <UIRethemedArchitect_Theme.colors.2.group>Запасы</UIRethemedArchitect_Theme.colors.2.group>
+  <UIRethemedArchitect_Theme.colors.3.group>Текст запасов</UIRethemedArchitect_Theme.colors.3.group>
+  <UIRethemedArchitect_Theme.colors.4.group>Текст запасов</UIRethemedArchitect_Theme.colors.4.group>
+  <UIRethemedArchitect_Theme.colors.5.group>Текст запасов</UIRethemedArchitect_Theme.colors.5.group>
+  <UIRethemedArchitect_Theme.patterns.0.label>заголовок</UIRethemedArchitect_Theme.patterns.0.label>
+  <UIRethemedArchitect_Theme.patterns.0.description>Узор в заголовке вкладки «Архитектор» и её компактной панели.</UIRethemedArchitect_Theme.patterns.0.description>
+  <UIRethemedArchitect_Theme.patterns.0.group>Узоры</UIRethemedArchitect_Theme.patterns.0.group>
+  <UIRethemedArchitect_Theme.patterns.1.label>меню</UIRethemedArchitect_Theme.patterns.1.label>
+  <UIRethemedArchitect_Theme.patterns.1.description>Узор в заголовках меню материалов, зон, стилей и цветов, а также под изображениями в этих меню.</UIRethemedArchitect_Theme.patterns.1.description>
+  <UIRethemedArchitect_Theme.patterns.1.group>Узоры</UIRethemedArchitect_Theme.patterns.1.group>
+  <UIRethemedArchitect_Theme.patterns.2.label>сведения</UIRethemedArchitect_Theme.patterns.2.label>
+  <UIRethemedArchitect_Theme.patterns.2.description>Узор на полосе под названием постройки и на фоне её изображения.</UIRethemedArchitect_Theme.patterns.2.description>
+  <UIRethemedArchitect_Theme.patterns.2.group>Узоры</UIRethemedArchitect_Theme.patterns.2.group>
+</LanguageData>

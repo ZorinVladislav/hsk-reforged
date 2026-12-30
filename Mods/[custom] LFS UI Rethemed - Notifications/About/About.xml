@@ -2,7 +2,7 @@
 <ModMetaData>
     <name>[LFS] UI Rethemed - Notifications</name>
     <author>Lazy Friday Studio</author>
-    <description>A clean, dark restyle of RimWorld's notifications, matching UI Rethemed - Inspector Tabs. Needs UI Rethemed - Core, which holds what every UI Rethemed mod shares; its settings pick the pattern and colours and turn the animations off.</description>
+    <description>Тёмное оформление уведомлений RimWorld в стиле UI Rethemed — Inspector Tabs. Требуется UI Rethemed — Core. В его настройках можно выбрать узоры и цвета и отключить анимации.</description>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>

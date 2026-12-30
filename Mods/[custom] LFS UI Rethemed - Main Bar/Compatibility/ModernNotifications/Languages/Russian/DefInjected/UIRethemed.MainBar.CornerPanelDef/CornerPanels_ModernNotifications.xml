@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ModernNotifications_Panel.label>Панель Modern Notifications</ModernNotifications_Panel.label>
+  <ModernNotifications_Panel.description>Сохраняет нижнюю правую панель Modern Notifications в углу с элементами управления в панели. Спрячь строки, которые уже показывает бар (настройки воспроизведения, скорости времени, погода, дата) в настройках нижней правой панели.</ModernNotifications_Panel.description>
+</LanguageData>

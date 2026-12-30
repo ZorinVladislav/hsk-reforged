@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_Theme.label>черты</UIRethemedCore_Theme.label>
+  <UIRethemedCore_Theme.description>Как черты, фракции и пол выглядят в каждом моде UI Rethemed: зеленый для того, что помогает колонисту, красный для того, что больно, желтый для того, что режет оба пути, синий для того, кто кто-то есть и фиолетовый для экстрасенса; зеленый для союзной фракции, синий для нейтральной и красный для врага; цвет для символа каждого пола; зеленый для чекбокса, который включен, желтый, где только некоторые и черный ни для кого; черный туман пустоты превращается в фиолетовый; и цвета частиц Core, какая бы палитра не была выбрана.</UIRethemedCore_Theme.description>
+  <UIRethemedCore_Theme.colors.0.label>помогает</UIRethemedCore_Theme.colors.0.label>
+  <UIRethemedCore_Theme.colors.0.description>Черта, которая помогает колонисту: добрый, трудолюбивый, жесткий, ловкий.</UIRethemedCore_Theme.colors.0.description>
+  <UIRethemedCore_Theme.colors.1.label>больно</UIRethemedCore_Theme.colors.1.label>
+  <UIRethemedCore_Theme.colors.1.description>Черта, которая ранит колониста: абразивный, ленивый, слабый, пироманийский.</UIRethemedCore_Theme.colors.1.description>
+  <UIRethemedCore_Theme.colors.2.label>оба пути</UIRethemedCore_Theme.colors.2.label>
+  <UIRethemedCore_Theme.colors.2.description>Черта, которая режет оба пути: психопат, каннибал, кровожадность, нудист.</UIRethemedCore_Theme.colors.2.description>
+  <UIRethemedCore_Theme.colors.3.label>кто-то есть кто-то</UIRethemedCore_Theme.colors.3.label>
+  <UIRethemedCore_Theme.colors.3.description>Черта, которая говорит, кто является кем-то, а не помогает или вредит: их ориентация, ночная сова, трезвенник.</UIRethemedCore_Theme.colors.3.description>
+  <UIRethemedCore_Theme.colors.4.label>экстрасенс</UIRethemedCore_Theme.colors.4.label>
+  <UIRethemedCore_Theme.colors.4.description>Психическое и оккультное: психическая чувствительность, пустота очарования.</UIRethemedCore_Theme.colors.4.description>
+  <UIRethemedCore_Theme.colors.5.label>союзник</UIRethemedCore_Theme.colors.5.label>
+  <UIRethemedCore_Theme.colors.5.description>Фракция, связанная с вами: ее слот, квадрат и доброжелательность, где бы она ни была показана.</UIRethemedCore_Theme.colors.5.description>
+  <UIRethemedCore_Theme.colors.6.label>нейтральный</UIRethemedCore_Theme.colors.6.label>
+  <UIRethemedCore_Theme.colors.6.description>Фракция, не союзная с вами и не враждебная: ее слот, квадрат и добрая воля, где бы она ни была показана.</UIRethemedCore_Theme.colors.6.description>
+  <UIRethemedCore_Theme.colors.7.label>враждебный</UIRethemedCore_Theme.colors.7.label>
+  <UIRethemedCore_Theme.colors.7.description>Враждебная вам фракция: ее слот, квадрат и доброжелательность, где бы она ни была показана.</UIRethemedCore_Theme.colors.7.description>
+  <UIRethemedCore_Theme.colors.8.label>мужчина</UIRethemedCore_Theme.colors.8.label>
+  <UIRethemedCore_Theme.colors.8.description>Мужской символ, где мод UI Rethemed показывает его.</UIRethemedCore_Theme.colors.8.description>
+  <UIRethemedCore_Theme.colors.9.label>женщина</UIRethemedCore_Theme.colors.9.label>
+  <UIRethemedCore_Theme.colors.9.description>Женский символ, где мод UI Rethemed показывает его.</UIRethemedCore_Theme.colors.9.description>
+  <UIRethemedCore_Theme.colors.10.label>лучший</UIRethemedCore_Theme.colors.10.label>
+  <UIRethemedCore_Theme.colors.10.description>Статистика комнаты на вершине этапов игры, например, удивительно впечатляющая.</UIRethemedCore_Theme.colors.10.description>
+  <UIRethemedCore_Theme.colors.11.label>хороший</UIRethemedCore_Theme.colors.11.label>
+  <UIRethemedCore_Theme.colors.11.description>Статистика комнаты намного выше нормы. Она становится зеленой от нормальной, затем синей к лучшему.</UIRethemedCore_Theme.colors.11.description>
+  <UIRethemedCore_Theme.colors.12.label>нормальный</UIRethemedCore_Theme.colors.12.label>
+  <UIRethemedCore_Theme.colors.12.description>Статус комнаты на ее нормальной стадии, такой как средний размер, нейтральный или чистый.</UIRethemedCore_Theme.colors.12.description>
+  <UIRethemedCore_Theme.colors.13.label>бедный</UIRethemedCore_Theme.colors.13.label>
+  <UIRethemedCore_Theme.colors.13.description>Статистика комнаты чуть ниже нормы, например, тупая или слегка грязная.</UIRethemedCore_Theme.colors.13.description>
+  <UIRethemedCore_Theme.colors.14.label>плохой</UIRethemedCore_Theme.colors.14.label>
+  <UIRethemedCore_Theme.colors.14.description>Статистика комнаты у подножия этапов игры, например, ужасная или очень грязная.</UIRethemedCore_Theme.colors.14.description>
+  <UIRethemedCore_Theme.colors.15.label>тиканье</UIRethemedCore_Theme.colors.15.label>
+  <UIRethemedCore_Theme.colors.15.description>Чек-бокс, который включен, или один для многих, где они все.</UIRethemedCore_Theme.colors.15.description>
+  <UIRethemedCore_Theme.colors.16.label>не тикать</UIRethemedCore_Theme.colors.16.label>
+  <UIRethemedCore_Theme.colors.16.description>Чек-бокс, который выключен, или один для многих, где никто не включен.</UIRethemedCore_Theme.colors.16.description>
+  <UIRethemedCore_Theme.colors.17.label>какой-то тик</UIRethemedCore_Theme.colors.17.label>
+  <UIRethemedCore_Theme.colors.17.description>Чек-бокс для многих, где есть только некоторые из них: галочка выбора списка, категория фильтра, галочка пакетного ряда. Он показывает «~» в середине, как это делает игра.</UIRethemedCore_Theme.colors.17.description>
+  <UIRethemedCore_Theme.colors.18.label>туман</UIRethemedCore_Theme.colors.18.label>
+  <UIRethemedCore_Theme.colors.18.description>Туман пустоты поднимается по сторонам места, например, на вкладке «Аномалии исследований», за тем, что на нем.</UIRethemedCore_Theme.colors.18.description>
+  <UIRethemedCore_Theme.colors.19.label>щупальца</UIRethemedCore_Theme.colors.19.label>
+  <UIRethemedCore_Theme.colors.19.description>Щупальца, выходящие из пустотного тумана, из корня большую часть пути наружу.</UIRethemedCore_Theme.colors.19.description>
+  <UIRethemedCore_Theme.colors.20.label>наконечники щупалец</UIRethemedCore_Theme.colors.20.label>
+  <UIRethemedCore_Theme.colors.20.description>Цвет щупалец пустоты поворачивается к их кончикам, и их слабое свечение.</UIRethemedCore_Theme.colors.20.description>
+  <UIRethemedCore_Theme.colors.21.label>угли</UIRethemedCore_Theme.colors.21.label>
+  <UIRethemedCore_Theme.colors.21.description>Янтарь поднимается с подножия места, прежде чем остыть до красного.</UIRethemedCore_Theme.colors.21.description>
+  <UIRethemedCore_Theme.colors.22.label>мотылек</UIRethemedCore_Theme.colors.22.label>
+  <UIRethemedCore_Theme.colors.22.description>Мягкие мотыльки света дрейфуют через место.</UIRethemedCore_Theme.colors.22.description>
+  <UIRethemedCore_Theme.colors.23.label>звезды</UIRethemedCore_Theme.colors.23.label>
+  <UIRethemedCore_Theme.colors.23.description>Поле звезд, мерцающих позади того, что находится на месте.</UIRethemedCore_Theme.colors.23.description>
+  <UIRethemedCore_Theme.colors.24.label>снег</UIRethemedCore_Theme.colors.24.label>
+  <UIRethemedCore_Theme.colors.24.description>Снег падает и дрейфует в одном месте.</UIRethemedCore_Theme.colors.24.description>
+  <UIRethemedCore_Theme.colors.0.group>Черты характера</UIRethemedCore_Theme.colors.0.group>
+  <UIRethemedCore_Theme.colors.1.group>Черты характера</UIRethemedCore_Theme.colors.1.group>
+  <UIRethemedCore_Theme.colors.2.group>Черты характера</UIRethemedCore_Theme.colors.2.group>
+  <UIRethemedCore_Theme.colors.3.group>Черты характера</UIRethemedCore_Theme.colors.3.group>
+  <UIRethemedCore_Theme.colors.4.group>Черты характера</UIRethemedCore_Theme.colors.4.group>
+  <UIRethemedCore_Theme.colors.5.group>Фракции</UIRethemedCore_Theme.colors.5.group>
+  <UIRethemedCore_Theme.colors.6.group>Фракции</UIRethemedCore_Theme.colors.6.group>
+  <UIRethemedCore_Theme.colors.7.group>Фракции</UIRethemedCore_Theme.colors.7.group>
+  <UIRethemedCore_Theme.colors.8.group>Пол</UIRethemedCore_Theme.colors.8.group>
+  <UIRethemedCore_Theme.colors.9.group>Пол</UIRethemedCore_Theme.colors.9.group>
+  <UIRethemedCore_Theme.colors.10.group>Помещения</UIRethemedCore_Theme.colors.10.group>
+  <UIRethemedCore_Theme.colors.11.group>Помещения</UIRethemedCore_Theme.colors.11.group>
+  <UIRethemedCore_Theme.colors.12.group>Помещения</UIRethemedCore_Theme.colors.12.group>
+  <UIRethemedCore_Theme.colors.13.group>Помещения</UIRethemedCore_Theme.colors.13.group>
+  <UIRethemedCore_Theme.colors.14.group>Помещения</UIRethemedCore_Theme.colors.14.group>
+  <UIRethemedCore_Theme.colors.15.group>Переключатели</UIRethemedCore_Theme.colors.15.group>
+  <UIRethemedCore_Theme.colors.16.group>Переключатели</UIRethemedCore_Theme.colors.16.group>
+  <UIRethemedCore_Theme.colors.17.group>Переключатели</UIRethemedCore_Theme.colors.17.group>
+  <UIRethemedCore_Theme.colors.18.group>Пустота</UIRethemedCore_Theme.colors.18.group>
+  <UIRethemedCore_Theme.colors.19.group>Пустота</UIRethemedCore_Theme.colors.19.group>
+  <UIRethemedCore_Theme.colors.20.group>Пустота</UIRethemedCore_Theme.colors.20.group>
+  <UIRethemedCore_Theme.colors.21.group>Частицы</UIRethemedCore_Theme.colors.21.group>
+  <UIRethemedCore_Theme.colors.22.group>Частицы</UIRethemedCore_Theme.colors.22.group>
+  <UIRethemedCore_Theme.colors.23.group>Частицы</UIRethemedCore_Theme.colors.23.group>
+  <UIRethemedCore_Theme.colors.24.group>Частицы</UIRethemedCore_Theme.colors.24.group>
+</LanguageData>

@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedMainBar_ModName>UI Rethemed - Main Bar</UIRethemedMainBar_ModName>
+  <UIRethemedMainBar_BarFailed>UI Rethemed - Main Bar попал в ошибку рисуя главную планку, поэтому стандартная планка показывает до перезапуска игры. Ошибка: {0}</UIRethemedMainBar_BarFailed>
+  <UIRethemedMainBar_ButtonFailed>{0} (от {1}) попал в отверстие ошибки, поэтому он оставался закрытым. Это ошибка мода, а не панели; журнал имеет детали. Ошибка: {2}</UIRethemedMainBar_ButtonFailed>
+  <UIRethemedMainBar_MessageBoxesPart>Коробки сообщений, которые открывает бар</UIRethemedMainBar_MessageBoxesPart>
+  <UIRethemedMainBar_RoomStatsPart>Main Bar Красота и статистика номеров</UIRethemedMainBar_RoomStatsPart>
+  <UIRethemedMainBar_MouseoverPart>Информация под курсором из Main Bar</UIRethemedMainBar_MouseoverPart>
+  <UIRethemedMainBar_SearchPart>Поисковые окна Main Bar</UIRethemedMainBar_SearchPart>
+  <UIRethemedMainBar_MapSearch>Поиск карт</UIRethemedMainBar_MapSearch>
+  <UIRethemedMainBar_WorldSearch>Мировой поиск</UIRethemedMainBar_WorldSearch>
+  <UIRethemedMainBar_SaveAndQuitToMainMenuConfirm>Сохранить колонию и выйти в главное меню?</UIRethemedMainBar_SaveAndQuitToMainMenuConfirm>
+  <UIRethemedMainBar_SaveAndQuitToOSConfirm>Сохранить колонию и выйти из игры?</UIRethemedMainBar_SaveAndQuitToOSConfirm>
+  <UIRethemedMainBar_Settings_MainButtons>Нижняя панель</UIRethemedMainBar_Settings_MainButtons>
+  <UIRethemedMainBar_Settings_Bar>Панель</UIRethemedMainBar_Settings_Bar>
+  <UIRethemedMainBar_Settings_BarSummary>{0}, {1} пкс</UIRethemedMainBar_Settings_BarSummary>
+  <UIRethemedMainBar_Settings_Buttons>Кнопки</UIRethemedMainBar_Settings_Buttons>
+  <UIRethemedMainBar_Settings_Readouts>Индикаторы и управление</UIRethemedMainBar_Settings_Readouts>
+  <UIRethemedMainBar_Settings_ReadoutsSummary>{0} показаны</UIRethemedMainBar_Settings_ReadoutsSummary>
+  <UIRethemedMainBar_Settings_Vanilla>Стандартное</UIRethemedMainBar_Settings_Vanilla>
+  <UIRethemedMainBar_Settings_MainButtonsTip>Ряд основных кнопок вдоль нижней части экрана, как квадратные значки кнопки, упакованные влево с меню справа, и подвижные к любому краю экрана.Включает кнопки других модов добавить.</UIRethemedMainBar_Settings_MainButtonsTip>
+  <UIRethemedMainBar_Settings_BarEdge>Положение панели</UIRethemedMainBar_Settings_BarEdge>
+  <UIRethemedMainBar_Settings_BarEdgeTip>Край экрана бар проходит вдоль. Вдоль верха окна вкладок свисают с него в верхнем левом углу (меню в верхнем правом), так как они сидят в нижних углах с баром вдоль нижнего. Внизу слева или справа это столбец значков с элементами управления и меню внизу, немного шире, когда его показаниям это нужно: они становятся плитками (температура, значки погоды и сезона, час, FPS), со всем остальным на их картах наведения. Окна вкладок открываются рядом с ним наверху. Что бы ни сидело на этом краю (колониальная панель, ресурсы, оповещения и письма, панель инспектирования) съезжает с пути. Панель инспектирования остается в нижнем левом углу. Меню архитектора открывается против панели, как окна вкладки, с его обозначениями рядом с ним и его информационным ящиком ниже него.</UIRethemedMainBar_Settings_BarEdgeTip>
+  <UIRethemedMainBar_BarEdge_Bottom>Нижняя часть</UIRethemedMainBar_BarEdge_Bottom>
+  <UIRethemedMainBar_BarEdge_Top>Топ</UIRethemedMainBar_BarEdge_Top>
+  <UIRethemedMainBar_BarEdge_Left>Левый</UIRethemedMainBar_BarEdge_Left>
+  <UIRethemedMainBar_BarEdge_Right>Правильно.</UIRethemedMainBar_BarEdge_Right>
+  <UIRethemedMainBar_Settings_Alignment>Выравнивание</UIRethemedMainBar_Settings_Alignment>
+  <UIRethemedMainBar_Settings_AlignmentTip>Ваниль: кнопки слева (верхняя часть на боковой панели), индикаторы, элементы управления и меню на другом конце. Центрированные: все они вместе в середине панели, каждый ряд его центрирован сам по себе. С наполнением панели кнопки уже достигают индикаторов, поэтому оба выглядят одинаково.</UIRethemedMainBar_Settings_AlignmentTip>
+  <UIRethemedMainBar_Alignment_Vanilla>Стандартное</UIRethemedMainBar_Alignment_Vanilla>
+  <UIRethemedMainBar_Alignment_Centred>Центрированный</UIRethemedMainBar_Alignment_Centred>
+  <UIRethemedMainBar_Settings_FlipRows>Перевернуть ряды</UIRethemedMainBar_Settings_FlipRows>
+  <UIRethemedMainBar_Settings_FlipRowsTip>На стержне из двух рядов полный ряд идёт внизу, а частичный ряд — сверху.На боковом стержне полный столбец идёт справа.</UIRethemedMainBar_Settings_FlipRowsTip>
+  <UIRethemedMainBar_Settings_GroupsOnHover>Открытые группы на паровозе</UIRethemedMainBar_Settings_GroupsOnHover>
+  <UIRethemedMainBar_Settings_GroupsOnHoverTip>Кнопки группы выскальзывают, как только мышь опирается на группу, и возвращаются, как только она покидает их.</UIRethemedMainBar_Settings_GroupsOnHoverTip>
+  <UIRethemedMainBar_Settings_MenuOnHover>Меню на виселице</UIRethemedMainBar_Settings_MenuOnHover>
+  <UIRethemedMainBar_Settings_MenuOnHoverTip>Открывает меню, когда мышь покоится на своей кнопке. Она закрывает, как только мышь уходит, и вкладка открывается, прежде чем она вернется. Клик держит ее открытой.</UIRethemedMainBar_Settings_MenuOnHoverTip>
+  <UIRethemedMainBar_Settings_TipDelay>Задержка чаевых</UIRethemedMainBar_Settings_TipDelay>
+  <UIRethemedMainBar_Settings_TipDelayTip>Как долго мышь покоится на кнопке панели, прежде чем ее карта покажет. Игра ждет 0,45 секунды.</UIRethemedMainBar_Settings_TipDelayTip>
+  <UIRethemedMainBar_Settings_Seconds>{0} с</UIRethemedMainBar_Settings_Seconds>
+  <UIRethemedMainBar_Settings_ButtonStyle>Подписи кнопок</UIRethemedMainBar_Settings_ButtonStyle>
+  <UIRethemedMainBar_Settings_ButtonStyleTip>Что показывают кнопки панели: их значки в виде квадратов, их имена (Architect, Work, ...), или каждый значок с его именем рядом с ним. Кнопки с именами столь же широки, как и их имя, и все еще упакованы влево. Кнопка или группа могут показать что-то свое, установленное с кнопкой «Показать» в макете кнопки.</UIRethemedMainBar_Settings_ButtonStyleTip>
+  <UIRethemedMainBar_Settings_ButtonsSummaryOwn>{0}, {1} собственные</UIRethemedMainBar_Settings_ButtonsSummaryOwn>
+  <UIRethemedMainBar_ButtonShows>Показы</UIRethemedMainBar_ButtonShows>
+  <UIRethemedMainBar_OwnStyle>Шоу: {0}</UIRethemedMainBar_OwnStyle>
+  <UIRethemedMainBar_ButtonShowsTip>Что эта кнопка показывает на панели: его иконка, его имя или оба, что бы ни говорила настройка панели «Кнопки показывают», так что некоторые могут быть иконками и некоторыми именами.</UIRethemedMainBar_ButtonShowsTip>
+  <UIRethemedMainBar_ButtonShowsGroupTip>То, что кнопка этой группы показывает на панели: его значок, его имя или оба, независимо от того, что говорит настройка панели «Кнопки показывают». Его кнопки сохраняют свои собственные стили.</UIRethemedMainBar_ButtonShowsGroupTip>
+  <UIRethemedMainBar_ButtonShowsSideBar>Бар слева или справа всегда представляет собой колонку иконок, поэтому это видно только вдоль верхней или нижней части.</UIRethemedMainBar_ButtonShowsSideBar>
+  <UIRethemedMainBar_StyleOfBar>Как бар ({0})</UIRethemedMainBar_StyleOfBar>
+  <UIRethemedMainBar_ButtonWidth>Широта</UIRethemedMainBar_ButtonWidth>
+  <UIRethemedMainBar_OwnWidth>Ширина {0}px</UIRethemedMainBar_OwnWidth>
+  <UIRethemedMainBar_ButtonWidthTip>Оставленный один, он разделяет ширину, которую имеют другие. Лит, в то время как он имеет свою собственную ширину.</UIRethemedMainBar_ButtonWidthTip>
+  <UIRethemedMainBar_ButtonWidthSideBar>Бар внизу слева или справа представляет собой колонну квадратов, поэтому это считается только вдоль верхней или нижней части.</UIRethemedMainBar_ButtonWidthSideBar>
+  <UIRethemedMainBar_WidthOfName>Так же, как и остальные</UIRethemedMainBar_WidthOfName>
+  <UIRethemedMainBar_Layout>Расположение кнопок</UIRethemedMainBar_Layout>
+  <UIRethemedMainBar_LayoutHint>Перетащите кнопки в нужный вам порядок на барной стойке, слева направо (сверху вниз на боковой стойке). Составьте группу, чтобы держать несколько кнопок под одной: нажмите на нее на барной стойке и они выскальзывают. Нажмите на значок кнопки, чтобы изменить его, и наберите над его именем, чтобы переименовать его. Меню остается в конце, а кнопки из модов, добавленных позже, занимают свое обычное место.</UIRethemedMainBar_LayoutHint>
+  <UIRethemedMainBar_NewGroup>Новая группа</UIRethemedMainBar_NewGroup>
+  <UIRethemedMainBar_NewGroupTip>Добавляет кнопку в бар, которая удерживает других. Она не открывает собственное окно: нажав на нее, выскальзывает кнопки в ней.</UIRethemedMainBar_NewGroupTip>
+  <UIRethemedMainBar_NewGroupName>Новая группа</UIRethemedMainBar_NewGroupName>
+  <UIRethemedMainBar_GroupName>Группа</UIRethemedMainBar_GroupName>
+  <UIRethemedMainBar_GroupEmpty>Пусто, так что это не на панели: перетащите кнопки здесь, или используйте их кнопку папки.</UIRethemedMainBar_GroupEmpty>
+  <UIRethemedMainBar_AddSeparator>Добавить разделитель</UIRethemedMainBar_AddSeparator>
+  <UIRethemedMainBar_AddSeparatorTip>Добавляет зазор с линией в конец списка, чтобы перетащить туда, куда вы хотите.</UIRethemedMainBar_AddSeparatorTip>
+  <UIRethemedMainBar_Separator>Разделитель</UIRethemedMainBar_Separator>
+  <UIRethemedMainBar_RemoveSeparator>Удалите этот разделитель</UIRethemedMainBar_RemoveSeparator>
+  <UIRethemedMainBar_AddNumbersTable>Таблица номеров</UIRethemedMainBar_AddNumbersTable>
+  <UIRethemedMainBar_AddNumbersTableTip>Добавляет кнопку, которая открывает одну из таблиц чисел, или ту, которую вы сохранили в ней.</UIRethemedMainBar_AddNumbersTableTip>
+  <UIRethemedMainBar_NumbersAllAdded>У каждого стола есть кнопка.</UIRethemedMainBar_NumbersAllAdded>
+  <UIRethemedMainBar_NumbersTable>Таблица {0}</UIRethemedMainBar_NumbersTable>
+  <UIRethemedMainBar_NumbersDefault>Дефолт {0}</UIRethemedMainBar_NumbersDefault>
+  <UIRethemedMainBar_NumbersTableTip>Открывает номера на таблице {0}.</UIRethemedMainBar_NumbersTableTip>
+  <UIRethemedMainBar_NumbersSavedTip>Откройте таблицу {0}, которую вы сохранили в Числах.</UIRethemedMainBar_NumbersSavedTip>
+  <UIRethemedMainBar_RemoveButton>Удалите эту кнопку</UIRethemedMainBar_RemoveButton>
+  <UIRethemedMainBar_RemoveButtonTip>Его имя, значок и цвет идут вместе с ним.</UIRethemedMainBar_RemoveButtonTip>
+  <UIRethemedMainBar_ResetLayout>Сброс макета</UIRethemedMainBar_ResetLayout>
+  <UIRethemedMainBar_ResetLayoutTip>Назад к порядку игры, без групп или разделителей, ничего не скрыто, каждое имя и иконка его обычное и никаких цветов.</UIRethemedMainBar_ResetLayoutTip>
+  <UIRethemedMainBar_ResetLayoutConfirm>Это убирает ваши группы и разделители, показывает что-то скрытое и очищает ваши имена, значки и цвета.</UIRethemedMainBar_ResetLayoutConfirm>
+  <UIRethemedMainBar_Drag>Двигаться</UIRethemedMainBar_Drag>
+  <UIRethemedMainBar_DragTip>Брось кнопку на группу, чтобы поместить ее в группу.</UIRethemedMainBar_DragTip>
+  <UIRethemedMainBar_ChangeIcon>Изменить иконку</UIRethemedMainBar_ChangeIcon>
+  <UIRethemedMainBar_ChangeIconTip>Выберите другую икону для этого.</UIRethemedMainBar_ChangeIconTip>
+  <UIRethemedMainBar_DeleteGroup>Удалить группу</UIRethemedMainBar_DeleteGroup>
+  <UIRethemedMainBar_DeleteGroupTip>Удалите группу. Кнопки в ней остаются, на ее месте в списке.</UIRethemedMainBar_DeleteGroupTip>
+  <UIRethemedMainBar_DeleteGroupConfirm>Удалите группу "{0}"? На ее месте в списке остаются кнопки, но имя, значок и цвет теряются.</UIRethemedMainBar_DeleteGroupConfirm>
+  <UIRethemedMainBar_GroupTab>ЛКМ</UIRethemedMainBar_GroupTab>
+  <UIRethemedMainBar_GroupTabOwn>ЛКМ открывает «{0}»</UIRethemedMainBar_GroupTabOwn>
+  <UIRethemedMainBar_GroupTabTip>Выберите кнопку в этой группе для левого нажатия на группу, чтобы открыть. Правый щелчок по-прежнему выводит остальные.</UIRethemedMainBar_GroupTabTip>
+  <UIRethemedMainBar_GroupTabNone>Вытаскивайте свои кнопки</UIRethemedMainBar_GroupTabNone>
+  <UIRethemedMainBar_GroupTabClicks>ЛКМ открывает «{0}». ПКМ показывает остальные варианты.</UIRethemedMainBar_GroupTabClicks>
+  <UIRethemedMainBar_Colour>Цвет</UIRethemedMainBar_Colour>
+  <UIRethemedMainBar_ColourTip>Выберите цвет для этой кнопки на барной стойке. Пока ее вкладка открыта, она освещена в ней, ее сотка имеет более светлый оттенок, вместо зеленой темы; в то время как закрытая она слабо очерчена в ней.</UIRethemedMainBar_ColourTip>
+  <UIRethemedMainBar_ColourGroupTip>Выберите цвет для кнопки этой группы на барной стойке. В то время как ее кнопки отсутствуют или одна из их вкладок открыта, она освещена в ней, ее сотка имеет более светлый оттенок, вместо зеленого цвета темы; в то время как закрытая она слабо очерчена в ней. Ее кнопки сохраняют свои собственные цвета.</UIRethemedMainBar_ColourGroupTip>
+  <UIRethemedMainBar_PickButtonColour>Цвет для {0}</UIRethemedMainBar_PickButtonColour>
+  <UIRethemedMainBar_ColourWheel>Цветное колесо</UIRethemedMainBar_ColourWheel>
+  <UIRethemedMainBar_ColourWheelTip>Нажмите или перетащите: вокруг колеса для оттенка, по направлению к его краю для более сильного цвета.</UIRethemedMainBar_ColourWheelTip>
+  <UIRethemedMainBar_ColourBrightness>Яркость</UIRethemedMainBar_ColourBrightness>
+  <UIRethemedMainBar_ColourBrightnessTip>Нажмите или перетащите: темнее влево, ярче вправо.</UIRethemedMainBar_ColourBrightnessTip>
+  <UIRethemedMainBar_ColourPreview>Открыть на панели</UIRethemedMainBar_ColourPreview>
+  <UIRethemedMainBar_ColourHex>Шеф-код</UIRethemedMainBar_ColourHex>
+  <UIRethemedMainBar_ColourHexTip>Цвет в виде шести шестизначных цифр, таких как 2C7AAC. Введите или вставьте один, чтобы использовать его.</UIRethemedMainBar_ColourHexTip>
+  <UIRethemedMainBar_NoColour>Нет цвета</UIRethemedMainBar_NoColour>
+  <UIRethemedMainBar_NoColourTip>Снимает цвет, поэтому кнопка зажигается в зеленом цвете темы, как и другие.</UIRethemedMainBar_NoColourTip>
+  <UIRethemedMainBar_ColourCancelTip>Положите обратно цвет, который он имел, когда это открылось.</UIRethemedMainBar_ColourCancelTip>
+  <UIRethemedMainBar_Show>Показать</UIRethemedMainBar_Show>
+  <UIRethemedMainBar_Hide>Прятаться</UIRethemedMainBar_Hide>
+  <UIRethemedMainBar_HideTip>Показана или спрятана эта кнопка на панели. Его горячий ключ все еще работает, пока он скрыт.</UIRethemedMainBar_HideTip>
+  <UIRethemedMainBar_HideGroupTip>Показывает или скрывает эту группу и кнопки в ней на панели. Их горячие клавиши все еще работают, пока они скрыты.</UIRethemedMainBar_HideGroupTip>
+  <UIRethemedMainBar_MoveToGroup>Поместить в группу</UIRethemedMainBar_MoveToGroup>
+  <UIRethemedMainBar_MoveToGroupTip>Поместите эту кнопку в группу или вытащите ее из одной.</UIRethemedMainBar_MoveToGroupTip>
+  <UIRethemedMainBar_MoveUp>Переместить выше</UIRethemedMainBar_MoveUp>
+  <UIRethemedMainBar_MoveUpTip>Переместите это на одно место. Ctrl-click, чтобы переместить его на вершину своего списка.</UIRethemedMainBar_MoveUpTip>
+  <UIRethemedMainBar_MoveDown>Переместить ниже</UIRethemedMainBar_MoveDown>
+  <UIRethemedMainBar_MoveDownTip>Переместите это в одно место. Ctrl-click, чтобы переместить его в конец списка.</UIRethemedMainBar_MoveDownTip>
+  <UIRethemedMainBar_Rename>Имя</UIRethemedMainBar_Rename>
+  <UIRethemedMainBar_RenameTip>Имя, указанное на барной стойке и на ховер-карте. Оставьте его пустым для его обычного названия, {0}. До {1} символов; бар показывает первый {2} (установленный самым длинным именем).</UIRethemedMainBar_RenameTip>
+  <UIRethemedMainBar_NoGroup>Нет группы (верхняя часть списка)</UIRethemedMainBar_NoGroup>
+  <UIRethemedMainBar_IntoNewGroup>Новая группа...</UIRethemedMainBar_IntoNewGroup>
+  <UIRethemedMainBar_PickIcon>Значок для {0}</UIRethemedMainBar_PickIcon>
+  <UIRethemedMainBar_IconSearchHint>Поиск иконок</UIRethemedMainBar_IconSearchHint>
+  <UIRethemedMainBar_NoIcons>Никаких совпадений икон</UIRethemedMainBar_NoIcons>
+  <UIRethemedMainBar_UseDefault>Используйте default</UIRethemedMainBar_UseDefault>
+  <UIRethemedMainBar_UseDefaultTip>Вернемся к привычной иконе.</UIRethemedMainBar_UseDefaultTip>
+  <UIRethemedMainBar_EditButton_GameIcons>RimWorld</UIRethemedMainBar_EditButton_GameIcons>
+  <UIRethemedMainBar_EditButton_ModIcons>Другие моды</UIRethemedMainBar_EditButton_ModIcons>
+  <UIRethemedMainBar_EditButton_PhosphorIcons>Фосфорные иконы</UIRethemedMainBar_EditButton_PhosphorIcons>
+  <UIRethemedMainBar_Settings_NameLength>Долгое имя</UIRethemedMainBar_Settings_NameLength>
+  <UIRethemedMainBar_Settings_NameLengthTip>Большинство символов имени кнопки, показанных на панели. Более длинные имена сокращены с «...», сохраняя бар компактным; наведите кнопку, чтобы увидеть все его имя.</UIRethemedMainBar_Settings_NameLengthTip>
+  <UIRethemedMainBar_Settings_BarHeight>Размер панели</UIRethemedMainBar_Settings_BarHeight>
+  <UIRethemedMainBar_Settings_BarHeightTip>Как высока планка (каждый ее ряд, если его кнопки обернуты), или как широка слева или справа, по 100-процентной шкале пользовательского интерфейса. Кнопки, индикаторы и их значки растут и сжимаются вместе с ней, и все, что находится рядом с баром, движется в соответствии.</UIRethemedMainBar_Settings_BarHeightTip>
+  <UIRethemedMainBar_Settings_ButtonPadding>Отступы кнопок</UIRethemedMainBar_Settings_ButtonPadding>
+  <UIRethemedMainBar_Settings_Pixels>{0} пкс</UIRethemedMainBar_Settings_Pixels>
+  <UIRethemedMainBar_Settings_ButtonPaddingOff>Выкл.</UIRethemedMainBar_Settings_ButtonPaddingOff>
+  <UIRethemedMainBar_Settings_ButtonPaddingTip>Зазор вокруг кнопок и индикаторов панели, по 100% шкале пользовательского интерфейса. Поверните его вниз для кнопок, которые заполняют высоту панели и сидят бок о бок.</UIRethemedMainBar_Settings_ButtonPaddingTip>
+  <UIRethemedMainBar_Settings_HoverToEdges>Повернись к краям панели</UIRethemedMainBar_Settings_HoverToEdges>
+  <UIRethemedMainBar_Settings_HoverToEdgesTip>Кнопки и индикаторы панели загораются и принимают щелчки мышью в любом месте поперек панели, над набивкой к его краям и экранам, как они делают без набивки, не только на их лицах.</UIRethemedMainBar_Settings_HoverToEdgesTip>
+  <UIRethemedMainBar_Settings_RoundedButtons>Закругленные углы</UIRethemedMainBar_Settings_RoundedButtons>
+  <UIRethemedMainBar_Settings_RoundedButtonsTip>Скругляет углы кнопок и индикаторов панели. Снимите флажок для прямых углов.</UIRethemedMainBar_Settings_RoundedButtonsTip>
+  <UIRethemedMainBar_Settings_FillBar>Заполнить панель</UIRethemedMainBar_Settings_FillBar>
+  <UIRethemedMainBar_Settings_FillBarTip>Наклоните кнопки так, чтобы каждый их ряд достиг индикаторы на другом конце панели. Самые узкие растут первыми, так что они выходят, как только могут, и ни один не становится более узким.</UIRethemedMainBar_Settings_FillBarTip>
+  <UIRethemedMainBar_Settings_BarBackground>Фон панели</UIRethemedMainBar_Settings_BarBackground>
+  <UIRethemedMainBar_Settings_BarBackgroundTip>Полоса, нарисованная за кнопками и считываниями, не тикает, оставляя только кнопки и индикаторы, над картой.</UIRethemedMainBar_Settings_BarBackgroundTip>
+  <UIRethemedMainBar_Settings_BarOpacity>Непрозрачность панели</UIRethemedMainBar_Settings_BarOpacity>
+  <UIRethemedMainBar_Settings_BarOpacityTip>Насколько прочен фон панели. Кнопки и индикаторы на нем остаются прочными.</UIRethemedMainBar_Settings_BarOpacityTip>
+  <UIRethemedMainBar_ButtonStyle_Icons>Иконы</UIRethemedMainBar_ButtonStyle_Icons>
+  <UIRethemedMainBar_ButtonStyle_Names>Имена</UIRethemedMainBar_ButtonStyle_Names>
+  <UIRethemedMainBar_ButtonStyle_IconsAndNames>Иконы и имена</UIRethemedMainBar_ButtonStyle_IconsAndNames>
+  <UIRethemedMainBar_Settings_ControlsInBar>Управление временем и картой в панели</UIRethemedMainBar_Settings_ControlsInBar>
+  <UIRethemedMainBar_Settings_ControlsInBarTip>Переместите элементы управления из нижнего правого угла в бар: дату, погоду и температуру в качестве индикаторы, а также кнопки, которые открывают временные скорости и переключатели наложения рядом с баром. Хотки работают как обычно. Не тикайте, чтобы сохранить элементы управления ванили в углу.</UIRethemedMainBar_Settings_ControlsInBarTip>
+  <UIRethemedMainBar_Settings_CornerPanelTip>Пока он тикает, угол - это панель мода, вместо того, что этот мод оставляет там: элементы управления, установленные на Vanilla здесь, оставлены на его панели, и угол этого мода возвращается всякий раз, когда его панель выключена в его собственных настройках.</UIRethemedMainBar_Settings_CornerPanelTip>
+  <UIRethemedMainBar_Settings_ControlsWrapFirst>Контролировать сначала</UIRethemedMainBar_Settings_ControlsWrapFirst>
+  <UIRethemedMainBar_Settings_ControlsWrapFirstTip>Когда кнопки, индикаторы и элементы управления не все помещаются на одной строке, индикаторы и элементы управления являются первыми, чтобы двигаться вниз: кнопки сохраняют первую строку, элементы управления, ближайшие к меню, заполняют то, что осталось от него, а остальные идут в конец второй строки (следующий столбец боковой строки). Кнопки только перемещаются вниз после них, как только первая строка не может удержать их все. Меню остается в конце первой строки. Untick, чтобы сохранить каждый элемент управления на первой строке и обернуть кнопки вместо этого.</UIRethemedMainBar_Settings_ControlsWrapFirstTip>
+  <UIRethemedMainBar_Settings_PerformanceTip>Нарисованные кадры и игровые клещи работают в секунду. Тема - индикатор в панели; наведите его, чтобы сравнить клещи с тем, для чего предназначена текущая скорость. Ванилла показывает те же счета, что и простые линии в углу над баром, поскольку игра рисует свою дату и часы.</UIRethemedMainBar_Settings_PerformanceTip>
+  <UIRethemedMainBar_Settings_ItemModeTip>Там, где показывает {0}. Никто не оставляет его в стороне, и его горячие клавиши все еще работают. Ванилла рисует его так же, как и игра, в углу чуть выше панели. Тема помещает его в бар. Отдельно рисует его тематично на карточке в этом углу.</UIRethemedMainBar_Settings_ItemModeTip>
+  <UIRethemedMainBar_Settings_ItemModeNoVanillaTip>Там, где показывается {0}. Тема помещает его в бар. Отдельно рисует его темой на карточке в углу чуть выше панели. Никто не оставляет его. Игра не имеет собственного индикаторы для него.</UIRethemedMainBar_Settings_ItemModeNoVanillaTip>
+  <UIRethemedMainBar_Settings_LearningHelperTip>Отключите его, чтобы он больше не показывался в правом верхнем углу. Это собственный вариант игры, так что это тот же тик, что и в опциях.</UIRethemedMainBar_Settings_LearningHelperTip>
+  <UIRethemedMainBar_Settings_ClockTip>Есть ли часы вообще, это собственный вариант часов игры, поэтому выключение здесь также выключает его.</UIRethemedMainBar_Settings_ClockTip>
+  <UIRethemedMainBar_ItemMode_None>Нет</UIRethemedMainBar_ItemMode_None>
+  <UIRethemedMainBar_ItemMode_Vanilla>Стандартное</UIRethemedMainBar_ItemMode_Vanilla>
+  <UIRethemedMainBar_ItemMode_Themed>С оформлением темы</UIRethemedMainBar_ItemMode_Themed>
+  <UIRethemedMainBar_ItemMode_Detached>Отделенный</UIRethemedMainBar_ItemMode_Detached>
+  <UIRethemedMainBar_Settings_SeparateSpeeds>Разделенный</UIRethemedMainBar_Settings_SeparateSpeeds>
+  <UIRethemedMainBar_Settings_SeparateSpeedsTip>Каждый раз скорость отображается как собственная кнопка на карте, как это делает ваниль, без клика, чтобы открыть их.</UIRethemedMainBar_Settings_SeparateSpeedsTip>
+  <UIRethemedMainBar_Settings_SeparatePlaySettings>Разделенный</UIRethemedMainBar_Settings_SeparatePlaySettings>
+  <UIRethemedMainBar_Settings_SeparatePlaySettingsTip>Показывает каждую настройку игры как свой собственный переключатель на карте, как это делает ваниль, без клика, чтобы открыть их.</UIRethemedMainBar_Settings_SeparatePlaySettingsTip>
+  <UIRethemedMainBar_Settings_SpeedOnHover>Открыто на виселице</UIRethemedMainBar_Settings_SpeedOnHover>
+  <UIRethemedMainBar_Settings_SpeedOnHoverTip>Открывает временные скорости, когда мышь опирается на кнопку. Они закрываются, как только мышь уходит. Клик держит их открытыми.</UIRethemedMainBar_Settings_SpeedOnHoverTip>
+  <UIRethemedMainBar_Settings_PlaySettingsOnHover>Открыто на виселице</UIRethemedMainBar_Settings_PlaySettingsOnHover>
+  <UIRethemedMainBar_Settings_PlaySettingsOnHoverTip>Открывает настройки воспроизведения, когда мышь опирается на кнопку. Они закрываются, как только мышь уходит. Клик держит их открытыми.</UIRethemedMainBar_Settings_PlaySettingsOnHoverTip>
+  <UIRethemedMainBar_Settings_DetachedOpacity>Пункт непрозрачность</UIRethemedMainBar_Settings_DetachedOpacity>
+  <UIRethemedMainBar_Settings_DetachedOpacityTip>Насколько прочны фоны и очертания отсоединенных индикаторов и кнопок. Их текст и значки остаются прочными. Непрозрачность карты устанавливает панель за ними.</UIRethemedMainBar_Settings_DetachedOpacityTip>
+  <UIRethemedMainBar_Settings_CardOpacity>Непрозрачность карточек</UIRethemedMainBar_Settings_CardOpacity>
+  <UIRethemedMainBar_Settings_CardOpacityTip>Насколько прочны фон и контур отдельно взятой карты. На 0% показаны только ее индикаторы и кнопки, каждая со своим контуром.</UIRethemedMainBar_Settings_CardOpacityTip>
+  <UIRethemedMainBar_Settings_CardOnHover>Показать на паровозе</UIRethemedMainBar_Settings_CardOnHover>
+  <UIRethemedMainBar_Settings_CardOnHoverTip>Держит отсоединенную карту за кнопкой в углу. Наведите кнопку, чтобы показать карту, и она скроется, когда мышь уйдет. Клик держит ее показанной до следующего клика.</UIRethemedMainBar_Settings_CardOnHoverTip>
+  <UIRethemedMainBar_Settings_DateFormat>Формат даты</UIRethemedMainBar_Settings_DateFormat>
+  <UIRethemedMainBar_Settings_DateFormatTip>Как индикатор даты записывает день, квадрум и год: на словах, как это делает ваниль, или как числа в том порядке, в котором вам нравится, квадрум как его число (1-4, Апримай на декабрь).</UIRethemedMainBar_Settings_DateFormatTip>
+  <UIRethemedMainBar_DateFormat_Words>5-й Апримай, 5502</UIRethemedMainBar_DateFormat_Words>
+  <UIRethemedMainBar_DateFormat_YearQuadrumDay>YYYY-QQ-DD</UIRethemedMainBar_DateFormat_YearQuadrumDay>
+  <UIRethemedMainBar_DateFormat_DayQuadrumYear>DD-QQ-YYYY</UIRethemedMainBar_DateFormat_DayQuadrumYear>
+  <UIRethemedMainBar_DateFormat_QuadrumDayYear>QQ-DD-YYYY</UIRethemedMainBar_DateFormat_QuadrumDayYear>
+  <UIRethemedMainBar_DateFormat_YearDayQuadrum>YYYY-DD-QQ</UIRethemedMainBar_DateFormat_YearDayQuadrum>
+  <UIRethemedMainBar_DateFormat_DayYearQuadrum>DD-YYYY-QQ</UIRethemedMainBar_DateFormat_DayYearQuadrum>
+  <UIRethemedMainBar_DateFormat_QuadrumYearDay>QQ-YYYY-DD</UIRethemedMainBar_DateFormat_QuadrumYearDay>
+  <UIRethemedMainBar_BarItem_Performance>FPS и TPS</UIRethemedMainBar_BarItem_Performance>
+  <UIRethemedMainBar_BarItem_Date>Дата</UIRethemedMainBar_BarItem_Date>
+  <UIRethemedMainBar_BarItem_Temperature>Температура и погода</UIRethemedMainBar_BarItem_Temperature>
+  <UIRethemedMainBar_BarItem_Wind>Ветер</UIRethemedMainBar_BarItem_Wind>
+  <UIRethemedMainBar_BarItem_Clock>Часы</UIRethemedMainBar_BarItem_Clock>
+  <UIRethemedMainBar_BarItem_Speed>Скорость игры</UIRethemedMainBar_BarItem_Speed>
+  <UIRethemedMainBar_BarItem_PlaySettings>Настройки отображения</UIRethemedMainBar_BarItem_PlaySettings>
+  <UIRethemedMainBar_Settings_InstantReadouts>Мгновенное обновление индикаторов</UIRethemedMainBar_Settings_InstantReadouts>
+  <UIRethemedMainBar_Settings_InstantReadoutsTip>Работает со считыванием каждого кадра, как это делает ваниль, так что температура следует за мышью из комнаты в комнату сразу, даже во время паузы. Более высокая производительность. Она заменяет обновление Readouts, пока тикает.</UIRethemedMainBar_Settings_InstantReadoutsTip>
+  <UIRethemedMainBar_Settings_ReadoutRefresh>Обновление индикаторов</UIRethemedMainBar_Settings_ReadoutRefresh>
+  <UIRethemedMainBar_Settings_ReadoutRefreshTip>Как часто температура, погода и индикатор дат отрабатываются снова, во время игры. Реже легче по производительности; они все равно обновляются сразу же, когда вы переключаете карты, открываете мир или меняется погода. Часы следуют за реальными минутами, а FPS и TPS считывают собственное полусекундное количество.</UIRethemedMainBar_Settings_ReadoutRefreshTip>
+  <UIRethemedMainBar_ReadoutRefresh_Live>Каждый клещ</UIRethemedMainBar_ReadoutRefresh_Live>
+  <UIRethemedMainBar_ReadoutRefresh_QuarterHour>Каждые 15 минут игры</UIRethemedMainBar_ReadoutRefresh_QuarterHour>
+  <UIRethemedMainBar_ReadoutRefresh_HalfHour>Каждые 30 минут игры</UIRethemedMainBar_ReadoutRefresh_HalfHour>
+  <UIRethemedMainBar_ReadoutRefresh_Hour>Каждый игровой час</UIRethemedMainBar_ReadoutRefresh_Hour>
+  <UIRethemedMainBar_Settings_ReadoutColours>Цветные индикаторы</UIRethemedMainBar_Settings_ReadoutColours>
+  <UIRethemedMainBar_Settings_ReadoutColoursTip>Цвета индикаторы похожи на их карты наведения: температура от синего до красного по тому, насколько холодно или жарко для года этой карты, сезон по ее цвету и FPS и TPS от зеленого до красного по тому, насколько хорошо игра идет в ногу со своей скоростью.</UIRethemedMainBar_Settings_ReadoutColoursTip>
+  <UIRethemedMainBar_Settings_ReadoutIcons>Иконы погоды и сезона</UIRethemedMainBar_Settings_ReadoutIcons>
+  <UIRethemedMainBar_Settings_ReadoutIconsTip>Погода и сезон показываются как иконы вместо их имен: солнце или луна для ясного неба, облака для дождя, снега, штормов и тумана, собственная значок для такого события, как кислый смог или вулканическая зима, и росток, солнце, лист или снежинка для весны, лета, осени и зимы (горячий или холодный термометр, где сезон никогда не меняется). Значок сезона принимает свой цвет с цветными считываниями. Наведите индикатор, чтобы увидеть имя. Погода от другого мода без подходящей иконы хранит свое имя.</UIRethemedMainBar_Settings_ReadoutIconsTip>
+  <UIRethemedMainBar_Settings_DateParts>Дата показа</UIRethemedMainBar_Settings_DateParts>
+  <UIRethemedMainBar_Settings_DatePartsTip>Какие части даты показывают индикатор даты: час и сезон на верхней строке, день, квадрум и год ниже. Выключите те, которые вам не нужно держать короткими; наведите индикатор на всю дату. Со всем, что осталось незамеченным, нет индикаторы даты.</UIRethemedMainBar_Settings_DatePartsTip>
+  <UIRethemedMainBar_DatePart_Hour>Час</UIRethemedMainBar_DatePart_Hour>
+  <UIRethemedMainBar_DatePart_Season>Сезон</UIRethemedMainBar_DatePart_Season>
+  <UIRethemedMainBar_DatePart_Day>День</UIRethemedMainBar_DatePart_Day>
+  <UIRethemedMainBar_DatePart_Quadrum>Квадрат</UIRethemedMainBar_DatePart_Quadrum>
+  <UIRethemedMainBar_DatePart_Year>Год</UIRethemedMainBar_DatePart_Year>
+  <UIRethemedMainBar_Settings_RoomStats>Красота и статистика номеров</UIRethemedMainBar_Settings_RoomStats>
+  <UIRethemedMainBar_Settings_RoomStatsTip>Показывает сведения в оформленной карточке у курсора. Снимите флажок для стандартной подсказки игры.</UIRethemedMainBar_Settings_RoomStatsTip>
+  <UIRethemedMainBar_Settings_Mouseover>Информация под курсором</UIRethemedMainBar_Settings_Mouseover>
+  <UIRethemedMainBar_Settings_MouseoverTip>Показывает, что находится под мышкой на тематической карточке в углу.</UIRethemedMainBar_Settings_MouseoverTip>
+  <UIRethemedMainBar_Settings_MouseoverOpacity>Чтение непрозрачности</UIRethemedMainBar_Settings_MouseoverOpacity>
+  <UIRethemedMainBar_Settings_MouseoverOpacityTip>Насколько прочны фон и очертания информации под курсором. На 0% показаны только его линии.</UIRethemedMainBar_Settings_MouseoverOpacityTip>
+  <UIRethemedMainBar_Settings_SearchWindows>Поисковые окна</UIRethemedMainBar_Settings_SearchWindows>
+  <UIRethemedMainBar_Settings_SearchWindowsTip>Тематика карты и поиски мира. Разблокируйте собственные окна игры.</UIRethemedMainBar_Settings_SearchWindowsTip>
+  <UIRethemedMainBar_Settings_SettingsGear>Карты настроек меню</UIRethemedMainBar_Settings_SettingsGear>
+  <UIRethemedMainBar_Settings_SettingsGearTip>Добавляет настройки панели и настройки ядра по ссылкам меню.</UIRethemedMainBar_Settings_SettingsGearTip>
+  <UIRethemedMainBar_Settings_MenuModOptions>Кнопка опций мода в меню</UIRethemedMainBar_Settings_MenuModOptions>
+  <UIRethemedMainBar_Settings_MenuModOptionsTip>Добавляет кнопку после опций в меню, которая открывает параметры игры прямо в настройках модов.</UIRethemedMainBar_Settings_MenuModOptionsTip>
+  <UIRethemedMainBar_Settings_Style>Стиль</UIRethemedMainBar_Settings_Style>
+  <UIRethemedMainBar_TimeSpeed>Скорость времени</UIRethemedMainBar_TimeSpeed>
+  <UIRethemedMainBar_TimeSpeedTip>Нажмите, чтобы выбрать скорость; горячие клавиши работают как обычно.</UIRethemedMainBar_TimeSpeedTip>
+  <UIRethemedMainBar_TimeSpeedTipSmartSpeed>Нажмите, чтобы выбрать скорость; горячие клавиши работают как обычно. Нажмите правой кнопкой мыши, чтобы установить скорость события Smart Speed.</UIRethemedMainBar_TimeSpeedTipSmartSpeed>
+  <UIRethemedMainBar_Speed_Paused>Пауза</UIRethemedMainBar_Speed_Paused>
+  <UIRethemedMainBar_Speed_Normal>Нормальная скорость</UIRethemedMainBar_Speed_Normal>
+  <UIRethemedMainBar_Speed_Fast>Быстро!</UIRethemedMainBar_Speed_Fast>
+  <UIRethemedMainBar_Speed_Superfast>Очень быстро</UIRethemedMainBar_Speed_Superfast>
+  <UIRethemedMainBar_Speed_Ultrafast>Сверхбыстрый</UIRethemedMainBar_Speed_Ultrafast>
+  <UIRethemedMainBar_MenuLinks>Ссылки</UIRethemedMainBar_MenuLinks>
+  <UIRethemedMainBar_OpenSettings>Барные настройки</UIRethemedMainBar_OpenSettings>
+  <UIRethemedMainBar_OpenSettingsTip>Открывается UI Rethemed - Main Bar настройки: край панели, кнопки, индикаторы и внешний вид.</UIRethemedMainBar_OpenSettingsTip>
+  <UIRethemedMainBar_OpenCoreSettings>Основные настройки</UIRethemedMainBar_OpenCoreSettings>
+  <UIRethemedMainBar_OpenCoreSettingsTip>Открытие UI Rethemed - настройки ядра, где выбраны цвета и внешний вид темы.</UIRethemedMainBar_OpenCoreSettingsTip>
+  <UIRethemedMainBar_Menu_ModUpdates>Модные обновления</UIRethemedMainBar_Menu_ModUpdates>
+  <UIRethemedMainBar_Menu_ModUpdatesCount>Обновления модов ({0})</UIRethemedMainBar_Menu_ModUpdatesCount>
+  <UIRethemedMainBar_Menu_ModUpdatesChecking>Обновления модов пока не могут быть показаны: Обновления модов по-прежнему проверяются или не имеют более раннего сохранения для сравнения.</UIRethemedMainBar_Menu_ModUpdatesChecking>
+  <UIRethemedMainBar_Date_DaysPassed>Дни с момента прибытия</UIRethemedMainBar_Date_DaysPassed>
+  <UIRethemedMainBar_Date_Season>Местный сезон</UIRethemedMainBar_Date_Season>
+  <UIRethemedMainBar_Date_Year>Год</UIRethemedMainBar_Date_Year>
+  <UIRethemedMainBar_Date_DayOfYear>День {0} из {1}</UIRethemedMainBar_Date_DayOfYear>
+  <UIRethemedMainBar_Date_DayOfQuadrum>{0} из {1}</UIRethemedMainBar_Date_DayOfQuadrum>
+  <UIRethemedMainBar_Date_CalendarClick>Нажмите, чтобы открыть календарь.</UIRethemedMainBar_Date_CalendarClick>
+  <UIRethemedMainBar_Scenario_People>{0} человек</UIRethemedMainBar_Scenario_People>
+  <UIRethemedMainBar_Scenario_Person>1 человек</UIRethemedMainBar_Scenario_Person>
+  <UIRethemedMainBar_Scenario_Rules>Правила</UIRethemedMainBar_Scenario_Rules>
+  <UIRethemedMainBar_Temp_Title>Температура</UIRethemedMainBar_Temp_Title>
+  <UIRethemedMainBar_Temp_Outdoors>На открытом воздухе</UIRethemedMainBar_Temp_Outdoors>
+  <UIRethemedMainBar_Temp_Seasonal>Сезонная средняя</UIRethemedMainBar_Temp_Seasonal>
+  <UIRethemedMainBar_Temp_Steady>Один и тот же круглый год</UIRethemedMainBar_Temp_Steady>
+  <UIRethemedMainBar_Temp_Weather>Погода</UIRethemedMainBar_Temp_Weather>
+  <UIRethemedMainBar_Wind_Title>Ветер</UIRethemedMainBar_Wind_Title>
+  <UIRethemedMainBar_Wind_Note>На карте показание выше панели для точки под мышкой.</UIRethemedMainBar_Wind_Note>
+  <UIRethemedMainBar_Wind_Tip>{0}, {1} в направлении {2}</UIRethemedMainBar_Wind_Tip>
+  <UIRethemedMainBar_Wind_Speed>{0} м/с</UIRethemedMainBar_Wind_Speed>
+  <UIRethemedMainBar_Wind_Strength>Сила</UIRethemedMainBar_Wind_Strength>
+  <UIRethemedMainBar_Wind_Towards>Направление ветра</UIRethemedMainBar_Wind_Towards>
+  <UIRethemedMainBar_Wind_Pressure>Давление воздуха</UIRethemedMainBar_Wind_Pressure>
+  <UIRethemedMainBar_Wind_Hectopascals>{0} гПа</UIRethemedMainBar_Wind_Hectopascals>
+  <UIRethemedMainBar_Wind_Humidity>Влажность</UIRethemedMainBar_Wind_Humidity>
+  <UIRethemedMainBar_Wind_Rain>Дождь</UIRethemedMainBar_Wind_Rain>
+  <UIRethemedMainBar_Wind_Snow>Снег</UIRethemedMainBar_Wind_Snow>
+  <UIRethemedMainBar_Wind_MmPerHour>{0} мм/ч</UIRethemedMainBar_Wind_MmPerHour>
+  <UIRethemedMainBar_Wind_Calm>Спокойно.</UIRethemedMainBar_Wind_Calm>
+  <UIRethemedMainBar_Wind_Light>Легкий ветерок</UIRethemedMainBar_Wind_Light>
+  <UIRethemedMainBar_Wind_Breeze>Бриз.</UIRethemedMainBar_Wind_Breeze>
+  <UIRethemedMainBar_Wind_Strong>Сильный ветер</UIRethemedMainBar_Wind_Strong>
+  <UIRethemedMainBar_Wind_Gale>Гейл</UIRethemedMainBar_Wind_Gale>
+  <UIRethemedMainBar_Wind_Storm>Шторм</UIRethemedMainBar_Wind_Storm>
+  <UIRethemedMainBar_Wind_Hurricane>Ураган</UIRethemedMainBar_Wind_Hurricane>
+  <UIRethemedMainBar_Perf_Title>Выступление</UIRethemedMainBar_Perf_Title>
+  <UIRethemedMainBar_Perf_Tip>Нарисованные кадры и игровые клещи бегут в секунду, отсчитанные за последнюю половину секунды.</UIRethemedMainBar_Perf_Tip>
+  <UIRethemedMainBar_Perf_Fps>{0} FPS</UIRethemedMainBar_Perf_Fps>
+  <UIRethemedMainBar_Perf_Tps>{0} TPS</UIRethemedMainBar_Perf_Tps>
+  <UIRethemedMainBar_Perf_FramesPerSecond>Кадры в секунду</UIRethemedMainBar_Perf_FramesPerSecond>
+  <UIRethemedMainBar_Perf_TicksPerSecond>Клещи в секунду</UIRethemedMainBar_Perf_TicksPerSecond>
+  <UIRethemedMainBar_Perf_Target>Стремление к такой скорости</UIRethemedMainBar_Perf_Target>
+  <UIRethemedMainBar_Search_Title>Поиск</UIRethemedMainBar_Search_Title>
+  <UIRethemedMainBar_Search_Hint>Поиск вкладок и меню панели</UIRethemedMainBar_Search_Hint>
+  <UIRethemedMainBar_Search_Found>{0} найдено</UIRethemedMainBar_Search_Found>
+  <UIRethemedMainBar_Search_Favourites>Избранное</UIRethemedMainBar_Search_Favourites>
+  <UIRethemedMainBar_Search_All>Все</UIRethemedMainBar_Search_All>
+  <UIRethemedMainBar_Search_NoMatches>Ничего на барных матчах "{0}".</UIRethemedMainBar_Search_NoMatches>
+  <UIRethemedMainBar_Search_Hidden>Скрытый</UIRethemedMainBar_Search_Hidden>
+  <UIRethemedMainBar_Search_HiddenTip>Спрятано от панели в макете кнопок, так что это только здесь и на его горячей клавише.</UIRethemedMainBar_Search_HiddenTip>
+  <UIRethemedMainBar_Search_Favourite>Добавить в избранное</UIRethemedMainBar_Search_Favourite>
+  <UIRethemedMainBar_Search_Unfavourite>Удалить из фаворитов</UIRethemedMainBar_Search_Unfavourite>
+  <UIRethemedMainBar_Search_FavouriteTip>Фавориты хранятся в верхней части этой карты.</UIRethemedMainBar_Search_FavouriteTip>
+  <UIRethemedMainBar_Search_CantOpen>Не могу открыть прямо сейчас.</UIRethemedMainBar_Search_CantOpen>
+  <UIRethemedMainBar_Settings_SearchFocus>Введите прямо в поиск</UIRethemedMainBar_Settings_SearchFocus>
+  <UIRethemedMainBar_Settings_SearchFocusTip>Карта кнопки поиска принимает ключи при открытии, поэтому вы можете ввести то, что вам нужно, и нажать Enter, чтобы открыть первый матч. Пока она открыта, ключи камеры и горячие клавиши идут на поиск; отключите галочку, чтобы щелкнуть поиск, прежде чем печатать.</UIRethemedMainBar_Settings_SearchFocusTip>
+  <UIRethemedMainBar_PlaySettings>Накладки и настройки</UIRethemedMainBar_PlaySettings>
+  <UIRethemedMainBar_PlaySettingsTip>Зоны, красота, крыши, плодородие, автодомашняя зона, автоперестройка, поиск карт и многое другое.</UIRethemedMainBar_PlaySettingsTip>
+</LanguageData>

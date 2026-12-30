@@ -2,9 +2,9 @@
 <ModMetaData>
     <name>[LFS] UI Rethemed - Core</name>
     <author>Lazy Friday Studio</author>
-    <description>What the UI Rethemed mods share, in one place: the palette, rounded shapes, faces, honeycomb, motion, themed hover cards, buttons, popups and icons that UI Rethemed - Main Bar, Inspector Tabs, Colonist Card, Notifications, History, Wildlife, Factions, Quests, Architect and the rest are built from.
+    <description>Общая библиотека серии UI Rethemed. Она даёт модулям Main Bar, Inspector Tabs, Colonist Card, Notifications, History, Wildlife, Factions, Quests и Architect общие палитры, скруглённые элементы, текстуры, узор «Соты», анимации, подсказки, кнопки, окна и значки.
 
-On its own it changes nothing in the game. Its settings are the theme's look for every mod built on it: the pattern, the colours, the animations and the settings gear on title bars.</description>
+Core работает как основа для других модулей. В его настройках можно выбрать общие узоры и цвета, управлять анимациями и показывать кнопку настроек в заголовках окон.</description>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>

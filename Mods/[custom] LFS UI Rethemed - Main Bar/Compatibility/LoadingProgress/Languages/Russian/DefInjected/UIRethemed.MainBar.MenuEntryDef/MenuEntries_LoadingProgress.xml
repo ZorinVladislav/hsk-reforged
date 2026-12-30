@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LoadingProgress_LoadingTime.label>карта времени загрузки в меню</LoadingProgress_LoadingTime.label>
+  <LoadingProgress_LoadingTime.description>Добавляет карту под ссылками меню, с тем, сколько времени заняла загрузка игры, которая открывает окно запуска Loading Progress, вместо собственной метки этого мода у подножия меню. Вне меню нет ни того, ни другого; метка этого мода на экране заголовка остается, с его собственным настроем.</LoadingProgress_LoadingTime.description>
+</LanguageData>

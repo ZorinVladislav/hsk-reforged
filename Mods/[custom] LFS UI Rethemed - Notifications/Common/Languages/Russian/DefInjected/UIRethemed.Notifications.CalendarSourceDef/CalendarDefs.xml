@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedNotifications_Birthdays.label>дни рождения</UIRethemedNotifications_Birthdays.label>
+  <UIRethemedNotifications_Birthdays.description>Дни рождения колонистов и моменты роста, которые приходят с ними. Они идут по биологическому возрасту, как это делают письма на день рождения игры, так что они могут отличаться от даты рождения в биографии колониста, а дети, которые стареют быстрее, имеют несколько лет.</UIRethemedNotifications_Birthdays.description>
+  <UIRethemedNotifications_Rituals.label>ритуалы</UIRethemedNotifications_Rituals.label>
+  <UIRethemedNotifications_Rituals.description>Ежегодные даты ритуалов ваших идеологий, и когда возможность провести один из них заканчивается.</UIRethemedNotifications_Rituals.description>
+  <UIRethemedNotifications_Quests.label>поиски</UIRethemedNotifications_Quests.label>
+  <UIRethemedNotifications_Quests.description>Когда предложение квеста заканчивается, и сроки квестов, которые вы приняли.</UIRethemedNotifications_Quests.description>
+  <UIRethemedNotifications_Conditions.label>события</UIRethemedNotifications_Conditions.label>
+  <UIRethemedNotifications_Conditions.description>Когда игровые условия фактически заканчиваются: похолодания, психические дроны, любой мод добавляет. Каждый показывает в цвете и значке своего ряда по буквам. Только в то время как игровые условия показывают свое оставшееся время, которое выбирается в настройках мода.</UIRethemedNotifications_Conditions.description>
+  <UIRethemedNotifications_Health.label>здоровье</UIRethemedNotifications_Health.label>
+  <UIRethemedNotifications_Health.description>Когда дети твоих колонистов должны рожать, и когда что-то, что длится день или больше, стирает их. Срок годности меняется с тем, насколько хорошо мать кормится.</UIRethemedNotifications_Health.description>
+  <UIRethemedNotifications_AnimalBirths.label>рождение животных</UIRethemedNotifications_AnimalBirths.label>
+  <UIRethemedNotifications_AnimalBirths.description>Когда вы рожаете детей ваших животных, срок годности зависит от того, насколько хорошо кормят мать.</UIRethemedNotifications_AnimalBirths.description>
+  <UIRethemedNotifications_Inspirations.label>вдохновение</UIRethemedNotifications_Inspirations.label>
+  <UIRethemedNotifications_Inspirations.description>Когда вдохновение колониста иссякает.</UIRethemedNotifications_Inspirations.description>
+  <UIRethemedNotifications_Ships.label>торговые суда</UIRethemedNotifications_Ships.label>
+  <UIRethemedNotifications_Ships.description>Когда проплывающее судно покидает диапазон связи.</UIRethemedNotifications_Ships.description>
+  <UIRethemedNotifications_Places.label>мир</UIRethemedNotifications_Places.label>
+  <UIRethemedNotifications_Places.description>Места на карте мира с истекающим временем: сайты, которые уходят, и то, что следует за посещением, такие как рейды, отслеживающие вас.</UIRethemedNotifications_Places.description>
+  <UIRethemedNotifications_Cooldowns.label>охлаждение</UIRethemedNotifications_Cooldowns.label>
+  <UIRethemedNotifications_Cooldowns.description>При королевских разрешениях и гравировке можно использовать повторно.</UIRethemedNotifications_Cooldowns.description>
+</LanguageData>

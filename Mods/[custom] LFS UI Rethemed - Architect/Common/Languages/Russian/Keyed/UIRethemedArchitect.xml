@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedArchitect_ModName>UI Rethemed - Архитектор</UIRethemedArchitect_ModName>
+  <UIRethemedArchitect_TabPart>Вкладка «Архитектор»</UIRethemedArchitect_TabPart>
+  <UIRethemedArchitect_MenusPart>Меню архитектора</UIRethemedArchitect_MenusPart>
+  <UIRethemedArchitect_ControlsPart>Размещение элементов управления</UIRethemedArchitect_ControlsPart>
+  <UIRethemedArchitect_SortMenuPart>Меню сортировки</UIRethemedArchitect_SortMenuPart>
+  <UIRethemedArchitect_DialPart>Круговое меню избранного</UIRethemedArchitect_DialPart>
+  <UIRethemedArchitect_MirrorPart>Копия меню BAM</UIRethemedArchitect_MirrorPart>
+  <UIRethemedArchitect_DialMore>Ещё {0}</UIRethemedArchitect_DialMore>
+  <UIRethemedArchitect_DialHubTip>Открывает вкладку «Архитектор», как и ПКМ при выключенном круговом меню.</UIRethemedArchitect_DialHubTip>
+  <UIRethemedArchitect_Settings_Window>Окно</UIRethemedArchitect_Settings_Window>
+  <UIRethemedArchitect_Settings_WindowSummary>{0} × {1}</UIRethemedArchitect_Settings_WindowSummary>
+  <UIRethemedArchitect_Settings_Cards>Карточки</UIRethemedArchitect_Settings_Cards>
+  <UIRethemedArchitect_Settings_CardsSummary>{0} пкс</UIRethemedArchitect_Settings_CardsSummary>
+  <UIRethemedArchitect_Settings_DetailsCard>Детальная панель</UIRethemedArchitect_Settings_DetailsCard>
+  <UIRethemedArchitect_Settings_FactsSummary>Сведений: {0}</UIRethemedArchitect_Settings_FactsSummary>
+  <UIRethemedArchitect_Settings_MaterialMenu>Меню выбора материала</UIRethemedArchitect_Settings_MaterialMenu>
+  <UIRethemedArchitect_Settings_ColumnsSummary>Столбцов: {0}</UIRethemedArchitect_Settings_ColumnsSummary>
+  <UIRethemedArchitect_Settings_Off>Выкл.</UIRethemedArchitect_Settings_Off>
+  <UIRethemedArchitect_Settings_Vanilla>Стандартное</UIRethemedArchitect_Settings_Vanilla>
+  <UIRethemedArchitect_Settings_DetailDescription>Описание</UIRethemedArchitect_Settings_DetailDescription>
+  <UIRethemedArchitect_Settings_DetailDescriptionTip>Показывает описание игры.</UIRethemedArchitect_Settings_DetailDescriptionTip>
+  <UIRethemedArchitect_Settings_DetailCost>Стоимость</UIRethemedArchitect_Settings_DetailCost>
+  <UIRethemedArchitect_Settings_DetailCostTip>Показывает, сколько это стоит и что вы хранили.</UIRethemedArchitect_Settings_DetailCostTip>
+  <UIRethemedArchitect_Settings_DetailNeeds>Навыки и исследования</UIRethemedArchitect_Settings_DetailNeeds>
+  <UIRethemedArchitect_Settings_DetailNeedsTip>Показывает навыки и исследования, в которых он нуждается.</UIRethemedArchitect_Settings_DetailNeedsTip>
+  <UIRethemedArchitect_Settings_Facts>Факты</UIRethemedArchitect_Settings_Facts>
+  <UIRethemedArchitect_Settings_FactsHint>Каждый факт показывает только то, где он применяется.</UIRethemedArchitect_Settings_FactsHint>
+  <UIRethemedArchitect_Settings_FactsName>факты</UIRethemedArchitect_Settings_FactsName>
+  <UIRethemedArchitect_Settings_PickerColumns>Столбцы</UIRethemedArchitect_Settings_PickerColumns>
+  <UIRethemedArchitect_Settings_PickerColumnsHint>Что сравнивает меню материала. Нажмите заголовок в меню, чтобы сортировать по нему.</UIRethemedArchitect_Settings_PickerColumnsHint>
+  <UIRethemedArchitect_Settings_PickerColumnsName>столбцы</UIRethemedArchitect_Settings_PickerColumnsName>
+  <UIRethemedArchitect_Settings_AtDefault>Нечего сбрасывать.</UIRethemedArchitect_Settings_AtDefault>
+  <UIRethemedArchitect_Settings_ArchitectTab>Вкладка «Архитектор»</UIRethemedArchitect_Settings_ArchitectTab>
+  <UIRethemedArchitect_Settings_ArchitectTabTip>Заменяет вкладку "Архитектор" тематическим окном.</UIRethemedArchitect_Settings_ArchitectTabTip>
+  <UIRethemedArchitect_Settings_Replaced>{0} имеет собственное архитектурное окно, поэтому оно не используется.</UIRethemedArchitect_Settings_Replaced>
+  <UIRethemedArchitect_Settings_Width>Широта</UIRethemedArchitect_Settings_Width>
+  <UIRethemedArchitect_Settings_WidthTip>Насколько широка вкладка. Слишком узкая и детали опущены.</UIRethemedArchitect_Settings_WidthTip>
+  <UIRethemedArchitect_Settings_Height>Высота</UIRethemedArchitect_Settings_Height>
+  <UIRethemedArchitect_Settings_HeightTip>Как высока вкладка. Она никогда не проходит через верхнюю часть экрана.</UIRethemedArchitect_Settings_HeightTip>
+  <UIRethemedArchitect_Settings_BackgroundOpacity>Справочная непрозрачность</UIRethemedArchitect_Settings_BackgroundOpacity>
+  <UIRethemedArchitect_Settings_BackgroundOpacityTip>Как прочно окно. Карты, текст и значки остаются твердыми.</UIRethemedArchitect_Settings_BackgroundOpacityTip>
+  <UIRethemedArchitect_Settings_SizeHeading>Размер</UIRethemedArchitect_Settings_SizeHeading>
+  <UIRethemedArchitect_Settings_PlacingHeading>Размещение</UIRethemedArchitect_Settings_PlacingHeading>
+  <UIRethemedArchitect_Settings_CardsRest>остальное</UIRethemedArchitect_Settings_CardsRest>
+  <UIRethemedArchitect_Settings_Pixels>{0} пкс</UIRethemedArchitect_Settings_Pixels>
+  <UIRethemedArchitect_Settings_OneCard>1 карточка</UIRethemedArchitect_Settings_OneCard>
+  <UIRethemedArchitect_Settings_CardsWide>Карты {0}</UIRethemedArchitect_Settings_CardsWide>
+  <UIRethemedArchitect_Settings_Columns>Ширина колонки</UIRethemedArchitect_Settings_Columns>
+  <UIRethemedArchitect_Settings_ColumnsTip>Карты получают ширину, которая осталась.</UIRethemedArchitect_Settings_ColumnsTip>
+  <UIRethemedArchitect_Settings_DragDividers>Распределители брешей</UIRethemedArchitect_Settings_DragDividers>
+  <UIRethemedArchitect_Settings_DragDividersTip>Перетащите границы между столбцами, чтобы изменить их ширину.</UIRethemedArchitect_Settings_DragDividersTip>
+  <UIRethemedArchitect_Settings_ListShare>Категории</UIRethemedArchitect_Settings_ListShare>
+  <UIRethemedArchitect_Settings_ListShareTip>Насколько широк список категорий.</UIRethemedArchitect_Settings_ListShareTip>
+  <UIRethemedArchitect_Settings_GroupShare>Колонка группы</UIRethemedArchitect_Settings_GroupShare>
+  <UIRethemedArchitect_Settings_GroupShareTip>Насколько широка групповая колонка в BAM-дисплее.</UIRethemedArchitect_Settings_GroupShareTip>
+  <UIRethemedArchitect_Settings_DetailsShare>Подробности</UIRethemedArchitect_Settings_DetailsShare>
+  <UIRethemedArchitect_Settings_DetailsShareTip>Насколько широки детали.</UIRethemedArchitect_Settings_DetailsShareTip>
+  <UIRethemedArchitect_Settings_DetailsHeight>Детали Стрип</UIRethemedArchitect_Settings_DetailsHeight>
+  <UIRethemedArchitect_Settings_DetailsHeightTip>Насколько высока полоса деталей.</UIRethemedArchitect_Settings_DetailsHeightTip>
+  <UIRethemedArchitect_Settings_OrdersColumns>Заказы</UIRethemedArchitect_Settings_OrdersColumns>
+  <UIRethemedArchitect_Settings_OrdersColumnsTip>Насколько широка колонка заказов, в картах.</UIRethemedArchitect_Settings_OrdersColumnsTip>
+  <UIRethemedArchitect_Settings_CardsShare>Карточки</UIRethemedArchitect_Settings_CardsShare>
+  <UIRethemedArchitect_Settings_CardsShareTip>Ширина осталась за карточками.</UIRethemedArchitect_Settings_CardsShareTip>
+  <UIRethemedArchitect_Settings_ResetColumns>Перезагрузить колонки</UIRethemedArchitect_Settings_ResetColumns>
+  <UIRethemedArchitect_Settings_ResetColumnsTip>Каждый столбец возвращается к своей первой ширине.</UIRethemedArchitect_Settings_ResetColumnsTip>
+  <UIRethemedArchitect_Settings_ResetColumnsConfirm>Сбросить ширину столбцов?</UIRethemedArchitect_Settings_ResetColumnsConfirm>
+  <UIRethemedArchitect_ResizeWidthTip>Перетащите, чтобы изменить его ширину.</UIRethemedArchitect_ResizeWidthTip>
+  <UIRethemedArchitect_Settings_ItemSize>Размер карты</UIRethemedArchitect_Settings_ItemSize>
+  <UIRethemedArchitect_Settings_ItemSizeTip>Насколько велика каждая карта.</UIRethemedArchitect_Settings_ItemSizeTip>
+  <UIRethemedArchitect_Settings_Labels>Названия карточек</UIRethemedArchitect_Settings_Labels>
+  <UIRethemedArchitect_Settings_LabelsTip>Показаны имена на карточках, не видно их на виселице.</UIRethemedArchitect_Settings_LabelsTip>
+  <UIRethemedArchitect_Settings_LabelsOver>Над иконой</UIRethemedArchitect_Settings_LabelsOver>
+  <UIRethemedArchitect_Settings_LabelsOverTip>В нижней части значка, как и в игре, указаны имена. Карты короче.</UIRethemedArchitect_Settings_LabelsOverTip>
+  <UIRethemedArchitect_Settings_CompactLabels>Компактные имена</UIRethemedArchitect_Settings_CompactLabels>
+  <UIRethemedArchitect_Settings_CompactLabelsTip>Сохраняет каждое имя в одной строке.</UIRethemedArchitect_Settings_CompactLabelsTip>
+  <UIRethemedArchitect_Settings_Details>Детальная панель</UIRethemedArchitect_Settings_Details>
+  <UIRethemedArchitect_Settings_DetailsTip>Показывает детали карты, которую вы зависаете или выбираете.</UIRethemedArchitect_Settings_DetailsTip>
+  <UIRethemedArchitect_Settings_DetailsAbove>Подробности сверху</UIRethemedArchitect_Settings_DetailsAbove>
+  <UIRethemedArchitect_Settings_DetailsFullWidth>Полная ширина полосы</UIRethemedArchitect_Settings_DetailsFullWidth>
+  <UIRethemedArchitect_Settings_DetailsFullWidthTip>Запуск полосы над категориями тоже.</UIRethemedArchitect_Settings_DetailsFullWidthTip>
+  <UIRethemedArchitect_Settings_DetailsCompact>Компактный режим</UIRethemedArchitect_Settings_DetailsCompact>
+  <UIRethemedArchitect_Settings_DetailsCompactTip>Делает планку заголовка и детализирует один маленький блок. Карта показывает рядом с ним.</UIRethemedArchitect_Settings_DetailsCompactTip>
+  <UIRethemedArchitect_Settings_DetailsApart>Отдельное описание</UIRethemedArchitect_Settings_DetailsApart>
+  <UIRethemedArchitect_Settings_DetailsApartTip>Помещает описание на собственную карточку.</UIRethemedArchitect_Settings_DetailsApartTip>
+  <UIRethemedArchitect_Settings_DetailsFold>Только на виселице</UIRethemedArchitect_Settings_DetailsFold>
+  <UIRethemedArchitect_Settings_DetailsFoldTip>Скрывает детали, когда под мышкой нет карты.</UIRethemedArchitect_Settings_DetailsFoldTip>
+  <UIRethemedArchitect_Settings_DetailsFoldEmpty>Спрячься, когда пусто</UIRethemedArchitect_Settings_DetailsFoldEmpty>
+  <UIRethemedArchitect_Settings_DetailsFoldEmptyTip>Скрывает детали до тех пор, пока карта не зависнет или не будет выбрана.</UIRethemedArchitect_Settings_DetailsFoldEmptyTip>
+  <UIRethemedArchitect_Settings_DetailsAboveTip>Детали показаны в виде полосы наверху.</UIRethemedArchitect_Settings_DetailsAboveTip>
+  <UIRethemedArchitect_Settings_StockOutline>Очертания расходов</UIRethemedArchitect_Settings_StockOutline>
+  <UIRethemedArchitect_Settings_StockOutlineTip>Зеленый означает, что вы можете построить его. Синий означает другой материал. Красный означает, что вы не можете.</UIRethemedArchitect_Settings_StockOutlineTip>
+  <UIRethemedArchitect_Stock>Могу ли я его построить?</UIRethemedArchitect_Stock>
+  <UIRethemedArchitect_StockToggleTip>Очерчивает каждую карту по тому, что хранится: зеленая может быть построена, синяя только в другом материале или роде, красная совсем нет. Нажмите, чтобы перевернуть очертания {0}.</UIRethemedArchitect_StockToggleTip>
+  <UIRethemedArchitect_On>вкл.</UIRethemedArchitect_On>
+  <UIRethemedArchitect_Off>выкл.</UIRethemedArchitect_Off>
+  <UIRethemedArchitect_Settings_Browsing>Просматривать</UIRethemedArchitect_Settings_Browsing>
+  <UIRethemedArchitect_Settings_Nest>Использование категорий {0}</UIRethemedArchitect_Settings_Nest>
+  <UIRethemedArchitect_Settings_NestTip>Перечислите категории так, как их группирует {0}.</UIRethemedArchitect_Settings_NestTip>
+  <UIRethemedArchitect_Settings_MergeModded>Слияние модных категорий</UIRethemedArchitect_Settings_MergeModded>
+  <UIRethemedArchitect_Settings_MergeModdedTip>Переносит здания модов в категории игры, где они подходят.</UIRethemedArchitect_Settings_MergeModdedTip>
+  <UIRethemedArchitect_Settings_ExpandDropdowns>Расширить выпадающие</UIRethemedArchitect_Settings_ExpandDropdowns>
+  <UIRethemedArchitect_Settings_ExpandDropdownsTip>Дает каждой выпадающей опции свою собственную карту, как и каждый цвет ковра.</UIRethemedArchitect_Settings_ExpandDropdownsTip>
+  <UIRethemedArchitect_Settings_RevealNew>Показать, что нового</UIRethemedArchitect_Settings_RevealNew>
+  <UIRethemedArchitect_Settings_RevealNewTip>Новые разблокировки заворачиваются, пока вы не нажмете на них.</UIRethemedArchitect_Settings_RevealNewTip>
+  <UIRethemedArchitect_Settings_HideOrdersOnly>Скрыть пустые категории</UIRethemedArchitect_Settings_HideOrdersOnly>
+  <UIRethemedArchitect_Settings_HideOrdersOnlyTip>Скрывает категории, которые имеют заказы только до тех пор, пока не будет что-то построить.</UIRethemedArchitect_Settings_HideOrdersOnlyTip>
+  <UIRethemedArchitect_Settings_SearchDescriptions>Поисковые описания</UIRethemedArchitect_Settings_SearchDescriptions>
+  <UIRethemedArchitect_Settings_SearchDescriptionsTip>Поиск также отображается в описаниях.</UIRethemedArchitect_Settings_SearchDescriptionsTip>
+  <UIRethemedArchitect_Settings_FocusSearch>Поиск по открытому</UIRethemedArchitect_Settings_FocusSearch>
+  <UIRethemedArchitect_Settings_FocusSearchTip>Помещает курсор в поиск, когда открывается вкладка. Ваши ключи затем вводят туда. Пространство все еще приостанавливается, пока оно пусто.</UIRethemedArchitect_Settings_FocusSearchTip>
+  <UIRethemedArchitect_Settings_SortPerCategory>Сортировать по категориям</UIRethemedArchitect_Settings_SortPerCategory>
+  <UIRethemedArchitect_Settings_SortPerCategoryTip>Каждая категория сохраняет свой вид.</UIRethemedArchitect_Settings_SortPerCategoryTip>
+  <UIRethemedArchitect_Settings_ForgetSorts>Сортировки категорий Reset</UIRethemedArchitect_Settings_ForgetSorts>
+  <UIRethemedArchitect_Settings_ForgetSortsTip>Все категории возвращаются к обычному типу.</UIRethemedArchitect_Settings_ForgetSortsTip>
+  <UIRethemedArchitect_Settings_ForgetSortsNone>Ни одна категория не имеет своего рода.</UIRethemedArchitect_Settings_ForgetSortsNone>
+  <UIRethemedArchitect_Settings_ForgetSortsConfirm>Перезагрузить все категории?</UIRethemedArchitect_Settings_ForgetSortsConfirm>
+  <UIRethemedArchitect_Settings_GroupsColumn>Дисплей BAM</UIRethemedArchitect_Settings_GroupsColumn>
+  <UIRethemedArchitect_Settings_GroupsColumnTip>Выкладывает список, как Better Architect Menu. С этим модом, вкладка показывает свое меню точно.</UIRethemedArchitect_Settings_GroupsColumnTip>
+  <UIRethemedArchitect_Settings_MirrorNote>Список следует за меню {0}. Ваш макет устанавливает только значки и цвета.</UIRethemedArchitect_Settings_MirrorNote>
+  <UIRethemedArchitect_LayoutMirrored>Дисплей БАМа включен, поэтому вкладка следует меню {0}. Показаны только значки и цвета, установленные здесь.</UIRethemedArchitect_LayoutMirrored>
+  <UIRethemedArchitect_Settings_FoldOthers>Сложите другие группы</UIRethemedArchitect_Settings_FoldOthers>
+  <UIRethemedArchitect_Settings_FoldOthersTip>Открытие группы сворачивает остальные.</UIRethemedArchitect_Settings_FoldOthersTip>
+  <UIRethemedArchitect_Settings_ThemedMenus>Тематические меню</UIRethemedArchitect_Settings_ThemedMenus>
+  <UIRethemedArchitect_Settings_ThemedMenusTip>Показывает материал, вид и цвет меню в теме, из вкладки и из выбранных кнопок здания.</UIRethemedArchitect_Settings_ThemedMenusTip>
+  <UIRethemedArchitect_Settings_OtherMods>Области управления изменены на {0}. То, что они добавляют, может не показать здесь.</UIRethemedArchitect_Settings_OtherMods>
+  <UIRethemedArchitect_Settings_ThemedControls>Тема размещения элементов управления</UIRethemedArchitect_Settings_ThemedControls>
+  <UIRethemedArchitect_Settings_ThemedControlsTip>Показывает кнопки поворота и рисования в теме.</UIRethemedArchitect_Settings_ThemedControlsTip>
+  <UIRethemedArchitect_Settings_HideWhilePlacing>Прятаться при размещении</UIRethemedArchitect_Settings_HideWhilePlacing>
+  <UIRethemedArchitect_Settings_OrdersColumn>Колонка заказов</UIRethemedArchitect_Settings_OrdersColumn>
+  <UIRethemedArchitect_Settings_OrdersColumnTip>Отменяет, деконструирует и другие заказы в своей колонке.</UIRethemedArchitect_Settings_OrdersColumnTip>
+  <UIRethemedArchitect_Settings_OrdersPlace>Позиция приказа</UIRethemedArchitect_Settings_OrdersPlace>
+  <UIRethemedArchitect_Settings_OrdersPlaceTip>Куда идет колонка заказов.</UIRethemedArchitect_Settings_OrdersPlaceTip>
+  <UIRethemedArchitect_OrdersPlace_BeforeCards>Перед карточками</UIRethemedArchitect_OrdersPlace_BeforeCards>
+  <UIRethemedArchitect_OrdersPlace_BeforeDetails>Прежде чем детали</UIRethemedArchitect_OrdersPlace_BeforeDetails>
+  <UIRethemedArchitect_OrdersPlace_AfterDetails>После подробностей</UIRethemedArchitect_OrdersPlace_AfterDetails>
+  <UIRethemedArchitect_Settings_HideWhilePlacingTip>Скрывает вкладку, как только вы что-то выбираете. Она возвращается, когда вы останавливаетесь.</UIRethemedArchitect_Settings_HideWhilePlacingTip>
+  <UIRethemedArchitect_Settings_ClearFavourites>Явные фавориты ({0})</UIRethemedArchitect_Settings_ClearFavourites>
+  <UIRethemedArchitect_Settings_ClearFavouritesTip>Удаляет все постройки из избранного.</UIRethemedArchitect_Settings_ClearFavouritesTip>
+  <UIRethemedArchitect_Settings_ClearFavouritesConfirm>Удалить все {0} фаворитов?</UIRethemedArchitect_Settings_ClearFavouritesConfirm>
+  <UIRethemedArchitect_Settings_NoFavourites>В избранном пока пусто.</UIRethemedArchitect_Settings_NoFavourites>
+  <UIRethemedArchitect_Settings_ShowHidden>Спрячь все ({0})</UIRethemedArchitect_Settings_ShowHidden>
+  <UIRethemedArchitect_Settings_ShowHiddenTip>Показаны все карты, которые вы спрятали.</UIRethemedArchitect_Settings_ShowHiddenTip>
+  <UIRethemedArchitect_Settings_ShowHiddenConfirm>Показать все скрытые карты {0}?</UIRethemedArchitect_Settings_ShowHiddenConfirm>
+  <UIRethemedArchitect_Settings_NoHidden>Никаких скрытых карт.</UIRethemedArchitect_Settings_NoHidden>
+  <UIRethemedArchitect_Settings_Dial>Круговое меню избранного</UIRethemedArchitect_Settings_Dial>
+  <UIRethemedArchitect_Settings_DialSummary>{0} фаворитов</UIRethemedArchitect_Settings_DialSummary>
+  <UIRethemedArchitect_Settings_FavouritesDial>Включить круговое меню</UIRethemedArchitect_Settings_FavouritesDial>
+  <UIRethemedArchitect_Settings_FavouritesDialTip>Выводит избранные постройки в круговом меню вокруг курсора.</UIRethemedArchitect_Settings_FavouritesDialTip>
+  <UIRethemedArchitect_Settings_DialKey>Открывается с</UIRethemedArchitect_Settings_DialKey>
+  <UIRethemedArchitect_Settings_DialKeyTip>Кнопка для вызова кругового меню. ПКМ открывает его, когда ничего не выделено.</UIRethemedArchitect_Settings_DialKeyTip>
+  <UIRethemedArchitect_Settings_DialKeyShared>Игра также использует {0} для {1}. Оба происходят при нажатии.</UIRethemedArchitect_Settings_DialKeyShared>
+  <UIRethemedArchitect_MouseRight>ПКМ</UIRethemedArchitect_MouseRight>
+  <UIRethemedArchitect_MouseMiddle>Средняя кнопка мыши</UIRethemedArchitect_MouseMiddle>
+  <UIRethemedArchitect_MouseButton>Кнопка мыши {0}</UIRethemedArchitect_MouseButton>
+  <UIRethemedArchitect_DialEmpty>Пока нет фаворитов. Нажмите правой кнопкой мыши на вкладке "Архитектор", чтобы показать его.</UIRethemedArchitect_DialEmpty>
+  <UIRethemedArchitect_DialKeyTitle>Наберите ключ</UIRethemedArchitect_DialKeyTitle>
+  <UIRethemedArchitect_DialKeyPrompt>Нажмите клавишу или кнопку мыши.</UIRethemedArchitect_DialKeyPrompt>
+  <UIRethemedArchitect_DialKeyNote>Любая кнопка, кроме левой.</UIRethemedArchitect_DialKeyNote>
+  <UIRethemedArchitect_DialKeyNow>Теперь установлен на {0}</UIRethemedArchitect_DialKeyNow>
+  <UIRethemedArchitect_DialKeyRightClick>Назад в правый клик</UIRethemedArchitect_DialKeyRightClick>
+  <UIRethemedArchitect_DialKeyRightClickTip>ПКМ снова открывает круговое меню.</UIRethemedArchitect_DialKeyRightClickTip>
+  <UIRethemedArchitect_DialKeyRightClickNow>Круговое меню уже открывается по ПКМ.</UIRethemedArchitect_DialKeyRightClickNow>
+  <UIRethemedArchitect_Settings_DialHint>Нажмите ПКМ по карточке постройки, чтобы добавить её в избранное. Порядок в круговом меню меняется на отдельной странице.</UIRethemedArchitect_Settings_DialHint>
+  <UIRethemedArchitect_LayoutPage>Категории</UIRethemedArchitect_LayoutPage>
+  <UIRethemedArchitect_LayoutPageTip>Порядок, имена, значки и группы категорий.</UIRethemedArchitect_LayoutPageTip>
+  <UIRethemedArchitect_FavouritesPage>Круговое меню избранного</UIRethemedArchitect_FavouritesPage>
+  <UIRethemedArchitect_FavouritesPageTip>Порядок избранных построек в круговом меню.</UIRethemedArchitect_FavouritesPageTip>
+  <UIRethemedArchitect_FavouritesOrder>Диапазон заказов</UIRethemedArchitect_FavouritesOrder>
+  <UIRethemedArchitect_FavouritesOrderHint>Номер 1 наверху, затем по часовой стрелке. Циферблат держит {0}. Остальные ждут в переполнении. Перетащите, нажмите на номер или используйте стрелки для перемещения одного.</UIRethemedArchitect_FavouritesOrderHint>
+  <UIRethemedArchitect_FavouritesRing>{0} ({1} - {2})</UIRethemedArchitect_FavouritesRing>
+  <UIRethemedArchitect_FavouritesOverflow>Переполнение</UIRethemedArchitect_FavouritesOverflow>
+  <UIRethemedArchitect_FavouriteDragTip>Перетащите строку вверх или вниз, чтобы изменить положение постройки в меню.</UIRethemedArchitect_FavouriteDragTip>
+  <UIRethemedArchitect_FavouriteOverflowTip>В меню помещается {0} построек. Переместите эту постройку выше, чтобы она появилась.</UIRethemedArchitect_FavouriteOverflowTip>
+  <UIRethemedArchitect_Settings_DialBackdropOpacity>Непрозрачность фона</UIRethemedArchitect_Settings_DialBackdropOpacity>
+  <UIRethemedArchitect_Settings_DialBackdropOpacityTip>Непрозрачность фона кругового меню.</UIRethemedArchitect_Settings_DialBackdropOpacityTip>
+  <UIRethemedArchitect_Settings_DialButtonOpacity>Непрозрачность пуговицы</UIRethemedArchitect_Settings_DialButtonOpacity>
+  <UIRethemedArchitect_Settings_DialButtonOpacityTip>Непрозрачность кнопок кругового меню.</UIRethemedArchitect_Settings_DialButtonOpacityTip>
+  <UIRethemedArchitect_Settings_DialNone>Пока нет фаворитов. Щелкните по карточке во вкладке, чтобы показать ее.</UIRethemedArchitect_Settings_DialNone>
+  <UIRethemedArchitect_Settings_DialPlace>Диапазон позиции</UIRethemedArchitect_Settings_DialPlace>
+  <UIRethemedArchitect_Settings_DialPlaceTip>Нажмите, чтобы переместить его.</UIRethemedArchitect_Settings_DialPlaceTip>
+  <UIRethemedArchitect_Settings_DialMissing>Постройка сейчас отсутствует в круговом меню. Она скрыта, ещё не исследована или её мод отключён.</UIRethemedArchitect_Settings_DialMissing>
+  <UIRethemedArchitect_DialRing0>внутреннее кольцо</UIRethemedArchitect_DialRing0>
+  <UIRethemedArchitect_DialRing1>второе кольцо</UIRethemedArchitect_DialRing1>
+  <UIRethemedArchitect_DialRing2>третье кольцо</UIRethemedArchitect_DialRing2>
+  <UIRethemedArchitect_DialRingPast>переполнение</UIRethemedArchitect_DialRingPast>
+  <UIRethemedArchitect_DialPosition>Поместить в круговое меню ({0} из {1})…</UIRethemedArchitect_DialPosition>
+  <UIRethemedArchitect_DialPositionOverflow>Поместить в круговое меню (за пределы видимой области)…</UIRethemedArchitect_DialPositionOverflow>
+  <UIRethemedArchitect_DialPositionTitle>Место на шкале</UIRethemedArchitect_DialPositionTitle>
+  <UIRethemedArchitect_DialPositionOption>{0} ({1})</UIRethemedArchitect_DialPositionOption>
+  <UIRethemedArchitect_DialPositionHere>(здесь и сейчас)</UIRethemedArchitect_DialPositionHere>
+  <UIRethemedArchitect_Settings_Style>Стиль</UIRethemedArchitect_Settings_Style>
+  <UIRethemedArchitect_Settings_IconSource>Используйте значки {0}</UIRethemedArchitect_Settings_IconSource>
+  <UIRethemedArchitect_Settings_IconSourceTip>Использует значки категории {0}. Значки, которые вы выбрали, чтобы остаться.</UIRethemedArchitect_Settings_IconSourceTip>
+  <UIRethemedArchitect_Layout>Макет меню</UIRethemedArchitect_Layout>
+  <UIRethemedArchitect_LayoutHint>Кнопки в списке вкладок. Переименовать, перекрасить, переместить, спрятать или сгруппировать их.</UIRethemedArchitect_LayoutHint>
+  <UIRethemedArchitect_NewGroup>Новая группа</UIRethemedArchitect_NewGroup>
+  <UIRethemedArchitect_NewGroupTip>Добавляет группу наверху.</UIRethemedArchitect_NewGroupTip>
+  <UIRethemedArchitect_NewGroupName>Новая группа</UIRethemedArchitect_NewGroupName>
+  <UIRethemedArchitect_ResetLayout>Сброс макета</UIRethemedArchitect_ResetLayout>
+  <UIRethemedArchitect_ResetLayoutTip>Помещает каждую категорию обратно в порядок игры и удаляет ваши группы.</UIRethemedArchitect_ResetLayoutTip>
+  <UIRethemedArchitect_ResetLayoutConfirm>Сбросьте список? Ваши имена, значки, цвета и группы потеряны.</UIRethemedArchitect_ResetLayoutConfirm>
+  <UIRethemedArchitect_GroupEmpty>Пустые. Категории перетаскивания.</UIRethemedArchitect_GroupEmpty>
+  <UIRethemedArchitect_ChangeIcon>Изменить иконку</UIRethemedArchitect_ChangeIcon>
+  <UIRethemedArchitect_ChangeIconTip>Выберите другую икону.</UIRethemedArchitect_ChangeIconTip>
+  <UIRethemedArchitect_Rename>Переименование</UIRethemedArchitect_Rename>
+  <UIRethemedArchitect_RenameTip>Введите имя или оставьте его пустым для {0}.</UIRethemedArchitect_RenameTip>
+  <UIRethemedArchitect_Drag>Драги, чтобы двигаться</UIRethemedArchitect_Drag>
+  <UIRethemedArchitect_DragTip>Поднимайтесь или опускайтесь на группу, чтобы поместить его.</UIRethemedArchitect_DragTip>
+  <UIRethemedArchitect_MoveUp>Переместить выше</UIRethemedArchitect_MoveUp>
+  <UIRethemedArchitect_MoveUpTip>Ctrl + щелчок перемещает в начало.</UIRethemedArchitect_MoveUpTip>
+  <UIRethemedArchitect_MoveDown>Переместить ниже</UIRethemedArchitect_MoveDown>
+  <UIRethemedArchitect_MoveDownTip>Ctrl щелкните для нижней части.</UIRethemedArchitect_MoveDownTip>
+  <UIRethemedArchitect_MoveToGroup>Группа</UIRethemedArchitect_MoveToGroup>
+  <UIRethemedArchitect_MoveToGroupTip>Поместите его в группу или вытащите.</UIRethemedArchitect_MoveToGroupTip>
+  <UIRethemedArchitect_NoGroup>Нет группы</UIRethemedArchitect_NoGroup>
+  <UIRethemedArchitect_IntoNewGroup>Новая группа...</UIRethemedArchitect_IntoNewGroup>
+  <UIRethemedArchitect_Hide>Прятаться</UIRethemedArchitect_Hide>
+  <UIRethemedArchitect_Show>Показать</UIRethemedArchitect_Show>
+  <UIRethemedArchitect_HideTip>Спрятал его со вкладки. Нажмите еще раз, чтобы показать.</UIRethemedArchitect_HideTip>
+  <UIRethemedArchitect_HideGroupTip>Скрывает группу и ее категории. Нажмите еще раз, чтобы показать их.</UIRethemedArchitect_HideGroupTip>
+  <UIRethemedArchitect_Merged>Слитый</UIRethemedArchitect_Merged>
+  <UIRethemedArchitect_Separate>Держатся отдельно</UIRethemedArchitect_Separate>
+  <UIRethemedArchitect_MergeTip>Его здания входят в категории игры. Кликните, чтобы сохранить его целым.</UIRethemedArchitect_MergeTip>
+  <UIRethemedArchitect_MergeOffTip>Слияние происходит в настройках.</UIRethemedArchitect_MergeOffTip>
+  <UIRethemedArchitect_DeleteGroup>Удалить группу</UIRethemedArchitect_DeleteGroup>
+  <UIRethemedArchitect_DeleteGroupTip>Удалите группу, ее категории останутся.</UIRethemedArchitect_DeleteGroupTip>
+  <UIRethemedArchitect_DeleteGroupConfirm>Удалить "{0}"? Его категории остаются, но его название, значок и цвет утрачены.</UIRethemedArchitect_DeleteGroupConfirm>
+  <UIRethemedArchitect_PickIcon>Значок для {0}</UIRethemedArchitect_PickIcon>
+  <UIRethemedArchitect_IconPage_Icons>Иконы</UIRethemedArchitect_IconPage_Icons>
+  <UIRethemedArchitect_IconPage_IconsTip>Собственные значки вкладки.</UIRethemedArchitect_IconPage_IconsTip>
+  <UIRethemedArchitect_IconPage_Buildings>Здания</UIRethemedArchitect_IconPage_Buildings>
+  <UIRethemedArchitect_IconPage_BuildingsTip>Фотография всего, что вы можете построить.</UIRethemedArchitect_IconPage_BuildingsTip>
+  <UIRethemedArchitect_IconPage_Mods>Из модов</UIRethemedArchitect_IconPage_Mods>
+  <UIRethemedArchitect_IconPage_ModsTip>Icons mods для своих категорий.</UIRethemedArchitect_IconPage_ModsTip>
+  <UIRethemedArchitect_UseDefaultTip>Вернемся к обычной иконе.</UIRethemedArchitect_UseDefaultTip>
+  <UIRethemedArchitect_Colour>Цвет</UIRethemedArchitect_Colour>
+  <UIRethemedArchitect_ColourTip>Выберите цвет для этой кнопки.</UIRethemedArchitect_ColourTip>
+  <UIRethemedArchitect_ColourGroupTip>Выберите цвет для кнопки этой группы.</UIRethemedArchitect_ColourGroupTip>
+  <UIRethemedArchitect_PickButtonColour>Цвет для {0}</UIRethemedArchitect_PickButtonColour>
+  <UIRethemedArchitect_Title>Архитектор</UIRethemedArchitect_Title>
+  <UIRethemedArchitect_Search>Поиск</UIRethemedArchitect_Search>
+  <UIRethemedArchitect_SearchHint>Обыскать все...</UIRethemedArchitect_SearchHint>
+  <UIRethemedArchitect_SearchTip>Найдите, что вы можете построить или заказать в каждой категории по имени. Каждое слово, которое вы вводите, должно совпадать; начните слово с @, чтобы посмотреть в названии мода (@vanilla). Введите выбирает первую найденную карту, и нажатие на категорию сужает поиск к ней.</UIRethemedArchitect_SearchTip>
+  <UIRethemedArchitect_SearchFound>{0} найдено</UIRethemedArchitect_SearchFound>
+  <UIRethemedArchitect_Style>Стили</UIRethemedArchitect_Style>
+  <UIRethemedArchitect_StyleTip>Выберите стили, в которых построены ваши здания (классический режим идеологии).</UIRethemedArchitect_StyleTip>
+  <UIRethemedArchitect_SortMenu>Сорт и группа</UIRethemedArchitect_SortMenu>
+  <UIRethemedArchitect_SortMenuFor>Сорт и группа: {0}</UIRethemedArchitect_SortMenuFor>
+  <UIRethemedArchitect_GroupOrder>Распоряжение о направлении</UIRethemedArchitect_GroupOrder>
+  <UIRethemedArchitect_GroupOrderOff>Ничто открытое не сгруппировано под заголовками.</UIRethemedArchitect_GroupOrderOff>
+  <UIRethemedArchitect_SortTip>Сортированы по {0}, {1}, сгруппированы: {2}. Нажмите, чтобы изменить, как сортируются и группируются карты.</UIRethemedArchitect_SortTip>
+  <UIRethemedArchitect_MoreSorts>Больше</UIRethemedArchitect_MoreSorts>
+  <UIRethemedArchitect_SortSearchHint>Найдите стат...</UIRethemedArchitect_SortSearchHint>
+  <UIRethemedArchitect_Stat_WalkSpeed>Скорость хода</UIRethemedArchitect_Stat_WalkSpeed>
+  <UIRethemedArchitect_Stat_WalkSpeedTip>Как быстро пешки ходят по нему.</UIRethemedArchitect_Stat_WalkSpeedTip>
+  <UIRethemedArchitect_Stat_LoadCapacity>Грузоподъемность</UIRethemedArchitect_Stat_LoadCapacity>
+  <UIRethemedArchitect_Stat_LoadCapacityTip>Какое тяжелое здание он может выдержать.</UIRethemedArchitect_Stat_LoadCapacityTip>
+  <UIRethemedArchitect_Ascending>Восхождение</UIRethemedArchitect_Ascending>
+  <UIRethemedArchitect_Descending>Спускаться</UIRethemedArchitect_Descending>
+  <UIRethemedArchitect_GroupBy>Группа</UIRethemedArchitect_GroupBy>
+  <UIRethemedArchitect_Sort_Default>По умолчанию</UIRethemedArchitect_Sort_Default>
+  <UIRethemedArchitect_Sort_DefaultTip>Собственный порядок Ваниллы: категории, как вы их изложили, затем собственный порядок каждого.</UIRethemedArchitect_Sort_DefaultTip>
+  <UIRethemedArchitect_Sort_Name>Имя</UIRethemedArchitect_Sort_Name>
+  <UIRethemedArchitect_Sort_NameTip>Алфавитный.</UIRethemedArchitect_Sort_NameTip>
+  <UIRethemedArchitect_Sort_Cost>Стоимость</UIRethemedArchitect_Sort_Cost>
+  <UIRethemedArchitect_Sort_CostTip>Сколько стоят его материалы, в материале, подобранном для него.</UIRethemedArchitect_Sort_CostTip>
+  <UIRethemedArchitect_Sort_Work>Работать над созданием</UIRethemedArchitect_Sort_Work>
+  <UIRethemedArchitect_Sort_WorkTip>Сколько времени нужно, чтобы построить.</UIRethemedArchitect_Sort_WorkTip>
+  <UIRethemedArchitect_Sort_Beauty>Красота</UIRethemedArchitect_Sort_Beauty>
+  <UIRethemedArchitect_Sort_BeautyTip>Сколько это добавляет красоты комнате.</UIRethemedArchitect_Sort_BeautyTip>
+  <UIRethemedArchitect_Sort_Comfort>Удобство</UIRethemedArchitect_Sort_Comfort>
+  <UIRethemedArchitect_Sort_ComfortTip>Как удобно сидеть или лежать.</UIRethemedArchitect_Sort_ComfortTip>
+  <UIRethemedArchitect_Sort_HitPoints>Прочность</UIRethemedArchitect_Sort_HitPoints>
+  <UIRethemedArchitect_Sort_HitPointsTip>Сколько повреждений требуется, прежде чем он сломается.</UIRethemedArchitect_Sort_HitPointsTip>
+  <UIRethemedArchitect_Sort_Size>Размер</UIRethemedArchitect_Sort_Size>
+  <UIRethemedArchitect_Sort_SizeTip>Сколько клеток она покрывает.</UIRethemedArchitect_Sort_SizeTip>
+  <UIRethemedArchitect_Sort_Power>Мощность</UIRethemedArchitect_Sort_Power>
+  <UIRethemedArchitect_Sort_PowerTip>Сколько энергии он использует. Генераторы на первом месте.</UIRethemedArchitect_Sort_PowerTip>
+  <UIRethemedArchitect_Sort_TechLevel>Технологический уровень</UIRethemedArchitect_Sort_TechLevel>
+  <UIRethemedArchitect_Sort_TechLevelTip>От неолита до архотеки: собственный технологический уровень или исследования.</UIRethemedArchitect_Sort_TechLevelTip>
+  <UIRethemedArchitect_Sort_Skill>Строительные навыки</UIRethemedArchitect_Sort_Skill>
+  <UIRethemedArchitect_Sort_SkillTip>Строительные навыки, необходимые колонисту для его строительства.</UIRethemedArchitect_Sort_SkillTip>
+  <UIRethemedArchitect_Sort_Mod>Мод</UIRethemedArchitect_Sort_Mod>
+  <UIRethemedArchitect_Sort_ModTip>Мод, из которого он исходит, в вашем списке модов.</UIRethemedArchitect_Sort_ModTip>
+  <UIRethemedArchitect_Group_Auto>Автоматический</UIRethemedArchitect_Group_Auto>
+  <UIRethemedArchitect_Group_AutoTip>По категориям всякий раз, когда показано более одного (группа, фавориты, поиск); в противном случае - нет.</UIRethemedArchitect_Group_AutoTip>
+  <UIRethemedArchitect_Group_None>Нет</UIRethemedArchitect_Group_None>
+  <UIRethemedArchitect_Group_NoneTip>Одна сетка, без заголовков.</UIRethemedArchitect_Group_NoneTip>
+  <UIRethemedArchitect_Group_Category>Категория</UIRethemedArchitect_Group_Category>
+  <UIRethemedArchitect_Group_CategoryTip>Заголовок для каждой категории, в том порядке, в котором вы их изложили.</UIRethemedArchitect_Group_CategoryTip>
+  <UIRethemedArchitect_Group_Mod>Мод</UIRethemedArchitect_Group_Mod>
+  <UIRethemedArchitect_Group_ModTip>Заголовок для каждого мода, в вашем списке модов.</UIRethemedArchitect_Group_ModTip>
+  <UIRethemedArchitect_Group_TechLevel>Технологический уровень</UIRethemedArchitect_Group_TechLevel>
+  <UIRethemedArchitect_Group_TechLevelTip>Направление для каждого технологического уровня. На первом месте стоит неолит, или наивысший, с порядком направления, установленным для нисхождения.</UIRethemedArchitect_Group_TechLevelTip>
+  <UIRethemedArchitect_UnknownMod>Неизвестный мод</UIRethemedArchitect_UnknownMod>
+  <UIRethemedArchitect_NoTechLevel>Нет технологического уровня</UIRethemedArchitect_NoTechLevel>
+  <UIRethemedArchitect_Categories>Категории</UIRethemedArchitect_Categories>
+  <UIRethemedArchitect_FromMod>Источник — {0}.</UIRethemedArchitect_FromMod>
+  <UIRethemedArchitect_NestOther>Другой</UIRethemedArchitect_NestOther>
+  <UIRethemedArchitect_MaterialFree>Бесплатно</UIRethemedArchitect_MaterialFree>
+  <UIRethemedArchitect_MaterialTip>Все в {0} построено из {1}, с его заказами и инструментами. Что сделано из вещей, построено в {1} без вопросов.</UIRethemedArchitect_MaterialTip>
+  <UIRethemedArchitect_MaterialFreeTip>Все в {0} году, что не стоит ничего строить, с его заказами и инструментами.</UIRethemedArchitect_MaterialFreeTip>
+  <UIRethemedArchitect_MaterialTitle>{0}: {1}</UIRethemedArchitect_MaterialTitle>
+  <UIRethemedArchitect_MergedFrom>{0}, из {1}</UIRethemedArchitect_MergedFrom>
+  <UIRethemedArchitect_GroupColumnTip>Одна из ваших групп: она показывает все в категориях под ней, которые перечислены рядом с ней.</UIRethemedArchitect_GroupColumnTip>
+  <UIRethemedArchitect_GroupTip>Одна из ваших групп: она показывает все в категориях под ней. Нажмите еще раз, чтобы сложить ее.</UIRethemedArchitect_GroupTip>
+  <UIRethemedArchitect_Favourites>Избранное</UIRethemedArchitect_Favourites>
+  <UIRethemedArchitect_FavouritesTip>Все, что вы сняли, из каждой категории. Звезда карты с правым кликом или из ее деталей.</UIRethemedArchitect_FavouritesTip>
+  <UIRethemedArchitect_Count>{0} позиций</UIRethemedArchitect_Count>
+  <UIRethemedArchitect_Results>Результаты поиска</UIRethemedArchitect_Results>
+  <UIRethemedArchitect_ResultsIn>Результаты поиска: {0}</UIRethemedArchitect_ResultsIn>
+  <UIRethemedArchitect_NoneFound>Ничто не совпадает с поиском.</UIRethemedArchitect_NoneFound>
+  <UIRethemedArchitect_NoFavourites>Пока нет фаворитов, нажмите ПКМ по карточке.</UIRethemedArchitect_NoFavourites>
+  <UIRethemedArchitect_NothingOpen>Выберите категорию слева.</UIRethemedArchitect_NothingOpen>
+  <UIRethemedArchitect_Orders>Заказы</UIRethemedArchitect_Orders>
+  <UIRethemedArchitect_OrdersTip>То, что открыто, ничего не строит: отмена, деконструкция, площади крыши и тому подобное, отдельно от того, что построено.</UIRethemedArchitect_OrdersTip>
+  <UIRethemedArchitect_Favourite>Добавить в избранное</UIRethemedArchitect_Favourite>
+  <UIRethemedArchitect_Unfavourite>Удалить из фаворитов</UIRethemedArchitect_Unfavourite>
+  <UIRethemedArchitect_FavouriteTip>Фавориты собираются в верхней части списка категорий, из каждой категории.</UIRethemedArchitect_FavouriteTip>
+  <UIRethemedArchitect_InfoCard>Инфокарта</UIRethemedArchitect_InfoCard>
+  <UIRethemedArchitect_InfoCardTip>Открывает свою полную информационную карту с каждым стат.</UIRethemedArchitect_InfoCardTip>
+  <UIRethemedArchitect_Unhide>Показать снова</UIRethemedArchitect_Unhide>
+  <UIRethemedArchitect_HiddenItems>Скрытые предметы</UIRethemedArchitect_HiddenItems>
+  <UIRethemedArchitect_HiddenTip>{0} скрыт. Нажмите, чтобы показать их, выцветшие, так что вы можете щелкнуть правой кнопкой мыши, чтобы показать это снова.</UIRethemedArchitect_HiddenTip>
+  <UIRethemedArchitect_HiddenShowingTip>{0} спрятаны, показывая выцветшие. Нажмите правой кнопкой мыши, чтобы показать это снова, или нажмите здесь, чтобы скрыть их все еще раз.</UIRethemedArchitect_HiddenShowingTip>
+  <UIRethemedArchitect_NoHiddenTip>Ничего не скрыто, нажмите ПКМ по карточке и выберите Hide, чтобы вывести ее из каждой категории, поиска и фаворитов.</UIRethemedArchitect_NoHiddenTip>
+  <UIRethemedArchitect_HiddenCardTip>Скрыто. Нажмите ПКМ, чтобы показать снова.</UIRethemedArchitect_HiddenCardTip>
+  <UIRethemedArchitect_AllHidden>Все здесь спрятано ({0}). Нажмите на глаз в строке заголовка, чтобы увидеть его.</UIRethemedArchitect_AllHidden>
+  <UIRethemedArchitect_NewUnlock>Новый</UIRethemedArchitect_NewUnlock>
+  <UIRethemedArchitect_ClickToReveal>Нажмите, чтобы раскрыть</UIRethemedArchitect_ClickToReveal>
+  <UIRethemedArchitect_RevealAll>Показать все ({0})</UIRethemedArchitect_RevealAll>
+  <UIRethemedArchitect_RevealAllTip>Разворачивает каждую новую карту, показанную здесь сразу.</UIRethemedArchitect_RevealAllTip>
+  <UIRethemedArchitect_HoldsNew>Что-то новое, чтобы раскрыть здесь.</UIRethemedArchitect_HoldsNew>
+  <UIRethemedArchitect_Details>Подробности</UIRethemedArchitect_Details>
+  <UIRethemedArchitect_DetailsHint>Наведите курсор на карточку, чтобы увидеть ее детали.</UIRethemedArchitect_DetailsHint>
+  <UIRethemedArchitect_Cost>Стоимость</UIRethemedArchitect_Cost>
+  <UIRethemedArchitect_CostTip>Нуждается в {0} {1}; в колонии хранится {2}.</UIRethemedArchitect_CostTip>
+  <UIRethemedArchitect_CostUncountedTip>Требуется {0} {1}.</UIRethemedArchitect_CostUncountedTip>
+  <UIRethemedArchitect_Short>Короткий</UIRethemedArchitect_Short>
+  <UIRethemedArchitect_ShortOther>Коротко: попробуйте другой</UIRethemedArchitect_ShortOther>
+  <UIRethemedArchitect_StockNone>Недостаточно, чтобы построить его в любом материале.</UIRethemedArchitect_StockNone>
+  <UIRethemedArchitect_StockOther>Не достаточно, чтобы построить его как подобранный, но достаточно в другом материале или виде.</UIRethemedArchitect_StockOther>
+  <UIRethemedArchitect_Building>Здание</UIRethemedArchitect_Building>
+  <UIRethemedArchitect_Needs>Потребности</UIRethemedArchitect_Needs>
+  <UIRethemedArchitect_AllMet>Встретились все</UIRethemedArchitect_AllMet>
+  <UIRethemedArchitect_Missing>Пропавший</UIRethemedArchitect_Missing>
+  <UIRethemedArchitect_Use>Использовать</UIRethemedArchitect_Use>
+  <UIRethemedArchitect_PowerUse>Использование энергии</UIRethemedArchitect_PowerUse>
+  <UIRethemedArchitect_PowerUseTip>Сколько энергии он получает от своей сети, пока она работает.</UIRethemedArchitect_PowerUseTip>
+  <UIRethemedArchitect_PowerOutput>Мощность</UIRethemedArchitect_PowerOutput>
+  <UIRethemedArchitect_PowerOutputTip>Сколько энергии он добавляет к своей сети в лучшем случае.</UIRethemedArchitect_PowerOutputTip>
+  <UIRethemedArchitect_Researched>Исследованный</UIRethemedArchitect_Researched>
+  <UIRethemedArchitect_NotResearched>Не исследовано</UIRethemedArchitect_NotResearched>
+  <UIRethemedArchitect_OpenResearchTip>Нажмите, чтобы открыть его в вкладке исследования.</UIRethemedArchitect_OpenResearchTip>
+  <UIRethemedArchitect_SkillTip>Нужен {0} {1}, лучше всего {2}, {3}.</UIRethemedArchitect_SkillTip>
+  <UIRethemedArchitect_SkillNoneTip>Для строительства требуется навык {0} уровня {1}. В колонии нет подходящего строителя.</UIRethemedArchitect_SkillNoneTip>
+  <UIRethemedArchitect_SkillWorkTip>Он построен как работа {0}, так что только колонисты, которые делают {0}, считают.</UIRethemedArchitect_SkillWorkTip>
+  <UIRethemedArchitect_Chip_Disabled>Не могу использовать</UIRethemedArchitect_Chip_Disabled>
+  <UIRethemedArchitect_Chip_Material>Материал</UIRethemedArchitect_Chip_Material>
+  <UIRethemedArchitect_Chip_MaterialTip>Он построен из {0}, если вы не выберете другой, когда нажмете на него.</UIRethemedArchitect_Chip_MaterialTip>
+  <UIRethemedArchitect_Chip_HotKeyTip>Нажмите {0}, пока показано, что он выбрал его.</UIRethemedArchitect_Chip_HotKeyTip>
+  <UIRethemedArchitect_RotateLeft>Поворот налево</UIRethemedArchitect_RotateLeft>
+  <UIRethemedArchitect_RotateRight>Повернуть направо</UIRethemedArchitect_RotateRight>
+  <UIRethemedArchitect_Facing>Обращенный</UIRethemedArchitect_Facing>
+  <UIRethemedArchitect_FacingTip>В какую сторону он будет смотреть, когда вы его поместите. Поверните его кнопками, их ключами или щелчком средней кнопки мыши.</UIRethemedArchitect_FacingTip>
+  <UIRethemedArchitect_DrawStyle>Стиль рисования</UIRethemedArchitect_DrawStyle>
+  <UIRethemedArchitect_StyleListTip>Форма, которую ты вытаскиваешь на карту. Нажмите на весь список.</UIRethemedArchitect_StyleListTip>
+  <UIRethemedArchitect_PreviousStyle>Предыдущий стиль</UIRethemedArchitect_PreviousStyle>
+  <UIRethemedArchitect_NextStyle>Следующий стиль</UIRethemedArchitect_NextStyle>
+  <UIRethemedArchitect_MaterialFor>Постройте {0} из...</UIRethemedArchitect_MaterialFor>
+  <UIRethemedArchitect_Material>Материал</UIRethemedArchitect_Material>
+  <UIRethemedArchitect_MaterialOrderTip>Нажмите для собственного заказа меню.</UIRethemedArchitect_MaterialOrderTip>
+  <UIRethemedArchitect_StockColumn>Потребность / Need</UIRethemedArchitect_StockColumn>
+  <UIRethemedArchitect_StockTip>Сколько ему нужно каждого материала, против того, что колония сохранила.</UIRethemedArchitect_StockTip>
+  <UIRethemedArchitect_SortHeadingTip>Нажмите, чтобы отсортировать это, снова обратить вспять, и снова для заказа ванили. Лучший в каждой колонке зеленый.</UIRethemedArchitect_SortHeadingTip>
+  <UIRethemedArchitect_Kind>Тип</UIRethemedArchitect_Kind>
+  <UIRethemedArchitect_ChoiceSearchHint>Поиск...</UIRethemedArchitect_ChoiceSearchHint>
+  <UIRethemedArchitect_NoChoices>Ничто не совпадает с поиском.</UIRethemedArchitect_NoChoices>
+  <UIRethemedArchitect_PickColour>Выберите цвет</UIRethemedArchitect_PickColour>
+  <UIRethemedArchitect_NotEnough>Хранится недостаточно: {0} короткий.</UIRethemedArchitect_NotEnough>
+  <UIRethemedArchitect_ManageAreasTip>Сделайте, переименуйте, перекрасьте и удалите области, которые вы можете назначить колонистам.</UIRethemedArchitect_ManageAreasTip>
+  <UIRethemedArchitect_Help>Помогите</UIRethemedArchitect_Help>
+  <UIRethemedArchitect_HelpTip>Как пользоваться вкладкой.</UIRethemedArchitect_HelpTip>
+  <UIRethemedArchitect_HelpTitle>Архитектурная помощь</UIRethemedArchitect_HelpTitle>
+  <UIRethemedArchitect_Help_FoldTip>Нажмите, чтобы свернуть или развернуть.</UIRethemedArchitect_Help_FoldTip>
+  <UIRethemedArchitect_Help_PageCards>Карточки</UIRethemedArchitect_Help_PageCards>
+  <UIRethemedArchitect_Help_PageCategories>Категории</UIRethemedArchitect_Help_PageCategories>
+  <UIRethemedArchitect_Help_PageFind>Поиск и сортировка</UIRethemedArchitect_Help_PageFind>
+  <UIRethemedArchitect_Help_PageDetails>Подробности</UIRethemedArchitect_Help_PageDetails>
+  <UIRethemedArchitect_Help_PageDial>Круговое меню избранного</UIRethemedArchitect_Help_PageDial>
+  <UIRethemedArchitect_Help_PageGeneral>Генерал</UIRethemedArchitect_Help_PageGeneral>
+  <UIRethemedArchitect_Help_Controls>Контроль</UIRethemedArchitect_Help_Controls>
+  <UIRethemedArchitect_Help_Marks>Что ты видишь</UIRethemedArchitect_Help_Marks>
+  <UIRethemedArchitect_Help_Search>Поиск</UIRethemedArchitect_Help_Search>
+  <UIRethemedArchitect_Help_Sorting>Сортировка</UIRethemedArchitect_Help_Sorting>
+  <UIRethemedArchitect_Help_TitleBar>Название панели</UIRethemedArchitect_Help_TitleBar>
+  <UIRethemedArchitect_Help_Placing>Размещение</UIRethemedArchitect_Help_Placing>
+  <UIRethemedArchitect_Help_Columns>Столбцы</UIRethemedArchitect_Help_Columns>
+  <UIRethemedArchitect_Help_CardClick>ЛКМ</UIRethemedArchitect_Help_CardClick>
+  <UIRethemedArchitect_Help_CardClickDoes>Выберите место. Откройте меню, если у него есть материалы или виды.</UIRethemedArchitect_Help_CardClickDoes>
+  <UIRethemedArchitect_Help_CardRight>ПКМ</UIRethemedArchitect_Help_CardRight>
+  <UIRethemedArchitect_Help_CardRightDoes>Открывает меню.</UIRethemedArchitect_Help_CardRightDoes>
+  <UIRethemedArchitect_Help_CardDialPlace>ПКМ → «Поместить в круговое меню»</UIRethemedArchitect_Help_CardDialPlace>
+  <UIRethemedArchitect_Help_CardDialPlaceDoes>Меняет положение в круговом меню.</UIRethemedArchitect_Help_CardDialPlaceDoes>
+  <UIRethemedArchitect_Help_CardHotkey>Его ключ</UIRethemedArchitect_Help_CardHotkey>
+  <UIRethemedArchitect_Help_CardHotkeyDoes>Выберите его, пока он показан.</UIRethemedArchitect_Help_CardHotkeyDoes>
+  <UIRethemedArchitect_Help_CardReveal>Нажмите на желтую карточку</UIRethemedArchitect_Help_CardReveal>
+  <UIRethemedArchitect_Help_CardRevealDoes>Раскрывает.</UIRethemedArchitect_Help_CardRevealDoes>
+  <UIRethemedArchitect_Help_RevealAll>Раскрыть все</UIRethemedArchitect_Help_RevealAll>
+  <UIRethemedArchitect_Help_RevealAllDoes>Раскрывает каждую новую открытку.</UIRethemedArchitect_Help_RevealAllDoes>
+  <UIRethemedArchitect_Help_Picked>Зеленый лит</UIRethemedArchitect_Help_Picked>
+  <UIRethemedArchitect_Help_PickedDoes>Выбрали место.</UIRethemedArchitect_Help_PickedDoes>
+  <UIRethemedArchitect_Help_OutlineGreen>Зеленый контур</UIRethemedArchitect_Help_OutlineGreen>
+  <UIRethemedArchitect_Help_OutlineGreenDoes>Вы можете построить его.</UIRethemedArchitect_Help_OutlineGreenDoes>
+  <UIRethemedArchitect_Help_OutlineBlue>Голубой контур</UIRethemedArchitect_Help_OutlineBlue>
+  <UIRethemedArchitect_Help_OutlineBlueDoes>Вы можете построить его в другом материале или виде.</UIRethemedArchitect_Help_OutlineBlueDoes>
+  <UIRethemedArchitect_Help_OutlineRed>Красный контур</UIRethemedArchitect_Help_OutlineRed>
+  <UIRethemedArchitect_Help_OutlineRedDoes>Ты не можешь его построить.</UIRethemedArchitect_Help_OutlineRedDoes>
+  <UIRethemedArchitect_Help_BadgeStack>Значок стека</UIRethemedArchitect_Help_BadgeStack>
+  <UIRethemedArchitect_Help_BadgeStackDoes>Есть из чего выбирать.</UIRethemedArchitect_Help_BadgeStackDoes>
+  <UIRethemedArchitect_Help_BadgePalette>Значок палетки</UIRethemedArchitect_Help_BadgePalette>
+  <UIRethemedArchitect_Help_BadgePaletteDoes>Есть материалы, из которых можно выбирать.</UIRethemedArchitect_Help_BadgePaletteDoes>
+  <UIRethemedArchitect_Help_BadgeStar>Желтая звезда</UIRethemedArchitect_Help_BadgeStar>
+  <UIRethemedArchitect_Help_BadgeStarDoes>В избранном.</UIRethemedArchitect_Help_BadgeStarDoes>
+  <UIRethemedArchitect_Help_BadgeLetter>Значок письма</UIRethemedArchitect_Help_BadgeLetter>
+  <UIRethemedArchitect_Help_BadgeLetterDoes>Его горячий ключ.</UIRethemedArchitect_Help_BadgeLetterDoes>
+  <UIRethemedArchitect_Help_ModMark>Цветное кольцо</UIRethemedArchitect_Help_ModMark>
+  <UIRethemedArchitect_Help_ModMarkDoes>Отметка от другого мода. Наведите ее, чтобы увидеть, что это значит.</UIRethemedArchitect_Help_ModMarkDoes>
+  <UIRethemedArchitect_Help_HiddenCard>Увядший с глазом</UIRethemedArchitect_Help_HiddenCard>
+  <UIRethemedArchitect_Help_HiddenCardDoes>Карточка, которую ты спрятал, щелчок правой кнопкой мыши, чтобы показать ее снова.</UIRethemedArchitect_Help_HiddenCardDoes>
+  <UIRethemedArchitect_Help_OrdersColumn>Колонка заказов</UIRethemedArchitect_Help_OrdersColumn>
+  <UIRethemedArchitect_Help_OrdersColumnDoes>Отмена, деконструкция и другие заказы.</UIRethemedArchitect_Help_OrdersColumnDoes>
+  <UIRethemedArchitect_Help_Category>Нажмите на категорию</UIRethemedArchitect_Help_Category>
+  <UIRethemedArchitect_Help_CategoryDoes>Показывает свои карты.</UIRethemedArchitect_Help_CategoryDoes>
+  <UIRethemedArchitect_Help_Group>Нажмите на группу</UIRethemedArchitect_Help_Group>
+  <UIRethemedArchitect_Help_GroupDoes>Открывает и показывает все свои карты.</UIRethemedArchitect_Help_GroupDoes>
+  <UIRethemedArchitect_Help_GroupColumn>Нажмите на группу</UIRethemedArchitect_Help_GroupColumn>
+  <UIRethemedArchitect_Help_GroupColumnDoes>Показывает все свои карты и перечисляет свои категории рядом с ним.</UIRethemedArchitect_Help_GroupColumnDoes>
+  <UIRethemedArchitect_Help_FoldOthers>Откройте что-нибудь</UIRethemedArchitect_Help_FoldOthers>
+  <UIRethemedArchitect_Help_FoldOthersDoes>Сворачивает остальные группы.</UIRethemedArchitect_Help_FoldOthersDoes>
+  <UIRethemedArchitect_Help_Favourites>Избранное</UIRethemedArchitect_Help_Favourites>
+  <UIRethemedArchitect_Help_FavouritesDoes>Твои звездные карточки.</UIRethemedArchitect_Help_FavouritesDoes>
+  <UIRethemedArchitect_Help_Narrow>Нажатие при поиске</UIRethemedArchitect_Help_Narrow>
+  <UIRethemedArchitect_Help_NarrowDoes>Ищите только эту категорию.</UIRethemedArchitect_Help_NarrowDoes>
+  <UIRethemedArchitect_Help_Layout>Макет меню</UIRethemedArchitect_Help_Layout>
+  <UIRethemedArchitect_Help_LayoutDoes>Переименовывать, перемещать, группировать и скрывать кнопки в настройках.</UIRethemedArchitect_Help_LayoutDoes>
+  <UIRethemedArchitect_Help_Count>Номер</UIRethemedArchitect_Help_Count>
+  <UIRethemedArchitect_Help_CountDoes>Сколько карт у него есть, или сколько найдено в поиске.</UIRethemedArchitect_Help_CountDoes>
+  <UIRethemedArchitect_Help_NewGlow>Желтое свечение</UIRethemedArchitect_Help_NewGlow>
+  <UIRethemedArchitect_Help_NewGlowDoes>Что-то новое, чтобы раскрыть.</UIRethemedArchitect_Help_NewGlowDoes>
+  <UIRethemedArchitect_Help_NotListed>Пропавшая категория</UIRethemedArchitect_Help_NotListed>
+  <UIRethemedArchitect_Help_NotListedDoes>В нем пока нечего строить.</UIRethemedArchitect_Help_NotListedDoes>
+  <UIRethemedArchitect_Help_SearchType>Тип</UIRethemedArchitect_Help_SearchType>
+  <UIRethemedArchitect_Help_SearchTypeDoes>Найдены карты по имени.</UIRethemedArchitect_Help_SearchTypeDoes>
+  <UIRethemedArchitect_Help_SearchTypeDescriptions>Тип</UIRethemedArchitect_Help_SearchTypeDescriptions>
+  <UIRethemedArchitect_Help_SearchTypeDescriptionsDoes>Найти карты по имени или описанию.</UIRethemedArchitect_Help_SearchTypeDescriptionsDoes>
+  <UIRethemedArchitect_Help_SearchMod>@word</UIRethemedArchitect_Help_SearchMod>
+  <UIRethemedArchitect_Help_SearchModDoes>Ищите мод-имена, такие как @vanilla.</UIRethemedArchitect_Help_SearchModDoes>
+  <UIRethemedArchitect_Help_SearchEnter>Входить</UIRethemedArchitect_Help_SearchEnter>
+  <UIRethemedArchitect_Help_SearchEnterDoes>Выберите первую найденную карту.</UIRethemedArchitect_Help_SearchEnterDoes>
+  <UIRethemedArchitect_Help_SearchSpace>Космос</UIRethemedArchitect_Help_SearchSpace>
+  <UIRethemedArchitect_Help_SearchSpaceDoes>Приостанавливает игру, пока поиск пуст.</UIRethemedArchitect_Help_SearchSpaceDoes>
+  <UIRethemedArchitect_Help_SortButton>Сортировать кнопку</UIRethemedArchitect_Help_SortButton>
+  <UIRethemedArchitect_Help_SortButtonDoes>Открывает меню сортировки.</UIRethemedArchitect_Help_SortButtonDoes>
+  <UIRethemedArchitect_Help_SortAgain>Снова тот же самый</UIRethemedArchitect_Help_SortAgain>
+  <UIRethemedArchitect_Help_SortAgainDoes>Обратная сторона.</UIRethemedArchitect_Help_SortAgainDoes>
+  <UIRethemedArchitect_Help_SortMore>Больше</UIRethemedArchitect_Help_SortMore>
+  <UIRethemedArchitect_Help_SortMoreDoes>Сортируется по любому другому штату.</UIRethemedArchitect_Help_SortMoreDoes>
+  <UIRethemedArchitect_Help_SortEach>Каждая категория</UIRethemedArchitect_Help_SortEach>
+  <UIRethemedArchitect_Help_SortEachDoes>Сохраняет свой собственный вид.</UIRethemedArchitect_Help_SortEachDoes>
+  <UIRethemedArchitect_Help_SortAll>Один вид</UIRethemedArchitect_Help_SortAll>
+  <UIRethemedArchitect_Help_SortAllDoes>Используется для каждой категории.</UIRethemedArchitect_Help_SortAllDoes>
+  <UIRethemedArchitect_Help_DetailsHover>Повесить карточку</UIRethemedArchitect_Help_DetailsHover>
+  <UIRethemedArchitect_Help_DetailsHoverDoes>Показаны его детали.</UIRethemedArchitect_Help_DetailsHoverDoes>
+  <UIRethemedArchitect_Help_DetailsStar>Звезда</UIRethemedArchitect_Help_DetailsStar>
+  <UIRethemedArchitect_Help_DetailsStarDoes>Добавляет постройку в избранное или убирает из него.</UIRethemedArchitect_Help_DetailsStarDoes>
+  <UIRethemedArchitect_Help_DetailsInfo>Кнопка «Информация»</UIRethemedArchitect_Help_DetailsInfo>
+  <UIRethemedArchitect_Help_DetailsInfoDoes>Открывает свою информационную карту.</UIRethemedArchitect_Help_DetailsInfoDoes>
+  <UIRethemedArchitect_Help_DetailsResearch>Исследовательский ряд</UIRethemedArchitect_Help_DetailsResearch>
+  <UIRethemedArchitect_Help_DetailsResearchDoes>Открывает его на вкладке исследования.</UIRethemedArchitect_Help_DetailsResearchDoes>
+  <UIRethemedArchitect_Help_DetailsBand>Цвет полосы</UIRethemedArchitect_Help_DetailsBand>
+  <UIRethemedArchitect_Help_DetailsBandDoes>Зеленый при сборе, красный, когда его нельзя использовать.</UIRethemedArchitect_Help_DetailsBandDoes>
+  <UIRethemedArchitect_Help_DetailsCost>Красная стоимость</UIRethemedArchitect_Help_DetailsCost>
+  <UIRethemedArchitect_Help_DetailsCostDoes>Хранить недостаточно.</UIRethemedArchitect_Help_DetailsCostDoes>
+  <UIRethemedArchitect_Help_DetailsNeeds>Красная потребность</UIRethemedArchitect_Help_DetailsNeeds>
+  <UIRethemedArchitect_Help_DetailsNeedsDoes>Ни у кого нет навыков, или они не исследованы.</UIRethemedArchitect_Help_DetailsNeedsDoes>
+  <UIRethemedArchitect_Help_DialOpenRight>Открывает круговое меню, если ничего не выделено.</UIRethemedArchitect_Help_DialOpenRight>
+  <UIRethemedArchitect_Help_DialOpenKey>Открывает круговое меню на карте.</UIRethemedArchitect_Help_DialOpenKey>
+  <UIRethemedArchitect_Help_DialPick>Нажмите ЛКМ на сектор</UIRethemedArchitect_Help_DialPick>
+  <UIRethemedArchitect_Help_DialPickDoes>Выбирай.</UIRethemedArchitect_Help_DialPickDoes>
+  <UIRethemedArchitect_Help_DialHold>Держите щелчок</UIRethemedArchitect_Help_DialHold>
+  <UIRethemedArchitect_Help_DialHoldDoes>Пойдем на один, чтобы выбрать его.</UIRethemedArchitect_Help_DialHoldDoes>
+  <UIRethemedArchitect_Help_DialHub>Нажмите на середину</UIRethemedArchitect_Help_DialHub>
+  <UIRethemedArchitect_Help_DialHubDoes>Откройте вкладку Архитектор.</UIRethemedArchitect_Help_DialHubDoes>
+  <UIRethemedArchitect_Help_DialOptions>Справа щелкните клин</UIRethemedArchitect_Help_DialOptions>
+  <UIRethemedArchitect_Help_DialOptionsDoes>Открывает свои варианты.</UIRethemedArchitect_Help_DialOptionsDoes>
+  <UIRethemedArchitect_Help_DialClose>Esc или click away</UIRethemedArchitect_Help_DialClose>
+  <UIRethemedArchitect_Help_DialCloseDoes>Закрывай.</UIRethemedArchitect_Help_DialCloseDoes>
+  <UIRethemedArchitect_Help_DialPlace>Приказ</UIRethemedArchitect_Help_DialPlace>
+  <UIRethemedArchitect_Help_DialPlaceDoes>Начинается сверху и идет по часовой стрелке.</UIRethemedArchitect_Help_DialPlaceDoes>
+  <UIRethemedArchitect_Help_BarHelp>Кнопка «Информация»</UIRethemedArchitect_Help_BarHelp>
+  <UIRethemedArchitect_Help_BarHelpDoes>Открывает эту помощь.</UIRethemedArchitect_Help_BarHelpDoes>
+  <UIRethemedArchitect_Help_BarEye>Глаз</UIRethemedArchitect_Help_BarEye>
+  <UIRethemedArchitect_Help_BarEyeDoes>Показаны карты, которые ты спрятал.</UIRethemedArchitect_Help_BarEyeDoes>
+  <UIRethemedArchitect_Help_BarOutlines>Кубик</UIRethemedArchitect_Help_BarOutlines>
+  <UIRethemedArchitect_Help_BarOutlinesDoes>Включает или выключает контуры затрат.</UIRethemedArchitect_Help_BarOutlinesDoes>
+  <UIRethemedArchitect_Help_BarStyle>Кисть</UIRethemedArchitect_Help_BarStyle>
+  <UIRethemedArchitect_Help_BarStyleDoes>Выберите стили строительства.</UIRethemedArchitect_Help_BarStyleDoes>
+  <UIRethemedArchitect_Help_BarGear>Гир</UIRethemedArchitect_Help_BarGear>
+  <UIRethemedArchitect_Help_BarGearDoes>Открывает настройки.</UIRethemedArchitect_Help_BarGearDoes>
+  <UIRethemedArchitect_Help_BarClose>X или ESC</UIRethemedArchitect_Help_BarClose>
+  <UIRethemedArchitect_Help_BarCloseDoes>Закрывает вкладку.</UIRethemedArchitect_Help_BarCloseDoes>
+  <UIRethemedArchitect_Help_PlaceStop>Правильно нажмите на карту</UIRethemedArchitect_Help_PlaceStop>
+  <UIRethemedArchitect_Help_PlaceStopDoes>Хватит ставить.</UIRethemedArchitect_Help_PlaceStopDoes>
+  <UIRethemedArchitect_Help_PlaceControls>Бар над окном</UIRethemedArchitect_Help_PlaceControls>
+  <UIRethemedArchitect_Help_PlaceControlsDoes>Вращает или изменяет стиль рисунка.</UIRethemedArchitect_Help_PlaceControlsDoes>
+  <UIRethemedArchitect_Help_PlaceHide>Выбрать что-нибудь</UIRethemedArchitect_Help_PlaceHide>
+  <UIRethemedArchitect_Help_PlaceHideDoes>Скрывает вкладку, пока вы не прекратите размещение.</UIRethemedArchitect_Help_PlaceHideDoes>
+  <UIRethemedArchitect_Help_ColumnsDrag>Перетаскивайте пробел</UIRethemedArchitect_Help_ColumnsDrag>
+  <UIRethemedArchitect_Help_ColumnsDragDoes>Меняет ширину столбцов.</UIRethemedArchitect_Help_ColumnsDragDoes>
+  <UIRethemedArchitect_Help_ColumnsSettings>Ширина колонки</UIRethemedArchitect_Help_ColumnsSettings>
+  <UIRethemedArchitect_Help_ColumnsSettingsDoes>Настройка в настройках.</UIRethemedArchitect_Help_ColumnsSettingsDoes>
+</LanguageData>

@@ -2,13 +2,13 @@
 <ModMetaData>
     <name>[LFS] UI Rethemed - Main Bar</name>
     <author>Lazy Friday Studio</author>
-    <description>A clean, dark restyle of the bottom bar and the controls in the bottom-right corner, matching UI Rethemed - Inspector Tabs.
+    <description>Тёмное оформление нижней панели и элементов управления в правом нижнем углу в стиле UI Rethemed — Inspector Tabs.
 
-- Bottom bar: square icon buttons packed to the left with the menu on the right, the open tab lit green with a honeycomb pattern, and a slim research progress bar.
-- Controls in the bar: the date, weather and temperature as compact readouts, and buttons that open the time speeds and the overlay toggles above the bar. Hotkeys work as usual. An optional FPS and TPS readout can join them.
-- Works on the map and on the world, and buttons other mods add to the bar or the toggles are themed too.
+- Квадратные кнопки со значками слева, меню справа. Открытая вкладка подсвечивается зелёным узором «Соты». Тонкая полоска показывает ход исследований.
+- Дата, погода и температура отображаются компактно. Кнопки скорости игры и слоёв карты открывают панели над нижней полосой. Горячие клавиши работают как обычно. По желанию можно вывести FPS и TPS.
+- Панель работает на карте и на глобусе. Дополнительные кнопки и переключатели из других модов также получают оформление.
 
-Each part can be switched back to vanilla in the mod settings. Needs UI Rethemed - Core, which holds what every UI Rethemed mod shares; its settings turn the animations off.</description>
+Стандартное оформление каждого элемента можно вернуть в настройках. Требуется UI Rethemed — Core. Анимации отключаются в настройках Core.</description>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>

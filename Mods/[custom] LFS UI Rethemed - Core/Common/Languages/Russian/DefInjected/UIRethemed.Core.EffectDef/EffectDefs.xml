@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_VoidMist.label>туман пустоты</UIRethemedCore_VoidMist.label>
+  <UIRethemedCore_VoidMist.description>Черный туман поднимается по бокам, из него выходят пустотные щупальца, черный поворачивается к фиолетовому на кончиках пустоты.</UIRethemedCore_VoidMist.description>
+  <UIRethemedCore_Embers.label>угли</UIRethemedCore_Embers.label>
+  <UIRethemedCore_Embers.description>Янтарь поднимается и мерцает от подножия места, охлаждаясь до красного, когда они идут.</UIRethemedCore_Embers.description>
+  <UIRethemedCore_Motes.label>мотылек</UIRethemedCore_Motes.label>
+  <UIRethemedCore_Motes.description>Мягкие мотыльки света медленно дрейфуют по месту, в цвете темы.</UIRethemedCore_Motes.description>
+  <UIRethemedCore_Stars.label>звезды</UIRethemedCore_Stars.label>
+  <UIRethemedCore_Stars.description>Яркие и тусклые звёзды мерцают и медленно движутся на заднем плане.</UIRethemedCore_Stars.description>
+  <UIRethemedCore_Snow.label>снег</UIRethemedCore_Snow.label>
+  <UIRethemedCore_Snow.description>Снег, падающий через место, дрейфующий и покачивающийся, ближайший хлопает самым большим.</UIRethemedCore_Snow.description>
+</LanguageData>

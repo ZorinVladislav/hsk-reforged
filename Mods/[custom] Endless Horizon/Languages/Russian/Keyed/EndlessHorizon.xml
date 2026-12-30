@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EH_Section_Outside>За пределами карты</EH_Section_Outside>
+  <EH_Enabled>Рисовать ландшафт за краем карты</EH_Enabled>
+  <EH_Enabled_Desc>Чисто визуальный эффект. Карта и сохранение остаются прежними. Если выключить настройку, вернётся обычная граница карты.</EH_Enabled_Desc>
+  <EH_RingWidth>Ширина продолжения ландшафта: {0} кл.</EH_RingWidth>
+  <EH_RingWidth_Desc>Чем шире область, тем дольше она создаётся при загрузке карты и тем больше памяти занимает. Обычно достаточно 52 клеток.</EH_RingWidth_Desc>
+  <EH_Section_Fog>Туман за краем карты</EH_Section_Fog>
+  <EH_Fog>Скрывать дальний край в тумане</EH_Fog>
+  <EH_Fog_Desc>Туман сгущается к дальнему краю области. В туманную и дождливую погоду он подступает ближе.</EH_Fog_Desc>
+  <EH_FogStart>Туман начинается в {0} кл. за краем карты</EH_FogStart>
+  <EH_FogStart_Desc>Меньшее значение скрывает больше ландшафта. Большее значение позволяет увидеть дальше.</EH_FogStart_Desc>
+  <EH_Clouds>Облака в тумане</EH_Clouds>
+  <EH_Clouds_Desc>Облака медленно движутся над ландшафтом. Выключите настройку, если нужен неподвижный туман.</EH_Clouds_Desc>
+  <EH_Section_Drawn>Отрисовка за краем карты</EH_Section_Drawn>
+  <EH_Things>Растения, камни и горы</EH_Things>
+  <EH_Things_Desc>За краем карты видны такие же дикорастущие растения и камни, как на самой карте. Растения одинаково колышутся на ветру. Неизведанные горы остаются под туманом.</EH_Things_Desc>
+  <EH_Snow>Снег</EH_Snow>
+  <EH_Snow_Desc>Снег за пределами карты обновляется с задержкой в несколько секунд.</EH_Snow_Desc>
+  <EH_Lighting>Дневное и ночное освещение</EH_Lighting>
+  <EH_Lighting_Desc>Ландшафт темнеет вместе с небом. Пещеры и участки под горами остаются тёмными.</EH_Lighting_Desc>
+  <EH_Generator>Продолжать генерацию ландшафта</EH_Generator>
+  <EH_Generator_Desc>Воссоздаёт алгоритм генерации по исходному зерну карты, чтобы холмы, почва и скалы продолжались за краем. Если алгоритм изменён другим модом и восстановить ландшафт не удаётся, мод отражает край карты.</EH_Generator_Desc>
+  <EH_Coast>Продолжать береговую линию</EH_Coast>
+  <EH_Coast_Desc>За краем карты моря и озёра продолжаются по контуру, заданному генератором карты.</EH_Coast_Desc>
+  <EH_WaterDepth>Глубина и блики на воде</EH_WaterDepth>
+  <EH_WaterDepth_Desc>Вода за краем карты окрашивается по глубине так же, как внутри карты.</EH_WaterDepth_Desc>
+  <EH_Reset>Восстановить настройки по умолчанию</EH_Reset>
+  <EH_ApplyNote>После закрытия окна ландшафт за краем карты будет построен заново с новыми настройками.</EH_ApplyNote>
+  <EH_DevNote>В сборке для разработчиков есть дополнительные инструменты. Откройте «Режим разработчика → Отладочные действия → Endless Horizon».</EH_DevNote>
+  <EH_Section_Compat>Совместимость (только просмотр)</EH_Section_Compat>
+  <EH_Compat_Detected>Обнаружен</EH_Compat_Detected>
+  <EH_Compat_NotInstalled>Не установлен</EH_Compat_NotInstalled>
+  <EH_Compat_Unrecognized>Не распознан (отключено)</EH_Compat_Unrecognized>
+  <EH_Compat_Failed>Ошибка (отключено до перезапуска)</EH_Compat_Failed>
+  <EH_Compat_Note>Исправление включится, если соответствующий мод активен и его код подходит. Наведите курсор на строку, чтобы узнать причину.</EH_Compat_Note>
+  <EH_Diagnostics_Copy>Скопировать диагностику</EH_Diagnostics_Copy>
+  <EH_Diagnostics_Copied>Диагностика Endless Horizon скопирована в буфер обмена.</EH_Diagnostics_Copied>
+  <EH_Diagnostics_Note>Если заметили проблему, откройте это окно на нужной карте. Нажмите «Скопировать диагностику» и приложите текст к сообщению об ошибке.</EH_Diagnostics_Note>
+</LanguageData>
