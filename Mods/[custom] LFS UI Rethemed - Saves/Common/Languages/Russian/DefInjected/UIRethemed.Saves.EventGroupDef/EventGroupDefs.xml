@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedSaves_Raids.label>рейды и угрозы</UIRethemedSaves_Raids.label>
+  <UIRethemedSaves_Raids.description>Рейды, засады, механоиды, побеги заключённых и другие нападения.</UIRethemedSaves_Raids.description>
+  <UIRethemedSaves_Animals.label>животные и насекомые</UIRethemedSaves_Animals.label>
+  <UIRethemedSaves_Animals.description>Нападения и появление диких животных, приручение и ульи насекомых.</UIRethemedSaves_Animals.description>
+  <UIRethemedSaves_Weather.label>погода и условия</UIRethemedSaves_Weather.label>
+  <UIRethemedSaves_Weather.description>Погода, психические гулы, психическое успокоение и другие условия на карте и их влияние на посевы.</UIRethemedSaves_Weather.description>
+  <UIRethemedSaves_Health.label>болезни и здоровье</UIRethemedSaves_Health.label>
+  <UIRethemedSaves_Health.description>Болезни, инфаркты, другие состояния здоровья и неудачные операции.</UIRethemedSaves_Health.description>
+  <UIRethemedSaves_Colonists.label>колонисты</UIRethemedSaves_Colonists.label>
+  <UIRethemedSaves_Colonists.description>Качественные изделия, вдохновение, нервные срывы, развитие пси-связи и получение титулов.</UIRethemedSaves_Colonists.description>
+  <UIRethemedSaves_Family.label>любовь и семья</UIRethemedSaves_Family.label>
+  <UIRethemedSaves_Family.description>Отношения, свадьбы и расставания, рождение детей, дни рождения и взросление.</UIRethemedSaves_Family.description>
+  <UIRethemedSaves_Joiners.label>новые участники и завербованные</UIRethemedSaves_Joiners.label>
+  <UIRethemedSaves_Joiners.description>Прибытие странников и беженцев, вербовка и порабощение заключённых.</UIRethemedSaves_Joiners.description>
+  <UIRethemedSaves_Visitors.label>гости и торговля</UIRethemedSaves_Visitors.label>
+  <UIRethemedSaves_Visitors.description>Прибытие торговцев, гостей и союзников.</UIRethemedSaves_Visitors.description>
+  <UIRethemedSaves_Finds.label>находки и ресурсы</UIRethemedSaves_Finds.label>
+  <UIRethemedSaves_Finds.description>Грузовые капсулы, метеориты, обломки кораблей и появление редких растений.</UIRethemedSaves_Finds.description>
+  <UIRethemedSaves_Factions.label>фракции и задания</UIRethemedSaves_Factions.label>
+  <UIRethemedSaves_Factions.description>Улучшение или ухудшение отношений с фракциями, завершение заданий.</UIRethemedSaves_Factions.description>
+  <UIRethemedSaves_Rituals.label>ритуалы и собрания</UIRethemedSaves_Rituals.label>
+  <UIRethemedSaves_Rituals.description>Исход ритуалов и церемоний, праздники и обращение колонистов в другую идеолигию.</UIRethemedSaves_Rituals.description>
+  <UIRethemedSaves_Anomaly.label>аномалия</UIRethemedSaves_Anomaly.label>
+  <UIRethemedSaves_Anomaly.description>Сущности, пустота и другие события дополнения Anomaly.</UIRethemedSaves_Anomaly.description>
+  <UIRethemedSaves_Other.label>прочее</UIRethemedSaves_Other.label>
+  <UIRethemedSaves_Other.description>Короткие замыкания и другие события, которые не относятся к остальным группам.</UIRethemedSaves_Other.description>
+</LanguageData>

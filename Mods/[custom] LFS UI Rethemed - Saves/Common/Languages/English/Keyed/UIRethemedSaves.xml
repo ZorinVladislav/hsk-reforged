@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <UIRethemedSaves_ModName>UI Rethemed - Saves</UIRethemedSaves_ModName>
+    <UIRethemedSaves_WindowPart>The save and load windows</UIRethemedSaves_WindowPart>
+    <UIRethemedSaves_MismatchPart>The mods mismatch window</UIRethemedSaves_MismatchPart>
+    <UIRethemedSaves_MessagesPart>The message boxes its windows open</UIRethemedSaves_MessagesPart>
+
+    <!-- Copying from RimSaves, asked once -->
+    <UIRethemedSaves_CopyTitle>From RimSaves</UIRethemedSaves_CopyTitle>
+    <UIRethemedSaves_CopyText>RimSaves' folder holds pictures and notes for {0} saves. Copy them to this mod's own folder so those saves keep them?\n\nThis mod keeps its own from now on, and RimSaves' folder is left as it is. This is asked once here. The mod's settings can ask again.</UIRethemedSaves_CopyText>
+    <UIRethemedSaves_CopyYes>Copy them</UIRethemedSaves_CopyYes>
+    <UIRethemedSaves_CopyNo>Don't copy</UIRethemedSaves_CopyNo>
+    <UIRethemedSaves_Copying>Copying RimSaves' pictures and notes</UIRethemedSaves_Copying>
+    <UIRethemedSaves_Copied>Copied the pictures and notes of {0} saves from RimSaves.</UIRethemedSaves_Copied>
+    <UIRethemedSaves_CopiedSome>Copied the pictures and notes of {0} saves from RimSaves. {1} files couldn't be copied. The log says why.</UIRethemedSaves_CopiedSome>
+
+    <!-- Title bar -->
+    <UIRethemedSaves_SaveTitle>Save game</UIRethemedSaves_SaveTitle>
+    <UIRethemedSaves_LoadTitle>Load game</UIRethemedSaves_LoadTitle>
+    <UIRethemedSaves_SearchHint>Search saves</UIRethemedSaves_SearchHint>
+    <UIRethemedSaves_Found>{0} found</UIRethemedSaves_Found>
+    <UIRethemedSaves_SortBy>Sort by</UIRethemedSaves_SortBy>
+    <UIRethemedSaves_SortTip>How the saves are listed. Click a heading over the list to sort by it too.</UIRethemedSaves_SortTip>
+    <UIRethemedSaves_SortName>Name</UIRethemedSaves_SortName>
+    <UIRethemedSaves_SortDate>Date</UIRethemedSaves_SortDate>
+    <UIRethemedSaves_SortSize>Size</UIRethemedSaves_SortSize>
+
+    <!-- Categories -->
+    <UIRethemedSaves_Folders>Categories</UIRethemedSaves_Folders>
+    <UIRethemedSaves_FolderButtonTip>The category that's open. New saves go in it. Click to open another, or to make, rename or delete one.</UIRethemedSaves_FolderButtonTip>
+    <UIRethemedSaves_DefaultFolder>Default</UIRethemedSaves_DefaultFolder>
+    <UIRethemedSaves_DefaultStays>The Default category is always there. It can't be renamed or deleted.</UIRethemedSaves_DefaultStays>
+    <UIRethemedSaves_NewFolder>New category</UIRethemedSaves_NewFolder>
+    <UIRethemedSaves_NewFolderTip>Make a category to keep a colony's saves apart from the rest. New saves go in the category that's open.</UIRethemedSaves_NewFolderTip>
+    <UIRethemedSaves_RenameFolder>Rename category</UIRethemedSaves_RenameFolder>
+    <UIRethemedSaves_DeleteFolder>Delete category</UIRethemedSaves_DeleteFolder>
+    <UIRethemedSaves_DeleteFolderTip>Delete this category and every save in it. It asks first.</UIRethemedSaves_DeleteFolderTip>
+    <UIRethemedSaves_ConfirmDeleteFolder>Delete the category {0} and the {1} saves in it? This can't be undone.</UIRethemedSaves_ConfirmDeleteFolder>
+
+    <!-- The list -->
+    <UIRethemedSaves_Saves>Saves</UIRethemedSaves_Saves>
+    <UIRethemedSaves_SaveCount>{0} saves</UIRethemedSaves_SaveCount>
+    <UIRethemedSaves_NoSaves>No saves in this category yet.</UIRethemedSaves_NoSaves>
+    <UIRethemedSaves_NoneFound>No saves match the search.</UIRethemedSaves_NoneFound>
+    <UIRethemedSaves_PickAll>Pick every save shown</UIRethemedSaves_PickAll>
+    <UIRethemedSaves_PickNone>Unpick them all</UIRethemedSaves_PickNone>
+    <UIRethemedSaves_PickTip>Pick this save to move or delete it with others</UIRethemedSaves_PickTip>
+    <UIRethemedSaves_SaveMenu>More</UIRethemedSaves_SaveMenu>
+    <UIRethemedSaves_ListKeysTip>Up and down pick the save above or below. Loading, Enter loads the picked save. Delete deletes it, and asks first.</UIRethemedSaves_ListKeysTip>
+    <UIRethemedSaves_SaveMenuTip>Rename, copy or move this save, or bring back a backup. Right click the row for the same. Loading, a double click on the row loads it.</UIRethemedSaves_SaveMenuTip>
+    <UIRethemedSaves_OneAutosave>1 autosave</UIRethemedSaves_OneAutosave>
+    <UIRethemedSaves_Autosaves>{0} autosaves</UIRethemedSaves_Autosaves>
+    <UIRethemedSaves_AutosavesOpenTip>The game's autosaves of this colony. Click to open.</UIRethemedSaves_AutosavesOpenTip>
+    <UIRethemedSaves_AutosavesCloseTip>The game's autosaves of this colony. Click to collapse.</UIRethemedSaves_AutosavesCloseTip>
+    <UIRethemedSaves_RenameSave>Rename save</UIRethemedSaves_RenameSave>
+    <UIRethemedSaves_CopySave>Copy save</UIRethemedSaves_CopySave>
+    <UIRethemedSaves_MoveTo>Move to</UIRethemedSaves_MoveTo>
+    <UIRethemedSaves_NoOtherFolder>There's no other category yet. Make one with New category.</UIRethemedSaves_NoOtherFolder>
+    <UIRethemedSaves_DeleteSave>Delete save</UIRethemedSaves_DeleteSave>
+    <UIRethemedSaves_PickedCount>{0} picked</UIRethemedSaves_PickedCount>
+    <UIRethemedSaves_ClearPicks>Clear</UIRethemedSaves_ClearPicks>
+    <UIRethemedSaves_ClearPicksTip>Unpick every save.</UIRethemedSaves_ClearPicksTip>
+    <UIRethemedSaves_DeletePicked>Delete</UIRethemedSaves_DeletePicked>
+    <UIRethemedSaves_DeletePickedTip>Delete every picked save. It asks first.</UIRethemedSaves_DeletePickedTip>
+    <UIRethemedSaves_ConfirmDeletePicked>Delete the {0} picked saves? This can't be undone.</UIRethemedSaves_ConfirmDeletePicked>
+    <UIRethemedSaves_MovePickedTip>Move every picked save to another category.</UIRethemedSaves_MovePickedTip>
+    <UIRethemedSaves_Moved>Moved {0} saves to {1}.</UIRethemedSaves_Moved>
+    <UIRethemedSaves_MovedRenamed>{0} had a name a save there already had, so a number was added to it.</UIRethemedSaves_MovedRenamed>
+    <UIRethemedSaves_Backups>Backups</UIRethemedSaves_Backups>
+    <UIRethemedSaves_BackupsTip>Bring back this save as it was before it was saved over. It comes back as a new save beside this one.</UIRethemedSaves_BackupsTip>
+    <UIRethemedSaves_NoBackups>No backups yet. One is kept each time this save is saved over from the save window.</UIRethemedSaves_NoBackups>
+    <UIRethemedSaves_RestoreTip>Bring this back as a new save in the same category.</UIRethemedSaves_RestoreTip>
+    <UIRethemedSaves_Restored>Brought back as {0}.</UIRethemedSaves_Restored>
+    <UIRethemedSaves_BackupName>{0} backup {1}</UIRethemedSaves_BackupName>
+
+    <!-- The stage -->
+    <UIRethemedSaves_PickASave>Pick a save to see its colony.</UIRethemedSaves_PickASave>
+    <UIRethemedSaves_NoColonists>No colonists noted for this save yet. They show here once it has been loaded or saved again.</UIRethemedSaves_NoColonists>
+    <UIRethemedSaves_NoStagePicture>No preview of this save yet. It gets one once it has been loaded or saved again.</UIRethemedSaves_NoStagePicture>
+    <UIRethemedSaves_MoreColonists>+{0} more</UIRethemedSaves_MoreColonists>
+    <UIRethemedSaves_Ideo>Ideoligion</UIRethemedSaves_Ideo>
+
+    <!-- Preview and details -->
+    <UIRethemedSaves_Details>Details</UIRethemedSaves_Details>
+    <UIRethemedSaves_PickForDetails>Pick a save to see its details.</UIRethemedSaves_PickForDetails>
+    <UIRethemedSaves_NoPicture>No preview</UIRethemedSaves_NoPicture>
+    <UIRethemedSaves_NoPictureTip>A small picture of the screen is taken when a game is saved or loaded. Load this save once and it will have one.</UIRethemedSaves_NoPictureTip>
+    <UIRethemedSaves_SeePicture>See preview</UIRethemedSaves_SeePicture>
+    <UIRethemedSaves_SeePictureTip>Click to see it bigger.</UIRethemedSaves_SeePictureTip>
+    <UIRethemedSaves_SaveCard>Save</UIRethemedSaves_SaveCard>
+    <UIRethemedSaves_Folder>Category</UIRethemedSaves_Folder>
+    <UIRethemedSaves_Saved>Saved</UIRethemedSaves_Saved>
+    <UIRethemedSaves_Version>Version</UIRethemedSaves_Version>
+    <UIRethemedSaves_Size>Size</UIRethemedSaves_Size>
+    <UIRethemedSaves_NoNotes>Nothing more is known about this save yet. Its colony, storyteller and last events are noted the next time it's saved or loaded.</UIRethemedSaves_NoNotes>
+    <UIRethemedSaves_ColonyCard>Colony</UIRethemedSaves_ColonyCard>
+    <UIRethemedSaves_Faction>Faction</UIRethemedSaves_Faction>
+    <UIRethemedSaves_Colonists>Colonists</UIRethemedSaves_Colonists>
+    <UIRethemedSaves_Colonies>Colonies</UIRethemedSaves_Colonies>
+    <UIRethemedSaves_Wealth>Wealth</UIRethemedSaves_Wealth>
+    <UIRethemedSaves_GameDate>Date</UIRethemedSaves_GameDate>
+    <UIRethemedSaves_PlayTime>Time played</UIRethemedSaves_PlayTime>
+    <UIRethemedSaves_GameCard>Game</UIRethemedSaves_GameCard>
+    <UIRethemedSaves_Storyteller>Storyteller</UIRethemedSaves_Storyteller>
+    <UIRethemedSaves_Difficulty>Difficulty</UIRethemedSaves_Difficulty>
+    <UIRethemedSaves_Scenario>Scenario</UIRethemedSaves_Scenario>
+    <UIRethemedSaves_Seed>Seed</UIRethemedSaves_Seed>
+    <UIRethemedSaves_Mods>Mods</UIRethemedSaves_Mods>
+    <UIRethemedSaves_ModsSame>Same as now</UIRethemedSaves_ModsSame>
+    <UIRethemedSaves_ModsSameRow>Same mods as now</UIRethemedSaves_ModsSameRow>
+    <UIRethemedSaves_ModsSameTip>This save was made with the mods running now, in the same order, so it loads without a word about mods.</UIRethemedSaves_ModsSameTip>
+    <UIRethemedSaves_MovedChipTip>In the save and running now, but in another place in the order. Most mods don't mind the order, but some must load before or after others.</UIRethemedSaves_MovedChipTip>
+    <UIRethemedSaves_ModMissingTip>This save was made with this mod, but it isn't loaded now. What it added to the game may be lost when the save loads.</UIRethemedSaves_ModMissingTip>
+    <UIRethemedSaves_ModAddedTip>This mod is loaded now, but the save was made without it. Most mods can join a game already going, but not all.</UIRethemedSaves_ModAddedTip>
+    <UIRethemedSaves_MoreMods>+{0} more</UIRethemedSaves_MoreMods>
+    <UIRethemedSaves_HistoryCount>{0} saves</UIRethemedSaves_HistoryCount>
+    <UIRethemedSaves_HistoryPlace>{0} of {1}</UIRethemedSaves_HistoryPlace>
+    <UIRethemedSaves_HistoryPickTip>Click to pick this save.</UIRethemedSaves_HistoryPickTip>
+    <UIRethemedSaves_EventsCard>Last events</UIRethemedSaves_EventsCard>
+
+    <!-- Footer -->
+    <UIRethemedSaves_ShowFiles>Show files</UIRethemedSaves_ShowFiles>
+    <UIRethemedSaves_ShowFilesTip>Open the game's saves folder on your computer. There, a save in a category is named after its category, then #§#, then its own name.</UIRethemedSaves_ShowFilesTip>
+    <UIRethemedSaves_NameHint>Name</UIRethemedSaves_NameHint>
+    <UIRethemedSaves_PickToLoad>Pick a save to load.</UIRethemedSaves_PickToLoad>
+    <UIRethemedSaves_CountNote>{0} saves, {1}</UIRethemedSaves_CountNote>
+    <UIRethemedSaves_PickedNote>{0} picked, {1}</UIRethemedSaves_PickedNote>
+
+    <!-- Names -->
+    <UIRethemedSaves_NeedFolderName>The category needs a name.</UIRethemedSaves_NeedFolderName>
+    <UIRethemedSaves_FolderNameLong>A category's name can be {0} letters long at most.</UIRethemedSaves_FolderNameLong>
+    <UIRethemedSaves_FolderExists>There's already a category called {0}.</UIRethemedSaves_FolderExists>
+    <UIRethemedSaves_SaveNameLong>A save's name can be {0} letters long at most.</UIRethemedSaves_SaveNameLong>
+    <UIRethemedSaves_SaveExists>There's already a save called {0} in this category.</UIRethemedSaves_SaveExists>
+    <UIRethemedSaves_NameBadLetters>That name has letters a file name can't have.</UIRethemedSaves_NameBadLetters>
+    <UIRethemedSaves_Problem>That couldn't be done on the disk. The log says why.</UIRethemedSaves_Problem>
+
+    <!-- Quicksaves -->
+    <UIRethemedSaves_CantSaveNow>The game can't be saved right now.</UIRethemedSaves_CantSaveNow>
+    <UIRethemedSaves_SaveAndQuitFailed>The game couldn't be saved, so it wasn't quit. The log says why.</UIRethemedSaves_SaveAndQuitFailed>
+    <UIRethemedSaves_SaveAndQuitTip>Saves under the name typed, then quits.</UIRethemedSaves_SaveAndQuitTip>
+    <UIRethemedSaves_NoQuicksave>There's no quicksave in this category to load.</UIRethemedSaves_NoQuicksave>
+    <UIRethemedSaves_NoQuickloadCommitment>Quickload is off in commitment mode.</UIRethemedSaves_NoQuickloadCommitment>
+
+    <!-- Mods mismatch -->
+    <UIRethemedSaves_MovedMods>Moved mods</UIRethemedSaves_MovedMods>
+    <UIRethemedSaves_UnchangedMods>Unchanged mods</UIRethemedSaves_UnchangedMods>
+    <UIRethemedSaves_AddedColumnTip>Running now, but the save was made without them. Most mods can join a game already going, but not all.</UIRethemedSaves_AddedColumnTip>
+    <UIRethemedSaves_MissingColumnTip>The save was made with them, but they aren't running now. What they added to the game may be lost when the save loads.</UIRethemedSaves_MissingColumnTip>
+    <UIRethemedSaves_MovedColumnTip>In the save and running now, but in another place in the order. Each one's tip says where it was. Most mods don't mind the order, but some must load before or after others.</UIRethemedSaves_MovedColumnTip>
+    <UIRethemedSaves_UnchangedColumnTip>In the save and running now, in the same order as the save had them.</UIRethemedSaves_UnchangedColumnTip>
+    <UIRethemedSaves_ModMovedTip>This mod is in another place in the order than when the save was made.</UIRethemedSaves_ModMovedTip>
+    <UIRethemedSaves_MovedWas>It was {0} in the save, after {1}.</UIRethemedSaves_MovedWas>
+    <UIRethemedSaves_MovedWasFirst>It was first in the save.</UIRethemedSaves_MovedWasFirst>
+    <UIRethemedSaves_MovedNow>It's {0} now, after {1}.</UIRethemedSaves_MovedNow>
+    <UIRethemedSaves_MovedNowFirst>It's first now.</UIRethemedSaves_MovedNowFirst>
+    <UIRethemedSaves_ModInstalled>It's installed but turned off. {0} turns it back on.</UIRethemedSaves_ModInstalled>
+    <UIRethemedSaves_ModNotInstalled>It isn't installed, so it can't be turned back on until it is.</UIRethemedSaves_ModNotInstalled>
+    <UIRethemedSaves_GoBackTip>Close this and don't load the save. Escape does the same.</UIRethemedSaves_GoBackTip>
+    <UIRethemedSaves_SaveModListTip>Save the mods running now as a mod list, to load again from the game's mod manager.</UIRethemedSaves_SaveModListTip>
+    <UIRethemedSaves_LoadSaveModsTip>Turn on the save's mods in the save's order and restart the game with them. It asks first.</UIRethemedSaves_LoadSaveModsTip>
+    <UIRethemedSaves_LoadAnywayTip>Load the save with the mods running now. Enter does the same.</UIRethemedSaves_LoadAnywayTip>
+
+    <!-- Settings -->
+    <UIRethemedSaves_Settings_On>On</UIRethemedSaves_Settings_On>
+    <UIRethemedSaves_Settings_Off>Off</UIRethemedSaves_Settings_Off>
+    <UIRethemedSaves_Settings_Windows>Themed save windows</UIRethemedSaves_Settings_Windows>
+    <UIRethemedSaves_Settings_WindowsTip>Draw the game's save and load windows in the theme, with categories, search and details. Off, they're the game's own, and categories, quicksaves and pictures still work.</UIRethemedSaves_Settings_WindowsTip>
+    <UIRethemedSaves_Settings_OtherMods>These mods also patch the save and load windows, so what they add there may not show in the themed windows. {0}</UIRethemedSaves_Settings_OtherMods>
+    <UIRethemedSaves_Settings_Mismatch>Themed mods mismatch</UIRethemedSaves_Settings_Mismatch>
+    <UIRethemedSaves_Settings_MismatchTip>Draw the window the game shows before loading a save made with other mods in the theme, with the mods that moved in a column of their own. Off, it's the game's own.</UIRethemedSaves_Settings_MismatchTip>
+    <UIRethemedSaves_Settings_MismatchOtherMods>These mods also patch the mods mismatch window, so what they add there may not show in the themed window. {0}</UIRethemedSaves_Settings_MismatchOtherMods>
+
+    <UIRethemedSaves_Settings_WindowCard>Window</UIRethemedSaves_Settings_WindowCard>
+    <UIRethemedSaves_Settings_WindowHint>What the save and load windows show.</UIRethemedSaves_Settings_WindowHint>
+    <UIRethemedSaves_Settings_Details>Save details</UIRethemedSaves_Settings_Details>
+    <UIRethemedSaves_Settings_DetailsTip>Show the picked save's details on the right, with its preview over them while its colonists are on the stage. Off, the stage takes the room.</UIRethemedSaves_Settings_DetailsTip>
+    <UIRethemedSaves_Settings_Pictures>Save previews</UIRethemedSaves_Settings_Pictures>
+    <UIRethemedSaves_Settings_PicturesTip>Take a small square picture of the screen each time a game is saved or loaded, about 35 KB, to show with the save. Windows are left out of it.</UIRethemedSaves_Settings_PicturesTip>
+    <UIRethemedSaves_Settings_StageColonists>Colonists on the stage</UIRethemedSaves_Settings_StageColonists>
+    <UIRethemedSaves_Settings_StageColonistsTip>Show the save's colonists in the middle of the window, as the game drew them when it was saved, so faces, bodies and clothes from your mods show too. Their pictures, a few hundred KB a save, are kept beside your saves, never in them. Off, the middle shows the save's preview instead.</UIRethemedSaves_Settings_StageColonistsTip>
+    <UIRethemedSaves_Settings_Idle>Idle colonists</UIRethemedSaves_Settings_Idle>
+    <UIRethemedSaves_Settings_IdleTip>The colonists in the middle of the window breathe and look around now and then. They stand still while animations are off in UI Rethemed - Core.</UIRethemedSaves_Settings_IdleTip>
+    <UIRethemedSaves_Settings_FoldAutosaves>Fold autosaves</UIRethemedSaves_Settings_FoldAutosaves>
+    <UIRethemedSaves_Settings_FoldAutosavesTip>Lists each autosave under the save of its colony. They stay folded until opened.</UIRethemedSaves_Settings_FoldAutosavesTip>
+    <UIRethemedSaves_Settings_FocusSearch>Type to search</UIRethemedSaves_Settings_FocusSearch>
+    <UIRethemedSaves_Settings_FocusSearchTip>The load window opens with the search ready to type in.</UIRethemedSaves_Settings_FocusSearchTip>
+    <UIRethemedSaves_Settings_UniqueSaves>New save names</UIRethemedSaves_Settings_UniqueSaves>
+    <UIRethemedSaves_Settings_UniqueSavesTip>The save window suggests a name no save has yet, so saving never replaces an old save. Off, as in the game, it suggests the colony's own save and saving replaces it.</UIRethemedSaves_Settings_UniqueSavesTip>
+
+    <UIRethemedSaves_Settings_AutosavesCard>Autosaves</UIRethemedSaves_Settings_AutosavesCard>
+    <UIRethemedSaves_Settings_AutosavesHint>How often the game autosaves and how many it keeps are in the game's own options. Autosaves go in the category that's open.</UIRethemedSaves_Settings_AutosavesHint>
+    <UIRethemedSaves_Settings_NoAutosaves>No autosaves</UIRethemedSaves_Settings_NoAutosaves>
+    <UIRethemedSaves_Settings_NoAutosavesTip>Turn the game's autosaves off. Quicksaves and saves made on events still happen.</UIRethemedSaves_Settings_NoAutosavesTip>
+
+    <UIRethemedSaves_Settings_BackupsCard>Backups</UIRethemedSaves_Settings_BackupsCard>
+    <UIRethemedSaves_Settings_BackupsHint>Saving over a save from the save window keeps the old one, to bring back from the save's menu. Quicksaves, autosaves and event saves take turns on purpose, so they aren't kept.</UIRethemedSaves_Settings_BackupsHint>
+    <UIRethemedSaves_Settings_Backups>Keep backups</UIRethemedSaves_Settings_Backups>
+    <UIRethemedSaves_Settings_BackupsTip>Before a save is saved over, keep a copy of it with its preview and notes. Its menu brings the copy back as a new save.</UIRethemedSaves_Settings_BackupsTip>
+    <UIRethemedSaves_Settings_BackupsKept>Backups kept</UIRethemedSaves_Settings_BackupsKept>
+    <UIRethemedSaves_Settings_BackupsKeptTip>How many backups of each save are kept. Past that, the oldest is deleted. Deleting a save deletes its backups too.</UIRethemedSaves_Settings_BackupsKeptTip>
+
+    <UIRethemedSaves_Settings_RimSavesCard>RimSaves</UIRethemedSaves_Settings_RimSavesCard>
+    <UIRethemedSaves_Settings_RimSavesCount>{0} saves to copy</UIRethemedSaves_Settings_RimSavesCount>
+    <UIRethemedSaves_Settings_RimSavesHint>RimSaves' folder still holds previews and notes this mod hasn't copied. They show only once copied over.</UIRethemedSaves_Settings_RimSavesHint>
+    <UIRethemedSaves_Settings_CopyRimSaves>Copy from RimSaves</UIRethemedSaves_Settings_CopyRimSaves>
+    <UIRethemedSaves_Settings_CopyRimSavesTip>Asks again whether to copy RimSaves' previews and notes to this mod's folder.</UIRethemedSaves_Settings_CopyRimSavesTip>
+    <UIRethemedSaves_Settings_QuicksavesCard>Quicksaves</UIRethemedSaves_Settings_QuicksavesCard>
+    <UIRethemedSaves_Settings_QuicksavesHint>A key to save at once and another to load the newest quicksave in the open category.</UIRethemedSaves_Settings_QuicksavesHint>
+    <UIRethemedSaves_Settings_Keys>Quicksave keys</UIRethemedSaves_Settings_Keys>
+    <UIRethemedSaves_Settings_KeysTip>The first key quicksaves and the second quickloads.</UIRethemedSaves_Settings_KeysTip>
+    <UIRethemedSaves_Settings_KeysHomeEnd>Ctrl+Home and Ctrl+End</UIRethemedSaves_Settings_KeysHomeEnd>
+    <UIRethemedSaves_Settings_KeysF5F9>F5 and F9</UIRethemedSaves_Settings_KeysF5F9>
+    <UIRethemedSaves_Settings_KeysOff>Off</UIRethemedSaves_Settings_KeysOff>
+    <UIRethemedSaves_Settings_Messages>Saved message</UIRethemedSaves_Settings_Messages>
+    <UIRethemedSaves_Settings_MessagesTip>Say so at the top of the screen when a quicksave is made, as a save from the window does.</UIRethemedSaves_Settings_MessagesTip>
+    <UIRethemedSaves_Settings_Slots>Quicksave slots</UIRethemedSaves_Settings_Slots>
+    <UIRethemedSaves_Settings_SlotsTip>Quicksaves take turns in a few slots, Quicksave1, Quicksave2 and on, so the last few are kept. Off, each quicksave replaces the last.</UIRethemedSaves_Settings_SlotsTip>
+    <UIRethemedSaves_Settings_SlotCount>Slots</UIRethemedSaves_Settings_SlotCount>
+    <UIRethemedSaves_Settings_SlotCountTip>How many quicksaves are kept before the oldest is replaced.</UIRethemedSaves_Settings_SlotCountTip>
+    <UIRethemedSaves_Settings_UniqueQuicksaves>Keep every quicksave</UIRethemedSaves_Settings_UniqueQuicksaves>
+    <UIRethemedSaves_Settings_UniqueQuicksavesTip>Each quicksave gets a name of its own and none is replaced. Saves made on events are kept the same way.</UIRethemedSaves_Settings_UniqueQuicksavesTip>
+    <UIRethemedSaves_Settings_SaveAndQuit>Save and quit</UIRethemedSaves_Settings_SaveAndQuit>
+    <UIRethemedSaves_Settings_SaveAndQuitTip>A button beside Save that saves, then quits. UI Rethemed - Main Bar can add them to the game's menu too.</UIRethemedSaves_Settings_SaveAndQuitTip>
+    <UIRethemedSaves_Settings_QuitToDesktop>To the desktop</UIRethemedSaves_Settings_QuitToDesktop>
+    <UIRethemedSaves_Settings_QuitToMainMenu>To the main menu</UIRethemedSaves_Settings_QuitToMainMenu>
+
+    <UIRethemedSaves_Settings_EventsCard>Event saves</UIRethemedSaves_Settings_EventsCard>
+    <UIRethemedSaves_Settings_EventsHint>A quicksave made as a big event's letter comes, so there's a save from just before it.</UIRethemedSaves_Settings_EventsHint>
+    <UIRethemedSaves_Settings_BadEvents>Bad events</UIRethemedSaves_Settings_BadEvents>
+    <UIRethemedSaves_Settings_BadEventsTip>Save as a bad event's letter comes, for each event ticked in Bad events saved. These saves are called BadEvent.</UIRethemedSaves_Settings_BadEventsTip>
+    <UIRethemedSaves_Settings_BadKept>Bad kept</UIRethemedSaves_Settings_BadKept>
+    <UIRethemedSaves_Settings_GoodEvents>Good events</UIRethemedSaves_Settings_GoodEvents>
+    <UIRethemedSaves_Settings_GoodEventsTip>Save as a good event's letter comes, for each event ticked in Good events saved. These saves are called GoodEvent.</UIRethemedSaves_Settings_GoodEventsTip>
+    <UIRethemedSaves_Settings_GoodKept>Good kept</UIRethemedSaves_Settings_GoodKept>
+    <UIRethemedSaves_Settings_KeptTip>How many of these saves are kept in each category. Past that, the oldest is deleted.</UIRethemedSaves_Settings_KeptTip>
+    <UIRethemedSaves_Settings_KeepAll>All</UIRethemedSaves_Settings_KeepAll>
+    <UIRethemedSaves_Settings_EventNames>Name after letter</UIRethemedSaves_Settings_EventNames>
+    <UIRethemedSaves_Settings_EventNamesTip>Add the letter's title to the save's name, so you can tell which event it was from.</UIRethemedSaves_Settings_EventNamesTip>
+    <UIRethemedSaves_Settings_EventGap>Least gap</UIRethemedSaves_Settings_EventGap>
+    <UIRethemedSaves_Settings_EventGapTip>The fewest seconds between two event saves of a kind, so a burst of letters makes one save.</UIRethemedSaves_Settings_EventGapTip>
+    <UIRethemedSaves_Settings_Seconds>{0} seconds</UIRethemedSaves_Settings_Seconds>
+    <UIRethemedSaves_Settings_BadListCard>Bad events saved</UIRethemedSaves_Settings_BadListCard>
+    <UIRethemedSaves_Settings_BadListHint>Tick the bad events that make a save, or a whole group at once. Other mods' events are here too, some once they've first happened.</UIRethemedSaves_Settings_BadListHint>
+    <UIRethemedSaves_Settings_BadListName>bad events</UIRethemedSaves_Settings_BadListName>
+    <UIRethemedSaves_Settings_GoodListCard>Good events saved</UIRethemedSaves_Settings_GoodListCard>
+    <UIRethemedSaves_Settings_GoodListHint>Tick the good events that make a save, or a whole group at once. Other mods' events are here too, some once they've first happened.</UIRethemedSaves_Settings_GoodListHint>
+    <UIRethemedSaves_Settings_GoodListName>good events</UIRethemedSaves_Settings_GoodListName>
+    <UIRethemedSaves_Settings_IncidentFrom>An incident, from {0}.</UIRethemedSaves_Settings_IncidentFrom>
+    <UIRethemedSaves_Settings_InteractionFrom>An interaction, from {0}.</UIRethemedSaves_Settings_InteractionFrom>
+    <UIRethemedSaves_Settings_ModGroup>Events from {0} that no other group takes.</UIRethemedSaves_Settings_ModGroup>
+</LanguageData>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Saves</name>
+    <author>Lazy Friday Studio</author>
+    <description>Новое оформление окон сохранения и загрузки RimWorld в стиле UI Rethemed.
+
+Категории, миниатюры, заметки и события колонии, сравнение модов перед загрузкой, история богатства и численности колонистов, резервные копии при перезаписи, поиск, сортировка и управление списком с клавиатуры. Сохранения можно переименовывать, копировать, перемещать и удалять. Можно включить горячие клавиши и сохранения перед событиями или отключить стандартные автосохранения.
+
+Мод хранит дополнительные данные отдельно от сохранений. Он распознаёт категории RimSaves и предлагает скопировать миниатюры и заметки. Вдохновлён RimSaves от aRandomKiwi. Требуется UI Rethemed — Core 1.38.0 или новее.</description>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.3.3</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.Saves</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <!-- Both sort saves into categories (RimSaves' folders) and hook the same save and load code: one at a time. -->
+    <incompatibleWith>
+        <li>aRandomKiwi.RimSaves</li>
+    </incompatibleWith>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+</ModMetaData>

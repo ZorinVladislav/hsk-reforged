@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The groups the settings' lists of events that save are folded into (UIRethemed.Saves.EventGroupDef).
+     An event is in the first group that claims it: by its own group, then a group naming it in
+     events, then by its mod (mods), then, for an incident, by its worker (workers), a game condition
+     (gameConditions) or its category (categories). Other mods' events no group claims are grouped
+     under their mod's name; the rest go in Other. A group shows in a list only while it holds one of
+     that list's events, so Weather and conditions is in both. -->
+<Defs>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Raids</defName>
+    <label>raids and threats</label>
+    <description>Raiders, ambushes, mechanoids, prison breaks and any other attack.</description>
+    <icon>sword</icon>
+    <order>10</order>
+    <events>
+      <li>Ambush</li>
+      <li>CaravanDemand</li>
+      <li>DefoliatorShipPartCrash</li>
+      <li>PsychicEmanatorShipPartCrash</li>
+      <li>ProblemCauser</li>
+      <li>UIRethemedSaves_PrisonBreak</li>
+      <li>UIRethemedSaves_SlaveRebellion</li>
+      <li>UIRethemedSaves_Kidnapped</li>
+      <li>UIRethemedSaves_OtherThreats</li>
+    </events>
+    <workers>
+      <li>RimWorld.IncidentWorker_Raid</li>
+      <li>RimWorld.IncidentWorker_MechCluster</li>
+    </workers>
+    <categories>
+      <li>ThreatBig</li>
+      <li>ThreatSmall</li>
+    </categories>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Animals</defName>
+    <label>animals and insects</label>
+    <description>Animals that attack, wander in or join, and insect hives.</description>
+    <icon>paw-print</icon>
+    <order>20</order>
+    <events>
+      <li>AnimalInsanityMass</li>
+      <li>AnimalInsanitySingle</li>
+      <li>Alphabeavers</li>
+      <li>ManhunterAmbush</li>
+      <li>WastepackInfestation</li>
+      <li>Infestation_Jelly</li>
+      <li>FarmAnimalsWanderIn</li>
+      <li>SelfTame</li>
+      <li>ThrumboPasses</li>
+      <li>HerdMigration</li>
+      <li>TameAttempt</li>
+      <li>UIRethemedSaves_AnimalRevenge</li>
+    </events>
+    <workers>
+      <li>RimWorld.IncidentWorker_AggressiveAnimals</li>
+      <li>RimWorld.IncidentWorker_Infestation</li>
+      <li>RimWorld.IncidentWorker_DeepDrillInfestation</li>
+    </workers>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Weather</defName>
+    <label>weather and conditions</label>
+    <description>Weather, psychic drones and soothes, and other conditions over the land, with what they do to crops.</description>
+    <icon>cloud-lightning</icon>
+    <order>30</order>
+    <gameConditions>true</gameConditions>
+    <events>
+      <li>CropBlight</li>
+      <li>Eclipse</li>
+      <li>SolarFlare</li>
+      <li>Flashstorm</li>
+      <li>ColdSnap</li>
+      <li>HeatWave</li>
+      <li>ToxicFallout</li>
+      <li>VolcanicWinter</li>
+      <li>Aurora</li>
+      <li>PsychicDrone</li>
+      <li>PsychicSoothe</li>
+      <li>NoxiousHaze</li>
+      <li>Drought</li>
+      <li>DroughtInitial</li>
+      <li>GillRot</li>
+      <li>VolcanicAsh</li>
+      <li>VolcanicDebris</li>
+      <li>LavaEmergence</li>
+      <li>LavaFlow</li>
+      <li>SeasonalFlooding</li>
+      <li>OrbitalDebris</li>
+      <li>BioluminescentSpores</li>
+    </events>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Health</defName>
+    <label>disease and health</label>
+    <description>Diseases, heart attacks and other conditions, and operations gone wrong.</description>
+    <icon>heartbeat</icon>
+    <order>40</order>
+    <events>
+      <li>UIRethemedSaves_HealthCondition</li>
+      <li>UIRethemedSaves_SurgeryFailed</li>
+    </events>
+    <categories>
+      <li>DiseaseHuman</li>
+      <li>DiseaseAnimal</li>
+    </categories>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Colonists</defName>
+    <label>colonists</label>
+    <description>What colonists make and how they feel: fine work, inspirations, mental breaks, psylinks and titles.</description>
+    <icon>person</icon>
+    <order>50</order>
+    <events>
+      <li>UIRethemedSaves_MasterworkCrafted</li>
+      <li>UIRethemedSaves_LegendaryCrafted</li>
+      <li>UIRethemedSaves_RareCatch</li>
+      <li>UIRethemedSaves_Inspired</li>
+      <li>UIRethemedSaves_MentalBreak</li>
+      <li>UIRethemedSaves_PsylinkGained</li>
+      <li>UIRethemedSaves_TitleGained</li>
+    </events>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Family</defName>
+    <label>love and family</label>
+    <description>Lovers, marriages and breakups, births, birthdays and children growing up.</description>
+    <icon>heart</icon>
+    <order>60</order>
+    <events>
+      <li>RomanceAttempt</li>
+      <li>MarriageProposal</li>
+      <li>Breakup</li>
+      <li>UIRethemedSaves_BabyBorn</li>
+      <li>UIRethemedSaves_ChildBirthday</li>
+      <li>UIRethemedSaves_GrewUp</li>
+    </events>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Joiners</defName>
+    <label>joiners and recruits</label>
+    <description>Wanderers, refugees and anyone else who joins, and prisoners recruited or enslaved.</description>
+    <icon>user-plus</icon>
+    <order>70</order>
+    <events>
+      <li>WandererJoin</li>
+      <li>WandererJoinAbasia</li>
+      <li>RefugeePodCrash</li>
+      <li>RefugeePodCrash_Baby</li>
+      <li>RefugeePodCrash_Ghoul</li>
+      <li>StrangerInBlackJoin</li>
+      <li>GameEndedWanderersJoin</li>
+      <li>RecruitAttempt</li>
+      <li>EnslaveAttempt</li>
+      <li>UIRethemedSaves_AsksToJoin</li>
+    </events>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Visitors</defName>
+    <label>visitors and trade</label>
+    <description>Traders, visitors and allies coming to help.</description>
+    <icon>storefront</icon>
+    <order>80</order>
+    <events>
+      <li>RaidFriendly</li>
+    </events>
+    <categories>
+      <li>FactionArrival</li>
+      <li>OrbitalVisitor</li>
+      <li>AllyAssistance</li>
+    </categories>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Finds</defName>
+    <label>finds and windfalls</label>
+    <description>Resource pods, meteorites, ship chunks and rare plants and trees that sprout.</description>
+    <icon>gift</icon>
+    <order>90</order>
+    <events>
+      <li>ResourcePodCrash</li>
+      <li>MeteoriteImpact</li>
+      <li>AmbrosiaSprout</li>
+      <li>BoomshroomSprout</li>
+      <li>AnimaTreeSpawn</li>
+      <li>GauranlenPodSpawn</li>
+      <li>PoluxTreeSpawn</li>
+      <li>WanderersSkylantern</li>
+    </events>
+    <categories>
+      <li>ShipChunkDrop</li>
+    </categories>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Factions</defName>
+    <label>factions and quests</label>
+    <description>Factions turning friendly or hostile, and quests ending.</description>
+    <icon>flag</icon>
+    <order>100</order>
+    <events>
+      <li>UIRethemedSaves_QuestSucceeded</li>
+      <li>UIRethemedSaves_QuestFailed</li>
+      <li>UIRethemedSaves_FactionFriendlier</li>
+      <li>UIRethemedSaves_FactionHostile</li>
+    </events>
+    <categories>
+      <li>GiveQuest</li>
+    </categories>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Rituals</defName>
+    <label>rituals and gatherings</label>
+    <description>Rituals and ceremonies ending well or badly, parties, and colonists converted.</description>
+    <icon>hands-praying</icon>
+    <order>110</order>
+    <events>
+      <li>UIRethemedSaves_RitualWentWell</li>
+      <li>UIRethemedSaves_RitualWentBadly</li>
+      <li>UIRethemedSaves_Gathering</li>
+      <li>ConvertIdeoAttempt</li>
+    </events>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedSaves_Anomaly</defName>
+    <label>anomaly</label>
+    <description>Entities, the void and every other event of Anomaly's.</description>
+    <icon>ghost</icon>
+    <order>120</order>
+    <mods>
+      <li>Ludeon.RimWorld.Anomaly</li>
+    </mods>
+    <events>
+      <li>UIRethemedSaves_EntityDiscovered</li>
+    </events>
+  </UIRethemed.Saves.EventGroupDef>
+
+  <UIRethemed.Saves.EventGroupDef>
+    <defName>UIRethemedSaves_Other</defName>
+    <label>other</label>
+    <description>Short circuits and anything else no group takes, with any other good or bad letter.</description>
+    <icon>dots-three</icon>
+    <order>1000</order>
+    <fallback>true</fallback>
+    <events>
+      <li>UIRethemedSaves_OtherGood</li>
+      <li>UIRethemedSaves_OtherBad</li>
+    </events>
+  </UIRethemed.Saves.EventGroupDef>
+
+</Defs>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedSaves_MasterworkCrafted.label>создан шедевр</UIRethemedSaves_MasterworkCrafted.label>
+  <UIRethemedSaves_MasterworkCrafted.description>Колонист изготовил предмет качества «Шедевр».</UIRethemedSaves_MasterworkCrafted.description>
+  <UIRethemedSaves_LegendaryCrafted.label>создан легендарный предмет</UIRethemedSaves_LegendaryCrafted.label>
+  <UIRethemedSaves_LegendaryCrafted.description>Колонист изготовил предмет легендарного качества.</UIRethemedSaves_LegendaryCrafted.description>
+  <UIRethemedSaves_RareCatch.label>редкий улов</UIRethemedSaves_RareCatch.label>
+  <UIRethemedSaves_RareCatch.description>Колонист выловил что-то редкое.</UIRethemedSaves_RareCatch.description>
+  <UIRethemedSaves_Inspired.label>вдохновение</UIRethemedSaves_Inspired.label>
+  <UIRethemedSaves_Inspired.description>Колонист получил вдохновение.</UIRethemedSaves_Inspired.description>
+  <UIRethemedSaves_Gathering.label>собрание</UIRethemedSaves_Gathering.label>
+  <UIRethemedSaves_Gathering.description>Начался праздник или другое собрание.</UIRethemedSaves_Gathering.description>
+  <UIRethemedSaves_QuestSucceeded.label>задание выполнено</UIRethemedSaves_QuestSucceeded.label>
+  <UIRethemedSaves_QuestSucceeded.description>Задание завершилось успешно.</UIRethemedSaves_QuestSucceeded.description>
+  <UIRethemedSaves_FactionFriendlier.label>отношения с фракцией улучшились</UIRethemedSaves_FactionFriendlier.label>
+  <UIRethemedSaves_FactionFriendlier.description>Фракция стала союзной или прекратила вражду.</UIRethemedSaves_FactionFriendlier.description>
+  <UIRethemedSaves_PsylinkGained.label>развитие пси-связи</UIRethemedSaves_PsylinkGained.label>
+  <UIRethemedSaves_PsylinkGained.description>Пси-связь колониста выросла на уровень.</UIRethemedSaves_PsylinkGained.description>
+  <UIRethemedSaves_TitleGained.label>получен титул</UIRethemedSaves_TitleGained.label>
+  <UIRethemedSaves_TitleGained.description>Колонист получил королевский титул.</UIRethemedSaves_TitleGained.description>
+  <UIRethemedSaves_MentalBreak.label>нервный срыв</UIRethemedSaves_MentalBreak.label>
+  <UIRethemedSaves_MentalBreak.description>У колониста случился нервный срыв.</UIRethemedSaves_MentalBreak.description>
+  <UIRethemedSaves_AnimalRevenge.label>животное отомстило</UIRethemedSaves_AnimalRevenge.label>
+  <UIRethemedSaves_AnimalRevenge.description>Животное напало на того, кто ранил его при охоте или обращении с ним.</UIRethemedSaves_AnimalRevenge.description>
+  <UIRethemedSaves_HealthCondition.label>проблемы со здоровьем</UIRethemedSaves_HealthCondition.label>
+  <UIRethemedSaves_HealthCondition.description>У колониста произошёл инфаркт, развилась деменция или появилось другое состояние.</UIRethemedSaves_HealthCondition.description>
+  <UIRethemedSaves_SurgeryFailed.label>неудачная операция</UIRethemedSaves_SurgeryFailed.label>
+  <UIRethemedSaves_SurgeryFailed.description>Операция прошла неудачно.</UIRethemedSaves_SurgeryFailed.description>
+  <UIRethemedSaves_QuestFailed.label>задание провалено</UIRethemedSaves_QuestFailed.label>
+  <UIRethemedSaves_QuestFailed.description>Задание завершилось неудачей.</UIRethemedSaves_QuestFailed.description>
+  <UIRethemedSaves_FactionHostile.label>фракция стала враждебной</UIRethemedSaves_FactionHostile.label>
+  <UIRethemedSaves_FactionHostile.description>Фракция объявила вражду.</UIRethemedSaves_FactionHostile.description>
+  <UIRethemedSaves_PrisonBreak.label>побег заключённых</UIRethemedSaves_PrisonBreak.label>
+  <UIRethemedSaves_PrisonBreak.description>Заключённые пытаются сбежать.</UIRethemedSaves_PrisonBreak.description>
+  <UIRethemedSaves_SlaveRebellion.label>восстание рабов</UIRethemedSaves_SlaveRebellion.label>
+  <UIRethemedSaves_SlaveRebellion.description>Рабы подняли восстание.</UIRethemedSaves_SlaveRebellion.description>
+  <UIRethemedSaves_Kidnapped.label>похищение</UIRethemedSaves_Kidnapped.label>
+  <UIRethemedSaves_Kidnapped.description>Рейдеры унесли колониста.</UIRethemedSaves_Kidnapped.description>
+  <UIRethemedSaves_BabyBorn.label>рождение ребёнка</UIRethemedSaves_BabyBorn.label>
+  <UIRethemedSaves_BabyBorn.description>Родился или был усыновлён ребёнок.</UIRethemedSaves_BabyBorn.description>
+  <UIRethemedSaves_ChildBirthday.label>день рождения ребёнка</UIRethemedSaves_ChildBirthday.label>
+  <UIRethemedSaves_ChildBirthday.description>У ребёнка день рождения.</UIRethemedSaves_ChildBirthday.description>
+  <UIRethemedSaves_GrewUp.label>взросление</UIRethemedSaves_GrewUp.label>
+  <UIRethemedSaves_GrewUp.description>Младенец стал ребёнком или ребёнок стал взрослым.</UIRethemedSaves_GrewUp.description>
+  <UIRethemedSaves_AsksToJoin.label>просьба присоединиться</UIRethemedSaves_AsksToJoin.label>
+  <UIRethemedSaves_AsksToJoin.description>Кто-то просит присоединиться к колонии.</UIRethemedSaves_AsksToJoin.description>
+  <UIRethemedSaves_EntityDiscovered.label>обнаружена сущность</UIRethemedSaves_EntityDiscovered.label>
+  <UIRethemedSaves_EntityDiscovered.description>Обнаружен новый вид сущности.</UIRethemedSaves_EntityDiscovered.description>
+  <UIRethemedSaves_RitualWentWell.label>успешный ритуал</UIRethemedSaves_RitualWentWell.label>
+  <UIRethemedSaves_RitualWentWell.description>Ритуал или церемония завершились успешно.</UIRethemedSaves_RitualWentWell.description>
+  <UIRethemedSaves_RitualWentBadly.label>неудачный ритуал</UIRethemedSaves_RitualWentBadly.label>
+  <UIRethemedSaves_RitualWentBadly.description>Ритуал или церемония завершились неудачно.</UIRethemedSaves_RitualWentBadly.description>
+  <UIRethemedSaves_OtherGood.label>другие положительные события</UIRethemedSaves_OtherGood.label>
+  <UIRethemedSaves_OtherGood.description>Письма о прочих положительных событиях.</UIRethemedSaves_OtherGood.description>
+  <UIRethemedSaves_OtherBad.label>другие негативные события</UIRethemedSaves_OtherBad.label>
+  <UIRethemedSaves_OtherBad.description>Письма о прочих негативных событиях.</UIRethemedSaves_OtherBad.description>
+  <UIRethemedSaves_OtherThreats.label>другие угрозы</UIRethemedSaves_OtherThreats.label>
+  <UIRethemedSaves_OtherThreats.description>Письма о прочих угрозах.</UIRethemedSaves_OtherThreats.description>
+</LanguageData>

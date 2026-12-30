@@ -162,7 +162,7 @@ mods:
     packageId: jaxe.rimhud
     path: Mods/[custom] RimHUD
   - method: manual
-    activation: required
+    activation: optional
     permission: author_granted
     packageId: arandomkiwi.rimsaves
     path: Mods/[custom] RimSaves
@@ -269,3 +269,9 @@ mods:
     path: Mods/[custom] Endless Horizon
     asset: Endless_Horizon.zip
     sha256: 28c873abfa198d9a24c8146ee6742c861aa80bdeebee9c809a76503eb65ab356
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.saves
+    path: Mods/[custom] LFS UI Rethemed - Saves
+    asset: 3853842975_lfsuirethemedsaves.zip
+    sha256: 94b0104fcffbcb88e1eaeb2fb958ac243208d42a173246e3547fc726cf5ed04a

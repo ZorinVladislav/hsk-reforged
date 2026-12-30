@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Saves' tab on UI Rethemed - Core's settings page. On it, players can give the save
+  and load windows colours of their own for any of the theme's colours (no <coreColors>, so all of
+  them), pick the colours below, which the theme has none of, and give the title bar a pattern of
+  its own (the theme's until picked).
+
+  The colours below say what a button does, so they're RRGGBB rather than following the palette:
+  deleting is red and putting a setting back is yellow under every palette. A save's name, its
+  version and the colours of the events it lists are the game's own and aren't here, and so are the
+  mods mismatch window's green for added mods and red for missing ones. Its amber for moved mods is
+  the theme's own, as the game's window doesn't show which moved.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedSaves_Theme</defName>
+    <label>saves</label>
+    <description>The save and load windows: their title bar, folders, list of saves and details. And the mods mismatch window the game shows before loading a save made with other mods.</description>
+    <mod>LazyFridayStudio.UIRethemed.Saves</mod>
+    <icon>floppy-disk</icon>
+    <order>95</order>
+    <colors>
+      <li>
+        <key>delete</key>
+        <label>delete</label>
+        <description>The buttons that delete saves and folders. It means losing something, so it stays the same whatever palette is picked.</description>
+        <group>Buttons</group>
+        <color>C0392B</color>
+      </li>
+      <li>
+        <key>reset</key>
+        <label>reset</label>
+        <description>The buttons that put settings back as they came.</description>
+        <group>Buttons</group>
+        <color>D4A72C</color>
+      </li>
+      <li>
+        <key>folder</key>
+        <label>folder</label>
+        <description>The folders down the left side: their icons and the line along the open one.</description>
+        <group>Folders</group>
+        <color>D9A441</color>
+      </li>
+      <li>
+        <key>modMoved</key>
+        <label>moved mod</label>
+        <description>The rows of the mods mismatch window's moved mods: in the save and running now, but in another place in the order. Added and missing mods keep the game's green and red.</description>
+        <group>Mods mismatch</group>
+        <color>6B5414</color>
+      </li>
+    </colors>
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the title bar of the save, load and mods mismatch windows.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

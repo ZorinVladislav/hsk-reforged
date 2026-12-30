@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Which of the settings' lists the game's incidents and interactions are in, for those whose def
+     doesn't say what letter they send because their code picks it (UIRethemed.Saves.EventSaveExtension).
+     An incident naming a good or bad letter, or with a game condition that does, or a threat, is
+     listed by itself, and any other is once it has sent one. DLC defs that aren't loaded are skipped. -->
+<Patch>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="ResourcePodCrash" or defName="FarmAnimalsWanderIn" or defName="RaidFriendly" or defName="ThrumboPasses" or defName="SelfTame" or defName="MeteoriteImpact" or defName="WandererJoin" or defName="WandererJoinAbasia" or defName="StrangerInBlackJoin" or defName="GameEndedWanderersJoin" or defName="RefugeePodCrash" or defName="RefugeePodCrash_Baby" or defName="RefugeePodCrash_Ghoul"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="TraderCaravanArrival" or defName="OrbitalTraderArrival" or defName="CaravanArrivalTributeCollector"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+        <icon>storefront</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="Alphabeavers" or defName="CropBlight" or defName="ShortCircuit" or defName="RevenantEmergence" or defName="UnnaturalCorpseArrival" or defName="GoldenCubeArrival" or defName="LavaEmergence" or defName="LavaFlow" or defName="SeasonalFlooding"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Bad</kind>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- Interactions, each named for what happened rather than what was tried. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="RecruitAttempt"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+        <label>вербовка</label>
+        <icon>user-plus</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="TameAttempt"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+        <label>приручение</label>
+        <icon>paw-print</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="RomanceAttempt"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+        <label>новая пара</label>
+        <icon>heart</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="MarriageProposal"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+        <icon>heart-straight</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="Breakup"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Bad</kind>
+        <icon>heart-break</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="EnslaveAttempt"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+        <label>порабощение</label>
+        <icon>hand-grabbing</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef[defName="ConvertIdeoAttempt"]</xpath>
+    <value>
+      <li Class="UIRethemed.Saves.EventSaveExtension">
+        <kind>Good</kind>
+        <label>смена идеолигии</label>
+        <icon>hands-praying</icon>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

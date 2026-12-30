@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedSaves_Theme.label>сохранения</UIRethemedSaves_Theme.label>
+  <UIRethemedSaves_Theme.description>Окна сохранения и загрузки, включая заголовки, категории, список сохранений и сведения, а также окно сравнения модов.</UIRethemedSaves_Theme.description>
+  <UIRethemedSaves_Theme.colors.0.label>удаление</UIRethemedSaves_Theme.colors.0.label>
+  <UIRethemedSaves_Theme.colors.0.description>Кнопки удаления сохранений и категорий. Их цвет одинаков во всех палитрах.</UIRethemedSaves_Theme.colors.0.description>
+  <UIRethemedSaves_Theme.colors.0.group>Кнопки</UIRethemedSaves_Theme.colors.0.group>
+  <UIRethemedSaves_Theme.colors.1.label>сброс</UIRethemedSaves_Theme.colors.1.label>
+  <UIRethemedSaves_Theme.colors.1.description>Кнопки восстановления настроек по умолчанию.</UIRethemedSaves_Theme.colors.1.description>
+  <UIRethemedSaves_Theme.colors.1.group>Кнопки</UIRethemedSaves_Theme.colors.1.group>
+  <UIRethemedSaves_Theme.colors.2.label>категория</UIRethemedSaves_Theme.colors.2.label>
+  <UIRethemedSaves_Theme.colors.2.description>Значки категорий слева и линия у открытой категории.</UIRethemedSaves_Theme.colors.2.description>
+  <UIRethemedSaves_Theme.colors.2.group>Категории</UIRethemedSaves_Theme.colors.2.group>
+  <UIRethemedSaves_Theme.colors.3.label>изменение порядка модов</UIRethemedSaves_Theme.colors.3.label>
+  <UIRethemedSaves_Theme.colors.3.description>Строки модов с изменённым порядком загрузки. У добавленных и отсутствующих модов остаются стандартные зелёный и красный цвета.</UIRethemedSaves_Theme.colors.3.description>
+  <UIRethemedSaves_Theme.colors.3.group>Сравнение модов</UIRethemedSaves_Theme.colors.3.group>
+</LanguageData>

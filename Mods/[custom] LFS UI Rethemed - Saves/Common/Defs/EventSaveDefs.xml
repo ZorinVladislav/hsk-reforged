@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The game's events that save and aren't incidents or interactions (those are listed by
+     themselves), each ticked in the settings' Bad events saved or Good events saved
+     (UIRethemed.Saves.EventSaveDef). A letter is told apart by the method sending it (senders), its
+     title's key (letterLabels) or its kind (letters). The defs naming only letters, at the end, are
+     the catch-alls: they say which letters are good or bad, and take any no other event claims. -->
+<Defs>
+
+  <!-- ==================== Good ==================== -->
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_MasterworkCrafted</defName>
+    <label>masterwork crafted</label>
+    <description>A colonist makes something of masterwork quality.</description>
+    <kind>Good</kind>
+    <icon>hammer</icon>
+    <letterLabels>
+      <li>LetterCraftedMasterworkLabel</li>
+    </letterLabels>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_LegendaryCrafted</defName>
+    <label>legendary crafted</label>
+    <description>A colonist makes something of legendary quality.</description>
+    <kind>Good</kind>
+    <icon>star</icon>
+    <letterLabels>
+      <li>LetterCraftedLegendaryLabel</li>
+    </letterLabels>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>UIRethemedSaves_RareCatch</defName>
+    <label>rare catch</label>
+    <description>A colonist fishes up something rare.</description>
+    <kind>Good</kind>
+    <icon>fish</icon>
+    <letterLabels>
+      <li>LetterLabelRareCatch</li>
+    </letterLabels>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_Inspired</defName>
+    <label>inspired</label>
+    <description>A colonist is inspired.</description>
+    <kind>Good</kind>
+    <icon>sparkle</icon>
+    <senders>
+      <li>RimWorld.InspirationHandler:TryStartInspiration</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_Gathering</defName>
+    <label>gathering</label>
+    <description>A party or another gathering starts.</description>
+    <kind>Good</kind>
+    <icon>users-three</icon>
+    <senders>
+      <li>RimWorld.GatheringWorker:TryExecute</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_QuestSucceeded</defName>
+    <label>quest succeeded</label>
+    <description>A quest ends well.</description>
+    <kind>Good</kind>
+    <icon>scroll</icon>
+    <senders>
+      <li>RimWorld.Quest:End</li>
+    </senders>
+    <letters>
+      <li>PositiveEvent</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_FactionFriendlier</defName>
+    <label>faction friendlier</label>
+    <description>A faction becomes your ally, or stops being hostile.</description>
+    <kind>Good</kind>
+    <icon>handshake</icon>
+    <senders>
+      <li>RimWorld.Faction:Notify_RelationKindChanged</li>
+    </senders>
+    <letters>
+      <li>PositiveEvent</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>UIRethemedSaves_PsylinkGained</defName>
+    <label>psylink gained</label>
+    <description>A colonist's psylink rises a level.</description>
+    <kind>Good</kind>
+    <icon>brain</icon>
+    <senders>
+      <li>Verse.Hediff_Psylink:TryGiveAbilityOfLevel</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>UIRethemedSaves_TitleGained</defName>
+    <label>title gained</label>
+    <description>A colonist is given a royal title.</description>
+    <kind>Good</kind>
+    <icon>crown</icon>
+    <senders>
+      <li>RimWorld.Pawn_RoyaltyTracker:OnPreTitleChanged</li>
+    </senders>
+    <letters>
+      <li>PositiveEvent</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <!-- ==================== Bad ==================== -->
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_MentalBreak</defName>
+    <label>mental break</label>
+    <description>A colonist has a mental break.</description>
+    <kind>Bad</kind>
+    <icon>smiley-angry</icon>
+    <senders>
+      <li>Verse.AI.MentalStateHandler:TryStartMentalState</li>
+      <li>Verse.AI.MentalBreakWorker:TrySendLetter</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_AnimalRevenge</defName>
+    <label>animal revenge</label>
+    <description>A hunted or handled animal turns on whoever hurt it.</description>
+    <kind>Bad</kind>
+    <icon>paw-print</icon>
+    <senders>
+      <li>Verse.AI.Pawn_MindState:StartManhunterBecauseOfPawnAction</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_HealthCondition</defName>
+    <label>health condition</label>
+    <description>A colonist has a heart attack, gets dementia or another condition.</description>
+    <kind>Bad</kind>
+    <icon>heartbeat</icon>
+    <senders>
+      <li>Verse.HediffGiver:SendLetter</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_SurgeryFailed</defName>
+    <label>surgery failed</label>
+    <description>An operation goes wrong.</description>
+    <kind>Bad</kind>
+    <icon>first-aid</icon>
+    <senders>
+      <li>RimWorld.SurgeryOutcome:SendLetter</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_QuestFailed</defName>
+    <label>quest failed</label>
+    <description>A quest ends badly.</description>
+    <kind>Bad</kind>
+    <icon>scroll</icon>
+    <senders>
+      <li>RimWorld.Quest:End</li>
+    </senders>
+    <letters>
+      <li>NegativeEvent</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_FactionHostile</defName>
+    <label>faction hostile</label>
+    <description>A faction becomes hostile.</description>
+    <kind>Bad</kind>
+    <icon>flag</icon>
+    <senders>
+      <li>RimWorld.Faction:Notify_RelationKindChanged</li>
+    </senders>
+    <letters>
+      <li>NegativeEvent</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_PrisonBreak</defName>
+    <label>prison break</label>
+    <description>Prisoners try to escape.</description>
+    <kind>Bad</kind>
+    <icon>lock</icon>
+    <senders>
+      <li>RimWorld.PrisonBreakUtility:StartPrisonBreak</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>UIRethemedSaves_SlaveRebellion</defName>
+    <label>slave rebellion</label>
+    <description>Slaves rise up.</description>
+    <kind>Bad</kind>
+    <icon>hand-fist</icon>
+    <senders>
+      <li>RimWorld.SlaveRebellionUtility:StartSlaveRebellion</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_Kidnapped</defName>
+    <label>kidnapped</label>
+    <description>Raiders carry a colonist off.</description>
+    <kind>Bad</kind>
+    <icon>user-minus</icon>
+    <senders>
+      <li>RimWorld.KidnappedPawnsTracker:Kidnap</li>
+    </senders>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <!-- ==================== Catch-alls, by kind of letter ==================== -->
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_BabyBorn</defName>
+    <label>baby born</label>
+    <description>A baby is born, or adopted.</description>
+    <kind>Good</kind>
+    <icon>baby</icon>
+    <letters>
+      <li>BabyBirth</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_ChildBirthday</defName>
+    <label>child's birthday</label>
+    <description>A child has a birthday and grows.</description>
+    <kind>Good</kind>
+    <icon>cake</icon>
+    <letters>
+      <li>ChildBirthday</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_GrewUp</defName>
+    <label>grew up</label>
+    <description>A baby becomes a child, or a child an adult.</description>
+    <kind>Good</kind>
+    <icon>arrow-up</icon>
+    <letters>
+      <li>BabyToChild</li>
+      <li>ChildToAdult</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_AsksToJoin</defName>
+    <label>asks to join</label>
+    <description>Someone asks to join the colony.</description>
+    <kind>Good</kind>
+    <icon>hand-waving</icon>
+    <letters>
+      <li>AcceptJoiner</li>
+      <li>AcceptVisitors</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_EntityDiscovered</defName>
+    <label>entity discovered</label>
+    <description>A new kind of entity is found.</description>
+    <kind>Good</kind>
+    <icon>eye</icon>
+    <letters>
+      <li>EntityDiscovered</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_RitualWentWell</defName>
+    <label>ritual went well</label>
+    <description>A ritual or ceremony ends well.</description>
+    <kind>Good</kind>
+    <icon>hands-praying</icon>
+    <letters>
+      <li>RitualOutcomePositive</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_RitualWentBadly</defName>
+    <label>ritual went badly</label>
+    <description>A ritual or ceremony ends badly.</description>
+    <kind>Bad</kind>
+    <icon>hands-praying</icon>
+    <letters>
+      <li>RitualOutcomeNegative</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_OtherGood</defName>
+    <label>other good events</label>
+    <description>Any other good event's letter.</description>
+    <kind>Good</kind>
+    <listLast>true</listLast>
+    <icon>smiley</icon>
+    <letters>
+      <li>PositiveEvent</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_OtherBad</defName>
+    <label>other bad events</label>
+    <description>Any other bad event's letter.</description>
+    <kind>Bad</kind>
+    <listLast>true</listLast>
+    <icon>smiley-sad</icon>
+    <letters>
+      <li>NegativeEvent</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+  <UIRethemed.Saves.EventSaveDef>
+    <defName>UIRethemedSaves_OtherThreats</defName>
+    <label>other threats</label>
+    <description>Any other threat's letter.</description>
+    <kind>Bad</kind>
+    <listLast>true</listLast>
+    <icon>warning</icon>
+    <letters>
+      <li>ThreatBig</li>
+      <li>ThreatSmall</li>
+    </letters>
+  </UIRethemed.Saves.EventSaveDef>
+
+</Defs>

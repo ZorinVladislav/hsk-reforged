@@ -25,12 +25,12 @@
 | Achtung! · Smarter Deconstruction and Mining | Управление отрядами и приоритетами работ, проверка риска обвала крыши при разборке и добыче. Настройки и предупреждение переведены на русский. |
 | RimHUD · Quality Colors | Подробная панель персонажа и цветовые обозначения качества предметов. |
 | Endless Horizon | Продолжает пейзаж за краем игровой карты. Настройки и подсказки переведены на русский. |
-| [LFS] UI Rethemed | Единая тема для нижней панели, уведомлений и меню строительства. Подкатегории ArchitectSense доступны в новом меню. Интерфейс четырёх модулей переведён на русский. |
-| Better Map Sizes · RimSaves | Выбор размера карты и группировка сохранений по колониям. |
+| [LFS] UI Rethemed | Единая тема для нижней панели, уведомлений, сохранений и меню строительства. Подкатегории ArchitectSense доступны в новом меню. Интерфейс пяти модулей переведён на русский. |
+| Better Map Sizes | Выбор размера карты. |
 
 ## Авторы дополнений
 
-- Jongsh — Endless Horizon. Lazy Friday Studio — UI Rethemed.
+- Jongsh — Endless Horizon. Lazy Friday Studio — UI Rethemed. aRandomKiwi — RimSaves, доступный в сборке как альтернативный интерфейс сохранений.
 - Nals — Facial Animation и Experimentals. Pacas, Mita и 161 センチ — адаптация для HSK.
 - joeyjoejoeshabidoo — Rimputers, [TheLoneTec](https://github.com/TheLoneTec/Rimputers-SK) — адаптация для HSK. В сборке используется локальный порт для 1.7.
 - [linyaDev](https://github.com/linyaDev), [ArpoMo6](https://github.com/ArpoMo6) и [kebabebak](https://github.com/kebabebak) — баланс, контент, интерфейс и оптимизация.
