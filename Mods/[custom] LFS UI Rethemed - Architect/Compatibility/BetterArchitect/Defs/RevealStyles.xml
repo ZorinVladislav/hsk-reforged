@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Better Architect Menu wraps what's new in mystery boxes of its own. While it's active, the
+       tab's "Reveal what's new" opens a card with its discover sound (DiscoverDesignator2.ogg, played
+       from Better Architect Menu's own Sounds folder) and runs the windup and flash 60% faster, to
+       go with its quicker reveal. -->
+  <SoundDef>
+    <defName>UIRethemedArchitect_BetterArchitectDiscover</defName>
+    <maxSimultaneous>99</maxSimultaneous>
+    <subSounds>
+      <li>
+        <onCamera>True</onCamera>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>UI/DiscoverDesignator2</clipPath>
+          </li>
+        </grains>
+        <volumeRange>50</volumeRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <UIRethemed.Architect.RevealStyleDef>
+    <defName>UIRethemedArchitect_BetterArchitectReveal</defName>
+    <sound>UIRethemedArchitect_BetterArchitectDiscover</sound>
+    <speed>1.6</speed>
+  </UIRethemed.Architect.RevealStyleDef>
+
+</Defs>

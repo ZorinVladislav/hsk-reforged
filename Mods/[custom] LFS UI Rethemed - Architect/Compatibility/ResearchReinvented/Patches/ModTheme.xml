@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The prototype mark's colour (CardMarks.xml), on the tab's page in UI Rethemed - Core's colour
+       settings so players can change it: Research Reinvented's own light blue to begin with. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedArchitect_Theme"]/colors</xpath>
+    <value>
+      <li>
+        <key>prototype</key>
+        <label>prototype</label>
+        <description>What Research Reinvented lets be built as a prototype before its research is done: the card's ring, its tag and the line in its tip.</description>
+        <group>Marks</group>
+        <color>80FFFF</color>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

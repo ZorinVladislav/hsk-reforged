@@ -17,12 +17,15 @@ internal static class UiCompatibility
         bool mainBar = ModsConfig.IsActive("lazyfridaystudio.uirethemed.mainbar");
         bool letters = ModsConfig.IsActive("lazyfridaystudio.uirethemed.notifications")
             && ModsConfig.IsActive("jaxe.rimhud");
-        if (!mainBar && !letters)
+        bool architect = ModsConfig.IsActive("lazyfridaystudio.uirethemed.architect");
+        if (!mainBar && !letters && !architect)
             return;
 
         LongEventHandler.ExecuteWhenFinished(() =>
         {
             var harmony = new Harmony(HarmonyId);
+            if (architect)
+                Install("Architect / ArchitectSense", () => ArchitectCategories.Apply(harmony));
             if (mainBar)
                 Install("Main Bar", () => SpeedMenu.Apply(harmony));
             if (letters)

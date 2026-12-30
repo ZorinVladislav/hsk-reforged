@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Better Architect Menu's floors tab lists the materials on the map that floors are built from,
+       in place of its floor categories, while its "special floors tab" setting is on. The Floors
+       group does the same, following that setting, with its icon for what costs nothing, and
+       splitting a dropdown into its kinds unless it has an eyedropper, as that tab does. -->
+  <UIRethemed.Architect.MaterialListDef>
+    <defName>UIRethemedArchitect_BetterArchitectFloors</defName>
+    <category>Floors</category>
+    <settingType>BetterArchitect.BetterArchitectSettings</settingType>
+    <settingField>useSpecialFloorsTab</settingField>
+    <freeIcon>UI/Free</freeIcon>
+    <dropdownCards>UnlessEyeDropper</dropdownCards>
+  </UIRethemed.Architect.MaterialListDef>
+
+</Defs>

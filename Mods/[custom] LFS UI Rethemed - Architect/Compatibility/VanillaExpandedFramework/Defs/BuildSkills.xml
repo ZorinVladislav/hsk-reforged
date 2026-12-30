@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Vanilla Expanded Framework lets a mod say what skill building something needs and what work
+       it's built as, in place of the game's construction skill: Vanilla Factions Expanded - Tribals'
+       floor painting needs Artistic 6, built as Art, and Vanilla Plants Expanded's tilled soil
+       Plants 1, built as Growing. The details' Needs card shows it with the game's own skills, red
+       while nobody who does that work has the level. -->
+  <UIRethemed.Architect.BuildSkillDef>
+    <defName>UIRethemedArchitect_VanillaExpandedSkill</defName>
+    <modExtension>VEF.Things.ThingDefExtension</modExtension>
+    <skill>VEF.Things.ThingDefExtension.constructionSkillRequirement.skill</skill>
+    <level>VEF.Things.ThingDefExtension.constructionSkillRequirement.level</level>
+    <workType>VEF.Things.ThingDefExtension.constructionSkillRequirement.workType</workType>
+  </UIRethemed.Architect.BuildSkillDef>
+
+</Defs>

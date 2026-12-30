@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Architect's tab on UI Rethemed - Core's settings page. On it, players can give the
+  Architect tab colours of its own for any of the theme's colours (no <coreColors>, so all of them)
+  and pick the colours below, which the theme has none of.
+
+  The colours below say at a glance whether the colony can build something from what it has
+  stored, on the cards' outlines, the favourites dial's wedges and the details' costs, so they're
+  the mod's own, never the theme's: RRGGBB, so no palette turns "can build it" red, until a player
+  picks one here. Each has the lighter colour its text takes, under Stock text. The mod reads them
+  by <key> (Stock.ColorOf and TextOf in its code, the text's key being the colour's + "Text"), so
+  another mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedArchitect_Theme</defName>
+    <label>architect</label>
+    <description>The Architect tab: its title bar, panels, cards, details, menus and the favourites dial, and the colours that say what the colony can build.</description>
+    <mod>LazyFridayStudio.UIRethemed.Architect</mod>
+    <icon>compass-tool</icon>
+    <order>10</order>
+    <colors>
+      <li>
+        <key>afford</key>
+        <label>can build</label>
+        <description>Enough is stored to build it in the material picked: the card's outline, its wedge on the favourites dial and a cost that's met in the details.</description>
+        <group>Stock</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>other</key>
+        <label>another material</label>
+        <description>Not enough in the material picked, but enough in another, or as another of a dropdown's kinds: the card's outline, its wedge and the details' cost line.</description>
+        <group>Stock</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>short</key>
+        <label>short</label>
+        <description>Not enough stored in any material or kind: the card's outline, its wedge and a cost that's short in the details.</description>
+        <group>Stock</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>affordText</key>
+        <label>can build</label>
+        <description>Text for what can be built.</description>
+        <group>Stock text</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>otherText</key>
+        <label>another material</label>
+        <description>Text for what can be built only in another material or kind: the card's tip and the details' cost line.</description>
+        <group>Stock text</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>shortText</key>
+        <label>short</label>
+        <description>Text for what's short: the card's tip and the counts in the details' costs.</description>
+        <group>Stock text</group>
+        <color>EE7474</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. The mod reads them by <key>
+         (ArchitectWidgets.TitlePattern, MenuPattern and DetailsPattern in its code). -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Architect tab's title bar, and on the compact block's.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>menus</key>
+        <label>menus</label>
+        <description>The pattern on the title bars of the tab's own menus (materials, areas, drawing styles and colours) and behind the pictures in them.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>details</key>
+        <label>details</label>
+        <description>The pattern on the details' band behind the card's name, and behind its picture.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

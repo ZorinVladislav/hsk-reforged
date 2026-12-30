@@ -24,14 +24,13 @@
 | Digital Storage Unit | Цифровое хранилище для ресурсов колонии. |
 | Achtung! · Smarter Deconstruction and Mining | Управление отрядами и приоритетами работ, проверка риска обвала крыши при разборке и добыче. Настройки и предупреждение переведены на русский. |
 | RimHUD · Quality Colors | Подробная панель персонажа и цветовые обозначения качества предметов. |
+| Endless Horizon | Продолжает пейзаж за краем игровой карты. |
+| [LFS] UI Rethemed | Единая тема для нижней панели, уведомлений и меню строительства. Подкатегории ArchitectSense доступны в новом меню. |
 | Better Map Sizes · RimSaves | Выбор размера карты и группировка сохранений по колониям. |
-
-## Для тестирования · выключены по умолчанию
-
-Три модуля [LFS] UI Rethemed от Lazy Friday Studio. Core задаёт общую тему, Main Bar меняет нижнюю панель и управление временем, Notifications оформляет письма, сообщения и предупреждения. Оба модуля интерфейса требуют Core.
 
 ## Авторы дополнений
 
+- Jongsh — Endless Horizon. Lazy Friday Studio — UI Rethemed.
 - Nals — Facial Animation и Experimentals. Pacas, Mita и 161 センチ — адаптация для HSK.
 - joeyjoejoeshabidoo — Rimputers, [TheLoneTec](https://github.com/TheLoneTec/Rimputers-SK) — адаптация для HSK. В сборке используется локальный порт для 1.7.
 - [linyaDev](https://github.com/linyaDev), [ArpoMo6](https://github.com/ArpoMo6) и [kebabebak](https://github.com/kebabebak) — баланс, контент, интерфейс и оптимизация.

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <UIRethemed.Architect.CategoryNestDef>
+    <defName>UIRethemedArchitect_BetterArchitect</defName>
+    <label>Better Architect Menu</label>
+    <extension>BetterArchitect.NestedCategoryExtension</extension>
+    <parentField>parentCategory</parentField>
+  </UIRethemed.Architect.CategoryNestDef>
+
+</Defs>

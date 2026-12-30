@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Vanilla Gravship Expanded takes its categories (Platform, Vacuum, Fuel, Combat, Designer)
+       off the game's architect and shows them inside Gravship (Odyssey). Loaded only without
+       Better Architect Menu, which nests them its own way. -->
+  <UIRethemed.Architect.CategoryNestDef>
+    <defName>UIRethemedArchitect_VanillaGravshipExpanded</defName>
+    <label>Vanilla Gravship Expanded</label>
+    <extension>VanillaGravshipExpanded.NestedCategoryExtension</extension>
+    <parentField>parentCategory</parentField>
+  </UIRethemed.Architect.CategoryNestDef>
+
+</Defs>

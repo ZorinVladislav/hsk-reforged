@@ -240,20 +240,32 @@ mods:
     packageId: hskreforged.patches
     path: Mods/[custom] HSK Reforged Patches
   - method: manual
-    activation: optional
+    activation: required
     packageId: lazyfridaystudio.uirethemed.core
     path: Mods/[custom] LFS UI Rethemed - Core
     asset: 3832843406_lfsuirethemedcore.zip
     sha256: 5c2fbb9d08e2b6b944a2af776e4b9065336c0550b43c0e7a448f3d27709e1e88
   - method: manual
-    activation: optional
+    activation: required
     packageId: lazyfridaystudio.uirethemed.mainbar
     path: Mods/[custom] LFS UI Rethemed - Main Bar
     asset: 3826865706_lfsuirethemedmainbar.zip
     sha256: 8e4665f84a46d168fdbf636093674872c13ec2973a4072393cda9ae0316761a8
   - method: manual
-    activation: optional
+    activation: required
     packageId: lazyfridaystudio.uirethemed.notifications
     path: Mods/[custom] LFS UI Rethemed - Notifications
     asset: 3827650605_lfsuirethemednotifications.zip
     sha256: c3d40d66558129d94dcba1828b0575a2b49ad794e724fe4d267ceeeb6ae1031a
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.architect
+    path: Mods/[custom] LFS UI Rethemed - Architect
+    asset: 3830054994_lfsuirethemedarchitect.zip
+    sha256: 09e7bb224358f05368168348e37baf1de983bcf6a899e0c0bd238b62c69d2b49
+  - method: manual
+    activation: required
+    packageId: jongsh.endlesshorizon
+    path: Mods/[custom] Endless Horizon
+    asset: Endless_Horizon.zip
+    sha256: 28c873abfa198d9a24c8146ee6742c861aa80bdeebee9c809a76503eb65ab356

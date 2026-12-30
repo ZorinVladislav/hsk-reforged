@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EH_Section_Outside>Outside the map</EH_Section_Outside>
+  <EH_Enabled>Draw the land beyond the map edge</EH_Enabled>
+  <EH_Enabled_Desc>Visual only. Nothing is added to the map or the save; turning it off restores the vanilla edge.</EH_Enabled_Desc>
+  <EH_RingWidth>How far the land continues: {0} cells</EH_RingWidth>
+  <EH_RingWidth_Desc>Wider rings take a little longer to build when a map loads and use more memory. 52 is usually enough.</EH_RingWidth_Desc>
+
+  <EH_Section_Fog>Edge fog</EH_Section_Fog>
+  <EH_Fog>Hide the far end in fog</EH_Fog>
+  <EH_Fog_Desc>RTS-style fog that thickens toward the end of the ring. Fog and rain weather bring it closer.</EH_Fog_Desc>
+  <EH_FogStart>Fog starts {0} cells past the edge</EH_FogStart>
+  <EH_FogStart_Desc>Lower values hide more of the outside land; higher values show more of it.</EH_FogStart_Desc>
+  <EH_Clouds>Drifting clouds in the fog</EH_Clouds>
+  <EH_Clouds_Desc>Slowly moving cloud patterns. Turn off for a still fog.</EH_Clouds_Desc>
+
+  <EH_Section_Drawn>What is drawn outside</EH_Section_Drawn>
+  <EH_Things>Plants, rocks and mountains</EH_Things>
+  <EH_Things_Desc>Drawn by the matching wild plants and rocks of your map, so they look and sway the same. Unexplored mountains stay under fog.</EH_Things_Desc>
+  <EH_Snow>Snow</EH_Snow>
+  <EH_Snow_Desc>Follows the snow on your map within a few seconds.</EH_Snow_Desc>
+  <EH_Lighting>Day and night lighting</EH_Lighting>
+  <EH_Lighting_Desc>The outside darkens with the sky; caves and areas under mountains stay dark.</EH_Lighting_Desc>
+  <EH_Generator>Continue the map generator</EH_Generator>
+  <EH_Generator_Desc>Rebuilds the map's own generation noise from its seed, so hills, soil and rock continue past the edge instead of being mirrored. Falls back to the mirror when the map does not match (modded generation).</EH_Generator_Desc>
+  <EH_Coast>Continue coastlines</EH_Coast>
+  <EH_Coast_Desc>Uses the map generator's own coast shape for seas and lakes beyond the edge.</EH_Coast_Desc>
+  <EH_WaterDepth>Water depth and shimmer</EH_WaterDepth>
+  <EH_WaterDepth_Desc>Gives water outside the map the same depth shading as inside.</EH_WaterDepth_Desc>
+
+  <EH_Reset>Reset to defaults</EH_Reset>
+  <EH_ApplyNote>Changes apply when this window closes (the outside is rebuilt).</EH_ApplyNote>
+  <EH_DevNote>Development build: more tools under Dev mode → Debug actions → Endless Horizon.</EH_DevNote>
+  <EH_Section_Compat>Compatibility (read only)</EH_Section_Compat>
+  <EH_Compat_Detected>Detected</EH_Compat_Detected>
+  <EH_Compat_NotInstalled>Not installed</EH_Compat_NotInstalled>
+  <EH_Compat_Unrecognized>Not recognised (off)</EH_Compat_Unrecognized>
+  <EH_Compat_Failed>Failed (off this session)</EH_Compat_Failed>
+  <EH_Compat_Note>Each patch turns on by itself when its mod is active and its code looks as expected; otherwise it stays off. Hover for the reason.</EH_Compat_Note>
+  <EH_Diagnostics_Copy>Copy diagnostics</EH_Diagnostics_Copy>
+  <EH_Diagnostics_Copied>Endless Horizon diagnostics copied to the clipboard.</EH_Diagnostics_Copied>
+  <EH_Diagnostics_Note>Seeing a problem? Open this window on that map and press "Copy diagnostics", then paste the text with your report.</EH_Diagnostics_Note>
+</LanguageData>

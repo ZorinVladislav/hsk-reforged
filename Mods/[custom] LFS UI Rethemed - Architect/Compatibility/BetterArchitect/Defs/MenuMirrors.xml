@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- With "BAM display" on, the tab lists Better Architect Menu's own menu, asked of Better
+       Architect Menu itself each time rather than worked out here, so its edit mode's changes
+       (rows added, moved or reordered, things moved between them), the parents it hides and the
+       designators it leaves out are all followed. Every member below is Better Architect Menu's
+       own, named as text; if one is renamed, this file is all that needs changing. -->
+  <UIRethemed.Architect.MenuMirrorDef>
+    <defName>UIRethemedArchitect_BetterArchitectMenu</defName>
+    <label>Better Architect Menu</label>
+    <nest>UIRethemedArchitect_BetterArchitect</nest>
+    <rowType>BetterArchitect.DesignatorCategoryData</rowType>
+    <rowCategory>def</rowCategory>
+    <rowCards>buildables</rowCards>
+    <rowOrders>orders</rowOrders>
+    <split>BetterArchitect.ArchitectCategoryTab_DesignationTabOnGUI_Patch:SeparateDesignatorsByType</split>
+    <rows>BetterArchitect.EditModeSelectionOverrides:Apply</rows>
+    <forget>BetterArchitect.EditModeSelectionOverrides:ClearSelectionCache</forget>
+    <hidesTop>BetterArchitect.BetterArchitectSettings:ShouldSkipParentCategory</hidesTop>
+    <hidesDesignator>BetterArchitect.VefHiddenDesignatorCache:ShouldHide</hidesDesignator>
+    <keepsOrders>BetterArchitect.ArchitectCategoryTab_DesignationTabOnGUI_Patch:IsSpecialCategory</keepsOrders>
+    <asListed>BetterArchitect.ArchitectCategoryTab_DesignationTabOnGUI_Patch:IsBlueprintCategory</asListed>
+    <restLabel>BA.More</restLabel>
+  </UIRethemed.Architect.MenuMirrorDef>
+
+</Defs>

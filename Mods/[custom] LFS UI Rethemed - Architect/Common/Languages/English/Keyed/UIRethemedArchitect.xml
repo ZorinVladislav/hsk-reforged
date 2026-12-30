@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedArchitect_ModName>UI Rethemed - Architect</UIRethemedArchitect_ModName>
+  <UIRethemedArchitect_TabPart>Architect tab</UIRethemedArchitect_TabPart>
+  <UIRethemedArchitect_MenusPart>Architect menus</UIRethemedArchitect_MenusPart>
+  <UIRethemedArchitect_ControlsPart>Placing controls</UIRethemedArchitect_ControlsPart>
+  <UIRethemedArchitect_SortMenuPart>Sort menu</UIRethemedArchitect_SortMenuPart>
+  <UIRethemedArchitect_DialPart>Favourites dial</UIRethemedArchitect_DialPart>
+  <UIRethemedArchitect_MirrorPart>BAM menu copy</UIRethemedArchitect_MirrorPart>
+  <UIRethemedArchitect_DialMore>+{0} more</UIRethemedArchitect_DialMore>
+  <UIRethemedArchitect_DialHubTip>Opens the Architect tab, as a right click does with the dial off.</UIRethemedArchitect_DialHubTip>
+
+  <!-- Settings -->
+  <UIRethemedArchitect_Settings_Window>Window</UIRethemedArchitect_Settings_Window>
+  <UIRethemedArchitect_Settings_WindowSummary>{0} × {1}</UIRethemedArchitect_Settings_WindowSummary>
+  <UIRethemedArchitect_Settings_Cards>Cards</UIRethemedArchitect_Settings_Cards>
+  <UIRethemedArchitect_Settings_CardsSummary>{0}px</UIRethemedArchitect_Settings_CardsSummary>
+  <UIRethemedArchitect_Settings_DetailsCard>Details panel</UIRethemedArchitect_Settings_DetailsCard>
+  <UIRethemedArchitect_Settings_FactsSummary>{0} facts</UIRethemedArchitect_Settings_FactsSummary>
+  <UIRethemedArchitect_Settings_MaterialMenu>Material menu</UIRethemedArchitect_Settings_MaterialMenu>
+  <UIRethemedArchitect_Settings_ColumnsSummary>{0} columns</UIRethemedArchitect_Settings_ColumnsSummary>
+  <UIRethemedArchitect_Settings_Off>Off</UIRethemedArchitect_Settings_Off>
+  <UIRethemedArchitect_Settings_Vanilla>Vanilla's</UIRethemedArchitect_Settings_Vanilla>
+  <UIRethemedArchitect_Settings_DetailDescription>Description</UIRethemedArchitect_Settings_DetailDescription>
+  <UIRethemedArchitect_Settings_DetailDescriptionTip>Shows the game's description.</UIRethemedArchitect_Settings_DetailDescriptionTip>
+  <UIRethemedArchitect_Settings_DetailCost>Cost</UIRethemedArchitect_Settings_DetailCost>
+  <UIRethemedArchitect_Settings_DetailCostTip>Shows what it costs and what you have stored.</UIRethemedArchitect_Settings_DetailCostTip>
+  <UIRethemedArchitect_Settings_DetailNeeds>Skills and research</UIRethemedArchitect_Settings_DetailNeeds>
+  <UIRethemedArchitect_Settings_DetailNeedsTip>Shows the skills and research it needs. Red means missing.</UIRethemedArchitect_Settings_DetailNeedsTip>
+  <UIRethemedArchitect_Settings_Facts>Facts</UIRethemedArchitect_Settings_Facts>
+  <UIRethemedArchitect_Settings_FactsHint>What the details show. Each fact shows only where it applies.</UIRethemedArchitect_Settings_FactsHint>
+  <UIRethemedArchitect_Settings_FactsName>facts</UIRethemedArchitect_Settings_FactsName>
+  <UIRethemedArchitect_Settings_PickerColumns>Columns</UIRethemedArchitect_Settings_PickerColumns>
+  <UIRethemedArchitect_Settings_PickerColumnsHint>What the material menu compares. Click a heading in the menu to sort by it.</UIRethemedArchitect_Settings_PickerColumnsHint>
+  <UIRethemedArchitect_Settings_PickerColumnsName>columns</UIRethemedArchitect_Settings_PickerColumnsName>
+  <UIRethemedArchitect_Settings_AtDefault>Nothing to reset.</UIRethemedArchitect_Settings_AtDefault>
+  <UIRethemedArchitect_Settings_ArchitectTab>Architect tab</UIRethemedArchitect_Settings_ArchitectTab>
+  <UIRethemedArchitect_Settings_ArchitectTabTip>Replaces the Architect tab with a themed window. Untick for the game's tab.</UIRethemedArchitect_Settings_ArchitectTabTip>
+  <UIRethemedArchitect_Settings_Replaced>{0} has its own Architect window, so this one isn't used.</UIRethemedArchitect_Settings_Replaced>
+  <UIRethemedArchitect_Settings_Width>Width</UIRethemedArchitect_Settings_Width>
+  <UIRethemedArchitect_Settings_WidthTip>How wide the tab is. Too narrow and the details are left off.</UIRethemedArchitect_Settings_WidthTip>
+  <UIRethemedArchitect_Settings_Height>Height</UIRethemedArchitect_Settings_Height>
+  <UIRethemedArchitect_Settings_HeightTip>How tall the tab is. It never goes past the top of the screen.</UIRethemedArchitect_Settings_HeightTip>
+  <UIRethemedArchitect_Settings_BackgroundOpacity>Background opacity</UIRethemedArchitect_Settings_BackgroundOpacity>
+  <UIRethemedArchitect_Settings_BackgroundOpacityTip>How solid the window is. Cards, text and icons stay solid.</UIRethemedArchitect_Settings_BackgroundOpacityTip>
+  <UIRethemedArchitect_Settings_SizeHeading>Size</UIRethemedArchitect_Settings_SizeHeading>
+  <UIRethemedArchitect_Settings_PlacingHeading>Placing</UIRethemedArchitect_Settings_PlacingHeading>
+  <UIRethemedArchitect_Settings_CardsRest>the rest</UIRethemedArchitect_Settings_CardsRest>
+  <UIRethemedArchitect_Settings_Pixels>{0} px</UIRethemedArchitect_Settings_Pixels>
+  <UIRethemedArchitect_Settings_OneCard>1 card</UIRethemedArchitect_Settings_OneCard>
+  <UIRethemedArchitect_Settings_CardsWide>{0} cards</UIRethemedArchitect_Settings_CardsWide>
+  <UIRethemedArchitect_Settings_Columns>Column widths</UIRethemedArchitect_Settings_Columns>
+  <UIRethemedArchitect_Settings_ColumnsTip>The cards get the width that's left.</UIRethemedArchitect_Settings_ColumnsTip>
+  <UIRethemedArchitect_Settings_DragDividers>Drag dividers</UIRethemedArchitect_Settings_DragDividers>
+  <UIRethemedArchitect_Settings_DragDividersTip>Drag the gaps between columns to resize them.</UIRethemedArchitect_Settings_DragDividersTip>
+  <UIRethemedArchitect_Settings_ListShare>Categories</UIRethemedArchitect_Settings_ListShare>
+  <UIRethemedArchitect_Settings_ListShareTip>How wide the category list is.</UIRethemedArchitect_Settings_ListShareTip>
+  <UIRethemedArchitect_Settings_GroupShare>Group column</UIRethemedArchitect_Settings_GroupShare>
+  <UIRethemedArchitect_Settings_GroupShareTip>How wide the group column is in BAM display.</UIRethemedArchitect_Settings_GroupShareTip>
+  <UIRethemedArchitect_Settings_DetailsShare>Details</UIRethemedArchitect_Settings_DetailsShare>
+  <UIRethemedArchitect_Settings_DetailsShareTip>How wide the details are.</UIRethemedArchitect_Settings_DetailsShareTip>
+  <UIRethemedArchitect_Settings_DetailsHeight>Details strip</UIRethemedArchitect_Settings_DetailsHeight>
+  <UIRethemedArchitect_Settings_DetailsHeightTip>How tall the details strip is.</UIRethemedArchitect_Settings_DetailsHeightTip>
+  <UIRethemedArchitect_Settings_OrdersColumns>Orders</UIRethemedArchitect_Settings_OrdersColumns>
+  <UIRethemedArchitect_Settings_OrdersColumnsTip>How wide the orders column is, in cards.</UIRethemedArchitect_Settings_OrdersColumnsTip>
+  <UIRethemedArchitect_Settings_CardsShare>Cards</UIRethemedArchitect_Settings_CardsShare>
+  <UIRethemedArchitect_Settings_CardsShareTip>The width left for the cards.</UIRethemedArchitect_Settings_CardsShareTip>
+  <UIRethemedArchitect_Settings_ResetColumns>Reset columns</UIRethemedArchitect_Settings_ResetColumns>
+  <UIRethemedArchitect_Settings_ResetColumnsTip>Puts every column back to its first width.</UIRethemedArchitect_Settings_ResetColumnsTip>
+  <UIRethemedArchitect_Settings_ResetColumnsConfirm>Reset the column widths?</UIRethemedArchitect_Settings_ResetColumnsConfirm>
+  <UIRethemedArchitect_ResizeWidthTip>Drag to change its width.</UIRethemedArchitect_ResizeWidthTip>
+  <UIRethemedArchitect_Settings_ItemSize>Card size</UIRethemedArchitect_Settings_ItemSize>
+  <UIRethemedArchitect_Settings_ItemSizeTip>How big each card is.</UIRethemedArchitect_Settings_ItemSizeTip>
+  <UIRethemedArchitect_Settings_Labels>Card names</UIRethemedArchitect_Settings_Labels>
+  <UIRethemedArchitect_Settings_LabelsTip>Shows names on cards. Untick to see them on hover.</UIRethemedArchitect_Settings_LabelsTip>
+  <UIRethemedArchitect_Settings_LabelsOver>Over the icon</UIRethemedArchitect_Settings_LabelsOver>
+  <UIRethemedArchitect_Settings_LabelsOverTip>Puts names over the bottom of the icon, as the game does. Cards are shorter.</UIRethemedArchitect_Settings_LabelsOverTip>
+  <UIRethemedArchitect_Settings_CompactLabels>Compact names</UIRethemedArchitect_Settings_CompactLabels>
+  <UIRethemedArchitect_Settings_CompactLabelsTip>Keeps each name to one line.</UIRethemedArchitect_Settings_CompactLabelsTip>
+  <UIRethemedArchitect_Settings_Details>Details panel</UIRethemedArchitect_Settings_Details>
+  <UIRethemedArchitect_Settings_DetailsTip>Shows the details of the card you hover or pick.</UIRethemedArchitect_Settings_DetailsTip>
+  <UIRethemedArchitect_Settings_DetailsAbove>Details on top</UIRethemedArchitect_Settings_DetailsAbove>
+  <UIRethemedArchitect_Settings_DetailsFullWidth>Full width strip</UIRethemedArchitect_Settings_DetailsFullWidth>
+  <UIRethemedArchitect_Settings_DetailsFullWidthTip>Runs the strip over the categories too.</UIRethemedArchitect_Settings_DetailsFullWidthTip>
+  <UIRethemedArchitect_Settings_DetailsCompact>Compact mode</UIRethemedArchitect_Settings_DetailsCompact>
+  <UIRethemedArchitect_Settings_DetailsCompactTip>Makes the title bar and details one small block. The map shows beside it.</UIRethemedArchitect_Settings_DetailsCompactTip>
+  <UIRethemedArchitect_Settings_DetailsApart>Separate description</UIRethemedArchitect_Settings_DetailsApart>
+  <UIRethemedArchitect_Settings_DetailsApartTip>Puts the description on a card of its own.</UIRethemedArchitect_Settings_DetailsApartTip>
+  <UIRethemedArchitect_Settings_DetailsFold>Only on hover</UIRethemedArchitect_Settings_DetailsFold>
+  <UIRethemedArchitect_Settings_DetailsFoldTip>Hides the details when no card is under the mouse.</UIRethemedArchitect_Settings_DetailsFoldTip>
+  <UIRethemedArchitect_Settings_DetailsFoldEmpty>Hide when empty</UIRethemedArchitect_Settings_DetailsFoldEmpty>
+  <UIRethemedArchitect_Settings_DetailsFoldEmptyTip>Hides the details until a card is hovered or picked.</UIRethemedArchitect_Settings_DetailsFoldEmptyTip>
+  <UIRethemedArchitect_Settings_DetailsAboveTip>Shows the details as a strip at the top.</UIRethemedArchitect_Settings_DetailsAboveTip>
+  <UIRethemedArchitect_Settings_StockOutline>Cost outlines</UIRethemedArchitect_Settings_StockOutline>
+  <UIRethemedArchitect_Settings_StockOutlineTip>Green means you can build it. Blue means another material. Red means you can't.</UIRethemedArchitect_Settings_StockOutlineTip>
+  <UIRethemedArchitect_Stock>Can I build it?</UIRethemedArchitect_Stock>
+  <UIRethemedArchitect_StockToggleTip>Outlines each card by what's stored: green can be built, blue only in another material or kind, red not at all. Click to turn the outlines {0}.</UIRethemedArchitect_StockToggleTip>
+  <UIRethemedArchitect_On>on</UIRethemedArchitect_On>
+  <UIRethemedArchitect_Off>off</UIRethemedArchitect_Off>
+  <UIRethemedArchitect_Settings_Browsing>Browsing</UIRethemedArchitect_Settings_Browsing>
+  <UIRethemedArchitect_Settings_Nest>Use {0}'s categories</UIRethemedArchitect_Settings_Nest>
+  <UIRethemedArchitect_Settings_NestTip>Lists categories the way {0} groups them. Untick for a plain list.</UIRethemedArchitect_Settings_NestTip>
+  <UIRethemedArchitect_Settings_MergeModded>Merge mod categories</UIRethemedArchitect_Settings_MergeModded>
+  <UIRethemedArchitect_Settings_MergeModdedTip>Moves mod buildings into the game's categories where they fit.</UIRethemedArchitect_Settings_MergeModdedTip>
+  <UIRethemedArchitect_Settings_ExpandDropdowns>Expand dropdowns</UIRethemedArchitect_Settings_ExpandDropdowns>
+  <UIRethemedArchitect_Settings_ExpandDropdownsTip>Gives each dropdown option its own card, like each carpet colour.</UIRethemedArchitect_Settings_ExpandDropdownsTip>
+  <UIRethemedArchitect_Settings_RevealNew>Reveal what's new</UIRethemedArchitect_Settings_RevealNew>
+  <UIRethemedArchitect_Settings_RevealNewTip>New unlocks come wrapped until you click them.</UIRethemedArchitect_Settings_RevealNewTip>
+  <UIRethemedArchitect_Settings_HideOrdersOnly>Hide empty categories</UIRethemedArchitect_Settings_HideOrdersOnly>
+  <UIRethemedArchitect_Settings_HideOrdersOnlyTip>Hides categories that only have orders until there's something to build.</UIRethemedArchitect_Settings_HideOrdersOnlyTip>
+  <UIRethemedArchitect_Settings_SearchDescriptions>Search descriptions</UIRethemedArchitect_Settings_SearchDescriptions>
+  <UIRethemedArchitect_Settings_SearchDescriptionsTip>The search looks in descriptions too.</UIRethemedArchitect_Settings_SearchDescriptionsTip>
+  <UIRethemedArchitect_Settings_FocusSearch>Search on open</UIRethemedArchitect_Settings_FocusSearch>
+  <UIRethemedArchitect_Settings_FocusSearchTip>Puts the cursor in the search when the tab opens. Your keys then type there. Space still pauses while it's empty.</UIRethemedArchitect_Settings_FocusSearchTip>
+  <UIRethemedArchitect_Settings_SortPerCategory>Sort per category</UIRethemedArchitect_Settings_SortPerCategory>
+  <UIRethemedArchitect_Settings_SortPerCategoryTip>Each category keeps its own sort.</UIRethemedArchitect_Settings_SortPerCategoryTip>
+  <UIRethemedArchitect_Settings_ForgetSorts>Reset category sorts</UIRethemedArchitect_Settings_ForgetSorts>
+  <UIRethemedArchitect_Settings_ForgetSortsTip>Puts every category back to the usual sort.</UIRethemedArchitect_Settings_ForgetSortsTip>
+  <UIRethemedArchitect_Settings_ForgetSortsNone>No category has its own sort.</UIRethemedArchitect_Settings_ForgetSortsNone>
+  <UIRethemedArchitect_Settings_ForgetSortsConfirm>Reset every category's sort?</UIRethemedArchitect_Settings_ForgetSortsConfirm>
+  <UIRethemedArchitect_Settings_GroupsColumn>BAM display</UIRethemedArchitect_Settings_GroupsColumn>
+  <UIRethemedArchitect_Settings_GroupsColumnTip>Lays out the list like Better Architect Menu. With that mod on, the tab shows its menu exactly.</UIRethemedArchitect_Settings_GroupsColumnTip>
+  <UIRethemedArchitect_Settings_MirrorNote>The list follows {0}'s menu. Your layout only sets icons and colours.</UIRethemedArchitect_Settings_MirrorNote>
+  <UIRethemedArchitect_LayoutMirrored>BAM display is on, so the tab follows {0}'s menu. Only the icons and colours set here show.</UIRethemedArchitect_LayoutMirrored>
+  <UIRethemedArchitect_Settings_FoldOthers>Fold other groups</UIRethemedArchitect_Settings_FoldOthers>
+  <UIRethemedArchitect_Settings_FoldOthersTip>Opening a group folds the others.</UIRethemedArchitect_Settings_FoldOthersTip>
+  <UIRethemedArchitect_Settings_ThemedMenus>Themed menus</UIRethemedArchitect_Settings_ThemedMenus>
+  <UIRethemedArchitect_Settings_ThemedMenusTip>Shows the material, kind and colour menus in the theme, from the tab and from a selected building's buttons. Untick for the game's menus.</UIRethemedArchitect_Settings_ThemedMenusTip>
+  <UIRethemedArchitect_Settings_OtherMods>Manage Areas is changed by {0}. What they add may not show here.</UIRethemedArchitect_Settings_OtherMods>
+  <UIRethemedArchitect_Settings_ThemedControls>Themed placing controls</UIRethemedArchitect_Settings_ThemedControls>
+  <UIRethemedArchitect_Settings_ThemedControlsTip>Shows the rotate and drawing style buttons in the theme.</UIRethemedArchitect_Settings_ThemedControlsTip>
+  <UIRethemedArchitect_Settings_HideWhilePlacing>Hide while placing</UIRethemedArchitect_Settings_HideWhilePlacing>
+  <UIRethemedArchitect_Settings_OrdersColumn>Orders column</UIRethemedArchitect_Settings_OrdersColumn>
+  <UIRethemedArchitect_Settings_OrdersColumnTip>Puts Cancel, Deconstruct and other orders in their own column.</UIRethemedArchitect_Settings_OrdersColumnTip>
+  <UIRethemedArchitect_Settings_OrdersPlace>Orders position</UIRethemedArchitect_Settings_OrdersPlace>
+  <UIRethemedArchitect_Settings_OrdersPlaceTip>Where the orders column goes.</UIRethemedArchitect_Settings_OrdersPlaceTip>
+  <UIRethemedArchitect_OrdersPlace_BeforeCards>Before the cards</UIRethemedArchitect_OrdersPlace_BeforeCards>
+  <UIRethemedArchitect_OrdersPlace_BeforeDetails>Before the details</UIRethemedArchitect_OrdersPlace_BeforeDetails>
+  <UIRethemedArchitect_OrdersPlace_AfterDetails>After the details</UIRethemedArchitect_OrdersPlace_AfterDetails>
+  <UIRethemedArchitect_Settings_HideWhilePlacingTip>Hides the tab once you pick something. It comes back when you stop.</UIRethemedArchitect_Settings_HideWhilePlacingTip>
+  <UIRethemedArchitect_Settings_ClearFavourites>Clear favourites ({0})</UIRethemedArchitect_Settings_ClearFavourites>
+  <UIRethemedArchitect_Settings_ClearFavouritesTip>Removes every favourite.</UIRethemedArchitect_Settings_ClearFavouritesTip>
+  <UIRethemedArchitect_Settings_ClearFavouritesConfirm>Remove all {0} favourites?</UIRethemedArchitect_Settings_ClearFavouritesConfirm>
+  <UIRethemedArchitect_Settings_NoFavourites>No favourites yet.</UIRethemedArchitect_Settings_NoFavourites>
+  <UIRethemedArchitect_Settings_ShowHidden>Unhide all ({0})</UIRethemedArchitect_Settings_ShowHidden>
+  <UIRethemedArchitect_Settings_ShowHiddenTip>Shows every card you hid.</UIRethemedArchitect_Settings_ShowHiddenTip>
+  <UIRethemedArchitect_Settings_ShowHiddenConfirm>Show all {0} hidden cards?</UIRethemedArchitect_Settings_ShowHiddenConfirm>
+  <UIRethemedArchitect_Settings_NoHidden>No hidden cards.</UIRethemedArchitect_Settings_NoHidden>
+  <UIRethemedArchitect_Settings_Dial>Favourites dial</UIRethemedArchitect_Settings_Dial>
+  <UIRethemedArchitect_Settings_DialSummary>{0} favourites</UIRethemedArchitect_Settings_DialSummary>
+  <UIRethemedArchitect_Settings_FavouritesDial>Use the dial</UIRethemedArchitect_Settings_FavouritesDial>
+  <UIRethemedArchitect_Settings_FavouritesDialTip>Shows your favourites on a dial round the mouse.</UIRethemedArchitect_Settings_FavouritesDialTip>
+  <UIRethemedArchitect_Settings_DialKey>Opens with</UIRethemedArchitect_Settings_DialKey>
+  <UIRethemedArchitect_Settings_DialKeyTip>What opens the dial. Right click only works with nothing selected.</UIRethemedArchitect_Settings_DialKeyTip>
+  <UIRethemedArchitect_Settings_DialKeyShared>The game also uses {0} for {1}. Both happen when you press it.</UIRethemedArchitect_Settings_DialKeyShared>
+  <UIRethemedArchitect_MouseRight>Right click</UIRethemedArchitect_MouseRight>
+  <UIRethemedArchitect_MouseMiddle>Middle mouse button</UIRethemedArchitect_MouseMiddle>
+  <UIRethemedArchitect_MouseButton>Mouse button {0}</UIRethemedArchitect_MouseButton>
+  <UIRethemedArchitect_DialEmpty>No favourites yet. Right-click a card in the Architect tab to star it.</UIRethemedArchitect_DialEmpty>
+  <UIRethemedArchitect_DialKeyTitle>Dial key</UIRethemedArchitect_DialKeyTitle>
+  <UIRethemedArchitect_DialKeyPrompt>Press a key or mouse button.</UIRethemedArchitect_DialKeyPrompt>
+  <UIRethemedArchitect_DialKeyNote>Any button but the left. Esc cancels.</UIRethemedArchitect_DialKeyNote>
+  <UIRethemedArchitect_DialKeyNow>Now set to {0}</UIRethemedArchitect_DialKeyNow>
+  <UIRethemedArchitect_DialKeyRightClick>Back to right click</UIRethemedArchitect_DialKeyRightClick>
+  <UIRethemedArchitect_DialKeyRightClickTip>Right click opens the dial again.</UIRethemedArchitect_DialKeyRightClickTip>
+  <UIRethemedArchitect_DialKeyRightClickNow>Right click already opens it.</UIRethemedArchitect_DialKeyRightClickNow>
+  <UIRethemedArchitect_Settings_DialHint>Right click a card in the tab to star it. Arrange the dial on its own page.</UIRethemedArchitect_Settings_DialHint>
+  <UIRethemedArchitect_LayoutPage>Categories</UIRethemedArchitect_LayoutPage>
+  <UIRethemedArchitect_LayoutPageTip>The order, names, icons and groups of the categories.</UIRethemedArchitect_LayoutPageTip>
+  <UIRethemedArchitect_FavouritesPage>Favourites dial</UIRethemedArchitect_FavouritesPage>
+  <UIRethemedArchitect_FavouritesPageTip>Where each favourite sits on the dial.</UIRethemedArchitect_FavouritesPageTip>
+  <UIRethemedArchitect_FavouritesOrder>Dial order</UIRethemedArchitect_FavouritesOrder>
+  <UIRethemedArchitect_FavouritesOrderHint>Number 1 is at the top, then clockwise. The dial holds {0}. The rest wait in the overflow. Drag, click a number or use the arrows to move one.</UIRethemedArchitect_FavouritesOrderHint>
+  <UIRethemedArchitect_FavouritesRing>{0} ({1} to {2})</UIRethemedArchitect_FavouritesRing>
+  <UIRethemedArchitect_FavouritesOverflow>Overflow</UIRethemedArchitect_FavouritesOverflow>
+  <UIRethemedArchitect_FavouriteDragTip>Drag up or down to move it on the dial.</UIRethemedArchitect_FavouriteDragTip>
+  <UIRethemedArchitect_FavouriteOverflowTip>The dial holds {0}, so this one isn't shown. Move it up to show it.</UIRethemedArchitect_FavouriteOverflowTip>
+  <UIRethemedArchitect_Settings_DialBackdropOpacity>Backdrop opacity</UIRethemedArchitect_Settings_DialBackdropOpacity>
+  <UIRethemedArchitect_Settings_DialBackdropOpacityTip>How solid the circle behind the dial is.</UIRethemedArchitect_Settings_DialBackdropOpacityTip>
+  <UIRethemedArchitect_Settings_DialButtonOpacity>Button opacity</UIRethemedArchitect_Settings_DialButtonOpacity>
+  <UIRethemedArchitect_Settings_DialButtonOpacityTip>How solid the dial's buttons are.</UIRethemedArchitect_Settings_DialButtonOpacityTip>
+  <UIRethemedArchitect_Settings_DialNone>No favourites yet. Right click a card in the tab to star it.</UIRethemedArchitect_Settings_DialNone>
+  <UIRethemedArchitect_Settings_DialPlace>Dial position</UIRethemedArchitect_Settings_DialPlace>
+  <UIRethemedArchitect_Settings_DialPlaceTip>Click to move it.</UIRethemedArchitect_Settings_DialPlaceTip>
+  <UIRethemedArchitect_Settings_DialMissing>Not on the dial now. It isn't researched, its mod is off or it's hidden.</UIRethemedArchitect_Settings_DialMissing>
+  <UIRethemedArchitect_DialRing0>inner ring</UIRethemedArchitect_DialRing0>
+  <UIRethemedArchitect_DialRing1>second ring</UIRethemedArchitect_DialRing1>
+  <UIRethemedArchitect_DialRing2>third ring</UIRethemedArchitect_DialRing2>
+  <UIRethemedArchitect_DialRingPast>overflow</UIRethemedArchitect_DialRingPast>
+  <UIRethemedArchitect_DialPosition>Place on the dial ({0} of {1})...</UIRethemedArchitect_DialPosition>
+  <UIRethemedArchitect_DialPositionOverflow>Place on the dial (in the overflow, not shown)...</UIRethemedArchitect_DialPositionOverflow>
+  <UIRethemedArchitect_DialPositionTitle>Place on the dial</UIRethemedArchitect_DialPositionTitle>
+  <UIRethemedArchitect_DialPositionOption>{0} ({1})</UIRethemedArchitect_DialPositionOption>
+  <UIRethemedArchitect_DialPositionHere>(here now)</UIRethemedArchitect_DialPositionHere>
+  <UIRethemedArchitect_Settings_Style>Style</UIRethemedArchitect_Settings_Style>
+  <UIRethemedArchitect_Settings_IconSource>Use {0}'s icons</UIRethemedArchitect_Settings_IconSource>
+  <UIRethemedArchitect_Settings_IconSourceTip>Uses {0}'s category icons. Icons you picked stay.</UIRethemedArchitect_Settings_IconSourceTip>
+
+  <!-- Menu layout -->
+  <UIRethemedArchitect_Layout>Menu layout</UIRethemedArchitect_Layout>
+  <UIRethemedArchitect_LayoutHint>The buttons in the tab's list. Rename, recolour, move, hide or group them.</UIRethemedArchitect_LayoutHint>
+  <UIRethemedArchitect_NewGroup>New group</UIRethemedArchitect_NewGroup>
+  <UIRethemedArchitect_NewGroupTip>Adds a group at the top.</UIRethemedArchitect_NewGroupTip>
+  <UIRethemedArchitect_NewGroupName>New group</UIRethemedArchitect_NewGroupName>
+  <UIRethemedArchitect_ResetLayout>Reset layout</UIRethemedArchitect_ResetLayout>
+  <UIRethemedArchitect_ResetLayoutTip>Puts every category back in the game's order and removes your groups.</UIRethemedArchitect_ResetLayoutTip>
+  <UIRethemedArchitect_ResetLayoutConfirm>Reset the list? Your names, icons, colours and groups are lost.</UIRethemedArchitect_ResetLayoutConfirm>
+  <UIRethemedArchitect_GroupEmpty>Empty. Drag categories here.</UIRethemedArchitect_GroupEmpty>
+  <UIRethemedArchitect_ChangeIcon>Change icon</UIRethemedArchitect_ChangeIcon>
+  <UIRethemedArchitect_ChangeIconTip>Pick another icon.</UIRethemedArchitect_ChangeIconTip>
+  <UIRethemedArchitect_Rename>Rename</UIRethemedArchitect_Rename>
+  <UIRethemedArchitect_RenameTip>Type a name, or leave it empty for {0}.</UIRethemedArchitect_RenameTip>
+  <UIRethemedArchitect_Drag>Drag to move</UIRethemedArchitect_Drag>
+  <UIRethemedArchitect_DragTip>Drag up or down. Drop on a group to put it in.</UIRethemedArchitect_DragTip>
+  <UIRethemedArchitect_MoveUp>Move up</UIRethemedArchitect_MoveUp>
+  <UIRethemedArchitect_MoveUpTip>Ctrl click for the top.</UIRethemedArchitect_MoveUpTip>
+  <UIRethemedArchitect_MoveDown>Move down</UIRethemedArchitect_MoveDown>
+  <UIRethemedArchitect_MoveDownTip>Ctrl click for the bottom.</UIRethemedArchitect_MoveDownTip>
+  <UIRethemedArchitect_MoveToGroup>Group</UIRethemedArchitect_MoveToGroup>
+  <UIRethemedArchitect_MoveToGroupTip>Put it in a group or take it out.</UIRethemedArchitect_MoveToGroupTip>
+  <UIRethemedArchitect_NoGroup>No group</UIRethemedArchitect_NoGroup>
+  <UIRethemedArchitect_IntoNewGroup>New group...</UIRethemedArchitect_IntoNewGroup>
+  <UIRethemedArchitect_Hide>Hide</UIRethemedArchitect_Hide>
+  <UIRethemedArchitect_Show>Show</UIRethemedArchitect_Show>
+  <UIRethemedArchitect_HideTip>Hides it from the tab. Click again to show it.</UIRethemedArchitect_HideTip>
+  <UIRethemedArchitect_HideGroupTip>Hides the group and its categories. Click again to show them.</UIRethemedArchitect_HideGroupTip>
+  <UIRethemedArchitect_Merged>Merged</UIRethemedArchitect_Merged>
+  <UIRethemedArchitect_Separate>Kept separate</UIRethemedArchitect_Separate>
+  <UIRethemedArchitect_MergeTip>Its buildings go into the game's categories. Click to keep it whole.</UIRethemedArchitect_MergeTip>
+  <UIRethemedArchitect_MergeOffTip>Merging is off in the settings.</UIRethemedArchitect_MergeOffTip>
+  <UIRethemedArchitect_DeleteGroup>Remove group</UIRethemedArchitect_DeleteGroup>
+  <UIRethemedArchitect_DeleteGroupTip>Removes the group. Its categories stay.</UIRethemedArchitect_DeleteGroupTip>
+  <UIRethemedArchitect_DeleteGroupConfirm>Remove "{0}"? Its categories stay, but its name, icon and colour are lost.</UIRethemedArchitect_DeleteGroupConfirm>
+
+  <!-- Icon picker -->
+  <UIRethemedArchitect_PickIcon>Icon for {0}</UIRethemedArchitect_PickIcon>
+  <UIRethemedArchitect_IconPage_Icons>Icons</UIRethemedArchitect_IconPage_Icons>
+  <UIRethemedArchitect_IconPage_IconsTip>The tab's own icons.</UIRethemedArchitect_IconPage_IconsTip>
+  <UIRethemedArchitect_IconPage_Buildings>Buildings</UIRethemedArchitect_IconPage_Buildings>
+  <UIRethemedArchitect_IconPage_BuildingsTip>The picture of anything you can build.</UIRethemedArchitect_IconPage_BuildingsTip>
+  <UIRethemedArchitect_IconPage_Mods>From mods</UIRethemedArchitect_IconPage_Mods>
+  <UIRethemedArchitect_IconPage_ModsTip>Icons mods ship for their categories.</UIRethemedArchitect_IconPage_ModsTip>
+  <UIRethemedArchitect_UseDefaultTip>Back to the usual icon.</UIRethemedArchitect_UseDefaultTip>
+
+  <!-- Button colour picker -->
+  <UIRethemedArchitect_Colour>Colour</UIRethemedArchitect_Colour>
+  <UIRethemedArchitect_ColourTip>Pick a colour for this button.</UIRethemedArchitect_ColourTip>
+  <UIRethemedArchitect_ColourGroupTip>Pick a colour for this group's button.</UIRethemedArchitect_ColourGroupTip>
+  <UIRethemedArchitect_PickButtonColour>Colour for {0}</UIRethemedArchitect_PickButtonColour>
+
+  <!-- Title bar -->
+  <UIRethemedArchitect_Title>Architect</UIRethemedArchitect_Title>
+  <UIRethemedArchitect_Search>Search</UIRethemedArchitect_Search>
+  <UIRethemedArchitect_SearchHint>Search everything...</UIRethemedArchitect_SearchHint>
+  <UIRethemedArchitect_SearchTip>Finds what you can build or order in every category by name. Every word you type must match; start a word with @ to look in the mod's name (@vanilla). Enter picks the first card found, and clicking a category narrows the search to it.</UIRethemedArchitect_SearchTip>
+  <UIRethemedArchitect_SearchFound>{0} found</UIRethemedArchitect_SearchFound>
+  <UIRethemedArchitect_Style>Styles</UIRethemedArchitect_Style>
+  <UIRethemedArchitect_StyleTip>Pick the styles your buildings are built in (Ideology's classic mode).</UIRethemedArchitect_StyleTip>
+
+  <!-- Sort menu -->
+  <UIRethemedArchitect_SortMenu>Sort and group</UIRethemedArchitect_SortMenu>
+  <UIRethemedArchitect_SortMenuFor>Sort and group: {0}</UIRethemedArchitect_SortMenuFor>
+  <UIRethemedArchitect_GroupOrder>Heading order</UIRethemedArchitect_GroupOrder>
+  <UIRethemedArchitect_GroupOrderOff>Nothing open is grouped under headings.</UIRethemedArchitect_GroupOrderOff>
+  <UIRethemedArchitect_SortTip>Sorted by {0}, {1}, grouped: {2}. Click to change how the cards are sorted and grouped.</UIRethemedArchitect_SortTip>
+  <UIRethemedArchitect_MoreSorts>More</UIRethemedArchitect_MoreSorts>
+  <UIRethemedArchitect_SortSearchHint>Find a stat...</UIRethemedArchitect_SortSearchHint>
+  <UIRethemedArchitect_Stat_WalkSpeed>Walk speed</UIRethemedArchitect_Stat_WalkSpeed>
+  <UIRethemedArchitect_Stat_WalkSpeedTip>How fast pawns walk over it.</UIRethemedArchitect_Stat_WalkSpeedTip>
+  <UIRethemedArchitect_Stat_LoadCapacity>Load capacity</UIRethemedArchitect_Stat_LoadCapacity>
+  <UIRethemedArchitect_Stat_LoadCapacityTip>How heavy a building it can hold.</UIRethemedArchitect_Stat_LoadCapacityTip>
+  <UIRethemedArchitect_Ascending>Ascending</UIRethemedArchitect_Ascending>
+  <UIRethemedArchitect_Descending>Descending</UIRethemedArchitect_Descending>
+  <UIRethemedArchitect_GroupBy>Group by</UIRethemedArchitect_GroupBy>
+
+  <UIRethemedArchitect_Sort_Default>Default</UIRethemedArchitect_Sort_Default>
+  <UIRethemedArchitect_Sort_DefaultTip>Vanilla's own order: the categories as you laid them out, then each one's own order.</UIRethemedArchitect_Sort_DefaultTip>
+  <UIRethemedArchitect_Sort_Name>Name</UIRethemedArchitect_Sort_Name>
+  <UIRethemedArchitect_Sort_NameTip>Alphabetical.</UIRethemedArchitect_Sort_NameTip>
+  <UIRethemedArchitect_Sort_Cost>Cost</UIRethemedArchitect_Sort_Cost>
+  <UIRethemedArchitect_Sort_CostTip>What its materials are worth, in the material picked for it.</UIRethemedArchitect_Sort_CostTip>
+  <UIRethemedArchitect_Sort_Work>Work to build</UIRethemedArchitect_Sort_Work>
+  <UIRethemedArchitect_Sort_WorkTip>How long it takes to build.</UIRethemedArchitect_Sort_WorkTip>
+  <UIRethemedArchitect_Sort_Beauty>Beauty</UIRethemedArchitect_Sort_Beauty>
+  <UIRethemedArchitect_Sort_BeautyTip>How much it adds to a room's beauty.</UIRethemedArchitect_Sort_BeautyTip>
+  <UIRethemedArchitect_Sort_Comfort>Comfort</UIRethemedArchitect_Sort_Comfort>
+  <UIRethemedArchitect_Sort_ComfortTip>How comfortable it is to sit or lie on.</UIRethemedArchitect_Sort_ComfortTip>
+  <UIRethemedArchitect_Sort_HitPoints>Hit points</UIRethemedArchitect_Sort_HitPoints>
+  <UIRethemedArchitect_Sort_HitPointsTip>How much damage it takes before it breaks.</UIRethemedArchitect_Sort_HitPointsTip>
+  <UIRethemedArchitect_Sort_Size>Size</UIRethemedArchitect_Sort_Size>
+  <UIRethemedArchitect_Sort_SizeTip>How many cells it covers.</UIRethemedArchitect_Sort_SizeTip>
+  <UIRethemedArchitect_Sort_Power>Power</UIRethemedArchitect_Sort_Power>
+  <UIRethemedArchitect_Sort_PowerTip>How much power it uses. Generators come first.</UIRethemedArchitect_Sort_PowerTip>
+  <UIRethemedArchitect_Sort_TechLevel>Tech level</UIRethemedArchitect_Sort_TechLevel>
+  <UIRethemedArchitect_Sort_TechLevelTip>From neolithic to archotech: its own tech level, or its research's.</UIRethemedArchitect_Sort_TechLevelTip>
+  <UIRethemedArchitect_Sort_Skill>Construction skill</UIRethemedArchitect_Sort_Skill>
+  <UIRethemedArchitect_Sort_SkillTip>The Construction skill a colonist needs to build it.</UIRethemedArchitect_Sort_SkillTip>
+  <UIRethemedArchitect_Sort_Mod>Mod</UIRethemedArchitect_Sort_Mod>
+  <UIRethemedArchitect_Sort_ModTip>The mod it comes from, in your mod list's order.</UIRethemedArchitect_Sort_ModTip>
+
+  <UIRethemedArchitect_Group_Auto>Automatic</UIRethemedArchitect_Group_Auto>
+  <UIRethemedArchitect_Group_AutoTip>By category whenever more than one is shown (a group, the favourites, a search); otherwise not at all.</UIRethemedArchitect_Group_AutoTip>
+  <UIRethemedArchitect_Group_None>None</UIRethemedArchitect_Group_None>
+  <UIRethemedArchitect_Group_NoneTip>One grid, no headings.</UIRethemedArchitect_Group_NoneTip>
+  <UIRethemedArchitect_Group_Category>Category</UIRethemedArchitect_Group_Category>
+  <UIRethemedArchitect_Group_CategoryTip>A heading for each category, in the order you laid them out.</UIRethemedArchitect_Group_CategoryTip>
+  <UIRethemedArchitect_Group_Mod>Mod</UIRethemedArchitect_Group_Mod>
+  <UIRethemedArchitect_Group_ModTip>A heading for each mod, in your mod list's order.</UIRethemedArchitect_Group_ModTip>
+  <UIRethemedArchitect_Group_TechLevel>Tech level</UIRethemedArchitect_Group_TechLevel>
+  <UIRethemedArchitect_Group_TechLevelTip>A heading for each tech level. Neolithic comes first, or the highest with the heading order set to descending.</UIRethemedArchitect_Group_TechLevelTip>
+  <UIRethemedArchitect_UnknownMod>Unknown mod</UIRethemedArchitect_UnknownMod>
+  <UIRethemedArchitect_NoTechLevel>No tech level</UIRethemedArchitect_NoTechLevel>
+
+  <!-- Categories -->
+  <UIRethemedArchitect_Categories>Categories</UIRethemedArchitect_Categories>
+  <UIRethemedArchitect_FromMod>From {0}.</UIRethemedArchitect_FromMod>
+  <UIRethemedArchitect_NestOther>Other</UIRethemedArchitect_NestOther>
+  <UIRethemedArchitect_MaterialFree>Free</UIRethemedArchitect_MaterialFree>
+  <UIRethemedArchitect_MaterialTip>Everything in {0} built from {1}, with its orders and tools. What's made of stuff is built in {1} without asking.</UIRethemedArchitect_MaterialTip>
+  <UIRethemedArchitect_MaterialFreeTip>Everything in {0} that costs nothing to build, with its orders and tools.</UIRethemedArchitect_MaterialFreeTip>
+  <UIRethemedArchitect_MaterialTitle>{0}: {1}</UIRethemedArchitect_MaterialTitle>
+  <UIRethemedArchitect_MergedFrom>{0}, from {1}</UIRethemedArchitect_MergedFrom>
+  <UIRethemedArchitect_GroupColumnTip>One of your groups: it shows everything in the categories under it, which are listed beside it.</UIRethemedArchitect_GroupColumnTip>
+  <UIRethemedArchitect_GroupTip>One of your groups: it shows everything in the categories under it. Click it again to fold it up.</UIRethemedArchitect_GroupTip>
+  <UIRethemedArchitect_Favourites>Favourites</UIRethemedArchitect_Favourites>
+  <UIRethemedArchitect_FavouritesTip>Everything you starred, from every category. Star a card with a right click or from its details.</UIRethemedArchitect_FavouritesTip>
+
+  <!-- Cards -->
+  <UIRethemedArchitect_Count>{0} items</UIRethemedArchitect_Count>
+  <UIRethemedArchitect_Results>Search results</UIRethemedArchitect_Results>
+  <UIRethemedArchitect_ResultsIn>Search results in {0}</UIRethemedArchitect_ResultsIn>
+  <UIRethemedArchitect_NoneFound>Nothing matches the search.</UIRethemedArchitect_NoneFound>
+  <UIRethemedArchitect_NoFavourites>No favourites yet. Right-click a card to star it.</UIRethemedArchitect_NoFavourites>
+  <UIRethemedArchitect_NothingOpen>Pick a category on the left.</UIRethemedArchitect_NothingOpen>
+
+  <!-- Orders column -->
+  <UIRethemedArchitect_Orders>Orders</UIRethemedArchitect_Orders>
+  <UIRethemedArchitect_OrdersTip>What's open that builds nothing: Cancel, Deconstruct, the roof areas and the like, kept apart from what's built.</UIRethemedArchitect_OrdersTip>
+  <UIRethemedArchitect_Favourite>Add to favourites</UIRethemedArchitect_Favourite>
+  <UIRethemedArchitect_Unfavourite>Remove from favourites</UIRethemedArchitect_Unfavourite>
+  <UIRethemedArchitect_FavouriteTip>Favourites gather at the top of the category list, from every category.</UIRethemedArchitect_FavouriteTip>
+  <UIRethemedArchitect_InfoCard>Info card</UIRethemedArchitect_InfoCard>
+  <UIRethemedArchitect_InfoCardTip>Opens its full info card, with every stat.</UIRethemedArchitect_InfoCardTip>
+  <UIRethemedArchitect_Unhide>Show again</UIRethemedArchitect_Unhide>
+  <UIRethemedArchitect_HiddenItems>Hidden items</UIRethemedArchitect_HiddenItems>
+  <UIRethemedArchitect_HiddenTip>{0} hidden. Click to show them, faded, so you can right-click one to show it again.</UIRethemedArchitect_HiddenTip>
+  <UIRethemedArchitect_HiddenShowingTip>{0} hidden, showing faded. Right-click one to show it again, or click here to hide them all once more.</UIRethemedArchitect_HiddenShowingTip>
+  <UIRethemedArchitect_NoHiddenTip>Nothing hidden. Right-click a card and pick Hide to take it out of every category, search and the favourites.</UIRethemedArchitect_NoHiddenTip>
+  <UIRethemedArchitect_HiddenCardTip>Hidden. Right-click to show it again.</UIRethemedArchitect_HiddenCardTip>
+  <UIRethemedArchitect_AllHidden>Everything here is hidden ({0}). Click the eye in the title bar to see it.</UIRethemedArchitect_AllHidden>
+
+  <!-- New things, wrapped until revealed -->
+  <UIRethemedArchitect_NewUnlock>New</UIRethemedArchitect_NewUnlock>
+  <UIRethemedArchitect_ClickToReveal>Click to reveal</UIRethemedArchitect_ClickToReveal>
+  <UIRethemedArchitect_RevealAll>Reveal all ({0})</UIRethemedArchitect_RevealAll>
+  <UIRethemedArchitect_RevealAllTip>Unwraps every new card shown here at once.</UIRethemedArchitect_RevealAllTip>
+  <UIRethemedArchitect_HoldsNew>Something new to reveal in here.</UIRethemedArchitect_HoldsNew>
+
+  <!-- Details -->
+  <UIRethemedArchitect_Details>Details</UIRethemedArchitect_Details>
+  <UIRethemedArchitect_DetailsHint>Hover over a card to see its details.</UIRethemedArchitect_DetailsHint>
+  <UIRethemedArchitect_Cost>Cost</UIRethemedArchitect_Cost>
+  <UIRethemedArchitect_CostTip>Needs {0} {1}; the colony has {2} stored.</UIRethemedArchitect_CostTip>
+  <UIRethemedArchitect_CostUncountedTip>Needs {0} {1}.</UIRethemedArchitect_CostUncountedTip>
+  <UIRethemedArchitect_Short>Short</UIRethemedArchitect_Short>
+  <UIRethemedArchitect_ShortOther>Short: try another</UIRethemedArchitect_ShortOther>
+  <UIRethemedArchitect_StockNone>Not enough stored to build it in any material.</UIRethemedArchitect_StockNone>
+  <UIRethemedArchitect_StockOther>Not enough stored to build it as picked, but enough in another material or kind.</UIRethemedArchitect_StockOther>
+  <UIRethemedArchitect_Building>Building</UIRethemedArchitect_Building>
+  <UIRethemedArchitect_Needs>Needs</UIRethemedArchitect_Needs>
+  <UIRethemedArchitect_AllMet>All met</UIRethemedArchitect_AllMet>
+  <UIRethemedArchitect_Missing>Missing</UIRethemedArchitect_Missing>
+  <UIRethemedArchitect_Use>Use</UIRethemedArchitect_Use>
+  <UIRethemedArchitect_PowerUse>Power use</UIRethemedArchitect_PowerUse>
+  <UIRethemedArchitect_PowerUseTip>How much power it draws from its grid while it runs.</UIRethemedArchitect_PowerUseTip>
+  <UIRethemedArchitect_PowerOutput>Power output</UIRethemedArchitect_PowerOutput>
+  <UIRethemedArchitect_PowerOutputTip>How much power it adds to its grid at best.</UIRethemedArchitect_PowerOutputTip>
+  <UIRethemedArchitect_Researched>Researched</UIRethemedArchitect_Researched>
+  <UIRethemedArchitect_NotResearched>Not researched</UIRethemedArchitect_NotResearched>
+  <UIRethemedArchitect_OpenResearchTip>Click to open it in the research tab.</UIRethemedArchitect_OpenResearchTip>
+  <UIRethemedArchitect_SkillTip>Needs {0} {1} to build. Your best is {2}, at {3}.</UIRethemedArchitect_SkillTip>
+  <UIRethemedArchitect_SkillNoneTip>Needs {0} {1} to build, and nobody in the colony has the skill.</UIRethemedArchitect_SkillNoneTip>
+  <UIRethemedArchitect_SkillWorkTip>It's built as {0} work, so only colonists who do {0} count.</UIRethemedArchitect_SkillWorkTip>
+  <UIRethemedArchitect_Chip_Disabled>Can't use</UIRethemedArchitect_Chip_Disabled>
+  <UIRethemedArchitect_Chip_Material>Material</UIRethemedArchitect_Chip_Material>
+  <UIRethemedArchitect_Chip_MaterialTip>It's built from {0} unless you pick another when you click it.</UIRethemedArchitect_Chip_MaterialTip>
+  <UIRethemedArchitect_Chip_HotKeyTip>Press {0} while it's shown to pick it.</UIRethemedArchitect_Chip_HotKeyTip>
+
+  <!-- Placing -->
+  <UIRethemedArchitect_RotateLeft>Rotate left</UIRethemedArchitect_RotateLeft>
+  <UIRethemedArchitect_RotateRight>Rotate right</UIRethemedArchitect_RotateRight>
+  <UIRethemedArchitect_Facing>Facing</UIRethemedArchitect_Facing>
+  <UIRethemedArchitect_FacingTip>Which way it will face when you place it. Turn it with the buttons, their keys, or a click of the middle mouse button.</UIRethemedArchitect_FacingTip>
+  <UIRethemedArchitect_DrawStyle>Drawing style</UIRethemedArchitect_DrawStyle>
+  <UIRethemedArchitect_StyleListTip>The shape you drag out on the map. Click for the whole list.</UIRethemedArchitect_StyleListTip>
+  <UIRethemedArchitect_PreviousStyle>Previous style</UIRethemedArchitect_PreviousStyle>
+  <UIRethemedArchitect_NextStyle>Next style</UIRethemedArchitect_NextStyle>
+
+  <!-- Material picker -->
+  <UIRethemedArchitect_MaterialFor>Build {0} from...</UIRethemedArchitect_MaterialFor>
+  <UIRethemedArchitect_Material>Material</UIRethemedArchitect_Material>
+  <UIRethemedArchitect_MaterialOrderTip>Click for the menu's own order.</UIRethemedArchitect_MaterialOrderTip>
+  <UIRethemedArchitect_StockColumn>Need / have</UIRethemedArchitect_StockColumn>
+  <UIRethemedArchitect_StockTip>How much it needs of each material, against what the colony has stored.</UIRethemedArchitect_StockTip>
+  <UIRethemedArchitect_SortHeadingTip>Click to sort by this, again to reverse, and again for vanilla's order. The best in each column is green.</UIRethemedArchitect_SortHeadingTip>
+  <UIRethemedArchitect_Kind>Kind</UIRethemedArchitect_Kind>
+  <UIRethemedArchitect_ChoiceSearchHint>Search...</UIRethemedArchitect_ChoiceSearchHint>
+  <UIRethemedArchitect_NoChoices>Nothing matches the search.</UIRethemedArchitect_NoChoices>
+  <UIRethemedArchitect_PickColour>Pick a colour</UIRethemedArchitect_PickColour>
+  <UIRethemedArchitect_NotEnough>Not enough stored: {0} short.</UIRethemedArchitect_NotEnough>
+
+  <!-- Manage areas -->
+  <UIRethemedArchitect_ManageAreasTip>Make, rename, recolour and remove the areas you can assign to colonists.</UIRethemedArchitect_ManageAreasTip>
+
+  <!-- Help -->
+  <UIRethemedArchitect_Help>Help</UIRethemedArchitect_Help>
+  <UIRethemedArchitect_HelpTip>How to use the tab.</UIRethemedArchitect_HelpTip>
+  <UIRethemedArchitect_HelpTitle>Architect help</UIRethemedArchitect_HelpTitle>
+  <UIRethemedArchitect_Help_FoldTip>Click to fold or open.</UIRethemedArchitect_Help_FoldTip>
+  <UIRethemedArchitect_Help_PageCards>Cards</UIRethemedArchitect_Help_PageCards>
+  <UIRethemedArchitect_Help_PageCategories>Categories</UIRethemedArchitect_Help_PageCategories>
+  <UIRethemedArchitect_Help_PageFind>Search and sort</UIRethemedArchitect_Help_PageFind>
+  <UIRethemedArchitect_Help_PageDetails>Details</UIRethemedArchitect_Help_PageDetails>
+  <UIRethemedArchitect_Help_PageDial>Favourites dial</UIRethemedArchitect_Help_PageDial>
+  <UIRethemedArchitect_Help_PageGeneral>General</UIRethemedArchitect_Help_PageGeneral>
+  <UIRethemedArchitect_Help_Controls>Controls</UIRethemedArchitect_Help_Controls>
+  <UIRethemedArchitect_Help_Marks>What you see</UIRethemedArchitect_Help_Marks>
+  <UIRethemedArchitect_Help_Search>Search</UIRethemedArchitect_Help_Search>
+  <UIRethemedArchitect_Help_Sorting>Sorting</UIRethemedArchitect_Help_Sorting>
+  <UIRethemedArchitect_Help_TitleBar>Title bar</UIRethemedArchitect_Help_TitleBar>
+  <UIRethemedArchitect_Help_Placing>Placing</UIRethemedArchitect_Help_Placing>
+  <UIRethemedArchitect_Help_Columns>Columns</UIRethemedArchitect_Help_Columns>
+
+  <UIRethemedArchitect_Help_CardClick>Left click</UIRethemedArchitect_Help_CardClick>
+  <UIRethemedArchitect_Help_CardClickDoes>Picks it to place. Opens a menu if it has materials or kinds.</UIRethemedArchitect_Help_CardClickDoes>
+  <UIRethemedArchitect_Help_CardRight>Right click</UIRethemedArchitect_Help_CardRight>
+  <UIRethemedArchitect_Help_CardRightDoes>Opens its menu.</UIRethemedArchitect_Help_CardRightDoes>
+  <UIRethemedArchitect_Help_CardDialPlace>Right click, Place on the dial</UIRethemedArchitect_Help_CardDialPlace>
+  <UIRethemedArchitect_Help_CardDialPlaceDoes>Moves it on the dial.</UIRethemedArchitect_Help_CardDialPlaceDoes>
+  <UIRethemedArchitect_Help_CardHotkey>Its key</UIRethemedArchitect_Help_CardHotkey>
+  <UIRethemedArchitect_Help_CardHotkeyDoes>Picks it while it's shown.</UIRethemedArchitect_Help_CardHotkeyDoes>
+  <UIRethemedArchitect_Help_CardReveal>Click a yellow card</UIRethemedArchitect_Help_CardReveal>
+  <UIRethemedArchitect_Help_CardRevealDoes>Reveals it.</UIRethemedArchitect_Help_CardRevealDoes>
+  <UIRethemedArchitect_Help_RevealAll>Reveal all</UIRethemedArchitect_Help_RevealAll>
+  <UIRethemedArchitect_Help_RevealAllDoes>Reveals every new card shown.</UIRethemedArchitect_Help_RevealAllDoes>
+  <UIRethemedArchitect_Help_Picked>Lit green</UIRethemedArchitect_Help_Picked>
+  <UIRethemedArchitect_Help_PickedDoes>Picked to place.</UIRethemedArchitect_Help_PickedDoes>
+  <UIRethemedArchitect_Help_OutlineGreen>Green outline</UIRethemedArchitect_Help_OutlineGreen>
+  <UIRethemedArchitect_Help_OutlineGreenDoes>You can build it.</UIRethemedArchitect_Help_OutlineGreenDoes>
+  <UIRethemedArchitect_Help_OutlineBlue>Blue outline</UIRethemedArchitect_Help_OutlineBlue>
+  <UIRethemedArchitect_Help_OutlineBlueDoes>You can build it in another material or kind.</UIRethemedArchitect_Help_OutlineBlueDoes>
+  <UIRethemedArchitect_Help_OutlineRed>Red outline</UIRethemedArchitect_Help_OutlineRed>
+  <UIRethemedArchitect_Help_OutlineRedDoes>You can't build it.</UIRethemedArchitect_Help_OutlineRedDoes>
+  <UIRethemedArchitect_Help_BadgeStack>Stack badge</UIRethemedArchitect_Help_BadgeStack>
+  <UIRethemedArchitect_Help_BadgeStackDoes>Has kinds to pick from.</UIRethemedArchitect_Help_BadgeStackDoes>
+  <UIRethemedArchitect_Help_BadgePalette>Palette badge</UIRethemedArchitect_Help_BadgePalette>
+  <UIRethemedArchitect_Help_BadgePaletteDoes>Has materials to pick from.</UIRethemedArchitect_Help_BadgePaletteDoes>
+  <UIRethemedArchitect_Help_BadgeStar>Yellow star</UIRethemedArchitect_Help_BadgeStar>
+  <UIRethemedArchitect_Help_BadgeStarDoes>A favourite.</UIRethemedArchitect_Help_BadgeStarDoes>
+  <UIRethemedArchitect_Help_BadgeLetter>Letter badge</UIRethemedArchitect_Help_BadgeLetter>
+  <UIRethemedArchitect_Help_BadgeLetterDoes>Its hotkey.</UIRethemedArchitect_Help_BadgeLetterDoes>
+  <UIRethemedArchitect_Help_ModMark>Coloured ring</UIRethemedArchitect_Help_ModMark>
+  <UIRethemedArchitect_Help_ModMarkDoes>A mark from another mod. Hover it to see what it means.</UIRethemedArchitect_Help_ModMarkDoes>
+  <UIRethemedArchitect_Help_HiddenCard>Faded with an eye</UIRethemedArchitect_Help_HiddenCard>
+  <UIRethemedArchitect_Help_HiddenCardDoes>A card you hid. Right click to show it again.</UIRethemedArchitect_Help_HiddenCardDoes>
+  <UIRethemedArchitect_Help_OrdersColumn>Orders column</UIRethemedArchitect_Help_OrdersColumn>
+  <UIRethemedArchitect_Help_OrdersColumnDoes>Cancel, Deconstruct and other orders.</UIRethemedArchitect_Help_OrdersColumnDoes>
+
+  <UIRethemedArchitect_Help_Category>Click a category</UIRethemedArchitect_Help_Category>
+  <UIRethemedArchitect_Help_CategoryDoes>Shows its cards.</UIRethemedArchitect_Help_CategoryDoes>
+  <UIRethemedArchitect_Help_Group>Click a group</UIRethemedArchitect_Help_Group>
+  <UIRethemedArchitect_Help_GroupDoes>Opens it and shows all its cards.</UIRethemedArchitect_Help_GroupDoes>
+  <UIRethemedArchitect_Help_GroupColumn>Click a group</UIRethemedArchitect_Help_GroupColumn>
+  <UIRethemedArchitect_Help_GroupColumnDoes>Shows all its cards and lists its categories beside it.</UIRethemedArchitect_Help_GroupColumnDoes>
+  <UIRethemedArchitect_Help_FoldOthers>Open something</UIRethemedArchitect_Help_FoldOthers>
+  <UIRethemedArchitect_Help_FoldOthersDoes>Folds the other groups.</UIRethemedArchitect_Help_FoldOthersDoes>
+  <UIRethemedArchitect_Help_Favourites>Favourites</UIRethemedArchitect_Help_Favourites>
+  <UIRethemedArchitect_Help_FavouritesDoes>Your starred cards.</UIRethemedArchitect_Help_FavouritesDoes>
+  <UIRethemedArchitect_Help_Narrow>Click while searching</UIRethemedArchitect_Help_Narrow>
+  <UIRethemedArchitect_Help_NarrowDoes>Searches only that category.</UIRethemedArchitect_Help_NarrowDoes>
+  <UIRethemedArchitect_Help_Layout>Menu layout</UIRethemedArchitect_Help_Layout>
+  <UIRethemedArchitect_Help_LayoutDoes>Rename, move, group and hide buttons in the settings.</UIRethemedArchitect_Help_LayoutDoes>
+  <UIRethemedArchitect_Help_Count>The number</UIRethemedArchitect_Help_Count>
+  <UIRethemedArchitect_Help_CountDoes>How many cards it has, or how many the search found.</UIRethemedArchitect_Help_CountDoes>
+  <UIRethemedArchitect_Help_NewGlow>Yellow glow</UIRethemedArchitect_Help_NewGlow>
+  <UIRethemedArchitect_Help_NewGlowDoes>Something new to reveal.</UIRethemedArchitect_Help_NewGlowDoes>
+  <UIRethemedArchitect_Help_NotListed>Missing category</UIRethemedArchitect_Help_NotListed>
+  <UIRethemedArchitect_Help_NotListedDoes>Nothing to build in it yet.</UIRethemedArchitect_Help_NotListedDoes>
+
+  <UIRethemedArchitect_Help_SearchType>Type</UIRethemedArchitect_Help_SearchType>
+  <UIRethemedArchitect_Help_SearchTypeDoes>Finds cards by name.</UIRethemedArchitect_Help_SearchTypeDoes>
+  <UIRethemedArchitect_Help_SearchTypeDescriptions>Type</UIRethemedArchitect_Help_SearchTypeDescriptions>
+  <UIRethemedArchitect_Help_SearchTypeDescriptionsDoes>Finds cards by name or description.</UIRethemedArchitect_Help_SearchTypeDescriptionsDoes>
+  <UIRethemedArchitect_Help_SearchMod>@word</UIRethemedArchitect_Help_SearchMod>
+  <UIRethemedArchitect_Help_SearchModDoes>Searches mod names, like @vanilla.</UIRethemedArchitect_Help_SearchModDoes>
+  <UIRethemedArchitect_Help_SearchEnter>Enter</UIRethemedArchitect_Help_SearchEnter>
+  <UIRethemedArchitect_Help_SearchEnterDoes>Picks the first card found.</UIRethemedArchitect_Help_SearchEnterDoes>
+  <UIRethemedArchitect_Help_SearchSpace>Space</UIRethemedArchitect_Help_SearchSpace>
+  <UIRethemedArchitect_Help_SearchSpaceDoes>Pauses the game while the search is empty.</UIRethemedArchitect_Help_SearchSpaceDoes>
+  <UIRethemedArchitect_Help_SortButton>Sort button</UIRethemedArchitect_Help_SortButton>
+  <UIRethemedArchitect_Help_SortButtonDoes>Opens the sort menu.</UIRethemedArchitect_Help_SortButtonDoes>
+  <UIRethemedArchitect_Help_SortAgain>Same sort again</UIRethemedArchitect_Help_SortAgain>
+  <UIRethemedArchitect_Help_SortAgainDoes>Reverses it.</UIRethemedArchitect_Help_SortAgainDoes>
+  <UIRethemedArchitect_Help_SortMore>More</UIRethemedArchitect_Help_SortMore>
+  <UIRethemedArchitect_Help_SortMoreDoes>Sorts by any other stat.</UIRethemedArchitect_Help_SortMoreDoes>
+  <UIRethemedArchitect_Help_SortEach>Each category</UIRethemedArchitect_Help_SortEach>
+  <UIRethemedArchitect_Help_SortEachDoes>Keeps its own sort.</UIRethemedArchitect_Help_SortEachDoes>
+  <UIRethemedArchitect_Help_SortAll>One sort</UIRethemedArchitect_Help_SortAll>
+  <UIRethemedArchitect_Help_SortAllDoes>Used for every category.</UIRethemedArchitect_Help_SortAllDoes>
+
+  <UIRethemedArchitect_Help_DetailsHover>Hover a card</UIRethemedArchitect_Help_DetailsHover>
+  <UIRethemedArchitect_Help_DetailsHoverDoes>Shows its details.</UIRethemedArchitect_Help_DetailsHoverDoes>
+  <UIRethemedArchitect_Help_DetailsStar>Star</UIRethemedArchitect_Help_DetailsStar>
+  <UIRethemedArchitect_Help_DetailsStarDoes>Adds or removes a favourite.</UIRethemedArchitect_Help_DetailsStarDoes>
+  <UIRethemedArchitect_Help_DetailsInfo>i button</UIRethemedArchitect_Help_DetailsInfo>
+  <UIRethemedArchitect_Help_DetailsInfoDoes>Opens its info card.</UIRethemedArchitect_Help_DetailsInfoDoes>
+  <UIRethemedArchitect_Help_DetailsResearch>Research row</UIRethemedArchitect_Help_DetailsResearch>
+  <UIRethemedArchitect_Help_DetailsResearchDoes>Opens it in the research tab.</UIRethemedArchitect_Help_DetailsResearchDoes>
+  <UIRethemedArchitect_Help_DetailsBand>Band colour</UIRethemedArchitect_Help_DetailsBand>
+  <UIRethemedArchitect_Help_DetailsBandDoes>Green when picked. Red when it can't be used.</UIRethemedArchitect_Help_DetailsBandDoes>
+  <UIRethemedArchitect_Help_DetailsCost>Red cost</UIRethemedArchitect_Help_DetailsCost>
+  <UIRethemedArchitect_Help_DetailsCostDoes>Not enough stored.</UIRethemedArchitect_Help_DetailsCostDoes>
+  <UIRethemedArchitect_Help_DetailsNeeds>Red need</UIRethemedArchitect_Help_DetailsNeeds>
+  <UIRethemedArchitect_Help_DetailsNeedsDoes>Nobody has the skill, or it isn't researched.</UIRethemedArchitect_Help_DetailsNeedsDoes>
+
+  <UIRethemedArchitect_Help_DialOpenRight>Opens the dial when nothing is selected.</UIRethemedArchitect_Help_DialOpenRight>
+  <UIRethemedArchitect_Help_DialOpenKey>Opens the dial on the map.</UIRethemedArchitect_Help_DialOpenKey>
+  <UIRethemedArchitect_Help_DialPick>Left click a wedge</UIRethemedArchitect_Help_DialPick>
+  <UIRethemedArchitect_Help_DialPickDoes>Picks it.</UIRethemedArchitect_Help_DialPickDoes>
+  <UIRethemedArchitect_Help_DialHold>Hold right click</UIRethemedArchitect_Help_DialHold>
+  <UIRethemedArchitect_Help_DialHoldDoes>Let go on one to pick it.</UIRethemedArchitect_Help_DialHoldDoes>
+  <UIRethemedArchitect_Help_DialHub>Click the middle</UIRethemedArchitect_Help_DialHub>
+  <UIRethemedArchitect_Help_DialHubDoes>Opens the Architect tab.</UIRethemedArchitect_Help_DialHubDoes>
+  <UIRethemedArchitect_Help_DialOptions>Right click a wedge</UIRethemedArchitect_Help_DialOptions>
+  <UIRethemedArchitect_Help_DialOptionsDoes>Opens its own options.</UIRethemedArchitect_Help_DialOptionsDoes>
+  <UIRethemedArchitect_Help_DialClose>Esc or click away</UIRethemedArchitect_Help_DialClose>
+  <UIRethemedArchitect_Help_DialCloseDoes>Closes it.</UIRethemedArchitect_Help_DialCloseDoes>
+  <UIRethemedArchitect_Help_DialPlace>Order</UIRethemedArchitect_Help_DialPlace>
+  <UIRethemedArchitect_Help_DialPlaceDoes>Starts at the top and goes clockwise.</UIRethemedArchitect_Help_DialPlaceDoes>
+
+  <UIRethemedArchitect_Help_BarHelp>i button</UIRethemedArchitect_Help_BarHelp>
+  <UIRethemedArchitect_Help_BarHelpDoes>Opens this help.</UIRethemedArchitect_Help_BarHelpDoes>
+  <UIRethemedArchitect_Help_BarEye>Eye</UIRethemedArchitect_Help_BarEye>
+  <UIRethemedArchitect_Help_BarEyeDoes>Shows cards you hid.</UIRethemedArchitect_Help_BarEyeDoes>
+  <UIRethemedArchitect_Help_BarOutlines>Cube</UIRethemedArchitect_Help_BarOutlines>
+  <UIRethemedArchitect_Help_BarOutlinesDoes>Turns cost outlines on or off.</UIRethemedArchitect_Help_BarOutlinesDoes>
+  <UIRethemedArchitect_Help_BarStyle>Brush</UIRethemedArchitect_Help_BarStyle>
+  <UIRethemedArchitect_Help_BarStyleDoes>Picks building styles.</UIRethemedArchitect_Help_BarStyleDoes>
+  <UIRethemedArchitect_Help_BarGear>Gear</UIRethemedArchitect_Help_BarGear>
+  <UIRethemedArchitect_Help_BarGearDoes>Opens the settings.</UIRethemedArchitect_Help_BarGearDoes>
+  <UIRethemedArchitect_Help_BarClose>X or Esc</UIRethemedArchitect_Help_BarClose>
+  <UIRethemedArchitect_Help_BarCloseDoes>Closes the tab.</UIRethemedArchitect_Help_BarCloseDoes>
+  <UIRethemedArchitect_Help_PlaceStop>Right click the map</UIRethemedArchitect_Help_PlaceStop>
+  <UIRethemedArchitect_Help_PlaceStopDoes>Stops placing.</UIRethemedArchitect_Help_PlaceStopDoes>
+  <UIRethemedArchitect_Help_PlaceControls>Bar over the window</UIRethemedArchitect_Help_PlaceControls>
+  <UIRethemedArchitect_Help_PlaceControlsDoes>Rotates or changes the drawing style.</UIRethemedArchitect_Help_PlaceControlsDoes>
+  <UIRethemedArchitect_Help_PlaceHide>Picking something</UIRethemedArchitect_Help_PlaceHide>
+  <UIRethemedArchitect_Help_PlaceHideDoes>Hides the tab until you stop placing.</UIRethemedArchitect_Help_PlaceHideDoes>
+  <UIRethemedArchitect_Help_ColumnsDrag>Drag a gap</UIRethemedArchitect_Help_ColumnsDrag>
+  <UIRethemedArchitect_Help_ColumnsDragDoes>Resizes the columns.</UIRethemedArchitect_Help_ColumnsDragDoes>
+  <UIRethemedArchitect_Help_ColumnsSettings>Column widths</UIRethemedArchitect_Help_ColumnsSettings>
+  <UIRethemedArchitect_Help_ColumnsSettingsDoes>Set in the settings.</UIRethemedArchitect_Help_ColumnsSettingsDoes>
+</LanguageData>

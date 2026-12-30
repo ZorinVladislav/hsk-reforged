@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Research Reinvented lets what the research under way unlocks be built as a prototype before
+       it's done, and writes "Prototype" in light blue on those build buttons. The tab's cards
+       for them are ringed in that light blue, with its "Prototype" tag (Research Reinvented's own
+       word, in its languages) and a line in their tip, as the mod's own test says. -->
+  <UIRethemed.Architect.CardMarkDef>
+    <defName>UIRethemedArchitect_ResearchReinventedPrototype</defName>
+    <label>prototype</label>
+    <description>A prototype of the research under way: it can be built before that research is done.</description>
+    <test>PeteTimesSix.ResearchReinvented.Extensions.BuildableDefExtensions:IsAvailableOnlyForPrototyping(def, true)</test>
+    <tagKey>RR_PrototypeLabel</tagKey>
+    <color>prototype</color>
+  </UIRethemed.Architect.CardMarkDef>
+
+</Defs>

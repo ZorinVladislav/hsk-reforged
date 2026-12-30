@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Architect Icons gives the architect's categories icons: the player's own pictures from its
+       folder in the save data first, then any a mod ships in Textures/UI/ArchitectIcons (Better
+       Architect Menu ships its categories' there), then its own set. With the setting on, the tab
+       asks it for each category's icon, as Architect Icons and Better Architect Menu show them,
+       its "missing" sign taken as none. -->
+  <UIRethemed.Architect.CategoryIconSourceDef>
+    <defName>UIRethemedArchitect_ArchitectIcons</defName>
+    <label>Architect Icons</label>
+    <method>ArchitectIcons.Resources:FindArchitectTabCategoryIcon</method>
+    <missing>UI/ArchitectIcons/Default/wrongsign</missing>
+  </UIRethemed.Architect.CategoryIconSourceDef>
+
+</Defs>

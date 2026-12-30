@@ -4,7 +4,7 @@
   <author>HSK Reforged</author>
   <packageId>hskreforged.patches</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
-  <description>Объединяет постройки и подкатегории хранения HSK, Simple Storage и Digital Storage Unit во вкладке «Хранение». При включённых модулях UI Rethemed сохраняет доступ к меню скорости HSK и согласует отрисовку писем с RimHUD.</description>
+  <description>Объединяет постройки и подкатегории хранения HSK, Simple Storage и Digital Storage Unit во вкладке «Хранение». При включённых модулях UI Rethemed сохраняет доступ к меню скорости HSK и согласует отрисовку писем с RimHUD и показывает содержимое подкатегорий ArchitectSense в новом меню строительства.</description>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName></li>
     <li><packageId>skyarkhangel.hsk</packageId><displayName>Core SK</displayName></li>
@@ -19,6 +19,7 @@
     <li>jangodsoul.simplestorage</li>
     <li>dsu.hsk.optimized</li>
     <li>local.hsk.russian.supplement</li>
+    <li>lazyfridaystudio.uirethemed.architect</li>
     <li>lazyfridaystudio.uirethemed.mainbar</li>
     <li>lazyfridaystudio.uirethemed.notifications</li>
     <li>jaxe.rimhud</li>
