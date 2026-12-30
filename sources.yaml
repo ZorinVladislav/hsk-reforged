@@ -1,7 +1,7 @@
 base:
   repository: HardcoreSK/Hardcore-SK
   branch: alpha
-  commit: "d47e10bd661b39c7c26c5ade44b594933d8de702"
+  commit: "3a73e22adc3ffbaecca16f6c7120daa58ad1beab"
   method: merge
 disabled: [zuoyao.simplemonumentquest, name.krypt.rimworld.unifiedxmlexport]
 mods:
@@ -36,7 +36,7 @@ mods:
     packageId: kebabebak.hsk.kebab.tweaks
     method: subtree
     path: Mods/[custom] HSK-kebab-tweaks
-    commit: "2a2728c6d36c500aa5c1cf3c22490a4d6c4c53ae"
+    commit: "74fd6019c6671f13c25358c643014d8d8c8e8a28"
     activation: required
   - repository: kebabebak/HSK-kebab-limits
     branch: main
