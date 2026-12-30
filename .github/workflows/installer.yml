@@ -1,0 +1,42 @@
+name: Offline installer tests
+on:
+  push:
+    paths:
+      - 'Installer/**'
+      - 'Reforged/Test-Installer.ps1'
+      - 'Reforged/manifest.py'
+      - '.github/workflows/installer.yml'
+      - 'Установить.bat'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            Installer
+            Reforged
+      - name: Test installation, merging and rollback in Windows PowerShell
+        shell: powershell
+        run: |
+          $PSVersionTable.PSVersion
+          & ./Reforged/Test-Installer.ps1
+      - name: Check packaged files and the launcher in Windows PowerShell
+        shell: powershell
+        run: |
+          $dir = Join-Path $env:RUNNER_TEMP 'offline'
+          curl.exe -fsSL --retry 2 "https://codeload.github.com/$env:GITHUB_REPOSITORY/zip/$env:GITHUB_SHA" -o "$dir.zip"
+          if ($LASTEXITCODE) { throw 'Download failed' }
+          7z x "$dir.zip" "-o$dir" -bso0
+          if ($LASTEXITCODE) { throw 'Extraction failed' }
+          $package = (Get-ChildItem -LiteralPath $dir -Directory)[0].FullName
+          if (!(Test-Path -LiteralPath "$package/Установить.bat")) { throw 'No launcher' }
+          . "$package/Installer/Install.ps1"
+          $files = Read-Inventory $inventory
+          $ids = Test-Source $files
+          Write-Host "Verified $($files.Count) files and $($ids.Count) packages"

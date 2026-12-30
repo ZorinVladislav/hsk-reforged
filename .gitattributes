@@ -44,3 +44,12 @@ Mods/CombatExtended/**/*.so binary
 Mods/CombatExtended/**/*.bundle binary
 # Map Preview and Geological Landforms checksum this file, keep its bytes as they are.
 Mods/*/*/Lunar/Manifest.xml -text
+
+# Developer-only metadata and symlinks are not part of the Windows installation.
+/Mods/*/.agents export-ignore
+/Mods/*/.claude export-ignore
+/Mods/*/.shared export-ignore
+/Mods/*/.github export-ignore
+/.github/workflows export-ignore
+/Installer/Install.ps1 -text
+"Установить.bat" -text
