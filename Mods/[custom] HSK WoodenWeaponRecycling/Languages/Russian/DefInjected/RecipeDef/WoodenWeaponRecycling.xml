@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HSKWWR_TribalShieldFirewood.label>Получить дрова (грубый щит)</HSKWWR_TribalShieldFirewood.label>
+  <HSKWWR_TribalShieldFirewood.description>Перерабатывает деревянные щиты (грубый щит). Выход — 2 ед. топлива (дрова).</HSKWWR_TribalShieldFirewood.description>
+  <HSKWWR_TribalShieldFirewood.jobString>Разбирает щит на дрова.</HSKWWR_TribalShieldFirewood.jobString>
+  <HSKWWR_TribalShieldCharcoal.label>Получить древесный уголь (грубый щит)</HSKWWR_TribalShieldCharcoal.label>
+  <HSKWWR_TribalShieldCharcoal.description>Перерабатывает деревянные щиты (грубый щит). Выход — 1 ед. топлива (древесный уголь).</HSKWWR_TribalShieldCharcoal.description>
+  <HSKWWR_TribalShieldCharcoal.jobString>Пережигает щит в древесный уголь.</HSKWWR_TribalShieldCharcoal.jobString>
+  <HSKWWR_KiteShieldFirewood.label>Получить дрова (каплевидный щит)</HSKWWR_KiteShieldFirewood.label>
+  <HSKWWR_KiteShieldFirewood.description>Перерабатывает деревянные щиты (каплевидный щит). Выход — 4 ед. топлива (дрова).</HSKWWR_KiteShieldFirewood.description>
+  <HSKWWR_KiteShieldFirewood.jobString>Разбирает щит на дрова.</HSKWWR_KiteShieldFirewood.jobString>
+  <HSKWWR_KiteShieldCharcoal.label>Получить древесный уголь (каплевидный щит)</HSKWWR_KiteShieldCharcoal.label>
+  <HSKWWR_KiteShieldCharcoal.description>Перерабатывает деревянные щиты (каплевидный щит). Выход — 2 ед. топлива (древесный уголь).</HSKWWR_KiteShieldCharcoal.description>
+  <HSKWWR_KiteShieldCharcoal.jobString>Пережигает щит в древесный уголь.</HSKWWR_KiteShieldCharcoal.jobString>
+  <HSKWWR_Dismantle.label>разобрать деревянные изделия</HSKWWR_Dismantle.label>
+  <HSKWWR_Dismantle.description>Возвращает четверть исходной древесины с округлением вниз, дрова и часть комплектующих. Выберите предметы в настройках задания.</HSKWWR_Dismantle.description>
+  <HSKWWR_Dismantle.jobString>Разбирает деревянное изделие.</HSKWWR_Dismantle.jobString>
+  <HSKWWR_Carbonize.label>пережечь деревянные изделия на уголь</HSKWWR_Carbonize.label>
+  <HSKWWR_Carbonize.description>Даёт древесный уголь и часть комплектующих. Выберите предметы в настройках задания.</HSKWWR_Carbonize.description>
+  <HSKWWR_Carbonize.jobString>Пережигает деревянное изделие на уголь.</HSKWWR_Carbonize.jobString>
+</LanguageData>

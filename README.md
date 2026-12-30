@@ -17,7 +17,7 @@
 | HSK Russian Localization Extended | Дополнительные русские переводы и исправления описаний. |
 | Vehicle Framework · Vanilla Expanded Framework · Vanilla Vehicles Expanded · Tier 3 · Upgrades | Транспорт для поездок и боя, тяжёлая техника и улучшения машин. |
 | Vehicles CE Overhaul · HSK Vehicles Bridge | Адаптация вооружения и брони машин под Combat Extended, производства и исследований под HSK. |
-| HSK Wooden Weapon Recycling | Переработка деревянного оружия в дрова или древесный уголь. Из луков и арбалетов можно вернуть часть компонентов. |
+| [HSK Wooden Weapon Recycling](https://github.com/mmortall/hsk-wooden-weapon-recycling/releases) | Деревянное оружие, щиты и другие изделия можно разобрать на столе плотника, чтобы вернуть часть материалов, или пережечь в горне на уголь. |
 | Digital Storage Unit | Цифровое хранилище для ресурсов колонии. |
 | Achtung! · Smarter Deconstruction and Mining | Управление отрядами и приоритетами работ, проверка риска обвала крыши при разборке и добыче. Настройки и предупреждение переведены на русский. |
 | RimHUD · Quality Colors | Подробная панель персонажа и цветовые обозначения качества предметов. |

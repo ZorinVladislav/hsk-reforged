@@ -196,8 +196,15 @@ mods:
     permission: author_granted
     packageId: smashphil.vehicleframework
     path: Mods/[custom] Vehicle Framework
-  - method: manual
+  - repository: mmortall/hsk-wooden-weapon-recycling
+    branch: main
+    method: release
     activation: required
     permission: author_granted
     packageId: mmortall.hsk.woodenweaponrecycling
     path: Mods/[custom] HSK WoodenWeaponRecycling
+    commit: "038dedc7e2c53fa9ea7934251bcd19cc82a6bac5"
+    tag: v1.3.1
+    asset: HSK-WoodenWeaponRecycling-1.3.1.zip
+    sha256: 26ce2c47012767c1d65f3d36800b95c3198f81d938641862cdef91650aca8241
+    # Keep only Russian recipe keys absent from LocalWoodenWeaponRecycling.xml.
