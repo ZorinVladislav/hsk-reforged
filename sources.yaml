@@ -3,7 +3,7 @@ base:
   branch: alpha
   commit: "d47e10bd661b39c7c26c5ade44b594933d8de702"
   method: merge
-disabled: [zuoyao.simplemonumentquest]
+disabled: [zuoyao.simplemonumentquest, name.krypt.rimworld.unifiedxmlexport]
 mods:
   - repository: linyaDev/HSKMoreBalanceQuests
     branch: master
