@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SmartDeconstruct>Smarter Deconstruction</SmartDeconstruct>
+  <SmartDeconstruct.Buildings.Label>Vérifier les toits en déconstruisant les bâtiments ?</SmartDeconstruct.Buildings.Label>
+  <SmartDeconstruct.Buildings.Tooltip>La fonction de base du mod. Désactivez-la avec « Vérifier les toits en minant » pour désactiver le mod.</SmartDeconstruct.Buildings.Tooltip>
+  <SmartDeconstruct.CancelThick.Label>Annuler les ordres sous un toit épais ?</SmartDeconstruct.CancelThick.Label>
+  <SmartDeconstruct.CancelThick.Tooltip>Si activé, les ordres qui feraient s'effondrer un toit de montagne sont annulés et un avertissement s'affiche. Désactivation déconseillée. Ignoré si « Retirer les toits épais » est activé.</SmartDeconstruct.CancelThick.Tooltip>
+  <SmartDeconstruct.Mining.Label>Vérifier les toits en minant ?</SmartDeconstruct.Mining.Label>
+  <SmartDeconstruct.Mining.Tooltip>Étendre ou non la fonction au minage.</SmartDeconstruct.Mining.Tooltip>
+  <SmartDeconstruct.Thick.Label>Retirer les toits épais ?</SmartDeconstruct.Thick.Label>
+  <SmartDeconstruct.Thick.Tooltip>Les colons peuvent-ils retirer les toits épais ? Remarque : activé d'office si un mod qui le permet est installé, mais aucun n'est nécessaire.</SmartDeconstruct.Thick.Tooltip>
+  <SmartDeconstruct.ThickResearch.Label>Recherche pour retirer les toits épais</SmartDeconstruct.ThickResearch.Label>
+  <SmartDeconstruct.ThickResearch.Tooltip>Projet de recherche requis pour retirer les toits épais, choisi automatiquement si « Extended Roofing » ou « Raise the Roof » est installé. Nécessite « Retirer les toits épais ».</SmartDeconstruct.ThickResearch.Tooltip>
+  <SmartDeconstruct.NonColonists.Label>Activer pour les non-colons ?</SmartDeconstruct.NonColonists.Label>
+  <SmartDeconstruct.NonColonists.Tooltip>Les personnages autres que vos colons et animaux font-ils aussi ces vérifications ?</SmartDeconstruct.NonColonists.Tooltip>
+  <SmartDeconstruct.Animals.Label>Activer pour les animaux ?</SmartDeconstruct.Animals.Label>
+  <SmartDeconstruct.Animals.Tooltip>Les animaux font-ils ces vérifications ? Sinon, ils font s'effondrer les toits sur eux comme dans le jeu de base</SmartDeconstruct.Animals.Tooltip>
+  <SmartDeconstruct.CurrentModVersion.Label>Version du mod installée : {0}</SmartDeconstruct.CurrentModVersion.Label>
+</LanguageData>

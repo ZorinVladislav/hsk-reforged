@@ -15,6 +15,8 @@
     <li>unlimitedhugs.allowtool</li>
     <li>adaptive.storage.framework</li>
     <li>ferny.popupframework</li>
+    <li>smashphil.vehicleframework</li>
+    <li>oskarpotocki.vanillafactionsexpanded.core</li>
     <li>ceteam.combatextended</li>
     <li>owlchemist.toggleableoverlays</li>
     <li>erdelf.humanoidalienraces</li>
@@ -101,6 +103,7 @@
     <li>sensiblebedownership.1trickpwnyta</li>
     <li>mlie.xndrenameeverything</li>
     <li>pirateby.vanillaoptimizations</li>
+    <li>jaxe.rimhud</li>
     <li>glucocorticoid.hskmoreinfo</li>
     <li>arpomo6.hmc.project</li>
     <li>arpomo6.hmc.bizmat</li>
@@ -182,18 +185,29 @@
     <li>arandomkiwi.huntforme</li>
     <li>keyz182.keyzallowutilities</li>
     <li>jangodsoul.simplestorage</li>
+    <li>brrainz.achtung</li>
     <li>hsk.module.mods</li>
     <li>owlchemist.perspectivedoors</li>
     <li>caesarv6.damageindicators</li>
     <li>mlie.wikirim</li>
     <li>hmc.pacas.evenmorecontent</li>
     <li>linya.cequickloadout</li>
+    <li>madarauchiha.custommapsizes</li>
+    <li>dawnsglow.qualcolor</li>
     <li>linya.hskmorebalance.quests</li>
     <li>linya.hskmorebalance.core</li>
+    <li>oskarpotocki.vanillavehiclesexpanded</li>
+    <li>oskarpotocki.vanillavehiclesexpandedtier3</li>
+    <li>oskarpotocki.vanillavehiclesexpandedupgrades</li>
+    <li>blakil.vehiclesceoverhaul</li>
+    <li>blakil.hsk.vehiclesbridge</li>
     <li>kebabebak.hsk.kebab.tweaks</li>
     <li>kebabebak.hsk.kebab.limits</li>
     <li>linya.hsktpsbooster</li>
+    <li>dsu.hsk.optimized</li>
+    <li>mlie.smarterdeconstructionandmining</li>
     <li>romangr.realisticbases</li>
+    <li>arandomkiwi.rimsaves</li>
     <li>rimmodding.settlementthreats</li>
     <li>local.hsk.russian.supplement</li>
   </activeMods>

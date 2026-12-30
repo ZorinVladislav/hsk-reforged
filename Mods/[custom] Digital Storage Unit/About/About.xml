@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Digital Storage Unit — HSK Optimized</name>
+    <packageId>dsu.HSK.Optimized</packageId>
+    <author>Koha</author>
+    <modVersion IgnoreIfNoMatchingField="True">2.0.0</modVersion>
+    <description>Оптимизированная версия Digital Storage Unit для RimWorld 1.7 и сборок HSK.
+
+• Индексация предметов через HashSet и Dictionary вместо повторного полного поиска.
+• Быстрая проверка принадлежности клеток DSU через карту-сетку.
+• Кэширование вместимости и энергопотребления.
+• Сниженная частота фоновых проверок и обновлений портов.
+• Оптимизированное отображение содержимого и графики хранилищ.
+• Harmony-патчи используют быстрые проверки и ранний выход, когда DSU не задействован.</description>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>UnlimitedHugs.HugsLib</li>
+        <li>skyarkhangel.HSK</li>
+        <li>Mehni.PickUpAndHaul</li>
+        <li>LWM.DeepStorage</li>
+        <li>oskarpotocki.vanillafactionsexpanded.core</li>
+        <li>adaptive.storage.framework</li>
+        <li>spdskatr.projectrimfactory</li>
+    </loadAfter>
+    <incompatibleWith>
+        <li>Relvl.DigitalStorageUnit</li>
+    </incompatibleWith>
+    <modIconPath IgnoreIfNoMatchingField="True">Storage/CargoPlatform</modIconPath>
+</ModMetaData>

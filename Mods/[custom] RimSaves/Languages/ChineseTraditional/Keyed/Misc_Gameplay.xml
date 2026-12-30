@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ARS_SettingsGeneralSection>一般設定</ARS_SettingsGeneralSection>
+	<ARS_SettingsIncidentsSection>事件</ARS_SettingsIncidentsSection>
+	<ARS_SettingsQSGeneralSection>快速存檔</ARS_SettingsQSGeneralSection>
+	<ARS_SettingsQSSection>快速存檔快捷鍵</ARS_SettingsQSSection>
+	<ARS_SettingsBindingHomeEnd>快速存檔：CTRL+HOME，快速讀檔：CTRL+END</ARS_SettingsBindingHomeEnd>
+	<ARS_SettingsBindingF5F9>快速存檔：F5，快速讀檔：F9</ARS_SettingsBindingF5F9>
+	<ARS_SettingsDisableAutosaves>停用自動存檔</ARS_SettingsDisableAutosaves>
+	<ARS_SettingsUniqueQuicksaveName>快速存檔使用不重複的檔名</ARS_SettingsUniqueQuicksaveName>
+	<ARS_SettingsUniqueSavenameOnSave>存檔時自動建議一個不重複的檔名</ARS_SettingsUniqueSavenameOnSave>
+	<ARS_SettingsQuicksaveOnNegativeIncident>發生負面事件時快速存檔</ARS_SettingsQuicksaveOnNegativeIncident>
+	<ARS_SettingsQuicksaveOnPositiveIncident>發生正面事件時快速存檔</ARS_SettingsQuicksaveOnPositiveIncident>
+	<ARS_SettingsQuicksaveOnIncidentLabelSuffix>在檔名後方加上事件名稱</ARS_SettingsQuicksaveOnIncidentLabelSuffix>
+	<ARS_SettingsBindingNo>快速存檔：停用</ARS_SettingsBindingNo>
+	<ARS_SettingsDisableQuicksavesNotifs>停用快速存檔通知</ARS_SettingsDisableQuicksavesNotifs>
+	<ARS_SettingsQuicksaveRotation>啟用快速存檔輪替</ARS_SettingsQuicksaveRotation>
+	<ARS_SettingsSecsMinBetweenIncidents>事件觸發存檔的最短間隔秒數（{0}）</ARS_SettingsSecsMinBetweenIncidents>
+	<ARS_SettingsLiteMode>啟用精簡介面模式</ARS_SettingsLiteMode>
+	<ARS_SettingsMaxSaveCharLength>存檔名稱最大字元數（{0}）</ARS_SettingsMaxSaveCharLength>
+	<ARS_SettingsNbBadEventAutosaves>負面事件期間的自動存檔上限（{0}）</ARS_SettingsNbBadEventAutosaves>
+	<ARS_SettingsNbGoodEventAutosaves>正面事件期間的自動存檔上限（{0}）</ARS_SettingsNbGoodEventAutosaves>
+	<ARS_SettingsAutosavesIllimited>無上限</ARS_SettingsAutosavesIllimited>
+
+	<ARS_ConfirmRemoveFolderTitle>刪除資料夾</ARS_ConfirmRemoveFolderTitle>
+	<ARS_ConfirmRemoveFolderDesc>確定要刪除這個資料夾嗎？裡面所有的存檔也會一併刪除！</ARS_ConfirmRemoveFolderDesc>
+	<ARS_ConfirmRemoveSelectedFilesTitle>刪除選取的存檔</ARS_ConfirmRemoveSelectedFilesTitle>
+	<ARS_ConfirmRemoveSelectedFilesDesc>確定要刪除選取的 {0} 個存檔嗎？</ARS_ConfirmRemoveSelectedFilesDesc>
+	<ARS_FolderAlreadyExist>資料夾名稱已存在！</ARS_FolderAlreadyExist>
+	<ARS_ToolTipMoveSave>將這個存檔移到其他資料夾</ARS_ToolTipMoveSave>
+	<ARS_ToolTipAddFolder>建立新資料夾</ARS_ToolTipAddFolder>
+	<ARS_ToolTipDelFolder>刪除目前的存檔資料夾，裡面所有的存檔都會被刪除！</ARS_ToolTipDelFolder>
+	<ARS_WarningFileMoveAlreadyExist>目標資料夾已有名為「{0}」的存檔，這個存檔已改名為「{1}」</ARS_WarningFileMoveAlreadyExist>
+	<ARS_SaveAlreadyExist>檔名已存在！</ARS_SaveAlreadyExist>
+	<ARS_OP_RENAME>重新命名</ARS_OP_RENAME>
+	<ARS_OP_DUPLICATE>複製</ARS_OP_DUPLICATE>
+	<ARS_nbSaves>（{0} 個存檔）</ARS_nbSaves>
+	<ARS_SettingsNbAutosave>自動存檔數量（{0}）</ARS_SettingsNbAutosave>
+	<ARS_NoSQToLoad>沒有可讀取的快速存檔！</ARS_NoSQToLoad>
+	<ARS_OpenSaveFolder>開啟存檔資料夾</ARS_OpenSaveFolder>
+	<ARS_SettingsNbQuicksaves>快速存檔數量上限（{0}）</ARS_SettingsNbQuicksaves>
+	<ARS_MassMoveSelectedSaves>將選取的存檔移到其他資料夾</ARS_MassMoveSelectedSaves>
+	<ARS_SelectUnSelectSave>選取／取消選取這個存檔</ARS_SelectUnSelectSave>
+	<ARS_ToolTipDelSelSaves>刪除選取的存檔</ARS_ToolTipDelSelSaves>
+	<ARS_ToolTipEditFolderName>修改資料夾名稱</ARS_ToolTipEditFolderName>
+	<ARS_ToolTipOrderSaves>依日期／名稱排序存檔，可切換遞增或遞減</ARS_ToolTipOrderSaves>
+
+	<ARS_SavePreviewSize>存檔大小：{0}</ARS_SavePreviewSize>
+	<ARS_SavePreviewScenario>腳本：{0}</ARS_SavePreviewScenario>
+	<ARS_SavePreviewStoryteller>故事敘述者：{0}</ARS_SavePreviewStoryteller>
+	<ARS_SavePreviewStorytellerDifficulty>難度：{0}</ARS_SavePreviewStorytellerDifficulty>
+	<ARS_SavePreviewLastIncident>最近事件：</ARS_SavePreviewLastIncident>
+	<ARS_SavePreviewNbMods>MOD 數量：{0}</ARS_SavePreviewNbMods>
+	<ARS_SavePreviewNbColony>殖民地數量：{0}</ARS_SavePreviewNbColony>
+	<ARS_SavePreviewNbColonist>殖民者人數：{0}</ARS_SavePreviewNbColonist>
+	<ARS_SavePreviewTime>遊戲內日期：{0}</ARS_SavePreviewTime>
+	<ARS_SavePreviewPlayTime>遊玩時間：{0}</ARS_SavePreviewPlayTime>
+	<ARS_SavePreviewMissing>沒有預覽資料，請至少載入這個存檔一次，才會顯示預覽資訊。</ARS_SavePreviewMissing>
+	<ARS_SavePreviewSeed>種子：{0}</ARS_SavePreviewSeed>
+	<ARS_SavePreviewFaction>派系：{0}</ARS_SavePreviewFaction>
+
+	<ARS_SaveOrderByDateASC>依日期遞增排序</ARS_SaveOrderByDateASC>
+	<ARS_SaveOrderByDateDESC>依日期遞減排序</ARS_SaveOrderByDateDESC>
+	<ARS_SaveOrderByNameASC>依名稱遞增排序</ARS_SaveOrderByNameASC>
+	<ARS_SaveOrderByNameDESC>依名稱遞減排序</ARS_SaveOrderByNameDESC>
+	<ARS_SaveOrderBySizeASC>依大小遞增排序</ARS_SaveOrderBySizeASC>
+	<ARS_SaveOrderBySizeDESC>依大小遞減排序</ARS_SaveOrderBySizeDESC>
+
+	<ARS_ToolTipSelAllSaves>選取所有存檔</ARS_ToolTipSelAllSaves>
+	<ARS_ToolTipUnSelAllSaves>取消選取所有存檔</ARS_ToolTipUnSelAllSaves>
+
+	<ARS_StatusTextP1>{0} 個存檔</ARS_StatusTextP1>
+	<ARS_StatusTextP2>已選取 {0} 個，共 {1}</ARS_StatusTextP2>
+
+	<!-- 1.7 Continue：存檔列表版面 -->
+	<ARS_SettingsLayoutSection>存檔列表版面</ARS_SettingsLayoutSection>
+	<ARS_SettingsDialogWidth>存檔視窗寬度（{0} px，不超過螢幕）</ARS_SettingsDialogWidth>
+	<ARS_SettingsDialogHeight>存檔視窗高度（{0} px，不超過螢幕）</ARS_SettingsDialogHeight>
+	<ARS_SettingsDateColumnWidth>日期／版本欄寬度（{0} px）</ARS_SettingsDateColumnWidth>
+	<ARS_SettingsRowShowLoad>每列顯示「載入／存檔」按鈕</ARS_SettingsRowShowLoad>
+	<ARS_SettingsRowShowDelete>每列顯示「刪除」按鈕</ARS_SettingsRowShowDelete>
+	<ARS_SettingsRowShowMove>每列顯示「移動」按鈕</ARS_SettingsRowShowMove>
+	<ARS_SettingsCompactRows>精簡列（隱藏所有列按鈕）</ARS_SettingsCompactRows>
+	<ARS_SettingsCompactRowsDesc>隱藏的操作仍可從每列的「⋯」選單使用，也能用搜尋列旁的按鈕快速切換。</ARS_SettingsCompactRowsDesc>
+	<ARS_SettingsLayoutReset>版面恢復預設值</ARS_SettingsLayoutReset>
+	<ARS_ToolTipHideRowButtons>隱藏列按鈕（操作移到「⋯」選單）</ARS_ToolTipHideRowButtons>
+	<ARS_ToolTipShowRowButtons>顯示列按鈕</ARS_ToolTipShowRowButtons>
+</LanguageData>

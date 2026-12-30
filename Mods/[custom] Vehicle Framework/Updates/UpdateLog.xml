@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UpdateLog>
+  <!--Can utilize Version.txt file placed in mod's root directory-->
+  <currentVersion>1.7.2537</currentVersion>
+  <!--Startup,GameInit,LoadedGame,NewGame-->
+  <updateOn>Startup</updateOn>
+  <!--Full description shown in update page-->
+  <description>&lt;title&gt;New Features&lt;/title&gt;&lt;font&gt;Tiny&lt;/font&gt;
+- Added ability for modders to define research prerequisites for upgrades.
+
+&lt;title&gt;Additional Changes&lt;/title&gt;&lt;font&gt;Tiny&lt;/font&gt;
+- Removed Vanilla Outposts Expanded from incompatible list. While the compatibility issue still exists, the two mods can coexist and marking them incompatible was causing too much confusion. You can run them together, but avoid travelling to outposts with vehicles.
+
+&lt;title&gt;Bug Fixes&lt;/title&gt;&lt;font&gt;Tiny&lt;/font&gt;
+- Fixed animals and mechs not being carried to vehicles when designated for loading.
+- Fixed pathfinding crash from stale requests remaining tracked by the pathfinder.
+- Fixed turret min range not drawing its red outline on the map.
+- Fixed vehicle icons not drawing through vehicle icon drawer in ResearchTab, Designator Groups, etc.
+- Fixed incorrect fuel tank check when assigning a job for refueling a vehicle with target fuel level less than 100%.
+- Fixed debug labels not handling translations correctly.
+
+&lt;title&gt;Final Notes&lt;/title&gt;&lt;font&gt;Tiny&lt;/font&gt;
+There have been many changes since the 1.6 release, so some vehicle mods may need to be updated with Vehicle-Framework 1.7 in order to work.
+
+Please report any issues you find on either &lt;link&gt;https://discord.gg/zXDyfWQ&lt;/link&gt;(discord) or &lt;link&gt;https://github.com/SmashPhil/Vehicle-Framework/issues&lt;/link&gt;(github).</description>
+  <!--Static parameterless method to execute when update log is executed-->
+  <actionOnUpdate></actionOnUpdate>
+  <!--Show update log on next startup.-->
+  <update>true</update>
+  <!--Testing mode prevents the update from saving over the UpdateLog file-->
+  <testing>false</testing>
+  <!--Icon bar shown to the right of the mod's name.-->
+  <rightIconBar>
+    <li>
+      <name>Github</name>
+      <icon>githubIcon</icon>
+      <url>https://github.com/SmashPhil/Vehicles</url>
+    </li>
+    <li>
+      <name>Steam</name>
+      <icon>steamIcon</icon>
+      <url>https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404</url>
+    </li>
+  </rightIconBar>
+  <!--Icon bar shown to the left of the mod's name.-->
+  <leftIconBar>
+    <li>
+      <name>Patreon</name>
+      <icon>patreonIcon</icon>
+      <url>https://www.patreon.com/smashphil</url>
+    </li>
+    <li>
+      <name>Discord</name>
+      <icon>discordIcon</icon>
+      <url>https://discord.gg/zXDyfWQ</url>
+    </li>
+  </leftIconBar>
+</UpdateLog>

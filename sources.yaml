@@ -116,15 +116,15 @@ mods:
   - repository: Blakil/HSK-Vehicles-Bridge
     branch: main
     method: subtree
-    activation: pending
+    activation: required
     commit: "5bdde6fe7e54d553b15fb9eff34f24f836d420c3"
     packages:
       - packageId: blakil.vehiclesceoverhaul
         source: Vehicles_CE_Overhaul
-        path: Reforged/Pending/[custom] Vehicles_CE_Overhaul
+        path: Mods/[custom] Vehicles_CE_Overhaul
       - packageId: blakil.hsk.vehiclesbridge
         source: HSK_Vehicles_Bridge
-        path: Reforged/Pending/[custom] HSK_Vehicles_Bridge
+        path: Mods/[custom] HSK_Vehicles_Bridge
   - repository: mmortall/HSK-Russian-Localization-extended
     branch: main
     method: release
@@ -136,3 +136,63 @@ mods:
     tag: build-4b6e630652
     asset: HSK-Russian-Addon-4b6e630652.zip
     sha256: e2863e110185753fd575062820a673194da45ebbf5b1ae7a51199709c2283be4
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: brrainz.achtung
+    path: Mods/[custom] Achtung
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: madarauchiha.custommapsizes
+    path: Mods/[custom] Better Map Sizes
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: dsu.hsk.optimized
+    path: Mods/[custom] Digital Storage Unit
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: dawnsglow.qualcolor
+    path: Mods/[custom] Quality Colors
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: jaxe.rimhud
+    path: Mods/[custom] RimHUD
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: arandomkiwi.rimsaves
+    path: Mods/[custom] RimSaves
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: mlie.smarterdeconstructionandmining
+    path: Mods/[custom] Smarter Deconstruction and Mining
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: oskarpotocki.vanillafactionsexpanded.core
+    path: Mods/[custom] Vanilla Expanded Framework
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: oskarpotocki.vanillavehiclesexpandedupgrades
+    path: Mods/[custom] Vanilla Vehicles Expanded Upgrades
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: oskarpotocki.vanillavehiclesexpanded
+    path: Mods/[custom] Vanilla Vehicles Expanded
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: oskarpotocki.vanillavehiclesexpandedtier3
+    path: Mods/[custom] Vanilla Vehicles Expanded Tier3
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: smashphil.vehicleframework
+    path: Mods/[custom] Vehicle Framework

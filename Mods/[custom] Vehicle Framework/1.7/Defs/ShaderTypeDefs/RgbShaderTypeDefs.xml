@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+	<ShaderTypeDef>
+		<defName>CutoutComplexRGB</defName>
+		<shaderPath>CutoutComplexRGB</shaderPath>
+    <uiShaderPath>CutoutComplexRGBUI</uiShaderPath>
+	</ShaderTypeDef>
+	
+	<ShaderTypeDef>
+		<defName>CutoutComplexPattern</defName>
+		<shaderPath>CutoutComplexPattern</shaderPath>
+    <uiShaderPath>CutoutComplexPatternUI</uiShaderPath>
+	</ShaderTypeDef>
+	
+	<ShaderTypeDef>
+		<defName>CutoutComplexSkin</defName>
+		<shaderPath>CutoutComplexSkin</shaderPath>
+    <uiShaderPath>CutoutComplexSkinUI</uiShaderPath>
+	</ShaderTypeDef>
+</Defs>
