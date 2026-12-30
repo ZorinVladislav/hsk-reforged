@@ -216,5 +216,26 @@ mods:
     sha256: c46337b19eb0ced8baa6ae686e4dfedb2f3183fbc53acd83f07b240fa0e5ebe3
   - method: manual
     activation: required
+    permission: author_granted
+    packageId: nals.facialanimation
+    path: Mods/[custom] NL Facial Animation - WIP
+    asset: 1635901197.zip
+    sha256: 0971b5d9bc6813704bc932fa98d81355cf623fe86c1ddb5bbca7d57a76f51000
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: nals.facialanimationexperimentals
+    path: Mods/[custom] NL Facial Animation - Experimentals
+    asset: NL Facial Animation - Experimentals.zip
+    sha256: b0ab355a9efb0418067a97801d568954299bb6c3099c0ba39c8aea3725c7a224
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: pacas.faceanim.hsk
+    path: Mods/[custom] Facial Animation Mita PSK + HSK Patch
+    asset: Facial Animation Mita PSK + HSK Patch.zip
+    sha256: 78592b4945ae0093973e05ca36a2f7aafbb4cc92760cfc202afa66d869f67c91
+  - method: manual
+    activation: required
     packageId: hskreforged.patches
     path: Mods/[custom] HSK Reforged Patches

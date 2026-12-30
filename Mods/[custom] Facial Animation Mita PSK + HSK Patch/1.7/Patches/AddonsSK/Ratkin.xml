@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]</xpath>
+            </li>
+            <li Class="PatchOperationConditional">
+                <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]/alienRace/graphicPaths/head</xpath>
+                <match Class="PatchOperationReplace">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]/alienRace/graphicPaths/head</xpath>
+                    <value>
+                        <head>
+                            <path>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Female/normal</path>
+                            <genderGraphics>
+                                <None>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Female/normal</None>
+                                <Male>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Male/normal</Male>
+                                <Female>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Female/normal</Female>
+                            </genderGraphics>
+                        </head>
+                    </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]/alienRace/graphicPaths</xpath>
+                    <value>
+                        <head>
+                            <path>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Female/normal</path>
+                            <genderGraphics>
+                                <None>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Female/normal</None>
+                                <Male>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Male/normal</Male>
+                                <Female>Things/Pawn/Ratkin/Heads_Blank/Ratkinhead/Female/normal</Female>
+                            </genderGraphics>
+                        </head>
+                    </value>
+                </nomatch>
+            </li>
+        </operations>
+    </Operation>
+</Patch>

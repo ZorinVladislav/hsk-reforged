@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <FacialAnimation.HeadTypeDef>
+        <defName>AndroidHeadNormal</defName>
+        <texPath>Things/FAHeads/Android</texPath>
+        <shader>Map/CutoutSkin</shader>
+        <shaderColorOverride>Map/CutoutSkinOverride</shaderColorOverride>
+        <raceName>ChjAndroid</raceName>
+    </FacialAnimation.HeadTypeDef>
+</Defs>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationSequence">
+        <success>Always</success>
+        <operations>
+            <li Class="PatchOperationTest">
+                <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]</xpath>
+            </li>
+            <li Class="PatchOperationConditional">
+                <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/comps</xpath>
+                <nomatch Class="PatchOperationAdd">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]</xpath>
+                    <value>
+                        <comps Inherit="True">
+                            <li>
+                                <compClass>FacialAnimation.DrawFaceGraphicsComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.HeadControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.EyeballControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.LidControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.BrowControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.MouthControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.SkinControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.FacialAnimationControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.LidOptionControllerComp</compClass>
+                            </li>
+                            <li>
+                                <compClass>FacialAnimation.EmotionControllerComp</compClass>
+                            </li>
+                        </comps>
+                    </value>
+                </nomatch>
+                <match Class="PatchOperationAdd">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/comps</xpath>
+                    <value>
+                        <li>
+                            <compClass>FacialAnimation.DrawFaceGraphicsComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.HeadControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.EyeballControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.LidControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.BrowControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.MouthControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.SkinControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.FacialAnimationControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.LidOptionControllerComp</compClass>
+                        </li>
+                        <li>
+                            <compClass>FacialAnimation.EmotionControllerComp</compClass>
+                        </li>
+                    </value>
+                </match>
+            </li>
+            <li Class="PatchOperationConditional">
+                <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/alienRace/graphicPaths/head</xpath>
+                <match Class="PatchOperationReplace">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/alienRace/graphicPaths/head</xpath>
+                    <value>
+                        <head>
+                            <genderGraphics>
+                                <None>Things/Pawn/Orassan/Heads_Blank/Normal/Female/normal</None>
+                                <Male>
+                                    <path>Things/Pawn/Orassan/Heads_Blank/Normal/Male/normal</path>
+                                    <extendedGraphics>
+                                        <HeadType For="Ghoul_Normal" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Normal</HeadType>
+                                        <HeadType For="Ghoul_Heavy" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Heavy</HeadType>
+                                        <HeadType For="Ghoul_Narrow" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Narrow</HeadType>
+                                    </extendedGraphics>
+                                </Male>
+                                <Female>
+                                    <path>Things/Pawn/Orassan/Heads_Blank/Normal/Female/normal</path>
+                                    <extendedGraphics>
+                                        <HeadType For="Ghoul_Normal" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Normal</HeadType>
+                                        <HeadType For="Ghoul_Heavy" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Heavy</HeadType>
+                                        <HeadType For="Ghoul_Narrow" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Narrow</HeadType>
+                                    </extendedGraphics>
+                                </Female>
+                            </genderGraphics>
+                        </head>
+                    </value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/alienRace/graphicPaths</xpath>
+                    <value>
+                        <head>
+                            <genderGraphics>
+                                <None>Things/Pawn/Orassan/Heads_Blank/Normal/Female/normal</None>
+                                <Male>
+                                    <path>Things/Pawn/Orassan/Heads_Blank/Normal/Male/normal</path>
+                                    <extendedGraphics>
+                                        <HeadType For="Ghoul_Normal" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Normal</HeadType>
+                                        <HeadType For="Ghoul_Heavy" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Heavy</HeadType>
+                                        <HeadType For="Ghoul_Narrow" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Narrow</HeadType>
+                                    </extendedGraphics>
+                                </Male>
+                                <Female>
+                                    <path>Things/Pawn/Orassan/Heads_Blank/Normal/Female/normal</path>
+                                    <extendedGraphics>
+                                        <HeadType For="Ghoul_Normal" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Normal</HeadType>
+                                        <HeadType For="Ghoul_Heavy" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Heavy</HeadType>
+                                        <HeadType For="Ghoul_Narrow" MayRequire="Ludeon.RimWorld.Anomaly">Things/Pawn/Ghoul/Heads/GhoulskinHead_Narrow</HeadType>
+                                    </extendedGraphics>
+                                </Female>
+                            </genderGraphics>
+                        </head>
+                    </value>
+                </nomatch>
+            </li>
+        </operations>
+    </Operation>
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>Nals Facial Animation for HAR</li>
+        </mods>
+        <match Class="PatchOperationReplace">
+            <xpath>Defs/FacialAnimation.FaceAdjustmentDef[defName="OrassanFaceSizeAndPositionDef"]/Size</xpath>
+            <value>
+                <Size>(1.4,1.4)</Size>
+            </value>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/alienRace/generalSettings/alienPartGenerator/colorChannels</xpath>
+        <value>
+			<colorChannels>
+				<li>
+					<name>skin</name>
+					<first Class="ColorGenerator_Options">
+						<options>
+							<li>
+								<weight>10</weight>
+								<only>RGBA(1.0,1.0,1.0,1)</only>
+							</li>
+							<li>
+								<weight>10</weight>
+								<only>RGBA(0.5,0.5,0.5,1)</only>
+							</li>
+							<li>
+								<weight>10</weight>
+								<only>RGBA(0.3,0.3,0.3,1)</only>
+							</li>
+							<li>
+								<weight>5</weight>
+								<only>RGBA(0.8,0.5,0.5,1)</only>
+							</li>
+							<li>
+								<weight>5</weight>
+								<only>RGBA(0.6,0.3,0.0,1)</only>
+							</li>
+							<li>
+								<weight>5</weight>
+								<only>RGBA(0.576,0.475,0.4,1)</only>
+							</li>
+							<li>
+								<weight>1</weight>
+								<only>RGBA(0.502,0.071,0.145,1)</only>
+							</li>
+						</options>
+					</first>
+					<second Class="AlienRace.ColorGenerator_CustomAlienChannel">
+					  <colorChannel>skin_1</colorChannel>
+					</second>
+				</li>
+			</colorChannels>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/alienRace/generalSettings/alienPartGenerator/customDrawSize</xpath>
+        <value>
+            <customDrawSize>(0.9, 0.9)</customDrawSize>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/alienRace/generalSettings/alienPartGenerator/customPortraitDrawSize</xpath>
+        <value>
+            <customPortraitDrawSize>(.9, .9)</customPortraitDrawSize>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Orassan"]/race/baseBodySize</xpath>
+        <value>
+            <baseBodySize>.9</baseBodySize>
+        </value>
+    </Operation>
+</Patch>
