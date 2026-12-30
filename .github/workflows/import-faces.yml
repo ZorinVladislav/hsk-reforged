@@ -1,0 +1,37 @@
+name: Import verified Facial Animation files
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-faces.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify and apply reviewed tree
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git init -b main
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=2 --no-tags origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          test "$(git rev-parse origin/main^)" = 782d9f1c411e4c27b375b0852a44b902e74ddd0e
+          cd "$RUNNER_TEMP"
+          for sha in 31c3953603f12b635cd88cfc5ef3bb902010ba66 734f2b49a37b6514f8bca34d4785bd861ac8ce1e 8cec01356edeffe46f6287286c46bfcb5b63aa0d; do
+            curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/git/blobs/$sha" -o part
+            cat part >> faces.pack
+          done
+          echo "d9a21fbc05a197388eb3d3f50b8075927cc59e18d45eb3c6dff2ad534c5c8284  faces.pack" | sha256sum -c -
+          cd "$GITHUB_WORKSPACE"
+          git index-pack --stdin < "$RUNNER_TEMP/faces.pack"
+          git read-tree c8b93364e4ba014d094949cfd933aac664035fef
+          git restore --source=origin/main --staged -- .github/workflows/import-faces.yml
+          git diff --cached --exit-code origin/main -- .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git update-ref refs/heads/main "$(git commit-tree "$(git write-tree)" -p "$GITHUB_SHA" -m 'Enable NL Facial Animation, Experimentals and Mita HSK patch for RimWorld 1.7')"
+          gh auth setup-git
+          git push origin HEAD:main
