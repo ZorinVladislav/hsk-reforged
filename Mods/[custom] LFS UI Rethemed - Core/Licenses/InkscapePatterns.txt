@@ -1,0 +1,17 @@
+The Waves, Woodgrain, Contours, Bamboo, Leaves and Snowflakes patterns
+(Common/Textures/UIRethemedCore/Patterns) are drawn from patterns that come with Inkscape
+(https://inkscape.org), in its "Asian patterns" and "Nature patterns" paint files
+(share/inkscape/paint, Inkscape 1.4.2):
+
+  Waves       Asian patterns, ap107
+  Woodgrain   Nature patterns, Wood texture
+  Contours    Nature patterns, Terrain
+  Bamboo      Nature patterns, Bamboo
+  Leaves      Nature patterns, Leaves
+  Snowflakes  Nature patterns, Snowflakes
+
+Both files are marked by their authors as dedicated to the public domain under
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+They were redrawn white on clear at the size the theme tiles them, and Woodgrain, Bamboo and Leaves were turned a quarter
+turn so they run across; nothing else was changed.

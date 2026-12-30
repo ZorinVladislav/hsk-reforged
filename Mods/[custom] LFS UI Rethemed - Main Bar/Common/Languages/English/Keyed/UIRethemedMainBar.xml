@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedMainBar_ModName>UI Rethemed - Main Bar</UIRethemedMainBar_ModName>
+  <UIRethemedMainBar_BarFailed>UI Rethemed - Main Bar hit an error drawing the main bar, so the vanilla bar is showing until the game restarts. Error: {0}</UIRethemedMainBar_BarFailed>
+  <!-- {0} the button, {1} the mod it's from, {2} the error -->
+  <UIRethemedMainBar_ButtonFailed>{0} (from {1}) hit an error opening, so it stayed shut. This is that mod's error, not the bar's; the log has the details. Error: {2}</UIRethemedMainBar_ButtonFailed>
+  <!-- The part Core's settings name if its message boxes go wrong and turn off -->
+  <UIRethemedMainBar_MessageBoxesPart>The message boxes the bar opens</UIRethemedMainBar_MessageBoxesPart>
+  <UIRethemedMainBar_RoomStatsPart>Main Bar's beauty and room stats</UIRethemedMainBar_RoomStatsPart>
+  <UIRethemedMainBar_MouseoverPart>Main Bar's mouseover readout</UIRethemedMainBar_MouseoverPart>
+  <UIRethemedMainBar_SearchPart>Main Bar's search windows</UIRethemedMainBar_SearchPart>
+  <UIRethemedMainBar_MapSearch>Map search</UIRethemedMainBar_MapSearch>
+  <UIRethemedMainBar_WorldSearch>World search</UIRethemedMainBar_WorldSearch>
+  <!-- UI Rethemed - Saves' Save and quit buttons in the menu ask first -->
+  <UIRethemedMainBar_SaveAndQuitToMainMenuConfirm>Save this colony and quit to the main menu?</UIRethemedMainBar_SaveAndQuitToMainMenuConfirm>
+  <UIRethemedMainBar_SaveAndQuitToOSConfirm>Save this colony and quit the game?</UIRethemedMainBar_SaveAndQuitToOSConfirm>
+  <UIRethemedMainBar_Settings_MainButtons>Main bar</UIRethemedMainBar_Settings_MainButtons>
+  <!-- The settings' folding cards, each with the gist of what's set on its header -->
+  <UIRethemedMainBar_Settings_Bar>Bar</UIRethemedMainBar_Settings_Bar>
+  <UIRethemedMainBar_Settings_BarSummary>{0}, {1}px</UIRethemedMainBar_Settings_BarSummary>
+  <UIRethemedMainBar_Settings_Buttons>Buttons</UIRethemedMainBar_Settings_Buttons>
+  <UIRethemedMainBar_Settings_Readouts>Readouts and controls</UIRethemedMainBar_Settings_Readouts>
+  <UIRethemedMainBar_Settings_ReadoutsSummary>{0} shown</UIRethemedMainBar_Settings_ReadoutsSummary>
+  <UIRethemedMainBar_Settings_Vanilla>Vanilla's</UIRethemedMainBar_Settings_Vanilla>
+  <UIRethemedMainBar_Settings_MainButtonsTip>The row of main buttons along the bottom of the screen, as square icon buttons packed to the left with the menu on the right, and movable to any edge of the screen. Includes buttons other mods add.</UIRethemedMainBar_Settings_MainButtonsTip>
+  <UIRethemedMainBar_Settings_BarEdge>Bar edge</UIRethemedMainBar_Settings_BarEdge>
+  <UIRethemedMainBar_Settings_BarEdgeTip>The edge of the screen the bar runs along. Along the top, tab windows hang down from it in the top-left corner (the menu in the top right), as they sit in the bottom corners with the bar along the bottom. Down the left or right it's a column of icons with the controls and menu at the bottom, a little wider when its readouts need it: they become tiles (the temperature, the weather's and season's icons, the hour, the FPS), with everything else on their hover cards. Tab windows open beside it at the top. Whatever sat on that edge (the colonist bar, resources, alerts and letters, the inspect pane) moves out of the way. The inspect pane stays in the bottom-left corner. The architect menu opens against the bar like the tab windows, with its designators beside it and its info box below it.</UIRethemedMainBar_Settings_BarEdgeTip>
+  <UIRethemedMainBar_BarEdge_Bottom>Bottom</UIRethemedMainBar_BarEdge_Bottom>
+  <UIRethemedMainBar_BarEdge_Top>Top</UIRethemedMainBar_BarEdge_Top>
+  <UIRethemedMainBar_BarEdge_Left>Left</UIRethemedMainBar_BarEdge_Left>
+  <UIRethemedMainBar_BarEdge_Right>Right</UIRethemedMainBar_BarEdge_Right>
+  <UIRethemedMainBar_Settings_Alignment>Alignment</UIRethemedMainBar_Settings_Alignment>
+  <UIRethemedMainBar_Settings_AlignmentTip>Where the bar's buttons sit along it. Vanilla: the buttons from the left (the top on a side bar), the readouts, controls and menu at the other end. Centred: all of them together in the middle of the bar, each row of it centred on its own. With Fill bar on, the buttons already reach the readouts, so both look the same.</UIRethemedMainBar_Settings_AlignmentTip>
+  <UIRethemedMainBar_Alignment_Vanilla>Vanilla</UIRethemedMainBar_Alignment_Vanilla>
+  <UIRethemedMainBar_Alignment_Centred>Centred</UIRethemedMainBar_Alignment_Centred>
+  <UIRethemedMainBar_Settings_FlipRows>Flip rows</UIRethemedMainBar_Settings_FlipRows>
+  <UIRethemedMainBar_Settings_FlipRowsTip>On a bar of two rows, the full row goes at the bottom and the part row on top. On a side bar, the full column goes on the right.</UIRethemedMainBar_Settings_FlipRowsTip>
+  <UIRethemedMainBar_Settings_GroupsOnHover>Open groups on hover</UIRethemedMainBar_Settings_GroupsOnHover>
+  <UIRethemedMainBar_Settings_GroupsOnHoverTip>A group's buttons slide out as soon as the mouse rests on the group, and go back once it leaves them. Click the group to keep them out.</UIRethemedMainBar_Settings_GroupsOnHoverTip>
+  <UIRethemedMainBar_Settings_MenuOnHover>Menu on hover</UIRethemedMainBar_Settings_MenuOnHover>
+  <UIRethemedMainBar_Settings_MenuOnHoverTip>Opens the menu when the mouse rests on its button. It shuts once the mouse leaves, and the tab open before it comes back. A click keeps it open.</UIRethemedMainBar_Settings_MenuOnHoverTip>
+  <UIRethemedMainBar_Settings_TipDelay>Tip delay</UIRethemedMainBar_Settings_TipDelay>
+  <UIRethemedMainBar_Settings_TipDelayTip>How long the mouse rests on a bar button before its card shows. The game waits 0.45 seconds.</UIRethemedMainBar_Settings_TipDelayTip>
+  <!-- A slider's value in seconds -->
+  <UIRethemedMainBar_Settings_Seconds>{0}s</UIRethemedMainBar_Settings_Seconds>
+  <UIRethemedMainBar_Settings_ButtonStyle>Buttons show</UIRethemedMainBar_Settings_ButtonStyle>
+  <UIRethemedMainBar_Settings_ButtonStyleTip>What the bar's buttons show: their icons as squares, their names (Architect, Work, ...), or each icon with its name beside it. Buttons with names are as wide as their name and still packed to the left. A button or group can show something else of its own, set with its "Shows" button in the button layout.</UIRethemedMainBar_Settings_ButtonStyleTip>
+  <UIRethemedMainBar_Settings_ButtonsSummaryOwn>{0}, {1} their own</UIRethemedMainBar_Settings_ButtonsSummaryOwn>
+  <UIRethemedMainBar_ButtonShows>Shows</UIRethemedMainBar_ButtonShows>
+  <UIRethemedMainBar_OwnStyle>Shows: {0}</UIRethemedMainBar_OwnStyle>
+  <UIRethemedMainBar_ButtonShowsTip>What this button shows on the bar: its icon, its name or both, whatever the bar's "Buttons show" setting says, so some can be icons and some names. Lit while it has a style of its own.</UIRethemedMainBar_ButtonShowsTip>
+  <UIRethemedMainBar_ButtonShowsGroupTip>What this group's button shows on the bar: its icon, its name or both, whatever the bar's "Buttons show" setting says. Its buttons keep styles of their own. Lit while it has a style of its own.</UIRethemedMainBar_ButtonShowsGroupTip>
+  <UIRethemedMainBar_ButtonShowsSideBar>A bar down the left or right is always a column of icons, so this only shows along the top or bottom.</UIRethemedMainBar_ButtonShowsSideBar>
+  <UIRethemedMainBar_StyleOfBar>As the bar ({0})</UIRethemedMainBar_StyleOfBar>
+  <UIRethemedMainBar_ButtonWidth>Width</UIRethemedMainBar_ButtonWidth>
+  <UIRethemedMainBar_OwnWidth>{0}px wide</UIRethemedMainBar_OwnWidth>
+  <UIRethemedMainBar_ButtonWidthTip>How wide this is on the bar. Left alone, it shares the width the others have. Lit while it has a width of its own.</UIRethemedMainBar_ButtonWidthTip>
+  <UIRethemedMainBar_ButtonWidthSideBar>A bar down the left or right is a column of squares, so this only counts along the top or bottom.</UIRethemedMainBar_ButtonWidthSideBar>
+  <UIRethemedMainBar_WidthOfName>Same as the others</UIRethemedMainBar_WidthOfName>
+  <UIRethemedMainBar_Layout>Button layout</UIRethemedMainBar_Layout>
+  <UIRethemedMainBar_LayoutHint>Drag the buttons into the order you want on the bar, left to right (top to bottom on a side bar). Make a group to hold several buttons under one: click it on the bar and they slide out. Click a button's icon to change it, and type over its name to rename it. The menu stays at the end, and buttons from mods added later take their usual place.</UIRethemedMainBar_LayoutHint>
+  <UIRethemedMainBar_NewGroup>New group</UIRethemedMainBar_NewGroup>
+  <UIRethemedMainBar_NewGroupTip>Adds a button to the bar that holds others. It opens no window of its own: clicking it slides out the buttons in it.</UIRethemedMainBar_NewGroupTip>
+  <UIRethemedMainBar_NewGroupName>New group</UIRethemedMainBar_NewGroupName>
+  <UIRethemedMainBar_GroupName>Group</UIRethemedMainBar_GroupName>
+  <UIRethemedMainBar_GroupEmpty>Empty, so it isn't on the bar: drag buttons here, or use their folder button.</UIRethemedMainBar_GroupEmpty>
+  <UIRethemedMainBar_AddSeparator>Add separator</UIRethemedMainBar_AddSeparator>
+  <UIRethemedMainBar_AddSeparatorTip>Adds a gap with a line to the end of the list, to drag where you want it.</UIRethemedMainBar_AddSeparatorTip>
+  <UIRethemedMainBar_Separator>Separator</UIRethemedMainBar_Separator>
+  <UIRethemedMainBar_RemoveSeparator>Remove this separator</UIRethemedMainBar_RemoveSeparator>
+  <UIRethemedMainBar_AddNumbersTable>Numbers table</UIRethemedMainBar_AddNumbersTable>
+  <UIRethemedMainBar_AddNumbersTableTip>Adds a button that opens one of Numbers' tables, or one you saved in it.</UIRethemedMainBar_AddNumbersTableTip>
+  <UIRethemedMainBar_NumbersAllAdded>Every table has a button already.</UIRethemedMainBar_NumbersAllAdded>
+  <UIRethemedMainBar_NumbersTable>{0} table</UIRethemedMainBar_NumbersTable>
+  <UIRethemedMainBar_NumbersDefault>{0} default</UIRethemedMainBar_NumbersDefault>
+  <UIRethemedMainBar_NumbersTableTip>Opens Numbers on its {0} table.</UIRethemedMainBar_NumbersTableTip>
+  <UIRethemedMainBar_NumbersSavedTip>Opens a {0} table you saved in Numbers.</UIRethemedMainBar_NumbersSavedTip>
+  <UIRethemedMainBar_RemoveButton>Remove this button</UIRethemedMainBar_RemoveButton>
+  <UIRethemedMainBar_RemoveButtonTip>Takes it off the bar. Its name, icon and colour go with it.</UIRethemedMainBar_RemoveButtonTip>
+  <UIRethemedMainBar_ResetLayout>Reset layout</UIRethemedMainBar_ResetLayout>
+  <UIRethemedMainBar_ResetLayoutTip>Back to the game's order, with no groups or separators, nothing hidden, every name and icon its usual one and no colours.</UIRethemedMainBar_ResetLayoutTip>
+  <UIRethemedMainBar_ResetLayoutConfirm>Put the bar back to the game's order? This removes your groups and separators, shows anything hidden and clears your names, icons and colours.</UIRethemedMainBar_ResetLayoutConfirm>
+  <UIRethemedMainBar_Drag>Move</UIRethemedMainBar_Drag>
+  <UIRethemedMainBar_DragTip>Drag to move this. Drop a button on a group to put it in the group.</UIRethemedMainBar_DragTip>
+  <UIRethemedMainBar_ChangeIcon>Change icon</UIRethemedMainBar_ChangeIcon>
+  <UIRethemedMainBar_ChangeIconTip>Pick another icon for this.</UIRethemedMainBar_ChangeIconTip>
+  <UIRethemedMainBar_DeleteGroup>Remove group</UIRethemedMainBar_DeleteGroup>
+  <UIRethemedMainBar_DeleteGroupTip>Removes the group. The buttons in it stay, in its place in the list.</UIRethemedMainBar_DeleteGroupTip>
+  <UIRethemedMainBar_DeleteGroupConfirm>Remove the group "{0}"? Its buttons stay, in its place in the list, but its name, icon and colour are lost.</UIRethemedMainBar_DeleteGroupConfirm>
+  <UIRethemedMainBar_GroupTab>Left click</UIRethemedMainBar_GroupTab>
+  <UIRethemedMainBar_GroupTabOwn>Left click opens {0}</UIRethemedMainBar_GroupTabOwn>
+  <UIRethemedMainBar_GroupTabTip>Pick a button in this group for a left click on the group to open. A right click still brings out the rest. Lit while one is picked.</UIRethemedMainBar_GroupTabTip>
+  <UIRethemedMainBar_GroupTabNone>Bring out its buttons</UIRethemedMainBar_GroupTabNone>
+  <UIRethemedMainBar_GroupTabClicks>Left click opens {0}. Right click brings out the rest.</UIRethemedMainBar_GroupTabClicks>
+  <UIRethemedMainBar_Colour>Colour</UIRethemedMainBar_Colour>
+  <UIRethemedMainBar_ColourTip>Pick a colour for this button on the bar. While its tab is open it's lit in it, its honeycomb a lighter shade of it, in place of the theme's green; while closed it's outlined faintly in it.</UIRethemedMainBar_ColourTip>
+  <UIRethemedMainBar_ColourGroupTip>Pick a colour for this group's button on the bar. While its buttons are out or one of their tabs is open it's lit in it, its honeycomb a lighter shade of it, in place of the theme's green; while closed it's outlined faintly in it. Its buttons keep colours of their own.</UIRethemedMainBar_ColourGroupTip>
+  <UIRethemedMainBar_PickButtonColour>Colour for {0}</UIRethemedMainBar_PickButtonColour>
+  <UIRethemedMainBar_ColourWheel>Colour wheel</UIRethemedMainBar_ColourWheel>
+  <UIRethemedMainBar_ColourWheelTip>Click or drag: round the wheel for the hue, out towards its edge for a stronger colour.</UIRethemedMainBar_ColourWheelTip>
+  <UIRethemedMainBar_ColourBrightness>Brightness</UIRethemedMainBar_ColourBrightness>
+  <UIRethemedMainBar_ColourBrightnessTip>Click or drag: darker to the left, brighter to the right.</UIRethemedMainBar_ColourBrightnessTip>
+  <UIRethemedMainBar_ColourPreview>Open on the bar</UIRethemedMainBar_ColourPreview>
+  <UIRethemedMainBar_ColourHex>Hex code</UIRethemedMainBar_ColourHex>
+  <UIRethemedMainBar_ColourHexTip>The colour as six hex digits, such as 2C7AAC. Type or paste one to use it.</UIRethemedMainBar_ColourHexTip>
+  <UIRethemedMainBar_NoColour>No colour</UIRethemedMainBar_NoColour>
+  <UIRethemedMainBar_NoColourTip>Takes the colour off, so the button is lit in the theme's green as the others are.</UIRethemedMainBar_NoColourTip>
+  <UIRethemedMainBar_ColourCancelTip>Puts back the colour it had when this opened.</UIRethemedMainBar_ColourCancelTip>
+  <UIRethemedMainBar_Show>Show</UIRethemedMainBar_Show>
+  <UIRethemedMainBar_Hide>Hide</UIRethemedMainBar_Hide>
+  <UIRethemedMainBar_HideTip>Shows or hides this button on the bar. Its hotkey still works while it's hidden.</UIRethemedMainBar_HideTip>
+  <UIRethemedMainBar_HideGroupTip>Shows or hides this group and the buttons in it on the bar. Their hotkeys still work while they're hidden.</UIRethemedMainBar_HideGroupTip>
+  <UIRethemedMainBar_MoveToGroup>Put in a group</UIRethemedMainBar_MoveToGroup>
+  <UIRethemedMainBar_MoveToGroupTip>Puts this button in a group, or takes it out of one.</UIRethemedMainBar_MoveToGroupTip>
+  <UIRethemedMainBar_MoveUp>Move up</UIRethemedMainBar_MoveUp>
+  <UIRethemedMainBar_MoveUpTip>Moves this up one place. Ctrl-click to move it to the top of its list.</UIRethemedMainBar_MoveUpTip>
+  <UIRethemedMainBar_MoveDown>Move down</UIRethemedMainBar_MoveDown>
+  <UIRethemedMainBar_MoveDownTip>Moves this down one place. Ctrl-click to move it to the bottom of its list.</UIRethemedMainBar_MoveDownTip>
+  <UIRethemedMainBar_Rename>Name</UIRethemedMainBar_Rename>
+  <UIRethemedMainBar_RenameTip>The name shown on the bar and on the hover card. Leave it empty for its usual name, {0}. Up to {1} characters; the bar shows the first {2} (set by Longest name).</UIRethemedMainBar_RenameTip>
+  <UIRethemedMainBar_NoGroup>No group (top of the list)</UIRethemedMainBar_NoGroup>
+  <UIRethemedMainBar_IntoNewGroup>New group...</UIRethemedMainBar_IntoNewGroup>
+  <UIRethemedMainBar_PickIcon>Icon for {0}</UIRethemedMainBar_PickIcon>
+  <UIRethemedMainBar_IconSearchHint>Search icons</UIRethemedMainBar_IconSearchHint>
+  <UIRethemedMainBar_NoIcons>No icons match</UIRethemedMainBar_NoIcons>
+  <UIRethemedMainBar_UseDefault>Use default</UIRethemedMainBar_UseDefault>
+  <UIRethemedMainBar_UseDefaultTip>Back to its usual icon.</UIRethemedMainBar_UseDefaultTip>
+  <UIRethemedMainBar_EditButton_GameIcons>RimWorld</UIRethemedMainBar_EditButton_GameIcons>
+  <UIRethemedMainBar_EditButton_ModIcons>Other mods</UIRethemedMainBar_EditButton_ModIcons>
+  <UIRethemedMainBar_EditButton_PhosphorIcons>Phosphor Icons</UIRethemedMainBar_EditButton_PhosphorIcons>
+  <UIRethemedMainBar_Settings_NameLength>Longest name</UIRethemedMainBar_Settings_NameLength>
+  <UIRethemedMainBar_Settings_NameLengthTip>The most characters of a button's name shown on the bar. Longer names are cut short with "...", keeping the bar compact; hover a button to see its whole name.</UIRethemedMainBar_Settings_NameLengthTip>
+  <UIRethemedMainBar_Settings_BarHeight>Bar size</UIRethemedMainBar_Settings_BarHeight>
+  <UIRethemedMainBar_Settings_BarHeightTip>How tall the bar is (each row of it, if its buttons wrap), or how wide on the left or right, at 100% UI scale. The buttons, readouts and their icons grow and shrink with it, and everything that sits beside the bar moves to match.</UIRethemedMainBar_Settings_BarHeightTip>
+  <UIRethemedMainBar_Settings_ButtonPadding>Button padding</UIRethemedMainBar_Settings_ButtonPadding>
+  <!-- A slider's value in pixels -->
+  <UIRethemedMainBar_Settings_Pixels>{0}px</UIRethemedMainBar_Settings_Pixels>
+  <UIRethemedMainBar_Settings_ButtonPaddingOff>Off</UIRethemedMainBar_Settings_ButtonPaddingOff>
+  <UIRethemedMainBar_Settings_ButtonPaddingTip>The gap around the bar's buttons and readouts, at 100% UI scale. Turn it all the way down for buttons that fill the bar's height and sit side by side.</UIRethemedMainBar_Settings_ButtonPaddingTip>
+  <UIRethemedMainBar_Settings_HoverToEdges>Hover to the bar's edges</UIRethemedMainBar_Settings_HoverToEdges>
+  <UIRethemedMainBar_Settings_HoverToEdgesTip>The bar's buttons and readouts light up and take clicks with the mouse anywhere across the bar, over the padding to its edges and the screen's, as they do with no padding, not only on their faces. Handy for flicking the mouse to the bottom of the screen.</UIRethemedMainBar_Settings_HoverToEdgesTip>
+  <UIRethemedMainBar_Settings_RoundedButtons>Rounded corners</UIRethemedMainBar_Settings_RoundedButtons>
+  <UIRethemedMainBar_Settings_RoundedButtonsTip>Round the corners of the bar's buttons and readouts. Untick for square ones.</UIRethemedMainBar_Settings_RoundedButtonsTip>
+  <UIRethemedMainBar_Settings_FillBar>Fill bar</UIRethemedMainBar_Settings_FillBar>
+  <UIRethemedMainBar_Settings_FillBarTip>Widen the buttons so each row of them reaches the readouts at the other end of the bar. The narrowest grow first, so they come out as even as they can, and none gets narrower.</UIRethemedMainBar_Settings_FillBarTip>
+  <UIRethemedMainBar_Settings_BarBackground>Bar background</UIRethemedMainBar_Settings_BarBackground>
+  <UIRethemedMainBar_Settings_BarBackgroundTip>The strip drawn behind the buttons and readouts. Untick to leave only the buttons and readouts, over the map.</UIRethemedMainBar_Settings_BarBackgroundTip>
+  <UIRethemedMainBar_Settings_BarOpacity>Bar opacity</UIRethemedMainBar_Settings_BarOpacity>
+  <UIRethemedMainBar_Settings_BarOpacityTip>How solid the bar's background is. The buttons and readouts on it stay solid.</UIRethemedMainBar_Settings_BarOpacityTip>
+  <UIRethemedMainBar_ButtonStyle_Icons>Icons</UIRethemedMainBar_ButtonStyle_Icons>
+  <UIRethemedMainBar_ButtonStyle_Names>Names</UIRethemedMainBar_ButtonStyle_Names>
+  <UIRethemedMainBar_ButtonStyle_IconsAndNames>Icons and names</UIRethemedMainBar_ButtonStyle_IconsAndNames>
+  <UIRethemedMainBar_Settings_ControlsInBar>Time and play settings in the bar</UIRethemedMainBar_Settings_ControlsInBar>
+  <UIRethemedMainBar_Settings_ControlsInBarTip>Moves the controls from the bottom-right corner into the bar: the date, weather and temperature as readouts, and buttons that open the time speeds and the overlay toggles beside the bar. Hotkeys work as usual. Untick to keep vanilla's controls in the corner.</UIRethemedMainBar_Settings_ControlsInBarTip>
+  <UIRethemedMainBar_Settings_CornerPanelTip>While it's ticked, the corner is that mod's panel, in place of what this mod leaves there: controls set to Vanilla here are left to its panel, and this mod's corner comes back whenever its panel is off in its own settings.</UIRethemedMainBar_Settings_CornerPanelTip>
+  <UIRethemedMainBar_Settings_ControlsWrapFirst>Controls wrap first</UIRethemedMainBar_Settings_ControlsWrapFirst>
+  <UIRethemedMainBar_Settings_ControlsWrapFirstTip>When the buttons, readouts and controls don't all fit on one row, the readouts and controls are the first to move down: the buttons keep the first row, the controls nearest the menu fill what's left of it, and the rest go to the end of a second row (the next column of a side bar). Buttons only move down after them, once the first row can't hold them all. The menu stays at the end of the first row. Untick to keep every control on the first row and wrap the buttons instead.</UIRethemedMainBar_Settings_ControlsWrapFirstTip>
+  <UIRethemedMainBar_Settings_PerformanceTip>The frames drawn and game ticks run per second. Themed is a readout in the bar; hover it to compare the ticks with what the current speed aims for. Vanilla shows the same counts as plain lines in the corner above the bar, as the game draws its date and clock.</UIRethemedMainBar_Settings_PerformanceTip>
+  <UIRethemedMainBar_Settings_ItemModeTip>Where the {0} shows. None leaves it out, and its hotkeys still work. Vanilla draws it as the game does, in the corner just above the bar. Themed puts it in the bar. Detached draws it themed on a card in that corner.</UIRethemedMainBar_Settings_ItemModeTip>
+  <UIRethemedMainBar_Settings_ItemModeNoVanillaTip>Where the {0} shows. Themed puts it in the bar. Detached draws it themed on a card in the corner just above the bar. None leaves it out. The game has no readout of its own for it.</UIRethemedMainBar_Settings_ItemModeNoVanillaTip>
+  <UIRethemedMainBar_Settings_LearningHelperTip>Untick to turn it off, so it no longer shows in the top-right corner. This is the game's own option, so it's the same tick as in Options.</UIRethemedMainBar_Settings_LearningHelperTip>
+  <UIRethemedMainBar_Settings_ClockTip>Whether there's a clock at all is the game's own clock option, so turning it off here turns that off too.</UIRethemedMainBar_Settings_ClockTip>
+  <UIRethemedMainBar_ItemMode_None>None</UIRethemedMainBar_ItemMode_None>
+  <UIRethemedMainBar_ItemMode_Vanilla>Vanilla</UIRethemedMainBar_ItemMode_Vanilla>
+  <UIRethemedMainBar_ItemMode_Themed>Themed</UIRethemedMainBar_ItemMode_Themed>
+  <UIRethemedMainBar_ItemMode_Detached>Detached</UIRethemedMainBar_ItemMode_Detached>
+  <UIRethemedMainBar_Settings_SeparateSpeeds>Separated</UIRethemedMainBar_Settings_SeparateSpeeds>
+  <UIRethemedMainBar_Settings_SeparateSpeedsTip>Shows each time speed as its own button on the card, as vanilla does, with no click to open them.</UIRethemedMainBar_Settings_SeparateSpeedsTip>
+  <UIRethemedMainBar_Settings_SeparatePlaySettings>Separated</UIRethemedMainBar_Settings_SeparatePlaySettings>
+  <UIRethemedMainBar_Settings_SeparatePlaySettingsTip>Shows each play setting as its own toggle on the card, as vanilla does, with no click to open them.</UIRethemedMainBar_Settings_SeparatePlaySettingsTip>
+  <UIRethemedMainBar_Settings_SpeedOnHover>Open on hover</UIRethemedMainBar_Settings_SpeedOnHover>
+  <UIRethemedMainBar_Settings_SpeedOnHoverTip>Opens the time speeds when the mouse rests on their button. They shut once the mouse leaves. A click keeps them open.</UIRethemedMainBar_Settings_SpeedOnHoverTip>
+  <UIRethemedMainBar_Settings_PlaySettingsOnHover>Open on hover</UIRethemedMainBar_Settings_PlaySettingsOnHover>
+  <UIRethemedMainBar_Settings_PlaySettingsOnHoverTip>Opens the play settings when the mouse rests on their button. They shut once the mouse leaves. A click keeps them open.</UIRethemedMainBar_Settings_PlaySettingsOnHoverTip>
+  <UIRethemedMainBar_Settings_DetachedOpacity>Item opacity</UIRethemedMainBar_Settings_DetachedOpacity>
+  <UIRethemedMainBar_Settings_DetachedOpacityTip>How solid the backgrounds and outlines of the detached readouts and buttons are. Their text and icons stay solid. Card opacity sets the panel behind them.</UIRethemedMainBar_Settings_DetachedOpacityTip>
+  <UIRethemedMainBar_Settings_CardOpacity>Card opacity</UIRethemedMainBar_Settings_CardOpacity>
+  <UIRethemedMainBar_Settings_CardOpacityTip>How solid the detached card's background and outline are. At 0% only its readouts and buttons show, each with an outline of its own.</UIRethemedMainBar_Settings_CardOpacityTip>
+  <UIRethemedMainBar_Settings_CardOnHover>Show on hover</UIRethemedMainBar_Settings_CardOnHover>
+  <UIRethemedMainBar_Settings_CardOnHoverTip>Keeps the detached card behind a button in the corner. Hover the button to show the card, and it hides when the mouse leaves. A click keeps it shown until the next click.</UIRethemedMainBar_Settings_CardOnHoverTip>
+  <UIRethemedMainBar_Settings_DateFormat>Date format</UIRethemedMainBar_Settings_DateFormat>
+  <UIRethemedMainBar_Settings_DateFormatTip>How the date readout writes the day, quadrum and year: in words, as vanilla does, or as numbers in the order you like, the quadrum as its number (1 to 4, Aprimay to Decembary). Parts unticked under Date shows are left out.</UIRethemedMainBar_Settings_DateFormatTip>
+  <UIRethemedMainBar_DateFormat_Words>5th of Aprimay, 5502</UIRethemedMainBar_DateFormat_Words>
+  <UIRethemedMainBar_DateFormat_YearQuadrumDay>YYYY-QQ-DD</UIRethemedMainBar_DateFormat_YearQuadrumDay>
+  <UIRethemedMainBar_DateFormat_DayQuadrumYear>DD-QQ-YYYY</UIRethemedMainBar_DateFormat_DayQuadrumYear>
+  <UIRethemedMainBar_DateFormat_QuadrumDayYear>QQ-DD-YYYY</UIRethemedMainBar_DateFormat_QuadrumDayYear>
+  <UIRethemedMainBar_DateFormat_YearDayQuadrum>YYYY-DD-QQ</UIRethemedMainBar_DateFormat_YearDayQuadrum>
+  <UIRethemedMainBar_DateFormat_DayYearQuadrum>DD-YYYY-QQ</UIRethemedMainBar_DateFormat_DayYearQuadrum>
+  <UIRethemedMainBar_DateFormat_QuadrumYearDay>QQ-YYYY-DD</UIRethemedMainBar_DateFormat_QuadrumYearDay>
+  <UIRethemedMainBar_BarItem_Performance>FPS and TPS</UIRethemedMainBar_BarItem_Performance>
+  <UIRethemedMainBar_BarItem_Date>Date</UIRethemedMainBar_BarItem_Date>
+  <UIRethemedMainBar_BarItem_Temperature>Temperature and weather</UIRethemedMainBar_BarItem_Temperature>
+  <UIRethemedMainBar_BarItem_Wind>Wind</UIRethemedMainBar_BarItem_Wind>
+  <UIRethemedMainBar_BarItem_Clock>Clock</UIRethemedMainBar_BarItem_Clock>
+  <UIRethemedMainBar_BarItem_Speed>Time speeds</UIRethemedMainBar_BarItem_Speed>
+  <UIRethemedMainBar_BarItem_PlaySettings>Play settings</UIRethemedMainBar_BarItem_PlaySettings>
+  <UIRethemedMainBar_Settings_InstantReadouts>Instant readouts</UIRethemedMainBar_Settings_InstantReadouts>
+  <UIRethemedMainBar_Settings_InstantReadoutsTip>Works the readouts out every frame, as vanilla does, so the temperature follows the mouse from room to room straight away, even while paused. Heavier on performance. It takes the place of Readouts update while ticked.</UIRethemedMainBar_Settings_InstantReadoutsTip>
+  <UIRethemedMainBar_Settings_ReadoutRefresh>Readouts update</UIRethemedMainBar_Settings_ReadoutRefresh>
+  <UIRethemedMainBar_Settings_ReadoutRefreshTip>How often the temperature, weather and date readouts are worked out again, in game time. Less often is lighter on performance; they still update straight away when you switch maps, open the world or the weather changes. The clock follows real minutes and the FPS and TPS readout its own half-second count.</UIRethemedMainBar_Settings_ReadoutRefreshTip>
+  <UIRethemedMainBar_ReadoutRefresh_Live>Every tick</UIRethemedMainBar_ReadoutRefresh_Live>
+  <UIRethemedMainBar_ReadoutRefresh_QuarterHour>Every 15 game minutes</UIRethemedMainBar_ReadoutRefresh_QuarterHour>
+  <UIRethemedMainBar_ReadoutRefresh_HalfHour>Every 30 game minutes</UIRethemedMainBar_ReadoutRefresh_HalfHour>
+  <UIRethemedMainBar_ReadoutRefresh_Hour>Every game hour</UIRethemedMainBar_ReadoutRefresh_Hour>
+  <UIRethemedMainBar_Settings_ReadoutColours>Coloured readouts</UIRethemedMainBar_Settings_ReadoutColours>
+  <UIRethemedMainBar_Settings_ReadoutColoursTip>Colours the readouts like their hover cards: the temperature from blue to red by how cold or hot it is for this map's year, the season in its colour, and the FPS and TPS from green to red by how well the game keeps up with its speed. Untick for plain text.</UIRethemedMainBar_Settings_ReadoutColoursTip>
+  <UIRethemedMainBar_Settings_ReadoutIcons>Weather and season icons</UIRethemedMainBar_Settings_ReadoutIcons>
+  <UIRethemedMainBar_Settings_ReadoutIconsTip>Shows the weather and the season as icons instead of their names: a sun or moon for clear skies, clouds for rain, snow, storms and fog, an icon of its own for an event such as acidic smog or a volcanic winter, and a sprout, sun, leaf or snowflake for spring, summer, fall and winter (a hot or cold thermometer where the season never changes). The season's icon takes its colour with Coloured readouts on. Hover a readout to see the name. A weather from another mod with no fitting icon keeps its name.</UIRethemedMainBar_Settings_ReadoutIconsTip>
+  <UIRethemedMainBar_Settings_DateParts>Date shows</UIRethemedMainBar_Settings_DateParts>
+  <UIRethemedMainBar_Settings_DatePartsTip>Which parts of the date the date readout shows: the hour and season on its top line, the day, quadrum and year below. Untick the ones you don't need to keep it short; hover the readout for the whole date. With everything unticked there's no date readout.</UIRethemedMainBar_Settings_DatePartsTip>
+  <UIRethemedMainBar_DatePart_Hour>Hour</UIRethemedMainBar_DatePart_Hour>
+  <UIRethemedMainBar_DatePart_Season>Season</UIRethemedMainBar_DatePart_Season>
+  <UIRethemedMainBar_DatePart_Day>Day</UIRethemedMainBar_DatePart_Day>
+  <UIRethemedMainBar_DatePart_Quadrum>Quadrum</UIRethemedMainBar_DatePart_Quadrum>
+  <UIRethemedMainBar_DatePart_Year>Year</UIRethemedMainBar_DatePart_Year>
+  <UIRethemedMainBar_Settings_RoomStats>Beauty and room stats</UIRethemedMainBar_Settings_RoomStats>
+  <UIRethemedMainBar_Settings_RoomStatsTip>Shows them on a themed card by the mouse. Untick for the game's own box.</UIRethemedMainBar_Settings_RoomStatsTip>
+  <UIRethemedMainBar_Settings_Mouseover>Mouseover readout</UIRethemedMainBar_Settings_Mouseover>
+  <UIRethemedMainBar_Settings_MouseoverTip>Shows what's under the mouse on a themed card in the corner. Untick for the game's plain text.</UIRethemedMainBar_Settings_MouseoverTip>
+  <UIRethemedMainBar_Settings_MouseoverOpacity>Readout opacity</UIRethemedMainBar_Settings_MouseoverOpacity>
+  <UIRethemedMainBar_Settings_MouseoverOpacityTip>How solid the mouseover readout's background and outline are. At 0% only its lines show.</UIRethemedMainBar_Settings_MouseoverOpacityTip>
+  <UIRethemedMainBar_Settings_SearchWindows>Search windows</UIRethemedMainBar_Settings_SearchWindows>
+  <UIRethemedMainBar_Settings_SearchWindowsTip>Themes the map and world search. Untick for the game's own windows.</UIRethemedMainBar_Settings_SearchWindowsTip>
+  <UIRethemedMainBar_Settings_SettingsGear>Menu settings cards</UIRethemedMainBar_Settings_SettingsGear>
+  <UIRethemedMainBar_Settings_SettingsGearTip>Adds Bar settings and Core settings under the menu's links.</UIRethemedMainBar_Settings_SettingsGearTip>
+  <UIRethemedMainBar_Settings_MenuModOptions>Mod options button in the menu</UIRethemedMainBar_Settings_MenuModOptions>
+  <UIRethemedMainBar_Settings_MenuModOptionsTip>Adds a button after Options in the menu that opens the game's options straight at the mods' settings.</UIRethemedMainBar_Settings_MenuModOptionsTip>
+  <UIRethemedMainBar_Settings_Style>Style</UIRethemedMainBar_Settings_Style>
+  <UIRethemedMainBar_TimeSpeed>Time speed</UIRethemedMainBar_TimeSpeed>
+  <UIRethemedMainBar_TimeSpeedTip>Click to choose a speed; the hotkeys work as usual.</UIRethemedMainBar_TimeSpeedTip>
+  <UIRethemedMainBar_TimeSpeedTipSmartSpeed>Click to choose a speed; the hotkeys work as usual. Right-click to set Smart Speed's event speed.</UIRethemedMainBar_TimeSpeedTipSmartSpeed>
+  <UIRethemedMainBar_Speed_Paused>Paused</UIRethemedMainBar_Speed_Paused>
+  <UIRethemedMainBar_Speed_Normal>Normal speed</UIRethemedMainBar_Speed_Normal>
+  <UIRethemedMainBar_Speed_Fast>Fast</UIRethemedMainBar_Speed_Fast>
+  <UIRethemedMainBar_Speed_Superfast>Superfast</UIRethemedMainBar_Speed_Superfast>
+  <UIRethemedMainBar_Speed_Ultrafast>Ultrafast</UIRethemedMainBar_Speed_Ultrafast>
+  <UIRethemedMainBar_MenuLinks>Links</UIRethemedMainBar_MenuLinks>
+  <UIRethemedMainBar_OpenSettings>Bar settings</UIRethemedMainBar_OpenSettings>
+  <UIRethemedMainBar_OpenSettingsTip>Opens UI Rethemed - Main Bar's settings: the bar's edge, buttons, readouts and look.</UIRethemedMainBar_OpenSettingsTip>
+  <UIRethemedMainBar_OpenCoreSettings>Core settings</UIRethemedMainBar_OpenCoreSettings>
+  <UIRethemedMainBar_OpenCoreSettingsTip>Opens UI Rethemed - Core's settings, where the theme's colours and look are picked.</UIRethemedMainBar_OpenCoreSettingsTip>
+  <UIRethemedMainBar_Menu_ModUpdates>Mod updates</UIRethemedMainBar_Menu_ModUpdates>
+  <UIRethemedMainBar_Menu_ModUpdatesCount>Mod updates ({0})</UIRethemedMainBar_Menu_ModUpdatesCount>
+  <UIRethemedMainBar_Menu_ModUpdatesChecking>Mod updates can't be shown yet: Show Mod Updates is still checking, or has no earlier save to compare with.</UIRethemedMainBar_Menu_ModUpdatesChecking>
+  <UIRethemedMainBar_Date_DaysPassed>Days since arrival</UIRethemedMainBar_Date_DaysPassed>
+  <UIRethemedMainBar_Date_Season>Local season</UIRethemedMainBar_Date_Season>
+  <UIRethemedMainBar_Date_Year>Year</UIRethemedMainBar_Date_Year>
+  <UIRethemedMainBar_Date_DayOfYear>Day {0} of {1}</UIRethemedMainBar_Date_DayOfYear>
+  <UIRethemedMainBar_Date_DayOfQuadrum>{0} of {1}</UIRethemedMainBar_Date_DayOfQuadrum>
+  <UIRethemedMainBar_Date_CalendarClick>Click to open the Calendar.</UIRethemedMainBar_Date_CalendarClick>
+  <UIRethemedMainBar_Scenario_People>{0} people</UIRethemedMainBar_Scenario_People>
+  <UIRethemedMainBar_Scenario_Person>1 person</UIRethemedMainBar_Scenario_Person>
+  <UIRethemedMainBar_Scenario_Rules>Rules</UIRethemedMainBar_Scenario_Rules>
+  <UIRethemedMainBar_Temp_Title>Temperature</UIRethemedMainBar_Temp_Title>
+  <UIRethemedMainBar_Temp_Outdoors>Outdoors</UIRethemedMainBar_Temp_Outdoors>
+  <UIRethemedMainBar_Temp_Seasonal>Seasonal average</UIRethemedMainBar_Temp_Seasonal>
+  <UIRethemedMainBar_Temp_Steady>The same all year round</UIRethemedMainBar_Temp_Steady>
+  <UIRethemedMainBar_Temp_Weather>Weather</UIRethemedMainBar_Temp_Weather>
+  <!-- The wind readout, with Atmosphere Overhaul -->
+  <UIRethemedMainBar_Wind_Title>Wind</UIRethemedMainBar_Wind_Title>
+  <UIRethemedMainBar_Wind_Note>Across the map. The reading above the bar is for the spot under the mouse.</UIRethemedMainBar_Wind_Note>
+  <UIRethemedMainBar_Wind_Tip>{0}, {1} towards {2}</UIRethemedMainBar_Wind_Tip>
+  <UIRethemedMainBar_Wind_Speed>{0} m/s</UIRethemedMainBar_Wind_Speed>
+  <UIRethemedMainBar_Wind_Strength>Strength</UIRethemedMainBar_Wind_Strength>
+  <UIRethemedMainBar_Wind_Towards>Blowing towards</UIRethemedMainBar_Wind_Towards>
+  <UIRethemedMainBar_Wind_Pressure>Air pressure</UIRethemedMainBar_Wind_Pressure>
+  <UIRethemedMainBar_Wind_Hectopascals>{0} hPa</UIRethemedMainBar_Wind_Hectopascals>
+  <UIRethemedMainBar_Wind_Humidity>Humidity</UIRethemedMainBar_Wind_Humidity>
+  <UIRethemedMainBar_Wind_Rain>Rain</UIRethemedMainBar_Wind_Rain>
+  <UIRethemedMainBar_Wind_Snow>Snow</UIRethemedMainBar_Wind_Snow>
+  <UIRethemedMainBar_Wind_MmPerHour>{0} mm/h</UIRethemedMainBar_Wind_MmPerHour>
+  <UIRethemedMainBar_Wind_Calm>Calm</UIRethemedMainBar_Wind_Calm>
+  <UIRethemedMainBar_Wind_Light>Light breeze</UIRethemedMainBar_Wind_Light>
+  <UIRethemedMainBar_Wind_Breeze>Breeze</UIRethemedMainBar_Wind_Breeze>
+  <UIRethemedMainBar_Wind_Strong>Strong wind</UIRethemedMainBar_Wind_Strong>
+  <UIRethemedMainBar_Wind_Gale>Gale</UIRethemedMainBar_Wind_Gale>
+  <UIRethemedMainBar_Wind_Storm>Storm</UIRethemedMainBar_Wind_Storm>
+  <UIRethemedMainBar_Wind_Hurricane>Hurricane</UIRethemedMainBar_Wind_Hurricane>
+  <UIRethemedMainBar_Perf_Title>Performance</UIRethemedMainBar_Perf_Title>
+  <UIRethemedMainBar_Perf_Tip>Frames drawn and game ticks run per second, counted over the last half second.</UIRethemedMainBar_Perf_Tip>
+  <UIRethemedMainBar_Perf_Fps>{0} FPS</UIRethemedMainBar_Perf_Fps>
+  <UIRethemedMainBar_Perf_Tps>{0} TPS</UIRethemedMainBar_Perf_Tps>
+  <UIRethemedMainBar_Perf_FramesPerSecond>Frames per second</UIRethemedMainBar_Perf_FramesPerSecond>
+  <UIRethemedMainBar_Perf_TicksPerSecond>Ticks per second</UIRethemedMainBar_Perf_TicksPerSecond>
+  <UIRethemedMainBar_Perf_Target>Aimed for at this speed</UIRethemedMainBar_Perf_Target>
+  <!-- The Search button's card -->
+  <UIRethemedMainBar_Search_Title>Search</UIRethemedMainBar_Search_Title>
+  <UIRethemedMainBar_Search_Hint>Search the bar's tabs and menus</UIRethemedMainBar_Search_Hint>
+  <UIRethemedMainBar_Search_Found>{0} found</UIRethemedMainBar_Search_Found>
+  <UIRethemedMainBar_Search_Favourites>Favourites</UIRethemedMainBar_Search_Favourites>
+  <UIRethemedMainBar_Search_All>All</UIRethemedMainBar_Search_All>
+  <UIRethemedMainBar_Search_NoMatches>Nothing on the bar matches "{0}".</UIRethemedMainBar_Search_NoMatches>
+  <UIRethemedMainBar_Search_Hidden>Hidden</UIRethemedMainBar_Search_Hidden>
+  <UIRethemedMainBar_Search_HiddenTip>Hidden from the bar in the button layout, so it's only here and on its hotkey.</UIRethemedMainBar_Search_HiddenTip>
+  <UIRethemedMainBar_Search_Favourite>Add to favourites</UIRethemedMainBar_Search_Favourite>
+  <UIRethemedMainBar_Search_Unfavourite>Remove from favourites</UIRethemedMainBar_Search_Unfavourite>
+  <UIRethemedMainBar_Search_FavouriteTip>Favourites are kept at the top of this card.</UIRethemedMainBar_Search_FavouriteTip>
+  <UIRethemedMainBar_Search_CantOpen>Can't be opened right now.</UIRethemedMainBar_Search_CantOpen>
+  <UIRethemedMainBar_Settings_SearchFocus>Type straight into Search</UIRethemedMainBar_Settings_SearchFocus>
+  <UIRethemedMainBar_Settings_SearchFocusTip>The Search button's card takes the keys as it opens, so you can type what you're after and press Enter to open the first match. While it's open, the camera keys and hotkeys go to the search; untick to click the search before typing.</UIRethemedMainBar_Settings_SearchFocusTip>
+  <UIRethemedMainBar_PlaySettings>Overlays and settings</UIRethemedMainBar_PlaySettings>
+  <UIRethemedMainBar_PlaySettingsTip>Zones, beauty, roofs, fertility, auto home area, auto rebuild, map search and more.</UIRethemedMainBar_PlaySettingsTip>
+</LanguageData>

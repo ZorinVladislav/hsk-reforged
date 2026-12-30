@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Zombieland's turned-zombie letters are green, which reads as good news. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/LetterDef[defName="ColonistTurnedZombie" or defName="OtherTurnedZombie"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Bad</kind>
+      </li>
+    </value>
+  </Operation>
+</Patch>

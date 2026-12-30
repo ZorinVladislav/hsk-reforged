@@ -1,0 +1,23 @@
+<loadFolders>
+    <v1.6>
+        <li>Common</li>
+        <li>Versions/1.6</li>
+        <li IfModActive="VanillaExpanded.VEE">Compatibility/VanillaEventsExpanded</li>
+        <li IfModActive="Mlie.ShowModUpdates">Compatibility/ShowModUpdates</li>
+        <li IfModActive="ilyvion.LoadingProgress">Compatibility/LoadingProgress</li>
+        <li IfModActive="astryl.ModernNotifications">Compatibility/ModernNotifications</li>
+        <li IfModActive="cruesoe.vanillauiplus">Compatibility/VanillaUIPlus</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.Notifications">Compatibility/UIRethemedNotifications</li>
+    </v1.6>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="VanillaExpanded.VEE">Compatibility/VanillaEventsExpanded</li>
+        <li IfModActive="Mlie.ShowModUpdates">Compatibility/ShowModUpdates</li>
+        <li IfModActive="ilyvion.LoadingProgress">Compatibility/LoadingProgress</li>
+        <li IfModActive="astryl.ModernNotifications">Compatibility/ModernNotifications</li>
+        <li IfModActive="cruesoe.vanillauiplus">Compatibility/VanillaUIPlus</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.Saves">Compatibility/UIRethemedSaves</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.Notifications">Compatibility/UIRethemedNotifications</li>
+    </v1.7>
+</loadFolders>

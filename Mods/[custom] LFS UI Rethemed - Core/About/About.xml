@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Core</name>
+    <author>Lazy Friday Studio</author>
+    <description>What the UI Rethemed mods share, in one place: the palette, rounded shapes, faces, honeycomb, motion, themed hover cards, buttons, popups and icons that UI Rethemed - Main Bar, Inspector Tabs, Colonist Card, Notifications, History, Wildlife, Factions, Quests, Architect and the rest are built from.
+
+On its own it changes nothing in the game. Its settings are the theme's look for every mod built on it: the pattern, the colours, the animations and the settings gear on title bars.</description>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.51.0</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+</ModMetaData>

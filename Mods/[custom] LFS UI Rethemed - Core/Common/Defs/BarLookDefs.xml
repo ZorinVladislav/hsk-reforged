@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Living looks for bars (UIRethemed.Core.BarLookDef): what moves over a bar's fill to say what the
+  bar is, without changing its colour or what it means. A mod drawing a bar draws one over it in code:
+
+    Rect inner = Theme.Bar(rect, level, colour, out float shown);
+    BarLooks.OverFill(look, inner, shown, colour, seed);
+
+  and which of its bars wears which look is its own XML (UI Rethemed - Gizmos' StatusBarDef names one
+  for each of the game's status bars, as <look>UIRethemedCore_Mana</look>).
+
+  Each is drawn in the bar's colour, or one the mod picks for it, held to the bar's start so it stays
+  put as the fill slides. It stands still while animations are off, with no specks, and is faded with
+  the window. Every look follows the Living bars tick in Core's settings, under Effects, and none is
+  drawn while effects are off.
+
+  A look of your own is a def with a worker: one of Core's below, or a UIRethemed.Core.BarLookWorker
+  of your own drawing anything over the bar:
+
+    <UIRethemed.Core.BarLookDef>
+      <defName>MyMod_Frost</defName>
+      <label>frost</label>
+      <worker Class="MyMod.FrostLook" />
+    </UIRethemed.Core.BarLookDef>
+
+  On the def: strength (how strong all of it is, 1 as it comes).
+-->
+<Defs>
+
+  <!-- A shield's field: a honeycomb in the bar's colour, lighter, breathing, with a shimmer passing
+       along it and the fill's leading edge lit. -->
+  <UIRethemed.Core.BarLookDef>
+    <defName>UIRethemedCore_HexField</defName>
+    <label>hex field</label>
+    <description>A honeycomb breathing over the bar, with a shimmer passing along it.</description>
+    <worker Class="UIRethemed.Core.HexField" />
+  </UIRethemed.Core.BarLookDef>
+
+  <!-- Psyfocus's mana: mist swirling in three layers, with motes rising through it and a glow
+       pulsing at the fill's leading edge. -->
+  <UIRethemed.Core.BarLookDef>
+    <defName>UIRethemedCore_Mana</defName>
+    <label>mana</label>
+    <description>Mist swirling over the bar, with motes rising through it.</description>
+    <worker Class="UIRethemed.Core.ManaMist" />
+  </UIRethemed.Core.BarLookDef>
+
+  <!-- Heat: a glow hotter towards the fill's leading edge, rising and flickering, with embers. -->
+  <UIRethemed.Core.BarLookDef>
+    <defName>UIRethemedCore_Heat</defName>
+    <label>heat</label>
+    <description>A glow rising and flickering over the bar, hotter at its front, with embers.</description>
+    <worker Class="UIRethemed.Core.HeatGlow" />
+  </UIRethemed.Core.BarLookDef>
+
+  <!-- Fuel: liquid in a tube, its currents flowing slowly along the bar, light on its surface, its
+       front sloshing, with bubbles rising. -->
+  <UIRethemed.Core.BarLookDef>
+    <defName>UIRethemedCore_Fuel</defName>
+    <label>fuel</label>
+    <description>Liquid flowing along the bar, light on its surface, with bubbles rising.</description>
+    <worker Class="UIRethemed.Core.FuelFlow" />
+  </UIRethemed.Core.BarLookDef>
+
+  <!-- A gun's barrel, for how worn it is: a steel tube, its rifling turning slowly, a glint passing
+       along it, its muzzle at the fill's leading edge. -->
+  <UIRethemed.Core.BarLookDef>
+    <defName>UIRethemedCore_Barrel</defName>
+    <label>barrel</label>
+    <description>A steel barrel along the bar, its rifling turning slowly.</description>
+    <worker Class="UIRethemed.Core.GunBarrel" />
+  </UIRethemed.Core.BarLookDef>
+
+  <!-- Ammo: rounds standing side by side, a glint running down the row, the last of them lit. -->
+  <UIRethemed.Core.BarLookDef>
+    <defName>UIRethemedCore_Ammo</defName>
+    <label>ammo</label>
+    <description>A row of rounds along the bar, with a glint running down it.</description>
+    <worker Class="UIRethemed.Core.RoundRow" />
+  </UIRethemed.Core.BarLookDef>
+
+</Defs>

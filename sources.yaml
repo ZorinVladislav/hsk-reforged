@@ -239,3 +239,21 @@ mods:
     activation: required
     packageId: hskreforged.patches
     path: Mods/[custom] HSK Reforged Patches
+  - method: manual
+    activation: optional
+    packageId: lazyfridaystudio.uirethemed.core
+    path: Mods/[custom] LFS UI Rethemed - Core
+    asset: 3832843406_lfsuirethemedcore.zip
+    sha256: 5c2fbb9d08e2b6b944a2af776e4b9065336c0550b43c0e7a448f3d27709e1e88
+  - method: manual
+    activation: optional
+    packageId: lazyfridaystudio.uirethemed.mainbar
+    path: Mods/[custom] LFS UI Rethemed - Main Bar
+    asset: 3826865706_lfsuirethemedmainbar.zip
+    sha256: 8e4665f84a46d168fdbf636093674872c13ec2973a4072393cda9ae0316761a8
+  - method: manual
+    activation: optional
+    packageId: lazyfridaystudio.uirethemed.notifications
+    path: Mods/[custom] LFS UI Rethemed - Notifications
+    asset: 3827650605_lfsuirethemednotifications.zip
+    sha256: c3d40d66558129d94dcba1828b0575a2b49ad794e724fe4d267ceeeb6ae1031a

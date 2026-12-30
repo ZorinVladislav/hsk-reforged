@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The colours of things' qualities (UIRethemed.Core.QualityColorDef, read with QualityColorDef.For),
+       as Inspector Tabs' Gear tab first had them. Normal has none, so ordinary gear stays calm. A quality
+       means the same whatever the palette, so these are RRGGBB rather than theme colours' names (the
+       style guide's §3): awful and poor a dull red and brown, good the theme's green, excellent its
+       blue, masterwork purple and legendary orange, the last two with their honeycomb drifting. Any mod
+       can change these with a QualityColorDef of its own, which comes after this one, or with a patch
+       on this def. -->
+  <UIRethemed.Core.QualityColorDef>
+    <defName>UIRethemedCore_QualityColors</defName>
+    <order>-1000</order>
+    <qualities>
+      <li>
+        <quality>Awful</quality>
+        <color>7A3A33</color>
+      </li>
+      <li>
+        <quality>Poor</quality>
+        <color>7A6A55</color>
+      </li>
+      <li>
+        <quality>Good</quality>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <quality>Excellent</quality>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <quality>Masterwork</quality>
+        <color>8E4FC4</color>
+        <animated>true</animated>
+      </li>
+      <li>
+        <quality>Legendary</quality>
+        <color>FFAE13</color>
+        <animated>true</animated>
+      </li>
+    </qualities>
+  </UIRethemed.Core.QualityColorDef>
+
+</Defs>

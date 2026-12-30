@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Trait and Backstory Icons draws its trait icons on the vanilla character card, so every UI
+        Rethemed mod showing traits reads them here, in place of Core's own (TraitLookDef), with its
+        badge of the mod a trait comes from where the mod showing it has badges on.
+    -->
+    <UIRethemed.Core.TraitLookHookDef>
+        <defName>UIRethemedCore_TraitIcons_Traits</defName>
+        <mod>Superniquito.TraitIcons</mod>
+        <icon>TraitIcons.TraitIcons.GetIcon</icon>
+        <origin>TraitIcons.TraitIcons.GetModIcon</origin>
+    </UIRethemed.Core.TraitLookHookDef>
+</Defs>

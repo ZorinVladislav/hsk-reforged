@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Vanilla Skills Expanded's passions on every skill row built on UI Rethemed - Core
+        (UIRethemed.Core.PassionLookDef, read by PassionLooks; Colonist Card's glance first had it).
+        Vanilla Skills Expanded keeps a PassionDef for every passion (PassionManager.PassionToDef
+        gives the def for a passion value), so its own (apathy, natural, critical) and those mods
+        add through it show with their icon. Alpha Skills' 13 passions (drunken, stoned and the
+        rest) are VSE PassionDefs too, so they're covered here, including the drunk and stoned
+        icons it swaps in while they're active. A def's color says which of the game's two it
+        stands with: Minor washes the skill yellow as interested does, Major orange as burning
+        does, and the rest (apathy, no passion) have no wash.
+    -->
+    <UIRethemed.Core.PassionLookDef>
+        <defName>UIRethemedCore_VanillaSkillsExpandedPassions</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <passion>VSE.Passions.PassionManager.PassionToDef</passion>
+        <icon>VSE.Passions.PassionDef.Icon</icon>
+        <color>VSE.Passions.PassionDef.color</color>
+        <washes>
+            <li>
+                <value>Minor</value>
+                <color>HighlightYellow</color>
+            </li>
+            <li>
+                <value>Major</value>
+                <color>WarningLight</color>
+            </li>
+        </washes>
+    </UIRethemed.Core.PassionLookDef>
+</Defs>

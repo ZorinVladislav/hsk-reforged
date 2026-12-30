@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Loading Progress (ilyvion.LoadingProgress): how long the game took to load, as a card under
+     the themed menu's links, opening its startup impact window as its own does. It draws its own
+     at the foot of the menu's options whatever its setting for the title screen says, so that's
+     left out in the themed menu. -->
+<Defs>
+  <UIRethemed.MainBar.MenuEntryDef>
+    <defName>LoadingProgress_LoadingTime</defName>
+    <label>loading time card in the menu</label>
+    <description>Adds a card under the menu's links, with how long the game took to load, that opens Loading Progress' startup impact window, in place of that mod's own label at the menu's foot. Off, the menu has neither; that mod's label on the title screen stays, with its own setting.</description>
+    <place>Card</place>
+    <icon>UIRethemedCore/Phosphor/clock</icon>
+    <text>ilyvion.LoadingProgress.LoadingProgressWindow:LoadingTimeText</text>
+    <tipKey>LoadingProgress.LoadingTime.Tip</tipKey>
+    <window>ilyvion.LoadingProgress.StartupImpact.Dialog.DialogStartupImpact</window>
+    <hides>
+      <li>ilyvion.LoadingProgress.MainMenuDrawer_DrawInfoInCorner_Patch:Postfix</li>
+    </hides>
+  </UIRethemed.MainBar.MenuEntryDef>
+</Defs>

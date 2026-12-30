@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Dubs Bad Hygiene's needs (thirst, hygiene and bladder) have no icon of their own, so every
+        need row built on UI Rethemed - Core (NeedRow: Colonist Card's needs card, Inspector Tabs'
+        Needs tab and the rest) showed a plain circle for them. Each is given one of Core's icons, by
+        its defName and by its need's class, as Core's own needs are (GameIconDefs.xml).
+    -->
+    <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_DBHThirst</defName><forDef>DBHThirst</forDef><defType>NeedDef</defType><forClasses><li>Need_Thirst</li></forClasses><icon>drop</icon></UIRethemed.Core.GameIconDef>
+    <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_DBHHygiene</defName><forDef>Hygiene</forDef><defType>NeedDef</defType><forClasses><li>Need_Hygiene</li></forClasses><icon>shower</icon></UIRethemed.Core.GameIconDef>
+    <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_DBHBladder</defName><forDef>Bladder</forDef><defType>NeedDef</defType><forClasses><li>Need_Bladder</li></forClasses><icon>toilet</icon></UIRethemed.Core.GameIconDef>
+</Defs>

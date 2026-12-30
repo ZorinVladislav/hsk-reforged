@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The Calendar tab, beside History. -->
+  <MainButtonDef>
+    <defName>UIRethemedNotifications_Calendar</defName>
+    <label>calendar</label>
+    <description>See what's coming up: birthdays, rituals, and when quests, events and more come to an end.</description>
+    <workerClass>UIRethemed.Notifications.MainButtonWorker_Calendar</workerClass>
+    <tabWindowClass>UIRethemed.Notifications.MainTabWindow_Calendar</tabWindowClass>
+    <order>85</order>
+    <validWithoutMap>true</validWithoutMap>
+    <minimized>True</minimized>
+    <!-- In vanilla's main button grey, as the bar draws its icons as they are. The tab's own title
+         bar tints the white glyph in Phosphor/. -->
+    <iconPath>UIRethemedNotifications/MainButtons/calendar-dots</iconPath>
+  </MainButtonDef>
+
+  <!-- What the Calendar shows, each a filter on the tab, in this order. A mod adds its own with a
+       def like these and a CalendarSource of its own. dueSoon makes its dates Due Soon reminders
+       with the game conditions until the player picks otherwise: on for deadlines, off for dates
+       that aren't one. -->
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Birthdays</defName>
+    <label>birthdays</label>
+    <description>Colonists' birthdays and the growth moments that come with them. They go by biological age, as the game's birthday letters do, so they can differ from the birth date in a colonist's bio, and children, who age faster, have several a year.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Birthdays</workerClass>
+    <color>UIRethemedNotifications_Green</color>
+    <icon>UIRethemedCore/Phosphor/cake</icon>
+    <order>10</order>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Rituals</defName>
+    <label>rituals</label>
+    <description>The yearly dates of your ideoligions' rituals, and when an opportunity to hold one runs out.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Rituals</workerClass>
+    <color>UIRethemedNotifications_Purple</color>
+    <icon>UIRethemedCore/Phosphor/hands-praying</icon>
+    <order>20</order>
+    <dueSoon>true</dueSoon>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Quests</defName>
+    <label>quests</label>
+    <description>When a quest offer runs out, and the deadlines of the quests you've taken on.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Quests</workerClass>
+    <color>UIRethemedNotifications_Blue</color>
+    <icon>UIRethemedCore/Phosphor/scroll</icon>
+    <order>30</order>
+    <dueSoon>true</dueSoon>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Conditions</defName>
+    <label>events</label>
+    <description>When the game conditions in effect now end: cold snaps, psychic drones, any a mod adds. Each shows in the colour and icon of its row by the letters. Only while the game conditions show their time left, which is picked in the mod settings.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Conditions</workerClass>
+    <color>UIRethemedNotifications_Blue</color>
+    <icon>UIRethemedCore/Phosphor/cloud-lightning</icon>
+    <order>40</order>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Health</defName>
+    <label>health</label>
+    <description>When your colonists' babies are due, and when anything lasting a day or more wears off them. A due date moves with how well the mother is fed.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Health</workerClass>
+    <color>UIRethemedNotifications_Orange</color>
+    <icon>UIRethemedCore/Phosphor/heartbeat</icon>
+    <order>50</order>
+    <dueSoon>true</dueSoon>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <!-- The animals' due dates, apart from the colonists' so their reminders can be turned off on
+       their own. Nothing needs doing before an animal gives birth, so they don't remind to begin
+       with. -->
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_AnimalBirths</defName>
+    <label>animal births</label>
+    <description>When your animals' babies are due. A due date moves with how well the mother is fed.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_AnimalBirths</workerClass>
+    <color>UIRethemedNotifications_Orange</color>
+    <icon>UIRethemedCore/Phosphor/paw-print</icon>
+    <order>55</order>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Inspirations</defName>
+    <label>inspirations</label>
+    <description>When a colonist's inspiration runs out unused.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Inspirations</workerClass>
+    <color>UIRethemedNotifications_Yellow</color>
+    <icon>UIRethemedCore/Phosphor/lightbulb</icon>
+    <order>60</order>
+    <dueSoon>true</dueSoon>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Ships</defName>
+    <label>trade ships</label>
+    <description>When a passing ship leaves comms range.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Ships</workerClass>
+    <color>UIRethemedNotifications_Yellow</color>
+    <icon>UIRethemedCore/Phosphor/rocket</icon>
+    <order>70</order>
+    <dueSoon>true</dueSoon>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Places</defName>
+    <label>world</label>
+    <description>Places on the world map with time running out: sites that go away, and what follows a visit, such as raids tracking you down.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Places</workerClass>
+    <color>UIRethemedNotifications_Gray</color>
+    <icon>UIRethemedCore/Phosphor/map-pin</icon>
+    <order>80</order>
+    <dueSoon>true</dueSoon>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedNotifications_Cooldowns</defName>
+    <label>cooldowns</label>
+    <description>When royal permits and the gravship can be used again.</description>
+    <workerClass>UIRethemed.Notifications.CalendarSource_Cooldowns</workerClass>
+    <color>UIRethemedNotifications_Gray</color>
+    <icon>UIRethemedCore/Phosphor/hourglass-medium</icon>
+    <order>90</order>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+</Defs>

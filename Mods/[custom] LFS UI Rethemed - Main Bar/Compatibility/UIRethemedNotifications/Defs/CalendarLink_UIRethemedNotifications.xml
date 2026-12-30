@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI Rethemed - Notifications (LazyFridayStudio.UIRethemed.Notifications), loaded only while it is
+     (LoadFolders.xml). XML only, in Notifications' own def: it fills the two fields of this mod's named
+     here once the game has loaded, so a click on the date readout opens its Calendar on today, and no
+     code of either mod names the other. Needs Notifications 1.9.0. -->
+<Defs>
+  <UIRethemed.Notifications.CalendarLinkDef>
+    <defName>UIRethemedMainBar_DateReadout</defName>
+    <open>UIRethemed.MainBar.CalendarLink.open</open>
+    <canOpen>UIRethemed.MainBar.CalendarLink.canOpen</canOpen>
+  </UIRethemed.Notifications.CalendarLinkDef>
+</Defs>

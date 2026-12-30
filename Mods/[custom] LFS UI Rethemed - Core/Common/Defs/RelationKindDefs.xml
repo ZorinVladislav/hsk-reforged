@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Kinds of relation between two pawns (RelationKindDef in UIRethemedCore; Inspector Tabs' Social tab
+       first): a row's portrait slot and icon are in its kind's colour. A pair takes the first of its
+       relations' kinds (lowest order), else the kind its opinion falls in. Any mod can add its
+       relations to these with a patch, or give them a kind of their own. -->
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Partner</defName>
+    <label>partner</label>
+    <relations>
+      <li>Spouse</li>
+      <li>Fiance</li>
+    </relations>
+    <color>D43F78</color>
+    <icon>heart</icon>
+    <order>10</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Lover</defName>
+    <label>lover</label>
+    <relations>
+      <li>Lover</li>
+    </relations>
+    <color>E07AB0</color>
+    <icon>heart-straight</icon>
+    <order>20</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Ex</defName>
+    <label>ex</label>
+    <relations>
+      <li>ExSpouse</li>
+      <li>ExLover</li>
+    </relations>
+    <color>8E5FC4</color>
+    <icon>heart-break</icon>
+    <order>30</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Family</defName>
+    <label>family</label>
+    <bloodFamily>true</bloodFamily>
+    <relations>
+      <li>Stepparent</li>
+      <li>Stepchild</li>
+      <li>ParentInLaw</li>
+      <li>ChildInLaw</li>
+    </relations>
+    <color>3FB0D9</color>
+    <icon>house-simple</icon>
+    <order>40</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Bond</defName>
+    <label>bond</label>
+    <relations>
+      <li>Bond</li>
+    </relations>
+    <color>D9A13F</color>
+    <icon>paw-print</icon>
+    <order>50</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <!-- By opinion: this pawn's opinion of the other, both ends included. Vanilla calls above 20 a
+       friend and below -20 a rival; close friend and enemy are the far ends of those. -->
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_CloseFriend</defName>
+    <label>close friend</label>
+    <opinionMin>60</opinionMin>
+    <opinionMax>100</opinionMax>
+    <color>2E9A4A</color>
+    <icon>hand-heart</icon>
+    <order>100</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Friend</defName>
+    <label>friend</label>
+    <opinionMin>21</opinionMin>
+    <opinionMax>59</opinionMax>
+    <color>6FC27A</color>
+    <icon>handshake</icon>
+    <order>110</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Acquaintance</defName>
+    <label>acquaintance</label>
+    <opinionMin>-20</opinionMin>
+    <opinionMax>20</opinionMax>
+    <color>8A9299</color>
+    <icon>smiley-meh</icon>
+    <order>120</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Rival</defName>
+    <label>rival</label>
+    <opinionMin>-59</opinionMin>
+    <opinionMax>-21</opinionMax>
+    <color>C4573F</color>
+    <icon>smiley-angry</icon>
+    <order>130</order>
+  </UIRethemed.Core.RelationKindDef>
+
+  <UIRethemed.Core.RelationKindDef>
+    <defName>UIRethemedCore_RelationKind_Enemy</defName>
+    <label>enemy</label>
+    <opinionMin>-100</opinionMin>
+    <opinionMax>-60</opinionMax>
+    <color>A8302A</color>
+    <icon>skull</icon>
+    <order>140</order>
+  </UIRethemed.Core.RelationKindDef>
+
+</Defs>

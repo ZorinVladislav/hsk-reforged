@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedNotifications_ModName>UI Rethemed - Notifications</UIRethemedNotifications_ModName>
+  <UIRethemedNotifications_Settings_Parts>Themed parts</UIRethemedNotifications_Settings_Parts>
+  <UIRethemedNotifications_Settings_PartsHint>Untick a part to get vanilla's back.</UIRethemedNotifications_Settings_PartsHint>
+  <UIRethemedNotifications_Settings_PartsSummary>{0} of {1} themed</UIRethemedNotifications_Settings_PartsSummary>
+  <UIRethemedNotifications_Settings_PartFailedNote>It hit an error, so it's vanilla until you restart.</UIRethemedNotifications_Settings_PartFailedNote>
+  <UIRethemedNotifications_Settings_NoParts>Every part is vanilla. Tick one under Themed parts for its options.</UIRethemedNotifications_Settings_NoParts>
+  <UIRethemedNotifications_Settings_MiddleClickSummary>Middle click jumps</UIRethemedNotifications_Settings_MiddleClickSummary>
+  <UIRethemedNotifications_Settings_AlertsSummary>{0} hidden</UIRethemedNotifications_Settings_AlertsSummary>
+  <UIRethemedNotifications_Settings_ResetSize>Reset size</UIRethemedNotifications_Settings_ResetSize>
+  <UIRethemedNotifications_Settings_ResetSizeTip>Back to the usual size.</UIRethemedNotifications_Settings_ResetSizeTip>
+  <UIRethemedNotifications_Settings_ResetSizeConfirm>Reset the Calendar's size?</UIRethemedNotifications_Settings_ResetSizeConfirm>
+  <UIRethemedNotifications_Settings_AtDefault>Nothing to reset.</UIRethemedNotifications_Settings_AtDefault>
+  <UIRethemedNotifications_Settings_ShowAgainTip>Show "{0}" again.</UIRethemedNotifications_Settings_ShowAgainTip>
+  <UIRethemedNotifications_Settings_ShowAllTip>Show every hidden alert again.</UIRethemedNotifications_Settings_ShowAllTip>
+  <UIRethemedNotifications_RightClick_MenuNote>Jump back, snooze or hide</UIRethemedNotifications_RightClick_MenuNote>
+  <UIRethemedNotifications_RightClick_SnoozeNote>For the time set below</UIRethemedNotifications_RightClick_SnoozeNote>
+  <UIRethemedNotifications_RightClick_HideNote>In every save</UIRethemedNotifications_RightClick_HideNote>
+  <UIRethemedNotifications_Settings_Letters>Letters</UIRethemedNotifications_Settings_Letters>
+  <UIRethemedNotifications_Settings_LettersTip>Letters become coloured cards with an icon for the kind of news. Clicks work as before.</UIRethemedNotifications_Settings_LettersTip>
+  <UIRethemedNotifications_Settings_MiddleClickJump>Middle click jumps</UIRethemedNotifications_Settings_MiddleClickJump>
+  <UIRethemedNotifications_Settings_MiddleClickJumpTip>Middle click a letter to jump to what it's about without opening it.</UIRethemedNotifications_Settings_MiddleClickJumpTip>
+  <UIRethemedNotifications_Settings_AutoHide>Hide unread letters</UIRethemedNotifications_Settings_AutoHide>
+  <UIRethemedNotifications_Settings_AutoHideTip>Letters you haven't opened go away after this long. They stay in the History tab.</UIRethemedNotifications_Settings_AutoHideTip>
+  <UIRethemedNotifications_Settings_AutoHideSummary>Hide after {0}</UIRethemedNotifications_Settings_AutoHideSummary>
+  <UIRethemedNotifications_AutoHide_Off>Off</UIRethemedNotifications_AutoHide_Off>
+  <UIRethemedNotifications_AutoHide_Week>1 in-game week ({0} days)</UIRethemedNotifications_AutoHide_Week>
+  <UIRethemedNotifications_Settings_FitToText>Fit to text</UIRethemedNotifications_Settings_FitToText>
+  <UIRethemedNotifications_Settings_FitToTextTip>Each row is only as wide as its own text. Off, they all match the widest.</UIRethemedNotifications_Settings_FitToTextTip>
+  <UIRethemedNotifications_Settings_FitToTextSummary>Fit to text</UIRethemedNotifications_Settings_FitToTextSummary>
+  <UIRethemedNotifications_Settings_SectionHeadings>Section headings</UIRethemedNotifications_Settings_SectionHeadings>
+  <UIRethemedNotifications_Settings_SectionHeadingsTip>A heading over the letters, alerts and events. Click one to fold them away.</UIRethemedNotifications_Settings_SectionHeadingsTip>
+  <UIRethemedNotifications_Settings_HeadingSize>Heading width</UIRethemedNotifications_Settings_HeadingSize>
+  <UIRethemedNotifications_Settings_HeadingSizeTip>How wide the headings are.</UIRethemedNotifications_Settings_HeadingSizeTip>
+  <UIRethemedNotifications_HeadingSize_Dynamic>Dynamic</UIRethemedNotifications_HeadingSize_Dynamic>
+  <UIRethemedNotifications_HeadingSize_DynamicNote>As wide as what's under it</UIRethemedNotifications_HeadingSize_DynamicNote>
+  <UIRethemedNotifications_HeadingSize_Static>Static</UIRethemedNotifications_HeadingSize_Static>
+  <UIRethemedNotifications_HeadingSize_StaticNote>Fits its icon, name and count</UIRethemedNotifications_HeadingSize_StaticNote>
+  <UIRethemedNotifications_HeadingSize_Icons>Icons</UIRethemedNotifications_HeadingSize_Icons>
+  <UIRethemedNotifications_HeadingSize_IconsNote>Just the icon and count</UIRethemedNotifications_HeadingSize_IconsNote>
+  <UIRethemedNotifications_Section_Letters>Letters</UIRethemedNotifications_Section_Letters>
+  <UIRethemedNotifications_Section_Alerts>Alerts</UIRethemedNotifications_Section_Alerts>
+  <UIRethemedNotifications_Section_Events>Events</UIRethemedNotifications_Section_Events>
+  <UIRethemedNotifications_Section_Count>x{0}</UIRethemedNotifications_Section_Count>
+  <UIRethemedNotifications_Section_NewTip>{0} new since you folded it.</UIRethemedNotifications_Section_NewTip>
+  <UIRethemedNotifications_Section_More>and {0} more</UIRethemedNotifications_Section_More>
+  <UIRethemedNotifications_Section_FoldTip>Click to fold them away.</UIRethemedNotifications_Section_FoldTip>
+  <UIRethemedNotifications_Section_UnfoldTip>Click to show them.</UIRethemedNotifications_Section_UnfoldTip>
+  <UIRethemedNotifications_Section_CloseAll>Close all letters</UIRethemedNotifications_Section_CloseAll>
+  <UIRethemedNotifications_Section_CloseAllTip>Closes {0} at once, as a right-click closes one. They stay in the History tab.</UIRethemedNotifications_Section_CloseAllTip>
+  <UIRethemedNotifications_Section_CloseAllKept>{0} waiting for an answer stay.</UIRethemedNotifications_Section_CloseAllKept>
+  <UIRethemedNotifications_Section_CloseAllNone>Every letter here is waiting for an answer, so none can be closed this way.</UIRethemedNotifications_Section_CloseAllNone>
+  <UIRethemedNotifications_Settings_Conditions>Game conditions</UIRethemedNotifications_Settings_Conditions>
+  <UIRethemedNotifications_Settings_ConditionsTip>Game conditions become slim rows, coloured by the news that brought them. Clicks work as before.</UIRethemedNotifications_Settings_ConditionsTip>
+  <UIRethemedNotifications_Settings_ConditionLine>Condition line</UIRethemedNotifications_Settings_ConditionLine>
+  <UIRethemedNotifications_Settings_ConditionLineTip>What the thin line under each condition shows. Time left also puts end dates on the Calendar.</UIRethemedNotifications_Settings_ConditionLineTip>
+  <UIRethemedNotifications_ConditionLine_None>None</UIRethemedNotifications_ConditionLine_None>
+  <UIRethemedNotifications_ConditionLine_NoneNote>No line, as in vanilla</UIRethemedNotifications_ConditionLine_NoneNote>
+  <UIRethemedNotifications_ConditionLine_TimeLeft>Time left</UIRethemedNotifications_ConditionLine_TimeLeft>
+  <UIRethemedNotifications_ConditionLine_TimeLeftNote>Shrinks as it nears its end</UIRethemedNotifications_ConditionLine_TimeLeftNote>
+  <UIRethemedNotifications_ConditionLine_SinceStarted>Days since started</UIRethemedNotifications_ConditionLine_SinceStarted>
+  <UIRethemedNotifications_ConditionLine_SinceStartedNote>Grows the longer it lasts</UIRethemedNotifications_ConditionLine_SinceStartedNote>
+  <UIRethemedNotifications_Settings_FoodReadout>Days of food</UIRethemedNotifications_Settings_FoodReadout>
+  <UIRethemedNotifications_Settings_FoodReadoutTip>A row showing how many days your stored food lasts. Yellow under {0} days, red under {1}.</UIRethemedNotifications_Settings_FoodReadoutTip>
+  <UIRethemedNotifications_Settings_FoodReadoutSummary>Days of food</UIRethemedNotifications_Settings_FoodReadoutSummary>
+  <UIRethemedNotifications_FoodDays>{0} days of food</UIRethemedNotifications_FoodDays>
+  <UIRethemedNotifications_FoodOneDay>1 day of food</UIRethemedNotifications_FoodOneDay>
+  <UIRethemedNotifications_FoodTitle>Days of food</UIRethemedNotifications_FoodTitle>
+  <UIRethemedNotifications_FoodTip>{0} nutrition of food in storage that people can eat, and {1} people here eating {2} a day between them, so it lasts about {3} days.</UIRethemedNotifications_FoodTip>
+  <UIRethemedNotifications_FoodTipCounted>The food is what the resource list counts: what's in a stockpile or other storage, with raw food counted as it is rather than as the meals it would make. The people are the colonists, slaves and prisoners on this map, each eating as they do now, so genes, traits, illness and beds count. Animals aren't counted.</UIRethemedNotifications_FoodTipCounted>
+  <UIRethemedNotifications_FoodTipColours>Yellow under {0} days, red under {1}.</UIRethemedNotifications_FoodTipColours>
+  <UIRethemedNotifications_Settings_DueSoonCard>Due Soon reminders</UIRethemedNotifications_Settings_DueSoonCard>
+  <UIRethemedNotifications_Settings_DueSoonSummary>{0} ahead</UIRethemedNotifications_Settings_DueSoonSummary>
+  <UIRethemedNotifications_Settings_DueSoonOff>Off</UIRethemedNotifications_Settings_DueSoonOff>
+  <UIRethemedNotifications_Settings_DueSoon>Show reminders</UIRethemedNotifications_Settings_DueSoon>
+  <UIRethemedNotifications_Settings_DueSoonTip>A row for each Calendar date coming up soon, like a quest deadline or a trade ship leaving.</UIRethemedNotifications_Settings_DueSoonTip>
+  <UIRethemedNotifications_Settings_DueSoonAheadTip>How long before a date its reminder shows. Default is {0}.</UIRethemedNotifications_Settings_DueSoonAheadTip>
+  <UIRethemedNotifications_Settings_DueSoonKinds>Kinds of date</UIRethemedNotifications_Settings_DueSoonKinds>
+  <UIRethemedNotifications_Settings_DueSoonKindsHint>Which kinds of date get reminders.</UIRethemedNotifications_Settings_DueSoonKindsHint>
+  <UIRethemedNotifications_Settings_DueSoonResetKinds>Reset kinds</UIRethemedNotifications_Settings_DueSoonResetKinds>
+  <UIRethemedNotifications_Settings_DueSoonResetKindsTip>Back to the defaults.</UIRethemedNotifications_Settings_DueSoonResetKindsTip>
+  <UIRethemedNotifications_Settings_DueSoonResetKindsConfirm>Reset the kinds of date?</UIRethemedNotifications_Settings_DueSoonResetKindsConfirm>
+  <UIRethemedNotifications_Settings_DueSoonKindsAtDefault>Nothing to reset.</UIRethemedNotifications_Settings_DueSoonKindsAtDefault>
+  <UIRethemedNotifications_DueSoon_Row>{0} · {1}</UIRethemedNotifications_DueSoon_Row>
+  <UIRethemedNotifications_DueSoon_Due>{0}: due {1}.</UIRethemedNotifications_DueSoon_Due>
+  <UIRethemedNotifications_DueSoon_More>{0} more due soon</UIRethemedNotifications_DueSoon_More>
+  <UIRethemedNotifications_DueSoon_MoreTip>Also coming up within {0}:</UIRethemedNotifications_DueSoon_MoreTip>
+  <UIRethemedNotifications_DueSoon_MoreClick>Click to open the Calendar.</UIRethemedNotifications_DueSoon_MoreClick>
+  <UIRethemedNotifications_DueSoon_Now>now</UIRethemedNotifications_DueSoon_Now>
+  <UIRethemedNotifications_Settings_RowIcons>Row icons</UIRethemedNotifications_Settings_RowIcons>
+  <UIRethemedNotifications_Settings_RowIconsTip>Which end of the slim rows the icon sits at.</UIRethemedNotifications_Settings_RowIconsTip>
+  <UIRethemedNotifications_Settings_Order>Order</UIRethemedNotifications_Settings_Order>
+  <UIRethemedNotifications_Settings_OrderHint>Top to bottom on the screen.</UIRethemedNotifications_Settings_OrderHint>
+  <UIRethemedNotifications_Settings_ResetOrder>Reset order</UIRethemedNotifications_Settings_ResetOrder>
+  <UIRethemedNotifications_Settings_ResetOrderTip>Back to the position's own order.</UIRethemedNotifications_Settings_ResetOrderTip>
+  <UIRethemedNotifications_Settings_OrderAtDefault>Nothing to reset.</UIRethemedNotifications_Settings_OrderAtDefault>
+  <UIRethemedNotifications_Settings_ResetOrderConfirm>Reset the order?</UIRethemedNotifications_Settings_ResetOrderConfirm>
+  <UIRethemedNotifications_Settings_LetterTime>Show arrival time</UIRethemedNotifications_Settings_LetterTime>
+  <UIRethemedNotifications_Settings_LetterTimeTip>Each letter shows the time it came in its corner.</UIRethemedNotifications_Settings_LetterTimeTip>
+  <UIRethemedNotifications_Settings_LetterTimeSummary>Times shown</UIRethemedNotifications_Settings_LetterTimeSummary>
+  <UIRethemedNotifications_Settings_CloseAll>Close all button</UIRethemedNotifications_Settings_CloseAll>
+  <UIRethemedNotifications_Settings_CloseAllTip>An X on the Letters heading that closes every letter. They stay in the History tab.</UIRethemedNotifications_Settings_CloseAllTip>
+  <UIRethemedNotifications_Settings_CloseAllSummary>Close all</UIRethemedNotifications_Settings_CloseAllSummary>
+  <UIRethemedNotifications_Letter_Hour>{0}h</UIRethemedNotifications_Letter_Hour>
+  <UIRethemedNotifications_Letter_DayHour>{0} {1}, {2}h</UIRethemedNotifications_Letter_DayHour>
+  <UIRethemedNotifications_RowIcons_Left>Left</UIRethemedNotifications_RowIcons_Left>
+  <UIRethemedNotifications_RowIcons_LeftNote>Text lines up on the left</UIRethemedNotifications_RowIcons_LeftNote>
+  <UIRethemedNotifications_RowIcons_Right>Right</UIRethemedNotifications_RowIcons_Right>
+  <UIRethemedNotifications_RowIcons_RightNote>Text lines up on the right</UIRethemedNotifications_RowIcons_RightNote>
+  <UIRethemedNotifications_Settings_Alerts>Alerts</UIRethemedNotifications_Settings_Alerts>
+  <UIRethemedNotifications_Settings_AlertsTip>Alerts become slim rows, coloured by how urgent they are. Right click one to snooze or hide it.</UIRethemedNotifications_Settings_AlertsTip>
+  <UIRethemedNotifications_Settings_RightClick>Right click</UIRethemedNotifications_Settings_RightClick>
+  <UIRethemedNotifications_Settings_RightClickTip>What right clicking an alert does.</UIRethemedNotifications_Settings_RightClickTip>
+  <UIRethemedNotifications_RightClick_Menu>Opens its menu</UIRethemedNotifications_RightClick_Menu>
+  <UIRethemedNotifications_RightClick_Snooze>Snoozes it</UIRethemedNotifications_RightClick_Snooze>
+  <UIRethemedNotifications_RightClick_Hide>Hides it for good</UIRethemedNotifications_RightClick_Hide>
+  <UIRethemedNotifications_Settings_SnoozeLengthTip>How long a snoozed alert stays away. Default is {0}.</UIRethemedNotifications_Settings_SnoozeLengthTip>
+  <UIRethemedNotifications_InGameHour>1 in-game hour</UIRethemedNotifications_InGameHour>
+  <UIRethemedNotifications_InGameHours>{0} in-game hours</UIRethemedNotifications_InGameHours>
+  <UIRethemedNotifications_InGameDay>1 in-game day</UIRethemedNotifications_InGameDay>
+  <UIRethemedNotifications_InGameDays>{0} in-game days</UIRethemedNotifications_InGameDays>
+  <UIRethemedNotifications_Settings_HiddenAlerts>Hidden alerts ({0})</UIRethemedNotifications_Settings_HiddenAlerts>
+  <UIRethemedNotifications_Settings_HiddenAlertsHint>Alerts you've hidden for good.</UIRethemedNotifications_Settings_HiddenAlertsHint>
+  <UIRethemedNotifications_Settings_ShowAgain>Show again</UIRethemedNotifications_Settings_ShowAgain>
+  <UIRethemedNotifications_Settings_ShowAll>Show all again</UIRethemedNotifications_Settings_ShowAll>
+  <UIRethemedNotifications_Settings_ConfirmShowAll>Show all {0} hidden alerts again?</UIRethemedNotifications_Settings_ConfirmShowAll>
+  <UIRethemedNotifications_Settings_NoneHidden>No alerts are hidden.</UIRethemedNotifications_Settings_NoneHidden>
+  <UIRethemedNotifications_Settings_WakeAll>Wake snoozed ({0})</UIRethemedNotifications_Settings_WakeAll>
+  <UIRethemedNotifications_Settings_WakeAllTip>Bring back every snoozed alert now.</UIRethemedNotifications_Settings_WakeAllTip>
+  <UIRethemedNotifications_Settings_WakeAllNoGame>Load a game to wake its snoozed alerts.</UIRethemedNotifications_Settings_WakeAllNoGame>
+  <UIRethemedNotifications_Menu_GoTo>Go to</UIRethemedNotifications_Menu_GoTo>
+  <UIRethemedNotifications_Menu_JumpTo>Jump to it</UIRethemedNotifications_Menu_JumpTo>
+  <UIRethemedNotifications_Menu_Next>Jump to the next one</UIRethemedNotifications_Menu_Next>
+  <UIRethemedNotifications_Menu_Previous>Back to the one before</UIRethemedNotifications_Menu_Previous>
+  <UIRethemedNotifications_Menu_PutAway>Put it away</UIRethemedNotifications_Menu_PutAway>
+  <UIRethemedNotifications_Menu_Snooze>Snooze for {0}</UIRethemedNotifications_Menu_Snooze>
+  <UIRethemedNotifications_Menu_SnoozeNote>Comes back after that, or sooner if it clears</UIRethemedNotifications_Menu_SnoozeNote>
+  <UIRethemedNotifications_Menu_SnoozeTip>Hides this alert for {0}, which waits while the game is paused; then it comes back. If the problem clears before then, the snooze ends, so you'll see it the next time it starts. Set how long in the mod settings.</UIRethemedNotifications_Menu_SnoozeTip>
+  <UIRethemedNotifications_Menu_Hide>Hide for good</UIRethemedNotifications_Menu_Hide>
+  <UIRethemedNotifications_Menu_HideNote>In every save, until you show it again</UIRethemedNotifications_Menu_HideNote>
+  <UIRethemedNotifications_Menu_HideTip>Never show this alert again, in any save. Bring it back under Hidden alerts in the mod settings.</UIRethemedNotifications_Menu_HideTip>
+  <UIRethemedNotifications_Snoozed>Snoozed "{0}" for {1}.</UIRethemedNotifications_Snoozed>
+  <UIRethemedNotifications_HiddenForGood>Hid "{0}" for good. Bring it back in the mod settings.</UIRethemedNotifications_HiddenForGood>
+  <UIRethemedNotifications_Settings_Calendar>Calendar tab</UIRethemedNotifications_Settings_Calendar>
+  <UIRethemedNotifications_Settings_CalendarTip>A Calendar button on the bottom bar showing what's coming up.</UIRethemedNotifications_Settings_CalendarTip>
+  <UIRethemedNotifications_Settings_Messages>Messages</UIRethemedNotifications_Settings_Messages>
+  <UIRethemedNotifications_Settings_MessagesTip>Messages in the top left become slim rows with an icon for the kind. Clicks work as before.</UIRethemedNotifications_Settings_MessagesTip>
+  <UIRethemedNotifications_Settings_MessagesWithAlerts>Messages with alerts</UIRethemedNotifications_Settings_MessagesWithAlerts>
+  <UIRethemedNotifications_Settings_MessagesWithAlertsTip>Shows messages with the alerts, not in the top left where they can cover the colonist bar. Long ones wrap onto more lines. Needs the Alerts switch.</UIRethemedNotifications_Settings_MessagesWithAlertsTip>
+  <UIRethemedNotifications_Settings_MessagesWithAlertsOff>The alerts aren't themed, so messages stay in the top left.</UIRethemedNotifications_Settings_MessagesWithAlertsOff>
+  <UIRethemedNotifications_Settings_MessagesWithAlertsSummary>With the alerts</UIRethemedNotifications_Settings_MessagesWithAlertsSummary>
+  <UIRethemedNotifications_Settings_MessagesTopLeftSummary>Top left</UIRethemedNotifications_Settings_MessagesTopLeftSummary>
+  <UIRethemedNotifications_Settings_Style>Style</UIRethemedNotifications_Settings_Style>
+  <UIRethemedNotifications_Settings_Position>Position</UIRethemedNotifications_Settings_Position>
+  <UIRethemedNotifications_Settings_PositionTip>Where the letters, alerts and events sit. They always stay above the command buttons.</UIRethemedNotifications_Settings_PositionTip>
+  <UIRethemedNotifications_Position_TopRight>Top right</UIRethemedNotifications_Position_TopRight>
+  <UIRethemedNotifications_Position_MiddleRight>Middle right</UIRethemedNotifications_Position_MiddleRight>
+  <UIRethemedNotifications_Position_BottomRight>Bottom right (vanilla)</UIRethemedNotifications_Position_BottomRight>
+  <UIRethemedNotifications_Position_TopLeft>Top left</UIRethemedNotifications_Position_TopLeft>
+  <UIRethemedNotifications_Position_MiddleLeft>Middle left</UIRethemedNotifications_Position_MiddleLeft>
+  <UIRethemedNotifications_Position_BottomLeft>Bottom left</UIRethemedNotifications_Position_BottomLeft>
+  <UIRethemedNotifications_Part_Letters>The themed letters</UIRethemedNotifications_Part_Letters>
+  <UIRethemedNotifications_Part_Conditions>The themed game conditions</UIRethemedNotifications_Part_Conditions>
+  <UIRethemedNotifications_Part_Alerts>The themed alerts</UIRethemedNotifications_Part_Alerts>
+  <UIRethemedNotifications_Part_Position>The notifications' position setting</UIRethemedNotifications_Part_Position>
+  <UIRethemedNotifications_Part_Calendar>The Calendar</UIRethemedNotifications_Part_Calendar>
+  <UIRethemedNotifications_Part_Messages>The themed messages</UIRethemedNotifications_Part_Messages>
+  <UIRethemedNotifications_Calendar>Calendar</UIRethemedNotifications_Calendar>
+  <UIRethemedNotifications_Calendar_Today>Today</UIRethemedNotifications_Calendar_Today>
+  <UIRethemedNotifications_Calendar_TodayTip>Dates showing today.</UIRethemedNotifications_Calendar_TodayTip>
+  <UIRethemedNotifications_Calendar_Tomorrow>Tomorrow</UIRethemedNotifications_Calendar_Tomorrow>
+  <UIRethemedNotifications_Calendar_Soon>Soon</UIRethemedNotifications_Calendar_Soon>
+  <UIRethemedNotifications_Calendar_SoonTip>Dates showing in the next {0} days, after today.</UIRethemedNotifications_Calendar_SoonTip>
+  <UIRethemedNotifications_Calendar_InRange>In this range</UIRethemedNotifications_Calendar_InRange>
+  <UIRethemedNotifications_Calendar_InRangeTip>Every date showing on the days on screen.</UIRethemedNotifications_Calendar_InRangeTip>
+  <UIRethemedNotifications_Calendar_Range>Range</UIRethemedNotifications_Calendar_Range>
+  <UIRethemedNotifications_Calendar_Kinds>Kinds</UIRethemedNotifications_Calendar_Kinds>
+  <UIRethemedNotifications_Calendar_Range_Week>This week</UIRethemedNotifications_Calendar_Range_Week>
+  <UIRethemedNotifications_Calendar_Range_WeekTip>The {0} days around today, a row of the quadrum. RimWorld has no weeks of its own. The number is how many dates are left in it.</UIRethemedNotifications_Calendar_Range_WeekTip>
+  <UIRethemedNotifications_Calendar_Range_Quadrum>This quadrum</UIRethemedNotifications_Calendar_Range_Quadrum>
+  <UIRethemedNotifications_Calendar_Range_QuadrumTip>This quadrum's {0} days, RimWorld's month. The number is how many dates are left in it.</UIRethemedNotifications_Calendar_Range_QuadrumTip>
+  <UIRethemedNotifications_Calendar_Range_Year>This year</UIRethemedNotifications_Calendar_Range_Year>
+  <UIRethemedNotifications_Calendar_Range_YearTip>This year's {0} days, a row for each quadrum. The number is how many dates are left in it.</UIRethemedNotifications_Calendar_Range_YearTip>
+  <UIRethemedNotifications_Calendar_Range_TwoYears>Next 2 years</UIRethemedNotifications_Calendar_Range_TwoYears>
+  <UIRethemedNotifications_Calendar_Range_TwoYearsTip>The next 2 years from this quadrum on, a row for each quadrum. The number is how many dates they hold.</UIRethemedNotifications_Calendar_Range_TwoYearsTip>
+  <UIRethemedNotifications_Calendar_Title_Year>Year {0}</UIRethemedNotifications_Calendar_Title_Year>
+  <UIRethemedNotifications_Calendar_Title_Years>Years {0} to {1}</UIRethemedNotifications_Calendar_Title_Years>
+  <UIRethemedNotifications_Calendar_Title_Span>{0} to {1}</UIRethemedNotifications_Calendar_Title_Span>
+  <UIRethemedNotifications_Calendar_ShortDay>{0} {1}</UIRethemedNotifications_Calendar_ShortDay>
+  <UIRethemedNotifications_Calendar_ComingUp>Coming up</UIRethemedNotifications_Calendar_ComingUp>
+  <UIRethemedNotifications_Calendar_Filters>Filters</UIRethemedNotifications_Calendar_Filters>
+  <UIRethemedNotifications_Calendar_FiltersReset>Reset filters</UIRethemedNotifications_Calendar_FiltersReset>
+  <UIRethemedNotifications_Calendar_FiltersResetTip>Show every kind of date again, over this quadrum.</UIRethemedNotifications_Calendar_FiltersResetTip>
+  <UIRethemedNotifications_Calendar_FilterCountTip>The number is how many dates it has on the days on screen. Click to show only these; with none picked, everything shows.</UIRethemedNotifications_Calendar_FilterCountTip>
+  <UIRethemedNotifications_Calendar_QuadrumYear>{0} {1}</UIRethemedNotifications_Calendar_QuadrumYear>
+  <UIRethemedNotifications_Calendar_Next>Later</UIRethemedNotifications_Calendar_Next>
+  <UIRethemedNotifications_Calendar_NextNone>The Calendar looks {0} years ahead.</UIRethemedNotifications_Calendar_NextNone>
+  <UIRethemedNotifications_Calendar_Previous>Earlier</UIRethemedNotifications_Calendar_Previous>
+  <UIRethemedNotifications_Calendar_PreviousNone>The Calendar only looks ahead.</UIRethemedNotifications_Calendar_PreviousNone>
+  <UIRethemedNotifications_Calendar_BackToTodayTip>Back to the days around today and the list of what's coming up.</UIRethemedNotifications_Calendar_BackToTodayTip>
+  <UIRethemedNotifications_Calendar_ClearDay>Show everything</UIRethemedNotifications_Calendar_ClearDay>
+  <UIRethemedNotifications_Calendar_ClearDayTip>Back to the list of what's coming up.</UIRethemedNotifications_Calendar_ClearDayTip>
+  <UIRethemedNotifications_Calendar_More>+{0} more</UIRethemedNotifications_Calendar_More>
+  <UIRethemedNotifications_Calendar_DayEmpty>Nothing on this day.</UIRethemedNotifications_Calendar_DayEmpty>
+  <UIRethemedNotifications_Calendar_NothingAhead>Nothing in this range.</UIRethemedNotifications_Calendar_NothingAhead>
+  <UIRethemedNotifications_Calendar_ClickTip>Click to go to it.</UIRethemedNotifications_Calendar_ClickTip>
+  <UIRethemedNotifications_Calendar_In>in {0}</UIRethemedNotifications_Calendar_In>
+  <UIRethemedNotifications_Calendar_Now>any time now</UIRethemedNotifications_Calendar_Now>
+  <UIRethemedNotifications_Calendar_Ends>{0} ends</UIRethemedNotifications_Calendar_Ends>
+  <UIRethemedNotifications_Calendar_Birthday>{0} turns {1}</UIRethemedNotifications_Calendar_Birthday>
+  <UIRethemedNotifications_Calendar_BirthdayGrowth>{0} turns {1}: growth moment</UIRethemedNotifications_Calendar_BirthdayGrowth>
+  <UIRethemedNotifications_Calendar_BirthdayAdult>{0} turns {1}: becomes an adult</UIRethemedNotifications_Calendar_BirthdayAdult>
+  <UIRethemedNotifications_Calendar_BirthdayTip>Birthdays go by biological age, as the game's birthday letters do, so the date can differ from the birth date in their bio. Children age faster than adults, by the storyteller's difficulty settings, and have several birthdays a year.</UIRethemedNotifications_Calendar_BirthdayTip>
+  <UIRethemedNotifications_Calendar_RitualTip>The date of {0}, held once a year.</UIRethemedNotifications_Calendar_RitualTip>
+  <UIRethemedNotifications_Calendar_RitualEnds>{0}: last chance</UIRethemedNotifications_Calendar_RitualEnds>
+  <UIRethemedNotifications_Calendar_RitualEndsTip>The opportunity to hold {0} runs out.</UIRethemedNotifications_Calendar_RitualEndsTip>
+  <UIRethemedNotifications_Calendar_OfferEnds>Offer ends: {0}</UIRethemedNotifications_Calendar_OfferEnds>
+  <UIRethemedNotifications_Calendar_Due>{0}: baby due</UIRethemedNotifications_Calendar_Due>
+  <UIRethemedNotifications_Calendar_DueTip>At the speed the pregnancy is going now. It moves with how well the mother is fed.</UIRethemedNotifications_Calendar_DueTip>
+  <UIRethemedNotifications_Calendar_WearsOff>{0}: {1} ends</UIRethemedNotifications_Calendar_WearsOff>
+  <UIRethemedNotifications_Calendar_InspirationEnds>{0}: {1} ends</UIRethemedNotifications_Calendar_InspirationEnds>
+  <UIRethemedNotifications_Calendar_PawnThing>{0}: {1}</UIRethemedNotifications_Calendar_PawnThing>
+  <UIRethemedNotifications_Calendar_ShipLeaves>{0} leaves</UIRethemedNotifications_Calendar_ShipLeaves>
+  <UIRethemedNotifications_Calendar_ShipLeavesTip>Trade with it over a comms console before it leaves comms range.</UIRethemedNotifications_Calendar_ShipLeavesTip>
+  <UIRethemedNotifications_Calendar_PlaceEnds>{0} goes away</UIRethemedNotifications_Calendar_PlaceEnds>
+  <UIRethemedNotifications_Calendar_PlaceRaid>Raids from {0}</UIRethemedNotifications_Calendar_PlaceRaid>
+  <UIRethemedNotifications_Calendar_PlaceHostile>{0}: faction turns hostile</UIRethemedNotifications_Calendar_PlaceHostile>
+  <UIRethemedNotifications_Calendar_PermitReady>{0}: {1} ready</UIRethemedNotifications_Calendar_PermitReady>
+  <UIRethemedNotifications_Calendar_GravshipReady>Gravship ready</UIRethemedNotifications_Calendar_GravshipReady>
+  <UIRethemedNotifications_Calendar_GravshipReadyTip>The gravship's engine has cooled down and it can launch again.</UIRethemedNotifications_Calendar_GravshipReadyTip>
+  <UIRethemedNotifications_Settings_DueSoonAheadName>Remind me ahead</UIRethemedNotifications_Settings_DueSoonAheadName>
+  <UIRethemedNotifications_Settings_SnoozeLengthName>Snooze alerts for</UIRethemedNotifications_Settings_SnoozeLengthName>
+  <UIRethemedNotifications_Settings_CalendarTab>Calendar tab</UIRethemedNotifications_Settings_CalendarTab>
+  <UIRethemedNotifications_Settings_CalendarOpacity>Background opacity</UIRethemedNotifications_Settings_CalendarOpacity>
+  <UIRethemedNotifications_Settings_CalendarOpacityTip>How see-through the Calendar's background is. What's on it stays solid.</UIRethemedNotifications_Settings_CalendarOpacityTip>
+  <UIRethemedNotifications_Calendar_FiltersFoldedTip>Filters are narrowing the Calendar to {0} dates. Click to open.</UIRethemedNotifications_Calendar_FiltersFoldedTip>
+  <UIRethemedNotifications_Settings_CalendarKinds>Kinds of date</UIRethemedNotifications_Settings_CalendarKinds>
+  <UIRethemedNotifications_Settings_CalendarKindsHint>What the Calendar shows. A kind that's off never reminds you.</UIRethemedNotifications_Settings_CalendarKindsHint>
+</LanguageData>

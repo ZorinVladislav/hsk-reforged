@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Main Bar's tab on UI Rethemed - Core's settings page. On it, players can give the
+  bar, its flyouts and the menu colours of their own for any of the theme's colours (no
+  <coreColors>, so all of them), and pick the colours below, which the theme has none of.
+
+  The seasons are fixed colours (RRGGBB), as a season's colour means that season, not a state: they
+  stay as they are whatever palette is picked, until a player picks one here. The mod reads them by
+  <key> (MainBarColors in its code), so another mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedMainBar_Theme</defName>
+    <label>main bar</label>
+    <description>The bottom bar, its readouts and flyouts, and the menu.</description>
+    <mod>LazyFridayStudio.UIRethemed.MainBar</mod>
+    <icon>frame-corners</icon>
+    <order>10</order>
+    <colors>
+      <li>
+        <key>buttonName</key>
+        <label>button names</label>
+        <description>The bar's button names while their tab is shut, and the letters on a button with no icon. Also the bar's icons from UI Rethemed - Core, its own and those picked, shut or open. Vanilla's own grey to begin with.</description>
+        <group>Bar</group>
+        <color>A9A9A9</color>
+      </li>
+      <li>
+        <key>spring</key>
+        <label>spring</label>
+        <description>Spring's stretch of the year on the date card.</description>
+        <group>Seasons</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>summer</key>
+        <label>summer</label>
+        <description>Summer's stretch of the year on the date card, permanent summer's too.</description>
+        <group>Seasons</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>fall</key>
+        <label>fall</label>
+        <description>Fall's stretch of the year on the date card.</description>
+        <group>Seasons</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>winter</key>
+        <label>winter</label>
+        <description>Winter's stretch of the year on the date card, permanent winter's too.</description>
+        <group>Seasons</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>springName</key>
+        <label>spring's name</label>
+        <description>Spring's quadrum and season names, on the date readout and its card.</description>
+        <group>Season names</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>summerName</key>
+        <label>summer's name</label>
+        <description>Summer's quadrum and season names, on the date readout and its card.</description>
+        <group>Season names</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>fallName</key>
+        <label>fall's name</label>
+        <description>Fall's quadrum and season names, on the date readout and its card.</description>
+        <group>Season names</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>winterName</key>
+        <label>winter's name</label>
+        <description>Winter's quadrum and season names, on the date readout and its card.</description>
+        <group>Season names</group>
+        <color>9FD3FF</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. -->
+    <patterns>
+      <li>
+        <key>selectedButton</key>
+        <label>selected button</label>
+        <description>The pattern on the selected button (the tab that's open), on the bar and in groups.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>menu</key>
+        <label>menu</label>
+        <description>The pattern on the menu's title bar.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

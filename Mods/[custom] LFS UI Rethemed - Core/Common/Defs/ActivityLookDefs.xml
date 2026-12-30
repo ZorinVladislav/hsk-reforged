@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What a pawn is doing, as a kind with a colour and an icon (UIRethemed.Core.ActivityLookDef, read with
+  ActivityLookDef.For): Colonist Card's activity row and Colonist Portrait's activity square. Each def
+  is a colour (red, green, blue from 0 to 255), the icon on its square (iconPath, a texture path) and
+  what falls under it: jobs and mental states by defName, and these states:
+    Recovering (in a bed while downed, or in a medical bed), Downed (anywhere else),
+    AggroMentalState, MentalState (any other), Burning, Drafted, Asleep,
+    Recreation (any recreation job), Work (any job from a work type), Idle (anything else).
+  The first that applies wins, in this order: Recovering, Downed, the pawn's mental state (by name,
+  then AggroMentalState or MentalState), Burning, its job (by name), Drafted, Asleep, Recreation,
+  Work, Idle. A job or mental state listed under two defs takes the later one.
+  Names of jobs and mental states that aren't loaded (another DLC's, a mod's) are fine. A kind means
+  the same whatever the palette, so its colour is fixed (the style guide's section 3).
+-->
+<Defs>
+
+  <!--
+    Downed anywhere but a bed, needing rescue: the game's alert says so in those words. A kind of its
+    own rather than danger, whose swords left players asking what the danger was. In a bed it's recovering.
+  -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityDowned</defName>
+    <label>downed</label>
+    <color>(172, 58, 44)</color>
+    <iconPath>UIRethemedCore/Phosphor/lifebuoy</iconPath>
+    <states>
+      <li>Downed</li>
+    </states>
+    <jobs>
+      <li>Wait_Downed</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Bad: fighting, fleeing, burning, breaking violently. -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityDanger</defName>
+    <label>danger</label>
+    <color>(172, 58, 44)</color>
+    <iconPath>UIRethemedCore/Events/Swords</iconPath>
+    <states>
+      <li>AggroMentalState</li>
+      <li>Burning</li>
+    </states>
+    <mentalStates>
+      <li>PanicFlee</li>
+      <li>PanicFleeFire</li>
+      <li>Terror</li>
+      <li>TerrifyingHallucinations</li>
+      <li>FireStartingSpree</li>
+      <li>Jailbreaker</li>
+      <li>EntityLiberator</li>
+      <li>Rebellion</li>
+      <li>SadisticRage</li>
+      <li>HumanityBreak</li>
+    </mentalStates>
+    <jobs>
+      <li>AttackMelee</li>
+      <li>AttackStatic</li>
+      <li>SocialFight</li>
+      <li>Flee</li>
+      <li>ExitMapFlying</li>
+      <li>ExtinguishSelf</li>
+      <li>Kidnap</li>
+      <li>Steal</li>
+      <li>SelfDetonate</li>
+      <li>RevenantAttack</li>
+      <li>UnnaturalCorpseAttack</li>
+      <li>UnnaturalCorpseSkip</li>
+      <li>ChimeraSwitchToAttackMode</li>
+      <li>SmashThing</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Could lead to bad: cowering, seeking safety, other mental breaks, trouble-making. -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityWarning</defName>
+    <label>warning</label>
+    <color>(172, 151, 44)</color>
+    <iconPath>UIRethemedCore/Events/Warning</iconPath>
+    <states>
+      <li>MentalState</li>
+    </states>
+    <jobs>
+      <li>FleeAndCower</li>
+      <li>FleeAndCowerShort</li>
+      <li>GotoSafeTemperature</li>
+      <li>Wait_SafeTemperature</li>
+      <li>GotoOxygenatedArea</li>
+      <li>Vomit</li>
+      <li>BeatFire</li>
+      <li>ExtinguishFiresNearby</li>
+      <li>Insult</li>
+      <li>InducePrisonerToEscape</li>
+      <li>InduceSlaveToRebel</li>
+      <li>Ignite</li>
+      <li>HateChanting</li>
+      <li>RevenantEscape</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Drafted, and standing guard. -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityDrafted</defName>
+    <label>drafted</label>
+    <color>(255, 174, 19)</color>
+    <iconPath>UIRethemedCore/Events/Shield</iconPath>
+    <states>
+      <li>Drafted</li>
+    </states>
+    <jobs>
+      <li>Wait_Combat</li>
+      <li>ManTurret</li>
+      <li>GotoPatrolDest</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Sleeping, resting, charging, dormant. -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityRest</defName>
+    <label>rest</label>
+    <color>(44, 122, 172)</color>
+    <iconPath>UIRethemedCore/Events/Moon</iconPath>
+    <states>
+      <li>Asleep</li>
+    </states>
+    <jobs>
+      <li>LayDown</li>
+      <li>LayDownAwake</li>
+      <li>LayDownResting</li>
+      <li>Wait_Asleep</li>
+      <li>Wait_AsleepDormancy</li>
+      <li>Wait_WithSleeping</li>
+      <li>Deathrest</li>
+      <li>MechCharge</li>
+      <li>SelfShutdown</li>
+      <li>RevenantSleep</li>
+      <li>ActivityDormant</li>
+      <li>EntityGoPassive</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!--
+    Recovering: in a bed while downed, or in a medical bed, whatever still threatens them, as they're
+    being cared for (a mod showing it says what threatens them in words of its own). A heartbeat in
+    health's rose, as UI Rethemed - Inspector Tabs marks recovery with a heart and UI Rethemed - Info
+    Card's health is rose.
+  -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityRecovering</defName>
+    <label>recovering</label>
+    <color>(196, 80, 143)</color>
+    <iconPath>UIRethemedCore/Phosphor/heartbeat</iconPath>
+    <states>
+      <li>Recovering</li>
+    </states>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Recreation and socialising. Any recreation job not listed here falls under it too. -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityRecreation</defName>
+    <label>recreation</label>
+    <color>(142, 92, 194)</color>
+    <iconPath>UIRethemedCore/Events/Star</iconPath>
+    <states>
+      <li>Recreation</li>
+    </states>
+    <jobs>
+      <li>SocialRelax</li>
+      <li>StandAndBeSociallyActive</li>
+      <li>GotoAndBeSociallyActive</li>
+      <li>SpectateCeremony</li>
+      <li>Dance</li>
+      <li>Skydreaming</li>
+      <li>NatureRunning</li>
+      <li>BabyPlay</li>
+      <li>PlayStatic</li>
+      <li>PlayWalking</li>
+      <li>PlayToys</li>
+      <li>GoldenCubePlay</li>
+      <li>Lovin</li>
+      <li>Nuzzle</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Eating and feeding. -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityEating</defName>
+    <label>eating</label>
+    <color>(44, 172, 154)</color>
+    <iconPath>UIRethemedCore/Events/Cutlery</iconPath>
+    <jobs>
+      <li>Ingest</li>
+      <li>EatAtCannibalPlatter</li>
+      <li>BabySuckle</li>
+      <li>PrisonerBloodfeed</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Any job from a work type: building, hauling, doctoring, research, crafting... -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityWork</defName>
+    <label>work</label>
+    <color>(44, 172, 65)</color>
+    <iconPath>UIRethemedCore/Events/Hammer</iconPath>
+    <states>
+      <li>Work</li>
+    </states>
+  </UIRethemed.Core.ActivityLookDef>
+
+  <!-- Standing about, wandering, anything else. -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedCore_ActivityIdle</defName>
+    <label>idle</label>
+    <color>(138, 138, 138)</color>
+    <iconPath>UIRethemedCore/Events/Person</iconPath>
+    <states>
+      <li>Idle</li>
+    </states>
+    <jobs>
+      <li>Wait</li>
+      <li>Wait_Wander</li>
+      <li>GotoWander</li>
+      <li>Wait_MaintainPosture</li>
+      <li>StandAndStare</li>
+      <li>IdleWhileDespawned</li>
+    </jobs>
+  </UIRethemed.Core.ActivityLookDef>
+
+</Defs>

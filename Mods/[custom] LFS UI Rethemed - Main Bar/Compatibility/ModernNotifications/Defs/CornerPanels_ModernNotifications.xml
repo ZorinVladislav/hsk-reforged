@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modern Notifications (astryl.ModernNotifications) draws its own bottom-right panel; with this
+     ticked it keeps the corner while the controls are in the bar. Its own on/off for the panel is
+     the "Bottom-right panel" tick in its settings. -->
+<Defs>
+  <UIRethemed.MainBar.CornerPanelDef>
+    <defName>ModernNotifications_Panel</defName>
+    <label>Modern Notifications' panel</label>
+    <description>Keeps Modern Notifications' bottom-right panel in the corner with the controls in the bar. Hide the rows the bar already shows (play settings, time speeds, weather, date) in its Bottom-right panel settings.</description>
+    <icon>UIRethemedCore/Phosphor/bell</icon>
+    <panelOn>ModernNotifications.StyledWarningsMod:Settings.enablePanel</panelOn>
+  </UIRethemed.MainBar.CornerPanelDef>
+</Defs>

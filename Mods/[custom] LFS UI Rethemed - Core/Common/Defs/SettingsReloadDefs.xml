@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- What each UI Rethemed mod keeps from its settings, refreshed once they're loaded from a file while the game runs. -->
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Animals</defName>
+    <mod>LazyFridayStudio.UIRethemed.Animals</mod>
+    <refresh>
+      <li>UIRethemed.Animals.AnimalsData.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Architect</defName>
+    <mod>LazyFridayStudio.UIRethemed.Architect</mod>
+    <refresh>
+      <li>UIRethemed.Architect.MenuMirror.SetDirty</li>
+      <li>UIRethemed.Architect.ArchitectData.SetDirty</li>
+      <li>UIRethemed.Architect.ArchitectFilter.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Assign</defName>
+    <mod>LazyFridayStudio.UIRethemed.Assign</mod>
+    <refresh>
+      <li>UIRethemed.Assign.AssignTable.SetDirty</li>
+      <li>UIRethemed.Assign.PolicyPanel.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_ColonistPortrait</defName>
+    <mod>LazyFridayStudio.UIRethemed.ColonistPortrait</mod>
+    <refresh>
+      <li>UIRethemed.ColonistPortrait.ColonistGroups.Changed</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Factions</defName>
+    <mod>LazyFridayStudio.UIRethemed.Factions</mod>
+    <refresh>
+      <li>UIRethemed.Factions.FactionData.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Gizmos</defName>
+    <mod>LazyFridayStudio.UIRethemed.Gizmos</mod>
+    <refresh>
+      <li>UIRethemed.Gizmos.GizmoBars.Forget</li>
+      <li>UIRethemed.Gizmos.PlayerHotkeys.Changed</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_History</defName>
+    <mod>LazyFridayStudio.UIRethemed.History</mod>
+    <refresh>
+      <li>UIRethemed.History.WealthData.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Ideology</defName>
+    <mod>LazyFridayStudio.UIRethemed.Ideology</mod>
+    <refresh>
+      <li>UIRethemed.Ideology.IdeoData.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_MainBar</defName>
+    <mod>LazyFridayStudio.UIRethemed.MainBar</mod>
+    <refresh>
+      <li>UIRethemed.MainBar.ButtonOrder.Changed</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Quests</defName>
+    <mod>LazyFridayStudio.UIRethemed.Quests</mod>
+    <refresh>
+      <li>UIRethemed.Quests.QuestData.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Research</defName>
+    <mod>LazyFridayStudio.UIRethemed.Research</mod>
+    <refresh>
+      <li>UIRethemed.Research.ResearchData.TabsChanged</li>
+      <li>UIRethemed.Research.ResearchData.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Schedule</defName>
+    <mod>LazyFridayStudio.UIRethemed.Schedule</mod>
+    <refresh>
+      <li>UIRethemed.Schedule.Templates.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Wildlife</defName>
+    <mod>LazyFridayStudio.UIRethemed.Wildlife</mod>
+    <refresh>
+      <li>UIRethemed.Wildlife.WildlifeColumns.SetDirty</li>
+      <li>UIRethemed.Wildlife.WildlifeData.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+  <UIRethemed.Core.SettingsReloadDef>
+    <defName>UIRethemedCore_Reload_Work</defName>
+    <mod>LazyFridayStudio.UIRethemed.Work</mod>
+    <refresh>
+      <li>UIRethemed.Work.ColumnLayout.Changed</li>
+      <li>UIRethemed.Work.Templates.SetDirty</li>
+    </refresh>
+  </UIRethemed.Core.SettingsReloadDef>
+
+</Defs>

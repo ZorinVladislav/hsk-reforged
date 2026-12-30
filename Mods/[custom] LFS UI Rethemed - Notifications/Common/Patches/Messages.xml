@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What vanilla's message types mean, for the messages in the top-left corner: each row is tinted in
+  its kind's colour (or a colour of its own) with one small plain icon for what it is. A mod's
+  message type with no extension shows as neutral, blue with an "i"; it can set its own the same way.
+-->
+<Patch>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="ThreatBig"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Bad</kind>
+        <icon>UIRethemedCore/Phosphor/siren</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="ThreatSmall"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+        <icon>UIRethemedCore/Phosphor/warning</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="PawnDeath"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Bad</kind>
+        <icon>UIRethemedCore/Phosphor/skull</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="NegativeHealthEvent"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+        <icon>UIRethemedCore/Phosphor/first-aid</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="NegativeEvent" or defName="CautionInput"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+        <icon>UIRethemedCore/Phosphor/warning</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="NeutralEvent" or defName="SilentInput"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Neutral</kind>
+        <icon>UIRethemedCore/Phosphor/info</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="TaskCompletion" or defName="SituationResolved"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Good</kind>
+        <icon>UIRethemedCore/Phosphor/check</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="PositiveEvent"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Good</kind>
+        <icon>UIRethemedCore/Phosphor/check-circle</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- Something the player tried that the game won't do: not news, but a "no". -->
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/MessageTypeDef[defName="RejectInput"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Bad</kind>
+        <icon>UIRethemedCore/Phosphor/prohibit</icon>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

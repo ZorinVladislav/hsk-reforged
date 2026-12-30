@@ -1,0 +1,29 @@
+<loadFolders>
+    <v1.6>
+        <li>Common</li>
+        <li>Versions/1.6</li>
+        <li IfModActive="luved.animaltraits">Compatibility/AnimalTraitsSystem</li>
+        <li IfModActive="vanillaexpanded.skills">Compatibility/VanillaSkillsExpanded</li>
+        <li IfModActive="SlimeSenpai.EndlessGrowth">Compatibility/EndlessGrowth</li>
+        <li IfModActive="DawnsGlow.qualcolor">Compatibility/QualityColors</li>
+        <li IfModActive="astryl.ItemizationOverhaulCore">Compatibility/ItemizationOverhaul</li>
+        <li IfModActive="Superniquito.TraitIcons">Compatibility/TraitIcons</li>
+        <li IfModActive="SmashPhil.VehicleFramework">Compatibility/VehicleFramework/1.6</li>
+        <li IfModActive="Dubwise.DubsBadHygiene">Compatibility/DubsBadHygiene</li>
+        <li IfModActive="Mlie.ExportAndImportModSettings">Compatibility/ExportAndImportModSettings</li>
+    </v1.6>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="luved.animaltraits">Compatibility/AnimalTraitsSystem</li>
+        <li IfModActive="vanillaexpanded.skills">Compatibility/VanillaSkillsExpanded</li>
+        <li IfModActive="SlimeSenpai.EndlessGrowth">Compatibility/EndlessGrowth</li>
+        <li IfModActive="DawnsGlow.qualcolor">Compatibility/QualityColors</li>
+        <li IfModActive="astryl.ItemizationOverhaulCore">Compatibility/ItemizationOverhaul</li>
+        <li IfModActive="Superniquito.TraitIcons">Compatibility/TraitIcons</li>
+        <li IfModActive="SmashPhil.VehicleFramework">Compatibility/VehicleFramework/1.7</li>
+        <li IfModActive="vanillaexpanded.ranching">Compatibility/VanillaRanchingExpanded</li>
+        <li IfModActive="Dubwise.DubsBadHygiene">Compatibility/DubsBadHygiene</li>
+        <li IfModActive="Mlie.ExportAndImportModSettings">Compatibility/ExportAndImportModSettings</li>
+    </v1.7>
+</loadFolders>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Endless Growth lets skills level past 20, up to the cap in its settings (100 to begin with).
+        Its cap is read here (UIRethemed.Core.SkillCapDef, Inspector Tabs' first), so every skill row
+        built on UI Rethemed - Core (SkillRow) fills its bar in proportion past 20, and a skill at 20
+        or past it still shows the experience towards its next level.
+    -->
+    <UIRethemed.Core.SkillCapDef>
+        <defName>UIRethemedCore_EndlessGrowthSkillCap</defName>
+        <mod>SlimeSenpai.EndlessGrowth</mod>
+        <maxLevel>SlimeSenpai.EndlessGrowth.EndlessGrowthMod.settings.maxLevel</maxLevel>
+    </UIRethemed.Core.SkillCapDef>
+</Defs>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Health icons (Inspector Tabs' Health tab): a condition's, on its row's square in the colour of how it
+       stands, and a body part's, by a tag it carries (the capacity it serves) or by its own defName. Named
+       by defName, so a DLC's are listed whether it's active or not. A mod gives its own the same way.
+       Conditions and body parts aren't found by name in other text (GameIcons.DefNamed). -->
+
+  <!-- Conditions -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Cold</defName><defType>HediffDef</defType><forDefs><li>Hypothermia</li><li>HypothermicSlowdown</li><li>CryptosleepSickness</li></forDefs><icon>thermometer-cold</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Heat</defName><defType>HediffDef</defType><forDefs><li>Heatstroke</li></forDefs><icon>thermometer-hot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Toxic</defName><defType>HediffDef</defType><forDefs><li>ToxicBuildup</li><li>ToxGasExposure</li><li>LungRotExposure</li><li>LungRot</li><li>PollutionStimulus</li></forDefs><icon>biohazard</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Hunger</defName><defType>HediffDef</defType><forDefs><li>Malnutrition</li></forDefs><icon>bowl-food</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Stomach</defName><defType>HediffDef</defType><forDefs><li>FoodPoisoning</li><li>GutWorms</li></forDefs><icon>fork-knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Sedated</defName><defType>HediffDef</defType><forDefs><li>Anesthetic</li><li>DrugOverdose</li></forDefs><icon>syringe</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Mind</defName><defType>HediffDef</defType><forDefs><li>CatatonicBreakdown</li><li>PsychicShock</li><li>PsychicComa</li><li>PsychicHangover</li><li>Dementia</li><li>Alzheimers</li><li>ResurrectionPsychosis</li><li>TraumaSavant</li><li>BrainShock</li></forDefs><icon>brain</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Heart</defName><defType>HediffDef</defType><forDefs><li>HeartAttack</li><li>HeartArteryBlockage</li></forDefs><icon>heartbeat</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Sight</defName><defType>HediffDef</defType><forDefs><li>Cataract</li><li>Blindness</li></forDefs><icon>eye-slash</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Hearing</defName><defType>HediffDef</defType><forDefs><li>HearingLoss</li></forDefs><icon>ear-slash</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Breath</defName><defType>HediffDef</defType><forDefs><li>Asthma</li><li>VacuumExposure</li></forDefs><icon>wind</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Bones</defName><defType>HediffDef</defType><forDefs><li>BadBack</li><li>Frail</li></forDefs><icon>bone</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Child</defName><defType>HediffDef</defType><forDefs><li>PregnantHuman</li><li>Pregnant</li><li>PregnancyLabor</li><li>PregnancyLaborPushing</li><li>Lactating</li><li>MorningSickness</li><li>PostpartumExhaustion</li></forDefs><icon>baby</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Genes</defName><defType>HediffDef</defType><forDefs><li>XenogerminationComa</li><li>XenogermLossShock</li><li>XenogermReplicating</li><li>GeneticDrugNeed</li></forDefs><icon>dna</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Hediff_Rest</defName><defType>HediffDef</defType><forDefs><li>SleepingSickness</li><li>ResurrectionSickness</li></forDefs><icon>bed</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Injuries: one icon for each kind, so a bruise, a burn and a crack on one part read apart at a glance,
+       and never the bandage, which Inspector Tabs keeps for a wound that's been tended -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Cut</defName><defType>HediffDef</defType><forDefs><li>Cut</li><li>SurgicalCut</li><li>ExecutionCut</li><li>Scarification</li></forDefs><icon>knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Scratch</defName><defType>HediffDef</defType><forDefs><li>Scratch</li></forDefs><icon>paw-print</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Bite</defName><defType>HediffDef</defType><forDefs><li>Bite</li></forDefs><icon>tooth</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Stab</defName><defType>HediffDef</defType><forDefs><li>Stab</li></forDefs><icon>sword</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Gunshot</defName><defType>HediffDef</defType><forDefs><li>Gunshot</li></forDefs><icon>crosshair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Beam</defName><defType>HediffDef</defType><forDefs><li>BeamWound</li></forDefs><icon>target</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Torn</defName><defType>HediffDef</defType><forDefs><li>Shredded</li><li>Misc</li></forDefs><icon>heart-break</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Bruise</defName><defType>HediffDef</defType><forDefs><li>Bruise</li></forDefs><icon>hand-fist</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Crush</defName><defType>HediffDef</defType><forDefs><li>Crush</li></forDefs><icon>hammer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Crack</defName><defType>HediffDef</defType><forDefs><li>Crack</li></forDefs><icon>bone</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Burn</defName><defType>HediffDef</defType><forDefs><li>Burn</li></forDefs><icon>fire</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Electric</defName><defType>HediffDef</defType><forDefs><li>ElectricalBurn</li><li>EnergyBolt</li></forDefs><icon>lightning</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Chemical</defName><defType>HediffDef</defType><forDefs><li>ChemicalBurn</li></forDefs><icon>flask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Acid</defName><defType>HediffDef</defType><forDefs><li>AcidBurn</li><li>Digested</li></forDefs><icon>test-tube</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Frostbite</defName><defType>HediffDef</defType><forDefs><li>Frostbite</li></forDefs><icon>snowflake</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Vacuum</defName><defType>HediffDef</defType><forDefs><li>VacuumBurn</li></forDefs><icon>planet</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Psychic</defName><defType>HediffDef</defType><forDefs><li>PsychicInjury</li><li>PsychicInjurySkin</li><li>PsychicInjurySolid</li></forDefs><icon>brain</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Injury_Decayed</defName><defType>HediffDef</defType><forDefs><li>Decayed</li></forDefs><icon>skull</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Body parts, by the tags they carry: the icon of the capacity each serves -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Consciousness</defName><defType>BodyPartTagDef</defType><forDefs><li>ConsciousnessSource</li></forDefs><icon>brain</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Sight</defName><defType>BodyPartTagDef</defType><forDefs><li>SightSource</li></forDefs><icon>eye</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Hearing</defName><defType>BodyPartTagDef</defType><forDefs><li>HearingSource</li></forDefs><icon>ear</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Moving</defName><defType>BodyPartTagDef</defType><forDefs><li>MovingLimbCore</li><li>MovingLimbSegment</li><li>MovingLimbBridge</li><li>MovingLimbDigit</li></forDefs><icon>person-simple-run</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Manipulation</defName><defType>BodyPartTagDef</defType><forDefs><li>ManipulationLimbCore</li><li>ManipulationLimbSegment</li><li>ManipulationLimbDigit</li></forDefs><icon>hand-grabbing</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Talking</defName><defType>BodyPartTagDef</defType><forDefs><li>TalkingSource</li><li>TalkingPathway</li><li>Tongue</li></forDefs><icon>chats</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Eating</defName><defType>BodyPartTagDef</defType><forDefs><li>EatingSource</li><li>EatingPathway</li></forDefs><icon>fork-knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Breathing</defName><defType>BodyPartTagDef</defType><forDefs><li>BreathingSource</li><li>BreathingPathway</li><li>BreathingSourceCage</li></forDefs><icon>wind</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_BloodFiltration</defName><defType>BodyPartTagDef</defType><forDefs><li>BloodFiltrationKidney</li><li>BloodFiltrationLiver</li><li>BloodFiltrationSource</li></forDefs><icon>drop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_BloodPumping</defName><defType>BodyPartTagDef</defType><forDefs><li>BloodPumpingSource</li></forDefs><icon>heartbeat</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Metabolism</defName><defType>BodyPartTagDef</defType><forDefs><li>MetabolismSource</li></forDefs><icon>bowl-food</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_PartTag_Bones</defName><defType>BodyPartTagDef</defType><forDefs><li>Spine</li><li>Pelvis</li></forDefs><icon>bone</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Body parts by their own defName, ahead of any tag: each of a body's parts its own picture, so a torso
+       never reads as the whole body (a person) and an arm never as its hand. A part with none of its own or
+       from its tags gets Inspector Tabs' puzzle piece. -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Torso</defName><defType>BodyPartDef</defType><forDefs><li>Torso</li></forDefs><icon>t-shirt</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Waist</defName><defType>BodyPartDef</defType><forDefs><li>Waist</li></forDefs><icon>pants</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Head</defName><defType>BodyPartDef</defType><forDefs><li>Head</li><li>HeadWithEarHoles</li><li>SnakeHead</li><li>InsectHead</li></forDefs><icon>smiley</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Neck</defName><defType>BodyPartDef</defType><forDefs><li>Neck</li><li>MechanicalNeck</li></forDefs><icon>user</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Skull</defName><defType>BodyPartDef</defType><forDefs><li>Skull</li></forDefs><icon>skull</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Jaw</defName><defType>BodyPartDef</defType><forDefs><li>Jaw</li><li>AnimalJaw</li></forDefs><icon>tooth</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Nose</defName><defType>BodyPartDef</defType><forDefs><li>Nose</li><li>InsectNostril</li><li>SmellSensor</li></forDefs><icon>face-mask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Spine</defName><defType>BodyPartDef</defType><forDefs><li>Spine</li></forDefs><icon>dots-three-outline-vertical</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Ribcage</defName><defType>BodyPartDef</defType><forDefs><li>Ribcage</li></forDefs><icon>rows</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Bones</defName><defType>BodyPartDef</defType><forDefs><li>Sternum</li><li>Clavicle</li><li>Humerus</li><li>Radius</li><li>Femur</li><li>Tibia</li></forDefs><icon>bone</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Shoulder</defName><defType>BodyPartDef</defType><forDefs><li>Shoulder</li><li>MechanicalShoulder</li></forDefs><icon>person-arms-spread</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Arm</defName><defType>BodyPartDef</defType><forDefs><li>Arm</li><li>MechanicalArm</li></forDefs><icon>hand-waving</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Hand</defName><defType>BodyPartDef</defType><forDefs><li>Hand</li><li>MechanicalHand</li></forDefs><icon>hand-palm</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Finger</defName><defType>BodyPartDef</defType><forDefs><li>Finger</li><li>MechanicalFinger</li></forDefs><icon>hand-pointing</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Foot</defName><defType>BodyPartDef</defType><forDefs><li>Foot</li><li>MechanicalFoot</li></forDefs><icon>sneaker</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Toe</defName><defType>BodyPartDef</defType><forDefs><li>Toe</li><li>Paw</li><li>Hoof</li></forDefs><icon>footprints</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_Liver</defName><defType>BodyPartDef</defType><forDefs><li>Liver</li></forDefs><icon>flask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_AnimalBody</defName><defType>BodyPartDef</defType><forDefs><li>Body</li><li>SnakeBody</li></forDefs><icon>paw-print</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_MechanicalHead</defName><defType>BodyPartDef</defType><forDefs><li>MechanicalHead</li></forDefs><icon>head-circuit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Part_MechanicalBody</defName><defType>BodyPartDef</defType><forDefs><li>MechanicalThorax</li><li>MechanicalThoraxCanManipulate</li></forDefs><icon>cpu</icon></UIRethemed.Core.GameIconDef>
+
+</Defs>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Show Mod Updates (Mlie.ShowModUpdates): a Mod updates button after Options, with how many mods
+     have updated, in place of the button it puts under the menu's links only while there are
+     updates. Its list throws until it has checked the last save, so until then the button says
+     it's still checking. Its own button is drawn from a postfix whose class was renamed in its
+     1.7 build, so both names are listed. -->
+<Defs>
+  <UIRethemed.MainBar.MenuEntryDef>
+    <defName>ShowModUpdates_ModUpdates</defName>
+    <label>mod updates button in the menu</label>
+    <description>Adds a button after Options in the menu that opens Show Mod Updates' list, with how many mods have updated, in place of that mod's own button under the links. Off, the menu has neither; that mod's button on the title screen stays.</description>
+    <place>Button</place>
+    <icon>UIRethemedCore/Phosphor/arrow-fat-up</icon>
+    <textKey>UIRethemedMainBar_Menu_ModUpdates</textKey>
+    <count>ShowModUpdates.ShowModUpdates:ModUpdates</count>
+    <countKey>UIRethemedMainBar_Menu_ModUpdatesCount</countKey>
+    <window>ShowModUpdates.Dialog_ModUpdates</window>
+    <ready>ShowModUpdates.ShowModUpdates:ReadyToRead</ready>
+    <notReadyKey>UIRethemedMainBar_Menu_ModUpdatesChecking</notReadyKey>
+    <hides>
+      <li>ShowModUpdates.OptionListingUtility_DrawOptionListing:Postfix</li>
+      <li>ShowModUpdates.OptionListingUtility_DrawOptionListing_Postfix:Postfix</li>
+    </hides>
+  </UIRethemed.MainBar.MenuEntryDef>
+</Defs>

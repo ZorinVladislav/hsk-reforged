@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Itemization Overhaul - Core turns each quality into a loot tier, one to one: awful is broken,
+        poor is low quality, normal is white, good is magic, excellent is rare, masterwork is legendary
+        and legendary is relic. Its tier words already come through the game's labels; this gives the
+        tiers' colours, as the mod writes them in LootAffixes.AffixUtility, to every mod on UI
+        Rethemed - Core that shows a quality (UIRethemed.Core.QualityColorDef; Inspector Tabs first had
+        it). White gear stays plain, as normal does.
+    -->
+    <UIRethemed.Core.QualityColorDef>
+        <defName>UIRethemedCore_ItemizationOverhaulTiers</defName>
+        <mod>astryl.ItemizationOverhaulCore</mod>
+        <qualities>
+            <li>
+                <quality>Awful</quality>
+                <color>(0.5,0.44,0.38)</color>
+            </li>
+            <li>
+                <quality>Poor</quality>
+                <color>(0.66,0.63,0.59)</color>
+            </li>
+            <li>
+                <quality>Good</quality>
+                <color>(0.4,0.62,1)</color>
+            </li>
+            <li>
+                <quality>Excellent</quality>
+                <color>(1,0.9,0.2)</color>
+            </li>
+            <li>
+                <quality>Masterwork</quality>
+                <color>(1,0.55,0.1)</color>
+                <animated>true</animated>
+            </li>
+            <li>
+                <quality>Legendary</quality>
+                <color>(1,0.38,0.72)</color>
+                <animated>true</animated>
+            </li>
+        </qualities>
+    </UIRethemed.Core.QualityColorDef>
+</Defs>

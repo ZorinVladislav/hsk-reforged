@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Quality Colors' own colours for every mod on UI Rethemed - Core that shows a quality
+        (UIRethemed.Core.QualityColorDef; Inspector Tabs first had it). Quality Colors already tints
+        the quality word in things' labels, so this gives the player's colours to what the theme
+        draws itself: slots' frames, hover cards and readouts. White is its colour for a quality it
+        leaves alone, so those stay as Core's own have them. Read each time, so a change in its
+        settings shows at once.
+    -->
+    <UIRethemed.Core.QualityColorDef>
+        <defName>UIRethemedCore_QualityColorsMod</defName>
+        <mod>DawnsGlow.qualcolor</mod>
+        <colorsFrom>QualityColorsMod.Settings.Colors</colorsFrom>
+        <plain>(1,1,1)</plain>
+    </UIRethemed.Core.QualityColorDef>
+</Defs>

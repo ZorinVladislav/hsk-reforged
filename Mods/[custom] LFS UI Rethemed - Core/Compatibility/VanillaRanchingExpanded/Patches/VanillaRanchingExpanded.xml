@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- A gene's stability says what it is, as the mod's own genes tab tells them: below 0 it helps the
+       animal, above 0 it hinders it, and 0 is an average gene that changes nothing, left off the card. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VEF.AnimalGenes.AnimalGeneDef[stability &lt; 0]</xpath>
+    <value>
+      <li Class="UIRethemed.Core.PawnCardEntry">
+        <card>UIRethemedCore_AnimalGenes</card>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/VEF.AnimalGenes.AnimalGeneDef[stability &gt; 0]</xpath>
+    <value>
+      <li Class="UIRethemed.Core.PawnCardEntry">
+        <card>UIRethemedCore_AnimalGenes</card>
+        <bad>true</bad>
+      </li>
+    </value>
+  </Operation>
+</Patch>

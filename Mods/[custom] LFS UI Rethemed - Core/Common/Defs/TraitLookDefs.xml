@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- How the game's traits look in every UI Rethemed mod (TraitLooks in UIRethemedCore; Inspector Tabs'
+       Bio tab first): an icon (one of Core's Phosphor icons) and a colour for each degree, which the
+       trait's tag takes for its name, outline and icon. Green for what helps, red for what hurts,
+       yellow for what cuts both ways, blue for who someone is, psychic purple for the psychic and the
+       occult. The colours are Core's own (Common/Defs/ModThemeDef.xml), not the theme's, so a trait
+       that helps stays green under every palette, and players pick them on the Traits tab in Core's
+       settings. A mod that gives traits icons or colours of its own overrides these
+       with a TraitLookHookDef (Compatibility/TraitIcons), and any mod can give its traits a look with
+       a def of its own; the last loaded for a trait and degree wins. A DLC's trait has MayRequire
+       on the def itself, not on <trait>, so without the DLC the whole def drops out. -->
+
+  <!-- kind -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Kind</defName>
+    <trait>Kind</trait>
+    <icon>heart</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- abrasive -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Abrasive</defName>
+    <trait>Abrasive</trait>
+    <icon>megaphone-simple</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- psychopath -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Psychopath</defName>
+    <trait>Psychopath</trait>
+    <icon>mask-happy</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- bloodlust -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Bloodlust</defName>
+    <trait>Bloodlust</trait>
+    <icon>drop</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- cannibal -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Cannibal</defName>
+    <trait>Cannibal</trait>
+    <icon>bone</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- nudist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Nudist</defName>
+    <trait>Nudist</trait>
+    <icon>person-arms-spread</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- too smart -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_TooSmart</defName>
+    <trait>TooSmart</trait>
+    <icon>lightbulb</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- brawler -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Brawler</defName>
+    <trait>Brawler</trait>
+    <icon>hand-fist</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- masochist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Masochist</defName>
+    <trait>Masochist</trait>
+    <icon>bandaids</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- night owl -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_NightOwl</defName>
+    <trait>NightOwl</trait>
+    <icon>moon</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitIdentity</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- greedy -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Greedy</defName>
+    <trait>Greedy</trait>
+    <icon>coins</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- jealous -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Jealous</defName>
+    <trait>Jealous</trait>
+    <icon>crown-simple</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- ascetic -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Ascetic</defName>
+    <trait>Ascetic</trait>
+    <icon>flower-lotus</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- gay -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Gay</defName>
+    <trait>Gay</trait>
+    <icon>rainbow</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitIdentity</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- bisexual -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Bisexual</defName>
+    <trait>Bisexual</trait>
+    <icon>rainbow-cloud</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitIdentity</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- asexual -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Asexual</defName>
+    <trait>Asexual</trait>
+    <icon>heart-half</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitIdentity</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- annoying voice -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_AnnoyingVoice</defName>
+    <trait>AnnoyingVoice</trait>
+    <icon>speaker-high</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- creepy breathing -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_CreepyBreathing</defName>
+    <trait>CreepyBreathing</trait>
+    <icon>wind</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- pyromaniac -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Pyromaniac</defName>
+    <trait>Pyromaniac</trait>
+    <icon>fire</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- wimp -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Wimp</defName>
+    <trait>Wimp</trait>
+    <icon>smiley-nervous</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- nimble -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Nimble</defName>
+    <trait>Nimble</trait>
+    <icon>feather</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- fast learner -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_FastLearner</defName>
+    <trait>FastLearner</trait>
+    <icon>graduation-cap</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- slow learner -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_SlowLearner</defName>
+    <trait>SlowLearner</trait>
+    <icon>hourglass</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- undergrounder -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Undergrounder</defName>
+    <trait>Undergrounder</trait>
+    <icon>mountains</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- body modder -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Transhumanist</defName>
+    <trait>Transhumanist</trait>
+    <icon>robot</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- body purist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_BodyPurist</defName>
+    <trait>BodyPurist</trait>
+    <icon>person</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- misandrist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_DislikesMen</defName>
+    <trait>DislikesMen</trait>
+    <icon>gender-male</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- misogynist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_DislikesWomen</defName>
+    <trait>DislikesWomen</trait>
+    <icon>gender-female</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- great memory -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_GreatMemory</defName>
+    <trait>GreatMemory</trait>
+    <icon>notebook</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- tough -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Tough</defName>
+    <trait>Tough</trait>
+    <icon>shield</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- tortured artist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_TorturedArtist</defName>
+    <trait>TorturedArtist</trait>
+    <icon>paint-brush</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- gourmand -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Gourmand</defName>
+    <trait>Gourmand</trait>
+    <icon>fork-knife</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- quick sleeper -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_QuickSleeper</defName>
+    <trait>QuickSleeper</trait>
+    <icon>bed</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- slowpoke -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_SpeedOffset_Minus1</defName>
+    <trait>SpeedOffset</trait>
+    <degree>-1</degree>
+    <icon>person-simple-walk</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- fast walker -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_SpeedOffset_Plus1</defName>
+    <trait>SpeedOffset</trait>
+    <degree>1</degree>
+    <icon>person-simple-walk</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- jogger -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_SpeedOffset_Plus2</defName>
+    <trait>SpeedOffset</trait>
+    <degree>2</degree>
+    <icon>person-simple-run</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- chemical fascination -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_DrugDesire_Plus2</defName>
+    <trait>DrugDesire</trait>
+    <degree>2</degree>
+    <icon>pill</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- chemical interest -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_DrugDesire_Plus1</defName>
+    <trait>DrugDesire</trait>
+    <degree>1</degree>
+    <icon>pill</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- teetotaler -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_DrugDesire_Minus1</defName>
+    <trait>DrugDesire</trait>
+    <degree>-1</degree>
+    <icon>prohibit</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitIdentity</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- sanguine -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_NaturalMood_Plus2</defName>
+    <trait>NaturalMood</trait>
+    <degree>2</degree>
+    <icon>sun</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- optimist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_NaturalMood_Plus1</defName>
+    <trait>NaturalMood</trait>
+    <degree>1</degree>
+    <icon>smiley</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- pessimist -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_NaturalMood_Minus1</defName>
+    <trait>NaturalMood</trait>
+    <degree>-1</degree>
+    <icon>cloud</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- depressive -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_NaturalMood_Minus2</defName>
+    <trait>NaturalMood</trait>
+    <degree>-2</degree>
+    <icon>cloud-rain</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- iron-willed -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Nerves_Plus2</defName>
+    <trait>Nerves</trait>
+    <degree>2</degree>
+    <icon>anchor</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- steadfast -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Nerves_Plus1</defName>
+    <trait>Nerves</trait>
+    <degree>1</degree>
+    <icon>anchor-simple</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- nervous -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Nerves_Minus1</defName>
+    <trait>Nerves</trait>
+    <degree>-1</degree>
+    <icon>warning</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- volatile -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Nerves_Minus2</defName>
+    <trait>Nerves</trait>
+    <degree>-2</degree>
+    <icon>warning-octagon</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- neurotic -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Neurotic_Plus1</defName>
+    <trait>Neurotic</trait>
+    <degree>1</degree>
+    <icon>timer</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- very neurotic -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Neurotic_Plus2</defName>
+    <trait>Neurotic</trait>
+    <degree>2</degree>
+    <icon>alarm</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- industrious -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Industriousness_Plus2</defName>
+    <trait>Industriousness</trait>
+    <degree>2</degree>
+    <icon>briefcase</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- hard worker -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Industriousness_Plus1</defName>
+    <trait>Industriousness</trait>
+    <degree>1</degree>
+    <icon>briefcase</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- lazy -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Industriousness_Minus1</defName>
+    <trait>Industriousness</trait>
+    <degree>-1</degree>
+    <icon>couch</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- slothful -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Industriousness_Minus2</defName>
+    <trait>Industriousness</trait>
+    <degree>-2</degree>
+    <icon>couch</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- psychically hypersensitive -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_PsychicSensitivity_Plus2</defName>
+    <trait>PsychicSensitivity</trait>
+    <degree>2</degree>
+    <icon>waves</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitPsychic</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- psychically sensitive -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_PsychicSensitivity_Plus1</defName>
+    <trait>PsychicSensitivity</trait>
+    <degree>1</degree>
+    <icon>waves</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitPsychic</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- psychically dull -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_PsychicSensitivity_Minus1</defName>
+    <trait>PsychicSensitivity</trait>
+    <degree>-1</degree>
+    <icon>ear-slash</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitPsychic</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- psychically deaf -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_PsychicSensitivity_Minus2</defName>
+    <trait>PsychicSensitivity</trait>
+    <degree>-2</degree>
+    <icon>ear-slash</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitPsychic</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- careful shooter -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_ShootingAccuracy_Plus1</defName>
+    <trait>ShootingAccuracy</trait>
+    <degree>1</degree>
+    <icon>crosshair</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- trigger-happy -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_ShootingAccuracy_Minus1</defName>
+    <trait>ShootingAccuracy</trait>
+    <degree>-1</degree>
+    <icon>crosshair-simple</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- beautiful -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Beauty_Plus2</defName>
+    <trait>Beauty</trait>
+    <degree>2</degree>
+    <icon>sparkle</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- pretty -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Beauty_Plus1</defName>
+    <trait>Beauty</trait>
+    <degree>1</degree>
+    <icon>sparkle</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- ugly -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Beauty_Minus1</defName>
+    <trait>Beauty</trait>
+    <degree>-1</degree>
+    <icon>smiley-sad</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- staggeringly ugly -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Beauty_Minus2</defName>
+    <trait>Beauty</trait>
+    <degree>-2</degree>
+    <icon>smiley-sad</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- super-immune -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Immunity_Plus1</defName>
+    <trait>Immunity</trait>
+    <degree>1</degree>
+    <icon>shield-check</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- sickly -->
+  <UIRethemed.Core.TraitLookDef>
+    <defName>UIRethemedCore_Trait_Immunity_Minus1</defName>
+    <trait>Immunity</trait>
+    <degree>-1</degree>
+    <icon>virus</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- delicate -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>UIRethemedCore_Trait_Delicate</defName>
+    <trait>Delicate</trait>
+    <icon>feather</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- recluse -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>UIRethemedCore_Trait_Recluse</defName>
+    <trait>Recluse</trait>
+    <icon>house-line</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitMixed</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- perfect memory -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedCore_Trait_PerfectMemory</defName>
+    <trait>PerfectMemory</trait>
+    <icon>brain</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- occultist -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedCore_Trait_Occultist</defName>
+    <trait>Occultist</trait>
+    <icon>eye</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitPsychic</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- joyous -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedCore_Trait_Joyous</defName>
+    <trait>Joyous</trait>
+    <icon>confetti</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- body mastery -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedCore_Trait_BodyMastery</defName>
+    <trait>BodyMastery</trait>
+    <icon>person-simple</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitGood</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- disturbing -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedCore_Trait_Disturbing</defName>
+    <trait>Disturbing</trait>
+    <icon>ghost</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitBad</color>
+  </UIRethemed.Core.TraitLookDef>
+
+  <!-- void fascination -->
+  <UIRethemed.Core.TraitLookDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedCore_Trait_VoidFascination</defName>
+    <trait>VoidFascination</trait>
+    <icon>spiral</icon>
+    <color>LazyFridayStudio.UIRethemed.Core/traitPsychic</color>
+  </UIRethemed.Core.TraitLookDef>
+
+</Defs>

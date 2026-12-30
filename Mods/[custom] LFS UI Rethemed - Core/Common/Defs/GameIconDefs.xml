@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- The icon every UI Rethemed mod shows for each of the game's jobs and skills, which have none of
+       their own (GameIcons in UIRethemedCore). icon is one of Core's Phosphor icons. A job from a DLC
+       that isn't loaded is skipped. -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Firefighter</defName><forDef>Firefighter</forDef><defType>WorkTypeDef</defType><icon>fire</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Patient</defName><forDef>Patient</forDef><defType>WorkTypeDef</defType><icon>bed</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Doctor</defName><forDef>Doctor</forDef><defType>WorkTypeDef</defType><icon>first-aid-kit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_PatientBedRest</defName><forDef>PatientBedRest</forDef><defType>WorkTypeDef</defType><icon>bed</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_BasicWorker</defName><forDef>BasicWorker</forDef><defType>WorkTypeDef</defType><icon>hand</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Warden</defName><forDef>Warden</forDef><defType>WorkTypeDef</defType><icon>lock</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Handling</defName><forDef>Handling</forDef><defType>WorkTypeDef</defType><icon>paw-print</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Cooking</defName><forDef>Cooking</forDef><defType>WorkTypeDef</defType><icon>cooking-pot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Hunting</defName><forDef>Hunting</forDef><defType>WorkTypeDef</defType><icon>crosshair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Construction</defName><forDef>Construction</forDef><defType>WorkTypeDef</defType><icon>hammer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Growing</defName><forDef>Growing</forDef><defType>WorkTypeDef</defType><icon>plant</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Mining</defName><forDef>Mining</forDef><defType>WorkTypeDef</defType><icon>shovel</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_PlantCutting</defName><forDef>PlantCutting</forDef><defType>WorkTypeDef</defType><icon>axe</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Smithing</defName><forDef>Smithing</forDef><defType>WorkTypeDef</defType><icon>sword</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Tailoring</defName><forDef>Tailoring</forDef><defType>WorkTypeDef</defType><icon>t-shirt</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Art</defName><forDef>Art</forDef><defType>WorkTypeDef</defType><icon>paint-brush</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Crafting</defName><forDef>Crafting</forDef><defType>WorkTypeDef</defType><icon>toolbox</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Hauling</defName><forDef>Hauling</forDef><defType>WorkTypeDef</defType><icon>package</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Cleaning</defName><forDef>Cleaning</forDef><defType>WorkTypeDef</defType><icon>sparkle</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Research</defName><forDef>Research</forDef><defType>WorkTypeDef</defType><icon>flask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Childcare</defName><forDef>Childcare</forDef><defType>WorkTypeDef</defType><icon>baby</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_DarkStudy</defName><forDef>DarkStudy</forDef><defType>WorkTypeDef</defType><icon>eye</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Work_Fishing</defName><forDef>Fishing</forDef><defType>WorkTypeDef</defType><icon>fish</icon></UIRethemed.Core.GameIconDef>
+
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Shooting</defName><forDef>Shooting</forDef><defType>SkillDef</defType><icon>crosshair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Melee</defName><forDef>Melee</forDef><defType>SkillDef</defType><icon>sword</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Construction</defName><forDef>Construction</forDef><defType>SkillDef</defType><icon>hammer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Mining</defName><forDef>Mining</forDef><defType>SkillDef</defType><icon>shovel</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Cooking</defName><forDef>Cooking</forDef><defType>SkillDef</defType><icon>cooking-pot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Plants</defName><forDef>Plants</forDef><defType>SkillDef</defType><icon>plant</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Animals</defName><forDef>Animals</forDef><defType>SkillDef</defType><icon>paw-print</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Crafting</defName><forDef>Crafting</forDef><defType>SkillDef</defType><icon>toolbox</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Artistic</defName><forDef>Artistic</forDef><defType>SkillDef</defType><icon>paint-brush</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Medicine</defName><forDef>Medicine</forDef><defType>SkillDef</defType><icon>first-aid-kit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Social</defName><forDef>Social</forDef><defType>SkillDef</defType><icon>users</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Skill_Intellectual</defName><forDef>Intellectual</forDef><defType>SkillDef</defType><icon>brain</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Needs (Colonist Card's): by defName, else by the need's class or one it's built on
+       (forClasses), so Need_Chemical is every drug's need. -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Food</defName><forDef>Food</forDef><defType>NeedDef</defType><forClasses><li>Need_Food</li></forClasses><icon>fork-knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Rest</defName><forDef>Rest</forDef><defType>NeedDef</defType><forClasses><li>Need_Rest</li></forClasses><icon>bed</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Joy</defName><forDef>Joy</forDef><defType>NeedDef</defType><forClasses><li>Need_Joy</li></forClasses><icon>confetti</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Beauty</defName><forDef>Beauty</forDef><defType>NeedDef</defType><icon>flower-lotus</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Comfort</defName><forDef>Comfort</forDef><defType>NeedDef</defType><icon>armchair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Outdoors</defName><forDef>Outdoors</forDef><defType>NeedDef</defType><icon>tree</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Indoors</defName><forDef>Indoors</forDef><defType>NeedDef</defType><icon>house</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_RoomSize</defName><forDef>RoomSize</forDef><defType>NeedDef</defType><icon>arrows-out</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Chemical</defName><forDef>DrugDesire</forDef><defType>NeedDef</defType><forClasses><li>Need_Chemical</li><li>Need_Chemical_Any</li></forClasses><icon>pill</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Suppression</defName><forDef>Suppression</forDef><defType>NeedDef</defType><icon>link</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Learning</defName><forDef>Learning</forDef><defType>NeedDef</defType><icon>book-open</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Play</defName><forDef>Play</forDef><defType>NeedDef</defType><icon>puzzle-piece</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Deathrest</defName><forDef>Deathrest</forDef><defType>NeedDef</defType><icon>moon</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_KillThirst</defName><forDef>KillThirst</forDef><defType>NeedDef</defType><icon>drop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Authority</defName><forDef>Authority</forDef><defType>NeedDef</defType><forClasses><li>Need_Authority</li></forClasses><icon>crown</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_MechEnergy</defName><forDef>MechEnergy</forDef><defType>NeedDef</defType><forClasses><li>Need_MechEnergy</li></forClasses><icon>lightning</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Need_Mood</defName><forDef>Mood</forDef><defType>NeedDef</defType><forClasses><li>Need_Mood</li></forClasses><icon>smiley</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Capacities (Colonist Card's), by defName. -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Consciousness</defName><forDef>Consciousness</forDef><defType>PawnCapacityDef</defType><icon>brain</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Moving</defName><forDef>Moving</forDef><defType>PawnCapacityDef</defType><icon>person-simple-run</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Manipulation</defName><forDef>Manipulation</forDef><defType>PawnCapacityDef</defType><icon>hand-grabbing</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Talking</defName><forDef>Talking</forDef><defType>PawnCapacityDef</defType><icon>chats</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Eating</defName><forDef>Eating</forDef><defType>PawnCapacityDef</defType><icon>fork-knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Sight</defName><forDef>Sight</forDef><defType>PawnCapacityDef</defType><icon>eye</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Hearing</defName><forDef>Hearing</forDef><defType>PawnCapacityDef</defType><icon>ear</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Breathing</defName><forDef>Breathing</forDef><defType>PawnCapacityDef</defType><icon>wind</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_BloodFiltration</defName><forDef>BloodFiltration</forDef><defType>PawnCapacityDef</defType><icon>drop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_BloodPumping</defName><forDef>BloodPumping</forDef><defType>PawnCapacityDef</defType><icon>heartbeat</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Capacity_Metabolism</defName><forDef>Metabolism</forDef><defType>PawnCapacityDef</defType><icon>bowl-food</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- A pawn's records (the Bio tab's Records: kills, damage taken, time as a colonist...), by defName.
+       A DLC's that isn't loaded is skipped. -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_Kills</defName><forDef>Kills</forDef><defType>RecordDef</defType><icon>skull</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_KillsHumanlikes</defName><forDef>KillsHumanlikes</forDef><defType>RecordDef</defType><icon>skull</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_KillsAnimals</defName><forDef>KillsAnimals</forDef><defType>RecordDef</defType><icon>paw-print</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_KillsMechanoids</defName><forDef>KillsMechanoids</forDef><defType>RecordDef</defType><icon>robot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_KillsEntities</defName><forDef>KillsEntities</forDef><defType>RecordDef</defType><icon>ghost</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PawnsDowned</defName><forDef>PawnsDowned</forDef><defType>RecordDef</defType><icon>hand-fist</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PawnsDownedHumanlikes</defName><forDef>PawnsDownedHumanlikes</forDef><defType>RecordDef</defType><icon>hand-fist</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PawnsDownedAnimals</defName><forDef>PawnsDownedAnimals</forDef><defType>RecordDef</defType><icon>hand-fist</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PawnsDownedMechanoids</defName><forDef>PawnsDownedMechanoids</forDef><defType>RecordDef</defType><icon>hand-fist</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PawnsDownedEntities</defName><forDef>PawnsDownedEntities</forDef><defType>RecordDef</defType><icon>hand-fist</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ShotsFired</defName><forDef>ShotsFired</forDef><defType>RecordDef</defType><icon>crosshair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_Headshots</defName><forDef>Headshots</forDef><defType>RecordDef</defType><icon>target</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_DamageDealt</defName><forDef>DamageDealt</forDef><defType>RecordDef</defType><icon>sword</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_DamageTaken</defName><forDef>DamageTaken</forDef><defType>RecordDef</defType><icon>heartbeat</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimesInMentalState</defName><forDef>TimesInMentalState</forDef><defType>RecordDef</defType><icon>brain</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimesOnFire</defName><forDef>TimesOnFire</forDef><defType>RecordDef</defType><icon>fire</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_OperationsReceived</defName><forDef>OperationsReceived</forDef><defType>RecordDef</defType><icon>syringe</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimesTendedTo</defName><forDef>TimesTendedTo</forDef><defType>RecordDef</defType><icon>bandaids</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_FiresExtinguished</defName><forDef>FiresExtinguished</forDef><defType>RecordDef</defType><icon>drop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_OperationsPerformed</defName><forDef>OperationsPerformed</forDef><defType>RecordDef</defType><icon>first-aid-kit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimesTendedOther</defName><forDef>TimesTendedOther</forDef><defType>RecordDef</defType><icon>first-aid</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PeopleCaptured</defName><forDef>PeopleCaptured</forDef><defType>RecordDef</defType><icon>lock</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PrisonersRecruited</defName><forDef>PrisonersRecruited</forDef><defType>RecordDef</defType><icon>handshake</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PrisonersChatted</defName><forDef>PrisonersChatted</forDef><defType>RecordDef</defType><icon>chats</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_AnimalsTamed</defName><forDef>AnimalsTamed</forDef><defType>RecordDef</defType><icon>hand-heart</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_AnimalsSlaughtered</defName><forDef>AnimalsSlaughtered</forDef><defType>RecordDef</defType><icon>knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_MealsCooked</defName><forDef>MealsCooked</forDef><defType>RecordDef</defType><icon>cooking-pot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ThingsConstructed</defName><forDef>ThingsConstructed</forDef><defType>RecordDef</defType><icon>hammer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ThingsInstalled</defName><forDef>ThingsInstalled</forDef><defType>RecordDef</defType><icon>plug</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ThingsRepaired</defName><forDef>ThingsRepaired</forDef><defType>RecordDef</defType><icon>wrench</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ThingsCrafted</defName><forDef>ThingsCrafted</forDef><defType>RecordDef</defType><icon>toolbox</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ThingsHauled</defName><forDef>ThingsHauled</forDef><defType>RecordDef</defType><icon>package</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PlantsSown</defName><forDef>PlantsSown</forDef><defType>RecordDef</defType><icon>plant</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_PlantsHarvested</defName><forDef>PlantsHarvested</forDef><defType>RecordDef</defType><icon>grains</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_CellsMined</defName><forDef>CellsMined</forDef><defType>RecordDef</defType><icon>shovel</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_MessesCleaned</defName><forDef>MessesCleaned</forDef><defType>RecordDef</defType><icon>sparkle</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ResearchPointsResearched</defName><forDef>ResearchPointsResearched</forDef><defType>RecordDef</defType><icon>flask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_CorpsesBuried</defName><forDef>CorpsesBuried</forDef><defType>RecordDef</defType><icon>bone</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_NutritionEaten</defName><forDef>NutritionEaten</forDef><defType>RecordDef</defType><icon>fork-knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_BodiesStripped</defName><forDef>BodiesStripped</forDef><defType>RecordDef</defType><icon>t-shirt</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ThingsUninstalled</defName><forDef>ThingsUninstalled</forDef><defType>RecordDef</defType><icon>arrow-square-out</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ThingsDeconstructed</defName><forDef>ThingsDeconstructed</forDef><defType>RecordDef</defType><icon>cube</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ArtifactsActivated</defName><forDef>ArtifactsActivated</forDef><defType>RecordDef</defType><icon>magic-wand</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_ContainersOpened</defName><forDef>ContainersOpened</forDef><defType>RecordDef</defType><icon>door-open</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_SwitchesFlicked</defName><forDef>SwitchesFlicked</forDef><defType>RecordDef</defType><icon>lightning</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeAsColonistOrColonyAnimal</defName><forDef>TimeAsColonistOrColonyAnimal</forDef><defType>RecordDef</defType><icon>house</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeAsChildInColony</defName><forDef>TimeAsChildInColony</forDef><defType>RecordDef</defType><icon>baby</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeAsQuestLodger</defName><forDef>TimeAsQuestLodger</forDef><defType>RecordDef</defType><icon>tent</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeAsPrisoner</defName><forDef>TimeAsPrisoner</forDef><defType>RecordDef</defType><icon>lock</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeInBed</defName><forDef>TimeInBed</forDef><defType>RecordDef</defType><icon>bed</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeInBedForMedicalReasons</defName><forDef>TimeInBedForMedicalReasons</forDef><defType>RecordDef</defType><icon>first-aid</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeDowned</defName><forDef>TimeDowned</forDef><defType>RecordDef</defType><icon>warning</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeGettingFood</defName><forDef>TimeGettingFood</forDef><defType>RecordDef</defType><icon>fork-knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeGettingJoy</defName><forDef>TimeGettingJoy</forDef><defType>RecordDef</defType><icon>confetti</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeUnderRoof</defName><forDef>TimeUnderRoof</forDef><defType>RecordDef</defType><icon>house-line</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeDrafted</defName><forDef>TimeDrafted</forDef><defType>RecordDef</defType><icon>shield</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeOnFire</defName><forDef>TimeOnFire</forDef><defType>RecordDef</defType><icon>flame</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeInMentalState</defName><forDef>TimeInMentalState</forDef><defType>RecordDef</defType><icon>brain</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeHauling</defName><forDef>TimeHauling</forDef><defType>RecordDef</defType><icon>package</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeHandlingAnimals</defName><forDef>TimeHandlingAnimals</forDef><defType>RecordDef</defType><icon>paw-print</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeFirefighting</defName><forDef>TimeFirefighting</forDef><defType>RecordDef</defType><icon>fire</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeWardening</defName><forDef>TimeWardening</forDef><defType>RecordDef</defType><icon>key</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeHunting</defName><forDef>TimeHunting</forDef><defType>RecordDef</defType><icon>crosshair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeConstructing</defName><forDef>TimeConstructing</forDef><defType>RecordDef</defType><icon>hammer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeTreatingAndFeeding</defName><forDef>TimeTreatingAndFeeding</forDef><defType>RecordDef</defType><icon>first-aid-kit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeResearching</defName><forDef>TimeResearching</forDef><defType>RecordDef</defType><icon>flask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeCleaning</defName><forDef>TimeCleaning</forDef><defType>RecordDef</defType><icon>sparkle</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeRepairing</defName><forDef>TimeRepairing</forDef><defType>RecordDef</defType><icon>wrench</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeMining</defName><forDef>TimeMining</forDef><defType>RecordDef</defType><icon>shovel</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_Record_TimeSowingAndHarvesting</defName><forDef>TimeSowingAndHarvesting</forDef><defType>RecordDef</defType><icon>plant</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- The game's room stats (RoomCard, RoomLooks), Main Bar's until 1.46.0. Wealth has none, so it's the game's silver. All but the first five only show in dev mode, with "Show all room stats" on. -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_Impressiveness</defName><forDef>Impressiveness</forDef><defType>RoomStatDef</defType><icon>crown-simple</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_Space</defName><forDef>Space</forDef><defType>RoomStatDef</defType><icon>arrows-out</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_Beauty</defName><forDef>Beauty</forDef><defType>RoomStatDef</defType><icon>flower</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_Cleanliness</defName><forDef>Cleanliness</forDef><defType>RoomStatDef</defType><icon>sparkle</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_ReadingBonus</defName><forDef>ReadingBonus</forDef><defType>RoomStatDef</defType><icon>book-open</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_InfectionChanceFactor</defName><forDef>InfectionChanceFactor</forDef><defType>RoomStatDef</defType><icon>virus</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_SurgerySuccessChanceCleanlinessFactor</defName><forDef>SurgerySuccessChanceCleanlinessFactor</forDef><defType>RoomStatDef</defType><icon>first-aid-kit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_ResearchSpeedFactor</defName><forDef>ResearchSpeedFactor</forDef><defType>RoomStatDef</defType><icon>flask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_GraveVisitingJoyGainFactor</defName><forDef>GraveVisitingJoyGainFactor</forDef><defType>RoomStatDef</defType><icon>flower-lotus</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_FoodPoisonChance</defName><forDef>FoodPoisonChance</forDef><defType>RoomStatDef</defType><icon>cooking-pot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_AssemblySpeedFactor</defName><forDef>AssemblySpeedFactor</forDef><defType>RoomStatDef</defType><icon>wrench</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedCore_RoomStat_BiosculpterPodSpeedFactor</defName><forDef>BiosculpterPodSpeedFactor</forDef><defType>RoomStatDef</defType><icon>person</icon></UIRethemed.Core.GameIconDef>
+</Defs>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vanilla UI+ (cruesoe.vanillauiplus): it draws the map and world search windows itself, by swapping
+  the calls in the game's own window drawing, which only its search uses, and sizes the world's for its own rows
+  as each thing is found. Those are taken off so the themed windows show whole and sit on the bar. The rest of the mod keeps working. With Main Bar's Search windows setting off as the game
+  starts, its windows stay.
+-->
+<Defs>
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedMainBar_VanillaUIPlus_Search</defName>
+    <harmonyId>cruesoe.vanillauiplus</harmonyId>
+    <owner>UI Rethemed - Main Bar</owner>
+    <what>the map and world search windows</what>
+    <methods>
+      <li>Verse.Window:InnerWindowOnGUI</li>
+      <li>RimWorld.Dialog_WorldSearch:TryAddElement</li>
+    </methods>
+    <setting>themedSearch</setting>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

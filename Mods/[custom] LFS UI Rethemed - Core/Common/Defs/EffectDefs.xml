@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Effects any mod can play behind what it draws (UIRethemed.Core.EffectDef). An effect says what plays
+  and how it looks, never where: an EffectPlacementDef puts it in a place a mod draws effects in (an
+  EffectSpotDef), for what's named there, so one effect plays anywhere without being copied.
+
+    <UIRethemed.Core.EffectPlacementDef MayRequire="Ludeon.RimWorld.Anomaly">
+      <defName>UIRethemedResearch_AnomalyVoidMist</defName>
+      <label>void mist on Anomaly's tab</label>
+      <effect>UIRethemedCore_VoidMist</effect>
+      <spot>UIRethemedResearch_Tabs</spot>
+      <targets><li>Anomaly</li></targets>
+    </UIRethemed.Core.EffectPlacementDef>
+
+  The places so far: UIRethemedResearch_Tabs (behind the research on a research tab, by its
+  ResearchTabDef's defName). Every placement has a tick in Core's settings, under Effects, by its label.
+  MayRequire leaves a placement out while a mod or DLC it needs isn't loaded.
+
+  An effect of your own is a def with a worker: Core's TentacleMist, with any of its fields set, or a
+  UIRethemed.Core.EffectWorker of your own drawing anything:
+
+    <UIRethemed.Core.EffectDef>
+      <defName>MyMod_GreenMist</defName>
+      <label>green mist</label>
+      <worker Class="UIRethemed.Core.TentacleMist">
+        <tipColor>(0.2, 0.7, 0.5)</tipColor>
+        <largeTentacles>3</largeTentacles>
+      </worker>
+    </UIRethemed.Core.EffectDef>
+
+  On the def: strength (how strong all of it is, 1 as it comes) and stillAt (the moment it stands
+  still at while animations are off, 4 seconds in). TentacleMist's fields, all optional:
+    mistColor, bodyColor, tipColor
+                      the mist, the tentacles from the root, and what they turn to at the tip with
+                      their faint glow, as colours; black, black and a deep purple as they come
+    mistColorKey, bodyColorKey, tipColorKey, colorMod
+                      or the same as keys among a mod's colours in its UIRethemed.Core.ModThemeDef
+                      (colorMod's package id; Core's own if left out), so players can pick them again;
+                      a key wins over a colour
+    sides             Both, Left or Right
+    largeTentacles    large tentacles on each side: 2
+    smallTentacles    small ones on each side, between and behind them, thinner and quicker: 2
+                      (both 0 for mist alone)
+    reach             how far a large tentacle reaches in, as a share of its place's width: 0.28
+    thickness         how thick the tentacles are: 1
+    speed             how fast everything moves: 1
+    mistReach         how far the mist comes in from each side, as a share of its place's width: 0.18
+    mistDensity       how thick the mist is at the edge, 0 to 1: 0.85
+
+  Particles (from Core 1.41.0) come two ways. UIRethemed.Core.ParticleSpray keeps particles going:
+  as one ends another starts, each moving on its own. Each costs a little to draw, so a spray is for
+  hundreds to thousands:
+    from              where they start: Area, Bottom, Top, Left, Right or Middle
+    density           how many at once in each 100 by 100 of the place: 1
+    count             exactly how many at once, whatever the place's size, in place of density
+    maxCount          the most at once, however big the place: 20000
+    kind              how each looks and moves, all optional:
+      look              Dot, Glow, Spark, Star, Square or Ring: Dot
+      texPath           a picture of your own instead, white on clear, tinted by its colour
+      size, sizeEnd     how big across as it starts (a range, 3~6), and as a share of that as it ends: 1
+      stretch           how much longer along its way per unit of speed, as a spark's tail: 0
+      life              how long it lives in seconds: 1.5~3
+      speed             how fast it starts out, in GUI units a second: 10~30
+      direction, spread which way it starts in degrees (0 right, 90 up) and how far either side: 90, 30
+      gravity, wind     pulls down and to the right; below 0 lifts or pushes left: 0, 0
+      drag              how quickly the air slows it each second: 0
+      wobble, wobbleSpeed  how far it sways side to side and how many times a second: 0, 1
+      spin              how fast it turns in degrees a second, either way (a range): 0
+      colors            each particle wears one of them: white
+      colorKeys, colorMod  or keys among a mod's colours in its ModThemeDef, so players can pick them
+      endTint           what its colour is tinted towards by its end: white keeps it
+      alpha, fadeIn, fadeOut  how solid at most, and the share of its life it fades in and out over: 1, 0.1, 0.4
+      twinkle, twinkleSpeed   how much it flickers, 0 to 1, and how many times a second: 0, 3
+
+  UIRethemed.Core.ParticleField fills a place with as many as you like for the same small cost, a
+  million as cheap as a hundred, as it paints them into tiles once and moves the tiles in layers. Its
+  particles only move with their layer:
+    look              as a spray's; sparks lie along the drift, as rain
+    stretch           for sparks, how much longer each is per unit of drift, as rain's streaks: 0
+    size              how big across in the nearest layer: 1.5~3.5
+    density           how many each layer has in each 100 by 100 of the place, up to 5000: 3
+    layers, depth     how many layers, 1 to 6, and how much smaller, slower and fainter each further one is: 3, 0.6
+    drift             which way and how fast the nearest layer drifts: (0, -8) rises slowly
+    sway, swaySpeed   how far the layers sway side to side and how many times a second: 0, 0.12
+    twinkle, twinkleSpeed  how much patches brighten and dim, 0 to 1, and how many times a second: 0.35, 0.4
+    edgeFade          how far in from the edges it fades out, as a share of the place: 0.1
+    alpha             how solid the nearest layer is: 0.8
+    colors, colorKeys, colorMod  each layer wears one, in turn from the nearest
+-->
+<Defs>
+  <!-- The void's mist and tentacles, in the void's colours, picked on the Every mod tab of Core's
+       settings under Colours with a meaning (ModThemeDef.xml). Named, so a def of yours can take it
+       as its ParentName and change only what it sets. -->
+  <UIRethemed.Core.EffectDef Name="UIRethemedCore_VoidMist">
+    <defName>UIRethemedCore_VoidMist</defName>
+    <label>void mist</label>
+    <description>Black mist rising up the sides, with void tentacles reaching out of it, black turning to the void's purple at their tips.</description>
+    <worker Class="UIRethemed.Core.TentacleMist">
+      <mistColorKey>voidMist</mistColorKey>
+      <bodyColorKey>voidTentacle</bodyColorKey>
+      <tipColorKey>voidTip</tipColorKey>
+    </worker>
+  </UIRethemed.Core.EffectDef>
+
+  <!-- Core's ready-made particles, from 1.41.0, in its own colours under Particles on the Every mod
+       tab of Core's settings. Named, so a def of yours can take one as its ParentName. -->
+  <UIRethemed.Core.EffectDef Name="UIRethemedCore_Embers">
+    <defName>UIRethemedCore_Embers</defName>
+    <label>embers</label>
+    <description>Embers rising and flickering from the foot of a place, cooling to red as they go.</description>
+    <worker Class="UIRethemed.Core.ParticleSpray">
+      <from>Bottom</from>
+      <density>0.12</density>
+      <kind>
+        <size>2~4.5</size>
+        <sizeEnd>0.4</sizeEnd>
+        <life>2.5~5</life>
+        <speed>25~70</speed>
+        <spread>12</spread>
+        <gravity>-6</gravity>
+        <wobble>10</wobble>
+        <wobbleSpeed>0.6</wobbleSpeed>
+        <colorKeys><li>particleEmber</li></colorKeys>
+        <endTint>(1, 0.35, 0.15)</endTint>
+        <fadeIn>0.05</fadeIn>
+        <fadeOut>0.5</fadeOut>
+        <twinkle>0.5</twinkle>
+        <twinkleSpeed>4</twinkleSpeed>
+      </kind>
+    </worker>
+  </UIRethemed.Core.EffectDef>
+
+  <UIRethemed.Core.EffectDef Name="UIRethemedCore_Motes">
+    <defName>UIRethemedCore_Motes</defName>
+    <label>motes</label>
+    <description>Soft motes of light drifting slowly up through a place, in the theme colour.</description>
+    <worker Class="UIRethemed.Core.ParticleSpray">
+      <density>0.05</density>
+      <kind>
+        <look>Glow</look>
+        <size>6~14</size>
+        <life>4~8</life>
+        <speed>4~12</speed>
+        <spread>40</spread>
+        <wobble>8</wobble>
+        <wobbleSpeed>0.3</wobbleSpeed>
+        <colorKeys><li>particleMote</li></colorKeys>
+        <alpha>0.5</alpha>
+        <fadeIn>0.3</fadeIn>
+        <fadeOut>0.4</fadeOut>
+      </kind>
+    </worker>
+  </UIRethemed.Core.EffectDef>
+
+  <UIRethemed.Core.EffectDef Name="UIRethemedCore_Stars">
+    <defName>UIRethemedCore_Stars</defName>
+    <label>stars</label>
+    <description>A field of stars, a few bright and many faint, twinkling and drifting slowly behind a place.</description>
+    <worker Class="UIRethemed.Core.ParticleField">
+      <look>Star</look>
+      <size>3~7</size>
+      <density>0.6</density>
+      <drift>(-3, 0)</drift>
+      <twinkle>0.6</twinkle>
+      <twinkleSpeed>0.5</twinkleSpeed>
+      <alpha>0.8</alpha>
+      <colorKeys><li>particleStar</li></colorKeys>
+    </worker>
+  </UIRethemed.Core.EffectDef>
+
+  <UIRethemed.Core.EffectDef Name="UIRethemedCore_Snow">
+    <defName>UIRethemedCore_Snow</defName>
+    <label>snow</label>
+    <description>Snow falling through a place, drifting and swaying, the nearest flakes the biggest.</description>
+    <worker Class="UIRethemed.Core.ParticleField">
+      <size>2.5~5.5</size>
+      <density>1.2</density>
+      <drift>(8, 36)</drift>
+      <sway>16</sway>
+      <swaySpeed>0.15</swaySpeed>
+      <twinkle>0.15</twinkle>
+      <alpha>0.75</alpha>
+      <colorKeys><li>particleSnow</li></colorKeys>
+    </worker>
+  </UIRethemed.Core.EffectDef>
+</Defs>

@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_ModName>UI Rethemed - Core</UIRethemedCore_ModName>
+  <UIRethemedCore_AreaColour>Change colour</UIRethemedCore_AreaColour>
+  <UIRethemedCore_AreaColourTip>Pick the colour this area shows in.</UIRethemedCore_AreaColourTip>
+  <UIRethemedCore_AreaCopyTip>Make a new area covering the same cells.</UIRethemedCore_AreaCopyTip>
+  <UIRethemedCore_AreaDeleteTip>Remove this area. Colonists and animals restricted to it become unrestricted.</UIRethemedCore_AreaDeleteTip>
+  <UIRethemedCore_AreaExpandTip>Paint more of this area on the map.</UIRethemedCore_AreaExpandTip>
+  <UIRethemedCore_AreaInvertTip>Swap what's in this area with what's out of it, across the whole map.</UIRethemedCore_AreaInvertTip>
+  <UIRethemedCore_AreaRenameTip>Give this area a new name.</UIRethemedCore_AreaRenameTip>
+  <UIRethemedCore_AreaShrinkTip>Erase parts of this area on the map.</UIRethemedCore_AreaShrinkTip>
+  <UIRethemedCore_Ascending>Ascending</UIRethemedCore_Ascending>
+  <UIRethemedCore_AscendingTip>Smallest first, or A to Z.</UIRethemedCore_AscendingTip>
+  <UIRethemedCore_ChoiceSearchHint>Search...</UIRethemedCore_ChoiceSearchHint>
+  <UIRethemedCore_IconSearchHint>Search icons...</UIRethemedCore_IconSearchHint>
+  <UIRethemedCore_NoIcons>No icons match the search.</UIRethemedCore_NoIcons>
+  <!-- The thing filter (FilterTree) -->
+  <UIRethemedCore_FilterEmpty>Nothing here can be allowed.</UIRethemedCore_FilterEmpty>
+  <UIRethemedCore_FilterNoMatch>Nothing matches the search.</UIRethemedCore_FilterNoMatch>
+  <UIRethemedCore_FilterNarrowedEmpty>Nothing here fits the filters picked.</UIRethemedCore_FilterNarrowedEmpty>
+  <UIRethemedCore_FilterClearAllTip>Allow nothing.</UIRethemedCore_FilterClearAllTip>
+  <UIRethemedCore_FilterAllowAllTip>Allow everything listed.</UIRethemedCore_FilterAllowAllTip>
+  <UIRethemedCore_FilterHitPoints>Hit points</UIRethemedCore_FilterHitPoints>
+  <UIRethemedCore_FilterHitPointsTip>Only things with this much of their hit points left.</UIRethemedCore_FilterHitPointsTip>
+  <UIRethemedCore_FilterQualityTip>Only things of these qualities.</UIRethemedCore_FilterQualityTip>
+  <UIRethemedCore_FilterMentalBreak>Mental break chance</UIRethemedCore_FilterMentalBreak>
+  <UIRethemedCore_FilterMentalBreakTip>Only books with this chance of a mental break.</UIRethemedCore_FilterMentalBreakTip>
+  <UIRethemedCore_FilterRange>{0} to {1}</UIRethemedCore_FilterRange>
+  <UIRethemedCore_FilterOnMap>The colony has {0}.</UIRethemedCore_FilterOnMap>
+  <UIRethemedCore_FilterOnly>{0} only</UIRethemedCore_FilterOnly>
+  <UIRethemedCore_FilterShowAll>Show everything</UIRethemedCore_FilterShowAll>
+  <UIRethemedCore_FilterShowAllTip>Shows the whole list again.</UIRethemedCore_FilterShowAllTip>
+  <UIRethemedCore_FilterConditions>Allow settings</UIRethemedCore_FilterConditions>
+  <UIRethemedCore_FilterConditionsTip>Kinds over the whole list, such as rotten or burnable. Left click folds them. The tick sets them all.</UIRethemedCore_FilterConditionsTip>
+  <UIRethemedCore_FilterAllowsTip>Kinds in this category. Left click folds them. The tick sets them all.</UIRethemedCore_FilterAllowsTip>
+  <UIRethemedCore_FilterConditionsOn>{0} of {1} on</UIRethemedCore_FilterConditionsOn>
+  <UIRethemedCore_ChoiceFound>{0} found</UIRethemedCore_ChoiceFound>
+  <UIRethemedCore_ColourBrightness>Brightness</UIRethemedCore_ColourBrightness>
+  <UIRethemedCore_ColourBrightnessTip>Click or drag to pick how bright, dark on the left.</UIRethemedCore_ColourBrightnessTip>
+  <UIRethemedCore_ColourBrightnessLeast>It stops short of dark, as this colour is always drawn bright enough to read.</UIRethemedCore_ColourBrightnessLeast>
+  <UIRethemedCore_ColourCancelTip>Put back the colour it had.</UIRethemedCore_ColourCancelTip>
+  <UIRethemedCore_ColourGroup_Accents>Accents</UIRethemedCore_ColourGroup_Accents>
+  <UIRethemedCore_ColourGroup_Surfaces>Surfaces</UIRethemedCore_ColourGroup_Surfaces>
+  <UIRethemedCore_ColourGroup_TitleBars>Title bars</UIRethemedCore_ColourGroup_TitleBars>
+  <UIRethemedCore_ColourHex>Hex code</UIRethemedCore_ColourHex>
+  <UIRethemedCore_ColourHexTip>The colour as six hex digits, RRGGBB, to type or copy.</UIRethemedCore_ColourHexTip>
+  <UIRethemedCore_ColourPreview>Preview</UIRethemedCore_ColourPreview>
+  <UIRethemedCore_ColourWheel>Colour wheel</UIRethemedCore_ColourWheel>
+  <UIRethemedCore_ColourWheelTip>Click or drag to pick a hue. The outer edge is the strongest.</UIRethemedCore_ColourWheelTip>
+  <UIRethemedCore_Colour_Blue>Information</UIRethemedCore_Colour_Blue>
+  <UIRethemedCore_Colour_BlueTip>Things that show or open something, options, sort order and the usual colour of a bar.</UIRethemedCore_Colour_BlueTip>
+  <UIRethemedCore_Colour_Card>Cards and buttons</UIRethemedCore_Colour_Card>
+  <UIRethemedCore_Colour_CardTip>The faces that sit on a panel: cards, buttons, chips and rows.</UIRethemedCore_Colour_CardTip>
+  <UIRethemedCore_Colour_Default>Default</UIRethemedCore_Colour_Default>
+  <UIRethemedCore_Colour_Gray>Neutral</UIRethemedCore_Colour_Gray>
+  <UIRethemedCore_Colour_GrayTip>Ordinary buttons' outlines, the settings gear, focused fields and anything with no meaning of its own.</UIRethemedCore_Colour_GrayTip>
+  <UIRethemedCore_Colour_Green>Theme colour</UIRethemedCore_Colour_Green>
+  <UIRethemedCore_Colour_GreenTip>What's picked, on or included, and actions that go ahead. Title bars use it too unless you pick their accent below.</UIRethemedCore_Colour_GreenTip>
+  <UIRethemedCore_Colour_Panel>Panels</UIRethemedCore_Colour_Panel>
+  <UIRethemedCore_Colour_PanelTip>The slate panels inside a window, that cards sit on.</UIRethemedCore_Colour_PanelTip>
+  <UIRethemedCore_Colour_Red>Danger</UIRethemedCore_Colour_Red>
+  <UIRethemedCore_Colour_RedTip>Danger, removing things and what's left out. Close buttons turn this colour on hover.</UIRethemedCore_Colour_RedTip>
+  <UIRethemedCore_Colour_TitleAccent>Title bar accent</UIRethemedCore_Colour_TitleAccent>
+  <UIRethemedCore_Colour_TitleAccentTip>The pattern on every title bar and the line along its foot. Until you pick one, it's the theme colour.</UIRethemedCore_Colour_TitleAccentTip>
+  <UIRethemedCore_Colour_TitleBar>Title bar background</UIRethemedCore_Colour_TitleBar>
+  <UIRethemedCore_Colour_TitleBarTip>The fill of every window's, popup's and panel's title bar. Until you pick one, it's the wells' colour.</UIRethemedCore_Colour_TitleBarTip>
+  <UIRethemedCore_Colour_Well>Wells</UIRethemedCore_Colour_Well>
+  <UIRethemedCore_Colour_WellTip>The darkest colour, sunk into the rest: search fields, slots, bar tracks and dark text on bright banners.</UIRethemedCore_Colour_WellTip>
+  <UIRethemedCore_Colour_Window>Window background</UIRethemedCore_Colour_Window>
+  <UIRethemedCore_Colour_WindowTip>The fill of the themed windows and popups. Until you pick one, it's the game's own.</UIRethemedCore_Colour_WindowTip>
+  <UIRethemedCore_Colour_WindowOutline>Window outline</UIRethemedCore_Colour_WindowOutline>
+  <UIRethemedCore_Colour_WindowOutlineTip>The line round the themed windows, popups and hover cards. Until you pick one, it's a lighter shade of the panels' colour, which with the theme's own panels is the game's own outline.</UIRethemedCore_Colour_WindowOutlineTip>
+  <UIRethemedCore_Colour_Yellow>Value</UIRethemedCore_Colour_Yellow>
+  <UIRethemedCore_Colour_YellowTip>Rewards, materials, stars, things coming soon, warnings and dev tools.</UIRethemedCore_Colour_YellowTip>  <UIRethemedCore_Descending>Descending</UIRethemedCore_Descending>
+  <UIRethemedCore_DescendingTip>Biggest first, or Z to A.</UIRethemedCore_DescendingTip>
+  <UIRethemedCore_GraphHint>Drag to move, scroll to zoom. Click a bubble to see it at the side.</UIRethemedCore_GraphHint>
+  <UIRethemedCore_GroupBy>Group by</UIRethemedCore_GroupBy>
+  <UIRethemedCore_GroupOrder>Group order</UIRethemedCore_GroupOrder>
+  <UIRethemedCore_GroupsAscendingTip>The headings in their usual order.</UIRethemedCore_GroupsAscendingTip>
+  <UIRethemedCore_GroupsDescendingTip>The headings the other way round, the last first.</UIRethemedCore_GroupsDescendingTip>
+  <UIRethemedCore_MenuFailed>A themed menu hit a problem and closed: {0}</UIRethemedCore_MenuFailed>
+  <UIRethemedCore_MenuFor>{0} for {1}</UIRethemedCore_MenuFor>
+  <UIRethemedCore_Order>Order</UIRethemedCore_Order>
+  <UIRethemedCore_SortAgainTip>Click the sort already picked to turn it round.</UIRethemedCore_SortAgainTip>
+  <UIRethemedCore_MoreSorts>More</UIRethemedCore_MoreSorts>
+  <UIRethemedCore_SortSearchHint>Find a stat...</UIRethemedCore_SortSearchHint>
+  <UIRethemedCore_NoSorts>No stats match the search.</UIRethemedCore_NoSorts>
+  <UIRethemedCore_SortBy>Sort by</UIRethemedCore_SortBy>
+  <UIRethemedCore_SortMenu>Sort</UIRethemedCore_SortMenu>
+  <UIRethemedCore_NewAreaTip>Add an empty area, ready to paint on the map.</UIRethemedCore_NewAreaTip>
+  <UIRethemedCore_NoAreas>No areas yet. Make one with New area.</UIRethemedCore_NoAreas>
+  <UIRethemedCore_NoColour>No colour</UIRethemedCore_NoColour>
+  <UIRethemedCore_NoColourTip>Take the colour away.</UIRethemedCore_NoColourTip>  <UIRethemedCore_OpenSettings>Settings</UIRethemedCore_OpenSettings>
+  <UIRethemedCore_PartFailed>{0} hit a problem and went back to the game's own. Reload it in UI Rethemed - Core's settings: {1}</UIRethemedCore_PartFailed>
+  <UIRethemedCore_PickColour>Colour: {0}</UIRethemedCore_PickColour>  <UIRethemedCore_Pin>Pin</UIRethemedCore_Pin>
+  <UIRethemedCore_PinTip>Pinned ones stay at the top of the list.</UIRethemedCore_PinTip>
+  <UIRethemedCore_Silver>{0} silver</UIRethemedCore_Silver>
+  <UIRethemedCore_PresetConfirm>Use the {0} preset? The colours you picked yourself will be lost.</UIRethemedCore_PresetConfirm>
+  <UIRethemedCore_Preset_Custom>Your own</UIRethemedCore_Preset_Custom>
+  <UIRethemedCore_PresetLookConfirm>Use the {0} preset? Your own colours, pattern and corners will be replaced.</UIRethemedCore_PresetLookConfirm>
+  <UIRethemedCore_PresetPattern>Uses the {0} pattern.</UIRethemedCore_PresetPattern>
+  <UIRethemedCore_PresetSquare>Square corners.</UIRethemedCore_PresetSquare>
+  <UIRethemedCore_Settings_ModStart>Start from</UIRethemedCore_Settings_ModStart>
+  <UIRethemedCore_Settings_ModStartTip>Whether this mod looks as every other mod does, or has the colours it came with. A colour picked below goes over either.</UIRethemedCore_Settings_ModStartTip>
+  <UIRethemedCore_PreviewTitle>Preview</UIRethemedCore_PreviewTitle>
+  <UIRethemedCore_Preview_Accept>Accept</UIRethemedCore_Preview_Accept>
+  <UIRethemedCore_Preview_Body>Body text on a card</UIRethemedCore_Preview_Body>
+  <UIRethemedCore_Preview_Button>Button</UIRethemedCore_Preview_Button>
+  <UIRethemedCore_Preview_Danger>Danger</UIRethemedCore_Preview_Danger>
+  <UIRethemedCore_Preview_Info>Info</UIRethemedCore_Preview_Info>
+  <UIRethemedCore_Preview_Neutral>Neutral</UIRethemedCore_Preview_Neutral>
+  <UIRethemedCore_Preview_Open>Open</UIRethemedCore_Preview_Open>
+  <UIRethemedCore_Preview_Panel>Panel</UIRethemedCore_Preview_Panel>
+  <UIRethemedCore_Preview_Picked>Picked</UIRethemedCore_Preview_Picked>
+  <UIRethemedCore_Preview_Secondary>Secondary text, beside hatching for what can't be used</UIRethemedCore_Preview_Secondary>
+  <UIRethemedCore_Preview_Theme>Theme</UIRethemedCore_Preview_Theme>
+  <UIRethemedCore_Preview_Value>Value</UIRethemedCore_Preview_Value>  <UIRethemedCore_ResetColours>Reset colours</UIRethemedCore_ResetColours>
+  <UIRethemedCore_ResetColoursConfirm>Put every colour back to the theme's own? The colours you picked will be lost.</UIRethemedCore_ResetColoursConfirm>
+  <UIRethemedCore_ResetColoursNone>The colours are the theme's own already.</UIRethemedCore_ResetColoursNone>
+  <UIRethemedCore_ResetColoursTip>Put every colour back to the theme's own. Asks first.</UIRethemedCore_ResetColoursTip>
+  <UIRethemedCore_ResetPattern>Reset pattern</UIRethemedCore_ResetPattern>
+  <UIRethemedCore_ResetPatternConfirm>Put the pattern back to the honeycomb at its usual strength and size, drifting right at its usual speed, with backgrounds the same?</UIRethemedCore_ResetPatternConfirm>
+  <UIRethemedCore_ResetPatternNone>The pattern is the honeycomb at its usual strength and size already, drifting right at its usual speed, with backgrounds the same.</UIRethemedCore_ResetPatternNone>
+  <UIRethemedCore_ResetPatternTip>Back to the honeycomb at its usual strength and size, drifting right at its usual speed, with backgrounds the same. Asks first.</UIRethemedCore_ResetPatternTip>  <UIRethemedCore_ResetView>Reset view</UIRethemedCore_ResetView>
+  <UIRethemedCore_ResetViewTip>Back to where it started, fitted to the panel.</UIRethemedCore_ResetViewTip>
+  <UIRethemedCore_Settings_Animations>Animations</UIRethemedCore_Settings_Animations>
+  <UIRethemedCore_Settings_AnimationsTip>Hover fades, windows fading in and out, the pattern's drift and the title bar's line, in every UI Rethemed mod built on this one. Off, everything stands still and shows at once. How the pattern moves is under Pattern.</UIRethemedCore_Settings_AnimationsTip>
+  <UIRethemedCore_Settings_Reveals>Windows fade in</UIRethemedCore_Settings_Reveals>
+  <UIRethemedCore_Settings_RevealsTip>Windows rise and fade into view as they open, what's in them following. Off, they appear at once, as the game's do.</UIRethemedCore_Settings_RevealsTip>
+  <UIRethemedCore_Settings_RevealsOut>Windows fade out</UIRethemedCore_Settings_RevealsOut>
+  <UIRethemedCore_Settings_RevealsOutTip>Windows sink and fade out of view as they close. Off, they close at once, as the game's do.</UIRethemedCore_Settings_RevealsOutTip>
+  <UIRethemedCore_Settings_PulseSpeed>Pulse speed: {0}</UIRethemedCore_Settings_PulseSpeed>
+  <UIRethemedCore_Settings_PulseSpeedTip>How fast light runs along the lines in every UI Rethemed mod (the Factions graph, the Research tree), from a quarter of its usual speed to twice it. The pulses stay as far apart, and all keep time with each other.</UIRethemedCore_Settings_PulseSpeedTip>
+  <UIRethemedCore_ResetPulseSpeed>Reset pulse speed</UIRethemedCore_ResetPulseSpeed>
+  <UIRethemedCore_ResetPulseSpeedTip>Puts the pulses back to their usual speed.</UIRethemedCore_ResetPulseSpeedTip>
+  <UIRethemedCore_ResetPulseSpeedNone>The pulses run at their usual speed already.</UIRethemedCore_ResetPulseSpeedNone>
+  <UIRethemedCore_ResetPulseSpeedConfirm>Put the pulses back to their usual speed?</UIRethemedCore_ResetPulseSpeedConfirm>
+  <UIRethemedCore_Settings_SquareCorners>Square corners</UIRethemedCore_Settings_SquareCorners>
+  <UIRethemedCore_Settings_SquareCornersTip>Draws windows, panels and buttons in every UI Rethemed mod built on this one with square corners, closer to the game's own look. Round things stay round.</UIRethemedCore_Settings_SquareCornersTip>
+  <UIRethemedCore_Settings_CentreColumnTip>How much of the window's width the {0} column takes. The columns either side of it shrink or grow by the same amount each to make up the difference.</UIRethemedCore_Settings_CentreColumnTip>
+  <UIRethemedCore_Settings_Colours>Colours</UIRethemedCore_Settings_Colours>
+  <UIRethemedCore_Settings_ColoursHint>Pick any colour again. A preset on the left sets them all at once. Text that goes with an accent follows it.</UIRethemedCore_Settings_ColoursHint>  <UIRethemedCore_Settings_Column>{0}: {1}</UIRethemedCore_Settings_Column>
+  <UIRethemedCore_Settings_Columns>Column widths</UIRethemedCore_Settings_Columns>
+  <UIRethemedCore_Settings_ColumnsTip>How the window's width is shared between the {0}, {1} and {2} columns. The three always add up to 100%.</UIRethemedCore_Settings_ColumnsTip>
+  <UIRethemedCore_Settings_FitHeight>Fit to screen height</UIRethemedCore_Settings_FitHeight>
+  <UIRethemedCore_Settings_FitHeightTip>Makes the {0} as tall as the screen allows: it still sits on the bottom bar, and its top reaches the top of the screen. Untick to set its height yourself.</UIRethemedCore_Settings_FitHeightTip>
+  <UIRethemedCore_Settings_FitWidth>Fit to screen width</UIRethemedCore_Settings_FitWidth>
+  <UIRethemedCore_Settings_FitWidthTip>Makes the {0} as wide as the screen, from its left edge to its right. Untick to set its width yourself.</UIRethemedCore_Settings_FitWidthTip>
+  <UIRethemedCore_Settings_Height>Window height: {0}</UIRethemedCore_Settings_Height>
+  <UIRethemedCore_Settings_HeightTip>How tall the {0} is, from {1} to {2} of its usual height. It still sits on the bottom bar and never grows past the top of the screen.</UIRethemedCore_Settings_HeightTip>
+  <UIRethemedCore_Settings_OnlyOnCore>These change every UI Rethemed mod built on Core. Mods in the series not yet built on it keep the theme's own look until they are.</UIRethemedCore_Settings_OnlyOnCore>
+  <UIRethemedCore_Settings_Overridden>{0} is showing a look of its own for now. What you pick here is kept, and shows once it stops.</UIRethemedCore_Settings_Overridden>
+  <UIRethemedCore_Settings_OverriddenSomeone>Another mod is showing a look of its own for now. What you pick here is kept, and shows once it stops.</UIRethemedCore_Settings_OverriddenSomeone>
+  <UIRethemedCore_Settings_Pattern>Pattern</UIRethemedCore_Settings_Pattern>
+  <UIRethemedCore_Settings_PatternHint>What title bars, picked things, slots and wells are patterned with.</UIRethemedCore_Settings_PatternHint>
+  <UIRethemedCore_Settings_PatternStrength>Pattern strength: {0}</UIRethemedCore_Settings_PatternStrength>
+  <UIRethemedCore_Settings_PatternStrengthTip>How strongly the pattern is drawn, from a quarter of its usual strength to twice it. Hatching keeps its own.</UIRethemedCore_Settings_PatternStrengthTip>
+  <UIRethemedCore_Settings_PatternStrengthName>Strength</UIRethemedCore_Settings_PatternStrengthName>
+  <UIRethemedCore_Settings_PatternScale>Size</UIRethemedCore_Settings_PatternScale>
+  <UIRethemedCore_Settings_PatternScaleTip>How big the pattern is drawn on title bars, picked things, slots and wells, from half its usual size to twice it. Hatching follows it.</UIRethemedCore_Settings_PatternScaleTip>
+  <UIRethemedCore_Settings_PatternMovement>Movement</UIRethemedCore_Settings_PatternMovement>
+  <UIRethemedCore_Settings_PatternStill>Animations are off under Style, so the patterns stand still.</UIRethemedCore_Settings_PatternStill>
+  <UIRethemedCore_Settings_PatternMoves>Patterns move</UIRethemedCore_Settings_PatternMoves>
+  <UIRethemedCore_Settings_PatternMovesTip>The patterns drift slowly across title bars, picked things, slots and wells in every UI Rethemed mod built on this one. Untick to keep them still; hover fades and the title bar's line still move.</UIRethemedCore_Settings_PatternMovesTip>
+  <UIRethemedCore_Settings_PatternDirection>Direction</UIRethemedCore_Settings_PatternDirection>
+  <UIRethemedCore_Settings_PatternDirectionTip>Which way the patterns drift.</UIRethemedCore_Settings_PatternDirectionTip>
+  <UIRethemedCore_Settings_PatternSpeed>Speed</UIRethemedCore_Settings_PatternSpeed>
+  <UIRethemedCore_Settings_PatternSpeedTip>How fast the patterns drift, from a quarter of their usual speed to four times it.</UIRethemedCore_Settings_PatternSpeedTip>
+  <UIRethemedCore_Direction_Up>Up</UIRethemedCore_Direction_Up>
+  <UIRethemedCore_Direction_Right>Right</UIRethemedCore_Direction_Right>
+  <UIRethemedCore_Direction_Down>Down</UIRethemedCore_Direction_Down>
+  <UIRethemedCore_Direction_Left>Left</UIRethemedCore_Direction_Left>
+  <UIRethemedCore_Settings_Backgrounds>Backgrounds</UIRethemedCore_Settings_Backgrounds>
+  <UIRethemedCore_Settings_BackgroundsHint>Big surfaces behind everything else, such as the graphs on the Ideology and Factions pages.</UIRethemedCore_Settings_BackgroundsHint>
+  <UIRethemedCore_Settings_BackgroundPattern>Pattern</UIRethemedCore_Settings_BackgroundPattern>
+  <UIRethemedCore_Settings_BackgroundPatternTip>The pattern big surfaces are drawn in. Some patterns have a bigger picture of their own for these.</UIRethemedCore_Settings_BackgroundPatternTip>
+  <UIRethemedCore_Settings_BackgroundSame>Same as above ({0})</UIRethemedCore_Settings_BackgroundSame>
+  <UIRethemedCore_ModPatterns>{0}'s patterns</UIRethemedCore_ModPatterns>
+  <UIRethemedCore_ModPatternTheme>Theme's pattern</UIRethemedCore_ModPatternTheme>
+  <UIRethemedCore_ModPatternDefault>Default ({0})</UIRethemedCore_ModPatternDefault>
+  <UIRethemedCore_ModPatternStrength>Strength</UIRethemedCore_ModPatternStrength>
+  <UIRethemedCore_ModPatternStrengthTip>How strongly the {0}'s pattern is drawn, as a share of the theme's own strength. At 0% it has none.</UIRethemedCore_ModPatternStrengthTip>
+  <UIRethemedCore_ResetModPatterns>Reset patterns</UIRethemedCore_ResetModPatterns>
+  <UIRethemedCore_ResetModPatternsTip>Puts every one of {0}'s patterns, and how strongly each is drawn, back to its default. Asks first.</UIRethemedCore_ResetModPatternsTip>
+  <UIRethemedCore_ResetModPatternsNone>{0}'s patterns are their defaults already.</UIRethemedCore_ResetModPatternsNone>
+  <UIRethemedCore_ResetModPatternsConfirm>Put every one of {0}'s patterns, and how strongly each is drawn, back to its default?</UIRethemedCore_ResetModPatternsConfirm>
+  <UIRethemedCore_PatternPicker_FollowTip>No pattern of its own: it's drawn in {0}, as everything around it is.</UIRethemedCore_PatternPicker_FollowTip>
+  <UIRethemedCore_Settings_BackgroundHasLarge>Has a bigger picture for backgrounds.</UIRethemedCore_Settings_BackgroundHasLarge>
+  <UIRethemedCore_Settings_BackgroundScale>Size</UIRethemedCore_Settings_BackgroundScale>
+  <UIRethemedCore_Settings_BackgroundScaleTip>How big the pattern is drawn on backgrounds, from half its usual size to twice it.</UIRethemedCore_Settings_BackgroundScaleTip>
+  <UIRethemedCore_Settings_Preset>Preset</UIRethemedCore_Settings_Preset>
+  <UIRethemedCore_Settings_PresetsHint>Each sets every mod's colours, pattern and corners at once. Change any of them after.</UIRethemedCore_Settings_PresetsHint>  <UIRethemedCore_Settings_ResetColumns>Reset column widths</UIRethemedCore_Settings_ResetColumns>
+  <UIRethemedCore_Settings_SettingsGear>Settings gear on title bars</UIRethemedCore_Settings_SettingsGear>
+  <UIRethemedCore_Settings_SettingsGearTip>Show a gear beside the close button that opens that mod's settings.</UIRethemedCore_Settings_SettingsGearTip>
+  <UIRethemedCore_Settings_ModButtons>Other mods' buttons on settings windows</UIRethemedCore_Settings_ModButtons>
+  <UIRethemedCore_Settings_ModButtonsTip>Buttons other mods draw on a themed settings window, such as Export and Import Mod Settings', go beside its close button, drawn as it is. Untick to leave them where those mods draw them.</UIRethemedCore_Settings_ModButtonsTip>
+  <UIRethemedCore_Settings_SideColumnTip>How much of the window's width the {0} column takes. The {1} column in the middle grows or shrinks to make up the difference.</UIRethemedCore_Settings_SideColumnTip>
+  <UIRethemedCore_Settings_TwoColumnsTip>How the window's width is shared between the {0} and the {1}. The two always add up to 100%.</UIRethemedCore_Settings_TwoColumnsTip>
+  <UIRethemedCore_Settings_ShareColumnTip>How much of the window's width the {0} takes, from {2} to {3}. The {1} grows or shrinks to make up the difference.</UIRethemedCore_Settings_ShareColumnTip>
+  <UIRethemedCore_Settings_ResetTwoColumnsTip>Puts the {0} and the {1} back to their usual widths. Asks first.</UIRethemedCore_Settings_ResetTwoColumnsTip>
+  <UIRethemedCore_Settings_ResetTwoColumnsConfirm>Put the {0} and the {1} back to their usual widths? The widths you set will be lost.</UIRethemedCore_Settings_ResetTwoColumnsConfirm>
+  <UIRethemedCore_FactionCardClick>Click for this faction's info card.</UIRethemedCore_FactionCardClick>
+  <UIRethemedCore_FactionYours>Your faction</UIRethemedCore_FactionYours>
+  <UIRethemedCore_Settings_Style>Style</UIRethemedCore_Settings_Style>
+  <UIRethemedCore_Settings_WidthName>Width</UIRethemedCore_Settings_WidthName>
+  <UIRethemedCore_Settings_HeightName>Height</UIRethemedCore_Settings_HeightName>
+  <UIRethemedCore_Settings_FitShort>Fit</UIRethemedCore_Settings_FitShort>
+  <UIRethemedCore_Settings_ResetRow>Reset</UIRethemedCore_Settings_ResetRow>
+  <UIRethemedCore_Settings_ResetRowTip>Puts it back to {0}.</UIRethemedCore_Settings_ResetRowTip>
+  <UIRethemedCore_Settings_AtDefault>Already at its usual value.</UIRethemedCore_Settings_AtDefault>
+  <UIRethemedCore_Settings_ResetRowConfirm>Put the {0} back to {1}?</UIRethemedCore_Settings_ResetRowConfirm>
+  <UIRethemedCore_Settings_Width>Window width: {0}</UIRethemedCore_Settings_Width>
+  <UIRethemedCore_Settings_WidthTip>How wide the {0} is, from {1} to {2} of its usual width, never wider than the screen.</UIRethemedCore_Settings_WidthTip>
+  <UIRethemedCore_TipsPart>Themed tooltips</UIRethemedCore_TipsPart>
+  <UIRethemedCore_RequestedCardsPart>Themed hover cards</UIRethemedCore_RequestedCardsPart>
+  <UIRethemedCore_SettingsWindowPart>Themed settings windows</UIRethemedCore_SettingsWindowPart>
+  <UIRethemedCore_Reload>Reload</UIRethemedCore_Reload>
+  <UIRethemedCore_ReloadSummary>{0} turned off</UIRethemedCore_ReloadSummary>
+  <UIRethemedCore_ReloadHint>These hit a problem and went back to the game's own. Reload one to theme it again without restarting; if the problem is still there, it turns off again. Cause copies what went wrong, to paste into a bug report.</UIRethemedCore_ReloadHint>
+  <UIRethemedCore_ReloadTip>Turns it back on, in the theme again, with no restart. If the problem is still there, it turns off again.</UIRethemedCore_ReloadTip>
+  <UIRethemedCore_ReloadTimes>{0}, off {1} times this session</UIRethemedCore_ReloadTimes>
+  <UIRethemedCore_Reloaded>{0} is back on, in the theme again.</UIRethemedCore_Reloaded>
+  <UIRethemedCore_Cause>Cause</UIRethemedCore_Cause>
+  <UIRethemedCore_CauseTip>Copies what went wrong, with the mod's and the game's versions, to paste into a bug report.</UIRethemedCore_CauseTip>
+  <UIRethemedCore_CauseCopied>Copied what went wrong. Paste it into a bug report.</UIRethemedCore_CauseCopied>
+  <UIRethemedCore_Card_Details>Details</UIRethemedCore_Card_Details>
+  <UIRethemedCore_TrendAgo>{0} ago</UIRethemedCore_TrendAgo>
+  <UIRethemedCore_TrendEmpty>Recording: this fills in as you play.</UIRethemedCore_TrendEmpty>
+  <UIRethemedCore_TrendNow>Now</UIRethemedCore_TrendNow>
+  <UIRethemedCore_UseDefault>Use default</UIRethemedCore_UseDefault>
+  <UIRethemedCore_UseDefaultTip>Go back to the theme's own colour for this.</UIRethemedCore_UseDefaultTip>  <UIRethemedCore_Unpin>Unpin</UIRethemedCore_Unpin>
+  <UIRethemedCore_Pattern_From>From {0}</UIRethemedCore_Pattern_From>
+  <UIRethemedCore_Settings_AnimationsOff>Animations off</UIRethemedCore_Settings_AnimationsOff>
+  <UIRethemedCore_Settings_AnimationsOn>Animations on</UIRethemedCore_Settings_AnimationsOn>
+  <UIRethemedCore_Settings_StyleSummaryTabs>{0}, tabs {1}</UIRethemedCore_Settings_StyleSummaryTabs>
+  <UIRethemedCore_Settings_TabOpacity>Tab opacity (Experimental)</UIRethemedCore_Settings_TabOpacity>
+  <UIRethemedCore_Settings_TabOpacityTip>How solid every UI Rethemed mod's tabs are, the inspect pane and its tabs among them. What's on them stays solid. It's experimental and still being worked on.</UIRethemedCore_Settings_TabOpacityTip>
+  <UIRethemedCore_Settings_LookInCore>The pattern, the colours, the animations and the settings gear are picked once for every UI Rethemed mod, in UI Rethemed - Core's settings.</UIRethemedCore_Settings_LookInCore>
+  <UIRethemedCore_Settings_OpenTheme>Theme settings</UIRethemedCore_Settings_OpenTheme>
+  <UIRethemedCore_Settings_OpenThemeTip>Opens UI Rethemed - Core's settings at this mod's colours, in place of these, which are saved as they close.</UIRethemedCore_Settings_OpenThemeTip>
+  <UIRethemedCore_Settings_PatternSummary>{0}, {1}</UIRethemedCore_Settings_PatternSummary>
+  <UIRethemedCore_FoldPanel>Collapse</UIRethemedCore_FoldPanel>
+  <UIRethemedCore_FoldPanelTip>Click to collapse</UIRethemedCore_FoldPanelTip>
+  <UIRethemedCore_FoldedTip>Click to open</UIRethemedCore_FoldedTip>
+  <UIRethemedCore_ListFold>Fold</UIRethemedCore_ListFold>
+  <UIRethemedCore_ListUnfold>Unfold</UIRethemedCore_ListUnfold>
+  <UIRethemedCore_CopyPalette>Copy</UIRethemedCore_CopyPalette>
+  <UIRethemedCore_CopyPaletteDone>Palette copied. Paste it to someone, or into a file in a mod's Defs folder.</UIRethemedCore_CopyPaletteDone>
+  <UIRethemedCore_CopyPaletteTip>Copies your colours as a palette, as text. Someone else pastes it in here with Paste; saved as a file in a mod's Defs folder, it's a palette in everyone's picker.</UIRethemedCore_CopyPaletteTip>
+  <UIRethemedCore_MyPalette>My palette</UIRethemedCore_MyPalette>
+  <UIRethemedCore_PastePalette>Paste</UIRethemedCore_PastePalette>
+  <UIRethemedCore_PastePaletteConfirm>Use the {0} palette you copied? The colours you picked yourself will be lost.</UIRethemedCore_PastePaletteConfirm>
+  <UIRethemedCore_PastePaletteDone>{0} pasted: {1} colours.</UIRethemedCore_PastePaletteDone>
+  <UIRethemedCore_PastePaletteNone>What's copied isn't a palette. Copy one made with Copy here, or a palette file's text.</UIRethemedCore_PastePaletteNone>
+  <UIRethemedCore_PastePaletteTip>Takes the palette you've copied in place of your colours. Asks first if you'd lose colours of your own.</UIRethemedCore_PastePaletteTip>
+  <UIRethemedCore_SavePalette>Save</UIRethemedCore_SavePalette>
+  <UIRethemedCore_SavePaletteDone>Palette saved to:\n\n{0}\n\nPut it in a mod's Defs folder (the mod loads after UI Rethemed - Core) and it shows with the presets. Open it to give it its own name first.</UIRethemedCore_SavePaletteDone>
+  <UIRethemedCore_SavePaletteFailed>Couldn't save the palette: {0}</UIRethemedCore_SavePaletteFailed>
+  <UIRethemedCore_SavePaletteTip>Saves your colours as a palette file, in {0}. It never writes over one already there.</UIRethemedCore_SavePaletteTip>
+  <UIRethemedCore_Share>Share</UIRethemedCore_Share>
+  <UIRethemedCore_ShareHint>Your colours as a palette, to give to someone or to put in a mod.</UIRethemedCore_ShareHint>
+  <UIRethemedCore_ShareLookHint>Your look as a preset, with its colours, pattern and corners, to give to someone or to put in a mod.</UIRethemedCore_ShareLookHint>
+  <UIRethemedCore_CopyLookTip>Copies your look as a preset, as text. Someone else pastes it in here with Paste. Saved as a file in a mod's Defs folder, it's a preset in everyone's list.</UIRethemedCore_CopyLookTip>
+  <UIRethemedCore_CopyLookDone>Preset copied. Paste it to someone, or into a file in a mod's Defs folder.</UIRethemedCore_CopyLookDone>
+  <UIRethemedCore_PasteLookTip>Takes the preset you've copied in place of your look. Asks first if you'd lose a look of your own.</UIRethemedCore_PasteLookTip>
+  <UIRethemedCore_PasteLookConfirm>Use the {0} preset you copied? Your own colours, pattern and corners will be replaced.</UIRethemedCore_PasteLookConfirm>
+  <UIRethemedCore_SaveLookTip>Saves your look as a preset file, in {0}. It never writes over one already there.</UIRethemedCore_SaveLookTip>
+  <UIRethemedCore_Colour_Follows>Follows</UIRethemedCore_Colour_Follows>
+  <UIRethemedCore_EveryMod>Every mod</UIRethemedCore_EveryMod>
+  <UIRethemedCore_EveryModNote>The colours every UI Rethemed mod has unless it has its own</UIRethemedCore_EveryModNote>
+  <UIRethemedCore_FollowTip>Takes this colour of the mod's own away, so it follows every mod's again.</UIRethemedCore_FollowTip>
+  <UIRethemedCore_ModFollows>Follows every mod</UIRethemedCore_ModFollows>
+  <UIRethemedCore_ModFollowsNote>No colours of its own: it looks as every other mod does</UIRethemedCore_ModFollowsNote>
+  <UIRethemedCore_ModOwn>{0} colours of its own</UIRethemedCore_ModOwn>
+  <UIRethemedCore_ResetModColours>Follow every mod</UIRethemedCore_ResetModColours>
+  <UIRethemedCore_ResetModColoursConfirm>Take away the colours {0} has of its own? It will look as every other mod does.</UIRethemedCore_ResetModColoursConfirm>
+  <UIRethemedCore_ResetModColoursNone>{0} has no colours of its own: it follows every mod already.</UIRethemedCore_ResetModColoursNone>
+  <UIRethemedCore_ResetModColoursTip>Takes away the colours {0} has of its own, so it looks as every other mod does. Asks first.</UIRethemedCore_ResetModColoursTip>
+  <UIRethemedCore_Settings_ColoursForHint>Colours for {0} alone. Anything left as it is follows every mod.</UIRethemedCore_Settings_ColoursForHint>
+  <UIRethemedCore_ModShipped>The mod's own</UIRethemedCore_ModShipped>
+  <UIRethemedCore_ModShippedNote>The colours the mod came with</UIRethemedCore_ModShippedNote>
+  <UIRethemedCore_ShippedTip>Takes your pick for this colour away, so it's the mod's own again, or every mod's where the mod has none.</UIRethemedCore_ShippedTip>
+  <UIRethemedCore_Preview_Action>Action</UIRethemedCore_Preview_Action>
+  <UIRethemedCore_Preview_Card>A card about a thing</UIRethemedCore_Preview_Card>
+  <UIRethemedCore_Preview_CardNote>Where it stands</UIRethemedCore_Preview_CardNote>
+  <UIRethemedCore_Preview_ChipNot>Kept out</UIRethemedCore_Preview_ChipNot>
+  <UIRethemedCore_Preview_ChipOff>Off</UIRethemedCore_Preview_ChipOff>
+  <UIRethemedCore_Preview_ChipOn>Let through</UIRethemedCore_Preview_ChipOn>
+  <UIRethemedCore_Preview_Choice>A choice</UIRethemedCore_Preview_Choice>
+  <UIRethemedCore_Preview_Coloured>With its own colour</UIRethemedCore_Preview_Coloured>
+  <UIRethemedCore_Preview_Column>Columns</UIRethemedCore_Preview_Column>
+  <UIRethemedCore_Preview_Fact>A fact</UIRethemedCore_Preview_Fact>
+  <UIRethemedCore_Preview_Graph>Graph</UIRethemedCore_Preview_Graph>
+  <UIRethemedCore_Preview_GraphCaption>A graph: Factions, Research, Ideology</UIRethemedCore_Preview_GraphCaption>
+  <UIRethemedCore_Preview_Group>A group</UIRethemedCore_Preview_Group>
+  <UIRethemedCore_Preview_GroupNote>7 in it, 2 need attention</UIRethemedCore_Preview_GroupNote>
+  <UIRethemedCore_Preview_Level>Level</UIRethemedCore_Preview_Level>
+  <UIRethemedCore_Preview_List>List</UIRethemedCore_Preview_List>
+  <UIRethemedCore_Preview_ListCaption>A list: Wildlife, Animals</UIRethemedCore_Preview_ListCaption>
+  <UIRethemedCore_Preview_Menu>Menu</UIRethemedCore_Preview_Menu>
+  <UIRethemedCore_Preview_MenuCaption>A menu and a card: every mod</UIRethemedCore_Preview_MenuCaption>
+  <UIRethemedCore_Preview_Name>Name</UIRethemedCore_Preview_Name>
+  <UIRethemedCore_Preview_Row>A row</UIRethemedCore_Preview_Row>
+  <UIRethemedCore_Preview_RowPicked>A picked row</UIRethemedCore_Preview_RowPicked>
+  <UIRethemedCore_Preview_Table>Table</UIRethemedCore_Preview_Table>
+  <UIRethemedCore_Preview_TableCaption>A table: Work, Animals</UIRethemedCore_Preview_TableCaption>
+  <UIRethemedCore_Preview_Tag>Tag</UIRethemedCore_Preview_Tag>
+  <UIRethemedCore_Preview_Who>Change 1 picked</UIRethemedCore_Preview_Who>
+  <UIRethemedCore_Preview_WindowCaption>A window: every mod</UIRethemedCore_Preview_WindowCaption>
+  <UIRethemedCore_Preview_Tabs>Tabs</UIRethemedCore_Preview_Tabs>
+  <UIRethemedCore_Preview_TabsCaption>A window with tabs: Info Card, these settings</UIRethemedCore_Preview_TabsCaption>
+  <UIRethemedCore_Preview_TabOverview>Overview</UIRethemedCore_Preview_TabOverview>
+  <UIRethemedCore_Preview_TabDetails>Details</UIRethemedCore_Preview_TabDetails>
+  <UIRethemedCore_Preview_TabPeople>People</UIRethemedCore_Preview_TabPeople>
+  <UIRethemedCore_Preview_TabLinks>Links</UIRethemedCore_Preview_TabLinks>
+  <!-- Tabs too many for two rows, in pages (CoreWidgets.Tabs). -->
+  <UIRethemedCore_TabPageBack>Previous tabs</UIRethemedCore_TabPageBack>
+  <UIRethemedCore_TabPageNext>Next tabs</UIRethemedCore_TabPageNext>
+  <UIRethemedCore_TabPages>Tab pages</UIRethemedCore_TabPages>
+  <UIRethemedCore_TabPagesTip>Page {0} of {1}. The mouse wheel over the tabs turns the page too.</UIRethemedCore_TabPagesTip>
+  <UIRethemedCore_ModNoCore>{0} doesn't draw in the theme's colours, so there are none of those to set for it.</UIRethemedCore_ModNoCore>
+  <UIRethemedCore_ModOwnColours>{0}'s own</UIRethemedCore_ModOwnColours>
+  <UIRethemedCore_ResetOwnColours>Reset these colours</UIRethemedCore_ResetOwnColours>
+  <UIRethemedCore_ResetOwnColoursConfirm>Put {0}'s own colours back to the ones it came with? The ones you picked will be lost.</UIRethemedCore_ResetOwnColoursConfirm>
+  <UIRethemedCore_ResetOwnColoursNone>{0}'s own colours are the ones it came with already.</UIRethemedCore_ResetOwnColoursNone>
+  <UIRethemedCore_ResetOwnColoursTip>Puts {0}'s own colours back to the ones it came with. Asks first.</UIRethemedCore_ResetOwnColoursTip>
+  <UIRethemedCore_Settings_Meanings>Colours with a meaning</UIRethemedCore_Settings_Meanings>
+  <UIRethemedCore_Settings_MeaningsHint>These mean the same thing in every UI Rethemed mod, so they stay as they are whatever palette is picked.</UIRethemedCore_Settings_MeaningsHint>
+  <UIRethemedCore_Settings_GenderColors>Colour gender symbols</UIRethemedCore_Settings_GenderColors>
+  <UIRethemedCore_Settings_GenderColorsTip>Draw the male and female symbols in a colour each, wherever a UI Rethemed mod shows them, so they read at a glance. Pick the colours under Genders below. Off, they're white, as the game draws them.</UIRethemedCore_Settings_GenderColorsTip>
+  <UIRethemedCore_ResetMeaningsConfirm>Put these colours back to the ones they came with? The ones you picked will be lost.</UIRethemedCore_ResetMeaningsConfirm>
+  <UIRethemedCore_ResetMeaningsNone>These colours are the ones they came with already.</UIRethemedCore_ResetMeaningsNone>
+  <UIRethemedCore_ResetMeaningsTip>Puts these colours back to the ones they came with. Asks first.</UIRethemedCore_ResetMeaningsTip>
+  <UIRethemedCore_OrderDrag>Drag</UIRethemedCore_OrderDrag>
+  <UIRethemedCore_OrderDragTip>Drag the row up or down to move it, from here or anywhere off its buttons.</UIRethemedCore_OrderDragTip>
+  <UIRethemedCore_OrderUp>Move up</UIRethemedCore_OrderUp>
+  <UIRethemedCore_OrderUpTip>Ctrl-click to move it to the top.</UIRethemedCore_OrderUpTip>
+  <UIRethemedCore_OrderDown>Move down</UIRethemedCore_OrderDown>
+  <UIRethemedCore_OrderDownTip>Ctrl-click to move it to the bottom.</UIRethemedCore_OrderDownTip>
+  <UIRethemedCore_OrderShow>Show</UIRethemedCore_OrderShow>
+  <UIRethemedCore_OrderHide>Hide</UIRethemedCore_OrderHide>
+  <UIRethemedCore_OrderHideTip>Shows or hides it.</UIRethemedCore_OrderHideTip>
+  <!-- An age tag and its hover card, as Colonist Card's (AgeInfo, AgeCard) -->
+  <UIRethemedCore_Age_Days>{0}d</UIRethemedCore_Age_Days>
+  <UIRethemedCore_Age_Life>Life</UIRethemedCore_Age_Life>
+  <UIRethemedCore_Age_LifeValue>{0} of {1} years</UIRethemedCore_Age_LifeValue>
+  <UIRethemedCore_Age_Chronological>Chronological age</UIRethemedCore_Age_Chronological>
+  <UIRethemedCore_Age_NextBirthday>Next birthday</UIRethemedCore_Age_NextBirthday>
+  <UIRethemedCore_Age_In>in {0}</UIRethemedCore_Age_In>
+  <UIRethemedCore_Age_NotAgeing>Not ageing</UIRethemedCore_Age_NotAgeing>
+  <UIRethemedCore_Age_NewCondition>New age condition</UIRethemedCore_Age_NewCondition>
+  <UIRethemedCore_Age_None>None possible</UIRethemedCore_Age_None>
+  <UIRethemedCore_Age_NoneEver>None, ever</UIRethemedCore_Age_NoneEver>
+  <!-- The hover card for entries on a card set in XML (PawnCardTip) -->
+  <UIRethemedCore_CardGood>Good</UIRethemedCore_CardGood>
+  <UIRethemedCore_CardBad>Bad</UIRethemedCore_CardBad>
+  <!-- Under it, where a click opens the card's mod's own inspect tab (PawnCardDef.openTab); {0} is the tab's name, such as "Genes" -->
+  <UIRethemedCore_CardOpenTab>Click to open its {0} tab.</UIRethemedCore_CardOpenTab>
+  <!-- Settings rows, as Colonist Card's (SettingsCards.FollowSlider, TickList; ColumnShares; the pulse speed on one line) -->
+  <UIRethemedCore_Settings_PulseSpeedName>Pulse speed</UIRethemedCore_Settings_PulseSpeedName>
+  <UIRethemedCore_Settings_ResetColumnsTip>Puts the three columns back to their usual widths. Asks first.</UIRethemedCore_Settings_ResetColumnsTip>
+  <UIRethemedCore_Settings_ResetColumnsConfirm>Put the three columns back to their usual widths? The widths you set will be lost.</UIRethemedCore_Settings_ResetColumnsConfirm>
+  <UIRethemedCore_Settings_FollowAgainTip>Lets it follow again, as it did before you moved it.</UIRethemedCore_Settings_FollowAgainTip>
+  <UIRethemedCore_Settings_FollowingTip>Nothing to reset: it follows until you move it.</UIRethemedCore_Settings_FollowingTip>
+  <UIRethemedCore_Settings_FollowConfirm>Let the {0} follow again? The value you set will be lost.</UIRethemedCore_Settings_FollowConfirm>
+  <UIRethemedCore_Settings_TicksDefaults>Defaults</UIRethemedCore_Settings_TicksDefaults>
+  <UIRethemedCore_Settings_TicksDefaultsTip>Puts every one of these back as it comes. Asks first.</UIRethemedCore_Settings_TicksDefaultsTip>
+  <UIRethemedCore_Settings_TicksDefaultsNone>Every one of these is as it comes already.</UIRethemedCore_Settings_TicksDefaultsNone>
+  <UIRethemedCore_Settings_TicksDefaultsConfirm>Put every one of the {0} back as it comes? The ones you changed will be lost.</UIRethemedCore_Settings_TicksDefaultsConfirm>
+  <UIRethemedCore_Settings_TicksNone>Nothing matches "{0}".</UIRethemedCore_Settings_TicksNone>
+  <UIRethemedCore_Settings_TicksSummary>{0} of {1}</UIRethemedCore_Settings_TicksSummary>
+  <!-- The area picker, as Colonist Card's and Animals' (AreaChoices) -->
+  <UIRethemedCore_AreaPicker>Allowed area</UIRethemedCore_AreaPicker>
+  <UIRethemedCore_AreaPickerNone>None of these can be kept to an area.</UIRethemedCore_AreaPickerNone>
+  <!-- A skill's hover card (SkillCard) -->
+  <UIRethemedCore_SkillLevel>Level {0}</UIRethemedCore_SkillLevel>
+  <!-- Effects mods place (Effects, EffectPlacementDef): the Effects card on Core's settings page, and each effect's tick (SettingsCards.EffectTick) -->
+  <UIRethemedCore_Settings_Effects>Effects</UIRethemedCore_Settings_Effects>
+  <UIRethemedCore_Settings_EffectsSummary>{0} of {1} on</UIRethemedCore_Settings_EffectsSummary>
+  <UIRethemedCore_Settings_EffectsOff>All off</UIRethemedCore_Settings_EffectsOff>
+  <UIRethemedCore_Settings_EffectsHint>What mods play behind what they draw, such as the void mist on Research's Anomaly tab, and what moves over their bars. One that's off isn't drawn at all.</UIRethemedCore_Settings_EffectsHint>
+  <UIRethemedCore_Settings_EffectsAll>Play effects</UIRethemedCore_Settings_EffectsAll>
+  <UIRethemedCore_Settings_EffectsAllTip>Play the effects below wherever mods place them. Off, none of them is drawn.</UIRethemedCore_Settings_EffectsAllTip>
+  <UIRethemedCore_Settings_EffectTip>{0}\n\nIt stands still while animations are off. Off, it isn't drawn at all.</UIRethemedCore_Settings_EffectTip>
+  <UIRethemedCore_Settings_EffectBroken>{0}\n\nIt went wrong, so it's off until the game is started again.</UIRethemedCore_Settings_EffectBroken>
+  <!-- Bars' living looks (BarLooks, BarLookDef): their tick on the Effects card, and in a mod's own settings (SettingsCards.BarLooksTick) -->
+  <UIRethemedCore_Settings_BarLooks>Living bars</UIRethemedCore_Settings_BarLooks>
+  <UIRethemedCore_Settings_BarLooksTip>Some bars move with a look of their own, such as a shield's hex field, psyfocus's mana or heat's glow. They stand still while animations are off.</UIRethemedCore_Settings_BarLooksTip>
+  <UIRethemedCore_Settings_BarLooksNoEffects>Play effects is off in Core's settings, so no bar shows its look.</UIRethemedCore_Settings_BarLooksNoEffects>
+  <!-- A file list a mod hands over (FileListWindow): the heading over its files, an empty list, the version's tip, the name to save under and Load's reason -->
+  <UIRethemedCore_FileListSaved>Saved</UIRethemedCore_FileListSaved>
+  <UIRethemedCore_FileListNone>Nothing saved yet.</UIRethemedCore_FileListNone>
+  <UIRethemedCore_FileListNoneFound>Nothing matches the search.</UIRethemedCore_FileListNoneFound>
+  <UIRethemedCore_FileListVersion>Game version</UIRethemedCore_FileListVersion>
+  <UIRethemedCore_FileListNameHint>Name</UIRethemedCore_FileListNameHint>
+  <UIRethemedCore_FileListPickToLoad>Pick one to load.</UIRethemedCore_FileListPickToLoad>
+
+  <!-- Rich text box (SearchField.RichTextArea) -->
+  <UIRethemedCore_RichBold>Bold</UIRethemedCore_RichBold>
+  <UIRethemedCore_RichBoldTip>Makes the picked words bold, or the word at the cursor. Ctrl B does the same.</UIRethemedCore_RichBoldTip>
+  <UIRethemedCore_RichItalic>Italic</UIRethemedCore_RichItalic>
+  <UIRethemedCore_RichItalicTip>Slants the picked words, or the word at the cursor. Ctrl I does the same.</UIRethemedCore_RichItalicTip>
+  <UIRethemedCore_RichColour>Colour</UIRethemedCore_RichColour>
+  <UIRethemedCore_RichColourTip>Colours the picked words, or the word at the cursor.</UIRethemedCore_RichColourTip>
+  <UIRethemedCore_RichClear>Clear formatting</UIRethemedCore_RichClear>
+  <UIRethemedCore_RichClearTip>Takes the bold, italic and colour off the picked words, or the word at the cursor.</UIRethemedCore_RichClearTip>
+  <UIRethemedCore_RichPreview>Preview</UIRethemedCore_RichPreview>
+  <UIRethemedCore_RichPreviewTip>Shows the text as it will read, under the box.</UIRethemedCore_RichPreviewTip>
+  <UIRethemedCore_RichNames>Names</UIRethemedCore_RichNames>
+  <UIRethemedCore_RichNamesTip>The colour the game gives names.</UIRethemedCore_RichNamesTip>
+  <UIRethemedCore_RichGreen>Green</UIRethemedCore_RichGreen>
+  <UIRethemedCore_RichYellow>Yellow</UIRethemedCore_RichYellow>
+  <UIRethemedCore_RichRed>Red</UIRethemedCore_RichRed>
+  <UIRethemedCore_RichBlue>Blue</UIRethemedCore_RichBlue>
+  <UIRethemedCore_RichWhite>White</UIRethemedCore_RichWhite>
+  <UIRethemedCore_RichGray>Gray</UIRethemedCore_RichGray>
+  <UIRethemedCore_RichCustom>Custom</UIRethemedCore_RichCustom>
+  <UIRethemedCore_RichCustomTip>Pick any colour.</UIRethemedCore_RichCustomTip>
+  <UIRethemedCore_RichText>Text</UIRethemedCore_RichText>
+
+</LanguageData>

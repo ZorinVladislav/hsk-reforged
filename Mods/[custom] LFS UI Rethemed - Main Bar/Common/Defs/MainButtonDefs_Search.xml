@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- The bar's own Search button: a card of every button, grouped as the button layout has them, to search and open.
+       Its icon is UI Rethemed - Core's white "list", which the bar tints the button names' grey. -->
+  <MainButtonDef>
+    <defName>UIRethemedMainBar_Search</defName>
+    <label>search</label>
+    <description>Search every tab and menu on the bar, your hidden ones too, and open one. Star the ones you use most to keep them on top.</description>
+    <workerClass>UIRethemed.MainBar.MainButtonWorker_Search</workerClass>
+    <iconPath>UIRethemedCore/Phosphor/list</iconPath>
+    <order>499</order>
+    <validWithoutMap>true</validWithoutMap>
+    <minimized>true</minimized>
+    <hotKey>UIRethemedMainBar_Search</hotKey>
+  </MainButtonDef>
+
+  <!-- Unbound until the player picks a key, as vanilla's own main buttons' are made only when they have one. -->
+  <KeyBindingDef>
+    <defName>UIRethemedMainBar_Search</defName>
+    <label>Open the bar's search</label>
+    <category>MainTabs</category>
+    <defaultKeyCodeA>None</defaultKeyCodeA>
+  </KeyBindingDef>
+
+</Defs>

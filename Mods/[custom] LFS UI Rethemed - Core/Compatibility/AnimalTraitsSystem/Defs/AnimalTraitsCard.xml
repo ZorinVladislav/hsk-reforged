@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Animal Traits System's traits as a card (UIRethemed.Core.PawnCardDef), for every tab built on
+    UI Rethemed - Core that shows them (Wildlife's). Its traits column isn't drawn by the themed tabs,
+    but its setting for that column still hides this.
+  -->
+  <UIRethemed.Core.PawnCardDef>
+    <defName>UIRethemedCore_AnimalTraits</defName>
+    <label>animal traits</label>
+    <description>Has at least one trait of its own.</description>
+    <icon>UIRethemedCore/Phosphor/dna</icon>
+    <hiddenWith>AnimalTraits_TraitColumn</hiddenWith>
+  </UIRethemed.Core.PawnCardDef>
+</Defs>

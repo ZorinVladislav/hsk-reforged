@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI Rethemed - Saves (LazyFridayStudio.UIRethemed.Saves): Save and quit to main menu and to OS
+     with the quit buttons, as the game has them in commitment mode, each off until ticked. Each asks
+     first in the box the quit buttons ask in, then saves over the colony's save and quits once it's
+     written (UIRethemed.Saves.SaveAndQuit). Left out
+     while the game can't be saved, and in commitment mode, where the game has its own. The labels are
+     the game's, so the themed menu draws them with its quit icons. -->
+<Defs>
+  <UIRethemed.MainBar.MenuEntryDef>
+    <defName>UIRethemedSaves_SaveAndQuitToMainMenu</defName>
+    <label>save and quit to menu</label>
+    <description>A Save and quit to main menu button with the quit buttons. Saves over this colony's save, keeping a backup, then quits.</description>
+    <place>Quit</place>
+    <shownByDefault>false</shownByDefault>
+    <icon>UIRethemedCore/Phosphor/house</icon>
+    <textKey>SaveAndQuitToMainMenu</textKey>
+    <action>UIRethemed.Saves.SaveAndQuit:ToMainMenu</action>
+    <confirmKey>UIRethemedMainBar_SaveAndQuitToMainMenuConfirm</confirmKey>
+    <visible>UIRethemed.Saves.SaveAndQuit:InMenu</visible>
+  </UIRethemed.MainBar.MenuEntryDef>
+
+  <UIRethemed.MainBar.MenuEntryDef>
+    <defName>UIRethemedSaves_SaveAndQuitToOS</defName>
+    <label>save and quit to OS</label>
+    <description>A Save and quit to OS button with the quit buttons. Saves over this colony's save, keeping a backup, then closes the game.</description>
+    <place>Quit</place>
+    <shownByDefault>false</shownByDefault>
+    <icon>UIRethemedCore/Phosphor/door-open</icon>
+    <textKey>SaveAndQuitToOS</textKey>
+    <action>UIRethemed.Saves.SaveAndQuit:ToDesktop</action>
+    <confirmKey>UIRethemedMainBar_SaveAndQuitToOSConfirm</confirmKey>
+    <visible>UIRethemed.Saves.SaveAndQuit:InMenu</visible>
+  </UIRethemed.MainBar.MenuEntryDef>
+</Defs>

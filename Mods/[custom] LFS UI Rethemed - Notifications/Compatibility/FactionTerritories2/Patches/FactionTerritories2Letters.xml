@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Hegemony's plain world event letter is blue, which reads as good news; its good and bad
+       world events have letters of their own. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/LetterDef[defName="FT2_ContextEvent"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Neutral</kind>
+      </li>
+    </value>
+  </Operation>
+</Patch>

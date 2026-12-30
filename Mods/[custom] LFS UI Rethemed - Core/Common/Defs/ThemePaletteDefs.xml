@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- The presets players pick from on the Preset card of Core's settings (ThemePaletteDef in
+       UIRethemedCore). Any mod can add one with a def like these, or change one of these with a patch.
+       Core's settings write a player's own look out in this form (Copy and Save, on the Preset card),
+       so a preset made there can be shipped as it is.
+
+       A preset sets the whole look: its colours, and from Core 1.44.0 its pattern and corners, with
+       anything it leaves out the theme's own.
+       pattern, backgroundPattern       a PatternDef's defName (the honeycomb, and backgrounds the same)
+       patternStrength, patternScale, backgroundScale   1 is the theme's own
+       squareCorners                    true draws every mod's corners square
+       It changes what players pick for comfort only where it names it, On or Off: animations,
+       reveals, revealsOut, patternMoves, effects, barLooks; and tabOpacity, 0 to 1.
+
+       Each colour is RRGGBB; one left out is the theme's own.
+       titleBar     every title bar's fill (follows well when left out)
+       titleAccent  a title bar's pattern and the line along its foot (follows green when left out)
+       window       a themed window's fill (the game's own when left out)
+       panel, card, well        the surfaces, lightest to darkest
+       green        the theme colour: selected, on, "go"
+       blue, yellow, red, gray  information, value and caution, danger, neutral
+       icon         one of Core's Phosphor icons by name, shown beside it in the picker
+       order        where it goes in the picker, lowest first. -->
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Slate</defName>
+    <label>slate</label>
+    <description>The theme's own: dark slate and green.</description>
+    <icon>squares-four</icon>
+    <order>0</order>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Midnight</defName>
+    <label>midnight</label>
+    <description>Navy surfaces, a teal theme colour.</description>
+    <icon>moon</icon>
+    <order>10</order>
+    <window>111826</window>
+    <panel>2A3142</panel>
+    <card>111826</card>
+    <well>0A0E16</well>
+    <green>2CA6A0</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Ember</defName>
+    <label>ember</label>
+    <description>Warm brown surfaces, an orange theme colour.</description>
+    <icon>flame</icon>
+    <order>20</order>
+    <window>1B1512</window>
+    <panel>3A302A</panel>
+    <card>1B1512</card>
+    <well>120E0C</well>
+    <green>C2742C</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Forest</defName>
+    <label>forest</label>
+    <description>Deep green surfaces, a leaf-green theme colour.</description>
+    <icon>tree</icon>
+    <order>30</order>
+    <window>131B16</window>
+    <panel>2C3830</panel>
+    <card>131B16</card>
+    <well>0C120E</well>
+    <green>6CB42C</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Amethyst</defName>
+    <label>amethyst</label>
+    <description>Plum surfaces, a purple theme colour.</description>
+    <icon>diamond</icon>
+    <order>40</order>
+    <window>19141F</window>
+    <panel>362E40</panel>
+    <card>19141F</card>
+    <well>110D16</well>
+    <green>9150D0</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Graphite</defName>
+    <label>graphite</label>
+    <description>Neutral grays, a silver theme colour.</description>
+    <icon>cube</icon>
+    <order>50</order>
+    <window>171717</window>
+    <panel>323232</panel>
+    <card>171717</card>
+    <well>0F0F0F</well>
+    <green>C8C8C8</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Rose</defName>
+    <label>rose</label>
+    <description>Wine surfaces, a pink theme colour.</description>
+    <icon>heart</icon>
+    <order>60</order>
+    <window>1F1319</window>
+    <panel>402C36</panel>
+    <card>1F1319</card>
+    <well>160C11</well>
+    <green>D0508C</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Abyss</defName>
+    <label>abyss</label>
+    <description>Near-black blue surfaces, a cyan theme colour.</description>
+    <icon>drop</icon>
+    <order>70</order>
+    <window>0B1118</window>
+    <panel>1E2A38</panel>
+    <card>0B1118</card>
+    <well>05080D</well>
+    <green>30B8D8</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Mint</defName>
+    <label>mint</label>
+    <description>Dark sea-green surfaces, a mint theme colour.</description>
+    <icon>leaf</icon>
+    <order>80</order>
+    <window>121C1A</window>
+    <panel>2A3A37</panel>
+    <card>121C1A</card>
+    <well>0B1211</well>
+    <green>3CC48C</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Lavender</defName>
+    <label>lavender</label>
+    <description>Indigo surfaces, a periwinkle theme colour.</description>
+    <icon>flower</icon>
+    <order>90</order>
+    <window>151624</window>
+    <panel>2E3048</panel>
+    <card>151624</card>
+    <well>0E0E18</well>
+    <green>7C8CE8</green>
+  </UIRethemed.Core.ThemePaletteDef>
+
+  <UIRethemed.Core.ThemePaletteDef>
+    <defName>UIRethemedCore_Parchment</defName>
+    <label>parchment</label>
+    <description>Warm brown-gray surfaces, a cream theme colour.</description>
+    <icon>scroll</icon>
+    <order>100</order>
+    <window>1C1914</window>
+    <panel>3A352C</panel>
+    <card>1C1914</card>
+    <well>12100C</well>
+    <green>D8C8A0</green>
+  </UIRethemed.Core.ThemePaletteDef>
+</Defs>

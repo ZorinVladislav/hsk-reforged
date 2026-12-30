@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vanilla Events Expanded's events, for the weather readout. Its purple events take the readout
+  from any other condition and bring weather of their own for their worst stages, which has an
+  icon too. Its psychic stimulation, overdrive and hum have nothing to do with the sky, so they
+  leave the weather showing.
+-->
+<Patch>
+
+  <!-- ================================================================ Conditions -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VEE_Whiteout"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/snowflake</icon>
+        <priority>40</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VEE_Scorch"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/flame</icon>
+        <priority>40</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VEE_LongNight"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/moon-stars</icon>
+        <priority>40</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VEE_PsychicBloom"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/flower-lotus</icon>
+        <priority>40</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="PsychicRain"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/spiral</icon>
+        <priority>40</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VEE_Drought"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/drop-slash</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="SpaceBattle"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/shooting-star</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ================================================================ Weather -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="VEE_Whiteout"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/snowflake</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="VEE_Swelter"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/thermometer-hot</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="VEE_Inferno"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/flame</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="VEE_PsychicRain"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/spiral</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="VEE_LongNight"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/moon-stars</icon>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

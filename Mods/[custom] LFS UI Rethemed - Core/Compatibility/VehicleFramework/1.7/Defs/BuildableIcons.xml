@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Vehicle Framework draws a vehicle's build button itself, from a patch on the game's gizmo:
+       the vehicle turned side on, in its colours and pattern, with its turrets and overlays, where
+       the plain icon is a white top-down picture. On 1.7 its button draws through the portrait each
+       vehicle keeps, which renders it in its colours once and shows that (with its
+       "BlitTexturePortraits" feature on; else it draws it straight, as on 1.6). A themed card asks the
+       same portrait, with the same request made from the vehicle the build def spawns. -->
+  <UIRethemed.Core.BuildableIconDef>
+    <defName>UIRethemedCore_VehicleFramework</defName>
+    <label>Vehicle Framework</label>
+    <defClass>Vehicles.VehicleBuildDef</defClass>
+    <member>thingToSpawn</member>
+    <drawOn>Portrait</drawOn>
+    <prepare>Vehicles.Rendering.BlitRequest:For</prepare>
+    <draw>Vehicles.Rendering.VehiclePortrait:Draw</draw>
+  </UIRethemed.Core.BuildableIconDef>
+
+</Defs>

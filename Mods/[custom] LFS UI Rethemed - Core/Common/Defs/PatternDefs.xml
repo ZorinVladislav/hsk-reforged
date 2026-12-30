@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- The patterns players pick from in Core's settings (PatternDef in UIRethemedCore): what title
+       bars, picked things, slots and wells are patterned with. Only these, those a patch adds, and a
+       mod's own it offers with <everyMod>true</everyMod> are picked for the theme, its backgrounds and
+       every mod's parts. A mod's own pattern (a def like these in its Defs, and a texture) is picked
+       only for its own parts, on its tab: Research's tech level materials are for its bands.
+
+       texPath   the texture, white on clear (it's tinted where it's drawn), at twice its size on
+                 the screen. It must wrap: its edges meet its other side.
+       tileSize  one tile on the screen; left out, half the texture's size in pixels.
+       weight    how strongly it's drawn beside the honeycomb: under 1 for a dense pattern, over 1
+                 for a sparse one.
+       kind      Tiled (the default), Wash (a soft glow, its texture stretched) or None.
+       order     where its card goes on the settings page, lowest first. -->
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Honeycomb</defName>
+    <label>honeycomb</label>
+    <description>The theme's own hexagons.</description>
+    <texPath>UIRethemedCore/HexTiled</texPath>
+    <tileSize>(64, 37)</tileSize>
+    <order>0</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Glow</defName>
+    <label>glow</label>
+    <description>A soft wash of colour with no lines: from the left of a title bar, and from the middle of a slot.</description>
+    <texPath>UIRethemedCore/Patterns/Glow</texPath>
+    <kind>Wash</kind>
+    <weight>0.45</weight>
+    <order>10</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Lines</defName>
+    <label>lines</label>
+    <description>Fine diagonal lines, up to the right.</description>
+    <texPath>UIRethemedCore/Patterns/Lines</texPath>
+    <tileSize>(48, 48)</tileSize>
+    <order>20</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Crosshatch</defName>
+    <label>crosshatch</label>
+    <description>Fine diagonal lines both ways.</description>
+    <texPath>UIRethemedCore/Patterns/Crosshatch</texPath>
+    <tileSize>(48, 48)</tileSize>
+    <weight>0.8</weight>
+    <order>30</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Grid</defName>
+    <label>grid</label>
+    <description>Thin squares.</description>
+    <texPath>UIRethemedCore/Patterns/Grid</texPath>
+    <tileSize>(48, 48)</tileSize>
+    <weight>0.9</weight>
+    <order>40</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Dots</defName>
+    <label>dots</label>
+    <description>Small staggered dots.</description>
+    <texPath>UIRethemedCore/Patterns/Dots</texPath>
+    <tileSize>(48, 42)</tileSize>
+    <weight>1.15</weight>
+    <order>50</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Stars</defName>
+    <label>stars</label>
+    <description>Scattered four-pointed sparkles.</description>
+    <texPath>UIRethemedCore/Patterns/Stars</texPath>
+    <tileSize>(96, 96)</tileSize>
+    <weight>1.3</weight>
+    <order>60</order>
+  </UIRethemed.Core.PatternDef>
+
+  <!-- From Inkscape's own patterns, which are public domain (CC0): Licenses/InkscapePatterns.txt.
+       Drawn by Tools/MakeInkscapePatterns.py. -->
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Waves</defName>
+    <label>waves</label>
+    <description>Rolling waves, one over the next.</description>
+    <texPath>UIRethemedCore/Patterns/Waves</texPath>
+    <tileSize>(80, 63)</tileSize>
+    <weight>0.8</weight>
+    <order>61</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Woodgrain</defName>
+    <label>woodgrain</label>
+    <description>Wood grain running across, with knots.</description>
+    <texPath>UIRethemedCore/Patterns/Woodgrain</texPath>
+    <tileSize>(73, 72)</tileSize>
+    <weight>0.9</weight>
+    <order>62</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Contours</defName>
+    <label>contours</label>
+    <description>The fine contour lines of a map of hills.</description>
+    <texPath>UIRethemedCore/Patterns/Contours</texPath>
+    <tileSize>(128, 128)</tileSize>
+    <weight>1.6</weight>
+    <order>63</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Bamboo</defName>
+    <label>bamboo</label>
+    <description>Bamboo stalks lying across, with a few leaves.</description>
+    <texPath>UIRethemedCore/Patterns/Bamboo</texPath>
+    <tileSize>(96, 60)</tileSize>
+    <weight>0.85</weight>
+    <order>64</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Leaves</defName>
+    <label>leaves</label>
+    <description>Small scattered leaves.</description>
+    <texPath>UIRethemedCore/Patterns/Leaves</texPath>
+    <tileSize>(110, 64)</tileSize>
+    <weight>0.7</weight>
+    <order>65</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Snowflakes</defName>
+    <label>snowflakes</label>
+    <description>Scattered snowflakes of different sizes.</description>
+    <texPath>UIRethemedCore/Patterns/Snowflakes</texPath>
+    <tileSize>(96, 95)</tileSize>
+    <weight>0.8</weight>
+    <order>66</order>
+  </UIRethemed.Core.PatternDef>
+
+  <!-- Research's archotech material, from 1.25.0 Core's for every mod; Research's archotech band
+       still starts on it. Drawn by Tools/MakeCircuitBoard.py (Art/Patterns/CircuitBoard.svg). -->
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_CircuitBoard</defName>
+    <label>circuit board</label>
+    <description>Circuit lines ending in pads, with a bus of three running beside them.</description>
+    <texPath>UIRethemedCore/Patterns/CircuitBoard</texPath>
+    <tileSize>(96, 96)</tileSize>
+    <weight>1.6</weight>
+    <hatches>false</hatches>
+    <order>67</order>
+  </UIRethemed.Core.PatternDef>
+
+  <UIRethemed.Core.PatternDef>
+    <defName>UIRethemedCore_Plain</defName>
+    <label>plain</label>
+    <description>No pattern at all. Hatching over what can't be used still shows, as lines, as it means something.</description>
+    <kind>None</kind>
+    <order>70</order>
+  </UIRethemed.Core.PatternDef>
+</Defs>

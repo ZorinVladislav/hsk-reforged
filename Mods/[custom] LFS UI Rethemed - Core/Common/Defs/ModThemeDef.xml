@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Core's own colours: what means one thing in every UI Rethemed mod, so it stays the same under
+     every palette (the style guide's §3, "Any colour that codes meaning ... is fixed"). They're every
+     mod's, so players pick them on the Every mod tab of Core's settings, under "Colours with a
+     meaning", never on a tab of their own: Core isn't one of the mods. Core draws in none of the
+     theme's colours for itself. Read with Theme.ModColor("LazyFridayStudio.UIRethemed.Core", key), or
+     from XML as LazyFridayStudio.UIRethemed.Core/key (TraitLookDefs.xml does). -->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedCore_Theme</defName>
+    <label>traits</label>
+    <description>How traits, factions and genders look in every UI Rethemed mod: green for what helps a colonist, red for what hurts, yellow for what cuts both ways, blue for who someone is and purple for the psychic; green for an allied faction, blue for a neutral one and red for an enemy; a colour for each gender's symbol; green for a checkbox that's on, yellow where only some are and black for none; the void mist's black turning to purple; and the colours of Core's particles, whatever palette is picked.</description>
+    <mod>LazyFridayStudio.UIRethemed.Core</mod>
+    <!-- On the Reload card beside a part of Core's that went wrong, as the Every mod tab's. -->
+    <icon>palette</icon>
+    <order>900</order>
+    <usesCoreColors>false</usesCoreColors>
+    <colors>
+      <li>
+        <key>traitGood</key>
+        <label>helps</label>
+        <description>A trait that helps a colonist: kind, industrious, tough, nimble.</description>
+        <group>Traits</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>traitBad</key>
+        <label>hurts</label>
+        <description>A trait that hurts a colonist: abrasive, lazy, wimp, pyromaniac.</description>
+        <group>Traits</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>traitMixed</key>
+        <label>both ways</label>
+        <description>A trait that cuts both ways: psychopath, cannibal, bloodlust, nudist.</description>
+        <group>Traits</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>traitIdentity</key>
+        <label>who someone is</label>
+        <description>A trait that says who someone is rather than helping or hurting: their orientation, a night owl, a teetotaler.</description>
+        <group>Traits</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>traitPsychic</key>
+        <label>psychic</label>
+        <description>The psychic and the occult: psychic sensitivity, void fascination.</description>
+        <group>Traits</group>
+        <color>A45FD9</color>
+      </li>
+      <!-- Where a faction stands with the player (FactionLooks.RelationAccent), from 1.18.0. -->
+      <li>
+        <key>relationAlly</key>
+        <label>ally</label>
+        <description>A faction allied with you: its slot, square and goodwill wherever it's shown.</description>
+        <group>Factions</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>relationNeutral</key>
+        <label>neutral</label>
+        <description>A faction neither allied with you nor hostile: its slot, square and goodwill wherever it's shown.</description>
+        <group>Factions</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>relationHostile</key>
+        <label>hostile</label>
+        <description>A faction hostile to you: its slot, square and goodwill wherever it's shown.</description>
+        <group>Factions</group>
+        <color>AC3A2C</color>
+      </li>
+      <!-- Each gender's symbol (GenderLooks.Color), while Colour gender symbols is on, from 1.23.0. -->
+      <li>
+        <key>genderMale</key>
+        <label>male</label>
+        <description>The male symbol, wherever a UI Rethemed mod shows one.</description>
+        <group>Genders</group>
+        <color>5AA9E6</color>
+      </li>
+      <li>
+        <key>genderFemale</key>
+        <label>female</label>
+        <description>The female symbol, wherever a UI Rethemed mod shows one.</description>
+        <group>Genders</group>
+        <color>E87BB4</color>
+      </li>
+      <!-- Where a room's stat stands from normal among the game's stages (RoomLooks.ColorOf), from 1.46.0. -->
+      <li>
+        <key>roomBest</key>
+        <label>best</label>
+        <description>A room's stat at the top of the game's stages, such as wondrously impressive.</description>
+        <group>Rooms</group>
+        <color>6DBDFF</color>
+      </li>
+      <li>
+        <key>roomGood</key>
+        <label>good</label>
+        <description>A room's stat well above normal. It turns green from normal, then blue towards the best.</description>
+        <group>Rooms</group>
+        <color>7ED97E</color>
+      </li>
+      <li>
+        <key>roomNormal</key>
+        <label>normal</label>
+        <description>A room's stat at its normal stage, such as average-sized, neutral or clean.</description>
+        <group>Rooms</group>
+        <color>FFFFFF</color>
+      </li>
+      <li>
+        <key>roomPoor</key>
+        <label>poor</label>
+        <description>A room's stat just below normal, such as dull or slightly dirty.</description>
+        <group>Rooms</group>
+        <color>C4935F</color>
+      </li>
+      <li>
+        <key>roomBad</key>
+        <label>bad</label>
+        <description>A room's stat at the foot of the game's stages, such as awful or very dirty.</description>
+        <group>Rooms</group>
+        <color>F05A5A</color>
+      </li>
+      <!-- A tick that's on and one that's off (CoreWidgets.TickOnColor, TickOffColor), from 1.47.0: the
+           game's green, and black, whatever the palette. -->
+      <li>
+        <key>tickOn</key>
+        <label>ticked</label>
+        <description>A checkbox that's on, or one for many where they all are.</description>
+        <group>Toggles</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>tickOff</key>
+        <label>not ticked</label>
+        <description>A checkbox that's off, or one for many where none are on.</description>
+        <group>Toggles</group>
+        <color>0A0B0C</color>
+      </li>
+      <!-- A tick for many where only some are on (CoreWidgets.TickPartialColor), from 1.24.0: yellow,
+           with a "~" in its middle, as the game's partial checkbox reads. -->
+      <li>
+        <key>tickPartial</key>
+        <label>some ticked</label>
+        <description>A checkbox for many where only some are on: a list's select-all tick, a category of a filter, a batch row's tick. It shows a "~" in its middle, as the game's does.</description>
+        <group>Toggles</group>
+        <color>E0BC2E</color>
+      </li>
+      <!-- The void mist (EffectDefs.xml), wherever a mod places it, from 1.25.0: black, the tentacles
+           turning to the void's purple at their tips. -->
+      <li>
+        <key>voidMist</key>
+        <label>mist</label>
+        <description>The void mist rising up the sides of a place, such as Research's Anomaly tab, behind what's on it.</description>
+        <group>The void</group>
+        <color>000000</color>
+      </li>
+      <li>
+        <key>voidTentacle</key>
+        <label>tentacles</label>
+        <description>The tentacles reaching out of the void mist, from the root most of the way out.</description>
+        <group>The void</group>
+        <color>000000</color>
+      </li>
+      <li>
+        <key>voidTip</key>
+        <label>tentacles' tips</label>
+        <description>The colour the void's tentacles turn towards their tips, and their faint glow.</description>
+        <group>The void</group>
+        <color>7A2CAC</color>
+      </li>
+      <!-- Core's ready-made particles (EffectDefs.xml), wherever a mod places them, from 1.41.0. The
+           motes follow the theme colour until picked; the rest are what they show. -->
+      <li>
+        <key>particleEmber</key>
+        <label>embers</label>
+        <description>Embers rising from the foot of a place, before they cool to red.</description>
+        <group>Particles</group>
+        <color>FFB347</color>
+      </li>
+      <li>
+        <key>particleMote</key>
+        <label>motes</label>
+        <description>Soft motes of light drifting up through a place.</description>
+        <group>Particles</group>
+        <color>Green</color>
+      </li>
+      <li>
+        <key>particleStar</key>
+        <label>stars</label>
+        <description>A field of stars twinkling behind what's on a place.</description>
+        <group>Particles</group>
+        <color>E6F0FF</color>
+      </li>
+      <li>
+        <key>particleSnow</key>
+        <label>snow</label>
+        <description>Snow falling and drifting through a place.</description>
+        <group>Particles</group>
+        <color>FFFFFF</color>
+      </li>
+    </colors>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

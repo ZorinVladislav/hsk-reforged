@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vanilla and DLC conditions that no event starts and no letter announces, so nothing says what
+  they mean; without these they would show as neutral. Each is its own operation, as the DLC ones
+  are only there with their DLC.
+-->
+<Patch>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="Planetkiller" or defName="LavaFlow"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Bad</kind>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="PsychicDroner"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="HateChantDrone"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="NoxiousHaze"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="GiantSmokeCloud" or defName="ToxicSpewer"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="DarkenedSkies" or defName="HeatVentHeat" or defName="DeepFreeze"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <kind>Warning</kind>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

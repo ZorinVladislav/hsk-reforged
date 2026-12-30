@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The colours a letter's card, an event's and an alert's row can take: a saturated accent for the
+  strip along the top, the slot's outline and a row's glow, and a brighter shade the icon is tinted
+  (red, green, blue from 0 to 255).
+  Red, Yellow, Green and Blue are the four kinds' colours (Bad, Warning, Good, Neutral). Gray (low),
+  Orange (serious) and Purple (unusual) are there for events to pick with a
+  NotificationStyleExtension, on the same scale of how much the news matters; a mod can add its own.
+  They say what the news is, so they're never the theme's: a palette picked in UI Rethemed - Core's
+  settings leaves them alone, and good news is green under every theme. <colorKey> names the
+  colour in ModThemeDef.xml that players can pick again on this mod's tab in Core's settings (its
+  icon tint is that key + "Icon"); the defaults are there, and <accent> and <icon> here only stand
+  in for a def with no colorKey.
+-->
+<Defs>
+
+  <UIRethemed.Notifications.NotificationColorDef>
+    <defName>UIRethemedNotifications_Red</defName>
+    <colorKey>danger</colorKey>
+    <label>danger (red)</label>
+    <accent>(172, 58, 44)</accent>
+    <icon>(238, 116, 116)</icon>
+  </UIRethemed.Notifications.NotificationColorDef>
+
+  <UIRethemed.Notifications.NotificationColorDef>
+    <defName>UIRethemedNotifications_Orange</defName>
+    <colorKey>serious</colorKey>
+    <label>serious (orange)</label>
+    <accent>(172, 102, 44)</accent>
+    <icon>(255, 184, 119)</icon>
+  </UIRethemed.Notifications.NotificationColorDef>
+
+  <UIRethemed.Notifications.NotificationColorDef>
+    <defName>UIRethemedNotifications_Yellow</defName>
+    <colorKey>warning</colorKey>
+    <label>warning (yellow)</label>
+    <accent>(172, 151, 44)</accent>
+    <icon>(255, 246, 147)</icon>
+  </UIRethemed.Notifications.NotificationColorDef>
+
+  <UIRethemed.Notifications.NotificationColorDef>
+    <defName>UIRethemedNotifications_Green</defName>
+    <colorKey>good</colorKey>
+    <label>good (green)</label>
+    <accent>(44, 172, 65)</accent>
+    <icon>(155, 229, 155)</icon>
+  </UIRethemed.Notifications.NotificationColorDef>
+
+  <UIRethemed.Notifications.NotificationColorDef>
+    <defName>UIRethemedNotifications_Blue</defName>
+    <colorKey>information</colorKey>
+    <label>information (blue)</label>
+    <accent>(44, 122, 172)</accent>
+    <icon>(159, 211, 255)</icon>
+  </UIRethemed.Notifications.NotificationColorDef>
+
+  <UIRethemed.Notifications.NotificationColorDef>
+    <defName>UIRethemedNotifications_Purple</defName>
+    <colorKey>unusual</colorKey>
+    <label>unusual (purple)</label>
+    <accent>(122, 44, 172)</accent>
+    <icon>(201, 163, 255)</icon>
+  </UIRethemed.Notifications.NotificationColorDef>
+
+  <UIRethemed.Notifications.NotificationColorDef>
+    <defName>UIRethemedNotifications_Gray</defName>
+    <colorKey>low</colorKey>
+    <label>low (gray)</label>
+    <accent>(138, 138, 138)</accent>
+    <icon>(220, 220, 220)</icon>
+  </UIRethemed.Notifications.NotificationColorDef>
+
+</Defs>

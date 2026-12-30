@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What's normal for each of the game's room stats: a score in the stage that's drawn white. Stages below
+  it go from brown to red, and those above from green to blue (RoomLooks in the code; the colours are in
+  ModThemeDef.xml). Give another mod's stat one with a def like these. A stat with none is normal in the
+  middle of its stages.
+-->
+<Defs>
+  <UIRethemed.Core.RoomStatLookDef><defName>UIRethemedCore_RoomStat_Impressiveness</defName><stat>Impressiveness</stat><normal>35</normal></UIRethemed.Core.RoomStatLookDef> <!-- mediocre -->
+  <UIRethemed.Core.RoomStatLookDef><defName>UIRethemedCore_RoomStat_Wealth</defName><stat>Wealth</stat><normal>1000</normal></UIRethemed.Core.RoomStatLookDef> <!-- mediocre -->
+  <UIRethemed.Core.RoomStatLookDef><defName>UIRethemedCore_RoomStat_Space</defName><stat>Space</stat><normal>40</normal></UIRethemed.Core.RoomStatLookDef> <!-- average-sized -->
+  <UIRethemed.Core.RoomStatLookDef><defName>UIRethemedCore_RoomStat_Beauty</defName><stat>Beauty</stat><normal>1</normal></UIRethemed.Core.RoomStatLookDef> <!-- neutral -->
+  <UIRethemed.Core.RoomStatLookDef><defName>UIRethemedCore_RoomStat_Cleanliness</defName><stat>Cleanliness</stat><normal>0</normal></UIRethemed.Core.RoomStatLookDef> <!-- clean -->
+</Defs>

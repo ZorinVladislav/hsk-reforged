@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Notifications' tab on UI Rethemed - Core's settings page.
+
+  The colours of the news are the mod's own, never the theme's: good news is green, warnings yellow,
+  danger red and information blue under every theme and palette, until a player picks one here.
+  They're named by what the news is, on one scale: good, information, low, warning, serious,
+  danger, and unusual for the strange and psychic.
+  NotificationColorDefs.xml names each by <key> (its colorKey; the icon's tint is that key + "Icon"),
+  so another mod can patch a default, or add a colour of its own with a NotificationColorDef and a
+  line here.
+
+  Of the theme's colours, the tab offers only the surfaces (<coreColors>), for the Calendar and the
+  headings: the theme's accents aren't the news's colours, so they aren't offered here.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedNotifications_Theme</defName>
+    <label>notifications</label>
+    <description>The letters, game conditions and alerts on the map, their headings, and the Calendar.</description>
+    <mod>LazyFridayStudio.UIRethemed.Notifications</mod>
+    <icon>bell</icon>
+    <order>20</order>
+    <coreColors>
+      <li>TitleBar</li>
+      <li>TitleAccent</li>
+      <li>Window</li>
+      <li>Panel</li>
+      <li>Card</li>
+      <li>Well</li>
+    </coreColors>
+    <colors>
+      <li>
+        <key>good</key>
+        <label>good</label>
+        <description>Good news: a colonist joined, a quest done, a birthday. The strip along a letter's top, and an event's or alert's slot and glow.</description>
+        <group>Kinds of news</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>information</key>
+        <label>information</label>
+        <description>Just something to know, and anything with no other kind. The strip along a letter's top, and an event's or alert's slot and glow.</description>
+        <group>Kinds of news</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>low</key>
+        <label>low</label>
+        <description>Minor news that needs nothing done, for events that pick it. The strip along a letter's top, and an event's or alert's slot and glow.</description>
+        <group>Kinds of news</group>
+        <color>8A8A8A</color>
+      </li>
+      <li>
+        <key>warning</key>
+        <label>warning</label>
+        <description>Small threats and things to watch: weather hazards, mental breaks, mad animals. The strip along a letter's top, and an event's or alert's slot and glow.</description>
+        <group>Kinds of news</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>serious</key>
+        <label>serious</label>
+        <description>Worse than a warning but not yet danger, for events that pick it. The strip along a letter's top, and an event's or alert's slot and glow.</description>
+        <group>Kinds of news</group>
+        <color>AC662C</color>
+      </li>
+      <li>
+        <key>danger</key>
+        <label>danger</label>
+        <description>Big threats and bad news: raids, sieges, deaths. The strip along a letter's top, and an event's or alert's slot and glow.</description>
+        <group>Kinds of news</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>unusual</key>
+        <label>unusual</label>
+        <description>The strange and the psychic, for events that pick it, as Vanilla Events Expanded's whiteouts, scorches and psychic events do. The strip along a letter's top, and an event's or alert's slot and glow.</description>
+        <group>Kinds of news</group>
+        <color>7A2CAC</color>
+      </li>
+      <li>
+        <key>goodIcon</key>
+        <label>good</label>
+        <description>The icon on good news, brighter than its strip.</description>
+        <group>Their icons</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>informationIcon</key>
+        <label>information</label>
+        <description>The icon on information news, brighter than its strip.</description>
+        <group>Their icons</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>lowIcon</key>
+        <label>low</label>
+        <description>The icon on low news, brighter than its strip.</description>
+        <group>Their icons</group>
+        <color>DCDCDC</color>
+      </li>
+      <li>
+        <key>warningIcon</key>
+        <label>warning</label>
+        <description>The icon on warning news, brighter than its strip.</description>
+        <group>Their icons</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>seriousIcon</key>
+        <label>serious</label>
+        <description>The icon on serious news, brighter than its strip.</description>
+        <group>Their icons</group>
+        <color>FFB877</color>
+      </li>
+      <li>
+        <key>dangerIcon</key>
+        <label>danger</label>
+        <description>The icon on danger news, brighter than its strip.</description>
+        <group>Their icons</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>unusualIcon</key>
+        <label>unusual</label>
+        <description>The icon on unusual news, brighter than its strip.</description>
+        <group>Their icons</group>
+        <color>C9A3FF</color>
+      </li>
+      <li>
+        <key>springName</key>
+        <label>spring</label>
+        <description>Spring's quadrum names on the Calendar.</description>
+        <group>Seasons</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>summerName</key>
+        <label>summer</label>
+        <description>Summer's quadrum names on the Calendar, permanent summer's too.</description>
+        <group>Seasons</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>fallName</key>
+        <label>fall</label>
+        <description>Fall's quadrum names on the Calendar.</description>
+        <group>Seasons</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>winterName</key>
+        <label>winter</label>
+        <description>Winter's quadrum names on the Calendar, permanent winter's too.</description>
+        <group>Seasons</group>
+        <color>9FD3FF</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. -->
+    <patterns>
+      <li>
+        <key>letters</key>
+        <label>letters</label>
+        <description>The pattern behind each letter card, in its news's colour, fading out from the left. None to begin with.</description>
+        <group>Patterns</group>
+        <pattern>UIRethemedCore_Plain</pattern>
+      </li>
+      <li>
+        <key>calendarTitleBar</key>
+        <label>Calendar title bar</label>
+        <description>The pattern on the Calendar's title bar.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>calendarPastDays</key>
+        <label>Calendar's past days</label>
+        <description>The pattern on the Calendar's days gone by, which can't be picked.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

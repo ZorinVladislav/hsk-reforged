@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Vanilla Ranching Expanded's animal genes as a card (UIRethemed.Core.PawnCardDef), for every tab
+    built on UI Rethemed - Core that shows them (Animals', Wildlife's). The genes aren't hediffs: each
+    animal keeps its own in Vanilla Expanded Framework's comp, which entriesFrom reads. Only genes that
+    do something are on it (the patches), so an average gene, which changes nothing, isn't. A click on
+    an animal's genes opens the mod's own Genes tab for it, as the mod draws it.
+  -->
+  <UIRethemed.Core.PawnCardDef>
+    <defName>UIRethemedCore_AnimalGenes</defName>
+    <label>animal genes</label>
+    <description>Has at least one gene that helps or hinders it.</description>
+    <icon>UIRethemedCore/Phosphor/test-tube</icon>
+    <entriesFrom>VEF.AnimalGenes.CompAnimalGenes.genes</entriesFrom>
+    <openTab>VEF.AnimalGenes.ITab_AnimalGenes</openTab>
+  </UIRethemed.Core.PawnCardDef>
+</Defs>

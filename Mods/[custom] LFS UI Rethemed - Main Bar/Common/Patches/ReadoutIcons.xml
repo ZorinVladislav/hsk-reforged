@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What the weather readout shows for the game's weathers and conditions. A condition listed here
+  takes the readout over from the weather; one that isn't, such as a psychic drone, leaves it be.
+  Those that force a weather of their own (blood rain, gray pall) aren't listed, as the weather's
+  icon says it. Rains, snows and storms with no icon here go by what they do. The README says how
+  to do this for another mod.
+-->
+<Patch>
+
+  <!-- ================================================================ Weather -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="Clear"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/sun</icon>
+        <nightIcon>UIRethemedCore/Phosphor/moon</nightIcon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="Overcast"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/cloud</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="Fog" or defName="BlindFog" or defName="GrayPall"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/cloud-fog</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="Windy" or defName="Sandstorm"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/wind</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="ToxRain" or defName="UnnaturalFog"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/cloud-warning</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="BloodRain"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/drop</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="UnnaturalDarkness_Stage1" or defName="UnnaturalDarkness_Stage2"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/moon</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="Underground" or defName="Undercave" or defName="MetalHell"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/mountains</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/WeatherDef[defName="Orbit"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/planet</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ================================================================ Dangers outdoors -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="NoxiousHaze"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/biohazard</icon>
+        <priority>30</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="ToxicFallout" or defName="ToxicSpewer"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/radioactive</icon>
+        <priority>30</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="Flashstorm"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/lightning</icon>
+        <priority>30</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VolcanicWinter"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/snowflake</icon>
+        <priority>30</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VolcanicAsh"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/mountains</icon>
+        <priority>30</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="VolcanicDebris"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/meteor</icon>
+        <priority>30</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="LavaFlow"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/fire</icon>
+        <priority>30</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ================================================================ Darkened skies -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="Eclipse" or defName="SunBlocker"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/sun-dim</icon>
+        <priority>20</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="DarkenedSkies"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/cloud-moon</icon>
+        <priority>20</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="SolarFlare"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/lightning-slash</icon>
+        <priority>20</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="GiantSmokeCloud"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/cloud-fog</icon>
+        <priority>20</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ================================================================ Heat and cold -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="HeatWave" or defName="UnnaturalHeat" or defName="HeatVentHeat"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/thermometer-hot</icon>
+        <priority>10</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="ColdSnap" or defName="DeepFreeze"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/thermometer-cold</icon>
+        <priority>10</priority>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ================================================================ The rest -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="Drought"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/drop-slash</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="Aurora"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/rainbow-cloud</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="BioluminescentSpores"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/sparkle</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/GameConditionDef[defName="WindyGameCondition"]</xpath>
+    <value>
+      <li Class="UIRethemed.MainBar.ReadoutIconExtension">
+        <icon>UIRethemedCore/Phosphor/wind</icon>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vanilla Events Expanded's events. Its purple events (and the raids, manhunters, infestations and
+  refugees that come with them) take the theme's purple, as VEE's own purple letter does; the rest
+  keep the colour of the letter they send, and each event gets an icon for what it is.
+-->
+<Patch>
+
+  <!-- ================================================================ Purple events -->
+
+  <!-- The purple letter itself, for anything purple not listed below. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/LetterDef[defName="PurpleEvent" or defName="VEE_WhiteoutRefugeesLetter" or defName="VEE_SurvivorsJoin"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_Whiteout"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/Snowflake</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_Scorch"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/Flame</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_LongNight"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/Moon</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_PsychicBloom" or defName="VEE_PsychicRain"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/Psychic</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="RaidEnemyPurple"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/Swords</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="ManhunterPackPurple" or defName="AnimalInsanityMassPurple"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/Paw</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="InfestationPurple"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/Bug</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_WhiteoutRefugees"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <color>UIRethemedNotifications_Purple</color>
+        <icon>UIRethemedCore/Events/People</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- ================================================================ Regular events -->
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_Drought"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Sun</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_SpaceBattle" or defName="VEE_ShuttleCrash"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Ship</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_MeteoriteShower"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Meteor</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_CropSprout"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Sprout</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_AnimalPodCrash" or defName="VEE_Cargopodsweapons" or defName="VEE_Cargopodsapparel"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Pod</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_Earthquake"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Quake</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_CaravanAnimalsWanderIn" or defName="VEE_BattleAnimalsWanderIn" or defName="VEE_ManhunterSingleArrival"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Paw</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_WildMenWanderIn" or defName="VEE_WandererJoinsTraitor"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Person</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_HuntingParty" or defName="VEE_Crashlanded" or defName="VEE_VisitorGroupRaid"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/People</icon>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAddModExtension">
+    <success>Always</success>
+    <xpath>Defs/IncidentDef[defName="VEE_PsychicStimulation" or defName="VEE_PsychicOverdrive" or defName="VEE_PsychicHum"]</xpath>
+    <value>
+      <li Class="UIRethemed.Notifications.NotificationStyleExtension">
+        <icon>UIRethemedCore/Events/Psychic</icon>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

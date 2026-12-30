@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Export and Import Mod Settings: its two buttons on a themed settings window's name line, as Core's icons. -->
+
+  <UIRethemed.Core.ModButtonIconDef>
+    <defName>UIRethemedCore_ExportAndImportModSettings_Export</defName>
+    <texPath>UI/ExportSettings</texPath>
+    <icon>floppy-disk</icon>
+  </UIRethemed.Core.ModButtonIconDef>
+
+  <UIRethemed.Core.ModButtonIconDef>
+    <defName>UIRethemedCore_ExportAndImportModSettings_Import</defName>
+    <texPath>UI/ImportSettings</texPath>
+    <icon>folder-open</icon>
+  </UIRethemed.Core.ModButtonIconDef>
+
+  <!-- The import button with no file to import yet, faded. -->
+  <UIRethemed.Core.ModButtonIconDef>
+    <defName>UIRethemedCore_ExportAndImportModSettings_ImportNone</defName>
+    <texPath>UI/ImportSettingsInactive</texPath>
+    <icon>folder-open</icon>
+  </UIRethemed.Core.ModButtonIconDef>
+
+</Defs>
