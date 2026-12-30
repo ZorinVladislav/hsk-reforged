@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <SmartDeconstruct>Безопасная разборка и добыча</SmartDeconstruct>
+  <SmartDeconstruct.Buildings.Label>Проверять крышу при разборке построек</SmartDeconstruct.Buildings.Label>
+  <SmartDeconstruct.Buildings.Tooltip>Чтобы полностью отключить мод, снимите этот флажок и флажок «Проверять крышу при добыче».</SmartDeconstruct.Buildings.Tooltip>
+  <SmartDeconstruct.CancelThick.Label>Отменять приказы при угрозе обвала горной породы</SmartDeconstruct.CancelThick.Label>
+  <SmartDeconstruct.CancelThick.Tooltip>Если выполнение приказа приведёт к обвалу горной породы, приказ будет отменён и появится предупреждение. Рекомендуется оставить эту настройку включённой. Она не действует, если разрешено убирать горную породу над головой.</SmartDeconstruct.CancelThick.Tooltip>
+  <SmartDeconstruct.Mining.Label>Проверять крышу при добыче</SmartDeconstruct.Mining.Label>
+  <SmartDeconstruct.Mining.Tooltip>Перед добычей руды или камня персонажи проверят, не обрушится ли крыша.</SmartDeconstruct.Mining.Tooltip>
+  <SmartDeconstruct.Thick.Label>Разрешить убирать горную породу над головой</SmartDeconstruct.Thick.Label>
+  <SmartDeconstruct.Thick.Tooltip>Персонажи смогут убирать горную породу над головой. Если установлен мод с такой возможностью, настройка включится автоматически. Её можно включить и без дополнительного мода.</SmartDeconstruct.Thick.Tooltip>
+  <SmartDeconstruct.ThickResearch.Label>Исследование для удаления горной породы над головой</SmartDeconstruct.ThickResearch.Label>
+  <SmartDeconstruct.ThickResearch.Tooltip>Выберите исследование, которое нужно завершить, прежде чем убирать горную породу над головой. Если установлен Extended Roofing или Raise the Roof, исследование выбирается автоматически. Сначала включите настройку «Разрешить убирать горную породу над головой».</SmartDeconstruct.ThickResearch.Tooltip>
+  <SmartDeconstruct.NonColonists.Label>Проверять крышу для других персонажей</SmartDeconstruct.NonColonists.Label>
+  <SmartDeconstruct.NonColonists.Tooltip>Крышу будут проверять и те, кто не входит в вашу колонию. Для животных есть отдельная настройка.</SmartDeconstruct.NonColonists.Tooltip>
+  <SmartDeconstruct.Animals.Label>Проверять крышу для животных</SmartDeconstruct.Animals.Label>
+  <SmartDeconstruct.Animals.Tooltip>Если отключить проверку, животные могут обрушить на себя крышу, как в обычной игре.</SmartDeconstruct.Animals.Tooltip>
+  <SmartDeconstruct.CurrentModVersion.Label>Установленная версия мода: {0}</SmartDeconstruct.CurrentModVersion.Label>
+</LanguageData>

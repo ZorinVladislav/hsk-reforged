@@ -196,3 +196,8 @@ mods:
     permission: author_granted
     packageId: smashphil.vehicleframework
     path: Mods/[custom] Vehicle Framework
+  - method: manual
+    activation: required
+    permission: author_granted
+    packageId: mmortall.hsk.woodenweaponrecycling
+    path: Mods/[custom] HSK WoodenWeaponRecycling

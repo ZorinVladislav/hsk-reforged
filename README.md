@@ -17,15 +17,16 @@
 | HSK Russian Localization Extended | Дополнительные русские переводы и исправления описаний. |
 | Vehicle Framework · Vanilla Expanded Framework · Vanilla Vehicles Expanded · Tier 3 · Upgrades | Транспорт для поездок и боя, тяжёлая техника и улучшения машин. |
 | Vehicles CE Overhaul · HSK Vehicles Bridge | Адаптация вооружения и брони машин под Combat Extended, производства и исследований под HSK. |
+| HSK Wooden Weapon Recycling | Переработка деревянного оружия в дрова или древесный уголь. Из луков и арбалетов можно вернуть часть компонентов. |
 | Digital Storage Unit | Цифровое хранилище для ресурсов колонии. |
-| Achtung! · Smarter Deconstruction and Mining | Управление отрядами и приоритетами работ, более безопасная разборка построек и добыча. |
+| Achtung! · Smarter Deconstruction and Mining | Управление отрядами и приоритетами работ, проверка риска обвала крыши при разборке и добыче. Настройки и предупреждение переведены на русский. |
 | RimHUD · Quality Colors | Подробная панель персонажа и цветовые обозначения качества предметов. |
 | Better Map Sizes · RimSaves | Выбор размера карты и группировка сохранений по колониям. |
 
 ## Авторы дополнений
 
 - [linyaDev](https://github.com/linyaDev), [ArpoMo6](https://github.com/ArpoMo6) и [kebabebak](https://github.com/kebabebak) — баланс, контент, интерфейс и оптимизация.
-- Alexey Nikitin, Roman Golovin, Sergii Taraban, rim_modding и [mmortall](https://github.com/mmortall) — поселения, угрозы и адаптация под HSK. Русская локализация — mmortall и команда переводчиков HSK.
+- Alexey Nikitin, Roman Golovin, Sergii Taraban, rim_modding и [mmortall](https://github.com/mmortall) — поселения, угрозы, переработка оружия и адаптация под HSK. Русская локализация — mmortall и команда переводчиков HSK.
 - JangoD’soul, Elldar, Little White Mouse и ThisIsSP4RTAN — хранение ресурсов.
 - [Blakil](https://github.com/Blakil/HSK-Vehicles-Bridge) — HSK Vehicles Bridge и Vehicles CE Overhaul ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)).
 
