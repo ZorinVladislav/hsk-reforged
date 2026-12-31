@@ -56,6 +56,16 @@ for dll in ("[custom] LWM.DeepStorage/1.7/Assemblies/LWM.DeepStorage.dll",
     file = root / "Mods" / dll
     if not file.is_file() or file.read_bytes()[:2] != b"MZ":
         errors.append(f"Missing or invalid assembly: {dll}")
+if "lwm.deepstorage" in active:
+    storage = root / "Mods" / "[custom] LWM.DeepStorage"
+    legacy_assemblies = {"0harmony.dll", "hugslib.dll", "lwm.deepstorage.dll"}
+    for dll in (storage / "Assemblies").glob("*.dll"):
+        if dll.name.lower() in legacy_assemblies:
+            errors.append(f"Deep Storage bundles a duplicate assembly: {dll.name}")
+    common_defs = {p.name.lower() for p in (storage / "Defs").glob("*.xml")}
+    versioned_defs = {p.name.lower() for p in (storage / "1.7" / "Defs").glob("*.xml")}
+    for name in sorted(common_defs & versioned_defs):
+        errors.append(f"Deep Storage loads duplicate XML for 1.7: {name}")
 order = {key: i for i, key in enumerate(active)}
 for key in sorted(required - order.keys()):
     errors.append(f"Required mod missing: {key}")

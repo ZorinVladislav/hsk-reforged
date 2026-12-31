@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/MainButtonDef[defName="MedicalTab"]/defaultHotKey[text()="M"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/MainButtonDef[defName="MedicalTab"]/defaultHotKey[text()="M"]</xpath>
+      <value>
+        <defaultHotKey>None</defaultHotKey>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bullet_12Gauge_DB"]/comps/li[@Class="CombatExtended.CompProperties_ProjectileFleck"]/FleckDatas/li/flecksPerEmission[text()="1.4"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="Bullet_12Gauge_DB"]/comps/li[@Class="CombatExtended.CompProperties_ProjectileFleck"]/FleckDatas/li/flecksPerEmission[text()="1.4"]</xpath>
+      <value>
+        <flecksPerEmission>1</flecksPerEmission>
+      </value>
+    </match>
+  </Operation>
+  <!-- Stratum only indexes seamless sprites from its roof atlas. Use its rock tiles tinted as mud. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SolarWeb.Stratum.Defs.StratumRoofDef[defName="HMH_RoofMud"]/modExtensions/li[@Class="SolarWeb.Stratum.DefModExtensions.BuildableRoofExtension"]/graphicData[texPath="HMH/Roofs/MudRoof"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/SolarWeb.Stratum.Defs.StratumRoofDef[defName="HMH_RoofMud"]/modExtensions/li[@Class="SolarWeb.Stratum.DefModExtensions.BuildableRoofExtension"]/graphicData[texPath="HMH/Roofs/MudRoof"]</xpath>
+      <value>
+        <graphicData>
+          <texPath>Roofs/WornRockThin</texPath>
+          <isSeamless>true</isSeamless>
+          <color>(0.62, 0.45, 0.31)</color>
+        </graphicData>
+      </value>
+    </match>
+  </Operation>
+</Patch>

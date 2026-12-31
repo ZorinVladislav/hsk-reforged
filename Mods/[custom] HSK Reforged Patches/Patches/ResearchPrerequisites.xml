@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <!-- Keep the existing research gates while converting to one prerequisite list. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_VVE_CarBattery" and researchPrerequisite="Batteries" and researchPrerequisites][not(researchPrerequisites/li="Batteries")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_VVE_CarBattery" and researchPrerequisite="Batteries" and researchPrerequisites]/researchPrerequisites</xpath>
+      <value>
+        <li>Batteries</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_VVE_CarBattery" and researchPrerequisite="Batteries" and researchPrerequisites][researchPrerequisites/li="Batteries"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_VVE_CarBattery" and researchPrerequisite="Batteries" and researchPrerequisites][researchPrerequisites/li="Batteries"]/researchPrerequisite</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Rockets" and researchPrerequisite="Rockets_C1" and researchPrerequisites][not(researchPrerequisites/li="Rockets_C1")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Rockets" and researchPrerequisite="Rockets_C1" and researchPrerequisites]/researchPrerequisites</xpath>
+      <value>
+        <li>Rockets_C1</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Rockets" and researchPrerequisite="Rockets_C1" and researchPrerequisites][researchPrerequisites/li="Rockets_C1"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Rockets" and researchPrerequisite="Rockets_C1" and researchPrerequisites][researchPrerequisites/li="Rockets_C1"]/researchPrerequisite</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Autocannon" and researchPrerequisite="Heavy_turrets_C3" and researchPrerequisites][not(researchPrerequisites/li="Heavy_turrets_C3")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Autocannon" and researchPrerequisite="Heavy_turrets_C3" and researchPrerequisites]/researchPrerequisites</xpath>
+      <value>
+        <li>Heavy_turrets_C3</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Autocannon" and researchPrerequisite="Heavy_turrets_C3" and researchPrerequisites][researchPrerequisites/li="Heavy_turrets_C3"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Autocannon" and researchPrerequisite="Heavy_turrets_C3" and researchPrerequisites][researchPrerequisites/li="Heavy_turrets_C3"]/researchPrerequisite</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Mortar" and researchPrerequisite="Mortars" and researchPrerequisites][not(researchPrerequisites/li="Mortars")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Mortar" and researchPrerequisite="Mortars" and researchPrerequisites]/researchPrerequisites</xpath>
+      <value>
+        <li>Mortars</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Mortar" and researchPrerequisite="Mortars" and researchPrerequisites][researchPrerequisites/li="Mortars"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_Mortar" and researchPrerequisite="Mortars" and researchPrerequisites][researchPrerequisites/li="Mortars"]/researchPrerequisite</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_TankGun" and researchPrerequisite="Mortars" and researchPrerequisites][not(researchPrerequisites/li="Mortars")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_TankGun" and researchPrerequisite="Mortars" and researchPrerequisites]/researchPrerequisites</xpath>
+      <value>
+        <li>Mortars</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_TankGun" and researchPrerequisite="Mortars" and researchPrerequisites][researchPrerequisites/li="Mortars"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/RecipeDef[defName="HSKV_Make_Mount_TankGun" and researchPrerequisite="Mortars" and researchPrerequisites][researchPrerequisites/li="Mortars"]/researchPrerequisite</xpath>
+    </match>
+  </Operation>
+  <!-- ChargeAmmoRecipeBase supplies ChargedShot through inheritance. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_LascannonPack" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][not(researchPrerequisites/li="ChargedShot")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_LascannonPack" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)]/researchPrerequisites</xpath>
+      <value>
+        <li>ChargedShot</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_LascannonPack" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_LascannonPack" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+      <value>
+        <researchPrerequisite IsNull="True" Inherit="False" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_MultilaserCell" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][not(researchPrerequisites/li="ChargedShot")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_MultilaserCell" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)]/researchPrerequisites</xpath>
+      <value>
+        <li>ChargedShot</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_MultilaserCell" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_MultilaserCell" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+      <value>
+        <researchPrerequisite IsNull="True" Inherit="False" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_PlasmaCanisterHeavy" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][not(researchPrerequisites/li="ChargedShot")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_PlasmaCanisterHeavy" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)]/researchPrerequisites</xpath>
+      <value>
+        <li>ChargedShot</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_PlasmaCanisterHeavy" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeHSKV_Ammo_PlasmaCanisterHeavy" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+      <value>
+        <researchPrerequisite IsNull="True" Inherit="False" />
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeAmmo_MeltaGun" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][not(researchPrerequisites/li="ChargedShot")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeAmmo_MeltaGun" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)]/researchPrerequisites</xpath>
+      <value>
+        <li>ChargedShot</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeAmmo_MeltaGun" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeAmmo_MeltaGun" and @ParentName="ChargeAmmoRecipeBase" and researchPrerequisites and not(researchPrerequisite)][researchPrerequisites/li="ChargedShot"]</xpath>
+      <value>
+        <researchPrerequisite IsNull="True" Inherit="False" />
+      </value>
+    </match>
+  </Operation>
+</Patch>
