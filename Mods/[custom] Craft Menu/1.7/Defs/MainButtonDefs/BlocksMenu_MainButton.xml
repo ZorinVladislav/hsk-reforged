@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>BlocksMenu_Crafting</defName>
+    <label>Production</label>
+    <description>Browse crafting recipes by category.</description>
+    <tabWindowClass>BlocksMenu.MainTabWindow_CraftingMenu</tabWindowClass>
+    <order>90</order>
+    <iconPath>UI/Buttons/BlocksMenu</iconPath>
+    <buttonVisible>true</buttonVisible>
+  </MainButtonDef>
+</Defs>

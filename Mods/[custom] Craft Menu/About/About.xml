@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Craft Menu for HSK</name>
+  <author>Local, HSK Reforged</author>
+  <packageId>local.blocksmenucrafting</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Unified production catalogue, recipe folders and workbench orders for HSK Reforged.</description>
+</ModMetaData>

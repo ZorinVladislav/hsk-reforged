@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BM_AFolderWithThisNameAlreadyExists>Папка с таким названием уже есть.</BM_AFolderWithThisNameAlreadyExists>
+  <BM_ASeparateNativeBillWillBeCreated>У каждого выбранного станка появится свой заказ. Материалы, качество и другие параметры можно настроить отдельно в редакторе игры.</BM_ASeparateNativeBillWillBeCreated>
+  <BM_ActiveOrders>АКТИВНЫЕ ЗАКАЗЫ</BM_ActiveOrders>
+  <BM_Add>Добавить</BM_Add>
+  <BM_AddRecipe>Добавить рецепт</BM_AddRecipe>
+  <BM_Added>Добавлено</BM_Added>
+  <BM_AdditionalIngredientGroups>Дополнительных групп материалов:</BM_AdditionalIngredientGroups>
+  <BM_Agriculture>Земледелие</BM_Agriculture>
+  <BM_All>Все</BM_All>
+  <BM_AllProfessions>Все профессии</BM_AllProfessions>
+  <BM_AllRecipes>Все рецепты</BM_AllRecipes>
+  <BM_ApparelLayerClothing>Слой экипировки: одежда</BM_ApparelLayerClothing>
+  <BM_Armor>Броня</BM_Armor>
+  <BM_ArmorCatalog>БРОНЯ И ЩИТЫ</BM_ArmorCatalog>
+  <BM_BlocksMenuCreateProductionOrder>ПРОИЗВОДСТВО / НОВЫЙ ЗАКАЗ</BM_BlocksMenuCreateProductionOrder>
+  <BM_Body>Тело</BM_Body>
+  <BM_BodyParts>ЧАСТИ ТЕЛА</BM_BodyParts>
+  <BM_Bulk>Объём</BM_Bulk>
+  <BM_Cancel>Отмена</BM_Cancel>
+  <BM_CarryingCapacity>Переносимый объём</BM_CarryingCapacity>
+  <BM_CarryingWeight>Переносимый вес</BM_CarryingWeight>
+  <BM_Close>Закрыть</BM_Close>
+  <BM_Clothing>Одежда</BM_Clothing>
+  <BM_ClothingCategories>КАТЕГОРИИ ОДЕЖДЫ</BM_ClothingCategories>
+  <BM_ColonyWorkbenches>СТАНКИ КОЛОНИИ</BM_ColonyWorkbenches>
+  <BM_CombatStats>БОЕВЫЕ ХАРАКТЕРИСТИКИ</BM_CombatStats>
+  <BM_CompatibleWorkbenches>ПОДХОДЯЩИЕ СТАНКИ</BM_CompatibleWorkbenches>
+  <BM_CompatibleWorkbenches_Alt>Подходящие станки</BM_CompatibleWorkbenches_Alt>
+  <BM_ConfigureFolder>НАСТРОИТЬ ПАПКУ</BM_ConfigureFolder>
+  <BM_ConstructionRepair>Строительство и ремонт</BM_ConstructionRepair>
+  <BM_ConstructionSpeed>Скорость строительства</BM_ConstructionSpeed>
+  <BM_CookingButchery>Готовка и разделка</BM_CookingButchery>
+  <BM_Count>Количество:</BM_Count>
+  <BM_CoveredBodyParts>ЗАКРЫВАЕМЫЕ ЧАСТИ ТЕЛА</BM_CoveredBodyParts>
+  <BM_Craft>⚒  ИЗГОТОВИТЬ</BM_Craft>
+  <BM_CreateAndConfigureACustomFolder>Создать и настроить папку</BM_CreateAndConfigureACustomFolder>
+  <BM_CreateBills>Создать заказы</BM_CreateBills>
+  <BM_CreateFolder>СОЗДАТЬ ПАПКУ</BM_CreateFolder>
+  <BM_DeleteFolder>Удалить папку</BM_DeleteFolder>
+  <BM_DeleteFolder_Alt>Удалить папку «</BM_DeleteFolder_Alt>
+  <BM_DeselectAll>Снять выбор</BM_DeselectAll>
+  <BM_Done>Готово</BM_Done>
+  <BM_Edit>Изменить</BM_Edit>
+  <BM_EditFolderNameWorkbenchesAndRecipes>Изменить название, станки и рецепты папки</BM_EditFolderNameWorkbenchesAndRecipes>
+  <BM_EndItemMessage>».</BM_EndItemMessage>
+  <BM_EnterAFolderName>Введите название папки.</BM_EnterAFolderName>
+  <BM_EnterAFolderNameFirst>Сначала введите название папки.</BM_EnterAFolderNameFirst>
+  <BM_EquipmentEffects>ЭФФЕКТЫ ЭКИПИРОВКИ</BM_EquipmentEffects>
+  <BM_EquipmentUsageEffects>ЭФФЕКТЫ ЭКИПИРОВКИ И ИНСТРУМЕНТОВ</BM_EquipmentUsageEffects>
+  <BM_Exclude>Исключить</BM_Exclude>
+  <BM_ExecutionMode>Режим выполнения</BM_ExecutionMode>
+  <BM_Folder>+ Папка</BM_Folder>
+  <BM_FolderWorkbenches>Станки папки «</BM_FolderWorkbenches>
+  <BM_Folder_Alt>Папка «</BM_Folder_Alt>
+  <BM_Folders>⚙ Папки</BM_Folders>
+  <BM_Footwear>Обувь</BM_Footwear>
+  <BM_Forever>Постоянно</BM_Forever>
+  <BM_FullFiltersAndRestrictionsCanBeConfigured>Фильтры и ограничения доступны в настройках заказа на станке и в общей очереди.</BM_FullFiltersAndRestrictionsCanBeConfigured>
+  <BM_FullRecipeList>ВСЕ РЕЦЕПТЫ  ·</BM_FullRecipeList>
+  <BM_GlobalWorkSpeed>Общая скорость работы</BM_GlobalWorkSpeed>
+  <BM_Gloves>Перчатки</BM_Gloves>
+  <BM_GoToTheWorkbenchAssignedToThis>Перейти к станку этого заказа</BM_GoToTheWorkbenchAssignedToThis>
+  <BM_Head>Голова</BM_Head>
+  <BM_HiddenRecipes>СКРЫТЫЕ РЕЦЕПТЫ</BM_HiddenRecipes>
+  <BM_HideRecipeInThisFolderOnly>Скрыть рецепт только в этой папке</BM_HideRecipeInThisFolderOnly>
+  <BM_HidingIsUnavailableInTheAllFolder>В папке «Все рецепты» нельзя скрывать рецепты</BM_HidingIsUnavailableInTheAllFolder>
+  <BM_HowTheOrderWillBeCreated>КАК БУДЕТ СОЗДАН ЗАКАЗ</BM_HowTheOrderWillBeCreated>
+  <BM_IndividualRecipes>ОТДЕЛЬНЫЕ РЕЦЕПТЫ</BM_IndividualRecipes>
+  <BM_InfiniteProduction>Постоянное производство</BM_InfiniteProduction>
+  <BM_ItemWeight>Вес предмета:</BM_ItemWeight>
+  <BM_Kg>кг</BM_Kg>
+  <BM_MakeForever>Изготавливать постоянно</BM_MakeForever>
+  <BM_MakeN>Изготовить N раз</BM_MakeN>
+  <BM_MakeUntilX>До запаса X</BM_MakeUntilX>
+  <BM_ManufacturingCrafting>Производство и ремесло</BM_ManufacturingCrafting>
+  <BM_MedicineSurgery>Медицина и хирургия</BM_MedicineSurgery>
+  <BM_Melee>Ближний бой</BM_Melee>
+  <BM_Mining>Горное дело</BM_Mining>
+  <BM_MiningSpeed>Скорость добычи</BM_MiningSpeed>
+  <BM_Movement>Движение</BM_Movement>
+  <BM_MovementSpeed>Скорость передвижения</BM_MovementSpeed>
+  <BM_Name>Название:</BM_Name>
+  <BM_NoActiveOrdersInThisFolderYet>В этой папке пока нет активных заказов.</BM_NoActiveOrdersInThisFolderYet>
+  <BM_NoClothingItemsFoundInThisCategory>В этой категории пока нет одежды.</BM_NoClothingItemsFoundInThisCategory>
+  <BM_NoClothingItemsInThisCategory>В этой категории нет одежды.</BM_NoClothingItemsInThisCategory>
+  <BM_NoCoverageGroups>У предмета не заданы группы защищаемых частей тела.</BM_NoCoverageGroups>
+  <BM_NoIngredients>Материалы не требуются</BM_NoIngredients>
+  <BM_NoItemsWithRelevantBonusesFoundFor>Предметы с бонусами для этой профессии не найдены.</BM_NoItemsWithRelevantBonusesFoundFor>
+  <BM_NoProductionRecipeFoundFor>Рецепт изготовления не найден для «</BM_NoProductionRecipeFoundFor>
+  <BM_NoRecipes>Подходящие рецепты не найдены.</BM_NoRecipes>
+  <BM_NoSpecialBonusesConfigured>Особых бонусов нет.</BM_NoSpecialBonusesConfigured>
+  <BM_NoneSelectedTheFolderMayContainIndividually>Станки не выбраны. В папке могут быть рецепты, добавленные вручную.</BM_NoneSelectedTheFolderMayContainIndividually>
+  <BM_NotRequired>Не требуются</BM_NotRequired>
+  <BM_OpenTheFolderManager>Открыть управление папками</BM_OpenTheFolderManager>
+  <BM_Orders>ЗАКАЗЫ:</BM_Orders>
+  <BM_Outerwear>Верхняя одежда</BM_Outerwear>
+  <BM_Pants>Брюки</BM_Pants>
+  <BM_PlantHarvestingSpeed>Скорость сбора урожая</BM_PlantHarvestingSpeed>
+  <BM_PlantPruningSpeed>Скорость обрезки растений</BM_PlantPruningSpeed>
+  <BM_ProductMaterials>ПРЕДМЕТ И МАТЕРИАЛЫ</BM_ProductMaterials>
+  <BM_Production>Производство</BM_Production>
+  <BM_ProductionCatalog>⚒  КАТАЛОГ ПРОИЗВОДСТВА</BM_ProductionCatalog>
+  <BM_ProductionFolderManagement>УПРАВЛЕНИЕ ПАПКАМИ</BM_ProductionFolderManagement>
+  <BM_ProductionSettings>НАСТРОЙКИ ПРОИЗВОДСТВА</BM_ProductionSettings>
+  <BM_Profession>ПРОФЕССИЯ</BM_Profession>
+  <BM_ProtectionStats>ЗАЩИТНЫЕ ХАРАКТЕРИСТИКИ</BM_ProtectionStats>
+  <BM_ProtectiveGear>Броня и защитное снаряжение</BM_ProtectiveGear>
+  <BM_QuicklyAddOrder>Быстро добавить заказ</BM_QuicklyAddOrder>
+  <BM_Ranged>Дальний бой</BM_Ranged>
+  <BM_RecipeAdded>Рецепт добавлен:</BM_RecipeAdded>
+  <BM_RecipeDetails_Alt>СВЕДЕНИЯ О РЕЦЕПТЕ  ·</BM_RecipeDetails_Alt>
+  <BM_RecipePreview>Просмотр рецепта</BM_RecipePreview>
+  <BM_RecipeUnavailable>Рецепт недоступен</BM_RecipeUnavailable>
+  <BM_Recipes>РЕЦЕПТЫ</BM_Recipes>
+  <BM_RecipesAndBillsWillNotBeDeleted>»? Рецепты и заказы останутся.</BM_RecipesAndBillsWillNotBeDeleted>
+  <BM_RecipesFromSelectedWorkbenches>РЕЦЕПТЫ ВЫБРАННЫХ СТАНКОВ</BM_RecipesFromSelectedWorkbenches>
+  <BM_Remove>Убрать</BM_Remove>
+  <BM_RenameOrderCard>Переименовать заказ</BM_RenameOrderCard>
+  <BM_RepeatUntil>До запаса</BM_RepeatUntil>
+  <BM_RepeatUntilX>До запаса X</BM_RepeatUntilX>
+  <BM_RequiredIngredients>Требуемые материалы</BM_RequiredIngredients>
+  <BM_RequiredMaterials>ТРЕБУЕМЫЕ МАТЕРИАЛЫ</BM_RequiredMaterials>
+  <BM_RequiredResources>Требуемые материалы:</BM_RequiredResources>
+  <BM_ResearchScience>Исследования</BM_ResearchScience>
+  <BM_Reset>Сбросить</BM_Reset>
+  <BM_ResourceNotSpecified>Ресурс не указан</BM_ResourceNotSpecified>
+  <BM_RestoreRecipeInThisFolder>Показать рецепт в этой папке</BM_RestoreRecipeInThisFolder>
+  <BM_ResumeAt>Возобновить при:</BM_ResumeAt>
+  <BM_ResumeAtTip>Укажите 0, чтобы возобновлять производство, как только запас станет ниже цели.</BM_ResumeAtTip>
+  <BM_Save>Сохранить</BM_Save>
+  <BM_Search>Поиск</BM_Search>
+  <BM_SelectAFolderToEditItsWorkbenches>Выберите папку, чтобы изменить её название, станки или рецепты.</BM_SelectAFolderToEditItsWorkbenches>
+  <BM_SelectAll>Выбрать все</BM_SelectAll>
+  <BM_SelectAnItemFromTheCatalog>Выберите предмет в каталоге.</BM_SelectAnItemFromTheCatalog>
+  <BM_SelectAtLeastOneCompatibleWorkbench>Выберите хотя бы один подходящий станок.</BM_SelectAtLeastOneCompatibleWorkbench>
+  <BM_SelectTheWorkbenchesWhereSeparateBillsShould>Выберите станки для создания заказов.</BM_SelectTheWorkbenchesWhereSeparateBillsShould>
+  <BM_SelectWorkbenchesTheFolderWillIncludeAll>Папка включит рецепты, доступные хотя бы на одном из выбранных станков.</BM_SelectWorkbenchesTheFolderWillIncludeAll>
+  <BM_Shield>Щит</BM_Shield>
+  <BM_Shields>Щиты</BM_Shields>
+  <BM_ShowHiddenRecipesInThisFolder>Показать скрытые рецепты в папке</BM_ShowHiddenRecipesInThisFolder>
+  <BM_ShowVisibleRecipes>Показать видимые рецепты</BM_ShowVisibleRecipes>
+  <BM_TargetStock>Целевой запас:</BM_TargetStock>
+  <BM_TheNativeBillUsesTheTargetcountMode>Игра сама определит, сколько циклов нужно для целевого запаса.</BM_TheNativeBillUsesTheTargetcountMode>
+  <BM_ThereAreNoBuiltWorkbenchesOnThis>На карте нет построенных станков для этого рецепта.</BM_ThereAreNoBuiltWorkbenchesOnThis>
+  <BM_ThereAreNoCustomFoldersYet>Пользовательских папок пока нет.</BM_ThereAreNoCustomFoldersYet>
+  <BM_ThereAreNoProductionWorkbenchesBuiltOn>На этой карте пока нет производственных станков.</BM_ThereAreNoProductionWorkbenchesBuiltOn>
+  <BM_ThingdefStatdef>У предмета не найдены подходящие базовые характеристики.</BM_ThingdefStatdef>
+  <BM_ThisOrderDoesNotHaveABill>У заказа пока нет задания на станке. Сначала назначьте подходящий станок.</BM_ThisOrderDoesNotHaveABill>
+  <BM_ToolEquipment>Инструмент или снаряжение</BM_ToolEquipment>
+  <BM_TotalAllowedResourcesInStock>Подходящих ресурсов в запасе:</BM_TotalAllowedResourcesInStock>
+  <BM_TreeFellingSpeed>Скорость рубки деревьев</BM_TreeFellingSpeed>
+  <BM_TurretStats>ХАРАКТЕРИСТИКИ ТУРЕЛИ</BM_TurretStats>
+  <BM_Turrets>Турели</BM_Turrets>
+  <BM_VestsBackpacks>Жилеты и рюкзаки</BM_VestsBackpacks>
+  <BM_WeaponCatalog>ОРУЖЕЙНЫЙ АРСЕНАЛ</BM_WeaponCatalog>
+  <BM_WeaponType>ТИП ОРУЖИЯ</BM_WeaponType>
+  <BM_Weapons>Оружие</BM_Weapons>
+  <BM_Weight>Вес</BM_Weight>
+  <BM_Weight_Alt>Вес:</BM_Weight_Alt>
+  <BM_Work>Работа</BM_Work>
+  <BM_WorkEfficiencyMods>ЭФФЕКТИВНОСТЬ РАБОТЫ (МОДЫ)</BM_WorkEfficiencyMods>
+  <BM_WorkbenchesSelected>Выбрано станков:</BM_WorkbenchesSelected>
+  <BM_Workwear>Спецодежда</BM_Workwear>
+  <BM_WorkwearTools>СПЕЦОДЕЖДА И ИНСТРУМЕНТЫ</BM_WorkwearTools>
+</LanguageData>

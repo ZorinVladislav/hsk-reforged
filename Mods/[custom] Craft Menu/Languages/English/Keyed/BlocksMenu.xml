@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <BM_AFolderWithThisNameAlreadyExists>A folder with this name already exists.</BM_AFolderWithThisNameAlreadyExists>
+  <BM_ASeparateNativeBillWillBeCreated>A separate native Bill will be created at each selected workbench. Its ingredient filters, quality, and other settings can be configured independently in the RimWorld editor.</BM_ASeparateNativeBillWillBeCreated>
+  <BM_ActiveOrders>ACTIVE ORDERS</BM_ActiveOrders>
+  <BM_Add>Add</BM_Add>
+  <BM_AddRecipe>Add Recipe</BM_AddRecipe>
+  <BM_Added>Added</BM_Added>
+  <BM_AdditionalIngredientGroups>Additional ingredient groups:</BM_AdditionalIngredientGroups>
+  <BM_Agriculture>Agriculture</BM_Agriculture>
+  <BM_All>All</BM_All>
+  <BM_AllProfessions>All Professions</BM_AllProfessions>
+  <BM_AllRecipes>All Recipes</BM_AllRecipes>
+  <BM_ApparelLayerClothing>Apparel layer: clothing</BM_ApparelLayerClothing>
+  <BM_Armor>Armor</BM_Armor>
+  <BM_ArmorCatalog>ARMOR AND SHIELDS</BM_ArmorCatalog>
+  <BM_BlocksMenuCreateProductionOrder>BLOCKS MENU  /  CREATE PRODUCTION ORDER</BM_BlocksMenuCreateProductionOrder>
+  <BM_Body>Body</BM_Body>
+  <BM_BodyParts>BODY PARTS</BM_BodyParts>
+  <BM_Bulk>Bulk</BM_Bulk>
+  <BM_Cancel>Cancel</BM_Cancel>
+  <BM_CarryingCapacity>Carrying Capacity</BM_CarryingCapacity>
+  <BM_CarryingWeight>Carrying Weight</BM_CarryingWeight>
+  <BM_Close>Close</BM_Close>
+  <BM_Clothing>Clothing</BM_Clothing>
+  <BM_ClothingCategories>CLOTHING CATEGORIES</BM_ClothingCategories>
+  <BM_ColonyWorkbenches>COLONY WORKBENCHES</BM_ColonyWorkbenches>
+  <BM_CombatStats>COMBAT STATS</BM_CombatStats>
+  <BM_CompatibleWorkbenches>COMPATIBLE WORKBENCHES</BM_CompatibleWorkbenches>
+  <BM_CompatibleWorkbenches_Alt>Compatible Workbenches</BM_CompatibleWorkbenches_Alt>
+  <BM_ConfigureFolder>CONFIGURE FOLDER</BM_ConfigureFolder>
+  <BM_ConstructionRepair>Construction &amp; Repair</BM_ConstructionRepair>
+  <BM_ConstructionSpeed>Construction Speed</BM_ConstructionSpeed>
+  <BM_CookingButchery>Cooking &amp; Butchery</BM_CookingButchery>
+  <BM_Count>Count:</BM_Count>
+  <BM_CoveredBodyParts>BODY PARTS COVERED</BM_CoveredBodyParts>
+  <BM_Craft>⚒  CRAFT</BM_Craft>
+  <BM_CreateAndConfigureACustomFolder>Create and configure a custom folder</BM_CreateAndConfigureACustomFolder>
+  <BM_CreateBills>Create Bills</BM_CreateBills>
+  <BM_CreateFolder>CREATE FOLDER</BM_CreateFolder>
+  <BM_DeleteFolder>Delete Folder</BM_DeleteFolder>
+  <BM_DeleteFolder_Alt>Delete folder “</BM_DeleteFolder_Alt>
+  <BM_DeselectAll>Deselect All</BM_DeselectAll>
+  <BM_Done>Done</BM_Done>
+  <BM_Edit>Edit</BM_Edit>
+  <BM_EditFolderNameWorkbenchesAndRecipes>Edit folder: name, workbenches, and recipes</BM_EditFolderNameWorkbenchesAndRecipes>
+  <BM_EndItemMessage>”.</BM_EndItemMessage>
+  <BM_EnterAFolderName>Enter a folder name.</BM_EnterAFolderName>
+  <BM_EnterAFolderNameFirst>Enter a folder name first.</BM_EnterAFolderNameFirst>
+  <BM_EquipmentEffects>EQUIPMENT EFFECTS</BM_EquipmentEffects>
+  <BM_EquipmentUsageEffects>EQUIPMENT / USAGE EFFECTS</BM_EquipmentUsageEffects>
+  <BM_Exclude>Exclude</BM_Exclude>
+  <BM_ExecutionMode>Execution Mode</BM_ExecutionMode>
+  <BM_Folder>+ Folder</BM_Folder>
+  <BM_FolderWorkbenches>Folder workbenches: “</BM_FolderWorkbenches>
+  <BM_Folder_Alt>Folder “</BM_Folder_Alt>
+  <BM_Folders>⚙ Folders</BM_Folders>
+  <BM_Footwear>Footwear</BM_Footwear>
+  <BM_Forever>Forever</BM_Forever>
+  <BM_FullFiltersAndRestrictionsCanBeConfigured>Full filters and restrictions can be configured in the native Bill editor using the Bill button on the order card.</BM_FullFiltersAndRestrictionsCanBeConfigured>
+  <BM_FullRecipeList>FULL RECIPE LIST  ·</BM_FullRecipeList>
+  <BM_GlobalWorkSpeed>Global Work Speed</BM_GlobalWorkSpeed>
+  <BM_Gloves>Gloves</BM_Gloves>
+  <BM_GoToTheWorkbenchAssignedToThis>Go to the workbench assigned to this order</BM_GoToTheWorkbenchAssignedToThis>
+  <BM_Head>Head</BM_Head>
+  <BM_HiddenRecipes>HIDDEN RECIPES</BM_HiddenRecipes>
+  <BM_HideRecipeInThisFolderOnly>Hide recipe in this folder only</BM_HideRecipeInThisFolderOnly>
+  <BM_HidingIsUnavailableInTheAllFolder>Hiding is unavailable in the “All” folder</BM_HidingIsUnavailableInTheAllFolder>
+  <BM_HowTheOrderWillBeCreated>HOW THE ORDER WILL BE CREATED</BM_HowTheOrderWillBeCreated>
+  <BM_IndividualRecipes>INDIVIDUAL RECIPES</BM_IndividualRecipes>
+  <BM_InfiniteProduction>Infinite production</BM_InfiniteProduction>
+  <BM_ItemWeight>Item weight:</BM_ItemWeight>
+  <BM_Kg>kg</BM_Kg>
+  <BM_MakeForever>Make Forever</BM_MakeForever>
+  <BM_MakeN>Make N</BM_MakeN>
+  <BM_MakeUntilX>Make Until X</BM_MakeUntilX>
+  <BM_ManufacturingCrafting>Manufacturing &amp; Crafting</BM_ManufacturingCrafting>
+  <BM_MedicineSurgery>Medicine &amp; Surgery</BM_MedicineSurgery>
+  <BM_Melee>Melee</BM_Melee>
+  <BM_Mining>Mining</BM_Mining>
+  <BM_MiningSpeed>Mining Speed</BM_MiningSpeed>
+  <BM_Movement>Movement</BM_Movement>
+  <BM_MovementSpeed>Movement Speed</BM_MovementSpeed>
+  <BM_Name>Name:</BM_Name>
+  <BM_NoActiveOrdersInThisFolderYet>No active orders in this folder yet.</BM_NoActiveOrdersInThisFolderYet>
+  <BM_NoClothingItemsFoundInThisCategory>No clothing items found in this category yet.</BM_NoClothingItemsFoundInThisCategory>
+  <BM_NoClothingItemsInThisCategory>No clothing items in this category.</BM_NoClothingItemsInThisCategory>
+  <BM_NoCoverageGroups>This item has no body-part coverage groups.</BM_NoCoverageGroups>
+  <BM_NoIngredients>No ingredients</BM_NoIngredients>
+  <BM_NoItemsWithRelevantBonusesFoundFor>No items with relevant bonuses found for this profession yet.</BM_NoItemsWithRelevantBonusesFoundFor>
+  <BM_NoProductionRecipeFoundFor>No production recipe found for “</BM_NoProductionRecipeFoundFor>
+  <BM_NoRecipes>No matching recipes found.</BM_NoRecipes>
+  <BM_NoSpecialBonusesConfigured>No special bonuses configured.</BM_NoSpecialBonusesConfigured>
+  <BM_NoneSelectedTheFolderMayContainIndividually>None selected. The folder may contain individually added recipes only.</BM_NoneSelectedTheFolderMayContainIndividually>
+  <BM_NotRequired>Not required</BM_NotRequired>
+  <BM_OpenTheFolderManager>Open the folder manager</BM_OpenTheFolderManager>
+  <BM_Orders>ORDERS:</BM_Orders>
+  <BM_Outerwear>Outerwear</BM_Outerwear>
+  <BM_Pants>Pants</BM_Pants>
+  <BM_PlantHarvestingSpeed>Plant Harvesting Speed</BM_PlantHarvestingSpeed>
+  <BM_PlantPruningSpeed>Plant Pruning Speed</BM_PlantPruningSpeed>
+  <BM_ProductMaterials>PRODUCT &amp; MATERIALS</BM_ProductMaterials>
+  <BM_Production>Production</BM_Production>
+  <BM_ProductionCatalog>⚒  PRODUCTION CATALOG</BM_ProductionCatalog>
+  <BM_ProductionFolderManagement>PRODUCTION FOLDER MANAGEMENT</BM_ProductionFolderManagement>
+  <BM_ProductionSettings>PRODUCTION SETTINGS</BM_ProductionSettings>
+  <BM_Profession>PROFESSION</BM_Profession>
+  <BM_ProtectionStats>PROTECTION STATS</BM_ProtectionStats>
+  <BM_ProtectiveGear>Armor and protective gear</BM_ProtectiveGear>
+  <BM_QuicklyAddOrder>Quickly add order</BM_QuicklyAddOrder>
+  <BM_Ranged>Ranged</BM_Ranged>
+  <BM_RecipeAdded>Recipe added:</BM_RecipeAdded>
+  <BM_RecipeDetails_Alt>RECIPE DETAILS  ·</BM_RecipeDetails_Alt>
+  <BM_RecipePreview>Recipe Preview</BM_RecipePreview>
+  <BM_RecipeUnavailable>Recipe unavailable</BM_RecipeUnavailable>
+  <BM_Recipes>RECIPES</BM_Recipes>
+  <BM_RecipesAndBillsWillNotBeDeleted>”? Recipes and Bills will not be deleted.</BM_RecipesAndBillsWillNotBeDeleted>
+  <BM_RecipesFromSelectedWorkbenches>RECIPES FROM SELECTED WORKBENCHES</BM_RecipesFromSelectedWorkbenches>
+  <BM_Remove>Remove</BM_Remove>
+  <BM_RenameOrderCard>Rename order card</BM_RenameOrderCard>
+  <BM_RepeatUntil>Repeat until</BM_RepeatUntil>
+  <BM_RepeatUntilX>Repeat Until X</BM_RepeatUntilX>
+  <BM_RequiredIngredients>Required Ingredients</BM_RequiredIngredients>
+  <BM_RequiredMaterials>REQUIRED MATERIALS</BM_RequiredMaterials>
+  <BM_RequiredResources>Required resources:</BM_RequiredResources>
+  <BM_ResearchScience>Research &amp; Science</BM_ResearchScience>
+  <BM_Reset>Reset</BM_Reset>
+  <BM_ResourceNotSpecified>Resource not specified</BM_ResourceNotSpecified>
+  <BM_RestoreRecipeInThisFolder>Restore recipe in this folder</BM_RestoreRecipeInThisFolder>
+  <BM_ResumeAt>Resume at:</BM_ResumeAt>
+  <BM_ResumeAtTip>Set 0 to keep producing whenever stock drops below the target.</BM_ResumeAtTip>
+  <BM_Save>Save</BM_Save>
+  <BM_Search>Search</BM_Search>
+  <BM_SelectAFolderToEditItsWorkbenches>Select a folder to edit its workbenches, recipes, or name.</BM_SelectAFolderToEditItsWorkbenches>
+  <BM_SelectAll>Select All</BM_SelectAll>
+  <BM_SelectAnItemFromTheCatalog>Select an item from the catalog.</BM_SelectAnItemFromTheCatalog>
+  <BM_SelectAtLeastOneCompatibleWorkbench>Select at least one compatible workbench.</BM_SelectAtLeastOneCompatibleWorkbench>
+  <BM_SelectTheWorkbenchesWhereSeparateBillsShould>Select the workbenches where separate Bills should be created.</BM_SelectTheWorkbenchesWhereSeparateBillsShould>
+  <BM_SelectWorkbenchesTheFolderWillIncludeAll>Select workbenches. The folder will include all recipes available at at least one selected workbench.</BM_SelectWorkbenchesTheFolderWillIncludeAll>
+  <BM_Shield>Shield</BM_Shield>
+  <BM_Shields>Shields</BM_Shields>
+  <BM_ShowHiddenRecipesInThisFolder>Show hidden recipes in this folder</BM_ShowHiddenRecipesInThisFolder>
+  <BM_ShowVisibleRecipes>Show visible recipes</BM_ShowVisibleRecipes>
+  <BM_TargetStock>Target stock:</BM_TargetStock>
+  <BM_TheNativeBillUsesTheTargetcountMode>The native Bill uses the TargetCount mode. The game determines how many cycles must be completed.</BM_TheNativeBillUsesTheTargetcountMode>
+  <BM_ThereAreNoBuiltWorkbenchesOnThis>There are no built workbenches on this map compatible with this recipe.</BM_ThereAreNoBuiltWorkbenchesOnThis>
+  <BM_ThereAreNoCustomFoldersYet>There are no custom folders yet.</BM_ThereAreNoCustomFoldersYet>
+  <BM_ThereAreNoProductionWorkbenchesBuiltOn>There are no production workbenches built on the current map yet.</BM_ThereAreNoProductionWorkbenchesBuiltOn>
+  <BM_ThingdefStatdef>В ThingDef не найдены подходящие базовые StatDef.</BM_ThingdefStatdef>
+  <BM_ThisOrderDoesNotHaveABill>This order does not have a Bill on a workbench yet. Assign it to a compatible workbench first.</BM_ThisOrderDoesNotHaveABill>
+  <BM_ToolEquipment>Tool / Equipment</BM_ToolEquipment>
+  <BM_TotalAllowedResourcesInStock>Total allowed resources in stock:</BM_TotalAllowedResourcesInStock>
+  <BM_TreeFellingSpeed>Tree Felling Speed</BM_TreeFellingSpeed>
+  <BM_TurretStats>TURRET STATS</BM_TurretStats>
+  <BM_Turrets>Turrets</BM_Turrets>
+  <BM_VestsBackpacks>Vests &amp; Backpacks</BM_VestsBackpacks>
+  <BM_WeaponCatalog>WEAPONS</BM_WeaponCatalog>
+  <BM_WeaponType>WEAPON TYPE</BM_WeaponType>
+  <BM_Weapons>Weapons</BM_Weapons>
+  <BM_Weight>Weight</BM_Weight>
+  <BM_Weight_Alt>Weight:</BM_Weight_Alt>
+  <BM_Work>Work</BM_Work>
+  <BM_WorkEfficiencyMods>WORK EFFICIENCY (MODS)</BM_WorkEfficiencyMods>
+  <BM_WorkbenchesSelected>Workbenches selected:</BM_WorkbenchesSelected>
+  <BM_Workwear>Workwear</BM_Workwear>
+  <BM_WorkwearTools>WORKWEAR &amp; TOOLS</BM_WorkwearTools>
+</LanguageData>

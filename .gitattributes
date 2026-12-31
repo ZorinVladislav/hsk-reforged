@@ -53,3 +53,5 @@ Mods/*/*/Lunar/Manifest.xml -text
 /.github/workflows export-ignore
 /Installer/Install.ps1 -text
 "Установить.bat" -text
+
+"Mods/[[]custom] Craft Menu/Source" export-ignore
