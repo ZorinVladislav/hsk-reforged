@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Pawn Control Forked (KyleMHB.BetterPawnControlForked): its assign presets, as a row under the list
+  where it puts its own under the game's Assign table, loaded only while it's active (LoadFolders.xml). As Better Pawn
+  Control's, calling what the mod's own row calls, for the pawns it hands its row (everyone of the colony's on the map who has policies to follow), with its line to make the preset in use follow the default again.
+-->
+<Defs>
+  <UIRethemed.Assign.PresetSourceDef>
+    <defName>UIRethemedAssign_BetterPawnControlForked</defName>
+    <label>Better Pawn Control Forked</label>
+    <captionKey>BPC.CurrentAssignPolicy</captionKey>
+    <manageKey>BPC.Settings</manageKey>
+    <copyKey>BPC.Copy</copyKey>
+    <pasteKey>BPC.Paste</pasteKey>
+    <followDefaultKey>BPC.FollowDefaultPreset</followDefaultKey>
+    <presets>BetterPawnControlForked.AssignManager.policies</presets>
+    <active>BetterPawnControlForked.AssignManager.GetActivePolicy()</active>
+    <name>BetterPawnControlForked.Policy.label</name>
+    <id>BetterPawnControlForked.Policy.id</id>
+    <pawns>BetterPawnControlForked.PawnCompatibility.HumanlikePolicyPawns(this)</pawns>
+    <pawnWhen>BetterPawnControlForked.PawnCompatibility.SupportsAssign(this)</pawnWhen>
+    <!-- A policy removed: the one in use goes on everyone again, as the mod's row does as it draws. -->
+    <dirty>BetterPawnControlForked.AssignManager.DirtyPolicy</dirty>
+    <refresh>
+      <li>BetterPawnControlForked.AssignManager.LoadState(BetterPawnControlForked.AssignManager.links, pawns, BetterPawnControlForked.AssignManager.GetActivePolicy())</li>
+      <li>BetterPawnControlForked.AssignManager.DirtyPolicy = false</li>
+    </refresh>
+    <beforePick>
+      <li>BetterPawnControlForked.AssignManager.SaveCurrentState(pawns)</li>
+    </beforePick>
+    <load>
+      <li>BetterPawnControlForked.AssignManager.LoadState(BetterPawnControlForked.AssignManager.links, pawns, preset)</li>
+    </load>
+    <copy>
+      <li>BetterPawnControlForked.AssignManager.CopyToClipboard()</li>
+      <li>BetterPawnControlForked.AssignManager.showPaste = true</li>
+    </copy>
+    <canPaste>BetterPawnControlForked.AssignManager.showPaste</canPaste>
+    <paste>
+      <li>BetterPawnControlForked.AssignManager.PasteToActivePolicy()</li>
+    </paste>
+    <defaultPreset>BetterPawnControlForked.AssignManager.DefaultPreset</defaultPreset>
+    <followDefault>
+      <li>BetterPawnControlForked.AssignManager.ResetActivePresetToDefault(pawns)</li>
+    </followDefault>
+    <manage>BetterPawnControlForked.Dialog_ManagePolicies</manage>
+  </UIRethemed.Assign.PresetSourceDef>
+</Defs>

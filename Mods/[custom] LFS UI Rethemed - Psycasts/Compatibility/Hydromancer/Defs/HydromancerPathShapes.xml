@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  VPE - Hydromancer's path on the passive tree, loaded only with that mod (LoadFolders.xml). It's the
+  example of a shape made for another mod's path: without it the path would be laid out as its own
+  tab lays it out, in a circle, coloured after its art. The format is in Common/Defs/PathShapeDefs.xml.
+
+  Hydromancer: a drop of water falling into the bowl of its art. Its two runs rise from Clean round
+  either side of the drop and meet at its tip in Torrential rain. Sunken prowl falls back from the tip,
+  and the tide runs in to the well at its heart, where the bowl sits round Wellspring. Two small drops
+  fall beside it.
+-->
+<Defs>
+
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Hydromancer</defName>
+    <path>VPE_HydromancerSTNL</path>
+    <!-- Its own colour, patched into the mod's colours by Patches/HydromancerColors.xml. -->
+    <colorKey>pathHydromancer</colorKey>
+    <nodes>
+      <li>VPE_CleanSTNL: 0, 0.1</li>
+      <li>VPE_HydromancerHydroShieldSTNL: -1.35, 0.75</li>
+      <li>VPE_DestroyGearSTNL: -1.95, 2.0</li>
+      <li>VPE_PurifyingTideSTNL: -1.6, 3.35</li>
+      <li>VPE_SaltWoundsSTNL: 1.35, 0.75</li>
+      <li>VPE_ScaldingBurstSTNL: 1.95, 2.0</li>
+      <li>VPE_HydromancerLaceraquaSTNL: 1.75, 3.25</li>
+      <li>VPE_HydromancerVortexSTNL: 1.0, 4.4</li>
+      <li>VPE_TorrentialRainSTNL: 0, 5.6</li>
+      <li>VPE_Hydromancer_SunkenProwl_Ability_STNL: 0, 4.3</li>
+      <li>VPE_HydromancerNeuralSiphonSTNL: 0, 2.95</li>
+      <li>VPE_HydromancerWellspringSTNL: 0, 1.6</li>
+    </nodes>
+    <links>
+      <!-- The tide's run bends where the whirlpool sits on the other side, so the drop is even. -->
+      <li>VPE_PurifyingTideSTNL > VPE_TorrentialRainSTNL: -1.0,4.4</li>
+    </links>
+    <strokes>
+      <!-- The drop, open at its foot where the line comes in from the gate, its two sides meeting at the tip. -->
+      <li>-0.75,-0.55 -1.95,0.05 -2.65,1.05 -2.85,2.2 -2.55,3.35 -1.95,4.4 -1.2,5.4 -0.55,6.25 0,6.9</li>
+      <li>0.75,-0.55 1.95,0.05 2.65,1.05 2.85,2.2 2.55,3.35 1.95,4.4 1.2,5.4 0.55,6.25 0,6.9</li>
+      <!-- Two small drops falling beside it, each round from its tip and back. -->
+      <li>plain: -2.45,6.0 -2.2,5.45 -2.15,5.15 -2.45,4.95 -2.75,5.15 -2.7,5.45 -2.45,6.0</li>
+      <li>plain: 2.45,6.0 2.7,5.45 2.75,5.15 2.45,4.95 2.15,5.15 2.2,5.45 2.45,6.0</li>
+    </strokes>
+    <circles>
+      <!-- The bowl round the well. -->
+      <li>0, 1.6, 0.8</li>
+    </circles>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+</Defs>

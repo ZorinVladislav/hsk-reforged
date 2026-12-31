@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Rimpsyche's personality summary, which it draws under vanilla's Bio tab, rebuilt as two of
+        the Bio tab's panels, as the Gear tab's bars:
+
+        - Personality, in the left column: the pawn's four strongest personality traits, each with
+          a bar of how strong it is and Rimpsyche's short description on hover.
+        - Interests, under the skills: the pawn's three strongest interests, each with a bar of its
+          score and its description on hover. It shows while Rimpsyche's "side info" setting is on,
+          as its own interests do.
+
+        Both read Rimpsyche's own lists, sorted as it sorts them, and follow its "summary in Bio"
+        setting. Its own summary isn't drawn on the themed tab, so it isn't there twice.
+    -->
+    <UIRethemed.InspectorTabs.BioPanelDef>
+        <defName>Rimpsyche_Personality</defName>
+        <mod>Maux36.Rimpsyche</mod>
+        <labelKey>RPC_Personality</labelKey>
+        <column>Left</column>
+        <data>Maux36.RimPsyche.PawnExtensions.compPsyche</data>
+        <shownIf>
+            <li>Maux36.RimPsyche.RimpsycheSettings.ShowSummaryInBio</li>
+        </shownIf>
+        <lists>
+            <li>
+                <items>Maux36.RimPsyche.PsycheInfoCard.GetSortedPersonalitySummaryData</items>
+                <count>4</count>
+                <itemLabel>CachedLabelText</itemLabel>
+                <itemValue>AbsValue</itemValue>
+                <itemTip>CachedShortDescription</itemTip>
+                <low>HighlightGray</low>
+                <high>HighlightBlue</high>
+            </li>
+        </lists>
+    </UIRethemed.InspectorTabs.BioPanelDef>
+
+    <UIRethemed.InspectorTabs.BioPanelDef>
+        <defName>Rimpsyche_Interests</defName>
+        <mod>Maux36.Rimpsyche</mod>
+        <labelKey>RPC_Interest</labelKey>
+        <column>Right</column>
+        <data>Maux36.RimPsyche.PawnExtensions.compPsyche</data>
+        <shownIf>
+            <li>Maux36.RimPsyche.RimpsycheSettings.ShowSummaryInBio</li>
+            <li>Maux36.RimPsyche.RimpsycheSettings.showSideInfoInSummary</li>
+        </shownIf>
+        <lists>
+            <li>
+                <items>Maux36.RimPsyche.PsycheInfoCard.GetSortedInterestData</items>
+                <count>3</count>
+                <itemLabel>CachedLabelText</itemLabel>
+                <itemValue>Value</itemValue>
+                <valueScale>0.01</valueScale>
+                <itemTip>Interest.description</itemTip>
+                <low>HighlightGray</low>
+                <high>HighlightGreen</high>
+            </li>
+        </lists>
+    </UIRethemed.InspectorTabs.BioPanelDef>
+
+    <!--
+        Rimpsyche's button beside the info button on vanilla's card, which opens its window of the
+        pawn's psyche, as a button on the Bio tab's title bar beside the gear.
+    -->
+    <UIRethemed.InspectorTabs.BioTagDef>
+        <defName>Rimpsyche_BioButton</defName>
+        <mod>Maux36.Rimpsyche</mod>
+        <titleBar>true</titleBar>
+        <labelKey>TabPsyche</labelKey>
+        <description>Open Rimpsyche's window of this pawn's personality, interests and preferences.</description>
+        <icon>UIRethemedCore/Phosphor/mask-happy</icon>
+        <when><li>Maux36.RimPsyche.CompPsyche.get_Enabled</li></when>
+        <action>Maux36.RimPsyche.PsycheEditPopup</action>
+        <replaces>Buttons/RimpsycheIcon</replaces>
+    </UIRethemed.InspectorTabs.BioTagDef>
+</Defs>

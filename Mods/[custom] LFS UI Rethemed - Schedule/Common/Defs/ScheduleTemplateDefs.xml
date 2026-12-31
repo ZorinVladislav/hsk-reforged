@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The schedule templates that come with the mod: a few plain days to give colonists at a click, and
+  to start a template of your own from. Players change, copy and hide them in the tab; what they
+  change is kept in the mod's settings, and Reset puts one back to what's here.
+
+  A day is blocks over <fill>: each block runs from the hour <from> to the hour <to> (not part of
+  it), over midnight where <to> isn't after <from>, and gives its <activity>, a TimeAssignmentDef
+  named as text. Later blocks go over earlier ones; hours no block covers get <fill>. icon is one of
+  UI Rethemed - Core's icons; color is RRGGBB.
+
+  A shift works eight hours at most. Workaholic is the one day here that works longer, and says so.
+
+  A description says what the day is for in a few words, never its hours: the template's window
+  shows those.
+
+  Another mod adds a template with a def like these, or patches these (README, "For other mods").
+-->
+<Defs>
+  <UIRethemed.Schedule.ScheduleTemplateDef>
+    <defName>UIRethemedSchedule_Standard</defName>
+    <label>standard</label>
+    <description>The game's default day.</description>
+    <icon>clock</icon>
+    <color>8A8A8A</color>
+    <order>10</order>
+    <fill>Anything</fill>
+    <blocks>
+      <li><from>22</from><to>6</to><activity>Sleep</activity></li>
+    </blocks>
+  </UIRethemed.Schedule.ScheduleTemplateDef>
+
+  <UIRethemed.Schedule.ScheduleTemplateDef>
+    <defName>UIRethemedSchedule_DayShift</defName>
+    <label>day shift</label>
+    <description>Works by day, sleeps at night.</description>
+    <icon>sun</icon>
+    <color>AC972C</color>
+    <order>20</order>
+    <fill>Anything</fill>
+    <blocks>
+      <li><from>22</from><to>6</to><activity>Sleep</activity></li>
+      <li><from>8</from><to>16</to><activity>Work</activity></li>
+      <li><from>16</from><to>19</to><activity>Joy</activity></li>
+    </blocks>
+  </UIRethemed.Schedule.ScheduleTemplateDef>
+
+  <UIRethemed.Schedule.ScheduleTemplateDef>
+    <defName>UIRethemedSchedule_NightShift</defName>
+    <label>night shift</label>
+    <description>Works by night, sleeps by day.</description>
+    <icon>moon-stars</icon>
+    <color>2C7AAC</color>
+    <order>30</order>
+    <fill>Anything</fill>
+    <blocks>
+      <li><from>10</from><to>18</to><activity>Sleep</activity></li>
+      <li><from>20</from><to>4</to><activity>Work</activity></li>
+      <li><from>4</from><to>7</to><activity>Joy</activity></li>
+    </blocks>
+  </UIRethemed.Schedule.ScheduleTemplateDef>
+
+  <UIRethemed.Schedule.ScheduleTemplateDef>
+    <defName>UIRethemedSchedule_Workaholic</defName>
+    <label>workaholic</label>
+    <description>Long work days. Watch their mood.</description>
+    <icon>briefcase</icon>
+    <color>AC662C</color>
+    <order>40</order>
+    <fill>Anything</fill>
+    <blocks>
+      <li><from>22</from><to>6</to><activity>Sleep</activity></li>
+      <li><from>6</from><to>18</to><activity>Work</activity></li>
+      <li><from>18</from><to>20</to><activity>Joy</activity></li>
+    </blocks>
+  </UIRethemed.Schedule.ScheduleTemplateDef>
+
+  <!-- Children come with Biotech, so this one does too. A child learns in hours that allow
+       recreation, and puts learning first in them, so four hours of recreation are four hours of
+       lessons, play and watching others work. -->
+  <UIRethemed.Schedule.ScheduleTemplateDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>UIRethemedSchedule_ChildLearning</defName>
+    <label>child learning</label>
+    <description>Time set aside for a child to learn.</description>
+    <icon>graduation-cap</icon>
+    <color>7A2CAC</color>
+    <order>50</order>
+    <fill>Anything</fill>
+    <blocks>
+      <li><from>22</from><to>6</to><activity>Sleep</activity></li>
+      <li><from>8</from><to>12</to><activity>Joy</activity></li>
+    </blocks>
+  </UIRethemed.Schedule.ScheduleTemplateDef>
+
+  <UIRethemed.Schedule.ScheduleTemplateDef>
+    <defName>UIRethemedSchedule_Free</defName>
+    <label>free time</label>
+    <description>No set hours.</description>
+    <icon>infinity</icon>
+    <color>2CAC41</color>
+    <order>60</order>
+    <fill>Anything</fill>
+  </UIRethemed.Schedule.ScheduleTemplateDef>
+</Defs>

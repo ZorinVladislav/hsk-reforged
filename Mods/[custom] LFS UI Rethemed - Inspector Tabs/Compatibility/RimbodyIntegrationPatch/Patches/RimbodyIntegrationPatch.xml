@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!--
+        Rimbody Vanilla-Style Integration Patch draws Rimbody's muscle, fat, goals and part fatigue as
+        a strip across the bottom of the Health tab. Rimbody's Physique column starts there too, as a
+        strip under the tab (players can put it back beside the tab in the mod settings).
+    -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.InspectorTabs.TabColumnDef[defName="Rimbody_Physique"]</xpath>
+        <value>
+            <side>Bottom</side>
+        </value>
+    </Operation>
+
+    <!-- Muscle and fat read out of 20 rather than 50 while its "Use 20 scaled stats" setting is on, as its strip shows them. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.InspectorTabs.TabColumnDef[defName="Rimbody_Physique"]/gauges/li[value="MuscleMass" or value="BodyFat"]</xpath>
+        <value>
+            <shownMax>20</shownMax>
+            <shownMaxIf>RimbodyIntegrationPatch.RimbodyIntegrationSettings.scaleStatsTo20</shownMaxIf>
+        </value>
+    </Operation>
+
+    <!-- It takes Rimbody's button off the character card, as the Health tab shows it all; the Bio tab's button for it goes too. -->
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/UIRethemed.InspectorTabs.BioTagDef[defName="Rimbody_BioButton"]</xpath>
+    </Operation>
+</Patch>

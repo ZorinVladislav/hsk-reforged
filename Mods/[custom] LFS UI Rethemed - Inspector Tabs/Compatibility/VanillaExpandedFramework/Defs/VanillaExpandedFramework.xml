@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Vanilla Expanded Framework lets mods add pregnancy approaches (VEF.Pawns.PregnancyApproachDef:
+        ReSplice: Charmweavers' lovin' for hemogen, Vanilla Races Expanded - Highmate's, and so on)
+        and puts them in vanilla's menu beside a lover with a patch on its button, which the themed
+        Social tab doesn't run. Its own methods add them to the themed menu and give the button the
+        chosen one's icon, so every mod built on it shows the same way.
+    -->
+    <UIRethemed.InspectorTabs.PregnancyApproachOptionsDef>
+        <defName>VEF_PregnancyApproaches</defName>
+        <mod>OskarPotocki.VanillaFactionsExpanded.Core</mod>
+        <options>VEF.Pawns.VanillaExpandedFramework_SocialCardUtility_DrawPregnancyApproach_Patch.AddPregnancyApproachOptions</options>
+        <icon>VEF.Pawns.VanillaExpandedFramework_SocialCardUtility_DrawPregnancyApproach_Patch.InterceptTexture</icon>
+    </UIRethemed.InspectorTabs.PregnancyApproachOptionsDef>
+</Defs>

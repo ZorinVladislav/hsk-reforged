@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        CE guns load magazines: the weapon slot shows the rounds loaded, and the hover card the loaded
+        ammo, the magazine and the spare ammo carried for the gun.
+    -->
+    <UIRethemed.InspectorTabs.WeaponAmmoDef>
+        <defName>CombatExtended_Ammo</defName>
+        <label>ammo</label>
+        <mod>CETeam.CombatExtended</mod>
+        <comp>CombatExtended.CompAmmoUser</comp>
+        <loaded>CurMagCount</loaded>
+        <capacity>MagSize</capacity>
+        <ammo>CurrentAmmo</ammo>
+        <spare>MagsLeftReadOnly</spare>
+    </UIRethemed.InspectorTabs.WeaponAmmoDef>
+
+    <!-- Guns built from parts are drawn with their attachments, as in CE's tab. -->
+    <UIRethemed.Core.ThingIconDef>
+        <defName>CombatExtended_Attachments</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <draw>CombatExtended.RocketGUI.GUIUtility.DrawWeaponWithAttachments</draw>
+    </UIRethemed.Core.ThingIconDef>
+
+    <!--
+        The hover card's combat lines for a ranged weapon. CE's armor penetration isn't vanilla's
+        percentage, so CE's own weapon stats take the place of vanilla's lines, then CE's readout for the
+        loaded round goes on top.
+    -->
+    <UIRethemed.InspectorTabs.ThingCardDef>
+        <defName>CombatExtended_RangedStats</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <items>RangedWeapon</items>
+        <comp>Verse.CompEquippable</comp>
+        <group>Combat</group>
+        <replace>true</replace>
+        <lines>
+            <li>
+                <stat>Caliber</stat>
+                <hideZero>false</hideZero> <!-- shown by name, its value is 0 -->
+            </li>
+            <li>
+                <labelKey>UIRethemedInspectorTabs_Gear_Card_Range</labelKey>
+                <value>PrimaryVerb.verbProps.range</value>
+                <look>UIRethemedInspectorTabs_Stat_Range</look>
+                <style>FloatMaxOne</style>
+            </li>
+            <li>
+                <labelKey>UIRethemedInspectorTabs_Gear_Card_Warmup</labelKey>
+                <value>PrimaryVerb.verbProps.warmupTime</value>
+                <look>UIRethemedInspectorTabs_Stat_AimTime</look>
+                <formatKey>UIRethemedInspectorTabs_Gear_Card_Seconds</formatKey>
+            </li>
+            <li>
+                <stat>MagazineCapacity</stat>
+            </li>
+            <li>
+                <stat>BurstShotCount</stat>
+                <alwaysShow>true</alwaysShow>
+            </li>
+            <li>
+                <stat>TicksBetweenBurstShots</stat>
+                <alwaysShow>true</alwaysShow>
+            </li>
+            <li>
+                <stat>RangedWeapon_Cooldown</stat>
+            </li>
+            <li>
+                <stat>SightsEfficiency</stat>
+            </li>
+            <li>
+                <stat>ShotSpread</stat>
+            </li>
+            <li>
+                <stat>SwayFactor</stat>
+            </li>
+            <li>
+                <stat>Recoil</stat>
+            </li>
+        </lines>
+    </UIRethemed.InspectorTabs.ThingCardDef>
+
+    <UIRethemed.InspectorTabs.ThingCardDef>
+        <defName>CombatExtended_LoadedRound</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <items>RangedWeapon</items>
+        <comp>CombatExtended.CompAmmoUser</comp>
+        <group>Combat</group>
+        <atTop>true</atTop>
+        <lines>
+            <!-- CE's own readout for the round, as its info card shows it: damage with the gun's multiplier,
+                 penetration (explosive rounds' too), pellets, explosion radius and the like. -->
+            <li>
+                <text>CombatExtended.AmmoUtility.GetProjectileReadout</text>
+                <textFrom>CurAmmoProjectile</textFrom>
+            </li>
+        </lines>
+    </UIRethemed.InspectorTabs.ThingCardDef>
+
+    <!-- The fire and aim modes chosen on the gun. -->
+    <UIRethemed.InspectorTabs.ThingCardDef>
+        <defName>CombatExtended_FireModes</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <items>RangedWeapon</items>
+        <comp>CombatExtended.CompFireModes</comp>
+        <group>Combat</group>
+        <lines>
+            <li>
+                <label>fire mode</label>
+                <value>CurrentFireMode</value>
+                <enumKey>CE_{0}Label</enumKey>
+            </li>
+            <li>
+                <label>aim mode</label>
+                <value>CurrentAimMode</value>
+                <enumKey>CE_{0}Label</enumKey>
+            </li>
+        </lines>
+    </UIRethemed.InspectorTabs.ThingCardDef>
+
+    <!-- CE's melee stats beside the damage and penetration (which CE writes in its own units). -->
+    <UIRethemed.InspectorTabs.ThingCardDef>
+        <defName>CombatExtended_MeleeStats</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <items>MeleeWeapon</items>
+        <group>Combat</group>
+        <lines>
+            <li>
+                <stat>MeleeCounterParryBonus</stat>
+            </li>
+            <li>
+                <stat>MeleePenetrationFactor</stat>
+            </li>
+            <li>
+                <stat>ToughnessRating</stat>
+            </li>
+        </lines>
+    </UIRethemed.InspectorTabs.ThingCardDef>
+</Defs>

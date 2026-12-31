@@ -1,0 +1,32 @@
+<loadFolders>
+    <v1.6>
+        <li>Common</li>
+        <li>Versions/1.6</li>
+        <li IfModActive="TwoPenny.PortraitsOfTheRim">Compatibility/PortraitsOfTheRim</li>
+        <li IfModActive="brrainz.achtung">Compatibility/Achtung</li>
+        <li IfModActive="SmashPhil.VehicleFramework">Compatibility/VehicleFramework</li>
+        <li IfModActive="Andromeda.NiceBillTab">Compatibility/NiceBillTab</li>
+        <li IfModActive="bolphen.avatar">Compatibility/Avatar</li>
+        <li IfModActive="Andromeda.UsefulMarks">Compatibility/UsefulMarks</li>
+        <li IfModActive="Owlchemist.SmartFarming">Compatibility/SmartFarming</li>
+        <li IfModActive="ReGrowth.BOTR.Core">Compatibility/ReGrowth</li>
+        <li IfModActive="Orion.Hospitality">Compatibility/Hospitality</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.Assign">Compatibility/Assign</li>
+        <li IfModActive="XGGJI1.ModMedicineCarryFix">Compatibility/ModMedicineFix</li>
+    </v1.6>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="TwoPenny.PortraitsOfTheRim">Compatibility/PortraitsOfTheRim</li>
+        <li IfModActive="brrainz.achtung">Compatibility/Achtung</li>
+        <li IfModActive="SmashPhil.VehicleFramework">Compatibility/VehicleFramework</li>
+        <li IfModActive="Andromeda.NiceBillTab">Compatibility/NiceBillTab</li>
+        <li IfModActive="bolphen.avatar">Compatibility/Avatar</li>
+        <li IfModActive="Andromeda.UsefulMarks">Compatibility/UsefulMarks</li>
+        <li IfModActive="Owlchemist.SmartFarming">Compatibility/SmartFarming</li>
+        <li IfModActive="ReGrowth.BOTR.Core">Compatibility/ReGrowth</li>
+        <li IfModActive="Orion.Hospitality">Compatibility/Hospitality</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.Assign">Compatibility/Assign</li>
+        <li IfModActive="XGGJI1.ModMedicineCarryFix">Compatibility/ModMedicineFix</li>
+    </v1.7>
+</loadFolders>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Vanilla Expanded Framework's ability button (Vanilla Psycasts Expanded's psycasts are its
+       subclass): a Command_Action whose click casts the ability, aiming it first if it needs aim.
+       Ctrl and a left click on one standing for several casters casts it with everyone who can, and
+       a right click turns auto cast on or off for all of them (its ability's autoCast, which the
+       framework's own right click turns), and alt and a left click lists them to pick who casts it
+       (its pawn). One with a cooldown counts towards a shut folder's ready mark while it's ready
+       (its cooldown's length; the framework disables its button while it cools down). Its
+       ability's number of targets is read so that, where casters take different numbers (Psycasts
+       2's extra targets), the one who takes the most aims for everyone. Loaded only while the
+       framework is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.AbilityGizmoDef>
+    <defName>UIRethemedGizmos_VanillaExpandedFramework</defName>
+    <commands>
+      <li>VEF.Abilities.Command_Ability</li>
+    </commands>
+    <autoCast>VEF.Abilities.Command_Ability.ability.autoCast</autoCast>
+    <pawn>VEF.Abilities.Command_Ability.pawn</pawn>
+    <cooldown>VEF.Abilities.Command_Ability.ability.GetCooldownForPawn()</cooldown>
+    <targets>VEF.Abilities.Command_Ability.ability.def.targetCount</targets>
+  </UIRethemed.Gizmos.AbilityGizmoDef>
+
+</Defs>

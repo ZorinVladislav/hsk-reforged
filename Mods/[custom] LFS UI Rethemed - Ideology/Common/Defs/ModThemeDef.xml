@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Ideology's tab on UI Rethemed - Core's settings page. On it, players can give the
+  Ideology tab and the ideoligion windows colours of their own for any of the theme's colours (no
+  <coreColors>, so all of them), and pick the colours of how things stand below.
+
+  How something stands is read at a glance (a building built, a room that falls short, a relic
+  destroyed; a role filled or empty; a ritual that can be held or is due; a look worn where it's
+  allowed or where it isn't; a precept lifting moods or lowering them), so these colours are the
+  mod's own, never the theme's: RRGGBB, so no palette turns a missing building green, until a player
+  picks one here (the style guide's §3). Each has the lighter colour its text takes, under its own
+  group. The mod reads them by <key> (IdeologyWidgets.Good, Short, Bad, Ready and TextOf in its
+  code, the text's key being the colour's + "Text"), so another mod can patch a default.
+
+  The parts under <patterns> are every place the mod shows a pattern, each of which players can
+  give a pattern of its own (the style guide's §9). With no <pattern>, each wears the theme's until
+  one is picked: the graphs the pattern picked for backgrounds. The mod reads them by <key>
+  (IdeologyWidgets.TitleBarPattern, GraphPattern and PortraitPattern).
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedIdeology_Theme</defName>
+    <label>ideology</label>
+    <description>The Ideology tab and the ideoligion windows it themes: their title bars, panels, graphs and cards, and the colours of how things stand.</description>
+    <mod>LazyFridayStudio.UIRethemed.Ideology</mod>
+    <icon>hands-praying</icon>
+    <order>45</order>
+    <colors>
+      <li>
+        <key>good</key>
+        <label>as it should be</label>
+        <description>What stands well: a building built, a relic held, a role filled, a ritual under way, a look worn where it's allowed, a precept lifting moods.</description>
+        <group>How things stand</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>short</key>
+        <label>falls short</label>
+        <description>What needs looking at: a room that falls short of its building, a relic somewhere else, a role no one holds, a ritual that's due with nowhere to hold it, a look worn where it isn't allowed.</description>
+        <group>How things stand</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>bad</key>
+        <label>wrong or missing</label>
+        <description>What's gone wrong: a building expected and missing, a relic destroyed, a styled thing none of the colony has, a precept lowering moods, what a role can't do.</description>
+        <group>How things stand</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>ready</key>
+        <label>ready</label>
+        <description>What's there to use: a ritual that can be held, a styled thing the colony has.</description>
+        <group>How things stand</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>goodText</key>
+        <label>as it should be</label>
+        <description>The words and icons of what stands well.</description>
+        <group>How things stand: text</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>shortText</key>
+        <label>falls short</label>
+        <description>The words and icons of what needs looking at.</description>
+        <group>How things stand: text</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>badText</key>
+        <label>wrong or missing</label>
+        <description>The words and icons of what's gone wrong.</description>
+        <group>How things stand: text</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>readyText</key>
+        <label>ready</label>
+        <description>The words and icons of what's there to use.</description>
+        <group>How things stand: text</group>
+        <color>9FD3FF</color>
+      </li>
+    </colors>
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bars</label>
+        <description>The Ideology tab's title bar with the counts on it, and the title bars of the ideoligion windows, pickers and confirmations.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>graph</key>
+        <label>graphs</label>
+        <description>The background behind each page's graph of bubbles.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>portraits</key>
+        <label>portraits</label>
+        <description>The slots colonists' portraits sit in: believers, prisoners, role holders, who wears a look and who brought a meme.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

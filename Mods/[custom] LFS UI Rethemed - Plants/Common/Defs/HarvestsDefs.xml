@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The Harvests tab, beside Animals. Its button goes while the setting is off (MainButtonWorker_Harvests). -->
+  <MainButtonDef>
+    <defName>UIRethemedPlants_Harvests</defName>
+    <label>harvests</label>
+    <description>See every crop you grow at a glance: when each is ready, who they feed, and which are in danger.</description>
+    <workerClass>UIRethemed.Plants.MainButtonWorker_Harvests</workerClass>
+    <tabWindowClass>UIRethemed.Plants.MainTabWindow_Harvests</tabWindowClass>
+    <order>55</order>
+    <validWithoutMap>true</validWithoutMap>
+    <minimized>True</minimized>
+    <!-- In vanilla's main button grey, as the bar draws its icons as they are (Tools/MainButtonIcons.txt).
+         The tab's own title bar tints Core's white glyph of the same picture. -->
+    <iconPath>UIRethemedPlants/MainButtons/basket</iconPath>
+  </MainButtonDef>
+
+</Defs>

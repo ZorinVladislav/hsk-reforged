@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Health Display draws in a window of its own, from a patch on the card the themed tab doesn't
+        use, so its body goes in a column on the tab instead. These methods take no rect and draw at
+        fixed places, so they share a canvas, cut to what they draw. Its own hediff list is left
+        out, as the tab has its conditions already.
+    -->
+    <UIRethemed.InspectorTabs.TabColumnDef>
+        <defName>HealthDisplay_Body</defName>
+        <mod>GT.Sam.HealthDisplay</mod>
+        <tab>RimWorld.ITab_Pawn_Health</tab>
+        <labelKey>UIRethemedInspectorTabs_Health_Body</labelKey>
+        <width>340</width>
+        <showFor>GTHealthDisplay.HealthDisplayTextures.HasTexture</showFor>
+        <canvas>(400,450)</canvas>
+        <content>
+            <li>
+                <draw>GTHealthDisplay.HealthDisplayUtility.DrawMainDisplay</draw>
+            </li>
+            <li>
+                <draw>GTHealthDisplay.HealthDisplayUtility.DoLayerButtons</draw>
+                <flag>true</flag>
+            </li>
+            <li>
+                <draw>GTHealthDisplay.HealthDisplayUtility.DrawStatusBox</draw>
+            </li>
+        </content>
+    </UIRethemed.InspectorTabs.TabColumnDef>
+</Defs>

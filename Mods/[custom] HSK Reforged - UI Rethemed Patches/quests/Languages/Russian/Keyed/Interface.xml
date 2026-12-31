@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedQuests_TabPart>Вкладка «Задания»</UIRethemedQuests_TabPart>
+  <UIRethemedQuests_Settings_List>Список заданий</UIRethemedQuests_Settings_List>
+  <UIRethemedQuests_Settings_Window>Окно</UIRethemedQuests_Settings_Window>
+  <UIRethemedQuests_Settings_ResetSize>Сбросить размер окна</UIRethemedQuests_Settings_ResetSize>
+  <UIRethemedQuests_Settings_ListName>Список заданий</UIRethemedQuests_Settings_ListName>
+  <UIRethemedQuests_Settings_DetailsName>Подробности</UIRethemedQuests_Settings_DetailsName>
+  <UIRethemedQuests_Settings_QuestsTab>Вкладка «Задания»</UIRethemedQuests_Settings_QuestsTab>
+  <UIRethemedQuests_Settings_RewardPrefs>Предпочтения наград</UIRethemedQuests_Settings_RewardPrefs>
+  <UIRethemedQuests_Title>Задания</UIRethemedQuests_Title>
+  <UIRethemedQuests_SearchFound>Найдено: {0}</UIRethemedQuests_SearchFound>
+  <UIRethemedQuests_Col_Factions>Фракции</UIRethemedQuests_Col_Factions>
+  <UIRethemedQuests_Col_Left>Слева</UIRethemedQuests_Col_Left>
+  <UIRethemedQuests_Menu_Delete>Удалить</UIRethemedQuests_Menu_Delete>
+  <UIRethemedQuests_Details>Подробности</UIRethemedQuests_Details>
+  <UIRethemedQuests_Card_Factions>Фракции</UIRethemedQuests_Card_Factions>
+  <UIRethemedQuests_Rewards_Factions>Фракции</UIRethemedQuests_Rewards_Factions>
+  <UIRethemedQuests_Rewards_Col_Faction>Фракция</UIRethemedQuests_Rewards_Col_Faction>
+</LanguageData>

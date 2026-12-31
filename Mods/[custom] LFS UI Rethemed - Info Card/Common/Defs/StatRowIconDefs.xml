@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Icons for the stats list's rows that aren't stats (a pawn's race, a weapon's damage, an animal's
+  milk type), found by the translation key of the name the game writes, so they match in any
+  language. Stats take theirs from StatIconDefs.xml. A row whose value names one item (a leather,
+  a meat, a material, a milk) shows that item's picture instead, whatever's here.
+
+  <icon> is one of UI Rethemed - Core's Phosphor icons (only those in the Core that's out on the
+  Workshop); <thing> is a thing whose own picture is shown (the game's silver, for a price). A key
+  whose text takes arguments ("Multiplier for light {0}") matches any name with that text around
+  them, the longest such text first; a bare "{0}" is skipped.
+
+  The details' working (the rows under a stat's description) finds its rows' icons here too, after
+  anything the game has a picture for by that name (a material, a skill, a capacity, a stat).
+-->
+<Defs>
+
+  <!-- Who and what it is -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Description</defName><labelKeys><li>Description</li></labelKeys><icon>text-align-left</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Person</defName><labelKeys><li>Race</li><li>Covers</li></labelKeys><icon>person</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Gender</defName><labelKeys><li>Sex</li><li>Stat_Thing_Apparel_Gender</li></labelKeys><icon>gender-intersex</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_LifeStage</defName><labelKeys><li>StatsReport_DevelopmentStage</li><li>Stat_Thing_Apparel_ValidLifestage</li><li>Stat_Animal_GestationTime</li></labelKeys><icon>baby</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_BodySize</defName><labelKeys><li>BodySize</li></labelKeys><icon>arrows-out</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Growth</defName><labelKeys><li>Growth</li><li>Stat_Thing_Plant_GrowthRate</li><li>Stat_Animal_GrowthTime</li></labelKeys><icon>chart-line-up</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Leather</defName><labelKeys><li>LeatherType</li></labelKeys><icon>scroll</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Apparel</defName><labelKeys><li>Stat_Pawn_RequiredApparel_Name</li><li>Stat_Thing_Apparel_CountsAsClothingNudity_Name</li></labelKeys><icon>t-shirt</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Layer</defName><labelKeys><li>Layer</li></labelKeys><icon>rows</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_HitPoints</defName><labelKeys><li>HitPointsBasic</li></labelKeys><icon>heart</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Quality</defName><labelKeys><li>Quality</li></labelKeys><icon>star</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Stuff</defName><labelKeys><li>Stat_Stuff_Name</li></labelKeys><icon>stack</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Mining</defName><labelKeys><li>Stat_MineableThing_Name</li><li>Stat_MiningYield_Name</li></labelKeys><icon>shovel</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Source</defName><labelKeys><li>Stat_Source_Label</li><li>Complexity</li><li>ComplexityTotal</li></labelKeys><icon>puzzle-piece</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Ideo</defName><labelKeys><li>Stat_Thing_RelicOf_Name</li><li>Stat_Thing_RelicStatus</li><li>Stat_Thing_RelatedToIdeos_Name</li></labelKeys><icon>hands-praying</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Royal</defName><labelKeys><li>RoyalTitleRequiredMeals</li><li>Stat_Thing_Apparel_MaxSatisfiedTitle</li><li>Stat_Thing_Ingestible_MaxSatisfiedTitle</li><li>Stat_Thing_Terrain_Fine_Name</li></labelKeys><icon>crown</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Style</defName><labelKeys><li>Stat_Thing_StyleDominanceCategory</li><li>Stat_Thing_StyleLabel</li></labelKeys><icon>palette</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Biocoded</defName><labelKeys><li>Stat_Thing_Biocoded_Name</li></labelKeys><icon>key</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Traits</defName><labelKeys><li>Stat_ThingUniqueWeaponTrait_Label</li><li>Stat_Thing_PersonaWeaponTrait_Label</li><li>Attributes</li><li>ForcedTraits</li></labelKeys><icon>tag</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Weapons -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Weapon</defName><labelKeys><li>Stat_Weapon_Name</li></labelKeys><icon>sword</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Damage</defName><labelKeys><li>Damage</li></labelKeys><icon>lightning</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Penetration</defName><labelKeys><li>ArmorPenetration</li><li>TrapArmorPenetration</li><li>Target</li></labelKeys><icon>target</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_StoppingPower</defName><labelKeys><li>StoppingPower</li></labelKeys><icon>hand</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Count</defName><labelKeys><li>BurstShotCount</li><li>ShotsBeforeRearm</li></labelKeys><icon>list-numbers</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Gauge</defName><labelKeys><li>BurstShotFireRate</li><li>BodyPartEfficiency</li><li>PartEfficiency</li><li>EfficiencyStat</li><li>WorkSpeedStat</li><li>MinimumToleranceForAddiction</li></labelKeys><icon>gauge</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Range</defName><labelKeys><li>Range</li></labelKeys><icon>ruler</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Aim</defName><labelKeys><li>RangedWarmupTime</li></labelKeys><icon>timer</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Miss</defName><labelKeys><li>MissRadius</li></labelKeys><icon>crosshair-simple</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Hit</defName><labelKeys><li>DirectHitChance</li></labelKeys><icon>crosshair</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Wall</defName><labelKeys><li>BuildingDamageFactor</li><li>BuildingDamageFactorPassable</li><li>BuildingDamageFactorImpassable</li><li>StatsReport_Fence</li><li>StatsReport_BlockedByFences</li></labelKeys><icon>wall</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Cover</defName><labelKeys><li>CoverEffectiveness</li></labelKeys><icon>shield</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Darkness</defName><labelKeys><li>Stat_Pawn_DarknessCombatShooting_Name</li><li>Stat_Pawn_DarknessMeleeDodgeChance_Name</li><li>Stat_Pawn_DarknessMeleeHitChance_Name</li><li>DeathrestCapacity</li><li>StatsReport_DeathrestConnectionLimit</li><li>StatsReport_DeathrestEffectiveness</li></labelKeys><icon>moon</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Turret</defName><labelKeys><li>Turret</li></labelKeys><icon>castle-turret</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Making and building -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Ingredients</defName><labelKeys><li>Ingredients</li></labelKeys><icon>list-checks</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_CreatedAt</defName><labelKeys><li>CreatedAt</li></labelKeys><icon>factory</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Package</defName><labelKeys><li>Products</li><li>Contents</li><li>RearmCost</li><li>Stat_Building_ResourcesToMake</li><li>StatsReport_Offering</li><li>PackAnimal</li></labelKeys><icon>package</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Skill</defName><labelKeys><li>Skill</li><li>SkillRequirements</li><li>MinGrowingSkillToSow</li><li>MedicineXpGainFactor</li><li>Aptitudes</li><li>StatsReport_AvailableTraining</li><li>MechWorkSkill</li></labelKeys><icon>graduation-cap</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Install</defName><labelKeys><li>Stat_Thing_InstallSites</li><li>Stat_Thing_ReplacesParts</li><li>PowerConsumption</li></labelKeys><icon>plug</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Room</defName><labelKeys><li>RoomRequirements</li><li>StatsReport_OptimalRoom</li></labelKeys><icon>house</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Terrain</defName><labelKeys><li>TerrainRequirement</li></labelKeys><icon>mountains</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_SkillToBuild</defName><labelKeys><li>SkillRequiredToBuild</li></labelKeys><icon>hammer</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Supports</defName><labelKeys><li>Supports</li></labelKeys><icon>grid-four</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Airtight</defName><labelKeys><li>Stat_Airtight</li></labelKeys><icon>wind</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Paint</defName><labelKeys><li>Stat_Building_PaintColor</li><li>Stat_Building_Paintable</li></labelKeys><icon>paint-brush</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Fuel</defName><labelKeys><li>StatsReport_GravEngineFuelConsumption</li><li>StatsReport_GravshipFuelSavings</li></labelKeys><icon>gas-pump</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Gravship</defName><labelKeys><li>StatsReport_GravshipRangeOffset</li></labelKeys><icon>rocket-launch</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Uninstall</defName><labelKeys><li>StatsReport_WorkToUninstall</li></labelKeys><icon>wrench</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Hack</defName><labelKeys><li>HackProgress</li></labelKeys><icon>desktop</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Recharger</defName><labelKeys><li>StatsReport_RechargerWeightClass</li><li>StatsReport_RechargerNeeded</li></labelKeys><icon>battery-high</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WeightClass</defName><labelKeys><li>MechWeightClass</li></labelKeys><icon>scales</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_MechWork</defName><labelKeys><li>MechWorkActivities</li></labelKeys><icon>toolbox</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Plants -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Plant</defName><labelKeys><li>FertilityRequirement</li><li>FertilitySensitivity</li><li>HarvestYield</li></labelKeys><icon>plant</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Light</defName><labelKeys><li>LightRequirement</li></labelKeys><icon>sun</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_ColdLimit</defName><labelKeys><li>MinGrowthTemperature</li></labelKeys><icon>thermometer-cold</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_HeatLimit</defName><labelKeys><li>MaxGrowthTemperature</li></labelKeys><icon>thermometer-hot</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Tree</defName><labelKeys><li>GauranlenTreeMode</li></labelKeys><icon>tree</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Dryads</defName><labelKeys><li>MaximumDryads</li></labelKeys><icon>users-three</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Connected</defName><labelKeys><li>ConnectedPawn</li></labelKeys><icon>user</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Connection</defName><labelKeys><li>ConnectionStrength</li></labelKeys><icon>link</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Time -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Clock</defName><labelKeys><li>GrowingTime</li><li>StudyFrequency</li><li>StatsReport_RitualDuration</li></labelKeys><icon>clock</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Hourglass</defName><labelKeys><li>LifeSpan</li><li>HighDuration</li><li>AddictionRecoveryTime</li><li>StatsReport_AgeRateMultiplier</li><li>StatsReport_LifeExpectancy</li><li>StatsReport_RitualCooldown</li><li>StatsReport_SerumDuration</li></labelKeys><icon>hourglass</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Calendar</defName><labelKeys><li>Stat_Thing_Plant_Age</li><li>SafeDoseInterval</li><li>AddictionNeedDoseInterval</li><li>Stat_Animal_MilkGrowthTime</li><li>Stat_Animal_WoolGrowthTime</li></labelKeys><icon>calendar</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Roam</defName><labelKeys><li>StatsReport_RoamInterval</li></labelKeys><icon>compass</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Body, food and health -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Blood</defName><labelKeys><li>BleedingRate</li><li>Hemogen</li><li>Stat_Hediff_TotalBleedFactor_Name</li></labelKeys><icon>drop</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Mood</defName><labelKeys><li>MoodChange</li><li>StatsReport_JoyKind</li><li>Joy</li></labelKeys><icon>smiley</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Poison</defName><labelKeys><li>Stat_Hediff_FoodPoisoningChanceFactor_Name</li></labelKeys><icon>virus</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Hunger</defName><labelKeys><li>HungerRate</li><li>Stat_Hediff_HungerRateOffset_Name</li><li>Diet</li><li>Metabolism</li><li>MetabolismTotal</li></labelKeys><icon>fork-knife</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Food</defName><labelKeys><li>DietaryType</li><li>FoodConsumption</li></labelKeys><icon>bowl-food</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Pain</defName><labelKeys><li>Pain</li></labelKeys><icon>heartbeat</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Infection</defName><labelKeys><li>PreventsInfection</li></labelKeys><icon>shield-check</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Healing</defName><labelKeys><li>Stat_Hediff_NaturalHealingFactor_Name</li><li>Stat_Hediff_Regeneration_Name</li></labelKeys><icon>bandaids</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Tiredness</defName><labelKeys><li>Stat_Hediff_TirednessOffset_Name</li><li>Tiredness</li></labelKeys><icon>bed</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Mind</defName><labelKeys><li>Affects</li></labelKeys><icon>brain</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Genes</defName><labelKeys><li>Genes</li><li>GenesAreInheritable</li></labelKeys><icon>dna</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Archites</defName><labelKeys><li>ArchitesRequired</li></labelKeys><icon>atom</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Surgery</defName><labelKeys><li>SurgerySuccessChanceFactor</li></labelKeys><icon>first-aid-kit</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Death</defName><labelKeys><li>SurgeryDeathOnFailChance</li><li>RandomODChance</li></labelKeys><icon>skull</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Drugs -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Chemical</defName><labelKeys><li>Chemical</li></labelKeys><icon>flask</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_DrugCategory</defName><labelKeys><li>DrugCategory</li></labelKeys><icon>pill</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Falls</defName><labelKeys><li>HighFallRate</li><li>ToleranceFallRate</li><li>AddictionNeedFallRate</li></labelKeys><icon>trend-down</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Rises</defName><labelKeys><li>HighGain</li><li>ToleranceGain</li><li>AddictionNeedOffset</li></labelKeys><icon>trend-up</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Psyfocus</defName><labelKeys><li>Psyfocus</li></labelKeys><icon>spiral</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Addiction</defName><labelKeys><li>AddictionCost</li></labelKeys><icon>syringe</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Severity</defName><labelKeys><li>AddictionSeverityInitial</li><li>AddictionSeverityPerDose</li><li>HarmedRevengeChance</li><li>TameFailedRevengeChance</li></labelKeys><icon>warning</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Chance</defName><labelKeys><li>Addictiveness</li></labelKeys><icon>dice-five</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Psychic, study and containment -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Meditation</defName><labelKeys><li>MeditationFocuses</li></labelKeys><icon>flower-lotus</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Study</defName><labelKeys><li>Study</li></labelKeys><icon>microscope</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Knowledge</defName><labelKeys><li>KnowledgeFromStudy</li></labelKeys><icon>book</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Bioferrite</defName><labelKeys><li>StatsReport_BioferriteGeneration</li></labelKeys><icon>cube</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Containment</defName><labelKeys><li>StatsReport_ContainmentStrengthOffset</li></labelKeys><icon>lock</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_LineOfSight</defName><labelKeys><li>AbilityRequiresLOS</li></labelKeys><icon>eye</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Animals and what they give -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Trainability</defName><labelKeys><li>Trainability</li></labelKeys><icon>dog</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Nuzzle</defName><labelKeys><li>NuzzleInterval</li></labelKeys><icon>hand-heart</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Litter</defName><labelKeys><li>Stat_Animal_LitterSize</li></labelKeys><icon>paw-print</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Grass</defName><labelKeys><li>Stat_Animal_GrassToMaintain</li></labelKeys><icon>leaf</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Meat</defName><labelKeys><li>Stat_Animal_AdultMeatAmount</li><li>Stat_Animal_MeatPerDayDuringGrowth</li></labelKeys><icon>bone</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Egg</defName><labelKeys><li>Stat_Animal_EggType</li><li>Stat_Animal_EggsPerYear</li><li>Stat_Animal_EggNutrition</li><li>Stat_Animal_EggNutritionYearly</li></labelKeys><icon>egg</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Milk</defName><labelKeys><li>Stat_Animal_MilkType</li><li>Stat_Animal_MilkAmount</li><li>Stat_Animal_MilkPerYear</li></labelKeys><icon>drop</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Wool</defName><labelKeys><li>Stat_Animal_WoolType</li><li>Stat_Animal_WoolAmount</li><li>Stat_Animal_WoolPerYear</li></labelKeys><icon>cloud</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_Value</defName><labelKeys><li>Stat_Animal_EggMarketValue</li><li>Stat_Animal_EggMarketValueYearly</li><li>Stat_Animal_MilkValue</li><li>Stat_Animal_MilkValuePerYear</li><li>Stat_Animal_WoolValue</li><li>Stat_Animal_WoolValuePerYear</li></labelKeys><thing>Silver</thing></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- A stat's working, in the details: its headings and the lines the game and its stat parts write -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_BaseValue</defName><labelKeys><li>StatsReport_BaseValue</li></labelKeys><icon>flag</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_FinalValue</defName><labelKeys><li>StatsReport_FinalValue</li></labelKeys><icon>seal-check</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_MaxValue</defName><labelKeys><li>StatsReport_MaxValue</li></labelKeys><icon>arrow-fat-up</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingSkills</defName><labelKeys><li>StatsReport_Skills</li></labelKeys><icon>graduation-cap</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingHealth</defName><labelKeys><li>StatsReport_Health</li><li>StatsReport_HealthFactors</li><li>StatsReport_HealthMultiplier</li></labelKeys><icon>heartbeat</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingHediffs</defName><labelKeys><li>StatsReport_RelevantHediffs</li><li>StatsReport_MissingBodyParts</li></labelKeys><icon>first-aid</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingTraits</defName><labelKeys><li>StatsReport_RelevantTraits</li></labelKeys><icon>tag</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingGear</defName><labelKeys><li>StatsReport_RelevantGear</li></labelKeys><icon>t-shirt</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingGenes</defName><labelKeys><li>StatsReport_Genes</li></labelKeys><icon>dna</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingIdeo</defName><labelKeys><li>StatsReport_Ideoligion</li></labelKeys><icon>hands-praying</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingAge</defName><labelKeys><li>StatsReport_LifeStage</li><li>StatsReport_AgeMultiplier</li><li>StatsReport_AgeOffset</li></labelKeys><icon>baby</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingMaterial</defName><labelKeys><li>StatsReport_Material</li><li>StatsReport_StuffEffectMultiplier</li><li>StatsReport_MarketValueFromStuffsAndWork</li></labelKeys><icon>stack</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingQuality</defName><labelKeys><li>StatsReport_QualityMultiplier</li><li>StatsReport_QualityOffset</li><li>StatsReport_CharacterQuality</li><li>StatsReport_FromQuality</li></labelKeys><icon>star</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingStats</defName><labelKeys><li>StatsReport_OtherStats</li></labelKeys><icon>chart-bar</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingCurve</defName><labelKeys><li>StatsReport_PostProcessed</li><li>StatsReport_PlantGrowth</li></labelKeys><icon>chart-line-up</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingLight</defName><labelKeys><li>StatsReport_LightMultiplier</li></labelKeys><icon>sun</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingMood</defName><labelKeys><li>StatsReport_MoodMultiplier</li></labelKeys><icon>smiley</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingBodySize</defName><labelKeys><li>StatsReport_BodySize</li></labelKeys><icon>arrows-out</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingTerrain</defName><labelKeys><li>StatsReport_TerrainSpeedMultiplier</li></labelKeys><icon>mountains</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingFood</defName><labelKeys><li>StatsReport_Malnutrition</li></labelKeys><icon>bowl-food</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingPollution</defName><labelKeys><li>StatsReport_Pollution</li></labelKeys><icon>biohazard</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingDifficulty</defName><labelKeys><li>StatsReport_DifficultyMultiplier</li></labelKeys><icon>sliders</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_RowIcon_WorkingScenario</defName><labelKeys><li>StatsReport_ScenarioFactor</li></labelKeys><icon>map-trifold</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+</Defs>

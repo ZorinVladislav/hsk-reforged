@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanilla Landmarks Expanded's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Food"]/plants</xpath>
+        <value>
+            <li>VEE_Plant_MysticCap</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Decoration"]/plants</xpath>
+        <value>
+            <li>VEE_ButtercupFlower</li>
+            <li>VEE_ForgetMeNot</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+        <value>
+            <li>VEE_Mangrove</li>
+            <li>VEE_Plant_AnimaHusk</li>
+            <li>VEE_Plant_BarrelCactus</li>
+            <li>VEE_Plant_BeavertailCactus</li>
+            <li>VEE_Plant_ChollaCactus</li>
+            <li>VEE_Plant_DatePalm</li>
+            <li>VEE_Plant_FakeAnimaTree</li>
+            <li>VEE_Plant_Firewood</li>
+            <li>VEE_Plant_GnarledPine</li>
+            <li>VEE_Plant_HedgehogCactus</li>
+            <li>VEE_Plant_HoodiaCactus</li>
+            <li>VEE_Plant_Laurel</li>
+            <li>VEE_Plant_OrganPipeCactus</li>
+            <li>VEE_Plant_ScrewPine</li>
+            <li>VEE_Plant_TreeBirch_Auburn</li>
+            <li>VEE_Plant_TreeMaple_Auburn</li>
+            <li>VEE_Plant_TreeOak_Auburn</li>
+            <li>VEE_Plant_TreePoplar_Auburn</li>
+            <li>VEE_Plant_YoungAnimaTree</li>
+        </value>
+    </Operation>
+</Patch>

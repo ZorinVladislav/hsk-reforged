@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What the Vanilla Expanded Framework's animal comps mean for the Wildlife tab (AnimalCompDef in
+  the mod's code; the README says how to write one). Loaded only with the framework (LoadFolders.xml).
+
+  - Animals with CompProperties_Untameable (Toxbear, Pestigator, the insectoid Patriarch) can be
+    marked for taming, but turn manhunter or go wild once tamed, so the tab counts them as
+    untameable, unless the framework's own setting for it is off.
+  - Animals with CompProperties_AnimalProduct (Fuelmite, Silverfish, the insectoid Queen, ...) give
+    something alive once tamed, as milk or wool do.
+
+  The framework's types are under VEF.AnimalBehaviours; older versions had them under
+  AnimalBehaviours, so each is here twice, the one whose type isn't loaded left out quietly.
+-->
+<Defs>
+  <UIRethemed.Wildlife.AnimalCompDef>
+    <defName>UIRethemedWildlife_VEFUntameable</defName>
+    <requiresType>VEF.AnimalBehaviours.CompProperties_Untameable</requiresType>
+    <compClass>VEF.AnimalBehaviours.CompProperties_Untameable</compClass>
+    <untameable>true</untameable>
+    <untameableTip>Can't be tamed: Vanilla Expanded turns it on its tamer or sends it back to the wild once tamed. (You can allow it in the Vanilla Expanded Framework's animal settings.)</untameableTip>
+    <showWhen>VEF.AnimalBehaviours.AnimalBehaviours_Settings:flagUntameable</showWhen>
+  </UIRethemed.Wildlife.AnimalCompDef>
+
+  <UIRethemed.Wildlife.AnimalCompDef>
+    <defName>UIRethemedWildlife_VEFProducts</defName>
+    <requiresType>VEF.AnimalBehaviours.CompProperties_AnimalProduct</requiresType>
+    <compClass>VEF.AnimalBehaviours.CompProperties_AnimalProduct</compClass>
+    <product>resourceDef</product>
+    <productCount>resourceAmount</productCount>
+    <productDays>gatheringIntervalDays</productDays>
+    <productLists>
+      <li>seasonalItems</li>
+      <li>randomItems</li>
+    </productLists>
+  </UIRethemed.Wildlife.AnimalCompDef>
+
+  <!-- The same under the framework's older namespace, which had no setting to turn it off. -->
+  <UIRethemed.Wildlife.AnimalCompDef>
+    <defName>UIRethemedWildlife_VEFUntameableOld</defName>
+    <requiresType>AnimalBehaviours.CompProperties_Untameable</requiresType>
+    <compClass>AnimalBehaviours.CompProperties_Untameable</compClass>
+    <untameable>true</untameable>
+    <untameableTip>Can't be tamed: Vanilla Expanded turns it on its tamer or sends it back to the wild once tamed.</untameableTip>
+  </UIRethemed.Wildlife.AnimalCompDef>
+
+  <UIRethemed.Wildlife.AnimalCompDef>
+    <defName>UIRethemedWildlife_VEFProductsOld</defName>
+    <requiresType>AnimalBehaviours.CompProperties_AnimalProduct</requiresType>
+    <compClass>AnimalBehaviours.CompProperties_AnimalProduct</compClass>
+    <product>resourceDef</product>
+    <productCount>resourceAmount</productCount>
+    <productDays>gatheringIntervalDays</productDays>
+    <productLists>
+      <li>seasonalItems</li>
+      <li>randomItems</li>
+    </productLists>
+  </UIRethemed.Wildlife.AnimalCompDef>
+</Defs>

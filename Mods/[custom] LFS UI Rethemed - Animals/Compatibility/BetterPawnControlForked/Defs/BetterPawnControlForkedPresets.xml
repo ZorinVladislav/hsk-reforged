@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Pawn Control Forked (KyleMHB.BetterPawnControlForked): its animal presets, as a row under the list
+  where it puts its own under the game's Animals table, loaded only while it's active (LoadFolders.xml). As Better Pawn
+  Control's, calling what the mod's own row calls, for the animals it hands its row.
+
+  The mod also patches the themed tab's drawing, to put its row in a strip across the window's foot.
+  That is taken off (the UIModOverrideDef below), so the row shows once, in the tab's look.
+-->
+<Defs>
+  <UIRethemed.Animals.PresetSourceDef>
+    <defName>UIRethemedAnimals_BetterPawnControlForked</defName>
+    <label>Better Pawn Control Forked</label>
+    <captionKey>BPC.CurrentAnimalPolicy</captionKey>
+    <manageKey>BPC.Settings</manageKey>
+    <presets>BetterPawnControlForked.AnimalManager.policies</presets>
+    <active>BetterPawnControlForked.AnimalManager.GetActivePolicy()</active>
+    <name>BetterPawnControlForked.Policy.label</name>
+    <id>BetterPawnControlForked.Policy.id</id>
+    <pawns>BetterPawnControlForked.AnimalManager.Animals()</pawns>
+    <!-- A policy removed: the one in use goes on every animal again, as the mod's row does as it draws. -->
+    <dirty>BetterPawnControlForked.AnimalManager.DirtyPolicy</dirty>
+    <refresh>
+      <li>BetterPawnControlForked.AnimalManager.LoadState(BetterPawnControlForked.AnimalManager.links, pawns, BetterPawnControlForked.AnimalManager.GetActivePolicy())</li>
+      <li>BetterPawnControlForked.AnimalManager.DirtyPolicy = false</li>
+    </refresh>
+    <beforePick>
+      <li>BetterPawnControlForked.AnimalManager.SaveCurrentState(pawns)</li>
+    </beforePick>
+    <load>
+      <li>BetterPawnControlForked.AnimalManager.LoadState(BetterPawnControlForked.AnimalManager.links, pawns, preset)</li>
+    </load>
+    <manage>BetterPawnControlForked.Dialog_ManagePolicies</manage>
+  </UIRethemed.Animals.PresetSourceDef>
+
+  <!-- Its strip across the themed tab's foot, which would show the row a second time. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedAnimals_BetterPawnControlForked_Strip</defName>
+    <harmonyId>KyleMHB.BetterPawnControlForked</harmonyId>
+    <owner>UI Rethemed - Animals</owner>
+    <what>the Animals tab's presets</what>
+    <methods>
+      <li>UIRethemed.Animals.AnimalsTab:Draw</li>
+    </methods>
+    <setting>animalsTab</setting>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

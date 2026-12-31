@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.core">core</li>
+    <li IfModActive="vanillaexpanded.ranching">core/Compatibility/VanillaRanchingExpanded</li>
+    <li IfModActive="SmashPhil.VehicleFramework">core/Compatibility/VehicleFramework/1.7</li>
+    <li IfModActive="luved.animaltraits">core/Compatibility/AnimalTraitsSystem</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.mainbar">mainbar</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.Saves">mainbar/Compatibility/UIRethemedSaves</li>
+    <li IfModActive="ilyvion.LoadingProgress">mainbar/Compatibility/LoadingProgress</li>
+    <li IfModActive="Mlie.ShowModUpdates">mainbar/Compatibility/ShowModUpdates</li>
+    <li IfModActive="astryl.ModernNotifications">mainbar/Compatibility/ModernNotifications</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.notifications">notifications</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.saves">saves</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.architect">architect</li>
+    <li IfModActive="ferny.BetterArchitect">architect/Compatibility/BetterArchitect</li>
+    <li IfModActive="com.bymarcin.ArchitectIcons">architect/Compatibility/ArchitectIcons</li>
+    <li IfModActive="PeteTimesSix.ResearchReinvented">architect/Compatibility/ResearchReinvented</li>
+    <li IfModActive="vanillaexpanded.gravship" IfModNotActive="ferny.BetterArchitect">architect/Compatibility/VanillaGravshipExpanded</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.psycasts">psycasts</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.relationships">relationships</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.plants">plants</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.factions">factions</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.animals">animals</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.assign">assign</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.colonistcard">colonistcard</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.schedule">schedule</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.wildlife">wildlife</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.colonistportrait">colonistportrait</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.ideology">ideology</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.history">history</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.quests">quests</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.loadingscreen">loadingscreen</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.infocard">infocard</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.gizmos">gizmos</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.inspectortabs">inspectortabs</li>
+  </v1.7>
+</loadFolders>

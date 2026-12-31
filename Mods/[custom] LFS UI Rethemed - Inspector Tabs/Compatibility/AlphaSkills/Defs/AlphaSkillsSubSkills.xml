@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Alpha Skills: each expertise it adds to Vanilla Skills Expanded shows as a sub-skill under its skill.
+
+        The first def covers every row named after one of Alpha Skills' own defs, including expertise it
+        adds later. Each def after it covers one expertise (<row> is its defName in Alpha Skills) and can
+        set its own <under>, <barColor> and <icon>; anything it leaves out comes from the first def.
+        Expertise that needs a DLC is skipped when that DLC isn't active.
+    -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_Expertise</defName>
+        <mod>sarg.alphaskills</mod>
+        <barColor>(255, 243, 99)</barColor> <!-- the gold of VSE's expertise star -->
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Shooting -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Blasting</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Blasting</row> <!-- Blasting -->
+        <under>Shooting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Mortaring</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Mortaring</row> <!-- Mortaring -->
+        <under>Shooting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Melee -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Pummeling</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Pummeling</row> <!-- Firestarter -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Cleaving</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Cleaving</row> <!-- Cleaving -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Evading</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Evading</row> <!-- Evading -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Enduring</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Enduring</row> <!-- Enduring -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_VacuumResilience</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_VacuumResilience</row> <!-- Vacuum Resilience (Odyssey) -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_RangedDodging</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_RangedDodging</row> <!-- Ranged Dodging -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Crafting -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_CraftingQuality</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_CraftingQuality</row> <!-- Crafting quality -->
+        <under>Crafting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_CraftingYield</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_CraftingYield</row> <!-- Crafting yield -->
+        <under>Crafting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Smelting</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Smelting</row> <!-- Smelting -->
+        <under>Crafting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Mining -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Panning</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Panning</row> <!-- Panning -->
+        <under>Mining</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Salvaging</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Salvaging</row> <!-- Salvaging -->
+        <under>Mining</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Social -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Trafficking</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Trafficking</row> <!-- Trafficking -->
+        <under>Social</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Influencing</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Influencing</row> <!-- Influencing (Ideology) -->
+        <under>Social</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Mindfulness</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Mindfulness</row> <!-- Mindfulness -->
+        <under>Social</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Intellectual -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Psycasting</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Psycasting</row> <!-- Psycasting (Royalty) -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Quelling</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Quelling</row> <!-- Quelling (Anomaly) -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>AlphaSkills_AS_Piloting</defName>
+        <mod>sarg.alphaskills</mod>
+        <row>AS_Piloting</row> <!-- Piloting (Odyssey) -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+</Defs>

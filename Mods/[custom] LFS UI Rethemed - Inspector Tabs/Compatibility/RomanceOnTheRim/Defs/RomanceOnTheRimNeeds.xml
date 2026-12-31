@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Romance draws itself (the game's bar, and a dev-mode button that turns the need off), so the
+        Needs tab left it as it was. A card with no buttons draws it as one of the tab's own rows:
+        its icon on a square in the colour of its level, its name, the bar ticked at the mod's own
+        thresholds (withdrawal, desire, satisfied) and its level with the way it's going.
+    -->
+    <UIRethemed.InspectorTabs.NeedCardDef>
+        <defName>RomanceOnTheRim_Romance</defName>
+        <mod>telardo.RomanceOnTheRim</mod>
+        <need>RomanceOnTheRim_Need_Romance</need>
+    </UIRethemed.InspectorTabs.NeedCardDef>
+
+    <!-- Its icon wherever a UI Rethemed mod shows the need. -->
+    <UIRethemed.Core.GameIconDef>
+        <defName>RomanceOnTheRim_Icon_Romance</defName>
+        <forDef>RomanceOnTheRim_Need_Romance</forDef>
+        <defType>NeedDef</defType>
+        <icon>heart</icon>
+    </UIRethemed.Core.GameIconDef>
+</Defs>

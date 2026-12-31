@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Its two auto-slaughter windows, which vanilla's table opens from its spare traits column's
+       heading. Hidden, as that column is, by its "Show Spare Traits Column" setting. -->
+  <UIRethemed.Animals.AnimalsWindowDef>
+    <defName>UIRethemedAnimals_AnimalTraitsSpare</defName>
+    <label>spare traits</label>
+    <description>Pick traits that keep an animal from being auto-slaughtered. Animal Traits System's window.</description>
+    <icon>UIRethemedCore/Phosphor/shield-check</icon>
+    <windowClass>AnimalTraitExtension.Dialog_SelectSpareTraits</windowClass>
+    <hiddenWith>AnimalTraits_SpareTraits</hiddenWith>
+    <order>10</order>
+  </UIRethemed.Animals.AnimalsWindowDef>
+
+  <UIRethemed.Animals.AnimalsWindowDef>
+    <defName>UIRethemedAnimals_AnimalTraitsCull</defName>
+    <label>cull traits</label>
+    <description>Pick traits that mark an animal for slaughter, unless a spare trait keeps it. Animal Traits System's window.</description>
+    <icon>UIRethemedCore/Phosphor/knife</icon>
+    <windowClass>AnimalTraitExtension.Dialog_SelectSpareTraits</windowClass>
+    <arguments>
+      <li>true</li>
+    </arguments>
+    <hiddenWith>AnimalTraits_SpareTraits</hiddenWith>
+    <order>11</order>
+  </UIRethemed.Animals.AnimalsWindowDef>
+</Defs>

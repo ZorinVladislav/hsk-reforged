@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Rimdex: its button on the info card opens the thing's page in Rimdex. Its own patch draws it in the
+  card's top right corner, where the themed card has its settings gear, so it's one of the title bar's
+  tools instead, following Rimdex's own setting for it. Loaded only while Rimdex is active
+  (LoadFolders.xml). Every name below is text, so a rename in Rimdex is an XML fix here. The key its
+  own button's tip asks for (MOWiki_OpenRimdex) isn't in its language files, so this names the one
+  that is, which says the same.
+-->
+<Defs>
+
+  <UIRethemed.InfoCard.CardButtonDef>
+    <defName>UIRethemedInfoCard_Rimdex</defName>
+    <label>open in Rimdex</label>
+    <mod>EvilEyeGuy.Rimdex</mod>
+    <icon>UI/Buttons/Rimdex</icon>
+    <labelKey>MOWiki_OpenRimPedia</labelKey>
+    <shown>Rimdex.RimdexMod.Settings.infoCardButton</shown>
+    <open>Rimdex.RimdexEntry.OpenFor</open>
+    <replaces>Rimdex.InfoCardButton.Postfix</replaces>
+  </UIRethemed.InfoCard.CardButtonDef>
+
+</Defs>

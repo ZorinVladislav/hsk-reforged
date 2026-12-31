@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedAssign_Title>Назначения</UIRethemedAssign_Title>
+  <UIRethemedAssign_TabPart>Вкладка «Назначения»</UIRethemedAssign_TabPart>
+  <UIRethemedAssign_ColonistsTitle>Поселенцы</UIRethemedAssign_ColonistsTitle>
+  <UIRethemedAssign_ColonistCount>Поселенцев: {0}</UIRethemedAssign_ColonistCount>
+  <UIRethemedAssign_ColonistCountOne>1 поселенец</UIRethemedAssign_ColonistCountOne>
+  <UIRethemedAssign_Colonists>Поселенцев: {0}</UIRethemedAssign_Colonists>
+  <UIRethemedAssign_Undo>Отменить</UIRethemedAssign_Undo>
+  <UIRethemedAssign_Name>Имя</UIRethemedAssign_Name>
+  <UIRethemedAssign_ApparelPolicy>Комплект одежды</UIRethemedAssign_ApparelPolicy>
+  <UIRethemedAssign_FoodPolicy>Рацион</UIRethemedAssign_FoodPolicy>
+  <UIRethemedAssign_DrugPolicy>Политика приёма препаратов</UIRethemedAssign_DrugPolicy>
+  <UIRethemedAssign_PasteFrom>Источник: {0}</UIRethemedAssign_PasteFrom>
+  <UIRethemedAssign_DefaultPolicy>По умолчанию</UIRethemedAssign_DefaultPolicy>
+  <UIRethemedAssign_BatchChanges>Массовые изменения</UIRethemedAssign_BatchChanges>
+  <UIRethemedAssign_BatchMixed>Разные</UIRethemedAssign_BatchMixed>
+  <UIRethemedAssign_BulkPaste>Вставить</UIRethemedAssign_BulkPaste>
+  <UIRethemedAssign_SearchPolicies>Поиск…</UIRethemedAssign_SearchPolicies>
+  <UIRethemedAssign_DefaultTag>По умолчанию</UIRethemedAssign_DefaultTag>
+  <UIRethemedAssign_Delete>Удалить</UIRethemedAssign_Delete>
+  <UIRethemedAssign_RenameMenu>Переименовать</UIRethemedAssign_RenameMenu>
+  <UIRethemedAssign_Rename>Имя</UIRethemedAssign_Rename>
+  <UIRethemedAssign_SearchFilter>Поиск…</UIRethemedAssign_SearchFilter>
+  <UIRethemedAssign_Found>Найдено: {0}</UIRethemedAssign_Found>
+  <UIRethemedAssign_EditColour>Цвет</UIRethemedAssign_EditColour>
+  <UIRethemedAssign_PickColour>Цвет для {0}</UIRethemedAssign_PickColour>
+  <UIRethemedAssign_PolicyIcon>Значок</UIRethemedAssign_PolicyIcon>
+  <UIRethemedAssign_PickIcon>Значок для {0}</UIRethemedAssign_PickIcon>
+  <UIRethemedAssign_IconPage_apparel>Одежда</UIRethemedAssign_IconPage_apparel>
+  <UIRethemedAssign_IconPage_food>Еда</UIRethemedAssign_IconPage_food>
+  <UIRethemedAssign_IconPage_drug>Препараты</UIRethemedAssign_IconPage_drug>
+  <UIRethemedAssign_InfoCard>Сведения</UIRethemedAssign_InfoCard>
+  <UIRethemedAssign_DrugGroupMixed>Разные</UIRethemedAssign_DrugGroupMixed>
+  <UIRethemedAssign_Settings_Window>Окно</UIRethemedAssign_Settings_Window>
+  <UIRethemedAssign_DollCard_Details>Подробности</UIRethemedAssign_DollCard_Details>
+  <UIRethemedAssign_Help>Помощь</UIRethemedAssign_Help>
+  <UIRethemedAssign_Help_FoldTip>Нажмите, чтобы свернуть или развернуть.</UIRethemedAssign_Help_FoldTip>
+  <UIRethemedAssign_Help_PageColonists>Поселенцы</UIRethemedAssign_Help_PageColonists>
+  <UIRethemedAssign_Help_PageBatch>Массовые изменения</UIRethemedAssign_Help_PageBatch>
+  <UIRethemedAssign_Help_Names>Имена</UIRethemedAssign_Help_Names>
+  <UIRethemedAssign_Help_Marks>Отображение</UIRethemedAssign_Help_Marks>
+  <UIRethemedAssign_Help_Window>Окно</UIRethemedAssign_Help_Window>
+  <UIRethemedAssign_Help_BatchPickAll>Выбрать всех</UIRethemedAssign_Help_BatchPickAll>
+  <UIRethemedAssign_Help_BatchPaste>Вставить</UIRethemedAssign_Help_BatchPaste>
+  <UIRethemedAssign_Help_BatchMixed>Разные</UIRethemedAssign_Help_BatchMixed>
+  <UIRethemedAssign_Help_Gear>Экипировка</UIRethemedAssign_Help_Gear>
+  <UIRethemedAssign_Help_PageFilters>Фильтры</UIRethemedAssign_Help_PageFilters>
+  <UIRethemedAssign_Help_PageDrugs>Препараты</UIRethemedAssign_Help_PageDrugs>
+  <UIRethemedAssign_Help_ListSearch>Поиск</UIRethemedAssign_Help_ListSearch>
+  <UIRethemedAssign_Help_PolicyDelete>Удалить</UIRethemedAssign_Help_PolicyDelete>
+  <UIRethemedAssign_Help_TreeSearch>Поиск</UIRethemedAssign_Help_TreeSearch>
+  <UIRethemedAssign_Help_WindowGear>Экипировка</UIRethemedAssign_Help_WindowGear>
+  <UIRethemedAssign_Help_PresetManage>Экипировка</UIRethemedAssign_Help_PresetManage>
+</LanguageData>

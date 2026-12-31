@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Persistent Precepts adds a checkbox to the game's editor that keeps precepts while the memes or
+    structure change. The themed editor shows it on its title bar, flipping the same setting.
+  -->
+  <UIRethemed.Ideology.EditorToggleDef>
+    <defName>UIRethemedIdeology_Toggle_PersistentPrecepts</defName>
+    <label>Persistent Precepts</label>
+    <description>Keeps precepts, rituals and buildings when the structure or memes change. The game still warns first. Randomize precepts rerolls them either way.</description>
+    <toggle>PersistentPrecepts.PersistentPreceptsSettings.PersistentPreceptsCheckboxValue</toggle>
+    <icon>lock</icon>
+  </UIRethemed.Ideology.EditorToggleDef>
+
+  <!-- Its only patch on what the tab draws is that checkbox, which the toggle above stands in for. -->
+  <UIRethemed.Ideology.TabFriendDef>
+    <defName>UIRethemedIdeology_Friend_PersistentPrecepts</defName>
+    <harmonyId>rimworld.mod.alleykat.persistentprecepts</harmonyId>
+  </UIRethemed.Ideology.TabFriendDef>
+</Defs>

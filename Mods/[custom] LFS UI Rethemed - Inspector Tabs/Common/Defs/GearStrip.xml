@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Strips of only some of a pawn's gear, from the Gear tab's pawn menu. A colonist does them as
+       hauling work, as vanilla's strip, which stays as it is for taking everything. The tab finds
+       these by name, one for each kind of strip. -->
+  <DesignationDef>
+    <defName>UIRethemedInspectorTabs_StripTainted</defName>
+    <texturePath>Designations/Strip</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+
+  <DesignationDef>
+    <defName>UIRethemedInspectorTabs_StripUntainted</defName>
+    <texturePath>Designations/Strip</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+
+  <DesignationDef>
+    <defName>UIRethemedInspectorTabs_StripDamaged</defName>
+    <texturePath>Designations/Strip</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+
+  <DesignationDef>
+    <defName>UIRethemedInspectorTabs_StripWeapons</defName>
+    <texturePath>Designations/Strip</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+
+  <DesignationDef>
+    <defName>UIRethemedInspectorTabs_StripInventory</defName>
+    <texturePath>Designations/Strip</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+
+  <DesignationDef>
+    <defName>UIRethemedInspectorTabs_StripItems</defName>
+    <texturePath>Designations/Strip</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+
+  <JobDef>
+    <defName>UIRethemedInspectorTabs_StripGear</defName>
+    <driverClass>UIRethemed.InspectorTabs.JobDriver_StripGear</driverClass>
+    <reportString>stripping TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <WorkGiverDef>
+    <defName>UIRethemedInspectorTabs_StripGear</defName>
+    <label>strip gear</label>
+    <giverClass>UIRethemed.InspectorTabs.WorkGiver_StripGear</giverClass>
+    <workType>Hauling</workType>
+    <verb>strip</verb>
+    <gerund>stripping</gerund>
+    <priorityInType>100</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+  </WorkGiverDef>
+
+</Defs>

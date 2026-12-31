@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Epochs - Golems' plant in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <!-- The anima bloom gives the anima logs its golems are made of. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Materials"]/plants</xpath>
+        <value>
+            <li>DV_Plant_AnimaSprout</li>
+        </value>
+    </Operation>
+</Patch>

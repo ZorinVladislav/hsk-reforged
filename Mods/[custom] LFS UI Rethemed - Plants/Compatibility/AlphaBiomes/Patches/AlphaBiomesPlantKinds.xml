@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alpha Biomes' plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Food"]/plants</xpath>
+        <value>
+            <li>AB_Agarilux</li>
+            <li>AB_Glowstool</li>
+            <li>AB_LilacBeacon</li>
+            <li>AB_SlimyPholiota</li>
+            <li>AB_WildRadagast</li>
+            <li>AB_WitchesOyster</li>
+        </value>
+    </Operation>
+    <!-- Domecap is made into a drug. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Drugs"]/plants</xpath>
+        <value>
+            <li>AB_AgaricusDomeCap</li>
+        </value>
+    </Operation>
+    <!-- Giant fungi and stikehr give wood, cordax a resin. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Materials"]/plants</xpath>
+        <value>
+            <li>AB_ArbuscularMycorrhiza</li>
+            <li>AB_GiantAgarilux</li>
+            <li>AB_GiantAgariTox</li>
+            <li>AB_GiantStikehr</li>
+            <li>AB_KeeningCordax</li>
+            <li>AB_PollutedStikehr</li>
+            <li>AB_RecurvedStropharia</li>
+        </value>
+    </Operation>
+    <!-- Grown for what they do: the dribbling cap's poison darts and the giant gamma's glow. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Other"]/plants</xpath>
+        <value>
+            <li>AB_DribblingCap</li>
+            <li>AB_GiantGamma</li>
+        </value>
+    </Operation>
+    <!-- Fruit trees are trees, whatever they give, and so are the giant flowers, the flesh and the
+         mechanoid growths that are felled as trees are. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+        <value>
+            <li>AB_AlienTree</li>
+            <li>AB_AlienTree_Polluted</li>
+            <li>AB_CalcifiedRemnant</li>
+            <li>AB_ChocolateTree</li>
+            <li>AB_DeadBowerTree</li>
+            <li>AB_DessertTree</li>
+            <li>AB_EuphorbiaDesiccata</li>
+            <li>AB_FanPalm</li>
+            <li>AB_FirevineTree</li>
+            <li>AB_FleshTentacle</li>
+            <li>AB_FleshTree</li>
+            <li>AB_FleshyTumor</li>
+            <li>AB_GiantPaleRose</li>
+            <li>AB_GiantSeptimum</li>
+            <li>AB_GiantSunflower</li>
+            <li>AB_GiantToxicFlower</li>
+            <li>AB_GiantToxicFlower_Odyssey</li>
+            <li>AB_GiantToxicHornbloom</li>
+            <li>AB_GiantTulip</li>
+            <li>AB_GlobularPlant_Polluted</li>
+            <li>AB_GoldenCubeTree</li>
+            <li>AB_JungleTree</li>
+            <li>AB_JungleTree_Polluted</li>
+            <li>AB_LargeSlimyTree</li>
+            <li>AB_LivingAlcyonite</li>
+            <li>AB_LuminescentTree</li>
+            <li>AB_MangrovePalm</li>
+            <li>AB_MangroveTree</li>
+            <li>AB_MechCorruption</li>
+            <li>AB_MechNode</li>
+            <li>AB_Plant_AnimaCactus_Grand</li>
+            <li>AB_Plant_AnimaCactus_Medium</li>
+            <li>AB_Plant_AnimaCactus_Small</li>
+            <li>AB_Plant_AnimaPalm</li>
+            <li>AB_Plant_GiantGauTree</li>
+            <li>AB_Plant_GinkgoTree</li>
+            <li>AB_Plant_MauvebloomTree</li>
+            <li>AB_Plant_OcularCactus_Large</li>
+            <li>AB_Plant_OcularCactus_Small</li>
+            <li>AB_Plant_TreeClover</li>
+            <li>AB_Plant_TreeLilypad</li>
+            <li>AB_Plant_TreeWillow</li>
+            <li>AB_SessileMechanoid</li>
+            <li>AB_SlimyTree</li>
+            <li>AB_TechnoTree</li>
+            <li>AB_Tooth</li>
+            <li>AB_ToxiBulb</li>
+            <li>AB_ToxicGamma</li>
+        </value>
+    </Operation>
+</Patch>

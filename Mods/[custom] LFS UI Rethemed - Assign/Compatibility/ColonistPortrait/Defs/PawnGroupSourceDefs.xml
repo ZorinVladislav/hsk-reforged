@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Colonist Portrait (LazyFridayStudio.UIRethemed.ColonistPortrait): the groups made on the
+  colonist bar, which the colonists' list can be grouped by from the switch on its title bar, loaded only
+  while it's active (LoadFolders.xml). Grouped by them, the list has a heading that folds for each, in the
+  bar's order, with its name, icon and colour, and those in no group where the bar puts them. Someone in
+  several groups is listed under the first, as the bar's own caravan lists have them. Only groups with a
+  frame on the bar count, so a group that only marks names leaves its colonists where the bar shows them.
+  Nothing here is read until the list is grouped by them. The Work and Schedule tabs read the same.
+-->
+<Defs>
+  <UIRethemed.Assign.PawnGroupSourceDef>
+    <defName>UIRethemedAssign_ColonistPortrait</defName>
+    <label>bar groups</label>
+    <description>The groups made on the colonist bar, in the bar's order. Someone in several is under the first.</description>
+    <icon>users-three</icon>
+    <!-- The save's groups in the bar's order, with a null where those in no group go. -->
+    <groups>UIRethemed.ColonistPortrait.ColonistGroups.Now.Order()</groups>
+    <id>UIRethemed.ColonistPortrait.ColonistGroup.id</id>
+    <name>UIRethemed.ColonistPortrait.ColonistGroup.name</name>
+    <members>UIRethemed.ColonistPortrait.ColonistGroup.members</members>
+    <color>UIRethemed.ColonistPortrait.ColonistGroup.Accent</color>
+    <groupIcon>UIRethemed.ColonistPortrait.ColonistGroup.IconTex</groupIcon>
+    <!-- Only groups that gather their colonists into a frame on the bar. -->
+    <when>UIRethemed.ColonistPortrait.ColonistGroup.ownFrame</when>
+  </UIRethemed.Assign.PawnGroupSourceDef>
+</Defs>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Alpha Memes swaps the game's fixed 3 styles in the editor (IdeoUIUtility.DoStyles) for its own
+    setting, 3 to 5, but only while Vanilla Ideology Expanded - Memes and Structures isn't loaded,
+    as that mod's own setting rules then. So this folder loads only without it. The themed editor,
+    a reform and dev mode offer as many styles as the setting allows, read each time.
+  -->
+  <UIRethemed.Ideology.StyleLimitDef>
+    <defName>UIRethemedIdeology_StyleLimit_AlphaMemes</defName>
+    <most>AlphaMemes.AlphaMemes_Settings:stylesAmount</most>
+  </UIRethemed.Ideology.StyleLimitDef>
+</Defs>

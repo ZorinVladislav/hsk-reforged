@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- PrettyUI's prefix on the bar draws a panel behind vanilla's bar without skipping it, so priority
+       can't beat it: it would draw behind the themed bar, which lays itself out its own way. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedColonistPortrait_Override_PrettyUI</defName>
+    <harmonyId>guezzy.prettyui</harmonyId>
+    <owner>UI Rethemed - Colonist Portrait</owner>
+    <what>the colonist bar</what>
+    <setting>themedBar</setting>
+    <methods>
+      <li>RimWorld.ColonistBar:ColonistBarOnGUI</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

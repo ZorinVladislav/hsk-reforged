@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanilla Plants Expanded - Succulents's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Decoration"]/plants</xpath>
+        <value>
+            <li>VCE_Plant_AloeVera</li>
+            <li>VCE_Plant_BunnyEarsCactus</li>
+            <li>VCE_Plant_Echeveria</li>
+            <li>VCE_Plant_FairyWashboard</li>
+            <li>VCE_Plant_JadePlant</li>
+            <li>VCE_Plant_PeyotePlant</li>
+            <li>VCE_Plant_PincushionPlant</li>
+            <li>VCE_Plant_Schlumbergera</li>
+            <li>VCE_Plant_SnakePlant</li>
+            <li>VCE_Plant_SweetheartPlant</li>
+        </value>
+    </Operation>
+</Patch>

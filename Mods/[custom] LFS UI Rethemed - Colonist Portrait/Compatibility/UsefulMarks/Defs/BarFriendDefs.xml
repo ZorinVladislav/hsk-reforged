@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Useful Marks' prefix and postfix on each colonist's card only say the name being drawn is on
+       the bar; its title comes from its postfix on the game's pawn label, which the themed card hands
+       its name to, so it shows under the themed name, and its marks are status squares at the sides
+       (BarMarkSourceDefs.xml). Its transpiler on the bar only moves vanilla's weapon icon, which the
+       themed bar draws its own way. -->
+  <UIRethemed.ColonistPortrait.BarFriendDef>
+    <defName>UIRethemedColonistPortrait_UsefulMarks</defName>
+    <harmonyId>Andromeda.UsefulMarks</harmonyId>
+  </UIRethemed.ColonistPortrait.BarFriendDef>
+</Defs>

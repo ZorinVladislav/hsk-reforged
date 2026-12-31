@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Mod Medicine Fix keeps the medicine picked for each pawn beside the game's care level, which
+    stays on best quality for all of them, and replaces the game's care button to show it. The
+    card's medicine button asks it for the pawn's choice and offers its list.
+  -->
+  <UIRethemed.ColonistCard.MedicineChoicesDef>
+    <defName>ModMedicineFix_Medicine</defName>
+    <mod>XGGJI1.ModMedicineCarryFix</mod>
+    <current>XGG_ModMedicineCarryFix.PolicyStore.Personal</current>
+    <choices>XGG_ModMedicineCarryFix.PolicyCatalog.Choices</choices>
+    <pick>XGG_ModMedicineCarryFix.PolicyStore.SetPersonal</pick>
+    <icon>XGG_ModMedicineCarryFix.MedicinePolicy.Icon</icon>
+    <name>XGG_ModMedicineCarryFix.MedicinePolicy.Label</name>
+    <tip>XGG_ModMedicineCarryFix.MedicinePolicy.Tip</tip>
+  </UIRethemed.ColonistCard.MedicineChoicesDef>
+</Defs>

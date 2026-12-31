@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <UIRethemedPsycasts_ModName>UI Rethemed - Psycasts</UIRethemedPsycasts_ModName>
+
+  <!-- The parts Core's settings can turn off and reload -->
+  <UIRethemedPsycasts_TabPart>The Psycasts tab</UIRethemedPsycasts_TabPart>
+  <UIRethemedPsycasts_PsysetPart>The psyset windows</UIRethemedPsycasts_PsysetPart>
+  <UIRethemedPsycasts_PsyringPart>The psyring window</UIRethemedPsycasts_PsyringPart>
+  <UIRethemedPsycasts_CardPickPart>The card pick</UIRethemedPsycasts_CardPickPart>
+  <UIRethemedPsycasts_DialogsPart>Other mods' dialogs</UIRethemedPsycasts_DialogsPart>
+  <UIRethemedPsycasts_CasterListPart>The Psycasters list</UIRethemedPsycasts_CasterListPart>
+  <UIRethemedPsycasts_CanvasPart>The specializations window</UIRethemedPsycasts_CanvasPart>
+
+  <!-- The title bars -->
+  <UIRethemedPsycasts_OpenSettings>Settings</UIRethemedPsycasts_OpenSettings>
+  <UIRethemedPsycasts_OpenSettingsTip>Opens this mod's settings.</UIRethemedPsycasts_OpenSettingsTip>
+  <UIRethemedPsycasts_DevModeTip>Unlocks and upgrades for free, and adds a level up button.</UIRethemedPsycasts_DevModeTip>
+  <UIRethemedPsycasts_FullScreen>Full screen</UIRethemedPsycasts_FullScreen>
+  <UIRethemedPsycasts_FullScreenOnTip>Fills the whole screen.</UIRethemedPsycasts_FullScreenOnTip>
+  <UIRethemedPsycasts_FullScreenOffTip>Shrinks it back onto the inspect pane.</UIRethemedPsycasts_FullScreenOffTip>
+  <UIRethemedPsycasts_TreeView>Passive tree</UIRethemedPsycasts_TreeView>
+  <UIRethemedPsycasts_TreeViewOnTip>Shows every path as one tree round the caster's points.</UIRethemedPsycasts_TreeViewOnTip>
+  <UIRethemedPsycasts_TreeViewOffTip>Shows the paths as cards.</UIRethemedPsycasts_TreeViewOffTip>
+  <UIRethemedPsycasts_PathTabs>Path tabs</UIRethemedPsycasts_PathTabs>
+  <UIRethemedPsycasts_PathTabsOnTip>Splits the paths into tabs.</UIRethemedPsycasts_PathTabsOnTip>
+  <UIRethemedPsycasts_PathTabsOffTip>Puts every path together with no tabs.</UIRethemedPsycasts_PathTabsOffTip>
+  <UIRethemedPsycasts_CardSize>Card size</UIRethemedPsycasts_CardSize>
+  <UIRethemedPsycasts_CardArt>Card art</UIRethemedPsycasts_CardArt>
+  <UIRethemedPsycasts_CardArtOnTip>Shows each path's card art in its circle, behind its psycasts.</UIRethemedPsycasts_CardArtOnTip>
+  <UIRethemedPsycasts_CardArtOffTip>Hides the card art in each path's circle.</UIRethemedPsycasts_CardArtOffTip>
+  <UIRethemedPsycasts_EvenCircle>Even circle</UIRethemedPsycasts_EvenCircle>
+  <UIRethemedPsycasts_EvenCircleOnTip>Puts every path the same distance from the centre, in one circle.</UIRethemedPsycasts_EvenCircleOnTip>
+  <UIRethemedPsycasts_EvenCircleOffTip>Lays the paths out in two rings again.</UIRethemedPsycasts_EvenCircleOffTip>
+  <UIRethemedPsycasts_HiddenView>Hidden view</UIRethemedPsycasts_HiddenView>
+  <UIRethemedPsycasts_HiddenViewOnTip>Shows only the paths they've unlocked.</UIRethemedPsycasts_HiddenViewOnTip>
+  <UIRethemedPsycasts_HiddenViewOffTip>Shows every path again, to unlock another.</UIRethemedPsycasts_HiddenViewOffTip>
+  <UIRethemedPsycasts_HiddenViewPickTip>Every path shows until they unlock their first. Then only theirs show.</UIRethemedPsycasts_HiddenViewPickTip>
+  <UIRethemedPsycasts_FogOfWar>Fog of war</UIRethemedPsycasts_FogOfWar>
+  <UIRethemedPsycasts_ArtStrength>Card art strength</UIRethemedPsycasts_ArtStrength>
+  <UIRethemedPsycasts_GlowStrength>Glow brightness</UIRethemedPsycasts_GlowStrength>
+  <UIRethemedPsycasts_PulseRate>Pulse rate</UIRethemedPsycasts_PulseRate>
+  <UIRethemedPsycasts_Off>Off</UIRethemedPsycasts_Off>
+
+  <!-- The caster -->
+  <UIRethemedPsycasts_Level>Psycaster level {0}</UIRethemedPsycasts_Level>
+  <UIRethemedPsycasts_Points>{0} points</UIRethemedPsycasts_Points>
+  <UIRethemedPsycasts_Experience>Experience</UIRethemedPsycasts_Experience>
+  <UIRethemedPsycasts_LevelUp>Level up</UIRethemedPsycasts_LevelUp>
+  <UIRethemedPsycasts_LevelUpTip>Gives the experience for the next level.</UIRethemedPsycasts_LevelUpTip>
+  <UIRethemedPsycasts_UpgradeTimes>Upgrade ×{0}</UIRethemedPsycasts_UpgradeTimes>
+  <UIRethemedPsycasts_UpgradeTip>Spends a point to raise these stats. Hold shift for 10 or ctrl for 100.</UIRethemedPsycasts_UpgradeTip>
+  <UIRethemedPsycasts_FocusTypes>Focus types</UIRethemedPsycasts_FocusTypes>
+  <UIRethemedPsycasts_UnlockFocus>Unlock {0}</UIRethemedPsycasts_UnlockFocus>
+  <UIRethemedPsycasts_UnlockFocusTip>Spends a point to let them meditate with it.</UIRethemedPsycasts_UnlockFocusTip>
+
+  <!-- Psysets -->
+  <UIRethemedPsycasts_Psysets>Psysets</UIRethemedPsycasts_Psysets>
+  <UIRethemedPsycasts_CreatePsyset>Create psyset</UIRethemedPsycasts_CreatePsyset>
+  <UIRethemedPsycasts_CreatePsysetTip>Makes a new psyset and opens it to fill.</UIRethemedPsycasts_CreatePsysetTip>
+  <UIRethemedPsycasts_PsysetCount>{0} psycasts</UIRethemedPsycasts_PsysetCount>
+  <UIRethemedPsycasts_RenameTip>Gives the psyset a new name.</UIRethemedPsycasts_RenameTip>
+  <UIRethemedPsycasts_EditTip>Opens the psyset to change its psycasts.</UIRethemedPsycasts_EditTip>
+  <UIRethemedPsycasts_RemoveTip>Removes the psyset.</UIRethemedPsycasts_RemoveTip>
+  <UIRethemedPsycasts_RemovePsyset>Remove psyset</UIRethemedPsycasts_RemovePsyset>
+  <UIRethemedPsycasts_RemoveConfirm>Remove the psyset {0}?</UIRethemedPsycasts_RemoveConfirm>
+  <UIRethemedPsycasts_Contents>Contents</UIRethemedPsycasts_Contents>
+  <UIRethemedPsycasts_ContentsEmpty>Drag learned psycasts here.</UIRethemedPsycasts_ContentsEmpty>
+  <UIRethemedPsycasts_ClickToRemove>Click to remove</UIRethemedPsycasts_ClickToRemove>
+  <UIRethemedPsycasts_NextPath>Next path</UIRethemedPsycasts_NextPath>
+  <UIRethemedPsycasts_PreviousPath>Previous path</UIRethemedPsycasts_PreviousPath>
+  <UIRethemedPsycasts_NoCaster>No psycaster.</UIRethemedPsycasts_NoCaster>
+
+  <!-- Paths -->
+  <UIRethemedPsycasts_Paths>Paths</UIRethemedPsycasts_Paths>
+  <UIRethemedPsycasts_NoPaths>No paths.</UIRethemedPsycasts_NoPaths>
+  <UIRethemedPsycasts_ClickToUnlock>Click to unlock</UIRethemedPsycasts_ClickToUnlock>
+  <UIRethemedPsycasts_NoPathsYet>No paths unlocked yet. Every path shows once they have {0} points.</UIRethemedPsycasts_NoPathsYet>
+  <UIRethemedPsycasts_NoPathsHidden>No unlocked paths here. Turn off Hidden view to see every path.</UIRethemedPsycasts_NoPathsHidden>
+
+  <!-- The passive tree -->
+  <UIRethemedPsycasts_Home>Whole tree</UIRethemedPsycasts_Home>
+  <UIRethemedPsycasts_HomeTip>Goes back to the whole tree.</UIRethemedPsycasts_HomeTip>
+  <UIRethemedPsycasts_PointsWord>points</UIRethemedPsycasts_PointsWord>
+  <UIRethemedPsycasts_HubLevel>Level {0}</UIRethemedPsycasts_HubLevel>
+  <UIRethemedPsycasts_HubTip>{0} points to spend on paths and psycasts. Click to see the whole tree.</UIRethemedPsycasts_HubTip>
+  <UIRethemedPsycasts_GateFocus>Click to go to it.</UIRethemedPsycasts_GateFocus>
+  <UIRethemedPsycasts_GateFocusUnlock>Click to go to it. Click again to unlock it.</UIRethemedPsycasts_GateFocusUnlock>
+  <UIRethemedPsycasts_NodeFocusUnlock>Click to go to its path. Click again to unlock it.</UIRethemedPsycasts_NodeFocusUnlock>
+  <UIRethemedPsycasts_FocusFirst>Click to go to its path first.</UIRethemedPsycasts_FocusFirst>
+  <UIRethemedPsycasts_PathFirst>Unlock its path first.</UIRethemedPsycasts_PathFirst>
+  <UIRethemedPsycasts_FogTip>Learn a psycast before it to see it.</UIRethemedPsycasts_FogTip>
+  <UIRethemedPsycasts_FogPathTip>Unlock its path to see what's here.</UIRethemedPsycasts_FogPathTip>
+  <UIRethemedPsycasts_MorePaths>More paths</UIRethemedPsycasts_MorePaths>
+  <UIRethemedPsycasts_MorePathsTip>Lists the paths with no room for a button here.</UIRethemedPsycasts_MorePathsTip>
+  <UIRethemedPsycasts_AllPaths>All paths</UIRethemedPsycasts_AllPaths>
+  <UIRethemedPsycasts_AllPathsTip>Lists every path to go to.</UIRethemedPsycasts_AllPathsTip>
+  <UIRethemedPsycasts_FoldPaths>Hide path buttons</UIRethemedPsycasts_FoldPaths>
+  <UIRethemedPsycasts_FoldPathsTip>Folds the paths' buttons into one menu.</UIRethemedPsycasts_FoldPathsTip>
+  <UIRethemedPsycasts_UnfoldPaths>Show path buttons</UIRethemedPsycasts_UnfoldPaths>
+  <UIRethemedPsycasts_UnfoldPathsTip>Puts a button for each path back here.</UIRethemedPsycasts_UnfoldPathsTip>
+
+  <!-- A path's hover card: how it stands, under its name -->
+  <UIRethemedPsycasts_PathUnlocked>Unlocked</UIRethemedPsycasts_PathUnlocked>
+  <UIRethemedPsycasts_PathMastered>Mastered</UIRethemedPsycasts_PathMastered>
+  <UIRethemedPsycasts_PathCanUnlock>Can unlock</UIRethemedPsycasts_PathCanUnlock>
+  <UIRethemedPsycasts_PathNeedsPoint>Needs a point</UIRethemedPsycasts_PathNeedsPoint>
+  <UIRethemedPsycasts_Undiscovered>Undiscovered</UIRethemedPsycasts_Undiscovered>
+
+  <!-- Other mods' paths' colours, read from their art, on this mod's tab in Core's settings -->
+  <UIRethemedPsycasts_OtherPathsGroup>Other paths</UIRethemedPsycasts_OtherPathsGroup>
+  <UIRethemedPsycasts_OtherPathColour>The {0} path on the passive tree, from {1}. Read from its art.</UIRethemedPsycasts_OtherPathColour>
+
+  <!-- The psyring window -->
+  <UIRethemedPsycasts_PsyringTitle>Choose a psycast</UIRethemedPsycasts_PsyringTitle>
+  <UIRethemedPsycasts_CreatePsyring>Create psyring</UIRethemedPsycasts_CreatePsyring>
+  <UIRethemedPsycasts_NoPsyringPsycasts>No learned psycasts to put in a psyring.</UIRethemedPsycasts_NoPsyringPsycasts>
+
+  <!-- Another mod's card pick (Psycasts²' Enlightenment) -->
+  <UIRethemedPsycasts_CardPick>Pick a path</UIRethemedPsycasts_CardPick>
+  <UIRethemedPsycasts_NoCards>No cards.</UIRethemedPsycasts_NoCards>
+  <UIRethemedPsycasts_CardPrevious>Previous card</UIRethemedPsycasts_CardPrevious>
+  <UIRethemedPsycasts_CardNext>Next card</UIRethemedPsycasts_CardNext>
+  <UIRethemedPsycasts_CardPreviousKeys>Left arrow or A.</UIRethemedPsycasts_CardPreviousKeys>
+  <UIRethemedPsycasts_CardNextKeys>Right arrow or D.</UIRethemedPsycasts_CardNextKeys>
+
+  <!-- Another mod's skill card for a psycast, in the theme -->
+
+  <!-- Each panel's help button -->
+  <UIRethemedPsycasts_Caster>Psycaster</UIRethemedPsycasts_Caster>
+  <UIRethemedPsycasts_CasterHelp>Their psycaster level is on their portrait, with the experience toward the next beside it. Meditating earns experience. Each level brings points to spend on paths and psycasts. The gold tag shows how many they have, and glows while some wait.</UIRethemedPsycasts_CasterHelp>
+  <UIRethemedPsycasts_StatsHelp>Their neural heat, sensitivity and psyfocus stats. Upgrade spends a point to improve them all. Hold shift for 10 or ctrl for 100. Hover a stat for what it does.</UIRethemedPsycasts_StatsHelp>
+  <UIRethemedPsycasts_FocusHelp>The kinds of meditation focus they can draw on. Bright ones they can use. The plus at a corner spends a point to unlock one. Hover one for what it is and what it needs.</UIRethemedPsycasts_FocusHelp>
+  <UIRethemedPsycasts_PsysetsHelp>A psyset is a group of their psycasts. Their psyset gizmo switches which group shows. Open one to drag learned psycasts into it.</UIRethemedPsycasts_PsysetsHelp>
+  <UIRethemedPsycasts_TreeHelp>Every path sits round their points in the middle. Click a gate or a psycast to go to its path. Once there, click a lit gate to unlock the path, then its psycasts in order. The buttons on this bar go to each path too. Drag to move round the tree and scroll to zoom. Click the middle to see the whole tree again.</UIRethemedPsycasts_TreeHelp>
+  <UIRethemedPsycasts_PathsHelp>Each path is a set of psycasts. A point unlocks a path, then its psycasts are learned in order. Hold ctrl and turn the mouse wheel to size the cards.</UIRethemedPsycasts_PathsHelp>
+  <UIRethemedPsycasts_ContentsHelp>The psycasts in this psyset. Drag a learned psycast here from their paths. Click one to take it out.</UIRethemedPsycasts_ContentsHelp>
+  <UIRethemedPsycasts_PsysetPathsHelp>Their paths, one at a time. The arrows turn the page. Drag a learned psycast into the contents. Those they haven't learned are dimmed.</UIRethemedPsycasts_PsysetPathsHelp>
+
+  <!-- The stats panel while another mod grows the stats by itself -->
+  <UIRethemedPsycasts_StatsGrowTip>The number by each stat is what every level adds to it. A higher enlightenment adds more. There's no Upgrade, as points spent on stats would be lost.</UIRethemedPsycasts_StatsGrowTip>
+
+  <!-- Settings -->
+  <UIRethemedPsycasts_Settings_Tab>Psycasts tab</UIRethemedPsycasts_Settings_Tab>
+  <UIRethemedPsycasts_Settings_TabTip>Draws the Psycasts tab in the theme.</UIRethemedPsycasts_Settings_TabTip>
+  <UIRethemedPsycasts_Settings_Psysets>Psyset windows</UIRethemedPsycasts_Settings_Psysets>
+  <UIRethemedPsycasts_Settings_PsysetsTip>Draws a psyset's window and the list of psysets in the theme.</UIRethemedPsycasts_Settings_PsysetsTip>
+  <UIRethemedPsycasts_Settings_Psyring>Psyring window</UIRethemedPsycasts_Settings_Psyring>
+  <UIRethemedPsycasts_Settings_PsyringTip>Draws the window for making a psyring in the theme.</UIRethemedPsycasts_Settings_PsyringTip>
+  <UIRethemedPsycasts_Settings_CardPick>Card pick</UIRethemedPsycasts_Settings_CardPick>
+  <UIRethemedPsycasts_Settings_CardPickTip>Draws the Enlightenment card pick from Psycasts² in the theme.</UIRethemedPsycasts_Settings_CardPickTip>
+  <UIRethemedPsycasts_Settings_Dialogs>Dialogs</UIRethemedPsycasts_Settings_Dialogs>
+  <UIRethemedPsycasts_Settings_DialogsTip>Draws the windows Psycasts² asks things in, such as investing a skill point, in the theme.</UIRethemedPsycasts_Settings_DialogsTip>
+  <UIRethemedPsycasts_Settings_CasterList>Psycasters list</UIRethemedPsycasts_Settings_CasterList>
+  <UIRethemedPsycasts_Settings_CasterListTip>Draws the Psycasters tab from Psycasts² in the theme.</UIRethemedPsycasts_Settings_CasterListTip>
+  <UIRethemedPsycasts_Settings_Canvas>Specializations</UIRethemedPsycasts_Settings_Canvas>
+  <UIRethemedPsycasts_Settings_CanvasTip>Draws the specializations window from Psycasts² in the theme. Its constellation keeps Psycasts²' own look.</UIRethemedPsycasts_Settings_CanvasTip>
+  <UIRethemedPsycasts_Settings_TabCard>Psycasts tab</UIRethemedPsycasts_Settings_TabCard>
+  <UIRethemedPsycasts_Settings_TabHint>Whether the tab fills the screen, which paths and psycasts it shows, whether it shows the passive tree, how wide the caster's column is, and how big the tab is when it isn't full screen.</UIRethemedPsycasts_Settings_TabHint>
+  <UIRethemedPsycasts_Settings_FullScreenTip>Fills the whole screen when the tab opens. The button on its title bar turns it on and off too.</UIRethemedPsycasts_Settings_FullScreenTip>
+  <UIRethemedPsycasts_Settings_HiddenViewTip>Shows only the paths a caster has unlocked. The button on its title bar turns it on and off too.</UIRethemedPsycasts_Settings_HiddenViewTip>
+  <UIRethemedPsycasts_Settings_FogOfWarTip>Hides every psycast more than a step ahead. Each shows once they can learn it.</UIRethemedPsycasts_Settings_FogOfWarTip>
+  <UIRethemedPsycasts_Settings_TreeViewTip>Shows every path as one tree, each shaped after its emblem. The button on its title bar switches it too.</UIRethemedPsycasts_Settings_TreeViewTip>
+  <UIRethemedPsycasts_Settings_PathTabsTip>Splits the path cards into tabs when mods add their own. Off, they're all together.</UIRethemedPsycasts_Settings_PathTabsTip>
+  <UIRethemedPsycasts_Settings_CardSizeTip>Sets how big the path cards are. Ctrl and the mouse wheel over them does it too.</UIRethemedPsycasts_Settings_CardSizeTip>
+  <UIRethemedPsycasts_Settings_EvenCircleTip>Puts every path the same distance from the centre, in one circle. The button on its title bar switches it too.</UIRethemedPsycasts_Settings_EvenCircleTip>
+  <UIRethemedPsycasts_Settings_CardArtTip>Shows each path's card art in its circle on the tree, behind its psycasts. The button on its title bar switches it too.</UIRethemedPsycasts_Settings_CardArtTip>
+  <UIRethemedPsycasts_Settings_ArtStrengthTip>Sets how strongly the card art shows in each circle. Lower lets the tree's lines and stars show through.</UIRethemedPsycasts_Settings_ArtStrengthTip>
+  <UIRethemedPsycasts_Settings_GlowStrengthTip>Sets how bright the tree's glows and pulses are. At 0 there are none.</UIRethemedPsycasts_Settings_GlowStrengthTip>
+  <UIRethemedPsycasts_Settings_PulseRateTip>Sets how often pulses run along the tree's lines and how fast its glows breathe. At 0 everything stays still.</UIRethemedPsycasts_Settings_PulseRateTip>
+  <UIRethemedPsycasts_Settings_CasterColumn>caster</UIRethemedPsycasts_Settings_CasterColumn>
+  <UIRethemedPsycasts_Settings_PathsColumn>paths</UIRethemedPsycasts_Settings_PathsColumn>
+  <UIRethemedPsycasts_Settings_TabName>Psycasts tab</UIRethemedPsycasts_Settings_TabName>
+
+</LanguageData>

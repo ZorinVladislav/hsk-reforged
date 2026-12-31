@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Psycasts²' own small windows asking something, in the theme, read through UIRethemed.Psycasts.ModDialogDef
+  with no code of Psycasts²' in this mod. Each stays Psycasts²' window: the theme reads the words it draws
+  and the buttons it draws with its own button method, and a click runs its drawing with that button
+  pressed, so investing a point, resetting skills or a path, sharing, importing, baking and discarding
+  its settings all work as its own do. Its card, its bars and its pictures are left out, the theme
+  drawing its own frame. Its first words, drawn in its title strip, are the title.
+-->
+<Defs>
+  <!-- Investing a skill point in a psycast, with the psycast's icon on the title bar. -->
+  <UIRethemed.Psycasts.ModDialogDef>
+    <defName>Psycasts2_ConfirmInvest</defName>
+    <label>invest a skill point</label>
+    <windowClass>PsycastSynergies.Dialog_ConfirmInvest</windowClass>
+    <buttons>
+      <li>PsycastSynergies.Dialog_ConfirmInvest.Button</li>
+    </buttons>
+    <leaveOut>
+      <li>PsycastSynergies.Palette.DrawCard</li>
+      <li>Verse.Widgets.DrawBoxSolid</li>
+      <li>UnityEngine.GUI.DrawTexture</li>
+    </leaveOut>
+    <icon>PsycastSynergies.Dialog_ConfirmInvest.ability.icon</icon>
+    <iconName>sparkle</iconName>
+    <!-- Its words in colour: the psycast in psycasting's purple, the level it goes to in Psycasts²' level
+         blue (the level it comes from white), the points it spends in the tab's points yellow, the bonus it
+         has white and the one it gets in Psycasts²' gain green, and the key to hold white. -->
+    <highlights>
+      <li>
+        <language>English</language>
+        <pattern>^Raise (.+?) (?:from|to) level</pattern>
+        <colors>
+          <li>psychic</li>
+        </colors>
+      </li>
+      <li>
+        <language>English</language>
+        <pattern>from (level \d+) to (\d+)</pattern>
+        <colors>
+          <li>White</li>
+          <li>psycasts2Level</li>
+        </colors>
+      </li>
+      <li>
+        <language>English</language>
+        <pattern>to (level \d+)</pattern>
+        <colors>
+          <li>psycasts2Level</li>
+        </colors>
+      </li>
+      <li>
+        <language>English</language>
+        <pattern>(\d+ psycast points?)</pattern>
+        <colors>
+          <li>points</li>
+        </colors>
+      </li>
+      <li>
+        <language>English</language>
+        <pattern>([+-]?[\d.,]+%)\s*&#8594;\s*([+-]?[\d.,]+%)</pattern>
+        <colors>
+          <li>White</li>
+          <li>psycasts2CardGood</li>
+        </colors>
+      </li>
+      <li>
+        <language>English</language>
+        <pattern>\b(Shift)\b</pattern>
+        <colors>
+          <li>White</li>
+        </colors>
+      </li>
+    </highlights>
+  </UIRethemed.Psycasts.ModDialogDef>
+
+  <!-- Every other question it asks: resetting skills, a path or a constellation, and its settings' sharing. -->
+  <UIRethemed.Psycasts.ModDialogDef>
+    <defName>Psycasts2_Confirm</defName>
+    <label>confirm</label>
+    <windowClass>PsycastSynergies.Dialog_Confirm</windowClass>
+    <buttons>
+      <li>PsycastSynergies.Dialog_Confirm.Btn</li>
+    </buttons>
+    <leaveOut>
+      <li>PsycastSynergies.Palette.DrawCard</li>
+      <li>Verse.Widgets.DrawBoxSolid</li>
+    </leaveOut>
+    <iconName>question</iconName>
+    <!-- Its words in colour: that a reset is free in Psycasts²' gain green, and how many it counts white. -->
+    <highlights>
+      <li>
+        <language>English</language>
+        <pattern>(\(Free\.\))</pattern>
+        <colors>
+          <li>psycasts2CardGood</li>
+        </colors>
+      </li>
+      <li>
+        <language>English</language>
+        <pattern>\b(\d+)\b</pattern>
+        <colors>
+          <li>White</li>
+        </colors>
+      </li>
+    </highlights>
+  </UIRethemed.Psycasts.ModDialogDef>
+</Defs>

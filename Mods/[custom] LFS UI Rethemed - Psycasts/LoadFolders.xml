@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <!-- What's made for other mods, each loaded only with its mod: shapes for their paths, and the
+             hooks that bring a mod into the themed tab and windows. -->
+        <li IfModActive="VPE.Hydromancer.Sentinel">Compatibility/Hydromancer</li>
+        <li IfModActive="astryl.Psycasts">Compatibility/Psycasts2</li>
+    </v1.7>
+</loadFolders>

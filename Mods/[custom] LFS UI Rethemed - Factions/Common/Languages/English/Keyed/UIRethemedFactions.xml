@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedFactions_ModName>UI Rethemed - Factions</UIRethemedFactions_ModName>
+
+  <!-- Settings -->
+  <UIRethemedFactions_TabPart>The Factions tab</UIRethemedFactions_TabPart>
+  <UIRethemedFactions_Settings_FactionsTab>Factions tab</UIRethemedFactions_Settings_FactionsTab>
+  <UIRethemedFactions_Settings_FactionsTabTip>Replaces the Factions tab's list with a bigger themed window: your factions on the left, the one picked as a live map of bubbles in the middle, and everything about it on the right, including why its goodwill is where it is. Untick to get vanilla's list back.</UIRethemedFactions_Settings_FactionsTabTip>
+  <UIRethemedFactions_Settings_ListView>List instead of bubbles</UIRethemedFactions_Settings_ListView>
+  <UIRethemedFactions_Settings_ListViewTip>Shows the middle of the tab as a list rather than a map of bubbles: the faction's settlements, capital first, with how far each is from the capital and from you, then every faction it knows and how they stand, with its trends underneath. Everything is on one page, so there are no Settlements and Overview tabs.</UIRethemedFactions_Settings_ListViewTip>
+  <UIRethemedFactions_Settings_Pulses>Pulses on the graph's lines</UIRethemedFactions_Settings_Pulses>
+  <UIRethemedFactions_Settings_PulsesTip>Light runs along every line from the middle out to each bubble. Turned off, the lines are plain, in each bubble's colour, and only the line to the bubble under the mouse pulses.</UIRethemedFactions_Settings_PulsesTip>
+  <UIRethemedFactions_Settings_TabName>Factions tab</UIRethemedFactions_Settings_TabName>
+  <UIRethemedFactions_Settings_LeftColumn>factions</UIRethemedFactions_Settings_LeftColumn>
+  <UIRethemedFactions_Settings_CentreColumn>map</UIRethemedFactions_Settings_CentreColumn>
+  <UIRethemedFactions_Settings_RightColumn>details</UIRethemedFactions_Settings_RightColumn>
+  <UIRethemedFactions_Settings_PulsesListTip>Only the bubbles have lines: turn off "List instead of bubbles" to change it.</UIRethemedFactions_Settings_PulsesListTip>
+  <UIRethemedFactions_Settings_WindowCard>Window</UIRethemedFactions_Settings_WindowCard>
+  <UIRethemedFactions_OpenSettingsTip>Opens these settings at the window's card, where the tab's size and column widths are set.</UIRethemedFactions_OpenSettingsTip>
+  <UIRethemedFactions_Settings_Size>Size</UIRethemedFactions_Settings_Size>
+  <UIRethemedFactions_Settings_ResetColumnsTip>Puts the three columns back to their usual widths.</UIRethemedFactions_Settings_ResetColumnsTip>
+  <UIRethemedFactions_Settings_ResetColumnsConfirm>Put the factions, map and details columns back to their usual widths? The widths you set will be lost.</UIRethemedFactions_Settings_ResetColumnsConfirm>
+  <UIRethemedFactions_Settings_GraphCard>Map</UIRethemedFactions_Settings_GraphCard>
+  <UIRethemedFactions_Settings_BubblesShort>Bubbles</UIRethemedFactions_Settings_BubblesShort>
+  <UIRethemedFactions_Settings_ListShort>List</UIRethemedFactions_Settings_ListShort>
+
+  <!-- Title bar -->
+  <UIRethemedFactions_Title>Factions</UIRethemedFactions_Title>
+  <UIRethemedFactions_SearchHint>Search factions, leaders, settlements...</UIRethemedFactions_SearchHint>
+  <UIRethemedFactions_SearchFound>{0} found</UIRethemedFactions_SearchFound>
+  <UIRethemedFactions_TagQuestsTip>Quests offered or under way that involve a faction.</UIRethemedFactions_TagQuestsTip>
+  <UIRethemedFactions_TagKidnappedTip>Your colonists held by other factions.</UIRethemedFactions_TagKidnappedTip>
+  <UIRethemedFactions_TagHeldTip>Other factions' people you hold: prisoners and guests.</UIRethemedFactions_TagHeldTip>
+
+  <!-- Standings -->
+  <UIRethemedFactions_Standing_Ally>Ally</UIRethemedFactions_Standing_Ally>
+  <UIRethemedFactions_Standing_AllyTip>Goodwill of {1} or more. Allies may send help, trade and visit, and you can call for military aid. They stay allies until goodwill falls to 0.</UIRethemedFactions_Standing_AllyTip>
+  <UIRethemedFactions_Standing_Neutral>Neutral</UIRethemedFactions_Standing_Neutral>
+  <UIRethemedFactions_Standing_NeutralTip>Neither friend nor foe: they'll trade and visit. Goodwill of {0} or less makes them hostile, {1} or more makes them allies.</UIRethemedFactions_Standing_NeutralTip>
+  <UIRethemedFactions_Standing_Hostile>Hostile</UIRethemedFactions_Standing_Hostile>
+  <UIRethemedFactions_Standing_HostileTip>Goodwill of {0} or less. They raid you and won't trade. They stay hostile until goodwill rises back to 0.</UIRethemedFactions_Standing_HostileTip>
+  <UIRethemedFactions_Standing_PermanentEnemy>Always hostile</UIRethemedFactions_Standing_PermanentEnemy>
+  <UIRethemedFactions_Standing_PermanentEnemyTip>This faction has no goodwill with you: it is always hostile, and nothing you do changes that.</UIRethemedFactions_Standing_PermanentEnemyTip>
+  <UIRethemedFactions_TechTip>Tech level: {0}. It shapes their weapons and gear, what their traders carry and how strong their raids are.</UIRethemedFactions_TechTip>
+
+  <!-- Goodwill -->
+  <UIRethemedFactions_Range>{0} to {1}</UIRethemedFactions_Range>
+  <UIRethemedFactions_DriftUp>Drifting up</UIRethemedFactions_DriftUp>
+  <UIRethemedFactions_DriftDown>Drifting down</UIRethemedFactions_DriftDown>
+  <UIRethemedFactions_Towards>to {0}</UIRethemedFactions_Towards>
+  <UIRethemedFactions_Max>max {0}</UIRethemedFactions_Max>
+  <UIRethemedFactions_Times>{0} x{1}</UIRethemedFactions_Times>
+  <UIRethemedFactions_GoodwillNote>Outside its natural range, goodwill slowly drifts back towards it. Hostile at {0} and below, allies at {1} and above; either way they turn neutral again at 0. The bar's marker shows goodwill, the small arrow under it natural goodwill.</UIRethemedFactions_GoodwillNote>
+
+  <!-- Filters -->
+  <UIRethemedFactions_Filters>Filters</UIRethemedFactions_Filters>
+  <UIRethemedFactions_Reset>Reset</UIRethemedFactions_Reset>
+  <UIRethemedFactions_ResetTip>Clear the search and every filter.</UIRethemedFactions_ResetTip>
+  <UIRethemedFactions_Group_Standing>Standing</UIRethemedFactions_Group_Standing>
+  <UIRethemedFactions_Group_Tech>Tech level</UIRethemedFactions_Group_Tech>
+  <UIRethemedFactions_Group_Traits>Traits</UIRethemedFactions_Group_Traits>
+  <UIRethemedFactions_ShowAll>DEV: Show all</UIRethemedFactions_ShowAll>
+  <UIRethemedFactions_ShowAllTip>Lists the hidden factions too ({0} of them), as vanilla's dev mode option does. Only here while dev mode is on.</UIRethemedFactions_ShowAllTip>
+  <UIRethemedFactions_TraitCycleTip>Click to show only factions with this, again to show only factions without it, and again to stop filtering.</UIRethemedFactions_TraitCycleTip>
+  <UIRethemedFactions_Trait_Trade>Open to trade</UIRethemedFactions_Trait_Trade>
+  <UIRethemedFactions_Trait_TradeTip>Not hostile, with settlements to visit or traders you can ask for.</UIRethemedFactions_Trait_TradeTip>
+  <UIRethemedFactions_Trait_Quests>Quests</UIRethemedFactions_Trait_Quests>
+  <UIRethemedFactions_Trait_QuestsTip>Quests offered or under way that involve them.</UIRethemedFactions_Trait_QuestsTip>
+  <UIRethemedFactions_Trait_Kidnapped>Hold colonists</UIRethemedFactions_Trait_Kidnapped>
+  <UIRethemedFactions_Trait_KidnappedTip>They hold colonists of yours they kidnapped.</UIRethemedFactions_Trait_KidnappedTip>
+  <UIRethemedFactions_Trait_Held>You hold theirs</UIRethemedFactions_Trait_Held>
+  <UIRethemedFactions_Trait_HeldTip>You hold some of their people, as prisoners or guests. Releasing prisoners raises goodwill.</UIRethemedFactions_Trait_HeldTip>
+  <UIRethemedFactions_Trait_Titles>Titles</UIRethemedFactions_Trait_Titles>
+  <UIRethemedFactions_Trait_TitlesTip>Your colonists hold titles or favor from them.</UIRethemedFactions_Trait_TitlesTip>
+  <UIRethemedFactions_Trait_Defeated>Defeated</UIRethemedFactions_Trait_Defeated>
+  <UIRethemedFactions_Trait_DefeatedTip>Defeated: none of their settlements are left.</UIRethemedFactions_Trait_DefeatedTip>
+
+  <!-- List -->
+  <UIRethemedFactions_Factions>Factions</UIRethemedFactions_Factions>
+  <UIRethemedFactions_ShownOf>Showing {0} of {1}</UIRethemedFactions_ShownOf>
+  <UIRethemedFactions_NoneShown>No factions match the filters.</UIRethemedFactions_NoneShown>
+  <UIRethemedFactions_SortTip>Click to sort by this, again to reverse, and again for the usual order.</UIRethemedFactions_SortTip>
+  <UIRethemedFactions_Col_Faction>Faction</UIRethemedFactions_Col_Faction>
+  <UIRethemedFactions_Col_Tech>Tech</UIRethemedFactions_Col_Tech>
+  <UIRethemedFactions_Col_Settlements>Settlements</UIRethemedFactions_Col_Settlements>
+  <UIRethemedFactions_NoSettlements>No settlements</UIRethemedFactions_NoSettlements>
+  <UIRethemedFactions_RequestReadyTip>Ready to ask for from a comms console.</UIRethemedFactions_RequestReadyTip>
+
+  <UIRethemedFactions_FiltersTip>Sort and filter the factions. Click again to go back to the list.</UIRethemedFactions_FiltersTip>
+  <UIRethemedFactions_Group_Sort>Sort by</UIRethemedFactions_Group_Sort>
+  <UIRethemedFactions_Pinned>Pinned</UIRethemedFactions_Pinned>
+  <UIRethemedFactions_PinTip>Pinned factions stay at the top of the list. Saved with this game.</UIRethemedFactions_PinTip>
+
+  <!-- The map -->
+  <UIRethemedFactions_Page_Settlements>Settlements</UIRethemedFactions_Page_Settlements>
+  <UIRethemedFactions_Page_SettlementsTip>The faction's capital in the middle and its settlements around it, in the direction they really lie and further out the further they are.</UIRethemedFactions_Page_SettlementsTip>
+  <UIRethemedFactions_Page_Overview>Overview</UIRethemedFactions_Page_Overview>
+  <UIRethemedFactions_Page_OverviewTip>The faction in the middle with who it knows around it, coloured by how they stand, and how it has been doing.</UIRethemedFactions_Page_OverviewTip>
+  <UIRethemedFactions_ResetView>Reset view</UIRethemedFactions_ResetView>
+  <UIRethemedFactions_ResetViewTip>Put the map back where it started.</UIRethemedFactions_ResetViewTip>
+  <UIRethemedFactions_GraphHint>Drag to move, scroll to zoom. Click a settlement to go to it.</UIRethemedFactions_GraphHint>
+  <UIRethemedFactions_Capital>Capital</UIRethemedFactions_Capital>
+  <UIRethemedFactions_You>You</UIRethemedFactions_You>
+  <UIRethemedFactions_NoRelations>Knows no other factions</UIRethemedFactions_NoRelations>
+  <UIRethemedFactions_TrendNoGoodwill>This faction has no goodwill to track.</UIRethemedFactions_TrendNoGoodwill>
+
+  <!-- Details -->
+  <UIRethemedFactions_Details>Details</UIRethemedFactions_Details>
+  <UIRethemedFactions_PickFaction>Pick a faction on the left.</UIRethemedFactions_PickFaction>
+  <UIRethemedFactions_InfoCard>Info</UIRethemedFactions_InfoCard>
+  <UIRethemedFactions_InfoCardTip>Open the info card for {0}.</UIRethemedFactions_InfoCardTip>
+  <UIRethemedFactions_Hidden>Hidden</UIRethemedFactions_Hidden>
+  <UIRethemedFactions_HiddenTip>A hidden faction, listed only because dev mode's "Show hidden" is on.</UIRethemedFactions_HiddenTip>
+  <UIRethemedFactions_LeaderTip>{0} of {1}. Click for their info card.</UIRethemedFactions_LeaderTip>
+  <UIRethemedFactions_Card_Actions>Actions</UIRethemedFactions_Card_Actions>
+  <UIRethemedFactions_Card_Relations>Relations</UIRethemedFactions_Card_Relations>
+  <UIRethemedFactions_RelationStripTip>The other factions this one is {0} with.</UIRethemedFactions_RelationStripTip>
+  <UIRethemedFactions_Card_With>With {0}</UIRethemedFactions_Card_With>
+  <UIRethemedFactions_Card_Nearest>Nearest to you</UIRethemedFactions_Card_Nearest>
+  <UIRethemedFactions_Card_FromCapital>From the capital</UIRethemedFactions_Card_FromCapital>
+  <UIRethemedFactions_Card_FromYou>From your nearest colony</UIRethemedFactions_Card_FromYou>
+  <UIRethemedFactions_Card_Trade>Trader</UIRethemedFactions_Card_Trade>
+  <UIRethemedFactions_Card_TradeNew>Not visited yet</UIRethemedFactions_Card_TradeNew>
+  <UIRethemedFactions_Card_TradeRestocked>Restocked</UIRethemedFactions_Card_TradeRestocked>
+  <UIRethemedFactions_Card_TradeRestocks>Restocks in {0}</UIRethemedFactions_Card_TradeRestocks>
+  <UIRethemedFactions_Card_HintJump>Click to jump to it on the world map.</UIRethemedFactions_Card_HintJump>
+  <UIRethemedFactions_PickTip>Click to see this faction.</UIRethemedFactions_PickTip>
+  <UIRethemedFactions_Card_Ideoligion>Ideoligion</UIRethemedFactions_Card_Ideoligion>
+  <UIRethemedFactions_Memes>Memes</UIRethemedFactions_Memes>
+  <UIRethemedFactions_MinorIdeosLabel>Also follow</UIRethemedFactions_MinorIdeosLabel>
+  <UIRethemedFactions_IdeoOpenTip>Click to open this ideoligion.</UIRethemedFactions_IdeoOpenTip>
+  <UIRethemedFactions_Xenotypes>Xenotypes</UIRethemedFactions_Xenotypes>
+  <UIRethemedFactions_XenotypeTip>{0} of their people.</UIRethemedFactions_XenotypeTip>
+  <UIRethemedFactions_Tiles>{0} tiles</UIRethemedFactions_Tiles>
+  <UIRethemedFactions_MoreSettlements>{0} more</UIRethemedFactions_MoreSettlements>
+  <UIRethemedFactions_Card_Comms>Comms console</UIRethemedFactions_Card_Comms>
+  <UIRethemedFactions_Request_Trader>Trade caravan</UIRethemedFactions_Request_Trader>
+  <UIRethemedFactions_Request_TraderTip>Ask them to send a trade caravan, from a comms console. It costs some goodwill.</UIRethemedFactions_Request_TraderTip>
+  <UIRethemedFactions_Request_TraderNot>Not while they're hostile.</UIRethemedFactions_Request_TraderNot>
+  <UIRethemedFactions_Request_Aid>Military aid</UIRethemedFactions_Request_Aid>
+  <UIRethemedFactions_Request_AidTip>Call on them for soldiers, from a comms console. It costs some goodwill.</UIRethemedFactions_Request_AidTip>
+  <UIRethemedFactions_Request_AidNot>Only allies send military aid.</UIRethemedFactions_Request_AidNot>
+  <UIRethemedFactions_Request_Orbital>Orbital trader</UIRethemedFactions_Request_Orbital>
+  <UIRethemedFactions_Request_OrbitalTip>Ask them to send a trade ship into orbit, from a comms console. It costs some goodwill.</UIRethemedFactions_Request_OrbitalTip>
+  <UIRethemedFactions_Request_OrbitalNot>Not while they're hostile.</UIRethemedFactions_Request_OrbitalNot>
+  <UIRethemedFactions_RequestNo>Not now</UIRethemedFactions_RequestNo>
+  <UIRethemedFactions_RequestReady>Ready</UIRethemedFactions_RequestReady>
+  <UIRethemedFactions_RequestWaitTip>Can be asked again in {0}.</UIRethemedFactions_RequestWaitTip>
+  <UIRethemedFactions_Card_Colonists>People</UIRethemedFactions_Card_Colonists>
+  <UIRethemedFactions_Kidnapped>Held by them</UIRethemedFactions_Kidnapped>
+  <UIRethemedFactions_KidnappedTip>{0} was kidnapped by {1}. Click for their info card.</UIRethemedFactions_KidnappedTip>
+  <UIRethemedFactions_Prisoner>Prisoner</UIRethemedFactions_Prisoner>
+  <UIRethemedFactions_Guest>Guest</UIRethemedFactions_Guest>
+  <UIRethemedFactions_HeldTip>{0}, of {1}, is with you. Click to jump to them.</UIRethemedFactions_HeldTip>
+  <UIRethemedFactions_Favor>{0} favor</UIRethemedFactions_Favor>
+  <UIRethemedFactions_TitledTip>{0}: {1}, with {2} favor from {3}. Click to jump to them.</UIRethemedFactions_TitledTip>
+  <UIRethemedFactions_QuestOffered>Offered</UIRethemedFactions_QuestOffered>
+  <UIRethemedFactions_QuestOngoing>Under way</UIRethemedFactions_QuestOngoing>
+  <UIRethemedFactions_QuestOfferedTip>Offered, not yet accepted: {0}.</UIRethemedFactions_QuestOfferedTip>
+  <UIRethemedFactions_QuestOngoingTip>Accepted and under way.</UIRethemedFactions_QuestOngoingTip>
+  <UIRethemedFactions_QuestOpenTip>Click to open it in the Quests tab.</UIRethemedFactions_QuestOpenTip>
+</LanguageData>

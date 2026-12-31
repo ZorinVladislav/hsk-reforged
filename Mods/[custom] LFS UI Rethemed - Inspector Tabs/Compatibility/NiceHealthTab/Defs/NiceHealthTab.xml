@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Nice Health Tab draws its doll through a widget, which fits whatever room it's given, so the
+        column makes one of its own and gives it what the mod's tab would. It has no doll for
+        animals and the like, as the mod's own tab doesn't. A body part hovered on the doll shows the
+        Health tab's own card for it in place of the mod's tooltips, which say the same in another style.
+    -->
+    <UIRethemed.InspectorTabs.TabColumnDef>
+        <defName>NiceHealthTab_Body</defName>
+        <mod>Andromeda.NiceHealthTab</mod>
+        <tab>RimWorld.ITab_Pawn_Health</tab>
+        <labelKey>UIRethemedInspectorTabs_Health_Body</labelKey>
+        <width>222</width>
+        <hideFor>Verse.WildManUtility.NonHumanlikeOrWildMan</hideFor>
+        <content>
+            <li>
+                <view>NiceHealthTab.DollWidget</view>
+                <fields>
+                    <li>
+                        <field>Geometry</field>
+                        <value>Rect</value>
+                    </li>
+                    <li>
+                        <field>Pawn</field>
+                        <value>Pawn</value>
+                    </li>
+                    <li>
+                        <field>ThingForMedBills</field>
+                        <value>Thing</value>
+                    </li>
+                    <li>
+                        <field>ShowBloodLoss</field>
+                        <method>RimWorld.HealthCardUtility.ShowBloodLoss</method>
+                    </li>
+                </fields>
+                <draw>NiceHealthTab.DollWidget.Draw</draw>
+                <tips>
+                    <li>NiceHealthTab.DollWidget.DrawTooltips</li>
+                </tips>
+                <hovered>Ctx.HoveredPart</hovered>
+            </li>
+        </content>
+    </UIRethemed.InspectorTabs.TabColumnDef>
+</Defs>

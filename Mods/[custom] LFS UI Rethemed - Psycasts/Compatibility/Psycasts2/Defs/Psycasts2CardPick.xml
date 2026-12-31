@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Psycasts²' card pick on enlightenment (PsycastSynergies.Window_Awakening) in the theme, read through
+  UIRethemed.Psycasts.PathPickDef with no code of Psycasts²' in this mod. The theme draws the window and
+  sets which card is picked (its "chosen" field); everything a button does is the window's own method,
+  so embracing a path, forgoing it, rerolling and choosing later work as Psycasts²' do. Every path here is
+  read from the window, except "art", read from the path a card is for, and "back", its card back's texture. Its buttons show when its own do:
+  Embrace once the card picked is face up, and Forgo beside it from Enlightenment IV; Forgo the cards
+  before a pick from IV, and keep meditating at II and III; its reroll on the title bar for a first
+  awakening, once the cards are turned; Choose later all the time.
+-->
+<Defs>
+  <UIRethemed.Psycasts.PathPickDef>
+    <defName>Psycasts2_CardPick</defName>
+    <label>enlightenment card pick</label>
+    <windowClass>PsycastSynergies.Window_Awakening</windowClass>
+    <paths>PsycastSynergies.Window_Awakening.options</paths>
+    <chosenField>chosen</chosenField>
+
+    <title>PsycastSynergies.Window_Awakening.TitleText()</title>
+    <prompt>PsycastSynergies.Window_Awakening.PromptText()</prompt>
+    <pickedKey>PS_CardSubCommitted</pickedKey>
+    <turnAllWhen>
+      <li>PsycastSynergies.Window_Awakening.RevealAll</li>
+    </turnAllWhen>
+    <turnAllKey>PS_CardSubRevealAll</turnAllKey>
+
+    <art>PsycastSynergies.PathArt.Get(this, false)</art>
+    <!-- Its card back, which also sets the cards' shape, as its own window sizes them by it. -->
+    <back>UI/CardBack</back>
+
+    <!-- Its sounds, played where the caster is, as its own window plays them. -->
+    <onTurn>
+      <li>PsycastSynergies.Window_Awakening.PlayAt(Verse.SoundDef:Psycast_Skip_Entry)</li>
+    </onTurn>
+    <onReveal>
+      <li>PsycastSynergies.Window_Awakening.PlayAt(Verse.SoundDef:Psycast_Skip_Pulse)</li>
+    </onReveal>
+    <onSwitch>
+      <li>PsycastSynergies.Window_Awakening.PlayAt(Verse.SoundDef:Psycast_Skip_Pulse)</li>
+    </onSwitch>
+
+    <buttons>
+      <li>
+        <labelKey>PS_CardChooseLater</labelKey>
+        <tipKey>PS_CardChooseLaterTip</tipKey>
+        <icon>hourglass</icon>
+        <stage>Always</stage>
+        <slot>Left</slot>
+        <call>PsycastSynergies.Window_Awakening.Close(true)</call>
+      </li>
+      <li>
+        <labelKey>PS_CardEmbrace</labelKey>
+        <labelArgs>
+          <li>PsycastSynergies.Window_Awakening.options[PsycastSynergies.Window_Awakening.chosen].LabelCap</li>
+        </labelArgs>
+        <icon>seal-check</icon>
+        <stage>AfterPick</stage>
+        <slot>Right</slot>
+        <look>Main</look>
+        <call>PsycastSynergies.Window_Awakening.Confirm()</call>
+      </li>
+      <li>
+        <labelKey>PS_CardForgo</labelKey>
+        <labelArgs>
+          <li>PsycastSynergies.Window_Awakening.ForgoPoints()</li>
+        </labelArgs>
+        <icon>hand-coins</icon>
+        <stage>AfterPick</stage>
+        <slot>Middle</slot>
+        <look>Option</look>
+        <numbers>
+          <li>
+            <path>PsycastSynergies.Window_Awakening.tier</path>
+            <min>4</min>
+          </li>
+        </numbers>
+        <call>PsycastSynergies.Window_Awakening.ForgoForPoints()</call>
+      </li>
+      <li>
+        <labelKey>PS_CardForgoAll</labelKey>
+        <labelArgs>
+          <li>PsycastSynergies.Window_Awakening.ForgoPoints()</li>
+        </labelArgs>
+        <icon>hand-coins</icon>
+        <stage>BeforePick</stage>
+        <slot>Middle</slot>
+        <look>Option</look>
+        <numbers>
+          <li>
+            <path>PsycastSynergies.Window_Awakening.tier</path>
+            <min>4</min>
+          </li>
+        </numbers>
+        <call>PsycastSynergies.Window_Awakening.ForgoForPoints()</call>
+      </li>
+      <li>
+        <labelKey>PS_CardReroll</labelKey>
+        <icon>arrow-clockwise</icon>
+        <stage>BeforePick</stage>
+        <slot>Middle</slot>
+        <look>Option</look>
+        <numbers>
+          <li>
+            <path>PsycastSynergies.Window_Awakening.tier</path>
+            <min>2</min>
+            <max>3</max>
+          </li>
+        </numbers>
+        <call>PsycastSynergies.Window_Awakening.DeferReroll()</call>
+      </li>
+      <li>
+        <labelKey>PS_CardRedeal</labelKey>
+        <tipKey>PS_CardRedealTip</tipKey>
+        <icon>arrow-clockwise</icon>
+        <stage>Settled</stage>
+        <place>TitleBar</place>
+        <look>Option</look>
+        <showWhen>
+          <li>!PsycastSynergies.Window_Awakening.redealt</li>
+          <li>PsycastSynergies.Window_Awakening.RedealAllowed</li>
+        </showWhen>
+        <numbers>
+          <li>
+            <path>PsycastSynergies.Window_Awakening.tier</path>
+            <max>1</max>
+          </li>
+        </numbers>
+        <call>PsycastSynergies.Window_Awakening.Redeal()</call>
+      </li>
+    </buttons>
+  </UIRethemed.Psycasts.PathPickDef>
+</Defs>

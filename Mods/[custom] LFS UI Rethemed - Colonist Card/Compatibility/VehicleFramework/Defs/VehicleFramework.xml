@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    A card for Vehicle Framework's vehicles (Vanilla Vehicles Expanded's and every other mod's
+    built on it), in XML alone. This folder is loaded only while Vehicle Framework is active
+    (LoadFolders.xml), and it's how any mod can card its own things.
+
+    The kind covers what's a Vehicles.VehiclePawn (thingClasses). A vehicle is a pawn, so its
+    card keeps the pawn's head, with its own icon in the slot (iconInSlot) and without the age
+    tag, the allowed area or the status bar (hide); the layout goes under the head. Each block
+    reads the vehicle by member path (Block_Member): "Namespace.Type.member.member", with "(this)"
+    for the vehicle or "(Namespace.DefType:defName)" for a def as a method's argument.
+  -->
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Vehicle</defName>
+    <label>vehicle</label>
+    <description>A vehicle from Vehicle Framework, Vanilla Vehicles Expanded or another mod built on it.</description>
+    <icon>gas-pump</icon>
+    <thingClasses>
+      <li>Vehicles.VehiclePawn</li>
+    </thingClasses>
+    <pawns>true</pawns>
+    <iconInSlot>true</iconInSlot>
+    <hide>
+      <li>Age</li>
+      <li>Area</li>
+      <li>StatusBar</li>
+    </hide>
+    <priority>200</priority>
+    <order>125</order>
+    <layout>
+      <li><cells><li>VehicleStatus</li><li>VehicleHealth*2</li><li>VehicleCrew</li></cells></li>
+      <li><cells><li>VehicleFuel*2</li><li>VehicleCargo*2</li></cells></li>
+      <li><cells><li>VehicleSpeed</li><li>VehicleMass</li></cells></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <!--
+    The vehicle in the slot as Vehicle Framework draws it in its own windows (the caravan and
+    upgrade tabs, the painter): side on, in this vehicle's own paint and pattern, with its turrets
+    and overlays, where its plain icon is a white top-down picture. A request made from the vehicle
+    (BlitRequest.For takes a VehiclePawn, so other pawns are left alone), drawn straight, on 1.6
+    and 1.7 alike: 1.7's portraits cache one picture a def, in its default paint, so they'd show
+    neither this vehicle's colours nor survive a repaint.
+  -->
+  <UIRethemed.ColonistCard.CardPortraitDef>
+    <defName>VehicleFramework_Portrait</defName>
+    <mod>SmashPhil.VehicleFramework</mod>
+    <portrait>Vehicles.Rendering.BlitRequest.For</portrait>
+    <draw>Vehicles.Rendering.VehicleGui.DrawVehicleOnGUI</draw>
+  </UIRethemed.ColonistCard.CardPortraitDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>VehicleStatus</defName>
+    <label>status</label>
+    <description>Whether the vehicle's engine is running, in red when it can't move.</description>
+    <icon>lightning</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>Vehicles.VehiclePawn.Drafted</value>
+    <style>YesNo</style>
+    <yesText>Engine on</yesText>
+    <noText>Engine off</noText>
+    <yesColor>(44, 172, 65)</yesColor>
+    <noColor>(138, 138, 138)</noColor>
+    <warn>!Vehicles.VehiclePawn.CanMoveFinal</warn>
+    <warnText>Can't move</warnText>
+    <kinds><li>Vehicle</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>VehicleHealth</defName>
+    <label>health</label>
+    <description>The vehicle's health over all its components.</description>
+    <icon>heart</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>Vehicles.VehiclePawn.statHandler.HealthPercent</value>
+    <style>Percent</style>
+    <bar>true</bar>
+    <colorBy>Level</colorBy>
+    <kinds><li>Vehicle</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>VehicleCrew</defName>
+    <label>crew</label>
+    <description>Who's aboard against its seats, in red while it hasn't the crew it needs to move.</description>
+    <icon>person</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>Vehicles.VehiclePawn.AllPawnsAboard.Count</value>
+    <mostOf>Vehicles.VehiclePawn.TotalSeats</mostOf>
+    <style>Ratio</style>
+    <format>0</format>
+    <bar>true</bar>
+    <color>(44, 172, 65)</color>
+    <warn>!Vehicles.VehiclePawn.CanMoveWithOperators</warn>
+    <warnText>It hasn't the crew it needs to move.</warnText>
+    <kinds><li>Vehicle</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>VehicleFuel</defName>
+    <label>fuel</label>
+    <description>The vehicle's fuel, or its charge for an electric one, against its tank.</description>
+    <icon>gas-pump</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>Vehicles.VehiclePawn.CompFueledTravel.Fuel</value>
+    <mostOf>Vehicles.VehiclePawn.CompFueledTravel.FuelCapacity</mostOf>
+    <style>Ratio</style>
+    <format>0.#</format>
+    <bar>true</bar>
+    <colorBy>Level</colorBy>
+    <kinds><li>Vehicle</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>VehicleCargo</defName>
+    <label>cargo</label>
+    <description>What the vehicle carries against its cargo capacity.</description>
+    <icon>package</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>RimWorld.MassUtility.InventoryMass(this)</value>
+    <mostOf>Vehicles.VehiclePawn.GetStatValue(Vehicles.VehicleStatDef:CargoCapacity)</mostOf>
+    <style>Ratio</style>
+    <format>0.#</format>
+    <unit>kg</unit>
+    <bar>true</bar>
+    <colorBy>Load</colorBy>
+    <kinds><li>Vehicle</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>VehicleSpeed</defName>
+    <label>speed</label>
+    <description>The vehicle's move speed, in cells a second.</description>
+    <icon>gauge</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>Vehicles.VehiclePawn.GetStatValue(Vehicles.VehicleStatDef:MoveSpeed)</value>
+    <format>0.0</format>
+    <unit>c/s</unit>
+    <kinds><li>Vehicle</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>VehicleMass</defName>
+    <label>mass</label>
+    <description>The vehicle's own mass.</description>
+    <icon>scales</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>Vehicles.VehiclePawn.GetStatValue(Vehicles.VehicleStatDef:Mass)</value>
+    <format>0</format>
+    <unit>kg</unit>
+    <kinds><li>Vehicle</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+</Defs>

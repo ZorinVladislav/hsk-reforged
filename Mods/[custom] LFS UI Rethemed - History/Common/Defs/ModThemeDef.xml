@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - History's tab on UI Rethemed - Core's settings page. On it, players can give the
+  History tab colours of its own for any of the theme's colours (no <coreColors>, so all of them),
+  pick the colours below, which the theme has none of, and give the parts under <patterns> a
+  pattern of their own.
+
+  The colours below each mean one thing (a kind of wealth, a graph's line, a side in a fight), so
+  they're RRGGBB rather than following the palette: no palette turns the creatures' line the
+  colonists' colour. What's good, at a cost or bad on the Combat page (a victory, an attacker
+  fled, a colonist lost) is the theme's green, yellow and red, which this tab can change for the
+  History tab alone. The mod reads these by <key> (HistoryColors in its code), so another mod can
+  patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedHistory_Theme</defName>
+    <label>history</label>
+    <description>The History tab: its graphs, wealth, archive, threats and statistics.</description>
+    <mod>LazyFridayStudio.UIRethemed.History</mod>
+    <icon>book-open</icon>
+    <order>40</order>
+    <colors>
+      <li>
+        <key>items</key>
+        <label>items</label>
+        <description>Items: their share on the Wealth page (the summary, the columns, the ring and the list), their line on the Graphs page and their row in the statistics.</description>
+        <group>Kinds of wealth</group>
+        <color>F5C48A</color>
+      </li>
+      <li>
+        <key>buildings</key>
+        <label>buildings</label>
+        <description>Buildings: their share on the Wealth page (the summary, the columns, the ring and the list), their line on the Graphs page and their row in the statistics.</description>
+        <group>Kinds of wealth</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>floors</key>
+        <label>floors</label>
+        <description>Floors: their share on the Wealth page (the summary, the columns, the ring and the list), and their row in the statistics.</description>
+        <group>Kinds of wealth</group>
+        <color>C9B8F0</color>
+      </li>
+      <li>
+        <key>creatures</key>
+        <label>creatures</label>
+        <description>Colonists, animals and mechs: their share on the Wealth page (the summary, the columns, the ring and the list), their line on the Graphs page and their row in the statistics.</description>
+        <group>Kinds of wealth</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>totalWealth</key>
+        <label>total wealth</label>
+        <description>The colony's total wealth, on the Graphs page.</description>
+        <group>Graph lines</group>
+        <color>CBD3DC</color>
+      </li>
+      <li>
+        <key>colonists</key>
+        <label>colonists</label>
+        <description>How many free colonists there are, on the Graphs page.</description>
+        <group>Graph lines</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>mood</key>
+        <label>mood</label>
+        <description>The colonists' mood, on the Graphs page.</description>
+        <group>Graph lines</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>prisoners</key>
+        <label>prisoners</label>
+        <description>How many prisoners there are, on the Graphs page.</description>
+        <group>Graph lines</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>threats</key>
+        <label>threats</label>
+        <description>Threats faced, on the Enemy aggression graph.</description>
+        <group>Graph lines</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>enemiesKilled</key>
+        <label>attackers killed</label>
+        <description>Attackers killed, on the Enemy aggression graph.</description>
+        <group>Graph lines</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>colonistsLost</key>
+        <label>colonists lost</label>
+        <description>Colonists lost to threats, on the Enemy aggression graph.</description>
+        <group>Graph lines</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>colony</key>
+        <label>your colony</label>
+        <description>Your side on the Combat page (its emblem, its numbers and its share of each bar) while the colony has no ideoligion; with one, your side takes the ideoligion's colour.</description>
+        <group>Combat</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>creatureAttackers</key>
+        <label>creatures</label>
+        <description>The attackers' side on the Combat page when they have no faction to take a colour from, as a manhunter pack hasn't.</description>
+        <group>Combat</group>
+        <color>FFF693</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the History tab's title bar.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>mvp</key>
+        <label>MVP portrait</label>
+        <description>The pattern behind the MVP's portrait in a threat's report on the Combat page.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

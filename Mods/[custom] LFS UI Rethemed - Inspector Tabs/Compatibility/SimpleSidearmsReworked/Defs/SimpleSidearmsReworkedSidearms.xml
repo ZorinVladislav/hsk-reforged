@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Simple Sidearms - Reworked: Dreadarm's rework of Simple Sidearms. Pawns carry extra weapons
+        in their inventory and swap them in when needed, as with the original.
+    -->
+    <UIRethemed.InspectorTabs.SidearmsDef>
+        <defName>SimpleSidearmsReworked</defName>
+        <label>sidearm</label>
+        <mod>Dreadarm.SimpleSidearms</mod>
+        <sidearmsIn>Inventory</sidearmsIn>
+    </UIRethemed.InspectorTabs.SidearmsDef>
+</Defs>

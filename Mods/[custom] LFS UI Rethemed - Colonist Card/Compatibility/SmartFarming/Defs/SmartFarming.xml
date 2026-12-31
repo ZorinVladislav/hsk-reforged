@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Smart Farming's forecasts for a growing zone, as blocks players can put on the growing zone's
+    card (the card layouts editor), in XML alone. This folder is loaded only while Smart Farming is
+    active (LoadFolders.xml). They're the numbers behind the lines Smart Farming adds to the zone's
+    info text, read where it keeps them: its map's component by the map's ID, then the zone's data by
+    the zone's ID (Block_Member's member paths, with a dictionary read at a key in square brackets).
+    A zone it hasn't worked out yet shows none of them.
+
+    The zone's average fertility is the card's own fertility block, so only the weakest is here.
+    The days of food its nutrition is worth stays in the info text: Smart Farming works it out from
+    the whole colony's hunger, which is too costly to read every frame.
+  -->
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>SmartFarming_WeakestFertility</defName>
+    <label>weakest fertility</label>
+    <description>The least fertile soil in the zone, from Smart Farming. The crop grows slowest there.</description>
+    <icon>shovel</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>SmartFarming.Mod_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].fertilityLow</value>
+    <when>
+      <li>SmartFarming.Mod_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].fertilityAverage</li>
+    </when>
+    <style>Percent</style>
+    <bar>true</bar>
+    <colorBy>Level</colorBy>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>SmartFarming_PotentialNutrition</defName>
+    <label>potential nutrition</label>
+    <description>The nutrition the zone's crop would give at harvest, from Smart Farming.</description>
+    <icon>bowl-food</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>SmartFarming.Mod_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].nutritionYield</value>
+    <format>0.##</format>
+    <hideAtZero>true</hideAtZero>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>SmartFarming_EarliestHarvest</defName>
+    <label>earliest harvest</label>
+    <description>The first day the zone's crop can be harvested, from Smart Farming's forecast of the weather and seasons. In red when it forecasts the plants dying first. Shows until the crop is ready.</description>
+    <icon>calendar</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>SmartFarming.Mod_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].minHarvestDay</value>
+    <style>Date</style>
+    <noText>Dies first</noText>
+    <noColor>(172, 58, 44)</noColor>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+</Defs>

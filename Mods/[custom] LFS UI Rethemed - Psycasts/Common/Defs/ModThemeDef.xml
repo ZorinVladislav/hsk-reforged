@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Psycasts' tab on UI Rethemed - Core's settings page. On it, players pick the colours
+  that say how a psycast stands, the experience bar's and the points', and each path's on the passive
+  tree, and the pattern its title bars wear (under <patterns>). No <coreColors>, so the theme's own
+  colours can be picked there too.
+
+  What says what Vanilla Psycasts Expanded says is RRGGBB, the mod's own colours, so no palette changes
+  what it means (the style guide's §3). Psycasting is purple, as UI Rethemed - Gizmos has psyfocus
+  (Jake's call): the experience bar is Gizmos' psyfocus purple and swirls as its psyfocus bar does
+  (Core's UIRethemedCore_Mana), the glow round a psycast that can be unlocked is its lighter purple, a
+  line to a psycast is purple once it's learned and gray until then, and the focus types and psychic
+  stats are purple. Neural heat's stats are the orange of Gizmos' heat glow. The points name a theme
+  colour, so they follow the palette until picked.
+  Each path's colour on the passive tree is its own, after its art, so a path reads as itself under any
+  palette. A path another mod adds with no colour here has its colour read from its art as the game
+  loads, added to this tab under Other paths (PathColors.cs), so players can pick it again too. One
+  whose art can't be read follows the palette's blue (pathDefault). A mod's own shape for its path can
+  patch a colour of its own in here, as Compatibility/Hydromancer does. The star chart behind
+  the tree only decorates: its rings name a theme colour, following the palette, and the stars in the
+  space round it are white. Space itself is the panel shaded towards black, so it has no colour.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedPsycasts_Theme</defName>
+    <label>psycasts</label>
+    <description>Vanilla Psycasts Expanded's Psycasts tab, and its psyset and psyring windows.</description>
+    <mod>LazyFridayStudio.UIRethemed.Psycasts</mod>
+    <icon>brain</icon>
+    <order>60</order>
+    <colors>
+      <li>
+        <key>unlockable</key>
+        <label>can unlock</label>
+        <description>The glow round a psycast that can be unlocked now. Light purple as it comes.</description>
+        <group>Psycasts</group>
+        <color>C9A3FF</color>
+      </li>
+      <li>
+        <key>lineLearned</key>
+        <label>learned line</label>
+        <description>The line to a psycast that's learned. Purple as it comes.</description>
+        <group>Psycasts</group>
+        <color>8E5BD6</color>
+      </li>
+      <li>
+        <key>lineMissing</key>
+        <label>unlearned line</label>
+        <description>The line to a psycast that isn't learned yet. Gray as it comes.</description>
+        <group>Psycasts</group>
+        <color>808080</color>
+      </li>
+      <li>
+        <key>experience</key>
+        <label>experience</label>
+        <description>The bar filling towards the next psycaster level. Psyfocus purple as it comes.</description>
+        <group>Caster</group>
+        <color>8E5BD6</color>
+      </li>
+      <li>
+        <key>psychic</key>
+        <label>psychic</label>
+        <description>The focus types they can use, and the psychic stats' icons. Psyfocus purple as it comes.</description>
+        <group>Caster</group>
+        <color>8E5BD6</color>
+      </li>
+      <li>
+        <key>heat</key>
+        <label>neural heat</label>
+        <description>The neural heat stats' icons. The orange of a heat bar's glow as it comes.</description>
+        <group>Caster</group>
+        <color>FF7A33</color>
+      </li>
+      <li>
+        <key>points</key>
+        <label>points</label>
+        <description>The star on the points there are to spend.</description>
+        <group>Caster</group>
+        <color>Yellow</color>
+      </li>
+      <li>
+        <key>pathEmpath</key>
+        <label>empath</label>
+        <description>The Empath path on the passive tree, the heart.</description>
+        <group>Paths</group>
+        <color>D0608A</color>
+      </li>
+      <li>
+        <key>pathSkipmaster</key>
+        <label>skipmaster</label>
+        <description>The Skipmaster path on the passive tree, the portal.</description>
+        <group>Paths</group>
+        <color>2E9C9C</color>
+      </li>
+      <li>
+        <key>pathConflagrator</key>
+        <label>conflagrator</label>
+        <description>The Conflagrator path on the passive tree, the flame.</description>
+        <group>Paths</group>
+        <color>E07B2E</color>
+      </li>
+      <li>
+        <key>pathProtector</key>
+        <label>protector</label>
+        <description>The Protector path on the passive tree, the shield.</description>
+        <group>Paths</group>
+        <color>9AA7B5</color>
+      </li>
+      <li>
+        <key>pathWarlord</key>
+        <label>warlord</label>
+        <description>The Warlord path on the passive tree, the sword.</description>
+        <group>Paths</group>
+        <color>C2452D</color>
+      </li>
+      <li>
+        <key>pathChronopath</key>
+        <label>chronopath</label>
+        <description>The Chronopath path on the passive tree, the hourglass.</description>
+        <group>Paths</group>
+        <color>D4A63A</color>
+      </li>
+      <li>
+        <key>pathArchotechist</key>
+        <label>archotechist</label>
+        <description>The Archotechist path on the passive tree, the ring.</description>
+        <group>Paths</group>
+        <color>C7CDD3</color>
+      </li>
+      <li>
+        <key>pathNecropath</key>
+        <label>necropath</label>
+        <description>The Necropath path on the passive tree, the skull.</description>
+        <group>Paths</group>
+        <color>B5A98F</color>
+      </li>
+      <li>
+        <key>pathStaticlord</key>
+        <label>staticlord</label>
+        <description>The Staticlord path on the passive tree, the bolt.</description>
+        <group>Paths</group>
+        <color>3BB5D6</color>
+      </li>
+      <li>
+        <key>pathArchon</key>
+        <label>archon</label>
+        <description>The Archon path on the passive tree, the crown.</description>
+        <group>Paths</group>
+        <color>B5A845</color>
+      </li>
+      <li>
+        <key>pathFrostshaper</key>
+        <label>frostshaper</label>
+        <description>The Frostshaper path on the passive tree, the ice crystal.</description>
+        <group>Paths</group>
+        <color>A9D6E5</color>
+      </li>
+      <li>
+        <key>pathWildspeaker</key>
+        <label>wildspeaker</label>
+        <description>The Wildspeaker path on the passive tree, the leaf.</description>
+        <group>Paths</group>
+        <color>4CA64C</color>
+      </li>
+      <li>
+        <key>pathHarmonist</key>
+        <label>harmonist</label>
+        <description>The Harmonist path on the passive tree, the scales.</description>
+        <group>Paths</group>
+        <color>C8505F</color>
+      </li>
+      <li>
+        <key>pathTechnomancer</key>
+        <label>technomancer</label>
+        <description>The Technomancer path on the passive tree, the gear.</description>
+        <group>Paths</group>
+        <color>D69A3A</color>
+      </li>
+      <li>
+        <key>pathNightstalker</key>
+        <label>nightstalker</label>
+        <description>The Nightstalker path on the passive tree, the eye.</description>
+        <group>Paths</group>
+        <color>5B5FD1</color>
+      </li>
+      <li>
+        <key>pathDefault</key>
+        <label>unread art</label>
+        <description>A path from another mod whose art couldn't be read for its colour.</description>
+        <group>Paths</group>
+        <color>Blue</color>
+      </li>
+      <li>
+        <key>stars</key>
+        <label>stars</label>
+        <description>The stars in the space round the passive tree, and the ones shooting across it.</description>
+        <group>Tree</group>
+        <color>FFFFFF</color>
+      </li>
+      <li>
+        <key>chart</key>
+        <label>star chart</label>
+        <description>The frame and ticks round the passive tree.</description>
+        <group>Tree</group>
+        <color>Gray</color>
+      </li>
+    </colors>
+    <!-- The parts that can wear a pattern of their own. With no <pattern>, they wear the theme's until
+         the player picks one. The mod reads them by <key>. -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Psycasts tab's title bar, and on its psyset and psyring windows'.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

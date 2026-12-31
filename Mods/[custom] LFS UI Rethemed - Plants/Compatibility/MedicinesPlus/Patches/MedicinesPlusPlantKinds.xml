@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Medicines+'s plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <!-- The crimson bulb goes into its stronger medicines, the thorn weed's needle numbs pain. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Medicine"]/plants</xpath>
+        <value>
+            <li>PlantCrimsonBulb</li>
+            <li>PlantThornWeed</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Drugs"]/plants</xpath>
+        <value>
+            <li>PlantPapaver</li>
+            <li>PlantPeyote</li>
+        </value>
+    </Operation>
+</Patch>

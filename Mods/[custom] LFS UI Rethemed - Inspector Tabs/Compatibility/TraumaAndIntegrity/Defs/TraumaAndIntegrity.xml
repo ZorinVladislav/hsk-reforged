@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Trauma and Integrity's bars, which it draws under vanilla's skill list, rebuilt as one of the
+        Bio tab's panels under the skills, as the Gear tab's bars:
+
+        - Trauma, green to red, with the pawn's state after it and its icon on the bar's square, in
+          the mod's own order: tempered, then disturbed above half, else innocent.
+        - Integrity, red to blue, between the mod's skull and the colony's faction icon.
+
+        Each bar follows the mod's settings (trauma or integrity turned off, integrity hidden) and
+        has the mod's own text on hover. The mod's own drawing in the skill list is taken off, so
+        it isn't there twice; with the Bio tab turned off in this mod's settings, it stays.
+    -->
+    <UIRethemed.InspectorTabs.BioPanelDef>
+        <defName>TraumaAndIntegrity_Bars</defName>
+        <mod>ferny.TraumaAndIntegrity</mod>
+        <labelKey>UIRethemedInspectorTabs_TraumaAndIntegrity_Title</labelKey>
+        <column>Right</column>
+        <data>TraumaAndIntegrity.Pawn_ExposeData_Patch.GetTraumaIntegrityData</data>
+        <bars>
+            <li>
+                <labelKey>TI_Trauma</labelKey>
+                <shownIf>TraumaAndIntegrity.TraumaAndIntegritySettings.enableTrauma</shownIf>
+                <value>trauma</value>
+                <low>HighlightGreen</low>
+                <high>HighlightRed</high>
+                <icon>UIRethemedCore/Phosphor/brain</icon>
+                <tipKey>TI_TraumaDesc</tipKey>
+                <states>
+                    <li>
+                        <ifTrue>tempered</ifTrue>
+                        <labelKey>TI_Tempered</labelKey>
+                        <iconMember>TraumaAndIntegrity.Startup.Tempered</iconMember>
+                        <tipKey>TI_TemperedHover</tipKey>
+                    </li>
+                    <li>
+                        <above>0.5</above>
+                        <labelKey>TI_Disturbed</labelKey>
+                        <iconMember>TraumaAndIntegrity.Startup.Disturbed</iconMember>
+                    </li>
+                    <li>
+                        <labelKey>TI_Innocent</labelKey>
+                        <iconMember>TraumaAndIntegrity.Startup.Innocent</iconMember>
+                    </li>
+                </states>
+            </li>
+            <li>
+                <labelKey>TI_Integrity</labelKey>
+                <shownIf>TraumaAndIntegrity.TraumaAndIntegritySettings.enableIntegrity</shownIf>
+                <hiddenIf>TraumaAndIntegrity.TraumaAndIntegritySettings.hideIntegrityUI</hiddenIf>
+                <value>integrity</value>
+                <low>HighlightRed</low>
+                <high>HighlightBlue</high>
+                <icon>UIRethemedCore/Phosphor/handshake</icon>
+                <lowIcon>TraumaAndIntegrity.Startup.LowIntegrity</lowIcon>
+                <highIcon>RimWorld.Faction.OfPlayer.def.FactionIcon</highIcon>
+                <tipKey>TI_IntegrityDesc</tipKey>
+            </li>
+        </bars>
+        <!-- Outside play it puts the trauma bar on the card's left side instead: left out too. -->
+        <replaces>TraumaAndIntegrity.CharacterCardUtility_DoLeftSection_Patch</replaces>
+    </UIRethemed.InspectorTabs.BioPanelDef>
+
+    <!-- Its own drawing of the bars, a postfix on vanilla's skill list, which the panel stands in for. -->
+    <UIRethemed.Core.UIModOverrideDef>
+        <defName>TraumaAndIntegrity_SkillList</defName>
+        <harmonyId>TraumaAndIntegrityMod</harmonyId>
+        <owner>UI Rethemed - Inspector Tabs</owner>
+        <what>the Bio tab's skills</what>
+        <methods>
+            <li>RimWorld.SkillUI:DrawSkillsOf</li>
+        </methods>
+        <setting>bio</setting>
+    </UIRethemed.Core.UIModOverrideDef>
+</Defs>

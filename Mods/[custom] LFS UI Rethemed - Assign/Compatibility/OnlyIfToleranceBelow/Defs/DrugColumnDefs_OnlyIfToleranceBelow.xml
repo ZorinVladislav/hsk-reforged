@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Only If 'Tolerance' Below in Drug Policy (seohyeon.onlyIfToleranceBelow), loaded only while it's
+  active (LoadFolders.xml): its "Only if tolerance below" slider as a column of the drug table, after the
+  game's, in both the list and the groups. Its own drawing of it is on the game's window, which the theme
+  draws in place of.
+
+  As it shows it: for a drug that builds a tolerance (its own list of them), while the drug is taken
+  for recreation or on a schedule, the game's "Any" at the top. Read and set through its own fields.
+  Its heading is short, as the theme's "Mood below" and "Recreation below" are, to fit over its
+  sliders; its tip is the mod's own words.
+-->
+<Defs>
+
+  <UIRethemed.Assign.DrugColumnDef>
+    <defName>UIRethemedAssign_OnlyIfToleranceBelow</defName>
+    <label>tolerance below</label>
+    <description>A colonist takes the drug only while their tolerance of its chemical is below this.</description>
+    <descriptionKey>ToleranceThresholdColumnDesc</descriptionKey>
+    <get>DrugPolicyEnhanced.ExposedPrepatcherFields:Get_OnlyIfToleranceBelow(entry)</get>
+    <set>DrugPolicyEnhanced.ExposedPrepatcherFields:Set_OnlyIfToleranceBelow(entry, value)</set>
+    <showWhen>DrugPolicyEnhanced.Patches:HasToleranceDict.item(drugName)</showWhen>
+    <whileAllowed>
+      <li>Joy</li>
+      <li>Scheduled</li>
+    </whileAllowed>
+    <min>0</min>
+    <max>1</max>
+    <step>0.01</step>
+    <anyAtMax>true</anyAtMax>
+  </UIRethemed.Assign.DrugColumnDef>
+
+</Defs>

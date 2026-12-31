@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        The options CE's tab adds to an item's menu. Each runs CE's own multiplayer wrapper, so a
+        multiplayer game stays in sync, and keeps to the same vanilla rules as CE's tab.
+    -->
+
+    <!-- The tab's own drop and consume run through CE's synced versions, as in CE's tab. -->
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_Drop</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <replaces>Drop</replaces>
+        <action>CombatExtended.ITab_Inventory.SyncedInterfaceDrop</action>
+    </UIRethemed.InspectorTabs.GearActionDef>
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_Consume</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <replaces>Consume</replaces>
+        <action>CombatExtended.ITab_Inventory.SyncedInterfaceIngest</action>
+    </UIRethemed.InspectorTabs.GearActionDef>
+
+    <!-- Equip a weapon carried in the inventory; the one held goes into the inventory. -->
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_Equip</defName>
+        <labelKey>Equip</labelKey>
+        <mod>CETeam.CombatExtended</mod>
+        <places>
+            <li>Inventory</li>
+        </places>
+        <thingComp>Verse.CompEquippable</thingComp>
+        <checks>
+            <li>Equip</li>
+        </checks>
+        <action>CombatExtended.ITab_Inventory.SyncedTrySwitchToWeapon</action>
+    </UIRethemed.InspectorTabs.GearActionDef>
+
+    <!-- Put the weapon held into the inventory. -->
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_PutAway</defName>
+        <labelKey>CE_PutAway</labelKey>
+        <mod>CETeam.CombatExtended</mod>
+        <places>
+            <li>Equipment</li>
+        </places>
+        <checks>
+            <li>Primary</li>
+            <li>Unequip</li>
+        </checks>
+        <unless>CombatExtended.Utility_Loadouts.IsItemMechanoidWeapon</unless>
+        <action>CombatExtended.ITab_Inventory.SyncedTryTransferEquipmentToContainer</action>
+    </UIRethemed.InspectorTabs.GearActionDef>
+
+    <!-- Reload worn apparel (a backpack's fuel, say) from what's in the inventory. -->
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_ReloadApparel</defName>
+        <labelKey>CE_ReloadApparel</labelKey>
+        <labelArgs>
+            <li>With</li>
+            <li>Item</li>
+        </labelArgs>
+        <mod>CETeam.CombatExtended</mod>
+        <places>
+            <li>Inventory</li>
+        </places>
+        <with>ReloadableApparel</with>
+        <checks>
+            <li>NotDrafted</li>
+        </checks>
+        <action>CombatExtended.ITab_Inventory.SyncedReloadApparel</action>
+    </UIRethemed.InspectorTabs.GearActionDef>
+
+    <!-- Drop an item and haul it to storage. -->
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_DropAndHaul</defName>
+        <labelKey>CE_DropThingHaul</labelKey>
+        <mod>CETeam.CombatExtended</mod>
+        <checks>
+            <li>Drop</li>
+        </checks>
+        <action>CombatExtended.ITab_Inventory.SyncedInterfaceDropHaul</action>
+        <icon>UI/Buttons/Drop</icon>
+    </UIRethemed.InspectorTabs.GearActionDef>
+
+    <!-- Edit the attachments of a gun built from parts. -->
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_EditAttachments</defName>
+        <label>edit attachments</label>
+        <mod>CETeam.CombatExtended</mod>
+        <places>
+            <li>Equipment</li>
+        </places>
+        <checks>
+            <li>Primary</li>
+        </checks>
+        <action>CombatExtended.Window_AttachmentsEditor</action>
+        <icon>UI/Icons/gear</icon>
+    </UIRethemed.InspectorTabs.GearActionDef>
+
+    <!-- Mechanoids can't drop their weapons, as in CE's tab. -->
+    <UIRethemed.InspectorTabs.GearStatusDef>
+        <defName>CombatExtended_MechanoidWeapon</defName>
+        <label>built in</label>
+        <description>Part of the mechanoid: it can't be dropped.</description>
+        <mod>CETeam.CombatExtended</mod>
+        <places>
+            <li>Equipment</li>
+        </places>
+        <when>CombatExtended.Utility_Loadouts.IsItemMechanoidWeapon</when>
+        <color>TextDim</color>
+        <blocksDrop>true</blocksDrop>
+    </UIRethemed.InspectorTabs.GearStatusDef>
+</Defs>

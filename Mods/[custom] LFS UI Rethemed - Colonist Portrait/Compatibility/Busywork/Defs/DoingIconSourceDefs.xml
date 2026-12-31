@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Busywork's marker for the task a colonist is on (by their job, its work type or a bill's skill,
+       as its settings pick: a pick for mining, a hoe for growing) stands in for the icon of the square
+       for what they're doing, in the square's own colour. Only for a task: downed, recovering, danger,
+       a warning and drafted keep their own icons. Busywork's own settings still decide when it has one
+       (off while drafted as it comes, and for its rules); with none, the square keeps its kind's icon. -->
+  <UIRethemed.ColonistPortrait.DoingIconSourceDef>
+    <defName>UIRethemedColonistPortrait_Busywork</defName>
+    <mark>Busywork.MarkerProvider.GetMarkerFor(this)</mark>
+    <icon>UsefulMarks.MarkerSettings.icon</icon>
+  </UIRethemed.ColonistPortrait.DoingIconSourceDef>
+
+  <!-- Its postfix on each colonist's card only draws its marker at the card's top left, which the
+       square for what they're doing now shows instead: taken off while the themed bar is on
+       (UIModOverrideDefs.xml), so it's checked, not warned about. -->
+  <UIRethemed.ColonistPortrait.BarFriendDef>
+    <defName>UIRethemedColonistPortrait_Busywork</defName>
+    <harmonyId>Andromeda.Busywork</harmonyId>
+  </UIRethemed.ColonistPortrait.BarFriendDef>
+</Defs>

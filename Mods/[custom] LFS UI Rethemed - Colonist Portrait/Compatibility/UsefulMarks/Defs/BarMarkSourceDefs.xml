@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Useful Marks' marks on a colonist, shown as status squares at the portrait's sides in their own
+       colours, its description on hover. Marks set to show only on the world map are left out. While
+       the themed name is handed to the game's pawn label, Useful Marks' own drawing of marks there is
+       turned off, so they don't show twice, and so is its title under the name: the bar shows the
+       title itself, in the theme, or not, as the player picks.
+       The portrait's own come first: a mark given only for what the card already shows on that
+       colonist is left out, as its default Drop (bleeding, on the danger strip), Disease and Toxins
+       (their squares), and Hot and Cold (heatstroke's and hypothermia's squares) would show it twice,
+       and a mark for the daily schedule's hour gives way to the square for what they're doing.
+       A condition counts only while the card shows it, so with the danger strip or the condition
+       squares turned off, or an illness the card doesn't square, the mark is back. -->
+  <UIRethemed.ColonistPortrait.BarMarkSourceDef>
+    <defName>UIRethemedColonistPortrait_UsefulMarks</defName>
+    <marks>UsefulMarks.PawnLabelCustomColors_WorldComponent.instance.ProcessMarkersFor(this)</marks>
+    <icon>UsefulMarks.MarkerSettings.icon</icon>
+    <color>UsefulMarks.MarkerSettings.GetColorFor</color>
+    <accentIcon>UsefulMarks.MarkerSettings.iconAccent</accentIcon>
+    <accentColor>UsefulMarks.MarkerSettings.GetColorAccentFor</accentColor>
+    <tip>UsefulMarks.MarkerSettings.description</tip>
+    <!-- A default mark's description is its Marker_ key's text, written out and saved in the language
+         of the moment the mark was made: shown in the player's language now. -->
+    <tipKeyPrefix>Marker_</tipKeyPrefix>
+    <hideWhen>UsefulMarks.MarkerSettings.showMode</hideWhen>
+    <hideValue>WorldOnly</hideValue>
+    <quiet>UsefulMarks.Settings.DrawMarksOnColonistBar</quiet>
+    <quietTitle>UsefulMarks.Settings.DrawTitlesOnColonistBar</quietTitle>
+    <conditions>UsefulMarks.MarkerSettings.conditions</conditions>
+    <conditionParam>UsefulMarks.MarkerConditionNode.SelectedParam</conditionParam>
+    <conditionInverted>UsefulMarks.MarkerConditionNode.Inverted</conditionInverted>
+    <shown>
+      <!-- Health: is bleeding. -->
+      <li>
+        <type>UsefulMarks.MarkerConditionHealth</type>
+        <param><li>0</li></param>
+        <by>Bleeding</by>
+      </li>
+      <!-- An illness, any or one picked. -->
+      <li>
+        <type>UsefulMarks.MarkerConditionDisease</type>
+        <by>Conditions</by>
+        <hediffs>UsefulMarks.Assets.DiseasesHighDefs</hediffs>
+      </li>
+      <!-- Toxins, any or one picked. -->
+      <li>
+        <type>UsefulMarks.MarkerConditionToxins</type>
+        <by>Conditions</by>
+        <hediffs>UsefulMarks.Assets.PoisonsHighDefs</hediffs>
+      </li>
+      <!-- Temperature: hotter than is safe, then colder than is safe. -->
+      <li>
+        <type>UsefulMarks.MarkerConditionTemperature</type>
+        <param><li>1</li></param>
+        <by>Conditions</by>
+        <hediffDefs><li>Heatstroke</li></hediffDefs>
+      </li>
+      <li>
+        <type>UsefulMarks.MarkerConditionTemperature</type>
+        <param><li>3</li></param>
+        <by>Conditions</by>
+        <hediffDefs><li>Hypothermia</li></hediffDefs>
+      </li>
+      <!-- Exact conditions the player picked. -->
+      <li>
+        <type>UsefulMarks.MarkerConditionExactHediff</type>
+        <by>Conditions</by>
+        <hediffs>UsefulMarks.MarkerConditionExactHediff.Tracking</hediffs>
+      </li>
+      <!-- The daily schedule's hour (sleep, work, recreation, anything, meditation): the square for
+           what they're doing says what they're up to, so a mark for the schedule gives way to it. -->
+      <li>
+        <type>UsefulMarks.MarkerConditionSchedule</type>
+        <by>Activity</by>
+      </li>
+    </shown>
+  </UIRethemed.ColonistPortrait.BarMarkSourceDef>
+</Defs>

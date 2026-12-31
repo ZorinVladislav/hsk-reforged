@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Commands kept in a folder, a cluster, hidden or in the player's order by their kind alone, as their
+  picture changes with what they're set to. Kept by their picture, they left their folder each time
+  they were changed.
+
+    commands     each command's full class name, "Namespace.Type" (only that class, not a subclass)
+
+  A mod's own joins with a def of the same kind. A class that isn't loaded is skipped with a warning.
+-->
+<Defs>
+
+  <UIRethemed.Gizmos.KeyByKindDef>
+    <defName>UIRethemedGizmos_GameKeyByKind</defName>
+    <commands>
+      <!-- A bed's owner: For colonists, For prisoners or For slaves. -->
+      <li>Verse.Command_SetBedOwnerType</li>
+      <!-- A growing zone's or hydroponics' plant, its picture the plant picked. -->
+      <li>Verse.Command_SetPlantToGrow</li>
+      <!-- A neural supercharger's auto use. -->
+      <li>RimWorld.Command_SetNeuralSuperchargerAutoUse</li>
+    </commands>
+  </UIRethemed.Gizmos.KeyByKindDef>
+
+</Defs>

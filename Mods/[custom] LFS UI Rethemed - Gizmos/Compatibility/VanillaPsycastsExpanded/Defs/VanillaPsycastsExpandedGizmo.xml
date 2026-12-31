@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Vanilla Psycasts Expanded puts its own psycaster gizmo (its PsychicStatusGizmo) in the game's
+       place, a copy of the game's that reads the same tracker, so it's laid out the same way in the
+       theme. Its psycasts are the Vanilla Expanded Framework's abilities, so what one would cost is
+       read from its psycast extension. Loaded only while Vanilla Psycasts Expanded is (LoadFolders.xml). -->
+
+  <UIRethemed.Gizmos.PsycasterGizmoDef>
+    <defName>UIRethemedGizmos_VPE_PsychicStatus</defName>
+    <gizmo>VanillaPsycastsExpanded.UI.PsychicStatusGizmo</gizmo>
+    <tracker>tracker</tracker>
+    <psycast>VEF.Abilities.Command_Ability.ability.def</psycast>
+    <heatCost>VanillaPsycastsExpanded.AbilityExtension_Psycast.GetEntropyUsedByPawn</heatCost>
+    <focusCost>VanillaPsycastsExpanded.AbilityExtension_Psycast.GetPsyfocusUsedByPawn</focusCost>
+  </UIRethemed.Gizmos.PsycasterGizmoDef>
+
+</Defs>

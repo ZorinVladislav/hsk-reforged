@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Vanilla Expanded Framework's shields draw gizmos of their own with their own copies of the game's
+       shield bar texture, so their energy shows the same field as the game's (Common/Defs/StatusBars.xml):
+       a shield generator's (Vanilla Furniture Expanded - Security's repulsors), and a shield worn or
+       built in with its shield bubble. Loaded only while the framework is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_VEF_ShieldBar</defName>
+    <textures>
+      <li>VEF.Apparels.Gizmo_EnergyShieldGeneratorStatus:FullShieldBarTex</li>
+      <li>VEF.Apparels.Gizmo_EnergyCompShieldStatus:FullShieldBarTex</li>
+    </textures>
+    <look>UIRethemedCore_HexField</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+</Defs>

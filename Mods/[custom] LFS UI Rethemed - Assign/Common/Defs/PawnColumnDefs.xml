@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The colonist's gender, on the Assign tab beside the ideoligion: added to the game's Assign table
+       (Patches/AssignTable.xml), so it shows and sorts with the theme on or off. -->
+  <PawnColumnDef>
+    <defName>UIRethemedAssign_Gender</defName>
+    <headerIcon>UIRethemedCore/Phosphor/gender-intersex</headerIcon>
+    <workerClass>UIRethemed.Assign.PawnColumnWorker_Gender</workerClass>
+    <headerTip>Gender</headerTip>
+    <sortable>true</sortable>
+  </PawnColumnDef>
+
+</Defs>

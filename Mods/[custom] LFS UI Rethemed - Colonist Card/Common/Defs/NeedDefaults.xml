@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Needs a pawn's needs card leaves off until the player ticks them on in the settings' "Needs
+    shown", so it starts with what matters, as RimHUD's does. Any need not listed starts shown,
+    a mod's too. A mod adds its own with a def of its own; needs that aren't loaded are passed
+    over, so other mods' needs can be named here without them.
+  -->
+  <UIRethemed.ColonistCard.NeedDefaultsDef>
+    <defName>UIRethemedColonistCard_MinorNeeds</defName>
+    <startHidden>
+      <!-- The game's: every pawn has them, and they rarely call for anything -->
+      <li>Beauty</li>
+      <li>Comfort</li>
+      <li>Outdoors</li>
+      <li>Indoors</li>
+      <li>RoomSize</li>
+      <!-- Dubs Bad Hygiene: thirst stays, as it can kill -->
+      <li>Bladder</li>
+      <li>Hygiene</li>
+      <!-- Vanilla Food Variety Expanded -->
+      <li>VCEV_FoodVariety</li>
+    </startHidden>
+  </UIRethemed.ColonistCard.NeedDefaultsDef>
+</Defs>

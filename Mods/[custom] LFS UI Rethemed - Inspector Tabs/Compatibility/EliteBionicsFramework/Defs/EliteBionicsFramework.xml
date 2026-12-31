@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Elite Bionics Framework gives each body part its own max health, so it is asked by part.
+        Calling the game's method for it instead logs an error, which sends the tab back to vanilla's.
+    -->
+    <UIRethemed.InspectorTabs.PartHealthDef>
+        <defName>EliteBionicsFramework_PartHealth</defName>
+        <mod>V1024.EBFramework</mod>
+        <maxHealth>EBF.EBFEndpoints.GetMaxHealthWithEBF</maxHealth>
+    </UIRethemed.InspectorTabs.PartHealthDef>
+</Defs>

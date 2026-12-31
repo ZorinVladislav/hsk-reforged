@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Pawn Badge's postfix on each colonist's card draws its badges 35px across, centred on the card's
+       corners, over the themed card and its side squares; the badges show as side squares instead
+       (BarMarkSourceDefs.xml). Only that patch comes off: its Badges tab and settings carry on. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedColonistPortrait_Override_PawnBadge</defName>
+    <harmonyId>SaucyPigeon.PawnBadge</harmonyId>
+    <owner>UI Rethemed - Colonist Portrait</owner>
+    <what>the colonist bar's portraits</what>
+    <setting>themedBar</setting>
+    <methods>
+      <li>RimWorld.ColonistBarColonistDrawer:DrawColonist</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

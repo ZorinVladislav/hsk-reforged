@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Everybody's Different draws a pawn's height and weight as a strip on vanilla's character card,
+        from a postfix on the tab at a fixed place, which lands on top of the themed Bio tab. They
+        show instead as a Physique card in the Bio tab's left column, in the mod's own units, with
+        its View Graph button on the card's title bar. Its strip is kept off the themed tab, and its
+        UpdateSize postfix needs nothing, as the themed tab sets its own size after it.
+    -->
+    <UIRethemed.InspectorTabs.BioPanelDef>
+        <defName>EverybodysDifferent_Physique</defName>
+        <mod>astryl.EverybodysDifferent</mod>
+        <labelKey>UIRethemedInspectorTabs_EverybodysDifferent_Physique</labelKey>
+        <column>Left</column>
+        <when>
+            <li>astryl.EverybodysDifferent.EverybodysDifferentUtil.AppliesTo</li>
+        </when>
+        <facts>
+            <li>
+                <labelKey>EBD_Height</labelKey>
+                <icon>UIRethemedCore/Phosphor/ruler</icon>
+                <color>HighlightBlue</color>
+                <value>astryl.EverybodysDifferent.EverybodysDifferentUtil.GetHeightCm</value>
+                <format>astryl.EverybodysDifferent.PhysiqueDrawer.FormatHeight</format>
+            </li>
+            <li>
+                <labelKey>EBD_Weight</labelKey>
+                <icon>UIRethemedCore/Phosphor/scales</icon>
+                <color>HighlightBlue</color>
+                <value>astryl.EverybodysDifferent.EverybodysDifferentUtil.GetWeightKg</value>
+                <format>astryl.EverybodysDifferent.PhysiqueDrawer.FormatWeight</format>
+            </li>
+        </facts>
+        <open>astryl.EverybodysDifferent.Window_PhysiqueGraph</open>
+        <openKey>EBD_ViewGraph</openKey>
+        <openTipKey>EBD_ViewGraphTip</openTipKey>
+        <openIcon>UIRethemedCore/Phosphor/chart-line-up</openIcon>
+        <replacesPatches>
+            <li>astryl.EverybodysDifferent.Patch_ITab_Pawn_Character_FillTab.Postfix</li>
+        </replacesPatches>
+    </UIRethemed.InspectorTabs.BioPanelDef>
+</Defs>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Vanilla Skills Expanded's button that opens its expertise menu, on the Bio tab's title bar
+        beside the gear. While nothing can be picked it's VSE's own star. While the pawn has an
+        expertise ready to pick, as VSE's own "Colonist can gain expertise" alert says, it turns
+        into a gold star, glowing and sparkling. VSE's code still opens the menu.
+    -->
+    <UIRethemed.InspectorTabs.BioButtonDef>
+        <defName>VanillaSkillsExpanded_ExpertiseButton</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <button>UI/Icon_OpenExpertisePanel</button>
+        <readyAlert>VSE.Expertise.Alert_ExpertiseAvailable</readyAlert>
+        <readyColor>(255, 243, 99)</readyColor> <!-- the gold of VSE's expertise star -->
+        <readyLabelKey>VSE.ExpertiseAvailable</readyLabelKey>
+        <description>Opens the menu to pick one.</description>
+    </UIRethemed.InspectorTabs.BioButtonDef>
+</Defs>

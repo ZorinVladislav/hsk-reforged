@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Drag-Sorting draws a gizmo grid of its own in place of the game's, which every row of the layout is
+       drawn by, so the rows landed on each other. It stands aside only while the layout draws: the
+       Architect's gizmos, and the selection's with Folders and sizes off, are still its own. Loaded only
+       while Drag-Sorting is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.OwnGridDef>
+    <defName>UIRethemedGizmos_DragSortingGrid</defName>
+    <packageId>ferny.DragSorting</packageId>
+  </UIRethemed.Gizmos.OwnGridDef>
+
+</Defs>

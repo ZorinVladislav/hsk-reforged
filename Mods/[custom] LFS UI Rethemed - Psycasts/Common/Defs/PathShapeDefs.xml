@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The shape each of Vanilla Psycasts Expanded's paths takes on the passive tree, after the emblem in
+  the middle of its art: the fire path a flame, the frost path an ice crystal, and so on.
+
+  Units are shape units, about a psycast's width and a bit: x runs across (right is +), y runs out
+  from the tree's middle (up is +, away from the centre). A path's gate sits below y 0.
+
+  Only a psycast's requirements join it to another. Each line between two psycasts is one the game
+  asks for, so the tree reads as the game's own tab does. The picture is drawn round them: keep its
+  lines well clear of every psycast (0.65 or more) and off the requirements' lines, and leave its foot
+  open where the lines come in from the gate. Any of it nearer a psycast than that is left out, and
+  any of it a requirement's line crosses is broken where the line passes.
+
+  nodes    Where each psycast goes: "<ability defName>: x, y". A path whose psycasts aren't all here
+           is laid out as one with no shape (below).
+  links    Optional points a requirement's line passes through: "<needed> > <psycast>: x,y x,y".
+           Every requirement on the path gets a solid line; these only bend it, a bead at each.
+  strokes  Lines of the picture, through the points given, a bead at each: "x,y x,y ...".
+           Words before a colon change one: "loop: ..." closes it, "sharp: ..." runs straight
+           between its points, "smooth: ..." curves through them, "plain: ..." has no beads.
+  circles  Circles, beads spaced round any with a radius of 1 or more: "x, y, radius".
+  smooth   false runs every line straight between its points, links and strokes alike, unless a
+           stroke says smooth. Lines curve through their points as it comes.
+  colorKey The path's colour in the mod's ModThemeDef, so players pick it in Core's settings.
+           Optional: left out, or naming no colour there, the colour is read from the path's art.
+
+  A path with no shape here is shaped for it as the game loads: its psycasts where its own tab puts
+  them, a row for each level out from the gate, the lines its requirements, in a circle, coloured
+  after its art. So every path another mod adds shows on the tree as it comes.
+
+  Another mod's path gets a shape of its own the same way, with a PathShapeDef naming its path, and
+  then that's used instead. Compatibility/Hydromancer is the example: its shape in Defs, a colour of
+  its own patched into the mod's ModThemeDef in Patches, loaded only with its mod by LoadFolders.xml.
+  A mod can ship a shape for its own paths too, in a folder its LoadFolders.xml loads only with this
+  mod (IfModActive="LazyFridayStudio.UIRethemed.Psycasts"), as the game can't load the def without
+  it. The last one loaded for a path wins, so a mod can replace one of these.
+-->
+<Defs>
+
+  <!-- Conflagrator: a flame round the three runs of fire, its tip licking out. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Conflagrator</defName>
+    <path>VPE_Conflagrator</path>
+    <colorKey>pathConflagrator</colorKey>
+    <nodes>
+      <li>VPE_Flameball: 0, 0.1</li>
+      <li>VPE_SelfExplosion: 0, 1.15</li>
+      <li>VPE_Explosion: -1.6, 1.6</li>
+      <li>VPE_FireShield: -0.75, 2.65</li>
+      <li>VPE_BreatheFlame: 1.6, 1.6</li>
+      <li>VPE_EyeBlast: -1.85, 3.35</li>
+      <li>VPE_QuenchFlames: 0.05, 4.05</li>
+      <li>VPE_MeteorShower: 1.8, 3.3</li>
+      <li>VPE_FireBeam: -0.95, 4.95</li>
+      <li>VPE_FlameTornado: 1.2, 4.75</li>
+    </nodes>
+    <links>
+      <li>VPE_Explosion > VPE_EyeBlast: -1.95,2.45</li>
+      <li>VPE_BreatheFlame > VPE_MeteorShower: 1.95,2.4</li>
+      <li>VPE_EyeBlast > VPE_FireBeam: -1.55,4.3</li>
+      <li>VPE_MeteorShower > VPE_FlameTornado: 1.6,4.15</li>
+      <li>VPE_SelfExplosion > VPE_FireShield: -0.65,1.75</li>
+      <li>VPE_FireShield > VPE_QuenchFlames: -0.6,3.5</li>
+    </links>
+    <strokes>
+      <li>-0.7,-0.45 -1.75,0.35 -2.5,1.65 -2.65,3.05 -2.3,4.35 -1.75,5.35 -0.95,6.05 -0.3,6.65 0.25,7.45</li>
+      <li>0.7,-0.45 1.75,0.35 2.5,1.65 2.7,3.0 2.45,4.3 1.95,5.4 1.3,6.1 0.7,6.6 0.25,7.45</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Frostshaper: an ice crystal, a hexagon round its psycasts with a point off each corner, open at
+       its foot, the blizzard at its heart. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Frostshaper</defName>
+    <path>VPE_Frostshaper</path>
+    <colorKey>pathFrostshaper</colorKey>
+    <smooth>false</smooth>
+    <nodes>
+      <li>VPE_IceSpike: 0, 0.5</li>
+      <li>VPE_IceBreath: -1.08, 1.125</li>
+      <li>VPE_IceShield: 1.08, 1.125</li>
+      <li>VPE_FrostRay: -1.08, 2.375</li>
+      <li>VPE_IceCrystal: 1.08, 2.375</li>
+      <li>VPE_ColdZone: -2.17, 1.75</li>
+      <li>VPE_SnapFreeze: 2.17, 1.75</li>
+      <li>VPE_Blizzard: 0, 3.0</li>
+      <li>VPE_IceWall: 0, 4.25</li>
+      <li>VPE_IceBlock: 0, 5.5</li>
+    </nodes>
+    <links>
+      <li>VPE_ColdZone > VPE_IceBlock: -2.17,4.25</li>
+      <li>VPE_SnapFreeze > VPE_IceBlock: 2.17,4.25</li>
+    </links>
+    <strokes>
+      <li>-1.62,0.58 -2.87,1.3 -2.87,4.7 0,6.35 2.87,4.7 2.87,1.3 1.62,0.58</li>
+      <li>plain: -2.87,1.3 -3.25,1.08</li>
+      <li>plain: -2.87,4.7 -3.25,4.92</li>
+      <li>plain: 0,6.35 0,6.8</li>
+      <li>plain: 2.87,4.7 3.25,4.92</li>
+      <li>plain: 2.87,1.3 3.25,1.08</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Staticlord: a lightning bolt striking out through a ring. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Staticlord</defName>
+    <path>VPE_Staticlord</path>
+    <colorKey>pathStaticlord</colorKey>
+    <smooth>false</smooth>
+    <nodes>
+      <li>VPE_Bolt: 0.95, 0.3</li>
+      <li>VPE_ChainBolt: -0.8, 2.35</li>
+      <li>VPE_Thunderbolt: -2.3, 1.55</li>
+      <li>VPE_StaticAura: -2.2, 3.4</li>
+      <li>VPE_Recharge: 0.85, 2.8</li>
+      <li>VPE_BallLightning: 2.3, 1.8</li>
+      <li>VPE_StaticPulse: 2.25, 3.7</li>
+      <li>VPE_Vortex: -0.05, 4.45</li>
+      <li>VPE_Hurricane: 1.45, 5.3</li>
+      <li>VPE_Flashstorm: -0.8, 6.05</li>
+    </nodes>
+    <links>
+      <li>VPE_ChainBolt > VPE_Thunderbolt: -1.5,2.1</li>
+      <li>VPE_ChainBolt > VPE_StaticAura: -1.6,2.55</li>
+      <li>VPE_Recharge > VPE_BallLightning: 1.65,2.55</li>
+      <li>VPE_Recharge > VPE_StaticPulse: 1.6,3.05</li>
+      <li>VPE_Vortex > VPE_Hurricane: 0.75,4.6</li>
+    </links>
+    <strokes>
+      <li>smooth: 1.794,-0.086 3.043,1.045 3.661,2.614 3.519,4.293 2.647,5.736 1.225,6.641 -0.451,6.822 -2.033,6.241 -3.193,5.019 -3.691,3.408 -3.422,1.744 -2.444,0.372 -0.958,-0.424</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Chronopath: an hourglass, its two runs pinching in at the waist, sand falling into a mound,
+       a plate at each end. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Chronopath</defName>
+    <path>VPE_Chronopath</path>
+    <colorKey>pathChronopath</colorKey>
+    <smooth>false</smooth>
+    <nodes>
+      <li>VPE_PlantTimeskip: -1.55, 0.3</li>
+      <li>VPE_TimeskipMeditation: 0, 0.3</li>
+      <li>VPE_WordofForetelling: 1.55, 0.3</li>
+      <li>VPE_CraftTimeskip: -1.2, 1.6</li>
+      <li>VPE_Age: 1.2, 1.6</li>
+      <li>VPE_SeasonTimeskip: -1.2, 4.1</li>
+      <li>VPE_RaidPause: 1.2, 4.1</li>
+      <li>VPE_TimeReversal: -1.55, 5.4</li>
+      <li>VPE_Timequake: 0, 5.4</li>
+      <li>VPE_TimeSphere: 1.55, 5.4</li>
+    </nodes>
+    <links>
+      <li>VPE_CraftTimeskip > VPE_SeasonTimeskip: -0.45,2.85</li>
+      <li>VPE_Age > VPE_RaidPause: 0.45,2.85</li>
+    </links>
+    <strokes>
+      <li>smooth: -0.6,0.95 0,1.2 0.6,0.95</li>
+      <li>plain: 0,2.3 0,3.4</li>
+      <li>smooth: -0.75,4.7 0,4.35 0.75,4.7</li>
+      <li>-2.0,-0.4 -0.55,-0.4</li>
+      <li>0.55,-0.4 2.0,-0.4</li>
+      <li>-2.0,6.1 2.0,6.1</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Empath: a heart round its two runs, point towards the middle, its vessel rising from the dip. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Empath</defName>
+    <path>VPE_Empath</path>
+    <colorKey>pathEmpath</colorKey>
+    <nodes>
+      <li>VPE_WordofJoy: 0, 0.15</li>
+      <li>VPE_WordofLove: 0, 1.45</li>
+      <li>VPE_WordofSerenity: -1.55, 1.75</li>
+      <li>VPE_WordofInspiration: 1.55, 1.75</li>
+      <li>VPE_SootheMale: -2.25, 3.55</li>
+      <li>VPE_SootheFemale: 2.25, 3.55</li>
+      <li>VPE_Bliss: -1.2, 4.95</li>
+      <li>VPE_EnergyDump: 1.2, 4.95</li>
+      <li>VPE_MindWipe: 0, 4.15</li>
+      <li>VPE_ReunionFarskip: 0, 6.0</li>
+    </nodes>
+    <links>
+      <li>VPE_WordofLove > VPE_WordofSerenity: -0.8,1.75</li>
+      <li>VPE_WordofLove > VPE_WordofInspiration: 0.8,1.75</li>
+      <li>VPE_WordofSerenity > VPE_SootheMale: -2.25,2.6</li>
+      <li>VPE_WordofInspiration > VPE_SootheFemale: 2.25,2.6</li>
+      <li>VPE_SootheMale > VPE_Bliss: -2.0,4.55</li>
+      <li>VPE_SootheFemale > VPE_EnergyDump: 2.0,4.55</li>
+      <li>VPE_Bliss > VPE_MindWipe: -0.5,4.85</li>
+      <li>VPE_EnergyDump > VPE_MindWipe: 0.5,4.85</li>
+    </links>
+    <strokes>
+      <li>-0.65,-0.45 -1.6,0.7 -2.6,1.95 -3.0,3.4 -2.75,4.8 -2.05,5.7 -1.15,5.95 -0.6,5.5</li>
+      <li>0.65,-0.45 1.6,0.7 2.6,1.95 3.0,3.4 2.75,4.8 2.05,5.7 1.15,5.95 0.6,5.5</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Necropath: a horned skull, its jaw towards the middle, its eyes either side of its middle run. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Necropath</defName>
+    <path>VPE_Necropath</path>
+    <colorKey>pathNecropath</colorKey>
+    <nodes>
+      <li>VPE_WordofFear: 0, 0.2</li>
+      <li>VPE_Liferot: -1.1, 0.75</li>
+      <li>VPE_StealVitality: 1.1, 0.75</li>
+      <li>VPE_Corpsetalk: 0, 1.6</li>
+      <li>VPE_ParalysisPulse: -1.95, 2.0</li>
+      <li>VPE_Ghostwalk: 1.95, 2.0</li>
+      <li>VPE_ConsumeBodies: 0, 3.25</li>
+      <li>VPE_Deathshield: 0, 4.7</li>
+      <li>VPE_Enthrall: -2.15, 5.95</li>
+      <li>VPE_Resurrect: 2.15, 5.95</li>
+    </nodes>
+    <links>
+      <li>VPE_Deathshield > VPE_Enthrall: -0.9,4.62 -1.55,4.35 -2.35,4.55 -2.6,5.25</li>
+      <li>VPE_Deathshield > VPE_Resurrect: 0.9,4.62 1.55,4.35 2.35,4.55 2.6,5.25</li>
+    </links>
+    <strokes>
+      <li>-0.8,-0.35 -1.75,0.1 -2.6,1.3 -2.8,2.55 -2.55,3.45 -2.05,3.8</li>
+      <li>0.8,-0.35 1.75,0.1 2.6,1.3 2.8,2.55 2.55,3.45 2.05,3.8</li>
+    </strokes>
+    <circles>
+      <li>-0.98, 2.55, 0.45</li>
+      <li>0.98, 2.55, 0.45</li>
+    </circles>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Archon: a crown, three points out over its psycasts. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Archon</defName>
+    <path>VPE_Archon</path>
+    <colorKey>pathArchon</colorKey>
+    <smooth>false</smooth>
+    <nodes>
+      <li>VPE_WordofTrust: 0, 0</li>
+      <li>VPE_WordofProductivity: -1.1, 1.1</li>
+      <li>VPE_BlindingPulse: 1.1, 1.1</li>
+      <li>VPE_GroupLink: 0, 2.2</li>
+      <li>VPE_WordofAlliance: -2.2, 2.2</li>
+      <li>VPE_WordofPain: 2.2, 2.2</li>
+      <li>VPE_MindBreak: -1.1, 3.3</li>
+      <li>VPE_WordofProtection: 1.1, 3.3</li>
+      <li>VPE_DrainPsyessence: -2.2, 4.9</li>
+      <li>VPE_MassHallucination: 2.2, 4.9</li>
+    </nodes>
+    <strokes>
+      <li>-2.85,1.55 -2.85,5.0 -2.2,6.0 -1.0,4.9 0,6.2 1.0,4.9 2.2,6.0 2.85,5.0 2.85,1.55</li>
+    </strokes>
+    <circles>
+      <li>0, 6.55, 0.2</li>
+    </circles>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Harmonist: a balance in a ring, its post up the middle between the two runs, the beam across
+       the top. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Harmonist</defName>
+    <path>VPE_Harmonist</path>
+    <colorKey>pathHarmonist</colorKey>
+    <smooth>false</smooth>
+    <nodes>
+      <li>VPE_Mindcontrol: -1.3, 0.3</li>
+      <li>VPE_PsychicGuidance: 0, 0.3</li>
+      <li>VPE_TransmuteStone: 1.3, 0.3</li>
+      <li>VPE_HeatFocus: -1.05, 1.75</li>
+      <li>VPE_LuckTransfer: 1.05, 1.75</li>
+      <li>VPE_BendProbability: -2.1, 2.9</li>
+      <li>VPE_LocationSwap: 2.1, 2.9</li>
+      <li>VPE_HealthSwap: -2.1, 4.75</li>
+      <li>VPE_Transmutation: 2.1, 4.75</li>
+      <li>VPE_SkillRoll: 0, 5.4</li>
+    </nodes>
+    <links>
+      <li>VPE_HealthSwap > VPE_SkillRoll: -1.05,5.2</li>
+      <li>VPE_Transmutation > VPE_SkillRoll: 1.05,5.2</li>
+    </links>
+    <strokes>
+      <li>-0.55,1.15 0,1.15 0.55,1.15</li>
+      <li>0,1.15 0,4.2</li>
+      <li>smooth: 1.180,-0.392 2.607,0.591 3.377,2.143 3.294,3.874 2.381,5.347 0.866,6.189 -0.866,6.189 -2.381,5.347 -3.294,3.874 -3.377,2.143 -2.607,0.591 -1.180,-0.392</li>
+    </strokes>
+    <circles>
+      <li>0, 4.45, 0.25</li>
+    </circles>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Technomancer: a gear, its teeth round the rim, its hub a hexagon. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Technomancer</defName>
+    <path>VPE_Technomancer</path>
+    <colorKey>pathTechnomancer</colorKey>
+    <nodes>
+      <li>VPE_EnchantQuality: -0.787, 0.839</li>
+      <li>VPE_Mend: 0.787, 0.839</li>
+      <li>VPE_ConjureHeatPearls: -2.161, 2.213</li>
+      <li>VPE_Power: 2.161, 2.213</li>
+      <li>VPE_Haywire: 0, 1.7</li>
+      <li>VPE_RockConstruct: -1.126, 2.35</li>
+      <li>VPE_SteelConstruct: 1.126, 2.35</li>
+      <li>VPE_CraftPsyRing: -1.126, 3.65</li>
+      <li>VPE_WordofProgress: 1.126, 3.65</li>
+      <li>VPE_ReverseEngineer: 0, 4.3</li>
+    </nodes>
+    <links>
+      <li>VPE_EnchantQuality > VPE_ConjureHeatPearls: -1.626,1.374</li>
+      <li>VPE_Mend > VPE_Power: 1.626,1.374</li>
+    </links>
+    <strokes>
+      <li>1.563,0.498 2.465,1.379 2.916,2.555 2.836,3.813 2.238,4.922 1.231,5.681 0.000,5.950 -1.231,5.681 -2.238,4.922 -2.836,3.813 -2.916,2.555 -2.465,1.379 -1.563,0.498</li>
+      <li>plain sharp: 0.411,5.921 0.326,6.384 -0.326,6.384 -0.411,5.921</li>
+      <li>plain sharp: -1.775,5.356 -2.163,5.624 -2.624,5.163 -2.356,4.775</li>
+      <li>plain sharp: -2.921,3.411 -3.384,3.326 -3.384,2.674 -2.921,2.589</li>
+      <li>plain sharp: -2.356,1.225 -2.624,0.837 -2.163,0.376 -1.775,0.644</li>
+      <li>plain sharp: 2.356,4.775 2.624,5.163 2.163,5.624 1.775,5.356</li>
+      <li>plain sharp: 2.921,2.589 3.384,2.674 3.384,3.326 2.921,3.411</li>
+      <li>plain sharp: 1.775,0.644 2.163,0.376 2.624,0.837 2.356,1.225</li>
+    </strokes>
+    <circles>
+      <li>0, 3.0, 0.45</li>
+    </circles>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Archotechist: a ring of nine, the drone at its heart and the quake at its crown, inside a ring
+       open at its foot. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Archotechist</defName>
+    <path>VPE_Archotechist</path>
+    <colorKey>pathArchotechist</colorKey>
+    <nodes>
+      <li>VPE_Burden: -0.855, 0.651</li>
+      <li>VPE_Stun: 0.855, 0.651</li>
+      <li>VPE_PsychicShock: -2.165, 1.75</li>
+      <li>VPE_NeuralHeatDump: 2.165, 1.75</li>
+      <li>VPE_Berserk: -2.462, 3.434</li>
+      <li>VPE_AggressiveHeatDump: 2.462, 3.434</li>
+      <li>VPE_BerserkPulse: -1.607, 4.915</li>
+      <li>VPE_NeuralHeatDetonation: 1.607, 4.915</li>
+      <li>VPE_Neuroquake: 0, 5.5</li>
+      <li>VPE_PsychicDrone: 0, 3.0</li>
+    </nodes>
+    <links>
+      <li>VPE_Burden > VPE_PsychicShock: -1.607,1.085</li>
+      <li>VPE_Stun > VPE_NeuralHeatDump: 1.607,1.085</li>
+      <li>VPE_PsychicShock > VPE_Berserk: -2.462,2.566</li>
+      <li>VPE_NeuralHeatDump > VPE_AggressiveHeatDump: 2.462,2.566</li>
+      <li>VPE_Berserk > VPE_BerserkPulse: -2.165,4.25</li>
+      <li>VPE_AggressiveHeatDump > VPE_NeuralHeatDetonation: 2.165,4.25</li>
+    </links>
+    <strokes>
+      <li>1.527,0.245 2.706,1.387 3.150,2.967 2.739,4.556 1.585,5.722 0.000,6.150 -1.585,5.722 -2.739,4.556 -3.150,2.967 -2.706,1.387 -1.527,0.245</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Protector: a shield round its two runs, point towards the middle, a cross on its face. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Protector</defName>
+    <path>VPE_Protector</path>
+    <colorKey>pathProtector</colorKey>
+    <smooth>false</smooth>
+    <nodes>
+      <li>VPE_Painblock: -0.75, 0.45</li>
+      <li>VPE_WordofHealing: 0.75, 0.45</li>
+      <li>VPE_Stabilize: -1.7, 1.35</li>
+      <li>VPE_WordofImmunity: 1.7, 1.35</li>
+      <li>VPE_Overshield: -2.2, 2.45</li>
+      <li>VPE_Focus: 2.2, 2.45</li>
+      <li>VPE_Skipshield: -2.2, 3.6</li>
+      <li>VPE_RegrowLimbs: 2.2, 3.6</li>
+      <li>VPE_Invisibility: 0, 3.6</li>
+      <li>VPE_GuardianSkipbarrier: 0, 5.0</li>
+    </nodes>
+    <strokes>
+      <li>-1.2,-0.05 -2.25,0.95 -2.85,2.2 -2.85,3.6</li>
+      <li>1.2,-0.05 2.25,0.95 2.85,2.2 2.85,3.6</li>
+      <li>smooth: -2.85,3.6 -2.45,4.85 -1.4,5.55 0,5.8 1.4,5.55 2.45,4.85 2.85,3.6</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Skipmaster: a portal, an oval round a spiral. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Skipmaster</defName>
+    <path>VPE_Skipmaster</path>
+    <colorKey>pathSkipmaster</colorKey>
+    <nodes>
+      <li>VPE_SolarPinhole: 0, 0.25</li>
+      <li>VPE_Chunkskip: -1.6, 1.35</li>
+      <li>VPE_Skip: 0.35, 1.7</li>
+      <li>VPE_Waterskip: 1.6, 1.35</li>
+      <li>VPE_ChaosSkip: 0, 3.0</li>
+      <li>VPE_Wallraise: -2.0, 3.55</li>
+      <li>VPE_Smokepop: -0.4, 4.45</li>
+      <li>VPE_MassChaosSkip: 2.0, 3.55</li>
+      <li>VPE_Skipdoor: 1.35, 5.2</li>
+      <li>VPE_Farskip: -0.35, 5.8</li>
+    </nodes>
+    <links>
+      <li>VPE_Chunkskip > VPE_ChaosSkip: -1.15,2.4</li>
+      <li>VPE_Waterskip > VPE_ChaosSkip: 1.25,2.4 0.85,3.3</li>
+      <li>VPE_ChaosSkip > VPE_Wallraise: -0.9,3.5</li>
+      <li>VPE_ChaosSkip > VPE_MassChaosSkip: 1.05,3.85</li>
+      <li>VPE_MassChaosSkip > VPE_Skipdoor: 1.9,4.5</li>
+      <li>VPE_Skipdoor > VPE_Farskip: 0.55,5.7</li>
+    </links>
+    <strokes>
+      <li>0.850,-0.329 1.945,0.525 2.615,1.918 2.716,3.548 2.225,5.057 1.248,6.119 0.000,6.500 -1.248,6.119 -2.225,5.057 -2.716,3.548 -2.615,1.918 -1.945,0.525 -0.850,-0.329</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Warlord: a sword, pommel towards the middle and blade out, its guard across. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Warlord</defName>
+    <path>VPE_Warlord</path>
+    <colorKey>pathWarlord</colorKey>
+    <smooth>false</smooth>
+    <nodes>
+      <li>VPE_SpeedBoost: 0, 0.15</li>
+      <li>VPE_PowerLeap: 0, 1.35</li>
+      <li>VPE_BladeFocus: -1.65, 1.35</li>
+      <li>VPE_FiringFocus: 1.65, 1.35</li>
+      <li>VPE_AdrenalineRush: 0, 2.55</li>
+      <li>VPE_ControlledFrenzy: -0.85, 3.2</li>
+      <li>VPE_Beckon: 0.85, 3.2</li>
+      <li>VPE_GuidedShot: 0, 3.85</li>
+      <li>VPE_Killskip: -0.85, 4.6</li>
+      <li>VPE_MassBeckon: 0.85, 4.6</li>
+    </nodes>
+    <strokes>
+      <li>-0.95,1.95 -1.5,2.45 -1.5,5.2 0,6.9</li>
+      <li>0.95,1.95 1.5,2.45 1.5,5.2 0,6.9</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Wildspeaker: a leaf on its stem, its psycasts its veins. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Wildspeaker</defName>
+    <path>VPE_Wildspeaker</path>
+    <colorKey>pathWildspeaker</colorKey>
+    <nodes>
+      <li>VPE_BrambleMaze: 0, 0.0</li>
+      <li>VPE_CropBurst: 0, 1.35</li>
+      <li>VPE_WordofAnimals: 0, 2.65</li>
+      <li>VPE_ManhunterPulse: -1.4, 3.1</li>
+      <li>VPE_TreeSprout: 1.4, 3.1</li>
+      <li>VPE_ShieldAnimals: -1.2, 4.5</li>
+      <li>VPE_AnimalAllies: 0, 4.1</li>
+      <li>VPE_Shrineshield: 1.2, 4.5</li>
+      <li>VPE_EssenceTransfer: -0.6, 5.5</li>
+      <li>VPE_SummonPack: 0.6, 5.5</li>
+    </nodes>
+    <strokes>
+      <li>-0.8,2.05 -1.8,2.35 -2.35,3.3 -2.2,4.6 -1.55,5.6 -0.75,6.35 0,6.9</li>
+      <li>0.8,2.05 1.8,2.35 2.35,3.3 2.2,4.6 1.55,5.6 0.75,6.35 0,6.9</li>
+    </strokes>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+  <!-- Nightstalker: an eye, its corners along the way out, a brow over it and a round pupil. -->
+  <UIRethemed.Psycasts.PathShapeDef>
+    <defName>UIRethemedPsycasts_Shape_Nightstalker</defName>
+    <path>VPE_Nightstalker</path>
+    <colorKey>pathNightstalker</colorKey>
+    <nodes>
+      <li>VPE_Darkvision: -0.9, 0.85</li>
+      <li>VPE_Darkness: 0.9, 0.85</li>
+      <li>VPE_Shadowskip: 0, 1.9</li>
+      <li>VPE_Eclipse: -2.45, 3.1</li>
+      <li>VPE_Obscure: 2.45, 3.1</li>
+      <li>VPE_ShadowFocus: -1.0, 3.3</li>
+      <li>VPE_IntensifyShadows: 1.0, 3.3</li>
+      <li>VPE_Nightstep: -1.5, 4.3</li>
+      <li>VPE_Assassinate: 1.5, 4.3</li>
+      <li>VPE_Decoy: 0, 5.8</li>
+    </nodes>
+    <links>
+      <li>VPE_Darkvision > VPE_Eclipse: -1.85,1.65</li>
+      <li>VPE_Darkness > VPE_Obscure: 1.85,1.65</li>
+      <li>VPE_Eclipse > VPE_Shadowskip: -1.2,2.3</li>
+      <li>VPE_Obscure > VPE_Shadowskip: 1.2,2.3</li>
+      <li>VPE_Eclipse > VPE_Decoy: -1.85,4.85</li>
+      <li>VPE_Obscure > VPE_Decoy: 1.85,4.85</li>
+      <li>VPE_Decoy > VPE_ShadowFocus: -0.85,4.65</li>
+      <li>VPE_Decoy > VPE_IntensifyShadows: 0.85,4.65</li>
+    </links>
+    <strokes>
+      <li>-2.95,4.3 -2.3,5.7 -1.2,6.45 0,6.65 1.2,6.45 2.3,5.7 2.95,4.3</li>
+    </strokes>
+    <circles>
+      <li>0, 3.55, 0.45</li>
+    </circles>
+  </UIRethemed.Psycasts.PathShapeDef>
+
+</Defs>

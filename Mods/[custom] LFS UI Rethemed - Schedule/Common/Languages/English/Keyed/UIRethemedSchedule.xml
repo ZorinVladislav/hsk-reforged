@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedSchedule_ModName>UI Rethemed - Schedule</UIRethemedSchedule_ModName>
+  <UIRethemedSchedule_Title>Schedule</UIRethemedSchedule_Title>
+  <UIRethemedSchedule_TabPart>The Schedule tab</UIRethemedSchedule_TabPart>
+  <UIRethemedSchedule_OpenSettingsTip>Open the settings at the window's size.</UIRethemedSchedule_OpenSettingsTip>
+  <UIRethemedSchedule_Undo>Undo</UIRethemedSchedule_Undo>
+  <UIRethemedSchedule_UndoTip>Put back the last change you made in this tab (Ctrl+Z).</UIRethemedSchedule_UndoTip>
+  <UIRethemedSchedule_UndoNothing>Nothing to undo yet. Changes you make in this tab can be put back with Ctrl+Z.</UIRethemedSchedule_UndoNothing>
+  <UIRethemedSchedule_Undone>Undone: the last change to {0}.</UIRethemedSchedule_Undone>
+
+  <!-- Activities -->
+  <UIRethemedSchedule_ActivitiesTitle>Activities</UIRethemedSchedule_ActivitiesTitle>
+  <UIRethemedSchedule_PaintingWith>Painting with</UIRethemedSchedule_PaintingWith>
+  <UIRethemedSchedule_PaintingWithTip>Painting with {0}. Click to open the activities.</UIRethemedSchedule_PaintingWithTip>
+  <UIRethemedSchedule_PaintingWithNote>Click or drag across the hours to give them {0}.</UIRethemedSchedule_PaintingWithNote>
+  <UIRethemedSchedule_PaintingRightNote>The right button gives them {0}.</UIRethemedSchedule_PaintingRightNote>
+  <UIRethemedSchedule_ManageAreasTip>Make, rename, recolour and delete the areas colonists can be kept to.</UIRethemedSchedule_ManageAreasTip>
+  <UIRethemedSchedule_ActivitiesShown>{0} of {1} shown</UIRethemedSchedule_ActivitiesShown>
+  <UIRethemedSchedule_ActivitiesNone>Every activity is hidden. Show some in the settings.</UIRethemedSchedule_ActivitiesNone>
+  <UIRethemedSchedule_Source_Game>RimWorld</UIRethemedSchedule_Source_Game>
+  <UIRethemedSchedule_Source_Other>Other mods</UIRethemedSchedule_Source_Other>
+  <UIRethemedSchedule_NewGroupName>New group</UIRethemedSchedule_NewGroupName>
+  <UIRethemedSchedule_GroupFoldTip>Click to collapse.</UIRethemedSchedule_GroupFoldTip>
+  <UIRethemedSchedule_GroupOpenTip>Click to open.</UIRethemedSchedule_GroupOpenTip>
+  <UIRethemedSchedule_GroupPickedTip>Painting with {0}. Click to open.</UIRethemedSchedule_GroupPickedTip>
+
+  <!-- Help (the button beside the gear) -->
+  <UIRethemedSchedule_Help>Help</UIRethemedSchedule_Help>
+  <UIRethemedSchedule_HelpTip>Every click, key and mark in the tab, explained.</UIRethemedSchedule_HelpTip>
+  <UIRethemedSchedule_HelpTitle>Schedule tab help</UIRethemedSchedule_HelpTitle>
+  <UIRethemedSchedule_Help_FoldTip>Click to fold or open.</UIRethemedSchedule_Help_FoldTip>
+  <UIRethemedSchedule_Help_PagePainting>Painting</UIRethemedSchedule_Help_PagePainting>
+  <UIRethemedSchedule_Help_PageColonists>Colonists</UIRethemedSchedule_Help_PageColonists>
+  <UIRethemedSchedule_Help_PageBatch>Batch changes</UIRethemedSchedule_Help_PageBatch>
+  <UIRethemedSchedule_Help_PageTemplates>Templates</UIRethemedSchedule_Help_PageTemplates>
+  <UIRethemedSchedule_Help_PageGeneral>General</UIRethemedSchedule_Help_PageGeneral>
+  <UIRethemedSchedule_Help_Controls>Clicks and keys</UIRethemedSchedule_Help_Controls>
+  <UIRethemedSchedule_Help_Marks>What you see</UIRethemedSchedule_Help_Marks>
+  <UIRethemedSchedule_Help_Sorting>Sorting</UIRethemedSchedule_Help_Sorting>
+  <UIRethemedSchedule_Help_Panels>Panels</UIRethemedSchedule_Help_Panels>
+  <UIRethemedSchedule_Help_Paint>Click or drag over hours</UIRethemedSchedule_Help_Paint>
+  <UIRethemedSchedule_Help_PaintDoes>Gives them the activity picked. Drag down the rows to paint several colonists.</UIRethemedSchedule_Help_PaintDoes>
+  <UIRethemedSchedule_Help_PaintRight>Right-click or drag</UIRethemedSchedule_Help_PaintRight>
+  <UIRethemedSchedule_Help_PaintRightDoes>Gives them Anything.</UIRethemedSchedule_Help_PaintRightDoes>
+  <UIRethemedSchedule_Help_PickActivity>Click an activity</UIRethemedSchedule_Help_PickActivity>
+  <UIRethemedSchedule_Help_PickActivityDoes>Picks it to paint with.</UIRethemedSchedule_Help_PickActivityDoes>
+  <UIRethemedSchedule_Help_GroupFold>Click a group's name</UIRethemedSchedule_Help_GroupFold>
+  <UIRethemedSchedule_Help_GroupFoldDoes>Folds it away, or opens it. It stays that way.</UIRethemedSchedule_Help_GroupFoldDoes>
+  <UIRethemedSchedule_Help_Undo>Ctrl + Z</UIRethemedSchedule_Help_Undo>
+  <UIRethemedSchedule_Help_UndoDoes>Undoes the last change. So does the undo button by the colonist count.</UIRethemedSchedule_Help_UndoDoes>
+  <UIRethemedSchedule_Help_Layout>Your own groups</UIRethemedSchedule_Help_Layout>
+  <UIRethemedSchedule_Help_LayoutDoes>Made in the mod settings, where you can also order and hide activities.</UIRethemedSchedule_Help_LayoutDoes>
+  <UIRethemedSchedule_Help_Picked>White box</UIRethemedSchedule_Help_Picked>
+  <UIRethemedSchedule_Help_PickedDoes>The activity you're painting with. A folded group holding it is boxed too.</UIRethemedSchedule_Help_PickedDoes>
+  <UIRethemedSchedule_Help_Preview>Square under the mouse</UIRethemedSchedule_Help_Preview>
+  <UIRethemedSchedule_Help_PreviewDoes>What a click would give that hour.</UIRethemedSchedule_Help_PreviewDoes>
+  <UIRethemedSchedule_Help_Blocks>Blocks</UIRethemedSchedule_Help_Blocks>
+  <UIRethemedSchedule_Help_BlocksDoes>Hours of one activity run together, named where there's room.</UIRethemedSchedule_Help_BlocksDoes>
+  <UIRethemedSchedule_Help_Locked>An hour that won't paint</UIRethemedSchedule_Help_Locked>
+  <UIRethemedSchedule_Help_LockedDoes>Another mod sets it.</UIRethemedSchedule_Help_LockedDoes>
+  <UIRethemedSchedule_Help_DayNight>Bar over the hours</UIRethemedSchedule_Help_DayNight>
+  <UIRethemedSchedule_Help_DayNightDoes>Night, twilight and day through today, and what's happening on the map.</UIRethemedSchedule_Help_DayNightDoes>
+  <UIRethemedSchedule_Help_Now>Line down the rows</UIRethemedSchedule_Help_Now>
+  <UIRethemedSchedule_Help_NowDoes>The time it is now.</UIRethemedSchedule_Help_NowDoes>
+  <UIRethemedSchedule_Help_RowClick>Click a name</UIRethemedSchedule_Help_RowClick>
+  <UIRethemedSchedule_Help_RowClickDoes>Selects just them. Clicking a selected one clears the selection.</UIRethemedSchedule_Help_RowClickDoes>
+  <UIRethemedSchedule_Help_RowCtrl>Ctrl + click</UIRethemedSchedule_Help_RowCtrl>
+  <UIRethemedSchedule_Help_RowCtrlDoes>Adds them to the selection, or takes them out.</UIRethemedSchedule_Help_RowCtrlDoes>
+  <UIRethemedSchedule_Help_RowShift>Shift + click</UIRethemedSchedule_Help_RowShift>
+  <UIRethemedSchedule_Help_RowShiftDoes>Selects everyone from the last one you clicked.</UIRethemedSchedule_Help_RowShiftDoes>
+  <UIRethemedSchedule_Help_RowDrag>Drag down the names</UIRethemedSchedule_Help_RowDrag>
+  <UIRethemedSchedule_Help_RowDragDoes>Selects everyone you pass. Hold Ctrl to add them to the selection.</UIRethemedSchedule_Help_RowDragDoes>
+  <UIRethemedSchedule_Help_RowDouble>Double-click</UIRethemedSchedule_Help_RowDouble>
+  <UIRethemedSchedule_Help_RowDoubleDoes>Goes to them on the map.</UIRethemedSchedule_Help_RowDoubleDoes>
+  <UIRethemedSchedule_Help_RowRight>Right-click a name</UIRethemedSchedule_Help_RowRight>
+  <UIRethemedSchedule_Help_RowRightDoes>Opens their menu: give a template, make one from their day, copy or paste.</UIRethemedSchedule_Help_RowRightDoes>
+  <UIRethemedSchedule_Help_CopyPaste>Copy and paste buttons</UIRethemedSchedule_Help_CopyPaste>
+  <UIRethemedSchedule_Help_CopyPasteDoes>Copy their schedule, or paste the one copied on to them.</UIRethemedSchedule_Help_CopyPasteDoes>
+  <UIRethemedSchedule_Help_AreaCell>Allowed area</UIRethemedSchedule_Help_AreaCell>
+  <UIRethemedSchedule_Help_AreaCellDoes>Picks where they may go. Drag down the rows to give it to each.</UIRethemedSchedule_Help_AreaCellDoes>
+  <UIRethemedSchedule_Help_AreaShift>Shift + click its heading</UIRethemedSchedule_Help_AreaShift>
+  <UIRethemedSchedule_Help_AreaShiftDoes>Gives everyone Home. Shift + right-click gives everyone Unrestricted.</UIRethemedSchedule_Help_AreaShiftDoes>
+  <UIRethemedSchedule_Help_ManageAreas>Manage areas</UIRethemedSchedule_Help_ManageAreas>
+  <UIRethemedSchedule_Help_ManageAreasDoes>Makes, renames, recolours and deletes areas.</UIRethemedSchedule_Help_ManageAreasDoes>
+  <UIRethemedSchedule_Help_BarGroups>Group switch on the Colonists panel</UIRethemedSchedule_Help_BarGroups>
+  <UIRethemedSchedule_Help_BarGroupsDoes>Groups the colonists by another mod's groups, such as those made on Colonist Portrait's colonist bar. Only there while that mod is loaded.</UIRethemedSchedule_Help_BarGroupsDoes>
+  <UIRethemedSchedule_Help_ColonistGroup>Click a group's heading</UIRethemedSchedule_Help_ColonistGroup>
+  <UIRethemedSchedule_Help_ColonistGroupDoes>Folds its colonists away, or opens them. Its checkbox selects everyone in it.</UIRethemedSchedule_Help_ColonistGroupDoes>
+  <UIRethemedSchedule_Help_TemplateMark>Mark by a name</UIRethemedSchedule_Help_TemplateMark>
+  <UIRethemedSchedule_Help_TemplateMarkDoes>Their day is that template's.</UIRethemedSchedule_Help_TemplateMarkDoes>
+  <UIRethemedSchedule_Help_Lighter>Lighter row</UIRethemedSchedule_Help_Lighter>
+  <UIRethemedSchedule_Help_LighterDoes>Selected on the map.</UIRethemedSchedule_Help_LighterDoes>
+  <UIRethemedSchedule_Help_NameColours>Name colours</UIRethemedSchedule_Help_NameColours>
+  <UIRethemedSchedule_Help_NameColoursDoes>Slaves and mechs in the game's colours. A hurt colonist has a health bar behind their name.</UIRethemedSchedule_Help_NameColoursDoes>
+  <UIRethemedSchedule_Help_BatchSwitch>Switch on the Colonists panel</UIRethemedSchedule_Help_BatchSwitch>
+  <UIRethemedSchedule_Help_BatchSwitchDoes>Turns the checkboxes and Batch changes on or off.</UIRethemedSchedule_Help_BatchSwitchDoes>
+  <UIRethemedSchedule_Help_BatchTick>Checkbox at a row's start</UIRethemedSchedule_Help_BatchTick>
+  <UIRethemedSchedule_Help_BatchTickDoes>Selects them. Drag down to select several, or use the heading's to select everyone.</UIRethemedSchedule_Help_BatchTickDoes>
+  <UIRethemedSchedule_Help_BatchPickAll>Select all</UIRethemedSchedule_Help_BatchPickAll>
+  <UIRethemedSchedule_Help_BatchPickAllDoes>With nobody selected, selects everyone listed.</UIRethemedSchedule_Help_BatchPickAllDoes>
+  <UIRethemedSchedule_Help_BatchRow>Paint its row</UIRethemedSchedule_Help_BatchRow>
+  <UIRethemedSchedule_Help_BatchRowDoes>Sets those hours for everyone selected.</UIRethemedSchedule_Help_BatchRowDoes>
+  <UIRethemedSchedule_Help_BatchArea>Its area</UIRethemedSchedule_Help_BatchArea>
+  <UIRethemedSchedule_Help_BatchAreaDoes>Gives everyone selected one area.</UIRethemedSchedule_Help_BatchAreaDoes>
+  <UIRethemedSchedule_Help_BatchButtons>Template and Paste</UIRethemedSchedule_Help_BatchButtons>
+  <UIRethemedSchedule_Help_BatchButtonsDoes>Give everyone selected a template or the schedule copied.</UIRethemedSchedule_Help_BatchButtonsDoes>
+  <UIRethemedSchedule_Help_BatchFold>Click its heading</UIRethemedSchedule_Help_BatchFold>
+  <UIRethemedSchedule_Help_BatchFoldDoes>Folds its row away. The buttons still work.</UIRethemedSchedule_Help_BatchFoldDoes>
+  <UIRethemedSchedule_Help_BatchClear>Clear selection button</UIRethemedSchedule_Help_BatchClear>
+  <UIRethemedSchedule_Help_BatchClearDoes>Selects no one.</UIRethemedSchedule_Help_BatchClearDoes>
+  <UIRethemedSchedule_Help_BatchDash>A dash</UIRethemedSchedule_Help_BatchDash>
+  <UIRethemedSchedule_Help_BatchDashDoes>Those selected have different activities that hour.</UIRethemedSchedule_Help_BatchDashDoes>
+  <UIRethemedSchedule_Help_BatchMixed>Mixed</UIRethemedSchedule_Help_BatchMixed>
+  <UIRethemedSchedule_Help_BatchMixedDoes>Their areas differ.</UIRethemedSchedule_Help_BatchMixedDoes>
+  <UIRethemedSchedule_Help_BatchAsk>A question first</UIRethemedSchedule_Help_BatchAsk>
+  <UIRethemedSchedule_Help_BatchAskDoes>Changing several schedules at once asks first. Undo puts them back.</UIRethemedSchedule_Help_BatchAskDoes>
+  <UIRethemedSchedule_Help_BatchNoAsk>No question first</UIRethemedSchedule_Help_BatchNoAsk>
+  <UIRethemedSchedule_Help_BatchNoAskDoes>Asking first is off in the settings. Undo puts them back.</UIRethemedSchedule_Help_BatchNoAskDoes>
+  <UIRethemedSchedule_Help_TemplateNew>Plus on the panel</UIRethemedSchedule_Help_TemplateNew>
+  <UIRethemedSchedule_Help_TemplateNewDoes>Makes a template of your own.</UIRethemedSchedule_Help_TemplateNewDoes>
+  <UIRethemedSchedule_Help_TemplateCard>Click a card</UIRethemedSchedule_Help_TemplateCard>
+  <UIRethemedSchedule_Help_TemplateCardDoes>Opens it in a window. Click it again to close it.</UIRethemedSchedule_Help_TemplateCardDoes>
+  <UIRethemedSchedule_Help_TemplateGive>Give</UIRethemedSchedule_Help_TemplateGive>
+  <UIRethemedSchedule_Help_TemplateGiveDoes>Gives its day to everyone selected.</UIRethemedSchedule_Help_TemplateGiveDoes>
+  <UIRethemedSchedule_Help_TemplateEdit>Edit, Copy and Hide</UIRethemedSchedule_Help_TemplateEdit>
+  <UIRethemedSchedule_Help_TemplateEditDoes>Change it, start a new one from it, or leave it out of the menus.</UIRethemedSchedule_Help_TemplateEditDoes>
+  <UIRethemedSchedule_Help_TemplateDelete>Delete or Reset</UIRethemedSchedule_Help_TemplateDelete>
+  <UIRethemedSchedule_Help_TemplateDeleteDoes>Deletes one of yours, or puts one that came with the mod back as it came.</UIRethemedSchedule_Help_TemplateDeleteDoes>
+  <UIRethemedSchedule_Help_TemplateFromDay>Right-click a name</UIRethemedSchedule_Help_TemplateFromDay>
+  <UIRethemedSchedule_Help_TemplateFromDayDoes>Makes a template from their day.</UIRethemedSchedule_Help_TemplateFromDayDoes>
+  <UIRethemedSchedule_Help_TemplateEditor>In the editor</UIRethemedSchedule_Help_TemplateEditor>
+  <UIRethemedSchedule_Help_TemplateEditorDoes>Pick an activity, then click or drag across the hours.</UIRethemedSchedule_Help_TemplateEditorDoes>
+  <UIRethemedSchedule_Help_TemplateStrip>Strip on a card</UIRethemedSchedule_Help_TemplateStrip>
+  <UIRethemedSchedule_Help_TemplateStripDoes>Its day.</UIRethemedSchedule_Help_TemplateStripDoes>
+  <UIRethemedSchedule_Help_TemplateCount>Number on a card</UIRethemedSchedule_Help_TemplateCount>
+  <UIRethemedSchedule_Help_TemplateCountDoes>How many colonists are on it.</UIRethemedSchedule_Help_TemplateCountDoes>
+  <UIRethemedSchedule_Help_HeadClick>Click a heading</UIRethemedSchedule_Help_HeadClick>
+  <UIRethemedSchedule_Help_HeadClickDoes>Sorts by it. Again turns it round, and a third time puts back the usual order.</UIRethemedSchedule_Help_HeadClickDoes>
+  <UIRethemedSchedule_Help_HeadRight>Right-click a heading</UIRethemedSchedule_Help_HeadRight>
+  <UIRethemedSchedule_Help_HeadRightDoes>Sorts the other way round.</UIRethemedSchedule_Help_HeadRightDoes>
+  <UIRethemedSchedule_Help_HoursSort>Click the hours' numbers</UIRethemedSchedule_Help_HoursSort>
+  <UIRethemedSchedule_Help_HoursSortDoes>Sorts by the hour work starts.</UIRethemedSchedule_Help_HoursSortDoes>
+  <UIRethemedSchedule_Help_Fold>Arrow on a side panel</UIRethemedSchedule_Help_Fold>
+  <UIRethemedSchedule_Help_FoldDoes>Folds it to a strip. Click the strip to open it.</UIRethemedSchedule_Help_FoldDoes>
+  <UIRethemedSchedule_Help_Gear>Gear</UIRethemedSchedule_Help_Gear>
+  <UIRethemedSchedule_Help_GearDoes>Opens the settings at the window's size.</UIRethemedSchedule_Help_GearDoes>
+
+  <!-- Table -->
+  <UIRethemedSchedule_ColonistsTitle>Colonists</UIRethemedSchedule_ColonistsTitle>
+  <UIRethemedSchedule_ColonistCount>{0} colonists</UIRethemedSchedule_ColonistCount>
+  <UIRethemedSchedule_ColonistCountOne>1 colonist</UIRethemedSchedule_ColonistCountOne>
+  <UIRethemedSchedule_Colonists>{0} colonists</UIRethemedSchedule_Colonists>
+  <UIRethemedSchedule_Empty>Nobody to schedule.</UIRethemedSchedule_Empty>
+  <UIRethemedSchedule_Name>Name</UIRethemedSchedule_Name>
+  <UIRethemedSchedule_Hours>Hours</UIRethemedSchedule_Hours>
+  <UIRethemedSchedule_AllowedArea>Allowed area</UIRethemedSchedule_AllowedArea>
+  <UIRethemedSchedule_SortNameTip>Sort by name, again to turn it round, and a third time for the usual order.</UIRethemedSchedule_SortNameTip>
+  <UIRethemedSchedule_SortHoursTip>Sort by the hour work starts, again to turn it round, and a third time for the usual order.</UIRethemedSchedule_SortHoursTip>
+  <UIRethemedSchedule_SortAreaTip>Sort by allowed area, again to turn it round, and a third time for the usual order.</UIRethemedSchedule_SortAreaTip>
+  <UIRethemedSchedule_SortTip>Sort by this, again to turn it round, and a third time for the usual order.</UIRethemedSchedule_SortTip>
+  <UIRethemedSchedule_RowTip>Click to select just them: Ctrl adds or drops one, Shift adds a run. Double-click to go to them, right-click for more.</UIRethemedSchedule_RowTip>
+  <UIRethemedSchedule_RowPickedTip>Click to clear the selection: Ctrl drops just this one, Shift adds a run. Double-click to go to them, right-click for more.</UIRethemedSchedule_RowPickedTip>
+  <UIRethemedSchedule_OnTemplateTip>{0}'s day is this template's.</UIRethemedSchedule_OnTemplateTip>
+  <UIRethemedSchedule_AreaFor>Allowed area for {0}</UIRethemedSchedule_AreaFor>
+  <UIRethemedSchedule_AreaTip>Click to pick another. Drag down the rows to give them this one.</UIRethemedSchedule_AreaTip>
+  <UIRethemedSchedule_Locked>Another mod sets this hour.</UIRethemedSchedule_Locked>
+  <UIRethemedSchedule_CopyButton>Copy schedule</UIRethemedSchedule_CopyButton>
+  <UIRethemedSchedule_CopyButtonTip>Copy {0}'s, to paste on to others.</UIRethemedSchedule_CopyButtonTip>
+  <UIRethemedSchedule_PasteButton>Paste schedule</UIRethemedSchedule_PasteButton>
+  <UIRethemedSchedule_PasteButtonTip>{0}'s schedule on to {1}.</UIRethemedSchedule_PasteButtonTip>
+
+  <!-- Groups from another mod (Colonist Portrait's bar groups) -->
+  <UIRethemedSchedule_GroupBy>Group by {0}</UIRethemedSchedule_GroupBy>
+  <UIRethemedSchedule_GroupsOnTip>{0}\n\nClick to list everyone together.</UIRethemedSchedule_GroupsOnTip>
+  <UIRethemedSchedule_GroupsOffTip>{0}\n\nClick to group the list by them, each group folding.</UIRethemedSchedule_GroupsOffTip>
+  <UIRethemedSchedule_GroupsManyTip>Click to choose how the colonists are grouped.</UIRethemedSchedule_GroupsManyTip>
+  <UIRethemedSchedule_GroupByMenu>Group colonists by</UIRethemedSchedule_GroupByMenu>
+  <UIRethemedSchedule_NoGroups>No groups</UIRethemedSchedule_NoGroups>
+  <UIRethemedSchedule_NoGroup>No group</UIRethemedSchedule_NoGroup>
+  <UIRethemedSchedule_UnnamedGroup>Unnamed group</UIRethemedSchedule_UnnamedGroup>
+  <UIRethemedSchedule_GroupCount>({0})</UIRethemedSchedule_GroupCount>
+  <UIRethemedSchedule_GroupUnfoldedTip>Click to fold the group away.</UIRethemedSchedule_GroupUnfoldedTip>
+  <UIRethemedSchedule_GroupFoldedTip>Click to open the group.</UIRethemedSchedule_GroupFoldedTip>
+  <UIRethemedSchedule_PickGroup>Select group</UIRethemedSchedule_PickGroup>
+  <UIRethemedSchedule_PickGroupTip>Select everyone in {0}, or no one in it if they all are.</UIRethemedSchedule_PickGroupTip>
+
+  <!-- The time of day -->
+  <UIRethemedSchedule_TimeOfDay>Time of day</UIRethemedSchedule_TimeOfDay>
+  <UIRethemedSchedule_TimeNow>It's {0} here.</UIRethemedSchedule_TimeNow>
+  <UIRethemedSchedule_DayNightTip>The bar shows night and day through today.</UIRethemedSchedule_DayNightTip>
+  <UIRethemedSchedule_ConditionLeft>{0}: {1} left</UIRethemedSchedule_ConditionLeft>
+  <UIRethemedSchedule_ConditionOn>{0}</UIRethemedSchedule_ConditionOn>
+
+  <!-- A row's menu -->
+  <UIRethemedSchedule_GiveTemplate>Give a template...</UIRethemedSchedule_GiveTemplate>
+  <UIRethemedSchedule_MakeTemplate>Make a template from {0}'s day...</UIRethemedSchedule_MakeTemplate>
+  <UIRethemedSchedule_Copy>Copy {0}'s schedule</UIRethemedSchedule_Copy>
+  <UIRethemedSchedule_Paste>Paste schedule</UIRethemedSchedule_Paste>
+  <UIRethemedSchedule_PasteFrom>From {0}</UIRethemedSchedule_PasteFrom>
+  <UIRethemedSchedule_PasteNothing>Copy someone's schedule first, from the copy button on their row.</UIRethemedSchedule_PasteNothing>
+  <UIRethemedSchedule_GoTo>Go to {0}</UIRethemedSchedule_GoTo>
+
+  <!-- Batch changes -->
+  <UIRethemedSchedule_BatchChanges>Batch changes</UIRethemedSchedule_BatchChanges>
+  <UIRethemedSchedule_BatchOnTip>Each row has a checkbox to select it, and Batch changes under the list changes those selected together. Click to turn it off.</UIRethemedSchedule_BatchOnTip>
+  <UIRethemedSchedule_BatchOffTip>Click to give each row a checkbox and put Batch changes under the list, to change many colonists together.</UIRethemedSchedule_BatchOffTip>
+  <UIRethemedSchedule_BatchPicked>{0} selected</UIRethemedSchedule_BatchPicked>
+  <UIRethemedSchedule_BatchNonePicked>Select colonists to change them together</UIRethemedSchedule_BatchNonePicked>
+  <UIRethemedSchedule_BatchOpenTip>Click to fold the row away. The buttons still change those selected.</UIRethemedSchedule_BatchOpenTip>
+  <UIRethemedSchedule_BatchFoldedTip>Click to open a row that sets an hour or the area for everyone selected.</UIRethemedSchedule_BatchFoldedTip>
+  <UIRethemedSchedule_BatchRow>Set for all {0}</UIRethemedSchedule_BatchRow>
+  <UIRethemedSchedule_BatchRowTip>Paint an hour here as you would a colonist's, and it's set for everyone selected. Ctrl+Z puts it back.</UIRethemedSchedule_BatchRowTip>
+  <UIRethemedSchedule_BatchMixed>Mixed</UIRethemedSchedule_BatchMixed>
+  <UIRethemedSchedule_BatchAreaTip>Click to pick one area for all of them.</UIRethemedSchedule_BatchAreaTip>
+  <UIRethemedSchedule_PickAll>Select all {0}</UIRethemedSchedule_PickAll>
+  <UIRethemedSchedule_PickAllTip>Select everyone listed, to change them all at once.</UIRethemedSchedule_PickAllTip>
+  <UIRethemedSchedule_PickTick>Select</UIRethemedSchedule_PickTick>
+  <UIRethemedSchedule_PickTickTip>Select to change with the others selected, in Batch changes under the list. Shift-click selects a run; drag down the checkboxes to select many.</UIRethemedSchedule_PickTickTip>
+  <UIRethemedSchedule_PickAllTick>Select everyone</UIRethemedSchedule_PickAllTick>
+  <UIRethemedSchedule_PickAllTickTip>Select everyone listed, or no one if they all are.</UIRethemedSchedule_PickAllTickTip>
+  <UIRethemedSchedule_ClearPicked>Clear selection</UIRethemedSchedule_ClearPicked>
+  <UIRethemedSchedule_ClearPickedTip>Select no one.</UIRethemedSchedule_ClearPickedTip>
+  <UIRethemedSchedule_BulkTemplate>Template</UIRethemedSchedule_BulkTemplate>
+  <UIRethemedSchedule_BulkTemplateTip>Give those selected a template's day.</UIRethemedSchedule_BulkTemplateTip>
+  <UIRethemedSchedule_BulkPaste>Paste</UIRethemedSchedule_BulkPaste>
+  <UIRethemedSchedule_BulkPasteTip>Give those selected the schedule copied from {0}.</UIRethemedSchedule_BulkPasteTip>
+  <UIRethemedSchedule_ConfirmTemplate>Give {1} the {0} template? Their schedules are replaced. Undo puts them back.</UIRethemedSchedule_ConfirmTemplate>
+  <UIRethemedSchedule_ConfirmPaste>Paste {0}'s schedule on to {1}? Their schedules are replaced. Undo puts them back.</UIRethemedSchedule_ConfirmPaste>
+
+  <!-- Templates -->
+  <UIRethemedSchedule_Templates>Templates</UIRethemedSchedule_Templates>
+  <UIRethemedSchedule_Template>Template</UIRethemedSchedule_Template>
+  <UIRethemedSchedule_Unnamed>Unnamed</UIRethemedSchedule_Unnamed>
+  <UIRethemedSchedule_NoTemplates>No templates yet. Make one with the plus above.</UIRethemedSchedule_NoTemplates>
+  <UIRethemedSchedule_NoTemplatesShown>Every template is hidden. Show one from the templates panel.</UIRethemedSchedule_NoTemplatesShown>
+  <UIRethemedSchedule_NewTemplate>New template...</UIRethemedSchedule_NewTemplate>
+  <UIRethemedSchedule_NewTemplateTip>Make a template of your own: a whole day to give colonists at a click.</UIRethemedSchedule_NewTemplateTip>
+  <UIRethemedSchedule_NewTemplateName>New template</UIRethemedSchedule_NewTemplateName>
+  <UIRethemedSchedule_TemplateFrom>{0}'s day</UIRethemedSchedule_TemplateFrom>
+  <UIRethemedSchedule_CopyOf>{0} copy</UIRethemedSchedule_CopyOf>
+  <UIRethemedSchedule_TemplateCardTip>Click to open it.</UIRethemedSchedule_TemplateCardTip>
+  <UIRethemedSchedule_TemplateHidden>Hidden: it isn't offered in the menus that give a template.</UIRethemedSchedule_TemplateHidden>
+  <UIRethemedSchedule_TemplateDay>Day</UIRethemedSchedule_TemplateDay>
+  <UIRethemedSchedule_TemplateDayTip>Its day, and the hours it gives each activity.</UIRethemedSchedule_TemplateDayTip>
+  <UIRethemedSchedule_HoursOne>1 hour</UIRethemedSchedule_HoursOne>
+  <UIRethemedSchedule_HoursMany>{0} hours</UIRethemedSchedule_HoursMany>
+  <UIRethemedSchedule_TemplateOnIt>Colonists</UIRethemedSchedule_TemplateOnIt>
+  <UIRethemedSchedule_TemplateOnItTip>The colonists whose day is this one.</UIRethemedSchedule_TemplateOnItTip>
+  <UIRethemedSchedule_TemplateNobody>Nobody's day is this one.</UIRethemedSchedule_TemplateNobody>
+  <UIRethemedSchedule_GiveTo>Give to {0}</UIRethemedSchedule_GiveTo>
+  <UIRethemedSchedule_GiveToSelected>Give to those selected</UIRethemedSchedule_GiveToSelected>
+  <UIRethemedSchedule_GiveToTip>Give {1} the {0} template's day.</UIRethemedSchedule_GiveToTip>
+  <UIRethemedSchedule_GiveToNobody>Select colonists first.</UIRethemedSchedule_GiveToNobody>
+  <UIRethemedSchedule_Edit>Edit</UIRethemedSchedule_Edit>
+  <UIRethemedSchedule_EditTip>Change its name, icon, colour and day.</UIRethemedSchedule_EditTip>
+  <UIRethemedSchedule_Duplicate>Copy</UIRethemedSchedule_Duplicate>
+  <UIRethemedSchedule_DuplicateTip>Make a new template that starts as a copy of this one.</UIRethemedSchedule_DuplicateTip>
+  <UIRethemedSchedule_HideTemplate>Hide</UIRethemedSchedule_HideTemplate>
+  <UIRethemedSchedule_HideTemplateTip>Leave it out of the menus that give a template. It stays in this list.</UIRethemedSchedule_HideTemplateTip>
+  <UIRethemedSchedule_ShowTemplate>Show</UIRethemedSchedule_ShowTemplate>
+  <UIRethemedSchedule_ShowTemplateTip>Offer it again in the menus that give a template.</UIRethemedSchedule_ShowTemplateTip>
+  <UIRethemedSchedule_Delete>Delete</UIRethemedSchedule_Delete>
+  <UIRethemedSchedule_DeleteTip>Delete this template. Nobody's schedule changes.</UIRethemedSchedule_DeleteTip>
+  <UIRethemedSchedule_DeleteConfirm>Delete the {0} template? It can't be brought back. Nobody's schedule changes.</UIRethemedSchedule_DeleteConfirm>
+  <UIRethemedSchedule_ResetTemplate>Reset</UIRethemedSchedule_ResetTemplate>
+  <UIRethemedSchedule_ResetTemplateTip>Put it back as it came.</UIRethemedSchedule_ResetTemplateTip>
+  <UIRethemedSchedule_ResetTemplateNoneTip>It's as it came: nothing to put back.</UIRethemedSchedule_ResetTemplateNoneTip>
+  <UIRethemedSchedule_ResetConfirm>Put the {0} template back as it came? Your changes to it are lost.</UIRethemedSchedule_ResetConfirm>
+
+  <!-- The template editor -->
+  <UIRethemedSchedule_NewTemplateTitle>New template</UIRethemedSchedule_NewTemplateTitle>
+  <UIRethemedSchedule_EditTemplateTitle>Change template</UIRethemedSchedule_EditTemplateTitle>
+  <UIRethemedSchedule_TemplateNameHint>Name</UIRethemedSchedule_TemplateNameHint>
+  <UIRethemedSchedule_TemplateDescriptionHint>What it's for (optional)</UIRethemedSchedule_TemplateDescriptionHint>
+  <UIRethemedSchedule_TemplateIcon>Icon</UIRethemedSchedule_TemplateIcon>
+  <UIRethemedSchedule_TemplateIconTip>Click to pick another icon.</UIRethemedSchedule_TemplateIconTip>
+  <UIRethemedSchedule_PickTemplateIcon>Icon for {0}</UIRethemedSchedule_PickTemplateIcon>
+  <UIRethemedSchedule_TemplateColour>Colour</UIRethemedSchedule_TemplateColour>
+  <UIRethemedSchedule_TemplateColourTip>The colour its card wears, and its mark on a colonist's row.</UIRethemedSchedule_TemplateColourTip>
+  <UIRethemedSchedule_PickTemplateColour>Colour for {0}</UIRethemedSchedule_PickTemplateColour>
+  <UIRethemedSchedule_EditorHint>Pick an activity, then click or drag across the hours. The right button paints Anything.</UIRethemedSchedule_EditorHint>
+  <UIRethemedSchedule_CopyFrom>Copy {0}'s day</UIRethemedSchedule_CopyFrom>
+  <UIRethemedSchedule_CopyFromTip>Take {0}'s schedule as it is now for this template's day.</UIRethemedSchedule_CopyFromTip>
+  <UIRethemedSchedule_CancelTip>Close without keeping anything.</UIRethemedSchedule_CancelTip>
+  <UIRethemedSchedule_Save>Save</UIRethemedSchedule_Save>
+  <UIRethemedSchedule_SaveTip>Keep this template. Nobody's schedule changes until you give it to them.</UIRethemedSchedule_SaveTip>
+  <UIRethemedSchedule_SaveNoName>Give it a name first.</UIRethemedSchedule_SaveNoName>
+
+  <!-- Settings -->
+  <UIRethemedSchedule_Settings_Parts>Parts</UIRethemedSchedule_Settings_Parts>
+  <UIRethemedSchedule_Settings_PartsSummary>{0} of {1} themed</UIRethemedSchedule_Settings_PartsSummary>
+  <UIRethemedSchedule_Settings_ScheduleTab>Schedule tab</UIRethemedSchedule_Settings_ScheduleTab>
+  <UIRethemedSchedule_Settings_ScheduleTabTip>Draw the Schedule tab in the theme. Off, the game's own tab shows.</UIRethemedSchedule_Settings_ScheduleTabTip>
+  <UIRethemedSchedule_Settings_OtherMods>Other mods patch the game's Schedule tab: {0}. The theme stays on, so anything they add there may not show in it.</UIRethemedSchedule_Settings_OtherMods>
+
+  <UIRethemedSchedule_Settings_Activities>Activities</UIRethemedSchedule_Settings_Activities>
+  <UIRethemedSchedule_Settings_ActivitiesOnTop>Above the colonists</UIRethemedSchedule_Settings_ActivitiesOnTop>
+  <UIRethemedSchedule_Settings_ActivitiesOnTopTip>Shows the activities in a row over the colonists, as the game's tab does. Off, they're in a panel at the tab's left.</UIRethemedSchedule_Settings_ActivitiesOnTopTip>
+
+  <!-- The activities' layout editor -->
+  <UIRethemedSchedule_Layout_Hint>Drag to order them and put them in groups. Hours painted with a hidden one stay as they are.</UIRethemedSchedule_Layout_Hint>
+  <UIRethemedSchedule_Layout_NewGroup>New group</UIRethemedSchedule_Layout_NewGroup>
+  <UIRethemedSchedule_Layout_NewGroupTip>Adds a group at the end to put activities in.</UIRethemedSchedule_Layout_NewGroupTip>
+  <UIRethemedSchedule_Layout_GroupByMod>Group by mod</UIRethemedSchedule_Layout_GroupByMod>
+  <UIRethemedSchedule_Layout_GroupByModTip>Puts the game's activities in one group and each mod's in a group of its own.</UIRethemedSchedule_Layout_GroupByModTip>
+  <UIRethemedSchedule_Layout_GroupByModConfirm>Group every activity by mod? Your own groups and order will be lost.</UIRethemedSchedule_Layout_GroupByModConfirm>
+  <UIRethemedSchedule_Layout_Reset>Reset layout</UIRethemedSchedule_Layout_Reset>
+  <UIRethemedSchedule_Layout_ResetTip>Puts the activities back in the game's order, with no groups and none hidden.</UIRethemedSchedule_Layout_ResetTip>
+  <UIRethemedSchedule_Layout_ResetNothing>The layout is already the game's.</UIRethemedSchedule_Layout_ResetNothing>
+  <UIRethemedSchedule_Layout_ResetConfirm>Reset the activities' layout? Your groups, order and hidden activities will be lost.</UIRethemedSchedule_Layout_ResetConfirm>
+  <UIRethemedSchedule_Layout_GroupEmpty>Drag activities here.</UIRethemedSchedule_Layout_GroupEmpty>
+  <UIRethemedSchedule_Layout_Drag>Drag</UIRethemedSchedule_Layout_Drag>
+  <UIRethemedSchedule_Layout_DragTip>Drag to move it, or into a group.</UIRethemedSchedule_Layout_DragTip>
+  <UIRethemedSchedule_Layout_Icon>Icon</UIRethemedSchedule_Layout_Icon>
+  <UIRethemedSchedule_Layout_IconTip>Click to pick another.</UIRethemedSchedule_Layout_IconTip>
+  <UIRethemedSchedule_Layout_PickIcon>Icon for {0}</UIRethemedSchedule_Layout_PickIcon>
+  <UIRethemedSchedule_Layout_Colour>Colour</UIRethemedSchedule_Layout_Colour>
+  <UIRethemedSchedule_Layout_ColourTip>The group's colour on the tab.</UIRethemedSchedule_Layout_ColourTip>
+  <UIRethemedSchedule_Layout_PickColour>Colour for {0}</UIRethemedSchedule_Layout_PickColour>
+  <UIRethemedSchedule_Layout_ThemeColour>Theme colour</UIRethemedSchedule_Layout_ThemeColour>
+  <UIRethemedSchedule_Layout_ThemeColourTip>Back to the theme's green.</UIRethemedSchedule_Layout_ThemeColourTip>
+  <UIRethemedSchedule_Layout_DeleteGroup>Delete group</UIRethemedSchedule_Layout_DeleteGroup>
+  <UIRethemedSchedule_Layout_DeleteGroupTip>Its activities stay, out of any group.</UIRethemedSchedule_Layout_DeleteGroupTip>
+  <UIRethemedSchedule_Layout_DeleteGroupConfirm>Delete the group {0}? Its activities stay, out of any group.</UIRethemedSchedule_Layout_DeleteGroupConfirm>
+  <UIRethemedSchedule_Layout_HideGroupTip>Hides the group and its activities from the tab.</UIRethemedSchedule_Layout_HideGroupTip>
+  <UIRethemedSchedule_Layout_HideTip>A hidden activity isn't offered to paint with.</UIRethemedSchedule_Layout_HideTip>
+  <UIRethemedSchedule_Layout_ChooseGroup>Group</UIRethemedSchedule_Layout_ChooseGroup>
+  <UIRethemedSchedule_Layout_ChooseGroupTip>Puts it in a group, or out of one.</UIRethemedSchedule_Layout_ChooseGroupTip>
+  <UIRethemedSchedule_Layout_NoGroup>No group</UIRethemedSchedule_Layout_NoGroup>
+  <UIRethemedSchedule_Layout_IntoNewGroup>New group...</UIRethemedSchedule_Layout_IntoNewGroup>
+  <UIRethemedSchedule_Layout_MoveUp>Move up</UIRethemedSchedule_Layout_MoveUp>
+  <UIRethemedSchedule_Layout_MoveUpTip>Ctrl-click moves it to the top.</UIRethemedSchedule_Layout_MoveUpTip>
+  <UIRethemedSchedule_Layout_MoveDown>Move down</UIRethemedSchedule_Layout_MoveDown>
+  <UIRethemedSchedule_Layout_MoveDownTip>Ctrl-click moves it to the bottom.</UIRethemedSchedule_Layout_MoveDownTip>
+
+  <UIRethemedSchedule_Settings_Hours>Hours</UIRethemedSchedule_Settings_Hours>
+  <UIRethemedSchedule_Settings_SummaryBlocks>blocks</UIRethemedSchedule_Settings_SummaryBlocks>
+  <UIRethemedSchedule_Settings_SummaryCells>a cell an hour</UIRethemedSchedule_Settings_SummaryCells>
+  <UIRethemedSchedule_Settings_Look>Look</UIRethemedSchedule_Settings_Look>
+  <UIRethemedSchedule_Settings_SolidBar>One solid bar</UIRethemedSchedule_Settings_SolidBar>
+  <UIRethemedSchedule_Settings_SolidBarTip>Each day is one bar, rounded only at its ends. Off, each block or hour is a rounded piece of its own.</UIRethemedSchedule_Settings_SolidBarTip>
+  <UIRethemedSchedule_Settings_MergeBlocks>Hours as blocks</UIRethemedSchedule_Settings_MergeBlocks>
+  <UIRethemedSchedule_Settings_MergeBlocksTip>Hours of the same activity run together as one block. Off, every hour is a cell of its own, as the game draws them.</UIRethemedSchedule_Settings_MergeBlocksTip>
+  <UIRethemedSchedule_Settings_BlockLabels>Names on blocks</UIRethemedSchedule_Settings_BlockLabels>
+  <UIRethemedSchedule_Settings_BlockLabelsTip>A block wide enough shows its activity's name.</UIRethemedSchedule_Settings_BlockLabelsTip>
+  <UIRethemedSchedule_Settings_HourMarks>Hour marks on blocks</UIRethemedSchedule_Settings_HourMarks>
+  <UIRethemedSchedule_Settings_HourMarksTip>A small mark at each hour inside a block, so its hours can be counted.</UIRethemedSchedule_Settings_HourMarksTip>
+  <UIRethemedSchedule_Settings_Painting>Painting</UIRethemedSchedule_Settings_Painting>
+  <UIRethemedSchedule_Settings_PreviewPaint>Preview under the mouse</UIRethemedSchedule_Settings_PreviewPaint>
+  <UIRethemedSchedule_Settings_PreviewPaintTip>The hour under the mouse shows the activity a click would give it.</UIRethemedSchedule_Settings_PreviewPaintTip>
+  <UIRethemedSchedule_Settings_RightPaintsAnything>Right button paints Anything</UIRethemedSchedule_Settings_RightPaintsAnything>
+  <UIRethemedSchedule_Settings_RightPaintsAnythingTip>Hold the right mouse button and drag across hours to set them back to Anything.</UIRethemedSchedule_Settings_RightPaintsAnythingTip>
+  <UIRethemedSchedule_Settings_ConfirmBulk>Ask before changing several schedules</UIRethemedSchedule_Settings_ConfirmBulk>
+  <UIRethemedSchedule_Settings_ConfirmBulkTip>Giving a template or pasting a schedule for more than one colonist asks first. Either way, Undo puts them back.</UIRethemedSchedule_Settings_ConfirmBulkTip>
+  <UIRethemedSchedule_Settings_Table>Table</UIRethemedSchedule_Settings_Table>
+  <UIRethemedSchedule_Settings_BatchChangesTip>A checkbox to select each colonist on their row, and the Batch changes section under the list, to change those selected at once: a row that sets an hour or the area for all of them, and buttons to give them a template or the schedule copied.\n\nTurned off, both go and the table is just the colonists' rows.</UIRethemedSchedule_Settings_BatchChangesTip>
+  <UIRethemedSchedule_Settings_GroupByTip>{0}\n\nThe colonists' list has a heading for each group, with its name, icon and colour, that folds its rows away. The switch beside Batch changes on the Colonists panel does the same. Shown only while that mod is loaded.</UIRethemedSchedule_Settings_GroupByTip>
+
+  <UIRethemedSchedule_Settings_Time>Time of day</UIRethemedSchedule_Settings_Time>
+  <UIRethemedSchedule_Settings_TimeSummary>{0} of {1} shown</UIRethemedSchedule_Settings_TimeSummary>
+  <UIRethemedSchedule_Settings_DayNightBar>Day and night bar</UIRethemedSchedule_Settings_DayNightBar>
+  <UIRethemedSchedule_Settings_DayNightBarTip>A bar over the hours' numbers showing night, twilight and day through today, for where the map is and the time of year.</UIRethemedSchedule_Settings_DayNightBarTip>
+  <UIRethemedSchedule_Settings_Conditions>What's happening on the map</UIRethemedSchedule_Settings_Conditions>
+  <UIRethemedSchedule_Settings_ConditionsTip>An eclipse, a solar flare, toxic fallout, a volcanic winter or an aurora shows on the bar over the hours it will last.</UIRethemedSchedule_Settings_ConditionsTip>
+  <UIRethemedSchedule_Settings_NowLine>Line at the time it is</UIRethemedSchedule_Settings_NowLine>
+  <UIRethemedSchedule_Settings_NowLineTip>A line through the day and night bar and down every colonist's hours at the time it is, to the minute.</UIRethemedSchedule_Settings_NowLineTip>
+  <UIRethemedSchedule_Settings_TimeColours>The sky's colours, the line's and each condition's are picked on this mod's tab in the theme settings.</UIRethemedSchedule_Settings_TimeColours>
+
+  <UIRethemedSchedule_Settings_Window>Window</UIRethemedSchedule_Settings_Window>
+  <UIRethemedSchedule_Settings_TabName>Schedule tab</UIRethemedSchedule_Settings_TabName>
+  <UIRethemedSchedule_Settings_FitToColonists>Only as tall as the colonists need</UIRethemedSchedule_Settings_FitToColonists>
+  <UIRethemedSchedule_Settings_FitToColonistsTip>The window is only as tall as everyone listed needs, as the game's is, growing up from the bottom bar as colonists join. The height above is the most it grows to.</UIRethemedSchedule_Settings_FitToColonistsTip>
+  <UIRethemedSchedule_Settings_Templates>Templates panel</UIRethemedSchedule_Settings_Templates>
+  <UIRethemedSchedule_Settings_TemplatesTip>Show the templates at the tab's right. Off, a template is still given from Batch changes and a colonist's menu.</UIRethemedSchedule_Settings_TemplatesTip>
+  <UIRethemedSchedule_Settings_WindowFitSummary>{0} × fits colonists</UIRethemedSchedule_Settings_WindowFitSummary>
+  <UIRethemedSchedule_Settings_ResetSize>Reset size</UIRethemedSchedule_Settings_ResetSize>
+  <UIRethemedSchedule_Settings_ResetSizeTip>Put the window's width and height back to their usual size.</UIRethemedSchedule_Settings_ResetSizeTip>
+  <UIRethemedSchedule_Settings_ResetSizeNothing>The window is already its usual size.</UIRethemedSchedule_Settings_ResetSizeNothing>
+  <UIRethemedSchedule_Settings_ResetSizeConfirm>Put the Schedule tab's width and height back to their usual size? The sizes you set are lost.</UIRethemedSchedule_Settings_ResetSizeConfirm>
+
+  <!-- Another mod's presets for everyone (Better Pawn Control's), in a row under the list. Its name and buttons' names are that mod's own words. -->
+  <UIRethemedSchedule_PresetTip>Saves what everyone has now to the one in use. Then loads the one you pick.</UIRethemedSchedule_PresetTip>
+  <UIRethemedSchedule_PresetManage>Manage presets</UIRethemedSchedule_PresetManage>
+  <UIRethemedSchedule_PresetManageTip>Opens the window to add, rename and remove them.</UIRethemedSchedule_PresetManageTip>
+  <UIRethemedSchedule_PresetCopy>Copy preset</UIRethemedSchedule_PresetCopy>
+  <UIRethemedSchedule_PresetCopyTip>Copies the one in use.</UIRethemedSchedule_PresetCopyTip>
+  <UIRethemedSchedule_PresetPaste>Paste preset</UIRethemedSchedule_PresetPaste>
+  <UIRethemedSchedule_PresetPasteTip>Pastes the copied one over the one in use.</UIRethemedSchedule_PresetPasteTip>
+  <UIRethemedSchedule_PresetPasteNoneTip>Nothing copied yet.</UIRethemedSchedule_PresetPasteNoneTip>
+  <UIRethemedSchedule_Help_Presets>Presets</UIRethemedSchedule_Help_Presets>
+  <UIRethemedSchedule_Help_PresetPick>Click the preset</UIRethemedSchedule_Help_PresetPick>
+  <UIRethemedSchedule_Help_PresetPickDoes>Saves what everyone has now to the one in use. Then loads the one you pick.</UIRethemedSchedule_Help_PresetPickDoes>
+  <UIRethemedSchedule_Help_PresetManage>Gear</UIRethemedSchedule_Help_PresetManage>
+  <UIRethemedSchedule_Help_PresetManageDoes>Opens the window to add, rename and remove presets.</UIRethemedSchedule_Help_PresetManageDoes>
+  <UIRethemedSchedule_Help_PresetCopy>Copy and paste</UIRethemedSchedule_Help_PresetCopy>
+  <UIRethemedSchedule_Help_PresetCopyDoes>Copy takes the preset in use. Paste puts it over the one in use.</UIRethemedSchedule_Help_PresetCopyDoes>
+</LanguageData>

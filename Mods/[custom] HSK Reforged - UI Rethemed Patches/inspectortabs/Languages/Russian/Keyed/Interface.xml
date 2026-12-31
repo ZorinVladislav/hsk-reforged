@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Card_Details>Подробности</UIRethemedInspectorTabs_Card_Details>
+  <UIRethemedInspectorTabs_Nameplate_Gender>Пол</UIRethemedInspectorTabs_Nameplate_Gender>
+  <UIRethemedInspectorTabs_Nameplate_Age>Возраст</UIRethemedInspectorTabs_Nameplate_Age>
+  <UIRethemedInspectorTabs_Nameplate_Ideoligion>Идеолигия</UIRethemedInspectorTabs_Nameplate_Ideoligion>
+  <UIRethemedInspectorTabs_Nameplate_Quests>Задания</UIRethemedInspectorTabs_Nameplate_Quests>
+  <UIRethemedInspectorTabs_Settings_WidthName>Ширина</UIRethemedInspectorTabs_Settings_WidthName>
+  <UIRethemedInspectorTabs_Settings_HeightName>Высота</UIRethemedInspectorTabs_Settings_HeightName>
+  <UIRethemedInspectorTabs_OpenSettings>Настройки</UIRethemedInspectorTabs_OpenSettings>
+  <UIRethemedInspectorTabs_Menu_Search>Поиск</UIRethemedInspectorTabs_Menu_Search>
+  <UIRethemedInspectorTabs_Menu_Found>Найдено: {0}</UIRethemedInspectorTabs_Menu_Found>
+  <UIRethemedInspectorTabs_Bio_Backstory>Биография</UIRethemedInspectorTabs_Bio_Backstory>
+  <UIRethemedInspectorTabs_Bio_Skills>Навыки</UIRethemedInspectorTabs_Bio_Skills>
+  <UIRethemedInspectorTabs_Bio_Age>Возраст</UIRethemedInspectorTabs_Bio_Age>
+  <UIRethemedInspectorTabs_Bio_Relations>Связи</UIRethemedInspectorTabs_Bio_Relations>
+  <UIRethemedInspectorTabs_Gear_Overview>Обзор</UIRethemedInspectorTabs_Gear_Overview>
+  <UIRethemedInspectorTabs_Gear_Portrait>Портрет</UIRethemedInspectorTabs_Gear_Portrait>
+  <UIRethemedInspectorTabs_Gear_List>Список</UIRethemedInspectorTabs_Gear_List>
+  <UIRethemedInspectorTabs_Gear_Card_Combat>Бой</UIRethemedInspectorTabs_Gear_Card_Combat>
+  <UIRethemedInspectorTabs_Gear_Card_Details>Подробности</UIRethemedInspectorTabs_Gear_Card_Details>
+  <UIRethemedInspectorTabs_Gear_Card_Damage>Урон</UIRethemedInspectorTabs_Gear_Card_Damage>
+  <UIRethemedInspectorTabs_Health_Care>Лечение</UIRethemedInspectorTabs_Health_Care>
+  <UIRethemedInspectorTabs_Health_Capacities>Возможности</UIRethemedInspectorTabs_Health_Capacities>
+  <UIRethemedInspectorTabs_Health_Level>Уровень</UIRethemedInspectorTabs_Health_Level>
+  <UIRethemedInspectorTabs_Health_On>Вкл.</UIRethemedInspectorTabs_Health_On>
+  <UIRethemedInspectorTabs_Health_Off>Выкл.</UIRethemedInspectorTabs_Health_Off>
+  <UIRethemedInspectorTabs_Health_Prognosis>Прогноз</UIRethemedInspectorTabs_Health_Prognosis>
+  <UIRethemedInspectorTabs_Health_Outcome_WillRecover>Выздоровеет</UIRethemedInspectorTabs_Health_Outcome_WillRecover>
+  <UIRethemedInspectorTabs_Health_Outcome_Close>На грани</UIRethemedInspectorTabs_Health_Outcome_Close>
+  <UIRethemedInspectorTabs_Health_Outcome_Fatal>Вероятен смертельный исход</UIRethemedInspectorTabs_Health_Outcome_Fatal>
+  <UIRethemedInspectorTabs_Health_Outcome_Recovering>Выздоравливает</UIRethemedInspectorTabs_Health_Outcome_Recovering>
+  <UIRethemedInspectorTabs_Health_PartHealth>Здоровье</UIRethemedInspectorTabs_Health_PartHealth>
+  <UIRethemedInspectorTabs_Health_Work>Работа</UIRethemedInspectorTabs_Health_Work>
+  <UIRethemedInspectorTabs_Health_Skills>Навыки</UIRethemedInspectorTabs_Health_Skills>
+  <UIRethemedInspectorTabs_Health_NoBed>Нет</UIRethemedInspectorTabs_Health_NoBed>
+  <UIRethemedInspectorTabs_Health_Found>Найдено: {0}</UIRethemedInspectorTabs_Health_Found>
+  <UIRethemedInspectorTabs_Health_OddsMedicine>Лекарства</UIRethemedInspectorTabs_Health_OddsMedicine>
+  <UIRethemedInspectorTabs_Health_OddsOther>Прочее</UIRethemedInspectorTabs_Health_OddsOther>
+  <UIRethemedInspectorTabs_Log_Today>Сегодня</UIRethemedInspectorTabs_Log_Today>
+  <UIRethemedInspectorTabs_Log_Yesterday>Вчера</UIRethemedInspectorTabs_Log_Yesterday>
+  <UIRethemedInspectorTabs_Log_Combat>Бой</UIRethemedInspectorTabs_Log_Combat>
+  <UIRethemedInspectorTabs_Log_Details>Подробности</UIRethemedInspectorTabs_Log_Details>
+  <UIRethemedInspectorTabs_Needs_Thoughts>Мысли</UIRethemedInspectorTabs_Needs_Thoughts>
+  <UIRethemedInspectorTabs_Needs_TotalMoodEffect>Влияние на настроение</UIRethemedInspectorTabs_Needs_TotalMoodEffect>
+  <UIRethemedInspectorTabs_Needs_Level>Уровень</UIRethemedInspectorTabs_Needs_Level>
+  <UIRethemedInspectorTabs_Prisoner_Status>Состояние</UIRethemedInspectorTabs_Prisoner_Status>
+  <UIRethemedInspectorTabs_Prisoner_Care>Лечение</UIRethemedInspectorTabs_Prisoner_Care>
+  <UIRethemedInspectorTabs_Social_Ideoligion>Идеолигия</UIRethemedInspectorTabs_Social_Ideoligion>
+  <UIRethemedInspectorTabs_Social_Relations>Связи</UIRethemedInspectorTabs_Social_Relations>
+  <UIRethemedInspectorTabs_Social_SortBy>Сортировка</UIRethemedInspectorTabs_Social_SortBy>
+  <UIRethemedInspectorTabs_Social_Sort_Name>Имя</UIRethemedInspectorTabs_Social_Sort_Name>
+  <UIRethemedInspectorTabs_Training_Orders>Приказы</UIRethemedInspectorTabs_Training_Orders>
+  <UIRethemedInspectorTabs_Training_Trainables>Дрессировка</UIRethemedInspectorTabs_Training_Trainables>
+  <UIRethemedInspectorTabs_Training_On>Вкл.</UIRethemedInspectorTabs_Training_On>
+  <UIRethemedInspectorTabs_Training_Off>Выкл.</UIRethemedInspectorTabs_Training_Off>
+  <UIRethemedInspectorTabs_Terrain_Land>Местность</UIRethemedInspectorTabs_Terrain_Land>
+  <UIRethemedInspectorTabs_Terrain_Climate>Климат</UIRethemedInspectorTabs_Terrain_Climate>
+  <UIRethemedInspectorTabs_Terrain_Other>Прочее</UIRethemedInspectorTabs_Terrain_Other>
+  <UIRethemedInspectorTabs_World_OtherMods>Другие моды</UIRethemedInspectorTabs_World_OtherMods>
+</LanguageData>

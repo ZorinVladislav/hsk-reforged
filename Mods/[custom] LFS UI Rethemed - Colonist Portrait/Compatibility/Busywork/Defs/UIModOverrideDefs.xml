@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Busywork's postfix on each colonist's card draws its marker over the card's top left, on the
+       themed card's side squares, and would show it twice beside the square for what they're doing,
+       which takes its icon (DoingIconSourceDefs.xml). Only that patch comes off: its marker over a
+       pawn's head on the map, and everything else it does, carry on. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedColonistPortrait_Override_Busywork</defName>
+    <harmonyId>Andromeda.Busywork</harmonyId>
+    <owner>UI Rethemed - Colonist Portrait</owner>
+    <what>the colonist bar</what>
+    <setting>themedBar</setting>
+    <methods>
+      <li>RimWorld.ColonistBarColonistDrawer:DrawColonist</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

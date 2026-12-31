@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Pocket Sand's weapons panel, as a cluster of small gizmos: its own code still finds, equips and
+       drops each weapon. Loaded only while Pocket Sand is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.WeaponPanelDef>
+    <defName>UIRethemedGizmos_PocketSand</defName>
+    <gizmo>PocketSand.Gizmo_WeaponSelector</gizmo>
+    <pawn>PocketSand.Gizmo_WeaponSelector.m_Pawn</pawn>
+    <weapons>PocketSand.PawnExtensions.EnumerateWeapons</weapons>
+    <equip>PocketSand.PawnExtensions.EquipFromInventory</equip>
+    <drop>PocketSand.PawnExtensions.DropFromInventory</drop>
+  </UIRethemed.Gizmos.WeaponPanelDef>
+
+</Defs>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Bio_Backstory>Backstory</UIRethemedInspectorTabs_Bio_Backstory>
+  <UIRethemedInspectorTabs_Bio_Skills>Skills</UIRethemedInspectorTabs_Bio_Skills>
+  <UIRethemedInspectorTabs_Bio_FoldSkills>Fold every sub-skill</UIRethemedInspectorTabs_Bio_FoldSkills>
+  <UIRethemedInspectorTabs_Bio_OpenSkills>Open every sub-skill</UIRethemedInspectorTabs_Bio_OpenSkills>
+  <UIRethemedInspectorTabs_Bio_Age>Age</UIRethemedInspectorTabs_Bio_Age>
+  <UIRethemedInspectorTabs_Bio_Guilty>Guilty</UIRethemedInspectorTabs_Bio_Guilty>
+  <UIRethemedInspectorTabs_Bio_Banish>Banish</UIRethemedInspectorTabs_Bio_Banish>
+  <UIRethemedInspectorTabs_Bio_RenameDesc>Give {PAWN_nameDef} a new name.</UIRethemedInspectorTabs_Bio_RenameDesc>
+  <UIRethemedInspectorTabs_Bio_RenounceDesc>Give up one of {PAWN_nameDef}'s royal titles.</UIRethemedInspectorTabs_Bio_RenounceDesc>
+  <UIRethemedInspectorTabs_Bio_ClickToViewGenes>Click to view genes</UIRethemedInspectorTabs_Bio_ClickToViewGenes>
+  <UIRethemedInspectorTabs_Bio_ClickToChangeTitle>Click to change it</UIRethemedInspectorTabs_Bio_ClickToChangeTitle>
+  <UIRethemedInspectorTabs_Bio_Genes>Active genes</UIRethemedInspectorTabs_Bio_Genes>
+  <UIRethemedInspectorTabs_Bio_AndMore>and {0} more</UIRethemedInspectorTabs_Bio_AndMore>
+  <UIRethemedInspectorTabs_Bio_Relations>Relations</UIRethemedInspectorTabs_Bio_Relations>
+  <UIRethemedInspectorTabs_Bio_Relation>Relation</UIRethemedInspectorTabs_Bio_Relation>
+  <UIRethemedInspectorTabs_Bio_Memes>Memes</UIRethemedInspectorTabs_Bio_Memes>
+  <UIRethemedInspectorTabs_Bio_FavoriteColor>Favorite color</UIRethemedInspectorTabs_Bio_FavoriteColor>
+  <UIRethemedInspectorTabs_Bio_Quest>Quest</UIRethemedInspectorTabs_Bio_Quest>
+  <UIRethemedInspectorTabs_Bio_Trait>Trait</UIRethemedInspectorTabs_Bio_Trait>
+  <UIRethemedInspectorTabs_Bio_TraitSuppressed>Trait (suppressed)</UIRethemedInspectorTabs_Bio_TraitSuppressed>
+  <UIRethemedInspectorTabs_Bio_TraitFromGene>Trait from gene: {0}</UIRethemedInspectorTabs_Bio_TraitFromGene>
+  <UIRethemedInspectorTabs_Bio_Ability>Ability</UIRethemedInspectorTabs_Bio_Ability>
+  <UIRethemedInspectorTabs_Bio_SkillLevel>Level {0}  ·  {1}</UIRethemedInspectorTabs_Bio_SkillLevel>
+  <UIRethemedInspectorTabs_Bio_RowLevel>Level {0}</UIRethemedInspectorTabs_Bio_RowLevel>
+  <UIRethemedInspectorTabs_Bio_NextLevel>Level {0}  ›  {1}</UIRethemedInspectorTabs_Bio_NextLevel>
+  <UIRethemedInspectorTabs_Bio_MaxLevel>Level {0}  ·  max</UIRethemedInspectorTabs_Bio_MaxLevel>
+  <UIRethemedInspectorTabs_Bio_Birthday>Birthday</UIRethemedInspectorTabs_Bio_Birthday>
+  <UIRethemedInspectorTabs_Bio_BirthdayIn>Birthday in {0}</UIRethemedInspectorTabs_Bio_BirthdayIn>
+  <UIRethemedInspectorTabs_Bio_BiologicalAge>Biological age</UIRethemedInspectorTabs_Bio_BiologicalAge>
+  <UIRethemedInspectorTabs_Bio_TurningAge>{0}, turning {1}</UIRethemedInspectorTabs_Bio_TurningAge>
+  <UIRethemedInspectorTabs_Bio_ChronologicalAge>Chronological age</UIRethemedInspectorTabs_Bio_ChronologicalAge>
+  <UIRethemedInspectorTabs_Bio_Born>Born</UIRethemedInspectorTabs_Bio_Born>
+  <UIRethemedInspectorTabs_Bio_BornOn>{0} {1}, {2}</UIRethemedInspectorTabs_Bio_BornOn>
+  <UIRethemedInspectorTabs_Bio_Kill>{0} kill</UIRethemedInspectorTabs_Bio_Kill>
+  <UIRethemedInspectorTabs_Bio_Kills>{0} kills</UIRethemedInspectorTabs_Bio_Kills>
+</LanguageData>

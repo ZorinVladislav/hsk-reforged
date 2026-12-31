@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Portraits of the Rim keeps a portrait object for each pawn (PortraitUtils.GetPortrait) and
+        draws its layers with RenderPortrait. The card draws it in its slot in place of the game's,
+        for humanlike pawns of 7 and over whose portrait the player hasn't hidden, and leaves the
+        dead to the game's, as Portraits of the Rim does. RenderPortrait paints a flat box behind
+        the layers and a grey frame round them, which would cover the slot's own, so those two calls
+        are quiet while it draws. Its postfix on DoTabs draws the same portrait above the card, so
+        that's left out while the card shows it; a pawn whose portrait is hidden keeps it, for its
+        button to show it again. Its Gear tab portrait and buttons stay as they are.
+    -->
+    <UIRethemed.ColonistCard.CardPortraitDef>
+        <defName>PortraitsOfTheRim_Portrait</defName>
+        <mod>TwoPenny.PortraitsOfTheRim</mod>
+        <portrait>PortraitsOfTheRim.PortraitUtils.GetPortrait</portrait>
+        <showFor>
+            <li>PortraitsOfTheRim.PortraitUtils.ShouldShowPortrait</li>
+            <li>PortraitsOfTheRim.Portrait.get_ShouldShow</li>
+        </showFor>
+        <hideFor>
+            <li>Verse.Pawn.get_Dead</li>
+        </hideFor>
+        <draw>PortraitsOfTheRim.Portrait.RenderPortrait</draw>
+        <quiet>
+            <li>Verse.Widgets.DrawBoxSolid</li>
+            <li>Verse.Widgets.DrawBox</li>
+        </quiet>
+        <replaces>
+            <li>PortraitsOfTheRim.InspectPaneUtility_DoTabs_Patch.Postfix</li>
+        </replaces>
+    </UIRethemed.ColonistCard.CardPortraitDef>
+</Defs>

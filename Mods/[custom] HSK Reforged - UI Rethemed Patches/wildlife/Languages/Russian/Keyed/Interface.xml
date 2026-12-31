@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedWildlife_Settings_WildlifeTab>Вкладка «Дикая природа»</UIRethemedWildlife_Settings_WildlifeTab>
+  <UIRethemedWildlife_TabPart>Вкладка «Дикая природа»</UIRethemedWildlife_TabPart>
+  <UIRethemedWildlife_TabName>Вкладка «Дикая природа»</UIRethemedWildlife_TabName>
+  <UIRethemedWildlife_Settings_Window>Окно</UIRethemedWildlife_Settings_Window>
+  <UIRethemedWildlife_Settings_ResetSize>Сбросить размер окна</UIRethemedWildlife_Settings_ResetSize>
+  <UIRethemedWildlife_Settings_Details>Подробности</UIRethemedWildlife_Settings_Details>
+  <UIRethemedWildlife_Settings_DetailsSide>Сбоку</UIRethemedWildlife_Settings_DetailsSide>
+  <UIRethemedWildlife_Settings_DetailsTop>Сверху</UIRethemedWildlife_Settings_DetailsTop>
+  <UIRethemedWildlife_Settings_DetailsCompact>Компактный режим</UIRethemedWildlife_Settings_DetailsCompact>
+  <UIRethemedWildlife_Settings_List>Список</UIRethemedWildlife_Settings_List>
+  <UIRethemedWildlife_Grouped>Группировать по типу</UIRethemedWildlife_Grouped>
+  <UIRethemedWildlife_Part_Age>Возраст</UIRethemedWildlife_Part_Age>
+  <UIRethemedWildlife_Title>Дикая природа</UIRethemedWildlife_Title>
+  <UIRethemedWildlife_SearchFound>Найдено: {0}</UIRethemedWildlife_SearchFound>
+  <UIRethemedWildlife_Filters>Фильтры</UIRethemedWildlife_Filters>
+  <UIRethemedWildlife_Reset>Сбросить</UIRethemedWildlife_Reset>
+  <UIRethemedWildlife_Group_Training>Дрессировка</UIRethemedWildlife_Group_Training>
+  <UIRethemedWildlife_CardMoreTitle>Ещё {0}</UIRethemedWildlife_CardMoreTitle>
+  <UIRethemedWildlife_CardSummary>{0} из {1}</UIRethemedWildlife_CardSummary>
+  <UIRethemedWildlife_Gives_Other>Прочее</UIRethemedWildlife_Gives_Other>
+  <UIRethemedWildlife_Animals>Животные</UIRethemedWildlife_Animals>
+  <UIRethemedWildlife_Col_Value>Значение</UIRethemedWildlife_Col_Value>
+  <UIRethemedWildlife_Col_Trainability>Дрессировка</UIRethemedWildlife_Col_Trainability>
+  <UIRethemedWildlife_Col_Speed>Скорость</UIRethemedWildlife_Col_Speed>
+  <UIRethemedWildlife_Col_Health>Здоровье</UIRethemedWildlife_Col_Health>
+  <UIRethemedWildlife_Col_Age>Возраст</UIRethemedWildlife_Col_Age>
+  <UIRethemedWildlife_PickAll>Выбрать всех</UIRethemedWildlife_PickAll>
+  <UIRethemedWildlife_View_List>Список</UIRethemedWildlife_View_List>
+  <UIRethemedWildlife_Card_Age>Возраст</UIRethemedWildlife_Card_Age>
+  <UIRethemedWildlife_Age_Row>Возраст</UIRethemedWildlife_Age_Row>
+  <UIRethemedWildlife_BatchChanges>Массовые изменения</UIRethemedWildlife_BatchChanges>
+  <UIRethemedWildlife_Details>Подробности</UIRethemedWildlife_Details>
+  <UIRethemedWildlife_Who_Mixed>Разные</UIRethemedWildlife_Who_Mixed>
+  <UIRethemedWildlife_Who_Colonists>Поселенцы</UIRethemedWildlife_Who_Colonists>
+  <UIRethemedWildlife_Help>Помощь</UIRethemedWildlife_Help>
+  <UIRethemedWildlife_Help_FoldTip>Нажмите, чтобы свернуть или развернуть.</UIRethemedWildlife_Help_FoldTip>
+  <UIRethemedWildlife_Help_PageAnimals>Животные</UIRethemedWildlife_Help_PageAnimals>
+  <UIRethemedWildlife_Help_PageBatch>Массовые изменения</UIRethemedWildlife_Help_PageBatch>
+  <UIRethemedWildlife_Help_Marks>Отображение</UIRethemedWildlife_Help_Marks>
+  <UIRethemedWildlife_Help_BatchPickAll>Выбрать всех</UIRethemedWildlife_Help_BatchPickAll>
+  <UIRethemedWildlife_Help_Search>Поиск</UIRethemedWildlife_Help_Search>
+  <UIRethemedWildlife_Help_Details>Подробности</UIRethemedWildlife_Help_Details>
+  <UIRethemedWildlife_Help_Gear>Экипировка</UIRethemedWildlife_Help_Gear>
+</LanguageData>

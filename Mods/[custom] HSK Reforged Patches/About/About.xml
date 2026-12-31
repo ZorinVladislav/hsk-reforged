@@ -1,14 +1,28 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <ModMetaData>
   <name>HSK Reforged Patches</name>
   <author>HSK Reforged</author>
   <packageId>hskreforged.patches</packageId>
-  <supportedVersions><li>1.7</li></supportedVersions>
-  <description>Объединяет постройки и подкатегории хранения HSK, Simple Storage и Digital Storage Unit во вкладке «Хранение». При включённых модулях UI Rethemed сохраняет доступ к меню скорости HSK и согласует отрисовку писем с RimHUD и показывает содержимое подкатегорий ArchitectSense в новом меню строительства.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Совместимость складов HSK, Simple Storage и Digital Storage Unit, исправления исследований и загрузки.</description>
   <modDependencies>
-    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
-    <li><packageId>skyarkhangel.hsk</packageId><displayName>Core SK</displayName><downloadUrl>https://github.com/HardcoreSK/Hardcore-SK/tree/alpha</downloadUrl></li>
-    <li><packageId>lwm.deepstorage</packageId><displayName>LWM’s Deep Storage</displayName><downloadUrl>https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage</downloadUrl></li>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <li>
+      <packageId>skyarkhangel.hsk</packageId>
+      <displayName>Core SK</displayName>
+      <downloadUrl>https://github.com/HardcoreSK/Hardcore-SK/tree/alpha</downloadUrl>
+    </li>
+    <li>
+      <packageId>lwm.deepstorage</packageId>
+      <displayName>LWM’s Deep Storage</displayName>
+      <downloadUrl>https://github.com/ThisIsSP4RTAN/RimWorld-LWM.DeepStorage</downloadUrl>
+    </li>
   </modDependencies>
   <loadAfter>
     <li>adaptive.storage.framework</li>
@@ -19,9 +33,5 @@
     <li>jangodsoul.simplestorage</li>
     <li>dsu.hsk.optimized</li>
     <li>local.hsk.russian.supplement</li>
-    <li>lazyfridaystudio.uirethemed.architect</li>
-    <li>lazyfridaystudio.uirethemed.mainbar</li>
-    <li>lazyfridaystudio.uirethemed.notifications</li>
-    <li>jaxe.rimhud</li>
   </loadAfter>
 </ModMetaData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Vanilla Ranching Expanded (vanillaexpanded.ranching) lets a pen take or keep out each animal on its own, beside the
+       game's filter by kind: a tick for each in a pen's Animals tab, kept on the pen marker's CompAnimalAssignments. With
+       this, a penned animal's area cell is a dropdown of the map's pens, the filters have a chip for each pen, and
+       grouping and sorting by area go by pen (PenAssignmentDef, AnimalPens). Changes are made as the mod's own tick makes
+       them. Loaded only while it's active (LoadFolders.xml), and it's for 1.7 alone. -->
+  <UIRethemed.Animals.PenAssignmentDef>
+    <defName>UIRethemedAnimals_VanillaRanchingExpanded</defName>
+    <label>Vanilla Ranching Expanded</label>
+    <comp>VanillaRanchingExpanded.CompAnimalAssignments</comp>
+    <included>VanillaRanchingExpanded.CompAnimalAssignments.forceIncluded</included>
+    <excluded>VanillaRanchingExpanded.CompAnimalAssignments.forceExcluded</excluded>
+  </UIRethemed.Animals.PenAssignmentDef>
+</Defs>

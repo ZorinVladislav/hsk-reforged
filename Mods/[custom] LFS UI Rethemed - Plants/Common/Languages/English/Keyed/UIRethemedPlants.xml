@@ -1,0 +1,643 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <UIRethemedPlants_ModName>UI Rethemed - Plants</UIRethemedPlants_ModName>
+  <UIRethemedPlants_PickerPart>the plant picker</UIRethemedPlants_PickerPart>
+
+  <!-- The window -->
+  <UIRethemedPlants_Title>Plant to grow: {0}</UIRethemedPlants_Title>
+  <UIRethemedPlants_ManyGrowers>{0} places</UIRethemedPlants_ManyGrowers>
+  <UIRethemedPlants_GearTip>The picker's settings.</UIRethemedPlants_GearTip>
+  <UIRethemedPlants_Plants>Plants</UIRethemedPlants_Plants>
+  <UIRethemedPlants_Details>Details</UIRethemedPlants_Details>
+  <UIRethemedPlants_NoDetails>Rest the mouse on a plant to see its details.</UIRethemedPlants_NoDetails>
+  <UIRethemedPlants_Search>Search</UIRethemedPlants_Search>
+  <UIRethemedPlants_SearchHint>Search plants...</UIRethemedPlants_SearchHint>
+  <UIRethemedPlants_NoneFound>No plant matches the search.</UIRethemedPlants_NoneFound>
+  <UIRethemedPlants_FiltersHideAll>The filters hide every plant.</UIRethemedPlants_FiltersHideAll>
+  <UIRethemedPlants_OtherChoice>A choice another mod added to the menu.</UIRethemedPlants_OtherChoice>
+  <UIRethemedPlants_InfoCard>Info card</UIRethemedPlants_InfoCard>
+  <UIRethemedPlants_InfoCardTip>The game's info card for {0}.</UIRethemedPlants_InfoCardTip>
+  <UIRethemedPlants_GrowingNow>Growing now</UIRethemedPlants_GrowingNow>
+  <UIRethemedPlants_GrowingNowTip>{0} grows this now.</UIRethemedPlants_GrowingNowTip>
+
+  <!-- Title bar tools, filters and sorts -->
+  <UIRethemedPlants_GroupByKind>Group by kind</UIRethemedPlants_GroupByKind>
+  <UIRethemedPlants_GroupByKindTip>Plants sorted into kinds, each under a heading that folds.</UIRethemedPlants_GroupByKindTip>
+  <UIRethemedPlants_FoldAll>Fold all</UIRethemedPlants_FoldAll>
+  <UIRethemedPlants_FoldAllTip>Folds every kind away.</UIRethemedPlants_FoldAllTip>
+  <UIRethemedPlants_OpenAll>Open all</UIRethemedPlants_OpenAll>
+  <UIRethemedPlants_OpenAllTip>Opens every kind.</UIRethemedPlants_OpenAllTip>
+  <UIRethemedPlants_Fold>Click to fold it away.</UIRethemedPlants_Fold>
+  <UIRethemedPlants_Unfold>Click to open it.</UIRethemedPlants_Unfold>
+  <UIRethemedPlants_GrowsHereOnly>Only what grows here</UIRethemedPlants_GrowsHereOnly>
+  <UIRethemedPlants_GrowsHereOnlyTip>Hides plants that won't grow here.</UIRethemedPlants_GrowsHereOnlyTip>
+  <UIRethemedPlants_SowableOnly>Only what can be sown</UIRethemedPlants_SowableOnly>
+  <UIRethemedPlants_SowableOnlyTip>Hides plants nobody here can sow.</UIRethemedPlants_SowableOnlyTip>
+  <UIRethemedPlants_SortBy>Sort by</UIRethemedPlants_SortBy>
+  <UIRethemedPlants_SortByTip>Sorted by {0}. Click to change.</UIRethemedPlants_SortByTip>
+  <UIRethemedPlants_SortAgainTip>Click again to reverse.</UIRethemedPlants_SortAgainTip>
+  <UIRethemedPlants_Sort_Usual>Default</UIRethemedPlants_Sort_Usual>
+  <UIRethemedPlants_Sort_UsualTip>The game's own order.</UIRethemedPlants_Sort_UsualTip>
+  <UIRethemedPlants_Sort_Time>Time to grow</UIRethemedPlants_Sort_Time>
+  <UIRethemedPlants_Sort_TimeTip>Quickest here first.</UIRethemedPlants_Sort_TimeTip>
+  <UIRethemedPlants_Sort_Harvest>Harvest a day</UIRethemedPlants_Sort_Harvest>
+  <UIRethemedPlants_Sort_HarvestTip>Most harvest a day here first.</UIRethemedPlants_Sort_HarvestTip>
+  <UIRethemedPlants_Sort_Value>Silver a day</UIRethemedPlants_Sort_Value>
+  <UIRethemedPlants_Sort_ValueTip>Most silver a day here first.</UIRethemedPlants_Sort_ValueTip>
+  <UIRethemedPlants_Sort_Nutrition>Nutrition a day</UIRethemedPlants_Sort_Nutrition>
+  <UIRethemedPlants_Sort_NutritionTip>Most nutrition a day here first.</UIRethemedPlants_Sort_NutritionTip>
+  <UIRethemedPlants_MoveToKind>Move to</UIRethemedPlants_MoveToKind>
+  <UIRethemedPlants_KindUsual>usual</UIRethemedPlants_KindUsual>
+  <UIRethemedPlants_KindUsualTip>Where it goes as it comes. Moving it back here forgets the move.</UIRethemedPlants_KindUsualTip>
+  <UIRethemedPlants_MoveKindHint>Right click its card to move it to another kind.</UIRethemedPlants_MoveKindHint>
+  <UIRethemedPlants_Sort_Fertility>Fertility needed</UIRethemedPlants_Sort_Fertility>
+  <UIRethemedPlants_Sort_FertilityTip>Least fertility needed first.</UIRethemedPlants_Sort_FertilityTip>
+  <UIRethemedPlants_Sort_Sensitivity>Fertility sensitivity</UIRethemedPlants_Sort_Sensitivity>
+  <UIRethemedPlants_Sort_SensitivityTip>Least changed by the soil first.</UIRethemedPlants_Sort_SensitivityTip>
+  <UIRethemedPlants_Sort_Beauty>Beauty</UIRethemedPlants_Sort_Beauty>
+  <UIRethemedPlants_Sort_BeautyTip>Most beauty here first.</UIRethemedPlants_Sort_BeautyTip>
+  <UIRethemedPlants_Sort_Lifespan>Lifespan</UIRethemedPlants_Sort_Lifespan>
+  <UIRethemedPlants_Sort_LifespanTip>Longest lived first, so the least sowing again.</UIRethemedPlants_Sort_LifespanTip>
+
+  <!-- Numbers -->
+  <UIRethemedPlants_Days>{0} days</UIRethemedPlants_Days>
+  <UIRethemedPlants_InDays>in {0} days</UIRethemedPlants_InDays>
+  <UIRethemedPlants_Cells>{0} cells</UIRethemedPlants_Cells>
+  <UIRethemedPlants_SkillValue>Plants {0}</UIRethemedPlants_SkillValue>
+
+  <!-- Warnings -->
+  <UIRethemedPlants_Warnings>Warnings</UIRethemedPlants_Warnings>
+  <UIRethemedPlants_Problem_NoCells>Can't grow here</UIRethemedPlants_Problem_NoCells>
+  <UIRethemedPlants_Problem_NoCellsTip>It can't grow in any of these cells.</UIRethemedPlants_Problem_NoCellsTip>
+  <UIRethemedPlants_Problem_AllRoofedTip>It can't grow under a roof, and every cell here has one.</UIRethemedPlants_Problem_AllRoofedTip>
+  <UIRethemedPlants_Problem_Dark>Too dark</UIRethemedPlants_Problem_Dark>
+  <UIRethemedPlants_Problem_DarkTip>It needs {1} light, and it's darker under the roof here. A sun lamp would do.</UIRethemedPlants_Problem_DarkTip>
+  <UIRethemedPlants_Problem_Exposed>In the light</UIRethemedPlants_Problem_Exposed>
+  <UIRethemedPlants_Problem_ColdDeath>Dies in the cold</UIRethemedPlants_Problem_ColdDeath>
+  <UIRethemedPlants_Problem_ColdDeathTip>Cold below {2} kills it by {1}, before it's grown.</UIRethemedPlants_Problem_ColdDeathTip>
+  <UIRethemedPlants_Problem_ColdRisk>May die in the cold</UIRethemedPlants_Problem_ColdRisk>
+  <UIRethemedPlants_Problem_ColdRiskTip>Cold below {2} may kill some by {1}, before they're grown.</UIRethemedPlants_Problem_ColdRiskTip>
+  <UIRethemedPlants_Problem_NeverGrows>Too cold or hot</UIRethemedPlants_Problem_NeverGrows>
+  <UIRethemedPlants_Problem_NeverGrowsTip>It only grows from {1} to {2}, so it won't be grown here within two years.</UIRethemedPlants_Problem_NeverGrowsTip>
+  <UIRethemedPlants_Problem_OldAge>Dies of old age first</UIRethemedPlants_Problem_OldAge>
+  <UIRethemedPlants_Problem_OldAgeTip>It lives {1} days, but takes {2} to grow here.</UIRethemedPlants_Problem_OldAgeTip>
+  <UIRethemedPlants_Problem_Skill>No grower can sow it</UIRethemedPlants_Problem_Skill>
+  <UIRethemedPlants_Problem_SomeCells>Grows in {0} of {1} cells</UIRethemedPlants_Problem_SomeCells>
+  <UIRethemedPlants_Problem_SomeCellsTip>It can't grow in {1} cells here: {2}</UIRethemedPlants_Problem_SomeCellsTip>
+  <UIRethemedPlants_Problem_Roofed>Under a roof</UIRethemedPlants_Problem_Roofed>
+  <UIRethemedPlants_Problem_SomeDark>Too dark in places</UIRethemedPlants_Problem_SomeDark>
+  <UIRethemedPlants_Problem_SomeDarkTip>It needs {1} light, and some roofed cells here are darker.</UIRethemedPlants_Problem_SomeDarkTip>
+  <UIRethemedPlants_Problem_Slow>Slowed by the weather</UIRethemedPlants_Problem_Slow>
+  <UIRethemedPlants_Problem_SlowTip>{1} days here, {2} at its best temperature.</UIRethemedPlants_Problem_SlowTip>
+
+  <!-- Tiles: when it's ready, its harvest, what's in storage -->
+  <UIRethemedPlants_ReadyIn>Ready in</UIRethemedPlants_ReadyIn>
+  <UIRethemedPlants_ReadyTitle>Ready</UIRethemedPlants_ReadyTitle>
+  <UIRethemedPlants_Now>Now</UIRethemedPlants_Now>
+  <UIRethemedPlants_ToHarvest>to harvest</UIRethemedPlants_ToHarvest>
+  <UIRethemedPlants_WontGrow>won't grow here</UIRethemedPlants_WontGrow>
+  <UIRethemedPlants_DaysUnit>days</UIRethemedPlants_DaysUnit>
+  <UIRethemedPlants_DayUnit>day</UIRethemedPlants_DayUnit>
+  <UIRethemedPlants_ReadyTip>Sown now, it's ready by {0}.</UIRethemedPlants_ReadyTip>
+  <UIRethemedPlants_ReadyNeverTip>It won't grow here. See the warnings.</UIRethemedPlants_ReadyNeverTip>
+  <UIRethemedPlants_CropTip>Most ready by {0}.</UIRethemedPlants_CropTip>
+  <UIRethemedPlants_CropNowTip>Most are grown, ready to harvest.</UIRethemedPlants_CropNowTip>
+  <UIRethemedPlants_CropGrown>{0} of {1} grown</UIRethemedPlants_CropGrown>
+  <UIRethemedPlants_CropColdTip>The cold kills them before most are grown.</UIRethemedPlants_CropColdTip>
+  <UIRethemedPlants_CalendarClick>Click to see the day on the Calendar.</UIRethemedPlants_CalendarClick>
+  <UIRethemedPlants_InfoClick>Click for its info card.</UIRethemedPlants_InfoClick>
+  <UIRethemedPlants_HarvestTitle>Harvest</UIRethemedPlants_HarvestTitle>
+  <UIRethemedPlants_FromPlants>from {0} plants</UIRethemedPlants_FromPlants>
+  <UIRethemedPlants_OnePlant>a plant</UIRethemedPlants_OnePlant>
+  <UIRethemedPlants_HarvestTip>About {0} {1}, worth {2}.</UIRethemedPlants_HarvestTip>
+  <UIRethemedPlants_PerPlantTip>{0} {1} a plant.</UIRethemedPlants_PerPlantTip>
+  <UIRethemedPlants_UsesClick>Click to see what it makes.</UIRethemedPlants_UsesClick>
+  <UIRethemedPlants_MadeInto>Made into</UIRethemedPlants_MadeInto>
+  <UIRethemedPlants_AsHarvestedTip>The harvest as it's gathered.</UIRethemedPlants_AsHarvestedTip>
+  <UIRethemedPlants_AlsoNeeds>Also needs {0}</UIRethemedPlants_AlsoNeeds>
+  <UIRethemedPlants_AlsoNeedsTip>It also needs {0}.</UIRethemedPlants_AlsoNeedsTip>
+  <UIRethemedPlants_UseTip>{0} {1} make {2} {3}.</UIRethemedPlants_UseTip>
+  <UIRethemedPlants_MadeTip>{0} {1} from {2} {3}.</UIRethemedPlants_MadeTip>
+  <!-- What a plant gives beside its harvest (SecondHarvestDef: barley's hay beside its flour) -->
+  <UIRethemedPlants_SecondNote>+ {0} {1}</UIRethemedPlants_SecondNote>
+  <UIRethemedPlants_SecondCount>+ {0}</UIRethemedPlants_SecondCount>
+  <UIRethemedPlants_SecondAnd>{0} and {1} {2}</UIRethemedPlants_SecondAnd>
+  <UIRethemedPlants_SecondOrAnother>{0} or another</UIRethemedPlants_SecondOrAnother>
+  <UIRethemedPlants_SecondRandomTip>One of {0}, at random.</UIRethemedPlants_SecondRandomTip>
+  <UIRethemedPlants_SecondHarvestTip>Gathered with the {0} at each harvest.</UIRethemedPlants_SecondHarvestTip>
+  <UIRethemedPlants_SecondShownTip>About {0} {1}, with {2} {3}.</UIRethemedPlants_SecondShownTip>
+  <UIRethemedPlants_FromPlantsTip>From {0} plants.</UIRethemedPlants_FromPlantsTip>
+  <UIRethemedPlants_StockTitle>In storage</UIRethemedPlants_StockTitle>
+  <UIRethemedPlants_StockTip>{0} {1} in storage on this map.</UIRethemedPlants_StockTip>
+  <!-- In place of the harvest and storage, for a plant that gives no harvest -->
+  <UIRethemedPlants_BeautyIndoors>a plant indoors</UIRethemedPlants_BeautyIndoors>
+  <UIRethemedPlants_BeautyOutdoors>a plant outdoors</UIRethemedPlants_BeautyOutdoors>
+  <UIRethemedPlants_BeautyTip>Each plant adds {0} beauty here.</UIRethemedPlants_BeautyTip>
+  <UIRethemedPlants_BeautyBothTip>Indoors {0} · outdoors {1}</UIRethemedPlants_BeautyBothTip>
+  <UIRethemedPlants_FromSowing>from sowing</UIRethemedPlants_FromSowing>
+  <UIRethemedPlants_NoLimit>no limit</UIRethemedPlants_NoLimit>
+  <UIRethemedPlants_LifespanTip>It dies of old age {0} days after it's sown. Then it has to be sown again.</UIRethemedPlants_LifespanTip>
+  <UIRethemedPlants_LifespanGrownTip>Grown in {0} days here · full grown for {1} days</UIRethemedPlants_LifespanGrownTip>
+  <UIRethemedPlants_LifespanOldAgeTip>It takes {0} days to grow here, so it dies first.</UIRethemedPlants_LifespanOldAgeTip>
+  <UIRethemedPlants_LifespanNoneTip>It never dies of old age.</UIRethemedPlants_LifespanNoneTip>
+
+  <!-- Food -->
+  <UIRethemedPlants_Food>Food</UIRethemedPlants_Food>
+  <UIRethemedPlants_NutritionSummary>{0} nutrition</UIRethemedPlants_NutritionSummary>
+  <UIRethemedPlants_Feeds>Feeds</UIRethemedPlants_Feeds>
+  <UIRethemedPlants_Who_Both>Colonists, animals</UIRethemedPlants_Who_Both>
+  <UIRethemedPlants_Who_Colonists>Colonists</UIRethemedPlants_Who_Colonists>
+  <UIRethemedPlants_Who_Animals>Animals</UIRethemedPlants_Who_Animals>
+  <UIRethemedPlants_Who_Nobody>Nobody here</UIRethemedPlants_Who_Nobody>
+  <UIRethemedPlants_WhoTip_Colonists>Colonists eat it, raw or cooked.</UIRethemedPlants_WhoTip_Colonists>
+  <UIRethemedPlants_WhoTip_NotColonists>Colonists don't eat it.</UIRethemedPlants_WhoTip_NotColonists>
+  <UIRethemedPlants_WhoTip_Animals>{0} of your {1} animals here eat it.</UIRethemedPlants_WhoTip_Animals>
+  <UIRethemedPlants_WhoTip_AnyAnimals>Plant-eating animals eat it.</UIRethemedPlants_WhoTip_AnyAnimals>
+  <UIRethemedPlants_WhoTip_NoAnimals>Animals don't eat it.</UIRethemedPlants_WhoTip_NoAnimals>
+  <UIRethemedPlants_OneColonist>One colonist</UIRethemedPlants_OneColonist>
+  <UIRethemedPlants_OneColonistTip>{0} nutrition. A colonist at 100% hunger eats {1} a day.</UIRethemedPlants_OneColonistTip>
+  <UIRethemedPlants_KeepsFed>Keeps fed</UIRethemedPlants_KeepsFed>
+  <UIRethemedPlants_KeepsFedTip>{0} nutrition a day, sown again after each harvest.</UIRethemedPlants_KeepsFedTip>
+  <UIRethemedPlants_ColonistsHereTip>{0} colonists live here.</UIRethemedPlants_ColonistsHereTip>
+  <UIRethemedPlants_FeedsColonists>{0} colonists</UIRethemedPlants_FeedsColonists>
+  <UIRethemedPlants_FeedsAnimals>{0} of your animals</UIRethemedPlants_FeedsAnimals>
+  <UIRethemedPlants_FeedsAnimalsTip>Your {0} animals eat {1} nutrition a day. This gives {2}.</UIRethemedPlants_FeedsAnimalsTip>
+
+  <!-- Needs -->
+  <UIRethemedPlants_Needs>Needs</UIRethemedPlants_Needs>
+  <UIRethemedPlants_Fertility>Fertility needed</UIRethemedPlants_Fertility>
+  <UIRethemedPlants_FertilityAny>any</UIRethemedPlants_FertilityAny>
+  <UIRethemedPlants_FertilityAnyTip>Grows the same on any soil.</UIRethemedPlants_FertilityAnyTip>
+  <UIRethemedPlants_FertilityTip>Needs {0} fertility or more.</UIRethemedPlants_FertilityTip>
+  <UIRethemedPlants_FertilityHereTip>The soil here is {0}.</UIRethemedPlants_FertilityHereTip>
+  <UIRethemedPlants_FertilityJustTip>Only just enough.</UIRethemedPlants_FertilityJustTip>
+  <UIRethemedPlants_SensitivityTip>How much the soil changes its speed. High means slow in poor soil and fast in rich.</UIRethemedPlants_SensitivityTip>
+  <UIRethemedPlants_SensitivityHereTip>The soil here has it grow at {0} speed.</UIRethemedPlants_SensitivityHereTip>
+  <UIRethemedPlants_Safest>Safest temperature</UIRethemedPlants_Safest>
+  <UIRethemedPlants_SafestTip>Fastest from {0} to {1}. Stops below {2} or above {3}.</UIRethemedPlants_SafestTip>
+  <UIRethemedPlants_SafestColdTip>Outdoors, cold below {0} kills it.</UIRethemedPlants_SafestColdTip>
+  <UIRethemedPlants_SafestGoodTip>The weather here suits it.</UIRethemedPlants_SafestGoodTip>
+  <UIRethemedPlants_SafestSlowTip>The weather here slows it: {0} days, not {1}.</UIRethemedPlants_SafestSlowTip>
+  <UIRethemedPlants_SafestRiskTip>The cold here may kill it first. See the warnings.</UIRethemedPlants_SafestRiskTip>
+  <UIRethemedPlants_SafestWarnTip>The weather here stops it. See the warnings.</UIRethemedPlants_SafestWarnTip>
+  <UIRethemedPlants_SkillToSow>Skill to sow</UIRethemedPlants_SkillToSow>
+  <UIRethemedPlants_SkillBestTip>Your best grower here has {0}.</UIRethemedPlants_SkillBestTip>
+  <UIRethemedPlants_SkillNoGrowersTip>None of your colonists here grows.</UIRethemedPlants_SkillNoGrowersTip>
+  <UIRethemedPlants_SkillMechTip>A mech of yours can sow it.</UIRethemedPlants_SkillMechTip>
+
+  <!-- Growing season -->
+  <UIRethemedPlants_Season>Growing season</UIRethemedPlants_Season>
+  <UIRethemedPlants_SeasonPeriod>Growing period</UIRethemedPlants_SeasonPeriod>
+  <UIRethemedPlants_SeasonAllYear>All year</UIRethemedPlants_SeasonAllYear>
+  <UIRethemedPlants_SeasonAllYearTip>Its best temperatures, {0} to {1}, last all year here.</UIRethemedPlants_SeasonAllYearTip>
+  <UIRethemedPlants_SeasonNever>None</UIRethemedPlants_SeasonNever>
+  <UIRethemedPlants_SeasonNeverTip>Its best temperatures, {0} to {1}, never last here.</UIRethemedPlants_SeasonNeverTip>
+  <UIRethemedPlants_SeasonEnds>Season ends</UIRethemedPlants_SeasonEnds>
+  <UIRethemedPlants_SeasonStarts>Season starts</UIRethemedPlants_SeasonStarts>
+  <UIRethemedPlants_SeasonInTime>Grown in time</UIRethemedPlants_SeasonInTime>
+  <UIRethemedPlants_Yes>Yes</UIRethemedPlants_Yes>
+  <UIRethemedPlants_SeasonSpareTip>{0} days to spare.</UIRethemedPlants_SeasonSpareTip>
+  <UIRethemedPlants_SeasonShort>{0} days short</UIRethemedPlants_SeasonShort>
+  <UIRethemedPlants_SeasonShortTip>The season ends {0} days before it's grown.</UIRethemedPlants_SeasonShortTip>
+
+  <!-- Harvest dates, for a calendar mod that reads them (HarvestDates) -->
+  <UIRethemedPlants_Calendar_Harvest>{0} ready: {1}</UIRethemedPlants_Calendar_Harvest>
+  <UIRethemedPlants_Calendar_HarvestMoved>{0} ready: {1} ({2})</UIRethemedPlants_Calendar_HarvestMoved>
+  <UIRethemedPlants_Calendar_HarvestNow>{0} to harvest: {1}</UIRethemedPlants_Calendar_HarvestNow>
+  <UIRethemedPlants_Calendar_Later>{0} later</UIRethemedPlants_Calendar_Later>
+  <UIRethemedPlants_Calendar_Sooner>{0} sooner</UIRethemedPlants_Calendar_Sooner>
+  <UIRethemedPlants_Calendar_Growers>{0} {1}</UIRethemedPlants_Calendar_Growers>
+  <UIRethemedPlants_Calendar_Spread>first {0}, last {1}</UIRethemedPlants_Calendar_Spread>
+  <UIRethemedPlants_Calendar_Unsown>{0} cells not sown yet</UIRethemedPlants_Calendar_Unsown>
+  <UIRethemedPlants_Calendar_Yield>About {0} {1}.</UIRethemedPlants_Calendar_Yield>
+  <UIRethemedPlants_Calendar_MovedTip>First worked out as {0}.</UIRethemedPlants_Calendar_MovedTip>
+
+  <!-- The Harvests tab -->
+  <UIRethemedPlants_HarvestsPart>the Harvests tab</UIRethemedPlants_HarvestsPart>
+  <UIRethemedPlants_Harvests_Title>Harvests</UIRethemedPlants_Harvests_Title>
+  <UIRethemedPlants_Harvests_GearTip>The Harvests tab's settings.</UIRethemedPlants_Harvests_GearTip>
+  <UIRethemedPlants_Harvests_Crops>Crops</UIRethemedPlants_Harvests_Crops>
+  <UIRethemedPlants_Harvests_NoCrops>No crops yet. Growing zones and hydroponics basins show here, and with the acorn button, the wild plants you can harvest.</UIRethemedPlants_Harvests_NoCrops>
+  <UIRethemedPlants_Harvests_NoCropsOrWild>No crops yet, and no wild plants to harvest where your colonists have been.</UIRethemedPlants_Harvests_NoCropsOrWild>
+  <UIRethemedPlants_Harvests_NoDetails>Click a crop to see its details.</UIRethemedPlants_Harvests_NoDetails>
+  <UIRethemedPlants_Harvests_SearchHint>Search crops...</UIRethemedPlants_Harvests_SearchHint>
+  <UIRethemedPlants_Harvests_GroupByKindTip>Crops sorted into their plants' kinds, each under a heading that folds.</UIRethemedPlants_Harvests_GroupByKindTip>
+  <UIRethemedPlants_Harvests_DangerOnly>Only crops with problems</UIRethemedPlants_Harvests_DangerOnly>
+  <UIRethemedPlants_Harvests_DangerOnlyTip>Hides crops with nothing wrong.</UIRethemedPlants_Harvests_DangerOnlyTip>
+  <UIRethemedPlants_Harvests_ReadyOnly>Only crops ready to harvest</UIRethemedPlants_Harvests_ReadyOnly>
+  <UIRethemedPlants_Harvests_ReadyOnlyTip>Hides crops still growing.</UIRethemedPlants_Harvests_ReadyOnlyTip>
+  <UIRethemedPlants_HarvestSort_Ready>Ready soonest</UIRethemedPlants_HarvestSort_Ready>
+  <UIRethemedPlants_HarvestSort_ReadyTip>Soonest ready first, what won't be ready last.</UIRethemedPlants_HarvestSort_ReadyTip>
+  <UIRethemedPlants_HarvestSort_Danger>Danger</UIRethemedPlants_HarvestSort_Danger>
+  <UIRethemedPlants_HarvestSort_DangerTip>Worst off first: what's dying or stopped, then what's held back.</UIRethemedPlants_HarvestSort_DangerTip>
+  <UIRethemedPlants_HarvestSort_Nutrition>Nutrition a day</UIRethemedPlants_HarvestSort_Nutrition>
+  <UIRethemedPlants_HarvestSort_NutritionTip>Most nutrition a day first. Wild plants follow, by the nutrition they hold.</UIRethemedPlants_HarvestSort_NutritionTip>
+  <UIRethemedPlants_HarvestSort_Value>Worth</UIRethemedPlants_HarvestSort_Value>
+  <UIRethemedPlants_HarvestSort_ValueTip>Most silver in the ground first.</UIRethemedPlants_HarvestSort_ValueTip>
+  <UIRethemedPlants_HarvestSort_Name>Name</UIRethemedPlants_HarvestSort_Name>
+  <UIRethemedPlants_HarvestSort_NameTip>By the zone's or grower's name.</UIRethemedPlants_HarvestSort_NameTip>
+
+  <!-- The Harvests tab: its title bar and the colony's tiles -->
+  <UIRethemedPlants_Harvests_Stat_Crops>Crops</UIRethemedPlants_Harvests_Stat_Crops>
+  <UIRethemedPlants_Harvests_Stat_CropsTip>Growing zones and groups of growers, each with what it grows.</UIRethemedPlants_Harvests_Stat_CropsTip>
+  <UIRethemedPlants_Harvests_Stat_Ready>Ready</UIRethemedPlants_Harvests_Stat_Ready>
+  <UIRethemedPlants_Harvests_Stat_ReadyTip>Crops grown and waiting to be harvested.</UIRethemedPlants_Harvests_Stat_ReadyTip>
+  <UIRethemedPlants_Harvests_Stat_Danger>In danger</UIRethemedPlants_Harvests_Stat_Danger>
+  <UIRethemedPlants_Harvests_Stat_DangerTip>Crops dying, blighted or freezing, or that won't grow where they are.</UIRethemedPlants_Harvests_Stat_DangerTip>
+  <UIRethemedPlants_Harvests_Stat_HeldBack>Held back</UIRethemedPlants_Harvests_Stat_HeldBack>
+  <UIRethemedPlants_Harvests_Stat_HeldBackTip>Crops slowed or in the way of something: the cold, no power, sowing turned off.</UIRethemedPlants_Harvests_Stat_HeldBackTip>
+  <UIRethemedPlants_Harvests_ColonistsFed>Colonists fed</UIRethemedPlants_Harvests_ColonistsFed>
+  <UIRethemedPlants_Harvests_OfCount>of {0}</UIRethemedPlants_Harvests_OfCount>
+  <UIRethemedPlants_Harvests_ColonistsFedNote>kept fed by your crops</UIRethemedPlants_Harvests_ColonistsFedNote>
+  <UIRethemedPlants_Harvests_ColonistsFedTip>Your food crops give {0} nutrition a day, each sown again after each harvest. Your {1} colonists and prisoners eat {2} a day.\n\nCounted as raw food: cooked into meals, it goes further.</UIRethemedPlants_Harvests_ColonistsFedTip>
+  <UIRethemedPlants_Harvests_NoColonists>no colonists</UIRethemedPlants_Harvests_NoColonists>
+  <UIRethemedPlants_Harvests_NoColonistsTip>Nobody on your maps eats.</UIRethemedPlants_Harvests_NoColonistsTip>
+  <UIRethemedPlants_Harvests_AnimalsFed>Animals fed</UIRethemedPlants_Harvests_AnimalsFed>
+  <UIRethemedPlants_Harvests_AnimalsFedNote>of {0} animals' food</UIRethemedPlants_Harvests_AnimalsFedNote>
+  <UIRethemedPlants_Harvests_AnimalsFedTip>Your feed crops give {0} nutrition a day. Your {1} animals that eat {2} eat {3} a day.</UIRethemedPlants_Harvests_AnimalsFedTip>
+  <UIRethemedPlants_Harvests_NoAnimals>no animals</UIRethemedPlants_Harvests_NoAnimals>
+  <UIRethemedPlants_Harvests_NoAnimalsTip>None of your animals eat {0}.</UIRethemedPlants_Harvests_NoAnimalsTip>
+  <UIRethemedPlants_Harvests_NextHarvest>Next harvest</UIRethemedPlants_Harvests_NextHarvest>
+  <UIRethemedPlants_Harvests_CropIn>{0} in {1}</UIRethemedPlants_Harvests_CropIn>
+  <UIRethemedPlants_Harvests_NextNowTip>{0} is ready to harvest. Crops ready now: {1}.</UIRethemedPlants_Harvests_NextNowTip>
+  <UIRethemedPlants_Harvests_NextTip>{0} is ready by {1}.</UIRethemedPlants_Harvests_NextTip>
+  <UIRethemedPlants_Harvests_NoNextTip>Nothing in the ground is growing toward a harvest.</UIRethemedPlants_Harvests_NoNextTip>
+  <UIRethemedPlants_Harvests_ShowClick>Click to see it in the details.</UIRethemedPlants_Harvests_ShowClick>
+  <UIRethemedPlants_Harvests_Worth>Worth</UIRethemedPlants_Harvests_Worth>
+  <UIRethemedPlants_Harvests_WorthNote>in the ground</UIRethemedPlants_Harvests_WorthNote>
+  <UIRethemedPlants_Harvests_WorthTip>What your crops in the ground, and the cells still to be sown, are worth harvested: {0}.</UIRethemedPlants_Harvests_WorthTip>
+
+  <!-- The Harvests tab: a crop's card -->
+  <UIRethemedPlants_Harvests_ReadyNow>Ready to harvest</UIRethemedPlants_Harvests_ReadyNow>
+  <UIRethemedPlants_Harvests_ReadyIn>Ready in {0} days</UIRethemedPlants_Harvests_ReadyIn>
+  <UIRethemedPlants_Harvests_Grown>Grown</UIRethemedPlants_Harvests_Grown>
+  <UIRethemedPlants_Harvests_GrownIn>Grown in {0} days</UIRethemedPlants_Harvests_GrownIn>
+  <UIRethemedPlants_Harvests_NotReady>Won't be ready</UIRethemedPlants_Harvests_NotReady>
+  <UIRethemedPlants_Harvests_NothingGrowing>Nothing growing</UIRethemedPlants_Harvests_NothingGrowing>
+  <UIRethemedPlants_Harvests_CardClick>Click to see its details. Double-click to show it on the map.</UIRethemedPlants_Harvests_CardClick>
+
+  <!-- The Harvests tab: what's wrong -->
+  <UIRethemedPlants_Harvests_PlantsCount>{0} plants</UIRethemedPlants_Harvests_PlantsCount>
+  <UIRethemedPlants_Harvests_GrowersCount>{0} growers</UIRethemedPlants_Harvests_GrowersCount>
+  <UIRethemedPlants_Harvests_Blight>Blight</UIRethemedPlants_Harvests_Blight>
+  <UIRethemedPlants_Harvests_BlightTip>The blight has {0} of the plants. It spreads to plants nearby: cut the blighted ones.</UIRethemedPlants_Harvests_BlightTip>
+  <UIRethemedPlants_Harvests_Dying>Dying</UIRethemedPlants_Harvests_Dying>
+  <UIRethemedPlants_Harvests_DyingTip>{0} plants are dying: {2}. The first is dead in about {3} days.</UIRethemedPlants_Harvests_DyingTip>
+  <UIRethemedPlants_Harvests_DyingLight>in the light</UIRethemedPlants_Harvests_DyingLight>
+  <UIRethemedPlants_Harvests_DyingVacuum>in the vacuum</UIRethemedPlants_Harvests_DyingVacuum>
+  <UIRethemedPlants_Harvests_DyingPollution>the ground is polluted</UIRethemedPlants_Harvests_DyingPollution>
+  <UIRethemedPlants_Harvests_DyingNoPollution>the ground isn't polluted</UIRethemedPlants_Harvests_DyingNoPollution>
+  <UIRethemedPlants_Harvests_DyingGround>the ground doesn't suit them</UIRethemedPlants_Harvests_DyingGround>
+  <UIRethemedPlants_Harvests_DyingOld>old age</UIRethemedPlants_Harvests_DyingOld>
+  <UIRethemedPlants_Harvests_DyingDark>too long without light</UIRethemedPlants_Harvests_DyingDark>
+  <UIRethemedPlants_Harvests_Unpowered>No power</UIRethemedPlants_Harvests_Unpowered>
+  <UIRethemedPlants_Harvests_UnpoweredPlantsTip>{0} growers have no power. The plants on them wither until it's back.</UIRethemedPlants_Harvests_UnpoweredPlantsTip>
+  <UIRethemedPlants_Harvests_UnpoweredTip>{0} growers have no power, so nothing is sown on them.</UIRethemedPlants_Harvests_UnpoweredTip>
+  <UIRethemedPlants_Harvests_ColdKills>Cold kills it</UIRethemedPlants_Harvests_ColdKills>
+  <UIRethemedPlants_Harvests_ColdKillsTip>The cold kills the crop by {1}, before most of it is grown.</UIRethemedPlants_Harvests_ColdKillsTip>
+  <UIRethemedPlants_Harvests_Freezing>Freezing</UIRethemedPlants_Harvests_Freezing>
+  <UIRethemedPlants_Harvests_FreezingTip>Below {1}, the cold can kill it at any moment.</UIRethemedPlants_Harvests_FreezingTip>
+  <UIRethemedPlants_Harvests_NeverReady>Won't be ready</UIRethemedPlants_Harvests_NeverReady>
+  <UIRethemedPlants_Harvests_NeverReadyTip>In the weather ahead, most of it won't be grown within two years.</UIRethemedPlants_Harvests_NeverReadyTip>
+  <UIRethemedPlants_Harvests_TooCold>Too cold to grow</UIRethemedPlants_Harvests_TooCold>
+  <UIRethemedPlants_Harvests_TooColdTip>It stops growing below {1}.</UIRethemedPlants_Harvests_TooColdTip>
+  <UIRethemedPlants_Harvests_TooHot>Too hot to grow</UIRethemedPlants_Harvests_TooHot>
+  <UIRethemedPlants_Harvests_TooHotTip>It stops growing above {1}.</UIRethemedPlants_Harvests_TooHotTip>
+  <UIRethemedPlants_Harvests_NoSowing>Sowing off</UIRethemedPlants_Harvests_NoSowing>
+  <UIRethemedPlants_Harvests_NoSowingTip>Sowing is turned off for this zone, so its {0} empty cells stay empty.</UIRethemedPlants_Harvests_NoSowingTip>
+  <!-- Another mod's switch on the zone for whether its crop is harvested (ReGrowth 2's Allow harvest). {0} is that switch's name, {1} the plant. -->
+  <UIRethemedPlants_Harvests_HarvestOff>Not harvested</UIRethemedPlants_Harvests_HarvestOff>
+  <UIRethemedPlants_Harvests_HarvestOffTip>{0} is off on this zone, so nobody harvests its {1}.</UIRethemedPlants_Harvests_HarvestOffTip>
+  <UIRethemedPlants_Harvests_HarvestSwitch>Harvesting</UIRethemedPlants_Harvests_HarvestSwitch>
+
+  <!-- The Harvests tab: what's wrong with buildings that grow a harvest themselves -->
+  <UIRethemedPlants_Harvests_Idle>Nothing to grow</UIRethemedPlants_Harvests_Idle>
+  <UIRethemedPlants_Harvests_IdleAutoTip>{0} growers are set to grow nothing. Pick what they grow in their own tab.</UIRethemedPlants_Harvests_IdleAutoTip>
+  <UIRethemedPlants_Harvests_BrokenDown>Broken down</UIRethemedPlants_Harvests_BrokenDown>
+  <UIRethemedPlants_Harvests_BrokenDownAutoTip>{0} growers have broken down and grow nothing until they're repaired.</UIRethemedPlants_Harvests_BrokenDownAutoTip>
+  <UIRethemedPlants_Harvests_SwitchedOff>Switched off</UIRethemedPlants_Harvests_SwitchedOff>
+  <UIRethemedPlants_Harvests_SwitchedOffAutoTip>{0} growers are switched off and grow nothing until they're switched on.</UIRethemedPlants_Harvests_SwitchedOffAutoTip>
+  <UIRethemedPlants_Harvests_UnpoweredAutoTip>{0} growers have no power and grow nothing until it's back.</UIRethemedPlants_Harvests_UnpoweredAutoTip>
+  <UIRethemedPlants_Harvests_NoFuel>Out of fuel</UIRethemedPlants_Harvests_NoFuel>
+  <UIRethemedPlants_Harvests_NoFuelAutoTip>{0} growers are out of fuel and grow nothing until they're refuelled.</UIRethemedPlants_Harvests_NoFuelAutoTip>
+  <UIRethemedPlants_Harvests_Stopped>Stopped</UIRethemedPlants_Harvests_Stopped>
+  <UIRethemedPlants_Harvests_StoppedAutoTip>{0} growers have stopped growing. Their own tab says why.</UIRethemedPlants_Harvests_StoppedAutoTip>
+
+  <!-- The Harvests tab: a crop's details -->
+  <UIRethemedPlants_Harvests_ChangePlant>Grow something else</UIRethemedPlants_Harvests_ChangePlant>
+  <UIRethemedPlants_Harvests_ChangePlantTip>Picks the plant to grow here, as its own button does.</UIRethemedPlants_Harvests_ChangePlantTip>
+  <UIRethemedPlants_Harvests_ShowOnMap>Show on map</UIRethemedPlants_Harvests_ShowOnMap>
+  <UIRethemedPlants_Harvests_ShowOnMapTip>Closes the tab and selects it on the map.</UIRethemedPlants_Harvests_ShowOnMapTip>
+  <UIRethemedPlants_Harvests_GrownNote>grown</UIRethemedPlants_Harvests_GrownNote>
+  <UIRethemedPlants_Harvests_NothingToHarvest>nothing to harvest</UIRethemedPlants_Harvests_NothingToHarvest>
+  <UIRethemedPlants_Harvests_NothingToHarvestTip>It's grown for how it looks, not for a harvest.</UIRethemedPlants_Harvests_NothingToHarvestTip>
+  <UIRethemedPlants_Harvests_Growth>Growth</UIRethemedPlants_Harvests_Growth>
+  <UIRethemedPlants_Harvests_GrowthTip>How far the middle plant has grown.</UIRethemedPlants_Harvests_GrowthTip>
+  <UIRethemedPlants_Harvests_NothingPlanted>nothing planted</UIRethemedPlants_Harvests_NothingPlanted>
+  <UIRethemedPlants_Harvests_NothingPlantedTip>Nothing is in the ground yet.</UIRethemedPlants_Harvests_NothingPlantedTip>
+  <UIRethemedPlants_Harvests_WorthCropNote>when harvested</UIRethemedPlants_Harvests_WorthCropNote>
+  <UIRethemedPlants_Harvests_WorthCropTip>Its harvest of {0} {1} is worth {2}, from the plants in the ground and the cells still to be sown.</UIRethemedPlants_Harvests_WorthCropTip>
+  <UIRethemedPlants_Harvests_Sowing>Sowing</UIRethemedPlants_Harvests_Sowing>
+  <UIRethemedPlants_Harvests_On>On</UIRethemedPlants_Harvests_On>
+  <UIRethemedPlants_Harvests_Off>Off</UIRethemedPlants_Harvests_Off>
+  <UIRethemedPlants_Harvests_ToSow>{0} cells to sow</UIRethemedPlants_Harvests_ToSow>
+  <UIRethemedPlants_Harvests_AllSown>every cell sown</UIRethemedPlants_Harvests_AllSown>
+  <UIRethemedPlants_Harvests_LeftEmpty>{0} cells left empty</UIRethemedPlants_Harvests_LeftEmpty>
+  <UIRethemedPlants_Harvests_NoPowerNote>no power</UIRethemedPlants_Harvests_NoPowerNote>
+  <UIRethemedPlants_Harvests_SowingOnTip>The zone sows its empty cells.</UIRethemedPlants_Harvests_SowingOnTip>
+  <UIRethemedPlants_Harvests_SowingOffTip>Sowing is off: its empty cells stay empty.</UIRethemedPlants_Harvests_SowingOffTip>
+  <UIRethemedPlants_Harvests_SowingOffClick>Click to turn sowing off, as the zone's own button does.</UIRethemedPlants_Harvests_SowingOffClick>
+  <UIRethemedPlants_Harvests_SowingOnClick>Click to turn sowing on, as the zone's own button does.</UIRethemedPlants_Harvests_SowingOnClick>
+  <!-- Where another mod's button stands in for the zone's own (ReGrowth 2's sow modes): it comes after that button's own description. -->
+  <UIRethemedPlants_Harvests_SowingModeClick>Click to change it, as the zone's own button does.</UIRethemedPlants_Harvests_SowingModeClick>
+  <UIRethemedPlants_Harvests_SowingGrowersTip>Its growers sow their empty cells while they have power.</UIRethemedPlants_Harvests_SowingGrowersTip>
+  <UIRethemedPlants_Harvests_Planted>Planted</UIRethemedPlants_Harvests_Planted>
+  <UIRethemedPlants_Harvests_CellsPlanted>cells planted</UIRethemedPlants_Harvests_CellsPlanted>
+  <UIRethemedPlants_Harvests_PlantedTip>{0} plants in the {1} cells it grows in.</UIRethemedPlants_Harvests_PlantedTip>
+  <UIRethemedPlants_Harvests_Conditions>Growing conditions</UIRethemedPlants_Harvests_Conditions>
+  <UIRethemedPlants_Harvests_Soil>Soil fertility</UIRethemedPlants_Harvests_Soil>
+  <UIRethemedPlants_Harvests_SoilTip>The soil here is {0} fertile on average, so it grows at {1} speed.</UIRethemedPlants_Harvests_SoilTip>
+  <UIRethemedPlants_Harvests_Light>Light</UIRethemedPlants_Harvests_Light>
+  <UIRethemedPlants_Harvests_OpenSky>Open sky</UIRethemedPlants_Harvests_OpenSky>
+  <UIRethemedPlants_Harvests_UnderRoof>Lamps, {0} speed</UIRethemedPlants_Harvests_UnderRoof>
+  <UIRethemedPlants_Harvests_PartSky>{0} open sky</UIRethemedPlants_Harvests_PartSky>
+  <UIRethemedPlants_Harvests_LightTip>{0} of it is under the open sky. Under the roof, its lamps have it grow at {1} speed.</UIRethemedPlants_Harvests_LightTip>
+  <UIRethemedPlants_Harvests_TemperatureNow>Temperature now</UIRethemedPlants_Harvests_TemperatureNow>
+
+  <!-- The Harvests tab: the details of buildings that grow a harvest themselves -->
+  <UIRethemedPlants_Harvests_ChangeAutoTip>Selects it and opens its own tab, where what it grows is picked.</UIRethemedPlants_Harvests_ChangeAutoTip>
+  <UIRethemedPlants_Harvests_NoneRunning>none running</UIRethemedPlants_Harvests_NoneRunning>
+  <UIRethemedPlants_Harvests_NoneRunningTip>None of them is running, so nothing grows until one is.</UIRethemedPlants_Harvests_NoneRunningTip>
+  <UIRethemedPlants_Harvests_AutoNowTip>{0} growers have their harvest done, waiting for someone to take it out.</UIRethemedPlants_Harvests_AutoNowTip>
+  <UIRethemedPlants_Harvests_AutoReadyTip>The first of them running is done by {0}.</UIRethemedPlants_Harvests_AutoReadyTip>
+  <UIRethemedPlants_Harvests_EveryDays>every {0} days</UIRethemedPlants_Harvests_EveryDays>
+  <UIRethemedPlants_Harvests_OnAverage>on average</UIRethemedPlants_Harvests_OnAverage>
+  <UIRethemedPlants_Harvests_AlongNote>of this harvest</UIRethemedPlants_Harvests_AlongNote>
+  <UIRethemedPlants_Harvests_AutoGrowthTip>How far along this harvest is.</UIRethemedPlants_Harvests_AutoGrowthTip>
+  <UIRethemedPlants_Harvests_EachHarvest>each harvest</UIRethemedPlants_Harvests_EachHarvest>
+  <UIRethemedPlants_Harvests_WorthAutoTip>Each harvest of {0} {1} is worth {2}.</UIRethemedPlants_Harvests_WorthAutoTip>
+  <UIRethemedPlants_Harvests_Running>Running</UIRethemedPlants_Harvests_Running>
+  <UIRethemedPlants_Harvests_AllRunning>all running</UIRethemedPlants_Harvests_AllRunning>
+  <UIRethemedPlants_Harvests_RunningTip>{0} of {1} are running.</UIRethemedPlants_Harvests_RunningTip>
+  <UIRethemedPlants_Harvests_RunningWhyTip>One stops for a breakdown, its switch, its power or its fuel, or as its own mod says.</UIRethemedPlants_Harvests_RunningWhyTip>
+  <UIRethemedPlants_Harvests_Power>Power</UIRethemedPlants_Harvests_Power>
+  <UIRethemedPlants_Harvests_WattsUnit>W</UIRethemedPlants_Harvests_WattsUnit>
+  <UIRethemedPlants_Harvests_PowerNote>while running</UIRethemedPlants_Harvests_PowerNote>
+  <UIRethemedPlants_Harvests_PowerTip>They use {0} W all told while they run.</UIRethemedPlants_Harvests_PowerTip>
+  <UIRethemedPlants_Harvests_NoPowerNeeded>needs no power</UIRethemedPlants_Harvests_NoPowerNeeded>
+  <UIRethemedPlants_Harvests_NoPowerNeededTip>They need no power to run.</UIRethemedPlants_Harvests_NoPowerNeededTip>
+
+  <!-- The Harvests tab: wild plants that can be harvested, outside the crops -->
+  <UIRethemedPlants_Harvests_ShowWild>Show wild plants</UIRethemedPlants_Harvests_ShowWild>
+  <UIRethemedPlants_Harvests_ShowWildTip>Wild plants you can harvest show among the crops, ready now or later: berries, healroot and the like. Not trees for wood.</UIRethemedPlants_Harvests_ShowWildTip>
+  <UIRethemedPlants_Harvests_WildWhere>{0} wild</UIRethemedPlants_Harvests_WildWhere>
+  <UIRethemedPlants_Harvests_WildHarvestable>{0}/{1} harvestable</UIRethemedPlants_Harvests_WildHarvestable>
+  <UIRethemedPlants_Harvests_WildCardTip>Growing wild. {0} of {1} harvestable, {2} marked.</UIRethemedPlants_Harvests_WildCardTip>
+  <UIRethemedPlants_Harvests_WildMarkedCardTip>Growing wild. {0} marked for harvest.</UIRethemedPlants_Harvests_WildMarkedCardTip>
+  <UIRethemedPlants_Harvests_WildReadyNote>{0} of {1} ready</UIRethemedPlants_Harvests_WildReadyNote>
+  <UIRethemedPlants_Harvests_WildReadyTip>{0} can be harvested now. Mark them with the Harvest button and whoever does plant cutting brings them in.</UIRethemedPlants_Harvests_WildReadyTip>
+  <UIRethemedPlants_Harvests_WildNextTip>The next is ready to harvest by {0}.</UIRethemedPlants_Harvests_WildNextTip>
+  <UIRethemedPlants_Harvests_WildNeverTip>None of them will be ready to harvest in the next two years where they grow.</UIRethemedPlants_Harvests_WildNeverTip>
+  <UIRethemedPlants_Harvests_WildHarvestTip>All of them grown give about {0} {1}, worth {2}. Those ready now give about {3}.</UIRethemedPlants_Harvests_WildHarvestTip>
+  <UIRethemedPlants_Harvests_WildGrowthTip>How far the middle one has grown. Each can be harvested from {0} grown, and gives more the more it's grown.</UIRethemedPlants_Harvests_WildGrowthTip>
+  <UIRethemedPlants_Harvests_AllGrownNote>all grown</UIRethemedPlants_Harvests_AllGrownNote>
+  <UIRethemedPlants_Harvests_WorthWildTip>All of them grown give {0} {1}, worth {2}.</UIRethemedPlants_Harvests_WorthWildTip>
+  <UIRethemedPlants_Harvests_MarkedTitle>Marked</UIRethemedPlants_Harvests_MarkedTitle>
+  <UIRethemedPlants_Harvests_ForHarvestNote>for harvest</UIRethemedPlants_Harvests_ForHarvestNote>
+  <UIRethemedPlants_Harvests_WildMarkedTip>{0} of them are marked for harvest. {1} more can be harvested now.</UIRethemedPlants_Harvests_WildMarkedTip>
+  <UIRethemedPlants_Harvests_MarkClick>Click to mark the {0} ready now, as the Harvest button does.</UIRethemedPlants_Harvests_MarkClick>
+  <UIRethemedPlants_Harvests_NoHarvesters>Nobody to harvest</UIRethemedPlants_Harvests_NoHarvesters>
+  <UIRethemedPlants_Harvests_NoHarvestersTip>Some are marked, but nobody here does plant cutting, the work that harvests them.</UIRethemedPlants_Harvests_NoHarvestersTip>
+  <UIRethemedPlants_Harvests_Harvesters>Harvesters</UIRethemedPlants_Harvests_Harvesters>
+  <UIRethemedPlants_Harvests_HarvestersNote>do plant cutting</UIRethemedPlants_Harvests_HarvestersNote>
+  <UIRethemedPlants_Harvests_HarvestersTip>{0} of your {1} colonists here do plant cutting, the work that harvests what's marked.</UIRethemedPlants_Harvests_HarvestersTip>
+  <UIRethemedPlants_Harvests_HarvestersMechsTip>Your mechs do it too.</UIRethemedPlants_Harvests_HarvestersMechsTip>
+  <UIRethemedPlants_Harvests_WorkTabClick>Click to open the Work tab.</UIRethemedPlants_Harvests_WorkTabClick>
+  <UIRethemedPlants_Harvests_EveryoneHere>Everyone here</UIRethemedPlants_Harvests_EveryoneHere>
+  <UIRethemedPlants_Harvests_EveryoneHereTip>{0} nutrition, all of them grown. The {1} colonists and prisoners here eat {2} a day.</UIRethemedPlants_Harvests_EveryoneHereTip>
+
+  <!-- Settings -->
+  <UIRethemedPlants_Settings_Picker>Themed plant picker</UIRethemedPlants_Settings_Picker>
+  <UIRethemedPlants_Settings_PickerTip>The "Set plant to grow" menu as the themed picker. Off, the game's own menu.</UIRethemedPlants_Settings_PickerTip>
+  <UIRethemedPlants_Settings_OtherMods>Other mods patch the "Set plant to grow" button: {0}. What they add to its menu still shows.</UIRethemedPlants_Settings_OtherMods>
+  <UIRethemedPlants_Settings_PickerCard>Picker</UIRethemedPlants_Settings_PickerCard>
+  <UIRethemedPlants_Settings_PickerHint>The "Set plant to grow" window.</UIRethemedPlants_Settings_PickerHint>
+  <UIRethemedPlants_Settings_ClosesOnPick>Closes on pick</UIRethemedPlants_Settings_ClosesOnPick>
+  <UIRethemedPlants_Settings_StaysOpen>Stays open</UIRethemedPlants_Settings_StaysOpen>
+  <UIRethemedPlants_Settings_CloseOnPick>Close on pick</UIRethemedPlants_Settings_CloseOnPick>
+  <UIRethemedPlants_Settings_CloseOnPickTip>Picking a plant closes the picker, as the game's menu does. Off, it stays open.</UIRethemedPlants_Settings_CloseOnPickTip>
+  <UIRethemedPlants_Settings_HideNotes>Hide gameplay notes</UIRethemedPlants_Settings_HideNotes>
+  <UIRethemedPlants_Settings_HideNotesTip>Leaves out the notes mods add under a plant's description, such as Vanilla Expanded's "Gameplay effect".</UIRethemedPlants_Settings_HideNotesTip>
+  <UIRethemedPlants_Settings_FertilityOnCards>Fertility on cards</UIRethemedPlants_Settings_FertilityOnCards>
+  <UIRethemedPlants_Settings_FertilityOnCardsTip>Shows on each card the fertility it needs and how much the soil changes its speed. They're coloured by how the soil here suits it.</UIRethemedPlants_Settings_FertilityOnCardsTip>
+  <UIRethemedPlants_Settings_PeekingPlants>Plants peeking out</UIRethemedPlants_Settings_PeekingPlants>
+  <UIRethemedPlants_Settings_PeekingPlantsTip>Where the plant growing here peeks out from behind the picker, facing out from it. Picking another, it goes back in and the new one comes out.</UIRethemedPlants_Settings_PeekingPlantsTip>
+  <UIRethemedPlants_PeekingPlants_None>None</UIRethemedPlants_PeekingPlants_None>
+  <UIRethemedPlants_PeekingPlants_HalfTop>Half, at the top</UIRethemedPlants_PeekingPlants_HalfTop>
+  <UIRethemedPlants_PeekingPlants_HalfBottom>Half, at the bottom</UIRethemedPlants_PeekingPlants_HalfBottom>
+  <UIRethemedPlants_PeekingPlants_Full>All the way round</UIRethemedPlants_PeekingPlants_Full>
+  <UIRethemedPlants_Settings_PeekingMoves>Plants animate in and out</UIRethemedPlants_Settings_PeekingMoves>
+  <UIRethemedPlants_Settings_PeekingMovesTip>The plants come out from behind the picker as it opens and go back in as it closes, and picking another, they ripple round to the new one. Off, they're simply there, fading in and out with the window. Whether the window itself fades in and out is in UI Rethemed - Core's settings, under Animations; turning Animations off there stops these too.</UIRethemedPlants_Settings_PeekingMovesTip>
+  <UIRethemedPlants_Settings_PeekingScale>Plants' scale</UIRethemedPlants_Settings_PeekingScale>
+  <UIRethemedPlants_Settings_PeekingScaleTip>How big the plants peeking out are, so how far out round the picker they reach.</UIRethemedPlants_Settings_PeekingScaleTip>
+  <UIRethemedPlants_Settings_PeekingDensity>Plants' density</UIRethemedPlants_Settings_PeekingDensity>
+  <UIRethemedPlants_Settings_PeekingDensityTip>How close together the plants peeking out grow: more of them, overlapping more, or fewer with gaps between them.</UIRethemedPlants_Settings_PeekingDensityTip>
+  <UIRethemedPlants_Settings_Width>Width</UIRethemedPlants_Settings_Width>
+  <UIRethemedPlants_Settings_WidthTip>The picker's widest, never past the screen.</UIRethemedPlants_Settings_WidthTip>
+  <UIRethemedPlants_Settings_Height>Height</UIRethemedPlants_Settings_Height>
+  <UIRethemedPlants_Settings_HeightTip>The picker's tallest, never past the screen.</UIRethemedPlants_Settings_HeightTip>
+  <UIRethemedPlants_Settings_Pixels>{0} px</UIRethemedPlants_Settings_Pixels>
+  <UIRethemedPlants_Settings_Harvests>Harvests tab</UIRethemedPlants_Settings_Harvests>
+  <UIRethemedPlants_Settings_HarvestsTip>A Harvests button on the bottom bar: every crop you grow, who it feeds and which are in danger. Off, the button goes.</UIRethemedPlants_Settings_HarvestsTip>
+  <UIRethemedPlants_Settings_HarvestsCard>Harvests tab</UIRethemedPlants_Settings_HarvestsCard>
+  <UIRethemedPlants_Settings_HarvestsHint>The Harvests tab on the bottom bar.</UIRethemedPlants_Settings_HarvestsHint>
+  <UIRethemedPlants_Settings_HarvestsTabName>Harvests tab</UIRethemedPlants_Settings_HarvestsTabName>
+  <UIRethemedPlants_Settings_CardsPerRow>Cards per row</UIRethemedPlants_Settings_CardsPerRow>
+  <UIRethemedPlants_Settings_CardHeight>Card height</UIRethemedPlants_Settings_CardHeight>
+  <UIRethemedPlants_Settings_PlantCardsPerRowTip>How many plant cards go in each row. Until you move it, as many fit as the window holds.</UIRethemedPlants_Settings_PlantCardsPerRowTip>
+  <UIRethemedPlants_Settings_PlantCardHeightTip>How tall the plant cards are. They're square until you move it.</UIRethemedPlants_Settings_PlantCardHeightTip>
+  <UIRethemedPlants_Settings_PlantsFitConfirm>Fit as many plant cards in a row as the window holds again?</UIRethemedPlants_Settings_PlantsFitConfirm>
+  <UIRethemedPlants_Settings_PlantsSquareConfirm>Make the plant cards square again?</UIRethemedPlants_Settings_PlantsSquareConfirm>
+  <UIRethemedPlants_Settings_CropCardsPerRowTip>How many crop cards go in each row. Until you move it, as many fit as the tab holds.</UIRethemedPlants_Settings_CropCardsPerRowTip>
+  <UIRethemedPlants_Settings_CropCardHeightTip>How tall the crop cards are. They're square until you move it.</UIRethemedPlants_Settings_CropCardHeightTip>
+  <UIRethemedPlants_Settings_CropsFitConfirm>Fit as many crop cards in a row as the tab holds again?</UIRethemedPlants_Settings_CropsFitConfirm>
+  <UIRethemedPlants_Settings_CropsSquareConfirm>Make the crop cards square again?</UIRethemedPlants_Settings_CropsSquareConfirm>
+  <UIRethemedPlants_Settings_Fit>Fit</UIRethemedPlants_Settings_Fit>
+  <UIRethemedPlants_Settings_FitAgainTip>Fits as many cards in a row as there's room for again.</UIRethemedPlants_Settings_FitAgainTip>
+  <UIRethemedPlants_Settings_Square>Square</UIRethemedPlants_Settings_Square>
+  <UIRethemedPlants_Settings_SquareAgainTip>Makes the cards square again.</UIRethemedPlants_Settings_SquareAgainTip>
+  <UIRethemedPlants_Settings_NothingToReset>Nothing to reset.</UIRethemedPlants_Settings_NothingToReset>
+  <UIRethemedPlants_Settings_ResetKinds>Reset moved plants</UIRethemedPlants_Settings_ResetKinds>
+  <UIRethemedPlants_Settings_ResetKindsTip>Puts the {0} plants you moved back in their usual kinds.</UIRethemedPlants_Settings_ResetKindsTip>
+  <UIRethemedPlants_Settings_ResetKindsConfirm>Put {0} moved plants back in their usual kinds?</UIRethemedPlants_Settings_ResetKindsConfirm>
+  <UIRethemedPlants_Settings_ByKind>By kind</UIRethemedPlants_Settings_ByKind>
+  <UIRethemedPlants_Settings_OneGrid>One grid</UIRethemedPlants_Settings_OneGrid>
+
+  <!-- Help, beside the gear on the picker's and the Harvests tab's title bars -->
+  <UIRethemedPlants_Help>Help</UIRethemedPlants_Help>
+  <UIRethemedPlants_HelpTipPicker>Every click and mark in the picker, explained.</UIRethemedPlants_HelpTipPicker>
+  <UIRethemedPlants_HelpTipHarvests>Every click and mark in the tab, explained.</UIRethemedPlants_HelpTipHarvests>
+  <UIRethemedPlants_HelpTitlePicker>Plant picker help</UIRethemedPlants_HelpTitlePicker>
+  <UIRethemedPlants_HelpTitleHarvests>Harvests tab help</UIRethemedPlants_HelpTitleHarvests>
+  <UIRethemedPlants_Help_FoldTip>Click to fold or open.</UIRethemedPlants_Help_FoldTip>
+  <UIRethemedPlants_Help_PagePlants>Plants</UIRethemedPlants_Help_PagePlants>
+  <UIRethemedPlants_Help_PageCrops>Crops</UIRethemedPlants_Help_PageCrops>
+  <UIRethemedPlants_Help_PageColony>Colony</UIRethemedPlants_Help_PageColony>
+  <UIRethemedPlants_Help_PageDetails>Details</UIRethemedPlants_Help_PageDetails>
+  <UIRethemedPlants_Help_PageWindow>Window</UIRethemedPlants_Help_PageWindow>
+  <UIRethemedPlants_Help_Cards>Cards</UIRethemedPlants_Help_Cards>
+  <UIRethemedPlants_Help_Tools>Tools</UIRethemedPlants_Help_Tools>
+  <UIRethemedPlants_Help_Marks>What you see</UIRethemedPlants_Help_Marks>
+  <UIRethemedPlants_Help_Clicks>Clicks</UIRethemedPlants_Help_Clicks>
+  <UIRethemedPlants_Help_Window>Window</UIRethemedPlants_Help_Window>
+  <UIRethemedPlants_Help_TitleBar>Title bar</UIRethemedPlants_Help_TitleBar>
+  <UIRethemedPlants_Help_Tiles>Tiles</UIRethemedPlants_Help_Tiles>
+
+  <!-- Help rows the picker and the Harvests tab share -->
+  <UIRethemedPlants_Help_MoveKind>Right click</UIRethemedPlants_Help_MoveKind>
+  <UIRethemedPlants_Help_MoveKindDoes>Moves its plant to another kind, as hops to food. Its usual kind is marked in the menu.</UIRethemedPlants_Help_MoveKindDoes>
+  <UIRethemedPlants_Help_Sort>Sort by</UIRethemedPlants_Help_Sort>
+  <UIRethemedPlants_Help_SortDoes>Picks what they're sorted by. Pick the same one again to turn the order round.</UIRethemedPlants_Help_SortDoes>
+  <UIRethemedPlants_Help_Group>Group by kind</UIRethemedPlants_Help_Group>
+  <UIRethemedPlants_Help_GroupDoes>Puts them in a tray for each kind, or all in one grid.</UIRethemedPlants_Help_GroupDoes>
+  <UIRethemedPlants_Help_FoldAll>Fold all</UIRethemedPlants_Help_FoldAll>
+  <UIRethemedPlants_Help_FoldAllDoes>Folds every tray, or opens them all.</UIRethemedPlants_Help_FoldAllDoes>
+  <UIRethemedPlants_Help_TrayHead>Tray heading</UIRethemedPlants_Help_TrayHead>
+  <UIRethemedPlants_Help_TrayHeadDoes>Folds the tray or opens it. A search opens every tray it finds something in.</UIRethemedPlants_Help_TrayHeadDoes>
+  <UIRethemedPlants_Help_KindBadge>Kind icon</UIRethemedPlants_Help_KindBadge>
+  <UIRethemedPlants_Help_KindBadgeDoes>Its kind, in the kind's colour, in the picture's top left.</UIRethemedPlants_Help_KindBadgeDoes>
+  <UIRethemedPlants_Help_DetailsInfo>Info button</UIRethemedPlants_Help_DetailsInfo>
+  <UIRethemedPlants_Help_DetailsInfoDoes>Opens the plant's info card.</UIRethemedPlants_Help_DetailsInfoDoes>
+  <UIRethemedPlants_Help_HarvestTile>Harvest tile</UIRethemedPlants_Help_HarvestTile>
+  <UIRethemedPlants_Help_HarvestTileDoes>Lists what the harvest is made into. Pick one and the tile shows it. With nothing to make, it opens the info card.</UIRethemedPlants_Help_HarvestTileDoes>
+  <UIRethemedPlants_Help_FactHover>Hover a fact</UIRethemedPlants_Help_FactHover>
+  <UIRethemedPlants_Help_FactHoverDoes>Says what it's measured against, such as the soil here or the best grower.</UIRethemedPlants_Help_FactHoverDoes>
+  <UIRethemedPlants_Help_Green>Green</UIRethemedPlants_Help_Green>
+  <UIRethemedPlants_Help_GreenDoes>Good news, such as someone eats it or the soil suits it.</UIRethemedPlants_Help_GreenDoes>
+  <UIRethemedPlants_Help_Yellow>Yellow</UIRethemedPlants_Help_Yellow>
+  <UIRethemedPlants_Help_YellowDoes>Held back, such as the cold slowing it down.</UIRethemedPlants_Help_YellowDoes>
+  <UIRethemedPlants_Help_Red>Red</UIRethemedPlants_Help_Red>
+  <UIRethemedPlants_Help_RedDoes>Stopped, such as nobody able to sow it.</UIRethemedPlants_Help_RedDoes>
+
+  <!-- Help rows for the picker -->
+  <UIRethemedPlants_Help_Pick>Left click</UIRethemedPlants_Help_Pick>
+  <UIRethemedPlants_Help_PickDoes>Picks it to grow here. The window stays open for another.</UIRethemedPlants_Help_PickDoes>
+  <UIRethemedPlants_Help_PickClose>Left click</UIRethemedPlants_Help_PickClose>
+  <UIRethemedPlants_Help_PickCloseDoes>Picks it to grow here and closes the window.</UIRethemedPlants_Help_PickCloseDoes>
+  <UIRethemedPlants_Help_CardInfo>Info button</UIRethemedPlants_Help_CardInfo>
+  <UIRethemedPlants_Help_CardInfoDoes>Opens its info card.</UIRethemedPlants_Help_CardInfoDoes>
+  <UIRethemedPlants_Help_PickerHover>Hover</UIRethemedPlants_Help_PickerHover>
+  <UIRethemedPlants_Help_PickerHoverDoes>Shows it in the details after a moment.</UIRethemedPlants_Help_PickerHoverDoes>
+  <UIRethemedPlants_Help_PickerSearch>Search</UIRethemedPlants_Help_PickerSearch>
+  <UIRethemedPlants_Help_PickerSearchDoes>Finds plants by name, kind or harvest.</UIRethemedPlants_Help_PickerSearchDoes>
+  <UIRethemedPlants_Help_GrowsHere>Only what grows here</UIRethemedPlants_Help_GrowsHere>
+  <UIRethemedPlants_Help_GrowsHereDoes>Hides the plants that won't grow here.</UIRethemedPlants_Help_GrowsHereDoes>
+  <UIRethemedPlants_Help_Sowable>Only what can be sown</UIRethemedPlants_Help_Sowable>
+  <UIRethemedPlants_Help_SowableDoes>Hides the plants nobody here can sow.</UIRethemedPlants_Help_SowableDoes>
+  <UIRethemedPlants_Help_Growing>Green card</UIRethemedPlants_Help_Growing>
+  <UIRethemedPlants_Help_GrowingDoes>The plant growing here now.</UIRethemedPlants_Help_GrowingDoes>
+  <UIRethemedPlants_Help_PickerRed>Red outline</UIRethemedPlants_Help_PickerRed>
+  <UIRethemedPlants_Help_PickerRedDoes>It won't grow here, nobody can sow it, or the game won't let you pick it yet.</UIRethemedPlants_Help_PickerRedDoes>
+  <UIRethemedPlants_Help_PickerYellow>Yellow outline</UIRethemedPlants_Help_PickerYellow>
+  <UIRethemedPlants_Help_PickerYellowDoes>It's risky here. The details say why.</UIRethemedPlants_Help_PickerYellowDoes>
+  <UIRethemedPlants_Help_Faded>Faded card</UIRethemedPlants_Help_Faded>
+  <UIRethemedPlants_Help_FadedDoes>The game won't let you pick it. Hover to see why.</UIRethemedPlants_Help_FadedDoes>
+  <UIRethemedPlants_Help_NeedTag>Drop tag</UIRethemedPlants_Help_NeedTag>
+  <UIRethemedPlants_Help_NeedTagDoes>The fertility it needs. Green where the soil here is richer, yellow where it's just enough, red where it's too poor.</UIRethemedPlants_Help_NeedTagDoes>
+  <UIRethemedPlants_Help_SensitivityTag>Gauge tag</UIRethemedPlants_Help_SensitivityTag>
+  <UIRethemedPlants_Help_SensitivityTagDoes>How much the soil changes how fast it grows. Green where the soil here speeds it up, yellow where it slows it down.</UIRethemedPlants_Help_SensitivityTagDoes>
+  <UIRethemedPlants_Help_Peeking>Plants round the window</UIRethemedPlants_Help_Peeking>
+  <UIRethemedPlants_Help_PeekingDoes>The plant growing here, peeking out. Pick another and it comes out instead.</UIRethemedPlants_Help_PeekingDoes>
+  <UIRethemedPlants_Help_ReadyTile>Ready tile</UIRethemedPlants_Help_ReadyTile>
+  <UIRethemedPlants_Help_ReadyTileDoes>Opens the Calendar on the day it's ready.</UIRethemedPlants_Help_ReadyTileDoes>
+  <UIRethemedPlants_Help_SeasonRow>Growing season</UIRethemedPlants_Help_SeasonRow>
+  <UIRethemedPlants_Help_SeasonRowDoes>Opens the Calendar on the day it starts.</UIRethemedPlants_Help_SeasonRowDoes>
+  <UIRethemedPlants_Help_LooksTiles>Beauty and lifespan</UIRethemedPlants_Help_LooksTiles>
+  <UIRethemedPlants_Help_LooksTilesDoes>For a plant with no harvest. The beauty each adds here, and how long it lives before it's sown again.</UIRethemedPlants_Help_LooksTilesDoes>
+  <UIRethemedPlants_Help_PickerWarnings>Warnings</UIRethemedPlants_Help_PickerWarnings>
+  <UIRethemedPlants_Help_PickerWarningsDoes>What won't work here, such as cold that kills it before it's grown.</UIRethemedPlants_Help_PickerWarningsDoes>
+  <UIRethemedPlants_Help_GrowingDate>Growing now</UIRethemedPlants_Help_GrowingDate>
+  <UIRethemedPlants_Help_GrowingDateDoes>For the plant growing here, the ready date is for the plants already in the ground.</UIRethemedPlants_Help_GrowingDateDoes>
+  <UIRethemedPlants_Help_Drag>Drag the title bar</UIRethemedPlants_Help_Drag>
+  <UIRethemedPlants_Help_DragDoes>Moves the window.</UIRethemedPlants_Help_DragDoes>
+  <UIRethemedPlants_Help_PickerClose>Escape or X</UIRethemedPlants_Help_PickerClose>
+  <UIRethemedPlants_Help_PickerCloseDoes>Closes the window.</UIRethemedPlants_Help_PickerCloseDoes>
+  <UIRethemedPlants_Help_ClickAway>Click outside</UIRethemedPlants_Help_ClickAway>
+  <UIRethemedPlants_Help_ClickAwayDoes>Closes the window, as the game's menu closes.</UIRethemedPlants_Help_ClickAwayDoes>
+  <UIRethemedPlants_Help_PickerGear>Gear</UIRethemedPlants_Help_PickerGear>
+  <UIRethemedPlants_Help_PickerGearDoes>Opens the picker's settings. Its size and its cards are there.</UIRethemedPlants_Help_PickerGearDoes>
+
+  <!-- Help rows for the Harvests tab -->
+  <UIRethemedPlants_Help_CropClick>Left click</UIRethemedPlants_Help_CropClick>
+  <UIRethemedPlants_Help_CropClickDoes>Picks it. A green ring goes round it and the details show it.</UIRethemedPlants_Help_CropClickDoes>
+  <UIRethemedPlants_Help_CropDouble>Double click</UIRethemedPlants_Help_CropDouble>
+  <UIRethemedPlants_Help_CropDoubleDoes>Closes the tab and selects it on the map. It goes to its map if it's another.</UIRethemedPlants_Help_CropDoubleDoes>
+  <UIRethemedPlants_Help_CropInfo>Info button</UIRethemedPlants_Help_CropInfo>
+  <UIRethemedPlants_Help_CropInfoDoes>Opens its plant's info card.</UIRethemedPlants_Help_CropInfoDoes>
+  <UIRethemedPlants_Help_CropHover>Hover</UIRethemedPlants_Help_CropHover>
+  <UIRethemedPlants_Help_CropHoverDoes>Says where it grows and how it's doing.</UIRethemedPlants_Help_CropHoverDoes>
+  <UIRethemedPlants_Help_CropSearch>Search</UIRethemedPlants_Help_CropSearch>
+  <UIRethemedPlants_Help_CropSearchDoes>Finds crops by place, plant, harvest or kind.</UIRethemedPlants_Help_CropSearchDoes>
+  <UIRethemedPlants_Help_ShowWild>Show wild plants</UIRethemedPlants_Help_ShowWild>
+  <UIRethemedPlants_Help_ShowWildDoes>Shows the wild plants the colony can harvest among the crops.</UIRethemedPlants_Help_ShowWildDoes>
+  <UIRethemedPlants_Help_DangerOnly>Only crops with problems</UIRethemedPlants_Help_DangerOnly>
+  <UIRethemedPlants_Help_DangerOnlyDoes>Hides the crops with nothing wrong.</UIRethemedPlants_Help_DangerOnlyDoes>
+  <UIRethemedPlants_Help_ReadyOnly>Only crops ready to harvest</UIRethemedPlants_Help_ReadyOnly>
+  <UIRethemedPlants_Help_ReadyOnlyDoes>Hides the crops still growing.</UIRethemedPlants_Help_ReadyOnlyDoes>
+  <UIRethemedPlants_Help_Basket>Green basket</UIRethemedPlants_Help_Basket>
+  <UIRethemedPlants_Help_BasketDoes>Ready to harvest now.</UIRethemedPlants_Help_BasketDoes>
+  <UIRethemedPlants_Help_CropRed>Red outline</UIRethemedPlants_Help_CropRed>
+  <UIRethemedPlants_Help_CropRedDoes>In danger. It's blighted, dying or freezing, or never ready in the weather ahead.</UIRethemedPlants_Help_CropRedDoes>
+  <UIRethemedPlants_Help_CropYellow>Yellow outline</UIRethemedPlants_Help_CropYellow>
+  <UIRethemedPlants_Help_CropYellowDoes>Held back. It's too cold or hot to grow, its sowing is off, or its growers have no power.</UIRethemedPlants_Help_CropYellowDoes>
+  <UIRethemedPlants_Help_ProblemBadge>Warning icon</UIRethemedPlants_Help_ProblemBadge>
+  <UIRethemedPlants_Help_ProblemBadgeDoes>The worst of what's wrong. The details list the rest.</UIRethemedPlants_Help_ProblemBadgeDoes>
+  <UIRethemedPlants_Help_Acorn>Acorn</UIRethemedPlants_Help_Acorn>
+  <UIRethemedPlants_Help_AcornDoes>Wild plants. Nobody sowed them, so they count toward none of the colony's tiles.</UIRethemedPlants_Help_AcornDoes>
+  <UIRethemedPlants_Help_GrowthBar>Bar</UIRethemedPlants_Help_GrowthBar>
+  <UIRethemedPlants_Help_GrowthBarDoes>How far it has grown, green once it's grown. For wild plants, how many can be harvested now.</UIRethemedPlants_Help_GrowthBarDoes>
+  <UIRethemedPlants_Help_Ring>Green ring</UIRethemedPlants_Help_Ring>
+  <UIRethemedPlants_Help_RingDoes>The crop the details show.</UIRethemedPlants_Help_RingDoes>
+  <UIRethemedPlants_Help_StatCrops>Crops</UIRethemedPlants_Help_StatCrops>
+  <UIRethemedPlants_Help_StatCropsDoes>How many crops the colony grows.</UIRethemedPlants_Help_StatCropsDoes>
+  <UIRethemedPlants_Help_StatReady>Ready</UIRethemedPlants_Help_StatReady>
+  <UIRethemedPlants_Help_StatReadyDoes>How many are ready to harvest.</UIRethemedPlants_Help_StatReadyDoes>
+  <UIRethemedPlants_Help_StatDanger>In danger</UIRethemedPlants_Help_StatDanger>
+  <UIRethemedPlants_Help_StatDangerDoes>How many are in danger, outlined in red.</UIRethemedPlants_Help_StatDangerDoes>
+  <UIRethemedPlants_Help_StatHeldBack>Held back</UIRethemedPlants_Help_StatHeldBack>
+  <UIRethemedPlants_Help_StatHeldBackDoes>How many are held back, outlined in yellow.</UIRethemedPlants_Help_StatHeldBackDoes>
+  <UIRethemedPlants_Help_ColonistsFed>Colonists fed</UIRethemedPlants_Help_ColonistsFed>
+  <UIRethemedPlants_Help_ColonistsFedDoes>How many colonists and prisoners the food crops keep fed as raw food. Cooked, it goes further.</UIRethemedPlants_Help_ColonistsFedDoes>
+  <UIRethemedPlants_Help_AnimalsFed>Animals fed</UIRethemedPlants_Help_AnimalsFed>
+  <UIRethemedPlants_Help_AnimalsFedDoes>How much of the animals' food the feed crops grow.</UIRethemedPlants_Help_AnimalsFedDoes>
+  <UIRethemedPlants_Help_NextHarvest>Next harvest</UIRethemedPlants_Help_NextHarvest>
+  <UIRethemedPlants_Help_NextHarvestDoes>The next crop to be ready. Left click to show it in the details.</UIRethemedPlants_Help_NextHarvestDoes>
+  <UIRethemedPlants_Help_Worth>Worth</UIRethemedPlants_Help_Worth>
+  <UIRethemedPlants_Help_WorthDoes>What the crops in the ground and the cells left to sow are worth harvested.</UIRethemedPlants_Help_WorthDoes>
+  <UIRethemedPlants_Help_ShowOnMap>Show on map</UIRethemedPlants_Help_ShowOnMap>
+  <UIRethemedPlants_Help_ShowOnMapDoes>Closes the tab and selects it on the map.</UIRethemedPlants_Help_ShowOnMapDoes>
+  <UIRethemedPlants_Help_ChangePlant>Grow something else</UIRethemedPlants_Help_ChangePlant>
+  <UIRethemedPlants_Help_ChangePlantDoes>Picks another plant to grow there, in the picker. A building that grows its own harvest opens its tab for it.</UIRethemedPlants_Help_ChangePlantDoes>
+  <UIRethemedPlants_Help_CropReadyTile>Ready tile</UIRethemedPlants_Help_CropReadyTile>
+  <UIRethemedPlants_Help_CropReadyTileDoes>Opens the Calendar on the day it's ready. Hover for when the first and last plants are.</UIRethemedPlants_Help_CropReadyTileDoes>
+  <UIRethemedPlants_Help_SowingTile>Sowing tile</UIRethemedPlants_Help_SowingTile>
+  <UIRethemedPlants_Help_SowingTileDoes>Turns sowing on or off, as the zone's own button does. With ReGrowth 2 it moves the sow mode on.</UIRethemedPlants_Help_SowingTileDoes>
+  <UIRethemedPlants_Help_MarkedTile>Marked tile</UIRethemedPlants_Help_MarkedTile>
+  <UIRethemedPlants_Help_MarkedTileDoes>Marks the wild plants ready now for harvest, as the game's Harvest button does.</UIRethemedPlants_Help_MarkedTileDoes>
+  <UIRethemedPlants_Help_HarvestersTile>Harvesters tile</UIRethemedPlants_Help_HarvestersTile>
+  <UIRethemedPlants_Help_HarvestersTileDoes>Opens the Work tab, to set who does plant cutting.</UIRethemedPlants_Help_HarvestersTileDoes>
+  <UIRethemedPlants_Help_CropWarnings>Warnings</UIRethemedPlants_Help_CropWarnings>
+  <UIRethemedPlants_Help_CropWarningsDoes>Shown only when something's wrong.</UIRethemedPlants_Help_CropWarningsDoes>
+  <UIRethemedPlants_Help_FirstShown>As it opens</UIRethemedPlants_Help_FirstShown>
+  <UIRethemedPlants_Help_FirstShownDoes>The details show the crop selected on the map, else the next one ready.</UIRethemedPlants_Help_FirstShownDoes>
+  <UIRethemedPlants_Help_AutoGrowers>Buildings</UIRethemedPlants_Help_AutoGrowers>
+  <UIRethemedPlants_Help_AutoGrowersDoes>A building that grows its own harvest has tiles of its own. They say what it makes and how often.</UIRethemedPlants_Help_AutoGrowersDoes>
+  <UIRethemedPlants_Help_TabButton>Harvests button</UIRethemedPlants_Help_TabButton>
+  <UIRethemedPlants_Help_TabButtonDoes>Opens the tab or closes it. Clicked while it goes out, it comes back.</UIRethemedPlants_Help_TabButtonDoes>
+  <UIRethemedPlants_Help_TabClose>Escape or X</UIRethemedPlants_Help_TabClose>
+  <UIRethemedPlants_Help_TabCloseDoes>Closes the tab.</UIRethemedPlants_Help_TabCloseDoes>
+  <UIRethemedPlants_Help_TabGear>Gear</UIRethemedPlants_Help_TabGear>
+  <UIRethemedPlants_Help_TabGearDoes>Opens the tab's settings. Its cards' size is there.</UIRethemedPlants_Help_TabGearDoes>
+
+</LanguageData>

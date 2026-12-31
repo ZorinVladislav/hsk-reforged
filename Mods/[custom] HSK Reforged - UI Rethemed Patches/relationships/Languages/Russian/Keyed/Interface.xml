@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedRelationships_Title>Отношения</UIRethemedRelationships_Title>
+  <UIRethemedRelationships_TabPart>Вкладка «Отношения»</UIRethemedRelationships_TabPart>
+  <UIRethemedRelationships_SearchHint>Поиск по имени</UIRethemedRelationships_SearchHint>
+  <UIRethemedRelationships_Stat_Colony>Колония</UIRethemedRelationships_Stat_Colony>
+  <UIRethemedRelationships_Stat_Couples>Пары</UIRethemedRelationships_Stat_Couples>
+  <UIRethemedRelationships_Stat_Friendships>Дружба</UIRethemedRelationships_Stat_Friendships>
+  <UIRethemedRelationships_Stat_Rivalries>Соперничество</UIRethemedRelationships_Stat_Rivalries>
+  <UIRethemedRelationships_Rail>Поселенцы</UIRethemedRelationships_Rail>
+  <UIRethemedRelationships_Slaves>Рабы</UIRethemedRelationships_Slaves>
+  <UIRethemedRelationships_Prisoners>Пленники</UIRethemedRelationships_Prisoners>
+  <UIRethemedRelationships_NoColony>В колонии никого нет.</UIRethemedRelationships_NoColony>
+  <UIRethemedRelationships_NoneFound>Никого с таким именем.</UIRethemedRelationships_NoneFound>
+  <UIRethemedRelationships_RelationOf>{0} из {1}</UIRethemedRelationships_RelationOf>
+  <UIRethemedRelationships_InfoCard>Сведения</UIRethemedRelationships_InfoCard>
+  <UIRethemedRelationships_Filters>Фильтры</UIRethemedRelationships_Filters>
+  <UIRethemedRelationships_Show>Показать</UIRethemedRelationships_Show>
+  <UIRethemedRelationships_Chip_Bonds>Животные</UIRethemedRelationships_Chip_Bonds>
+  <UIRethemedRelationships_View_List>Список</UIRethemedRelationships_View_List>
+  <UIRethemedRelationships_Kin_Animals>Животные</UIRethemedRelationships_Kin_Animals>
+  <UIRethemedRelationships_Settings_WindowCard>Окно</UIRethemedRelationships_Settings_WindowCard>
+</LanguageData>

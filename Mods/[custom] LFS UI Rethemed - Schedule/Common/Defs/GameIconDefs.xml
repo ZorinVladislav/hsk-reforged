@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  An icon for each of the game's activities, which have none of their own: on their buttons, in the
+  menus and in the settings (GameIcons in UI Rethemed - Core, read by Activities.IconOf). icon is one
+  of Core's icons. Meditate is Royalty's, and is skipped without it. A mod's activity gets one the
+  same way (README, "For other mods"); without one it takes the icon of the job it's named after,
+  else the tab's clock.
+-->
+<Defs>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedSchedule_Activity_Anything</defName><forDef>Anything</forDef><defType>TimeAssignmentDef</defType><icon>infinity</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedSchedule_Activity_Work</defName><forDef>Work</forDef><defType>TimeAssignmentDef</defType><icon>hammer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedSchedule_Activity_Joy</defName><forDef>Joy</forDef><defType>TimeAssignmentDef</defType><icon>confetti</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedSchedule_Activity_Sleep</defName><forDef>Sleep</forDef><defType>TimeAssignmentDef</defType><icon>bed</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedSchedule_Activity_Meditate</defName><forDef>Meditate</forDef><defType>TimeAssignmentDef</defType><icon>person-simple-tai-chi</icon></UIRethemed.Core.GameIconDef>
+</Defs>

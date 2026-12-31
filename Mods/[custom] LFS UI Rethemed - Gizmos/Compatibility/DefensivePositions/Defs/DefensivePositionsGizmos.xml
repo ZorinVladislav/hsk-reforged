@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Defensive Positions' button has another picture once a position is saved, so it's kept by its
+       kind and stays in its folder. Loaded only while Defensive Positions is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.KeyByKindDef>
+    <defName>UIRethemedGizmos_DefensivePositions</defName>
+    <commands>
+      <li>DefensivePositions.Gizmo_DefensivePositionButton</li>
+    </commands>
+  </UIRethemed.Gizmos.KeyByKindDef>
+
+</Defs>

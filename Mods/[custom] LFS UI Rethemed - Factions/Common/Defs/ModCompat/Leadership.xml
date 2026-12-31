@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Leadership and politics mods. Ideology Leadership Expanded and its Faction Stability have no
+  package id here, so those go by requiresType. Members are named as ModMember.cs describes.
+
+  VFE - Empire has nothing here: a colonist's titles with a faction are already in the details as
+  vanilla keeps them, and its honours belong to the pawn, not a faction.
+-->
+<Defs>
+
+  <!-- Ideology Leadership Expanded - Faction Stability -->
+
+  <UIRethemed.Factions.FactionCardDef>
+    <defName>UIRethemedFactions_FactionStability</defName>
+    <label>stability</label>
+    <order>200</order>
+    <requiresType>LeadershipExpandedFactionStability.WorldComponent_FactionStability</requiresType>
+    <showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Tracks</showWhen>
+    <rows>
+      <li>
+        <label>stability</label>
+        <description>How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it.</description>
+        <iconPath>UIRethemedCore/Phosphor/scales</iconPath>
+        <color>Green</color>
+        <value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction)</value>
+        <format>{0}, stable</format>
+        <tip>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetRecentEventsString(faction)</tip>
+        <showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).atLeast(70)</showWhen>
+      </li>
+      <li>
+        <label>stability</label>
+        <description>How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it.</description>
+        <iconPath>UIRethemedCore/Phosphor/scales</iconPath>
+        <color>Gray</color>
+        <value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction)</value>
+        <format>{0}, uneasy</format>
+        <tip>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetRecentEventsString(faction)</tip>
+        <showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).atLeast(45)</showWhen>
+        <hideWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).atLeast(70)</hideWhen>
+      </li>
+      <li>
+        <label>stability</label>
+        <description>How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it.</description>
+        <iconPath>UIRethemedCore/Phosphor/scales</iconPath>
+        <color>Yellow</color>
+        <value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction)</value>
+        <format>{0}, unrest</format>
+        <tip>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetRecentEventsString(faction)</tip>
+        <showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).atLeast(25)</showWhen>
+        <hideWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).atLeast(45)</hideWhen>
+      </li>
+      <li>
+        <label>stability</label>
+        <description>How firmly this faction holds together. Killing, kidnapping, recruiting or converting those who hold its power shakes it.</description>
+        <iconPath>UIRethemedCore/Phosphor/scales</iconPath>
+        <color>Red</color>
+        <value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction)</value>
+        <format>{0}, collapsing</format>
+        <tip>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetRecentEventsString(faction)</tip>
+        <hideWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).atLeast(25)</hideWhen>
+      </li>
+      <li>
+        <label>baseline</label>
+        <description>Where its stability settles if nothing shakes it.</description>
+        <iconPath>UIRethemedCore/Phosphor/target</iconPath>
+        <value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).baseline</value>
+      </li>
+      <li>
+        <label>split from</label>
+        <description>The faction this one broke away from.</description>
+        <iconPath>UIRethemedCore/Phosphor/flag-banner</iconPath>
+        <value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).splinterParentName</value>
+        <showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetData(faction, false).fluidSplinter</showWhen>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <UIRethemed.Factions.FactionTrendDef>
+    <defName>UIRethemedFactions_FactionStability_Trend</defName>
+    <label>stability</label>
+    <iconPath>UIRethemedCore/Phosphor/scales</iconPath>
+    <color>Yellow</color>
+    <order>200</order>
+    <requiresType>LeadershipExpandedFactionStability.WorldComponent_FactionStability</requiresType>
+    <showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Tracks</showWhen>
+    <value>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction)</value>
+  </UIRethemed.Factions.FactionTrendDef>
+
+  <UIRethemed.Factions.FactionBadgeDef>
+    <defName>UIRethemedFactions_FactionStability_Fracturing</defName>
+    <label>fracturing</label>
+    <description>This faction's stability is fracturing: it may break apart.</description>
+    <iconPath>UIRethemedCore/Phosphor/flame</iconPath>
+    <color>Yellow</color>
+    <order>200</order>
+    <requiresType>LeadershipExpandedFactionStability.WorldComponent_FactionStability</requiresType>
+    <showWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).below(40)</showWhen>
+    <hideWhen>LeadershipExpandedFactionStability.WorldComponent_FactionStability:Instance.GetStability(faction).below(0)</hideWhen>
+  </UIRethemed.Factions.FactionBadgeDef>
+
+  <!-- Ideology Leadership Expanded -->
+
+  <UIRethemed.Factions.FactionCardDef>
+    <defName>UIRethemedFactions_IdeologyLeadership</defName>
+    <label>statecraft</label>
+    <order>210</order>
+    <requiresType>LeadershipManager</requiresType>
+    <rows>
+      <li>
+        <label>pacts</label>
+        <description>Pacts in force with this faction.</description>
+        <iconPath>UIRethemedCore/Phosphor/handshake</iconPath>
+        <color>Green</color>
+        <value>PactType:Values.where(LeadershipManager:Component.HasPact(faction, each)).join()</value>
+      </li>
+      <li>
+        <label>agents placed</label>
+        <description>Your agents placed with this faction.</description>
+        <iconPath>UIRethemedCore/Phosphor/users</iconPath>
+        <value>AgentKind:Values.where(LeadershipManager:Component.HasAgent(faction, each)).join()</value>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <!-- Simple Leadership -->
+
+  <UIRethemed.Factions.FactionCardDef MayRequire="pb3n.SimpleLeadership">
+    <defName>UIRethemedFactions_SimpleLeadership</defName>
+    <label>leadership</label>
+    <order>220</order>
+    <rows>
+      <li>
+        <label>base leaders</label>
+        <description>Those who lead this faction's settlements under its leader.</description>
+        <iconPath>UIRethemedCore/Phosphor/users</iconPath>
+        <value>SimpleLeadership.WorldComponent_LeaderTracker:Instance.GetBaseLeadersFor(faction)</value>
+        <tip>SimpleLeadership.WorldComponent_LeaderTracker:Instance.GetBaseLeadersFor(faction).join()</tip>
+        <hideIfZero>true</hideIfZero>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <!-- Simple Warrants -->
+
+  <UIRethemed.Factions.FactionCardDef MayRequire="pb3n.simplewarrants">
+    <defName>UIRethemedFactions_SimpleWarrants</defName>
+    <label>warrants</label>
+    <order>230</order>
+    <rows>
+      <li>
+        <label>open warrants</label>
+        <description>Warrants this faction has issued that you can take up.</description>
+        <iconPath>UIRethemedCore/Phosphor/scroll</iconPath>
+        <color>Yellow</color>
+        <value>SimpleWarrants.WarrantsManager:Instance.availableWarrants.where(issuer, faction)</value>
+        <hideIfZero>true</hideIfZero>
+      </li>
+      <li>
+        <label>you accepted</label>
+        <description>Warrants from this faction you've accepted and have yet to finish.</description>
+        <iconPath>UIRethemedCore/Phosphor/seal-check</iconPath>
+        <color>Green</color>
+        <value>SimpleWarrants.WarrantsManager:Instance.acceptedWarrants.where(issuer, faction)</value>
+        <hideIfZero>true</hideIfZero>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <UIRethemed.Factions.FactionBadgeDef MayRequire="pb3n.simplewarrants">
+    <defName>UIRethemedFactions_SimpleWarrants_Open</defName>
+    <label>open warrants</label>
+    <description>This faction has warrants you can take up.</description>
+    <iconPath>UIRethemedCore/Phosphor/scroll</iconPath>
+    <color>Yellow</color>
+    <order>230</order>
+    <showWhen>SimpleWarrants.WarrantsManager:Instance.availableWarrants.where(issuer, faction).any()</showWhen>
+  </UIRethemed.Factions.FactionBadgeDef>
+
+  <!-- VFE - Classical -->
+
+  <UIRethemed.Factions.FactionCardDef MayRequire="OskarPotocki.VFE.Classical">
+    <defName>UIRethemedFactions_VFEClassical_Senate</defName>
+    <label>senate</label>
+    <order>240</order>
+    <showWhen>VFEC.Senators.WorldComponent_Senators:Instance.SenatorInfo.item(faction).any()</showWhen>
+    <rows>
+      <li>
+        <label>senators won over</label>
+        <description>Senators of this faction who favour you.</description>
+        <iconPath>UIRethemedCore/Phosphor/seal-check</iconPath>
+        <color>Green</color>
+        <value>VFEC.Senators.WorldComponent_Senators:Instance.SenatorInfo.item(faction).where(Favored)</value>
+      </li>
+      <li>
+        <label>senators</label>
+        <description>How many senators this faction has.</description>
+        <iconPath>UIRethemedCore/Phosphor/users</iconPath>
+        <value>VFEC.Senators.WorldComponent_Senators:Instance.SenatorInfo.item(faction)</value>
+      </li>
+      <li>
+        <label>senate</label>
+        <description>You've won over the whole senate.</description>
+        <iconPath>UIRethemedCore/Phosphor/crown</iconPath>
+        <color>Yellow</color>
+        <value>VFEC.Senators.WorldComponent_Senators:Instance.United(faction)</value>
+        <format>United behind you</format>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <!-- VFE - Tribals: an era and cornerstones are the colony's, not another faction's -->
+
+  <UIRethemed.Factions.FactionSummaryDef MayRequire="OskarPotocki.VFE.Tribals">
+    <defName>UIRethemedFactions_VFETribals_Cornerstones_Stat</defName>
+    <label>cornerstone points</label>
+    <description>Points you have to spend on cornerstones.</description>
+    <iconPath>UIRethemedCore/Phosphor/seal-check</iconPath>
+    <color>Yellow</color>
+    <order>250</order>
+    <showZero>true</showZero>
+    <value>VFETribals.GameComponent_Tribals:Instance.availableCornerstonePoints</value>
+    <lines>
+      <li>
+        <label>era</label>
+        <value>VFETribals.GameComponent_Tribals:Instance.playerTechLevel</value>
+      </li>
+      <li>
+        <label>cornerstones</label>
+        <value>VFETribals.GameComponent_Tribals:Instance.cornerstones.join()</value>
+      </li>
+    </lines>
+  </UIRethemed.Factions.FactionSummaryDef>
+
+</Defs>

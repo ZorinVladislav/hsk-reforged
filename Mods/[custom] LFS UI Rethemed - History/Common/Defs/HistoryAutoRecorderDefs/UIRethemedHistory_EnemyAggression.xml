@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The Enemy Aggression graph: running counts from the mod's combat record (CombatRecord),
+       filled in back to the game's start whenever the record changes (CombatGraphs). -->
+
+  <HistoryAutoRecorderDef>
+    <defName>UIRethemedHistory_Threats</defName>
+    <label>threats</label>
+    <workerClass>UIRethemed.History.CombatGraphWorker_Threats</workerClass>
+    <graphColor>(255, 246, 147)</graphColor>
+  </HistoryAutoRecorderDef>
+
+  <HistoryAutoRecorderDef>
+    <defName>UIRethemedHistory_EnemiesKilled</defName>
+    <label>enemies killed</label>
+    <workerClass>UIRethemed.History.CombatGraphWorker_EnemiesKilled</workerClass>
+    <graphColor>(155, 229, 155)</graphColor>
+  </HistoryAutoRecorderDef>
+
+  <HistoryAutoRecorderDef>
+    <defName>UIRethemedHistory_ColonistsKilled</defName>
+    <label>colonists killed</label>
+    <workerClass>UIRethemed.History.CombatGraphWorker_ColonistsKilled</workerClass>
+    <graphColor>(238, 116, 116)</graphColor>
+  </HistoryAutoRecorderDef>
+
+  <HistoryAutoRecorderGroupDef>
+    <defName>UIRethemedHistory_EnemyAggression</defName>
+    <label>enemy aggression</label>
+    <description>Threats that brought attackers (raids, manhunter packs, mech clusters, infestations...), the attackers killed and the colonists lost, counted up since the colony began. Counted from the Combat tab's record, which starts when the mod is added.</description>
+    <integersOnly>true</integersOnly>
+    <historyAutoRecorderDefs>
+      <li>UIRethemedHistory_Threats</li>
+      <li>UIRethemedHistory_EnemiesKilled</li>
+      <li>UIRethemedHistory_ColonistsKilled</li>
+    </historyAutoRecorderDefs>
+  </HistoryAutoRecorderGroupDef>
+
+</Defs>

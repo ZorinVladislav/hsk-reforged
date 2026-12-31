@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedQuests_ModName>UI Rethemed - Quests</UIRethemedQuests_ModName>
+  <UIRethemedQuests_TabPart>The Quests tab</UIRethemedQuests_TabPart>
+  <UIRethemedQuests_RewardPrefsPart>The reward preferences window</UIRethemedQuests_RewardPrefsPart>
+  <UIRethemedQuests_OpenSettingsTip>Size the Quests tab and its panels, and choose which parts are themed.</UIRethemedQuests_OpenSettingsTip>
+
+  <!-- Settings -->
+  <UIRethemedQuests_Settings_Parts>Themed parts</UIRethemedQuests_Settings_Parts>
+  <UIRethemedQuests_Settings_PartsHint>Untick a part to use the vanilla one. The Quests tab's own options only show while it's themed.</UIRethemedQuests_Settings_PartsHint>
+  <UIRethemedQuests_Settings_PartsSummary>{0} of {1} themed</UIRethemedQuests_Settings_PartsSummary>
+  <UIRethemedQuests_Settings_List>Quest list</UIRethemedQuests_Settings_List>
+  <UIRethemedQuests_Settings_ListJumps>Double click jumps</UIRethemedQuests_Settings_ListJumps>
+  <UIRethemedQuests_Settings_ListPicks>Double click off</UIRethemedQuests_Settings_ListPicks>
+  <UIRethemedQuests_Settings_DoubleClick>Double click jumps</UIRethemedQuests_Settings_DoubleClick>
+  <UIRethemedQuests_Settings_DoubleClickTip>Double clicking a quest in the list jumps to where it is and closes the tab.</UIRethemedQuests_Settings_DoubleClickTip>
+  <UIRethemedQuests_Settings_Window>Window</UIRethemedQuests_Settings_Window>
+  <UIRethemedQuests_Settings_ResetSize>Reset window size</UIRethemedQuests_Settings_ResetSize>
+  <UIRethemedQuests_Settings_ResetSizeTip>Puts the Quests tab back to its usual width and height, not fit to the screen.</UIRethemedQuests_Settings_ResetSizeTip>
+  <UIRethemedQuests_Settings_ResetSizeNothing>The Quests tab is already its usual size.</UIRethemedQuests_Settings_ResetSizeNothing>
+  <UIRethemedQuests_Settings_ResetSizeConfirm>Put the Quests tab back to its usual size? The width and height you set will be lost.</UIRethemedQuests_Settings_ResetSizeConfirm>
+  <UIRethemedQuests_Settings_ListName>quest list</UIRethemedQuests_Settings_ListName>
+  <UIRethemedQuests_Settings_DetailsName>details</UIRethemedQuests_Settings_DetailsName>
+  <UIRethemedQuests_Settings_QuestsTab>Quests tab</UIRethemedQuests_Settings_QuestsTab>
+  <UIRethemedQuests_Settings_QuestsTabTip>Replaces the Quests tab with a bigger themed window: every quest with its stage, factions, challenge and time at a glance, sorting and search, and details on the quest picked in tidy cards. Untick to get vanilla's tab back.</UIRethemedQuests_Settings_QuestsTabTip>
+  <UIRethemedQuests_Settings_RewardPrefs>Reward preferences</UIRethemedQuests_Settings_RewardPrefs>
+  <UIRethemedQuests_Settings_RewardPrefsTip>Restyles the reward preferences window to match: one row per faction with goodwill and honor as switches side by side, and a click on a column's heading to switch it for every faction. Untick to get vanilla's window back.</UIRethemedQuests_Settings_RewardPrefsTip>
+
+  <!-- Title bar -->
+  <UIRethemedQuests_Title>Quests</UIRethemedQuests_Title>
+  <UIRethemedQuests_SearchHint>Search quests, factions, colonists...</UIRethemedQuests_SearchHint>
+  <UIRethemedQuests_SearchFound>{0} found</UIRethemedQuests_SearchFound>
+  <UIRethemedQuests_Page_AvailableTip>Quests on offer: accept one before its offer runs out, or dismiss it.</UIRethemedQuests_Page_AvailableTip>
+  <UIRethemedQuests_Page_ActiveTip>Quests you've accepted that are still under way.</UIRethemedQuests_Page_ActiveTip>
+  <UIRethemedQuests_Page_HistoricalTip>Finished quests, and quests you dismissed.</UIRethemedQuests_Page_HistoricalTip>
+  <UIRethemedQuests_Sum_Soon>Needs seeing to</UIRethemedQuests_Sum_Soon>
+  <UIRethemedQuests_Sum_SoonTip>Offers that run out, or deadlines on quests under way that come up, within a day.</UIRethemedQuests_Sum_SoonTip>
+  <UIRethemedQuests_Sum_SucceededTip>Quests that ended in success.</UIRethemedQuests_Sum_SucceededTip>
+  <UIRethemedQuests_Sum_FailedTip>Quests that ended in failure.</UIRethemedQuests_Sum_FailedTip>
+  <UIRethemedQuests_Sum_ExpiredTip>Offers that ran out before anyone accepted them.</UIRethemedQuests_Sum_ExpiredTip>
+  <UIRethemedQuests_NotListed>{0} isn't in any list right now.</UIRethemedQuests_NotListed>
+  <UIRethemedQuests_RewardPrefsTip>Choose which kinds of reward quests should offer you.</UIRethemedQuests_RewardPrefsTip>
+
+  <!-- Stages -->
+  <UIRethemedQuests_Stage_Offered>On offer</UIRethemedQuests_Stage_Offered>
+  <UIRethemedQuests_Stage_OfferedTip>Offered and waiting for you to accept it.</UIRethemedQuests_Stage_OfferedTip>
+  <UIRethemedQuests_Stage_UnderWay>Under way</UIRethemedQuests_Stage_UnderWay>
+  <UIRethemedQuests_Stage_UnderWayTip>Accepted and still going.</UIRethemedQuests_Stage_UnderWayTip>
+  <UIRethemedQuests_Stage_Succeeded>Succeeded</UIRethemedQuests_Stage_Succeeded>
+  <UIRethemedQuests_Stage_SucceededTip>Ended in success.</UIRethemedQuests_Stage_SucceededTip>
+  <UIRethemedQuests_Stage_Failed>Failed</UIRethemedQuests_Stage_Failed>
+  <UIRethemedQuests_Stage_FailedTip>Ended in failure.</UIRethemedQuests_Stage_FailedTip>
+  <UIRethemedQuests_Stage_Expired>Offer expired</UIRethemedQuests_Stage_Expired>
+  <UIRethemedQuests_Stage_ExpiredTip>The offer ran out before anyone accepted it.</UIRethemedQuests_Stage_ExpiredTip>
+  <UIRethemedQuests_Stage_Ended>Ended</UIRethemedQuests_Stage_Ended>
+  <UIRethemedQuests_Stage_EndedTip>Over, with no clear success or failure.</UIRethemedQuests_Stage_EndedTip>
+  <UIRethemedQuests_Stage_Invalid>Cancelled</UIRethemedQuests_Stage_Invalid>
+  <UIRethemedQuests_Stage_InvalidTip>Ended because it could no longer go on.</UIRethemedQuests_Stage_InvalidTip>
+  <UIRethemedQuests_Stage_Dismissed>Dismissed</UIRethemedQuests_Stage_Dismissed>
+  <UIRethemedQuests_Stage_DismissedTip>Dismissed to the history. It still runs as usual; bring it back with the eye button.</UIRethemedQuests_Stage_DismissedTip>
+  <UIRethemedQuests_Charity>Charity</UIRethemedQuests_Charity>
+  <UIRethemedQuests_RatingTip>Challenge rating: {0} of 4 stars.</UIRethemedQuests_RatingTip>
+  <UIRethemedQuests_RatingTitle>Challenge rating</UIRethemedQuests_RatingTitle>
+  <UIRethemedQuests_Rating_1>Normal</UIRethemedQuests_Rating_1>
+  <UIRethemedQuests_Rating_2>Hard</UIRethemedQuests_Rating_2>
+  <UIRethemedQuests_Rating_3>Extreme</UIRethemedQuests_Rating_3>
+  <UIRethemedQuests_Rating_4>Ultimate</UIRethemedQuests_Rating_4>
+
+  <!-- List -->
+  <UIRethemedQuests_QuestCount>{0} quests</UIRethemedQuests_QuestCount>
+  <UIRethemedQuests_ShownOf>Showing {0} of {1}</UIRethemedQuests_ShownOf>
+  <UIRethemedQuests_ShowAllTip>Vanilla's dev "Show all": lists hidden quests too.</UIRethemedQuests_ShowAllTip>
+  <UIRethemedQuests_NoneFound>No quests match the search.</UIRethemedQuests_NoneFound>
+  <UIRethemedQuests_None_Available>No quests on offer right now.</UIRethemedQuests_None_Available>
+  <UIRethemedQuests_None_Active>No quests under way.</UIRethemedQuests_None_Active>
+  <UIRethemedQuests_None_Historical>No finished quests yet.</UIRethemedQuests_None_Historical>
+  <UIRethemedQuests_SortTip>Click to sort by this, again to reverse, and again for the usual order.</UIRethemedQuests_SortTip>
+  <UIRethemedQuests_Col_Quest>Quest</UIRethemedQuests_Col_Quest>
+  <UIRethemedQuests_Col_QuestTip>The quest, in the colour of where it stands, with what it's worth, who took it on or how it ended under its name.\n\nRight click a quest for its menu. Ctrl or Alt click it to dismiss it or bring it back.</UIRethemedQuests_Col_QuestTip>
+  <UIRethemedQuests_Col_Factions>Factions</UIRethemedQuests_Col_Factions>
+  <UIRethemedQuests_Col_FactionsTip>The factions the quest involves.</UIRethemedQuests_Col_FactionsTip>
+  <UIRethemedQuests_Col_Rating>Rating</UIRethemedQuests_Col_Rating>
+  <UIRethemedQuests_Col_RatingTip>How challenging the quest is, from one star to four.</UIRethemedQuests_Col_RatingTip>
+  <UIRethemedQuests_Col_Time>Time</UIRethemedQuests_Col_Time>
+  <UIRethemedQuests_Col_Left>Left</UIRethemedQuests_Col_Left>
+  <UIRethemedQuests_Col_LeftTip>How long until its deadline.</UIRethemedQuests_Col_LeftTip>
+  <UIRethemedQuests_Col_Taken>Taken</UIRethemedQuests_Col_Taken>
+  <UIRethemedQuests_Col_TakenTip>How long ago you accepted it.</UIRethemedQuests_Col_TakenTip>
+  <UIRethemedQuests_Col_TimeTip_Available>How long until the offer runs out. The bar under it runs down with the time left.</UIRethemedQuests_Col_TimeTip_Available>
+  <UIRethemedQuests_Col_TimeTip_Active>How long until its deadline, in red, or how long ago it was accepted.</UIRethemedQuests_Col_TimeTip_Active>
+  <UIRethemedQuests_Col_TimeTip_Historical>How long ago the quest ended.</UIRethemedQuests_Col_TimeTip_Historical>
+  <UIRethemedQuests_RewardWorth>Rewards worth {0}</UIRethemedQuests_RewardWorth>
+  <UIRethemedQuests_RewardUpTo>Rewards worth up to {0}</UIRethemedQuests_RewardUpTo>
+  <UIRethemedQuests_AcceptedBy>Accepted by {0}</UIRethemedQuests_AcceptedBy>
+  <UIRethemedQuests_DeleteFinished>Delete {0} finished</UIRethemedQuests_DeleteFinished>
+  <UIRethemedQuests_DeleteFinished_Title>Delete finished quests</UIRethemedQuests_DeleteFinished_Title>
+  <UIRethemedQuests_DeleteFinished_Tip>Delete all {0} finished quests from the history at once. Dismissed quests that are still running stay.\n\nShift-click to skip the confirmation.</UIRethemedQuests_DeleteFinished_Tip>
+  <UIRethemedQuests_DeleteFinished_FoundTip>Delete the {0} finished quests the search found. The rest of the history and dismissed quests that are still running stay.\n\nShift-click to skip the confirmation.</UIRethemedQuests_DeleteFinished_FoundTip>
+  <UIRethemedQuests_DeleteFinished_NoneTip>There are no finished quests here to delete. Dismissed quests that are still running can only be brought back.</UIRethemedQuests_DeleteFinished_NoneTip>
+  <UIRethemedQuests_DeleteFinished_Confirm>Delete {0} finished quests from the history? They can't be brought back.</UIRethemedQuests_DeleteFinished_Confirm>
+
+  <!-- A quest's menu in the list -->
+  <UIRethemedQuests_Menu_JumpTo>Jump to</UIRethemedQuests_Menu_JumpTo>
+  <UIRethemedQuests_Menu_Nowhere>Nowhere to jump to</UIRethemedQuests_Menu_Nowhere>
+  <UIRethemedQuests_Menu_Quest>Quest</UIRethemedQuests_Menu_Quest>
+  <UIRethemedQuests_Menu_Dismiss>Dismiss</UIRethemedQuests_Menu_Dismiss>
+  <UIRethemedQuests_Menu_BringBack>Bring back</UIRethemedQuests_Menu_BringBack>
+  <UIRethemedQuests_Menu_Delete>Delete</UIRethemedQuests_Menu_Delete>
+  <UIRethemedQuests_Menu_DeleteConfirm>Delete {0} from the history? It can't be brought back.</UIRethemedQuests_Menu_DeleteConfirm>
+  <UIRethemedQuests_NowhereToJump>{0} has nowhere to jump to.</UIRethemedQuests_NowhereToJump>
+  <UIRethemedQuests_CantDismissFinished>{0} is over, so it can't be dismissed. Right click it to delete it.</UIRethemedQuests_CantDismissFinished>
+
+  <!-- Details -->
+  <UIRethemedQuests_Details>Details</UIRethemedQuests_Details>
+  <UIRethemedQuests_AcceptTip>Accept the quest. If it needs one of your colonists to take it on, you'll pick who.</UIRethemedQuests_AcceptTip>
+  <UIRethemedQuests_OfferExpires>Offer runs out in</UIRethemedQuests_OfferExpires>
+  <UIRethemedQuests_Appeared>Appeared</UIRethemedQuests_Appeared>
+  <UIRethemedQuests_Accepted>Accepted</UIRethemedQuests_Accepted>
+  <UIRethemedQuests_Ago>{0} ago</UIRethemedQuests_Ago>
+  <UIRethemedQuests_JumpToAccepterTip>Click to jump to them.</UIRethemedQuests_JumpToAccepterTip>
+  <UIRethemedQuests_Card_Description>Description</UIRethemedQuests_Card_Description>
+  <UIRethemedQuests_Card_Reward>Reward</UIRethemedQuests_Card_Reward>
+  <UIRethemedQuests_RewardOption>Option {0}</UIRethemedQuests_RewardOption>
+  <UIRethemedQuests_RewardValueTip>What everything in this reward is worth, in silver.</UIRethemedQuests_RewardValueTip>
+  <UIRethemedQuests_RewardLostRelic>Lost relic</UIRethemedQuests_RewardLostRelic>
+  <UIRethemedQuests_RewardLostRelicTip>The relic this led to is no longer in your ideoligion.</UIRethemedQuests_RewardLostRelicTip>
+  <UIRethemedQuests_RewardUnreadable>Unknown reward</UIRethemedQuests_RewardUnreadable>
+  <UIRethemedQuests_RewardUnreadableTip>This reward couldn't be read. The log says why.</UIRethemedQuests_RewardUnreadableTip>
+  <UIRethemedQuests_RewardJoins>Joins</UIRethemedQuests_RewardJoins>
+  <UIRethemedQuests_Card_Where>Where</UIRethemedQuests_Card_Where>
+  <UIRethemedQuests_Jump>Jump</UIRethemedQuests_Jump>
+  <UIRethemedQuests_SelectTip>Click to select them all on the map.</UIRethemedQuests_SelectTip>
+  <UIRethemedQuests_Card_Factions>Factions</UIRethemedQuests_Card_Factions>
+  <UIRethemedQuests_Card_Links>Related</UIRethemedQuests_Card_Links>
+  <UIRethemedQuests_OpenQuestTip>Click to open this quest.</UIRethemedQuests_OpenQuestTip>
+
+  <!-- Reward preferences -->
+  <UIRethemedQuests_Rewards_Factions>Factions</UIRethemedQuests_Rewards_Factions>
+  <UIRethemedQuests_Rewards_Count>{0} factions</UIRethemedQuests_Rewards_Count>
+  <UIRethemedQuests_Rewards_Col_Faction>Faction</UIRethemedQuests_Rewards_Col_Faction>
+  <UIRethemedQuests_Rewards_Col_Goodwill>Goodwill</UIRethemedQuests_Rewards_Col_Goodwill>
+  <UIRethemedQuests_Rewards_Col_GoodwillTip>Whether quests from each faction may offer goodwill with them as a reward.</UIRethemedQuests_Rewards_Col_GoodwillTip>
+  <UIRethemedQuests_Rewards_Col_Honor>Honor</UIRethemedQuests_Rewards_Col_Honor>
+  <UIRethemedQuests_Rewards_Col_HonorTip>Whether quests from factions with royal titles may offer honor as a reward.</UIRethemedQuests_Rewards_Col_HonorTip>
+  <UIRethemedQuests_Rewards_Col_Standing>Standing</UIRethemedQuests_Rewards_Col_Standing>
+  <UIRethemedQuests_Rewards_AllTip>Click to want this from every faction.</UIRethemedQuests_Rewards_AllTip>
+  <UIRethemedQuests_Rewards_NoneTip>Click to want this from no faction.</UIRethemedQuests_Rewards_NoneTip>
+  <UIRethemedQuests_Rewards_Wanted>Wanted</UIRethemedQuests_Rewards_Wanted>
+  <UIRethemedQuests_Rewards_NotWanted>Not wanted</UIRethemedQuests_Rewards_NotWanted>
+</LanguageData>

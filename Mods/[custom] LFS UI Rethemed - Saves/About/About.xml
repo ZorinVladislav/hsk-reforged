@@ -2,11 +2,7 @@
 <ModMetaData>
     <name>[LFS] UI Rethemed - Saves</name>
     <author>Lazy Friday Studio</author>
-    <description>Новое оформление окон сохранения и загрузки RimWorld в стиле UI Rethemed.
-
-Категории, миниатюры, заметки и события колонии, сравнение модов перед загрузкой, история богатства и численности колонистов, резервные копии при перезаписи, поиск, сортировка и управление списком с клавиатуры. Сохранения можно переименовывать, копировать, перемещать и удалять. Можно включить горячие клавиши и сохранения перед событиями или отключить стандартные автосохранения.
-
-Мод хранит дополнительные данные отдельно от сохранений. Он распознаёт категории RimSaves и предлагает скопировать миниатюры и заметки. Вдохновлён RimSaves от aRandomKiwi. Требуется UI Rethemed — Core 1.38.0 или новее.</description>
+    <description>The game's save and load windows in the style of the UI Rethemed series, with save categories, a picture of each save and what was going on in it, a check of its mods against yours before loading, the game's mods mismatch window showing which mods were added, are missing or moved, the colony's wealth and colonists over its saves, backups of saves saved over, search, sorting, keys to move through the list, renaming, copying, moving and deleting many saves at once, quicksave and quickload keys, a save as each big event comes, and a way to turn autosaves off. Everything the game's windows do still works as the game's does, and nothing of the mod is kept in your saves. Inspired by RimSaves by aRandomKiwi. It reads RimSaves' folders (its categories), and offers once to copy its pictures and notes over, so nothing is lost on switching over. Needs UI Rethemed - Core 1.38.0 or later, which holds what every UI Rethemed mod shares.</description>
     <supportedVersions>
         <li>1.7</li>
     </supportedVersions>

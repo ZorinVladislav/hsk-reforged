@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Assign's tab on UI Rethemed - Core's settings page. On it, players can give the
+  Assign tab and the policy windows colours of their own for any of the theme's colours (no
+  <coreColors>, so all of them), pick the colours below, and give the parts under <patterns> a
+  pattern of their own.
+
+  The colours here say something at a glance (medical care that's none, no medicine or any; a
+  response to danger; apparel a colonist was told to wear; the default policy; Delete; a kind of
+  drug), so they're the mod's own, never the theme's: RRGGBB, so no palette turns "no care" green,
+  until a player picks one here. The mod reads them by <key> (AssignWidgets and DrugGroupDefs.xml),
+  so another mod can patch a default, or add a colour of its own here for a drug group it adds.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedAssign_Theme</defName>
+    <label>assign</label>
+    <description>The Assign tab and the policy windows: their title bars, the colonists' policies, medical care, responses and what they carry, and the colours of what those mean.</description>
+    <mod>LazyFridayStudio.UIRethemed.Assign</mod>
+    <icon>identification-card</icon>
+    <order>37</order>
+    <colors>
+      <li>
+        <key>careGood</key>
+        <label>medicine</label>
+        <description>Medical care with medicine, in its menu.</description>
+        <group>Medical care</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>careLow</key>
+        <label>no medicine</label>
+        <description>Medical care without medicine, in its menu.</description>
+        <group>Medical care</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>careBad</key>
+        <label>no care</label>
+        <description>No medical care at all, in its menu.</description>
+        <group>Medical care</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>respondIgnore</key>
+        <label>ignore</label>
+        <description>Ignoring danger, in the menu of responses.</description>
+        <group>Response to danger</group>
+        <color>8A8A8A</color>
+      </li>
+      <li>
+        <key>respondAttack</key>
+        <label>attack</label>
+        <description>Attacking, in the menu of responses.</description>
+        <group>Response to danger</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>respondFlee</key>
+        <label>flee</label>
+        <description>Fleeing, in the menu of responses.</description>
+        <group>Response to danger</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>forced</key>
+        <label>forced apparel</label>
+        <description>The lock on an apparel policy's cell while a colonist was told to wear something, and Clear forced apparel.</description>
+        <group>Marks</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>default</key>
+        <label>default policy</label>
+        <description>The star on the default policy, the one new colonists are given.</description>
+        <group>Marks</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>delete</key>
+        <label>delete</label>
+        <description>The Delete button on a policy: red whatever the theme, as it can't be undone.</description>
+        <group>Buttons</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>drugAlcohol</key>
+        <label>alcohol</label>
+        <description>The alcohol group in a drug policy's table: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>C08A2E</color>
+      </li>
+      <li>
+        <key>drugSmokes</key>
+        <label>smokes</label>
+        <description>The smokes group in a drug policy's table: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>7F9B4F</color>
+      </li>
+      <li>
+        <key>drugSocial</key>
+        <label>social drugs</label>
+        <description>The social drugs group in a drug policy's table: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>2C9AA0</color>
+      </li>
+      <li>
+        <key>drugStimulants</key>
+        <label>stimulants</label>
+        <description>The stimulants group in a drug policy's table: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>AC662C</color>
+      </li>
+      <li>
+        <key>drugHard</key>
+        <label>hard drugs</label>
+        <description>The hard drugs group in a drug policy's table: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>drugMedical</key>
+        <label>medical drugs</label>
+        <description>The medical drugs group in a drug policy's table: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>drugSerums</key>
+        <label>serums</label>
+        <description>The serums group in a drug policy's table: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>7A2CAC</color>
+      </li>
+      <li>
+        <key>drugOther</key>
+        <label>other drugs</label>
+        <description>Other drugs in a drug policy's table, and any group a mod adds without a colour of its own: its heading's icon and the rail its drugs hang off.</description>
+        <group>Drug groups</group>
+        <color>8A8A8A</color>
+      </li>
+      <li>
+        <key>titleMet</key>
+        <label>title apparel allowed</label>
+        <description>On a royal title's card by the paper doll, a part of the body the title needs covered that the policy allows something for.</description>
+        <group>Royal titles</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>titleUnmet</key>
+        <label>title apparel not allowed</label>
+        <description>The warning on a royal title by the paper doll, and on its card a part of the body the title needs covered that the policy allows nothing for.</description>
+        <group>Royal titles</group>
+        <color>AC3A2C</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. The mod reads them by <key>
+         (AssignWidgets.TitleBarPattern, WindowsPattern and SlotsPattern in its code). -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Assign tab's title bar.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>windows</key>
+        <label>windows</label>
+        <description>The pattern on the title bars of the apparel, food, drug and reading policy windows.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>slots</key>
+        <label>portraits</label>
+        <description>The pattern behind each colonist's portrait in the table.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Avatar's colonist bar shows each humanlike colonist's pixel-art avatar in place of the game's
+       portrait, from a drawer of its own for each colonist (AvatarMod.GetColonistBarAvatar), with no
+       background, greyed once dead, and with headgear unless the game's "hats only on map" is on, and
+       clothes unless a mod has them nude (Avatar's ModCompatibility.ModdedNudity). It asks for those
+       two as yes or no, so there's a def for each pair, their "when"s never true together, and they
+       share one tick in the settings. Until it's picked, the tick follows Avatar's own "Show avatars
+       in colonist bar", which otherwise does nothing on the themed bar, as it changes the game's own
+       drawing of the bar. -->
+  <UIRethemed.ColonistPortrait.BarPortraitDef>
+    <defName>UIRethemedColonistPortrait_Avatar</defName>
+    <mod>bolphen.avatar</mod>
+    <when>
+      <li>Verse.Pawn.RaceProps.Humanlike</li>
+      <li>!Verse.Prefs.HatsOnlyOnMap</li>
+      <li>!Avatar.ModCompatibility.ModdedNudity(this)</li>
+    </when>
+    <texture>Avatar.AvatarManager.mod.GetColonistBarAvatar(this, true, true)</texture>
+    <follows>Avatar.AvatarManager.mod.settings.showInColonistBar</follows>
+  </UIRethemed.ColonistPortrait.BarPortraitDef>
+
+  <UIRethemed.ColonistPortrait.BarPortraitDef>
+    <defName>UIRethemedColonistPortrait_Avatar_Nude</defName>
+    <mod>bolphen.avatar</mod>
+    <when>
+      <li>Verse.Pawn.RaceProps.Humanlike</li>
+      <li>!Verse.Prefs.HatsOnlyOnMap</li>
+      <li>Avatar.ModCompatibility.ModdedNudity(this)</li>
+    </when>
+    <texture>Avatar.AvatarManager.mod.GetColonistBarAvatar(this, true, false)</texture>
+    <follows>Avatar.AvatarManager.mod.settings.showInColonistBar</follows>
+  </UIRethemed.ColonistPortrait.BarPortraitDef>
+
+  <UIRethemed.ColonistPortrait.BarPortraitDef>
+    <defName>UIRethemedColonistPortrait_Avatar_NoHats</defName>
+    <mod>bolphen.avatar</mod>
+    <when>
+      <li>Verse.Pawn.RaceProps.Humanlike</li>
+      <li>Verse.Prefs.HatsOnlyOnMap</li>
+      <li>!Avatar.ModCompatibility.ModdedNudity(this)</li>
+    </when>
+    <texture>Avatar.AvatarManager.mod.GetColonistBarAvatar(this, false, true)</texture>
+    <follows>Avatar.AvatarManager.mod.settings.showInColonistBar</follows>
+  </UIRethemed.ColonistPortrait.BarPortraitDef>
+
+  <UIRethemed.ColonistPortrait.BarPortraitDef>
+    <defName>UIRethemedColonistPortrait_Avatar_NoHatsNude</defName>
+    <mod>bolphen.avatar</mod>
+    <when>
+      <li>Verse.Pawn.RaceProps.Humanlike</li>
+      <li>Verse.Prefs.HatsOnlyOnMap</li>
+      <li>Avatar.ModCompatibility.ModdedNudity(this)</li>
+    </when>
+    <texture>Avatar.AvatarManager.mod.GetColonistBarAvatar(this, false, false)</texture>
+    <follows>Avatar.AvatarManager.mod.settings.showInColonistBar</follows>
+  </UIRethemed.ColonistPortrait.BarPortraitDef>
+</Defs>

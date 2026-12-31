@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedAssign_ModName>UI Rethemed - Assign</UIRethemedAssign_ModName>
+  <UIRethemedAssign_Title>Assign</UIRethemedAssign_Title>
+  <UIRethemedAssign_TabPart>The Assign tab</UIRethemedAssign_TabPart>
+  <UIRethemedAssign_WindowsPart>The policy windows</UIRethemedAssign_WindowsPart>
+  <UIRethemedAssign_OpenSettingsTip>Open the settings at the window's size.</UIRethemedAssign_OpenSettingsTip>
+  <UIRethemedAssign_OpenWindowSettingsTip>Open the settings for the policy windows.</UIRethemedAssign_OpenWindowSettingsTip>
+  <UIRethemedAssign_PolicyToolBroken>This stopped working. The log says why.</UIRethemedAssign_PolicyToolBroken>
+
+  <!-- The colonists' panel -->
+  <UIRethemedAssign_ColonistsTitle>Colonists</UIRethemedAssign_ColonistsTitle>
+  <UIRethemedAssign_ColonistCount>{0} colonists</UIRethemedAssign_ColonistCount>
+  <UIRethemedAssign_ColonistCountOne>1 colonist</UIRethemedAssign_ColonistCountOne>
+  <UIRethemedAssign_Colonists>{0} colonists</UIRethemedAssign_Colonists>
+  <UIRethemedAssign_Empty>Nobody to assign.</UIRethemedAssign_Empty>
+  <UIRethemedAssign_Undo>Undo</UIRethemedAssign_Undo>
+  <UIRethemedAssign_UndoTip>Put back the last change you made in this tab (Ctrl+Z).</UIRethemedAssign_UndoTip>
+  <UIRethemedAssign_UndoNothing>Nothing to undo yet. Changes you make in this tab can be put back with Ctrl+Z.</UIRethemedAssign_UndoNothing>
+  <UIRethemedAssign_Undone>Undone: the last change to {0}.</UIRethemedAssign_Undone>
+
+  <!-- Headings -->
+  <UIRethemedAssign_Name>Name</UIRethemedAssign_Name>
+  <UIRethemedAssign_SortNameTip>Sort by name, again to turn it round, and a third time for the usual order.</UIRethemedAssign_SortNameTip>
+  <UIRethemedAssign_SortTip>Sort by this, again to turn it round, and a third time for the usual order.</UIRethemedAssign_SortTip>
+  <UIRethemedAssign_SortPolicyTip>Sort by this policy, again to turn it round, and a third time for the usual order.</UIRethemedAssign_SortPolicyTip>
+  <UIRethemedAssign_ApparelPolicy>Apparel policy</UIRethemedAssign_ApparelPolicy>
+  <UIRethemedAssign_FoodPolicy>Food policy</UIRethemedAssign_FoodPolicy>
+  <UIRethemedAssign_DrugPolicy>Drug policy</UIRethemedAssign_DrugPolicy>
+  <UIRethemedAssign_ReadingPolicy>Reading policy</UIRethemedAssign_ReadingPolicy>
+  <UIRethemedAssign_Manage>Manage</UIRethemedAssign_Manage>
+  <UIRethemedAssign_ManageTip>Opens the window where these policies are made and changed.</UIRethemedAssign_ManageTip>
+  <UIRethemedAssign_ManagePickTip>Opens the window where these are made and changed.</UIRethemedAssign_ManagePickTip>
+  <UIRethemedAssign_CarryHeadTip>What each colonist keeps in their inventory, and how many.</UIRethemedAssign_CarryHeadTip>
+
+  <!-- Rows -->
+  <UIRethemedAssign_RowTip>Click to select just them. Ctrl adds or drops one, and Shift adds a run. Double-click to go to them, or right-click for more.</UIRethemedAssign_RowTip>
+  <UIRethemedAssign_RowPickedTip>Click to clear the selection. Ctrl drops just this one, and Shift adds a run. Double-click to go to them, or right-click for more.</UIRethemedAssign_RowPickedTip>
+  <UIRethemedAssign_PolicyCellTip>Click to choose another. Drag down the rows to give it to each one.</UIRethemedAssign_PolicyCellTip>
+  <UIRethemedAssign_CareTip>Click to choose another. Drag down the rows to give it to each one.</UIRethemedAssign_CareTip>
+  <UIRethemedAssign_CarryThingTip>Click to choose what to carry. Drag down the rows to give it to each one.</UIRethemedAssign_CarryThingTip>
+  <UIRethemedAssign_CarryCount>{0} to carry</UIRethemedAssign_CarryCount>
+  <UIRethemedAssign_CarryCountTip>Keep {0} in their inventory. Drag across the rows to set it for each.</UIRethemedAssign_CarryCountTip>
+  <UIRethemedAssign_CarryWhat>What</UIRethemedAssign_CarryWhat>
+  <UIRethemedAssign_CarryHowMany>How many</UIRethemedAssign_CarryHowMany>
+  <UIRethemedAssign_ClearForced>Clear forced apparel</UIRethemedAssign_ClearForced>
+  <UIRethemedAssign_ClearForcedTip>Click to let them take it off again, as their apparel policy says.</UIRethemedAssign_ClearForcedTip>
+  <UIRethemedAssign_CopyButton>Copy assignments</UIRethemedAssign_CopyButton>
+  <UIRethemedAssign_CopyButtonTip>Copy {0}'s policies, medical care, response and what they carry, to paste on to others.</UIRethemedAssign_CopyButtonTip>
+  <UIRethemedAssign_PasteButton>Paste assignments</UIRethemedAssign_PasteButton>
+  <UIRethemedAssign_PasteButtonTip>{0}'s assignments on to {1}.</UIRethemedAssign_PasteButtonTip>
+  <UIRethemedAssign_Copy>Copy {0}'s assignments</UIRethemedAssign_Copy>
+  <UIRethemedAssign_Copied>Copied {0}'s assignments.</UIRethemedAssign_Copied>
+  <UIRethemedAssign_Paste>Paste assignments</UIRethemedAssign_Paste>
+  <UIRethemedAssign_PasteFrom>From {0}</UIRethemedAssign_PasteFrom>
+  <UIRethemedAssign_PasteNothing>Copy someone's assignments first, from the copy button on their row.</UIRethemedAssign_PasteNothing>
+  <UIRethemedAssign_GoTo>Go to {0}</UIRethemedAssign_GoTo>
+
+  <!-- Menus -->
+  <UIRethemedAssign_DefaultPolicy>Default</UIRethemedAssign_DefaultPolicy>
+  <UIRethemedAssign_EditNote>Opens {0} to change it.</UIRethemedAssign_EditNote>
+  <UIRethemedAssign_Response>Response to danger</UIRethemedAssign_Response>
+  <UIRethemedAssign_ResponseSomeCant>{0} can't do violence</UIRethemedAssign_ResponseSomeCant>
+  <UIRethemedAssign_Care>Medical care</UIRethemedAssign_Care>
+
+  <!-- Batch changes -->
+  <UIRethemedAssign_Titles>Titles</UIRethemedAssign_Titles>
+  <UIRethemedAssign_TitlesOnTip>Each colonist's title shows under their name. Click to hide them.</UIRethemedAssign_TitlesOnTip>
+  <UIRethemedAssign_TitlesOffTip>Click to show each colonist's title under their name.</UIRethemedAssign_TitlesOffTip>
+
+  <!-- Groups from another mod (Colonist Portrait's bar groups) -->
+  <UIRethemedAssign_GroupBy>Group by {0}</UIRethemedAssign_GroupBy>
+  <UIRethemedAssign_GroupsOnTip>{0}\n\nClick to list everyone together.</UIRethemedAssign_GroupsOnTip>
+  <UIRethemedAssign_GroupsOffTip>{0}\n\nClick to group the list by them, each group folding.</UIRethemedAssign_GroupsOffTip>
+  <UIRethemedAssign_GroupsManyTip>Click to choose how the colonists are grouped.</UIRethemedAssign_GroupsManyTip>
+  <UIRethemedAssign_GroupByMenu>Group colonists by</UIRethemedAssign_GroupByMenu>
+  <UIRethemedAssign_NoGroups>No groups</UIRethemedAssign_NoGroups>
+  <UIRethemedAssign_NoGroup>No group</UIRethemedAssign_NoGroup>
+  <UIRethemedAssign_UnnamedGroup>Unnamed group</UIRethemedAssign_UnnamedGroup>
+  <UIRethemedAssign_GroupCount>({0})</UIRethemedAssign_GroupCount>
+  <UIRethemedAssign_GroupOpenTip>Click to fold the group away.</UIRethemedAssign_GroupOpenTip>
+  <UIRethemedAssign_GroupFoldedTip>Click to open the group.</UIRethemedAssign_GroupFoldedTip>
+  <UIRethemedAssign_PickGroup>Select group</UIRethemedAssign_PickGroup>
+  <UIRethemedAssign_PickGroupTip>Select everyone in {0}, or no one in it if they all are.</UIRethemedAssign_PickGroupTip>
+  <UIRethemedAssign_BatchChanges>Batch changes</UIRethemedAssign_BatchChanges>
+  <UIRethemedAssign_BatchOnTip>Each row has a checkbox to select it. Batch changes under the list changes those selected together. Click to turn it off.</UIRethemedAssign_BatchOnTip>
+  <UIRethemedAssign_BatchOffTip>Click to give each row a checkbox and put Batch changes under the list, to change many colonists together.</UIRethemedAssign_BatchOffTip>
+  <UIRethemedAssign_BatchPicked>{0} selected</UIRethemedAssign_BatchPicked>
+  <UIRethemedAssign_BatchNonePicked>Select colonists to change them together</UIRethemedAssign_BatchNonePicked>
+  <UIRethemedAssign_BatchOpenTip>Click to fold the row away. The buttons still change those selected.</UIRethemedAssign_BatchOpenTip>
+  <UIRethemedAssign_BatchFoldedTip>Click to open a row that sets a policy, medical care, response or carry for everyone selected.</UIRethemedAssign_BatchFoldedTip>
+  <UIRethemedAssign_BatchRow>Set for all {0}</UIRethemedAssign_BatchRow>
+  <UIRethemedAssign_BatchRowTip>Set anything here as you would on a colonist's row, and it's set for everyone selected. Ctrl+Z puts it back.</UIRethemedAssign_BatchRowTip>
+  <UIRethemedAssign_BatchMixed>Mixed</UIRethemedAssign_BatchMixed>
+  <UIRethemedAssign_BatchCellTip>Click to choose one for all of them.</UIRethemedAssign_BatchCellTip>
+  <UIRethemedAssign_BatchMixedTip>They don't all have the same. Click to choose one for all of them.</UIRethemedAssign_BatchMixedTip>
+  <UIRethemedAssign_BulkPaste>Paste</UIRethemedAssign_BulkPaste>
+  <UIRethemedAssign_BulkPasteTip>Give everyone selected {0}'s assignments.</UIRethemedAssign_BulkPasteTip>
+  <UIRethemedAssign_BulkClearForced>Clear forced</UIRethemedAssign_BulkClearForced>
+  <UIRethemedAssign_BulkClearForcedTip>Let everyone selected take off apparel they were told to wear.</UIRethemedAssign_BulkClearForcedTip>
+  <UIRethemedAssign_BulkClearForcedNone>Nobody selected was told to wear anything.</UIRethemedAssign_BulkClearForcedNone>
+  <UIRethemedAssign_ConfirmPaste>Give {1} {0}'s assignments? Their policies, medical care, response and what they carry are replaced.</UIRethemedAssign_ConfirmPaste>
+  <UIRethemedAssign_ConfirmClearForced>Let {0} take off the apparel they were told to wear?</UIRethemedAssign_ConfirmClearForced>
+  <UIRethemedAssign_PickAll>Select all {0}</UIRethemedAssign_PickAll>
+  <UIRethemedAssign_PickAllTip>Select everyone listed, to change them all at once.</UIRethemedAssign_PickAllTip>
+  <UIRethemedAssign_PickTick>Select</UIRethemedAssign_PickTick>
+  <UIRethemedAssign_PickTickTip>Select to change with the others selected, in Batch changes under the list. Shift-click selects a run. Drag down the checkboxes to select many.</UIRethemedAssign_PickTickTip>
+  <UIRethemedAssign_PickAllTick>Select everyone</UIRethemedAssign_PickAllTick>
+  <UIRethemedAssign_PickAllTickTip>Select everyone listed, or no one if they all are.</UIRethemedAssign_PickAllTickTip>
+  <UIRethemedAssign_ClearPicked>Clear selection</UIRethemedAssign_ClearPicked>
+  <UIRethemedAssign_ClearPickedTip>Select no one.</UIRethemedAssign_ClearPickedTip>
+
+  <!-- The policies panel -->
+  <UIRethemedAssign_Policies>Policies</UIRethemedAssign_Policies>
+  <UIRethemedAssign_NoPolicies>No policies yet.</UIRethemedAssign_NoPolicies>
+  <UIRethemedAssign_NoPolicyMatch>No policy has that name.</UIRethemedAssign_NoPolicyMatch>
+  <UIRethemedAssign_NewPolicy>New policy</UIRethemedAssign_NewPolicy>
+  <UIRethemedAssign_NewPolicyTip>Make a new {0} and open it.</UIRethemedAssign_NewPolicyTip>
+  <UIRethemedAssign_TrayOpenTip>Click to fold them away.</UIRethemedAssign_TrayOpenTip>
+  <UIRethemedAssign_TrayFoldedTip>Click to show them.</UIRethemedAssign_TrayFoldedTip>
+  <UIRethemedAssign_PolicyRowTip>Click to open it.</UIRethemedAssign_PolicyRowTip>
+  <UIRethemedAssign_DefaultPolicyTip>The default: new colonists are given it.</UIRethemedAssign_DefaultPolicyTip>
+  <UIRethemedAssign_NobodyOn>Nobody is on it.</UIRethemedAssign_NobodyOn>
+  <UIRethemedAssign_OnPolicy>On it: {0}.</UIRethemedAssign_OnPolicy>
+  <UIRethemedAssign_AndMore>and {0} more</UIRethemedAssign_AndMore>
+
+  <!-- The policy windows -->
+  <UIRethemedAssign_PolicyCount>{0} policies</UIRethemedAssign_PolicyCount>
+  <UIRethemedAssign_PolicyCountOne>1 policy</UIRethemedAssign_PolicyCountOne>
+  <UIRethemedAssign_SearchPolicies>Search...</UIRethemedAssign_SearchPolicies>
+  <UIRethemedAssign_DefaultTag>default</UIRethemedAssign_DefaultTag>
+  <UIRethemedAssign_MakeDefault>Make default</UIRethemedAssign_MakeDefault>
+  <UIRethemedAssign_AlreadyDefault>This is the default already: new colonists are given it.</UIRethemedAssign_AlreadyDefault>
+  <UIRethemedAssign_Duplicate>Duplicate</UIRethemedAssign_Duplicate>
+  <UIRethemedAssign_Delete>Delete</UIRethemedAssign_Delete>
+  <UIRethemedAssign_DeleteCtrlTip>It asks first. Ctrl-click deletes it at once.</UIRethemedAssign_DeleteCtrlTip>
+  <UIRethemedAssign_PolicyRowMenuTip>Right-click to rename, duplicate or delete it, and more.</UIRethemedAssign_PolicyRowMenuTip>
+  <UIRethemedAssign_RenameMenu>Rename</UIRethemedAssign_RenameMenu>
+  <UIRethemedAssign_EditColourMenu>Edit colour</UIRethemedAssign_EditColourMenu>
+  <UIRethemedAssign_FromColonist>Colonist apparel</UIRethemedAssign_FromColonist>
+  <UIRethemedAssign_FromColonistTip>Make a new apparel policy allowing only what a colonist wears, named after them, and open it. Click to pick them.</UIRethemedAssign_FromColonistTip>
+  <UIRethemedAssign_FromColonistPiece>Wears 1 piece</UIRethemedAssign_FromColonistPiece>
+  <UIRethemedAssign_FromColonistPieces>Wears {0} pieces</UIRethemedAssign_FromColonistPieces>
+  <UIRethemedAssign_FromColonistNothing>Wears nothing</UIRethemedAssign_FromColonistNothing>
+  <UIRethemedAssign_FromColonistNone>No colonists to pick.</UIRethemedAssign_FromColonistNone>
+  <UIRethemedAssign_FromColonistCard>Makes a policy allowing only these. Tainted apparel stays out, as in the game's own policies.</UIRethemedAssign_FromColonistCard>
+  <UIRethemedAssign_FromColonistAllows>It allows</UIRethemedAssign_FromColonistAllows>
+  <!-- A policy made from a colonist's apparel, {0} their name. -->
+  <UIRethemedAssign_ColonistPolicyName>{0} Policy</UIRethemedAssign_ColonistPolicyName>
+  <UIRethemedAssign_Rename>Name</UIRethemedAssign_Rename>
+  <UIRethemedAssign_Books>Books</UIRethemedAssign_Books>
+  <UIRethemedAssign_BookEffects>Effects</UIRethemedAssign_BookEffects>
+  <UIRethemedAssign_SearchFilter>Search...</UIRethemedAssign_SearchFilter>
+  <UIRethemedAssign_Found>{0} found</UIRethemedAssign_Found>
+  <UIRethemedAssign_FilterEmpty>Nothing here can be allowed.</UIRethemedAssign_FilterEmpty>
+  <UIRethemedAssign_FilterNoMatch>Nothing matches the search.</UIRethemedAssign_FilterNoMatch>
+  <UIRethemedAssign_FilterViewEmpty>Nothing here fits the filters after the search.</UIRethemedAssign_FilterViewEmpty>
+  <UIRethemedAssign_InStorage>In storage</UIRethemedAssign_InStorage>
+  <UIRethemedAssign_InStorageTip>Shows only the apparel your colony has in storage, with how many of each.</UIRethemedAssign_InStorageTip>
+  <UIRethemedAssign_InStorageOnTip>Showing only the apparel your colony has in storage. Click to show everything again.</UIRethemedAssign_InStorageOnTip>
+  <UIRethemedAssign_Era>Era</UIRethemedAssign_Era>
+  <UIRethemedAssign_EraTip>Shows only apparel from the eras you pick, by tech level. Click to pick them.</UIRethemedAssign_EraTip>
+  <UIRethemedAssign_EraOnTip>Showing only apparel from this era. Click to add more, or pick Any era to show them all.</UIRethemedAssign_EraOnTip>
+  <UIRethemedAssign_ErasOnTip>Showing only apparel from these eras. Click to change them, or pick Any era to show them all.</UIRethemedAssign_ErasOnTip>
+  <UIRethemedAssign_AnyEra>Any era</UIRethemedAssign_AnyEra>
+  <UIRethemedAssign_NoEra>No era</UIRethemedAssign_NoEra>
+  <UIRethemedAssign_ClearAllTip>Allow nothing.</UIRethemedAssign_ClearAllTip>
+  <UIRethemedAssign_AllowAllTip>Allow everything listed.</UIRethemedAssign_AllowAllTip>
+  <UIRethemedAssign_HitPoints>Hit points</UIRethemedAssign_HitPoints>
+  <UIRethemedAssign_HitPointsTip>Only things with this much of their hit points left.</UIRethemedAssign_HitPointsTip>
+  <UIRethemedAssign_QualityTip>Only things of these qualities.</UIRethemedAssign_QualityTip>
+  <UIRethemedAssign_MentalBreak>Mental break chance</UIRethemedAssign_MentalBreak>
+  <UIRethemedAssign_MentalBreakTip>Only books with this chance of a mental break.</UIRethemedAssign_MentalBreakTip>
+  <UIRethemedAssign_EditIcon>Edit icon</UIRethemedAssign_EditIcon>
+  <UIRethemedAssign_EditIconTip>Pick this policy's icon: any UI Rethemed icon, or the picture of something it can allow.</UIRethemedAssign_EditIconTip>
+  <UIRethemedAssign_EditColour>Colour</UIRethemedAssign_EditColour>
+  <UIRethemedAssign_EditColourTip>Pick a colour for this policy's icon, wherever it shows, and its name on the Assign tab's dropdowns.</UIRethemedAssign_EditColourTip>
+  <UIRethemedAssign_PickColour>Colour for {0}</UIRethemedAssign_PickColour>
+  <UIRethemedAssign_UsualColour>Usual colour</UIRethemedAssign_UsualColour>
+  <UIRethemedAssign_UsualColourTip>Back to the colour this policy came with.</UIRethemedAssign_UsualColourTip>
+  <UIRethemedAssign_PolicyIcon>Icon</UIRethemedAssign_PolicyIcon>
+  <UIRethemedAssign_PolicyIconTip>Click to pick this policy's icon.</UIRethemedAssign_PolicyIconTip>
+  <UIRethemedAssign_PickIcon>Icon for {0}</UIRethemedAssign_PickIcon>
+  <UIRethemedAssign_IconDefaultTip>Back to its usual icon: the one it came with, or its kind's.</UIRethemedAssign_IconDefaultTip>
+  <UIRethemedAssign_IconPage_Icons>Icons</UIRethemedAssign_IconPage_Icons>
+  <UIRethemedAssign_IconPage_IconsTip>Every icon the UI Rethemed mods have.</UIRethemedAssign_IconPage_IconsTip>
+  <UIRethemedAssign_IconPage_ThingsTip>The picture of anything a {0} can allow.</UIRethemedAssign_IconPage_ThingsTip>
+  <UIRethemedAssign_IconPage_apparel>Apparel</UIRethemedAssign_IconPage_apparel>
+  <UIRethemedAssign_IconPage_food>Food</UIRethemedAssign_IconPage_food>
+  <UIRethemedAssign_IconPage_drug>Drugs</UIRethemedAssign_IconPage_drug>
+  <UIRethemedAssign_IconPage_reading>Books</UIRethemedAssign_IconPage_reading>
+  <UIRethemedAssign_InfoCard>Info card</UIRethemedAssign_InfoCard>
+  <UIRethemedAssign_TakeLess>Fewer</UIRethemedAssign_TakeLess>
+  <UIRethemedAssign_TakeMore>More</UIRethemedAssign_TakeMore>
+  <UIRethemedAssign_StepTip>Shift-click steps by 10.</UIRethemedAssign_StepTip>
+  <UIRethemedAssign_DrugGroupHolds>In it: {0}.</UIRethemedAssign_DrugGroupHolds>
+  <UIRethemedAssign_DrugGroupTickAll>Sets it for every drug in this group. On for {0} of {1}.</UIRethemedAssign_DrugGroupTickAll>
+  <UIRethemedAssign_DrugGroupTickSome>Sets it for each drug in this group that has it. On for {0} of {1}.</UIRethemedAssign_DrugGroupTickSome>
+  <UIRethemedAssign_MoodBelowColumn>Mood below</UIRethemedAssign_MoodBelowColumn>
+  <UIRethemedAssign_RecreationBelowColumn>Recreation below</UIRethemedAssign_RecreationBelowColumn>
+  <UIRethemedAssign_DrugGroupMixed>Mixed</UIRethemedAssign_DrugGroupMixed>
+  <UIRethemedAssign_DrugGroupSliderTip>Sets it for each drug in this group whose row shows it: {0} of {1}.</UIRethemedAssign_DrugGroupSliderTip>
+  <UIRethemedAssign_FoldAllGroups>Fold every group</UIRethemedAssign_FoldAllGroups>
+  <UIRethemedAssign_OpenAllGroups>Open every group</UIRethemedAssign_OpenAllGroups>
+  <UIRethemedAssign_DrugGroupOther>other drugs</UIRethemedAssign_DrugGroupOther>
+  <UIRethemedAssign_DrugGroupOtherDesc>Every drug no other group takes.</UIRethemedAssign_DrugGroupOtherDesc>
+
+  <!-- Settings -->
+  <UIRethemedAssign_Settings_Parts>Parts</UIRethemedAssign_Settings_Parts>
+  <UIRethemedAssign_Settings_PartsSummary>{0} of {1} themed</UIRethemedAssign_Settings_PartsSummary>
+  <UIRethemedAssign_Settings_AssignTab>Assign tab</UIRethemedAssign_Settings_AssignTab>
+  <UIRethemedAssign_Settings_AssignTabTip>Draw the Assign tab in the theme. Off, the game's own tab shows.</UIRethemedAssign_Settings_AssignTabTip>
+  <UIRethemedAssign_Settings_PolicyWindows>Policy windows</UIRethemedAssign_Settings_PolicyWindows>
+  <UIRethemedAssign_Settings_PolicyWindowsTip>Draw the game's apparel, food, drug and reading policy windows in the theme, wherever they're opened from. Off, the game's own windows show.</UIRethemedAssign_Settings_PolicyWindowsTip>
+  <UIRethemedAssign_Settings_OtherMods>Other mods patch the game's Assign tab: {0}. The theme stays on, so anything they add there may not show in it.</UIRethemedAssign_Settings_OtherMods>
+  <UIRethemedAssign_Settings_OtherWindowMods>Other mods patch the game's policy windows: {0}. The theme stays on, so anything they add there may not show in it.</UIRethemedAssign_Settings_OtherWindowMods>
+  <UIRethemedAssign_Settings_Window>Window</UIRethemedAssign_Settings_Window>
+  <UIRethemedAssign_Settings_TabName>Assign tab</UIRethemedAssign_Settings_TabName>
+  <UIRethemedAssign_Settings_FitToColonists>Only as tall as the colonists need</UIRethemedAssign_Settings_FitToColonists>
+  <UIRethemedAssign_Settings_FitToColonistsTip>The window is only as tall as everyone listed needs, as the game's is, growing up from the bottom bar as colonists join. The height above is the most it grows to.</UIRethemedAssign_Settings_FitToColonistsTip>
+  <UIRethemedAssign_Settings_WindowFitSummary>{0} × fits colonists</UIRethemedAssign_Settings_WindowFitSummary>
+  <UIRethemedAssign_Settings_PoliciesPanel>Policies panel</UIRethemedAssign_Settings_PoliciesPanel>
+  <UIRethemedAssign_Settings_PoliciesPanelTip>The colony's policies at the tab's right, each with how many colonists are on it. Click one to open it.</UIRethemedAssign_Settings_PoliciesPanelTip>
+  <UIRethemedAssign_Settings_ResetSize>Reset size</UIRethemedAssign_Settings_ResetSize>
+  <UIRethemedAssign_Settings_ResetSizeTip>Put the window's width and height back to their usual size.</UIRethemedAssign_Settings_ResetSizeTip>
+  <UIRethemedAssign_Settings_ResetSizeNothing>The window is already its usual size.</UIRethemedAssign_Settings_ResetSizeNothing>
+  <UIRethemedAssign_Settings_ResetSizeConfirm>Put the Assign tab's width and height back to their usual size? The sizes you set are lost.</UIRethemedAssign_Settings_ResetSizeConfirm>
+  <UIRethemedAssign_Settings_Table>Table</UIRethemedAssign_Settings_Table>
+  <UIRethemedAssign_Settings_SummaryBatch>Batch changes on</UIRethemedAssign_Settings_SummaryBatch>
+  <UIRethemedAssign_Settings_SummaryNoBatch>Batch changes off</UIRethemedAssign_Settings_SummaryNoBatch>
+  <UIRethemedAssign_Settings_Changing>Changing</UIRethemedAssign_Settings_Changing>
+  <UIRethemedAssign_Settings_BatchChangesTip>A checkbox to select each colonist on their row, and the Batch changes section under the list, to change those selected at once.\n\nTurned off, both go and the table is just the colonists' rows.</UIRethemedAssign_Settings_BatchChangesTip>
+  <UIRethemedAssign_Settings_DragToPaint>Drag down the rows to paint</UIRethemedAssign_Settings_DragToPaint>
+  <UIRethemedAssign_Settings_DragToPaintTip>Press on a cell and drag down the rows to give each the same, as the game's cells do.</UIRethemedAssign_Settings_DragToPaintTip>
+  <UIRethemedAssign_Settings_ConfirmBulk>Ask before changing several colonists</UIRethemedAssign_Settings_ConfirmBulk>
+  <UIRethemedAssign_Settings_ConfirmBulkTip>Pasting or clearing forced apparel for more than one colonist asks first. Either way, Undo puts them back.</UIRethemedAssign_Settings_ConfirmBulkTip>
+  <UIRethemedAssign_Settings_Look>Look</UIRethemedAssign_Settings_Look>
+  <UIRethemedAssign_Settings_TitlesTip>Each colonist's title shows under their name: the one you gave them, else their backstory's. Also a switch on the colonists panel's title bar.</UIRethemedAssign_Settings_TitlesTip>
+  <UIRethemedAssign_Settings_GroupByTip>{0}\n\nThe colonists' list has a heading for each group, with its name, icon and colour, that folds its rows away. The switch beside Titles on the colonists panel does the same. Shown only while that mod is loaded.</UIRethemedAssign_Settings_GroupByTip>
+  <UIRethemedAssign_Settings_ShareCounts>How many share each policy</UIRethemedAssign_Settings_ShareCounts>
+  <UIRethemedAssign_Settings_ShareCountsTip>A policy's cell says, faint after its name, how many colonists are on it.</UIRethemedAssign_Settings_ShareCountsTip>
+  <UIRethemedAssign_Settings_Windows>Policy windows</UIRethemedAssign_Settings_Windows>
+  <UIRethemedAssign_Settings_WindowsSummary>{0} of {1} on</UIRethemedAssign_Settings_WindowsSummary>
+  <UIRethemedAssign_Settings_CompactTabs>Compact side tabs</UIRethemedAssign_Settings_CompactTabs>
+  <UIRethemedAssign_Settings_CompactTabsTip>The tabs at a policy window's sides are only as tall as what's on them.\n\nTurned off, they run the window's full height, top to bottom.</UIRethemedAssign_Settings_CompactTabsTip>
+  <UIRethemedAssign_Settings_WindowCounts>How many are on each policy</UIRethemedAssign_Settings_WindowCounts>
+  <UIRethemedAssign_Settings_WindowCountsTip>The list of policies says how many colonists are on each.</UIRethemedAssign_Settings_WindowCountsTip>
+  <UIRethemedAssign_Settings_FilterIcons>Pictures in filters</UIRethemedAssign_Settings_FilterIcons>
+  <UIRethemedAssign_Settings_FilterIconsTip>Each thing in a policy's filter shows its picture beside its name, as the game's do.</UIRethemedAssign_Settings_FilterIconsTip>
+  <UIRethemedAssign_Settings_DrugGroups>Drug groups</UIRethemedAssign_Settings_DrugGroups>
+  <UIRethemedAssign_Settings_DrugGroupsTip>A drug policy's drugs are sorted into groups, such as alcohol, smokes and hard drugs. Click a group's heading to fold it. Its ticks set every drug in it at once.\n\nTurned off, the drugs are one list, as the game has them.</UIRethemedAssign_Settings_DrugGroupsTip>
+
+  <!-- Paper doll dressing -->
+  <UIRethemedAssign_PaperDollPart>Paper doll dressing</UIRethemedAssign_PaperDollPart>
+  <UIRethemedAssign_Settings_PaperDoll>Paper doll dressing</UIRethemedAssign_Settings_PaperDoll>
+  <UIRethemedAssign_Settings_PaperDollTip>Every apparel policy window has a paper doll at its side: a colonist wearing what the policy allows, a slot for each place on the body. A slot goes through everything allowed there in turn. Click a slot to show only what goes there in the list. Trying it on changes nothing the colonist wears.</UIRethemedAssign_Settings_PaperDollTip>
+  <UIRethemedAssign_PaperDoll>Paper doll</UIRethemedAssign_PaperDoll>
+  <UIRethemedAssign_PaperDollHint>Click a slot to show only what goes there in the list. Each slot shows what's allowed in turn.</UIRethemedAssign_PaperDollHint>
+  <UIRethemedAssign_PaperDollNoColonist>No colonist</UIRethemedAssign_PaperDollNoColonist>
+  <UIRethemedAssign_PaperDollNoColonistTip>There's no colonist to try it on.</UIRethemedAssign_PaperDollNoColonistTip>
+  <UIRethemedAssign_PaperDollNoPreview>Can't dress the doll on this version of the game. See the log.</UIRethemedAssign_PaperDollNoPreview>
+  <UIRethemedAssign_PaperDollPick>Try it on</UIRethemedAssign_PaperDollPick>
+  <UIRethemedAssign_PaperDollPickTip>Pick the colonist the doll shows.</UIRethemedAssign_PaperDollPickTip>
+  <UIRethemedAssign_PaperDollPause>Pause</UIRethemedAssign_PaperDollPause>
+  <UIRethemedAssign_PaperDollPlay>Play</UIRethemedAssign_PaperDollPlay>
+  <UIRethemedAssign_PaperDollPauseTip>Stops or starts each slot going through what's allowed.</UIRethemedAssign_PaperDollPauseTip>
+  <UIRethemedAssign_PaperDollRotate>Turn the doll</UIRethemedAssign_PaperDollRotate>
+  <UIRethemedAssign_DollSlot_Head>Head</UIRethemedAssign_DollSlot_Head>
+  <UIRethemedAssign_DollSlot_Face>Face</UIRethemedAssign_DollSlot_Face>
+  <UIRethemedAssign_DollSlot_Outer>Outer</UIRethemedAssign_DollSlot_Outer>
+  <UIRethemedAssign_DollSlot_Middle>Middle</UIRethemedAssign_DollSlot_Middle>
+  <UIRethemedAssign_DollSlot_Shirt>Shirt</UIRethemedAssign_DollSlot_Shirt>
+  <UIRethemedAssign_DollSlot_Belt>Belt</UIRethemedAssign_DollSlot_Belt>
+  <UIRethemedAssign_DollSlot_Hands>Hands</UIRethemedAssign_DollSlot_Hands>
+  <UIRethemedAssign_DollSlot_Legs>Legs</UIRethemedAssign_DollSlot_Legs>
+  <UIRethemedAssign_DollSlot_Feet>Feet</UIRethemedAssign_DollSlot_Feet>
+  <UIRethemedAssign_DollSlot_Extra>Extra</UIRethemedAssign_DollSlot_Extra>
+  <UIRethemedAssign_DollNoneHere>Nothing goes in this slot.</UIRethemedAssign_DollNoneHere>
+  <UIRethemedAssign_FilterOnly>{0} only</UIRethemedAssign_FilterOnly>
+  <UIRethemedAssign_FilterShowAll>Show everything</UIRethemedAssign_FilterShowAll>
+  <UIRethemedAssign_FilterShowAllTip>Shows the whole list again, not only the paper doll's slot.</UIRethemedAssign_FilterShowAllTip>
+  <UIRethemedAssign_DollCovered>{0} is worn over this slot, so nothing allowed here fits.</UIRethemedAssign_DollCovered>
+  <UIRethemedAssign_DollCantWearAny>{0} can't wear any of the {1} allowed here.</UIRethemedAssign_DollCantWearAny>
+  <UIRethemedAssign_DollNothing>The policy allows nothing here.</UIRethemedAssign_DollNothing>
+  <UIRethemedAssign_DollCantWear>{0} can't wear this.</UIRethemedAssign_DollCantWear>
+  <UIRethemedAssign_DollNotAllowed>The policy doesn't allow it.</UIRethemedAssign_DollNotAllowed>
+  <UIRethemedAssign_DollSlotHint>Click to show only what goes here in the list. Right-click for the next one.</UIRethemedAssign_DollSlotHint>
+  <UIRethemedAssign_DollSlotHintDyes>Click to show only what goes here in the list and pick its dye. Right-click for the next one.</UIRethemedAssign_DollSlotHintDyes>
+  <UIRethemedAssign_DollCard_Protection>Protection</UIRethemedAssign_DollCard_Protection>
+  <UIRethemedAssign_DollCard_WornOn>Worn on</UIRethemedAssign_DollCard_WornOn>
+  <UIRethemedAssign_DollCard_Effects>While worn</UIRethemedAssign_DollCard_Effects>
+  <UIRethemedAssign_DollCard_Details>Details</UIRethemedAssign_DollCard_Details>
+  <UIRethemedAssign_DollGenderCard>Some apparel is made only for men or only for women.</UIRethemedAssign_DollGenderCard>
+  <UIRethemedAssign_DollGenderNoneForMen>Nothing this policy allows is only for men.</UIRethemedAssign_DollGenderNoneForMen>
+  <UIRethemedAssign_DollGenderNoneForWomen>Nothing this policy allows is only for women.</UIRethemedAssign_DollGenderNoneForWomen>
+  <UIRethemedAssign_DollGenderSomeForMen>{0} can't wear what this policy allows only for men.</UIRethemedAssign_DollGenderSomeForMen>
+  <UIRethemedAssign_DollGenderSomeForWomen>{0} can't wear what this policy allows only for women.</UIRethemedAssign_DollGenderSomeForWomen>
+  <UIRethemedAssign_DollGenderOnlyMen>Only for men</UIRethemedAssign_DollGenderOnlyMen>
+  <UIRethemedAssign_DollGenderOnlyWomen>Only for women</UIRethemedAssign_DollGenderOnlyWomen>
+  <UIRethemedAssign_DollTitleNoApparel>This title needs no apparel.</UIRethemedAssign_DollTitleNoApparel>
+  <UIRethemedAssign_DollTitleNoneAllowed>None allowed</UIRethemedAssign_DollTitleNoneAllowed>
+  <UIRethemedAssign_DollTitleAlso>Also</UIRethemedAssign_DollTitleAlso>
+
+  <!-- Help -->
+  <UIRethemedAssign_Help>Help</UIRethemedAssign_Help>
+  <UIRethemedAssign_HelpTipTab>Every click, key and mark in the tab, explained.</UIRethemedAssign_HelpTipTab>
+  <UIRethemedAssign_HelpTipWindow>Every click, key and mark in this window, explained.</UIRethemedAssign_HelpTipWindow>
+  <UIRethemedAssign_HelpTitleTab>Assign tab help</UIRethemedAssign_HelpTitleTab>
+  <UIRethemedAssign_HelpTitleWindow>{0} help</UIRethemedAssign_HelpTitleWindow>
+  <UIRethemedAssign_Help_FoldTip>Click to fold or open.</UIRethemedAssign_Help_FoldTip>
+  <UIRethemedAssign_Help_PageColonists>Colonists</UIRethemedAssign_Help_PageColonists>
+  <UIRethemedAssign_Help_PageBatch>Batch changes</UIRethemedAssign_Help_PageBatch>
+  <UIRethemedAssign_Help_PagePolicies>Policies</UIRethemedAssign_Help_PagePolicies>
+  <UIRethemedAssign_Help_PageGeneral>General</UIRethemedAssign_Help_PageGeneral>
+  <UIRethemedAssign_Help_Controls>Clicks and keys</UIRethemedAssign_Help_Controls>
+  <UIRethemedAssign_Help_Cells>Cells</UIRethemedAssign_Help_Cells>
+  <UIRethemedAssign_Help_Names>Names</UIRethemedAssign_Help_Names>
+  <UIRethemedAssign_Help_Marks>What you see</UIRethemedAssign_Help_Marks>
+  <UIRethemedAssign_Help_Sorting>Sorting</UIRethemedAssign_Help_Sorting>
+  <UIRethemedAssign_Help_Window>Window</UIRethemedAssign_Help_Window>
+  <UIRethemedAssign_Help_CellClick>Click a cell</UIRethemedAssign_Help_CellClick>
+  <UIRethemedAssign_Help_CellClickDoes>Opens its menu for that colonist: a policy, medical care or response to danger.</UIRethemedAssign_Help_CellClickDoes>
+  <UIRethemedAssign_Help_CellDrag>Drag down the rows</UIRethemedAssign_Help_CellDrag>
+  <UIRethemedAssign_Help_CellDragDoes>Gives each colonist you pass the same. One Ctrl + Z undoes it all.</UIRethemedAssign_Help_CellDragDoes>
+  <UIRethemedAssign_Help_CellLock>Click the lock</UIRethemedAssign_Help_CellLock>
+  <UIRethemedAssign_Help_CellLockDoes>Clears their forced apparel. Its tip lists what's forced.</UIRethemedAssign_Help_CellLockDoes>
+  <UIRethemedAssign_Help_CellCarry>Medicine and numbers</UIRethemedAssign_Help_CellCarry>
+  <UIRethemedAssign_Help_CellCarryDoes>Pick what medicine they carry, and how many.</UIRethemedAssign_Help_CellCarryDoes>
+  <UIRethemedAssign_Help_CellEdit>Edit... in a policy menu</UIRethemedAssign_Help_CellEdit>
+  <UIRethemedAssign_Help_CellEditDoes>Opens the policy's window at it.</UIRethemedAssign_Help_CellEditDoes>
+  <UIRethemedAssign_Help_CellIdeo>Click the ideoligion</UIRethemedAssign_Help_CellIdeo>
+  <UIRethemedAssign_Help_CellIdeoDoes>Opens the Ideoligions tab at it.</UIRethemedAssign_Help_CellIdeoDoes>
+  <UIRethemedAssign_Help_CopyPaste>Copy and paste buttons</UIRethemedAssign_Help_CopyPaste>
+  <UIRethemedAssign_Help_CopyPasteDoes>Copy their assignments, or paste the ones copied on to them.</UIRethemedAssign_Help_CopyPasteDoes>
+  <UIRethemedAssign_Help_Undo>Ctrl + Z</UIRethemedAssign_Help_Undo>
+  <UIRethemedAssign_Help_UndoDoes>Undoes the last change made in the tab, up to 50. So does the undo button by the colonist count.</UIRethemedAssign_Help_UndoDoes>
+  <UIRethemedAssign_Help_RowClick>Click a name</UIRethemedAssign_Help_RowClick>
+  <UIRethemedAssign_Help_RowClickDoes>Selects just them. Clicking a selected one clears the selection.</UIRethemedAssign_Help_RowClickDoes>
+  <UIRethemedAssign_Help_RowCtrl>Ctrl + click</UIRethemedAssign_Help_RowCtrl>
+  <UIRethemedAssign_Help_RowCtrlDoes>Adds them to the selection, or takes them out.</UIRethemedAssign_Help_RowCtrlDoes>
+  <UIRethemedAssign_Help_RowShift>Shift + click</UIRethemedAssign_Help_RowShift>
+  <UIRethemedAssign_Help_RowShiftDoes>Selects everyone from the last one you clicked.</UIRethemedAssign_Help_RowShiftDoes>
+  <UIRethemedAssign_Help_RowDrag>Drag down the names</UIRethemedAssign_Help_RowDrag>
+  <UIRethemedAssign_Help_RowDragDoes>Selects everyone you pass. Hold Ctrl to add them to the selection.</UIRethemedAssign_Help_RowDragDoes>
+  <UIRethemedAssign_Help_RowDouble>Double-click</UIRethemedAssign_Help_RowDouble>
+  <UIRethemedAssign_Help_RowDoubleDoes>Goes to them on the map.</UIRethemedAssign_Help_RowDoubleDoes>
+  <UIRethemedAssign_Help_RowRight>Right-click a name</UIRethemedAssign_Help_RowRight>
+  <UIRethemedAssign_Help_RowRightDoes>Opens their menu: copy, paste, clear forced apparel, or go to them. Paste and clear go to everyone selected with them.</UIRethemedAssign_Help_RowRightDoes>
+  <UIRethemedAssign_Help_Picked>Green rows</UIRethemedAssign_Help_Picked>
+  <UIRethemedAssign_Help_PickedDoes>Selected for Batch changes.</UIRethemedAssign_Help_PickedDoes>
+  <UIRethemedAssign_Help_Lighter>Lighter rows</UIRethemedAssign_Help_Lighter>
+  <UIRethemedAssign_Help_LighterDoes>Selected on the map.</UIRethemedAssign_Help_LighterDoes>
+  <UIRethemedAssign_Help_Hurt>Red bar behind a name</UIRethemedAssign_Help_Hurt>
+  <UIRethemedAssign_Help_HurtDoes>They're hurt. It's filled to the health they have left.</UIRethemedAssign_Help_HurtDoes>
+  <UIRethemedAssign_Help_GenderMark>Male or female symbol by a name</UIRethemedAssign_Help_GenderMark>
+  <UIRethemedAssign_Help_GenderMarkDoes>Their gender. Click its heading to sort by it.</UIRethemedAssign_Help_GenderMarkDoes>
+  <UIRethemedAssign_Help_TitleLine>Line under a name</UIRethemedAssign_Help_TitleLine>
+  <UIRethemedAssign_Help_TitleLineDoes>Their title.</UIRethemedAssign_Help_TitleLineDoes>
+  <UIRethemedAssign_Help_PolicyIcon>Icon on a policy</UIRethemedAssign_Help_PolicyIcon>
+  <UIRethemedAssign_Help_PolicyIconDoes>The policy's own icon, in its colour. Pick them in the policy windows.</UIRethemedAssign_Help_PolicyIconDoes>
+  <UIRethemedAssign_Help_ShareCount>×3 after a policy</UIRethemedAssign_Help_ShareCount>
+  <UIRethemedAssign_Help_ShareCountDoes>How many colonists are on it.</UIRethemedAssign_Help_ShareCountDoes>
+  <UIRethemedAssign_Help_DrugDesire>Text after a drug policy</UIRethemedAssign_Help_DrugDesire>
+  <UIRethemedAssign_Help_DrugDesireDoes>Their drug desire or dependency, as the game shows it.</UIRethemedAssign_Help_DrugDesireDoes>
+  <UIRethemedAssign_Help_Unchangeable>Unchangeable</UIRethemedAssign_Help_Unchangeable>
+  <UIRethemedAssign_Help_UnchangeableDoes>A guest's apparel, set by their quest.</UIRethemedAssign_Help_UnchangeableDoes>
+  <UIRethemedAssign_Help_ModColumns>Other mods' columns</UIRethemedAssign_Help_ModColumns>
+  <UIRethemedAssign_Help_ModColumnsDoes>Drawn by their own mods. Copy, paste, undo and Batch changes don't cover them.</UIRethemedAssign_Help_ModColumnsDoes>
+  <UIRethemedAssign_Help_BatchSwitch>Batch switch</UIRethemedAssign_Help_BatchSwitch>
+  <UIRethemedAssign_Help_BatchSwitchDoes>On the colonists panel's title bar. Turns the ticks and Batch changes on or off.</UIRethemedAssign_Help_BatchSwitchDoes>
+  <UIRethemedAssign_Help_BatchTick>Tick on a row</UIRethemedAssign_Help_BatchTick>
+  <UIRethemedAssign_Help_BatchTickDoes>Selects them. Shift + click selects the run from the last one.</UIRethemedAssign_Help_BatchTickDoes>
+  <UIRethemedAssign_Help_BatchTickDrag>Drag down the ticks</UIRethemedAssign_Help_BatchTickDrag>
+  <UIRethemedAssign_Help_BatchTickDragDoes>Ticks or unticks each one you pass.</UIRethemedAssign_Help_BatchTickDragDoes>
+  <UIRethemedAssign_Help_BatchAllTick>Tick over the names</UIRethemedAssign_Help_BatchAllTick>
+  <UIRethemedAssign_Help_BatchAllTickDoes>Selects everyone, or no one.</UIRethemedAssign_Help_BatchAllTickDoes>
+  <UIRethemedAssign_Help_BatchPickAll>Select all</UIRethemedAssign_Help_BatchPickAll>
+  <UIRethemedAssign_Help_BatchPickAllDoes>Selects everyone listed.</UIRethemedAssign_Help_BatchPickAllDoes>
+  <UIRethemedAssign_Help_BatchRow>Set for all</UIRethemedAssign_Help_BatchRow>
+  <UIRethemedAssign_Help_BatchRowDoes>The row under the list. Pick a policy, care, response or carry for everyone selected.</UIRethemedAssign_Help_BatchRowDoes>
+  <UIRethemedAssign_Help_BatchPaste>Paste</UIRethemedAssign_Help_BatchPaste>
+  <UIRethemedAssign_Help_BatchPasteDoes>Pastes the copied assignments on to everyone selected.</UIRethemedAssign_Help_BatchPasteDoes>
+  <UIRethemedAssign_Help_BatchClearForced>Clear forced</UIRethemedAssign_Help_BatchClearForced>
+  <UIRethemedAssign_Help_BatchClearForcedDoes>Clears forced apparel for everyone selected.</UIRethemedAssign_Help_BatchClearForcedDoes>
+  <UIRethemedAssign_Help_BatchClear>Reset button</UIRethemedAssign_Help_BatchClear>
+  <UIRethemedAssign_Help_BatchClearDoes>Clears the selection.</UIRethemedAssign_Help_BatchClearDoes>
+  <UIRethemedAssign_Help_BatchFold>Click the heading</UIRethemedAssign_Help_BatchFold>
+  <UIRethemedAssign_Help_BatchFoldDoes>Folds the row away, or opens it.</UIRethemedAssign_Help_BatchFoldDoes>
+  <UIRethemedAssign_Help_BatchPartial>~ on the tick over the names</UIRethemedAssign_Help_BatchPartial>
+  <UIRethemedAssign_Help_BatchPartialDoes>Some are selected, not all.</UIRethemedAssign_Help_BatchPartialDoes>
+  <UIRethemedAssign_Help_BatchMixed>Mixed</UIRethemedAssign_Help_BatchMixed>
+  <UIRethemedAssign_Help_BatchMixedDoes>Those selected aren't all on the same policy.</UIRethemedAssign_Help_BatchMixedDoes>
+  <UIRethemedAssign_Help_BatchDash>A dash</UIRethemedAssign_Help_BatchDash>
+  <UIRethemedAssign_Help_BatchDashDoes>Those selected don't all have the same care, response or carry.</UIRethemedAssign_Help_BatchDashDoes>
+  <UIRethemedAssign_Help_BatchAsk>Paste or clear on several</UIRethemedAssign_Help_BatchAsk>
+  <UIRethemedAssign_Help_BatchAskDoes>Asks first. A setting can turn that off.</UIRethemedAssign_Help_BatchAskDoes>
+  <UIRethemedAssign_Help_BatchNoAsk>Paste or clear on several</UIRethemedAssign_Help_BatchNoAsk>
+  <UIRethemedAssign_Help_BatchNoAskDoes>Doesn't ask first, as the setting is off. Ctrl + Z puts it back.</UIRethemedAssign_Help_BatchNoAskDoes>
+  <UIRethemedAssign_Help_PanelRow>Click a policy</UIRethemedAssign_Help_PanelRow>
+  <UIRethemedAssign_Help_PanelRowDoes>Opens its window at it.</UIRethemedAssign_Help_PanelRowDoes>
+  <UIRethemedAssign_Help_PanelManage>Manage icon</UIRethemedAssign_Help_PanelManage>
+  <UIRethemedAssign_Help_PanelManageDoes>Opens that kind's window.</UIRethemedAssign_Help_PanelManageDoes>
+  <UIRethemedAssign_Help_PanelNew>+ on a heading</UIRethemedAssign_Help_PanelNew>
+  <UIRethemedAssign_Help_PanelNewDoes>Makes a new policy and opens it.</UIRethemedAssign_Help_PanelNewDoes>
+  <UIRethemedAssign_Help_PanelTray>Click a heading</UIRethemedAssign_Help_PanelTray>
+  <UIRethemedAssign_Help_PanelTrayDoes>Folds that kind away, or opens it. It stays that way.</UIRethemedAssign_Help_PanelTrayDoes>
+  <UIRethemedAssign_Help_PanelFold>Arrow on the panel</UIRethemedAssign_Help_PanelFold>
+  <UIRethemedAssign_Help_PanelFoldDoes>Folds it to a strip. Click the strip to open it.</UIRethemedAssign_Help_PanelFoldDoes>
+  <UIRethemedAssign_Help_PanelStar>Gold star</UIRethemedAssign_Help_PanelStar>
+  <UIRethemedAssign_Help_PanelStarDoes>The default policy, given to new colonists.</UIRethemedAssign_Help_PanelStarDoes>
+  <UIRethemedAssign_Help_PanelCount>Number on a policy</UIRethemedAssign_Help_PanelCount>
+  <UIRethemedAssign_Help_PanelCountDoes>How many colonists are on it. Its tip names them.</UIRethemedAssign_Help_PanelCountDoes>
+  <UIRethemedAssign_Help_PanelIcon>Icon on a policy</UIRethemedAssign_Help_PanelIcon>
+  <UIRethemedAssign_Help_PanelIconDoes>The policy's own icon, in its colour.</UIRethemedAssign_Help_PanelIconDoes>
+  <UIRethemedAssign_Help_HeadClick>Click a heading</UIRethemedAssign_Help_HeadClick>
+  <UIRethemedAssign_Help_HeadClickDoes>Sorts by it: most first, then least first, then back.</UIRethemedAssign_Help_HeadClickDoes>
+  <UIRethemedAssign_Help_HeadRight>Right-click a heading</UIRethemedAssign_Help_HeadRight>
+  <UIRethemedAssign_Help_HeadRightDoes>The same, the other way round.</UIRethemedAssign_Help_HeadRightDoes>
+  <UIRethemedAssign_Help_Manage>Manage over a column</UIRethemedAssign_Help_Manage>
+  <UIRethemedAssign_Help_ManageDoes>Opens that kind of policy's window, as the game's button does.</UIRethemedAssign_Help_ManageDoes>
+  <UIRethemedAssign_Help_TitlesSwitch>Titles switch</UIRethemedAssign_Help_TitlesSwitch>
+  <UIRethemedAssign_Help_TitlesSwitchDoes>On the colonists panel's title bar. Shows or hides each colonist's title.</UIRethemedAssign_Help_TitlesSwitchDoes>
+  <UIRethemedAssign_Help_BarGroups>Group switch</UIRethemedAssign_Help_BarGroups>
+  <UIRethemedAssign_Help_BarGroupsDoes>On the colonists panel's title bar. Groups the colonists by another mod's groups, such as those made on Colonist Portrait's colonist bar. Only there while that mod is loaded.</UIRethemedAssign_Help_BarGroupsDoes>
+  <UIRethemedAssign_Help_ColonistGroup>Click a group's heading</UIRethemedAssign_Help_ColonistGroup>
+  <UIRethemedAssign_Help_ColonistGroupDoes>Folds its colonists away, or opens them. It stays that way. Its checkbox selects everyone in it.</UIRethemedAssign_Help_ColonistGroupDoes>
+  <UIRethemedAssign_Help_Gear>Gear</UIRethemedAssign_Help_Gear>
+  <UIRethemedAssign_Help_GearDoes>Opens the settings, at the tab's size.</UIRethemedAssign_Help_GearDoes>
+  <UIRethemedAssign_Help_PageAllowed>Allowed</UIRethemedAssign_Help_PageAllowed>
+  <UIRethemedAssign_Help_PageFilters>Filters</UIRethemedAssign_Help_PageFilters>
+  <UIRethemedAssign_Help_PageDrugs>Drugs</UIRethemedAssign_Help_PageDrugs>
+  <UIRethemedAssign_Help_PageDoll>Paper doll</UIRethemedAssign_Help_PageDoll>
+  <UIRethemedAssign_Help_PageDyes>Dyes</UIRethemedAssign_Help_PageDyes>
+  <UIRethemedAssign_Help_List>The list</UIRethemedAssign_Help_List>
+  <UIRethemedAssign_Help_Policy>The policy</UIRethemedAssign_Help_Policy>
+  <UIRethemedAssign_Help_Ranges>Ranges</UIRethemedAssign_Help_Ranges>
+  <UIRethemedAssign_Help_Special>Special filters</UIRethemedAssign_Help_Special>
+  <UIRethemedAssign_Help_Groups>Groups</UIRethemedAssign_Help_Groups>
+  <UIRethemedAssign_Help_ListClick>Click a policy</UIRethemedAssign_Help_ListClick>
+  <UIRethemedAssign_Help_ListClickDoes>Shows it.</UIRethemedAssign_Help_ListClickDoes>
+  <UIRethemedAssign_Help_ListSearch>Search</UIRethemedAssign_Help_ListSearch>
+  <UIRethemedAssign_Help_ListSearchDoes>Finds policies by name. The × clears it.</UIRethemedAssign_Help_ListSearchDoes>
+  <UIRethemedAssign_Help_ListNew>New policy</UIRethemedAssign_Help_ListNew>
+  <UIRethemedAssign_Help_ListNewDoes>Makes one, as the game's button does, and shows it.</UIRethemedAssign_Help_ListNewDoes>
+  <UIRethemedAssign_Help_ListRightClick>Right-click a policy</UIRethemedAssign_Help_ListRightClick>
+  <UIRethemedAssign_Help_ListRightClickDoes>Opens its menu. Rename it, pick its icon or colour, make it the default, duplicate it or delete it.</UIRethemedAssign_Help_ListRightClickDoes>
+  <UIRethemedAssign_Help_ListFromColonist>Colonist apparel</UIRethemedAssign_Help_ListFromColonist>
+  <UIRethemedAssign_Help_ListFromColonistDoes>Pick a colonist. Makes a policy allowing only what they wear, named after them, and shows it.</UIRethemedAssign_Help_ListFromColonistDoes>
+  <UIRethemedAssign_Help_PolicyIconPick>Click the icon or pencil</UIRethemedAssign_Help_PolicyIconPick>
+  <UIRethemedAssign_Help_PolicyIconPickDoes>Picks its icon: any UI Rethemed icon, or a picture of something it can allow.</UIRethemedAssign_Help_PolicyIconPickDoes>
+  <UIRethemedAssign_Help_PolicyColour>Colour wheel</UIRethemedAssign_Help_PolicyColour>
+  <UIRethemedAssign_Help_PolicyColourDoes>Picks its colour. Its icon wears it everywhere, and so does its name on the Assign tab's dropdowns.</UIRethemedAssign_Help_PolicyColourDoes>
+  <UIRethemedAssign_Help_PolicyRename>Type in the name</UIRethemedAssign_Help_PolicyRename>
+  <UIRethemedAssign_Help_PolicyRenameDoes>Renames it as you type. Left empty, the game names it.</UIRethemedAssign_Help_PolicyRenameDoes>
+  <UIRethemedAssign_Help_PolicyDefault>Star button</UIRethemedAssign_Help_PolicyDefault>
+  <UIRethemedAssign_Help_PolicyDefaultDoes>Makes it the default, given to new colonists.</UIRethemedAssign_Help_PolicyDefaultDoes>
+  <UIRethemedAssign_Help_PolicyDuplicate>Copy button</UIRethemedAssign_Help_PolicyDuplicate>
+  <UIRethemedAssign_Help_PolicyDuplicateDoes>Makes a copy and shows it, with the same icon and colour.</UIRethemedAssign_Help_PolicyDuplicateDoes>
+  <UIRethemedAssign_Help_PolicyDuplicateDyes>Copy button</UIRethemedAssign_Help_PolicyDuplicateDyes>
+  <UIRethemedAssign_Help_PolicyDuplicateDyesDoes>Makes a copy and shows it, with the same icon, colour and dyes.</UIRethemedAssign_Help_PolicyDuplicateDyesDoes>
+  <UIRethemedAssign_Help_PolicyDelete>Delete</UIRethemedAssign_Help_PolicyDelete>
+  <UIRethemedAssign_Help_PolicyDeleteDoes>Asks first. Ctrl + click deletes at once. A policy someone is on can't be deleted.</UIRethemedAssign_Help_PolicyDeleteDoes>
+  <UIRethemedAssign_Help_ListShown>Green row</UIRethemedAssign_Help_ListShown>
+  <UIRethemedAssign_Help_ListShownDoes>The policy shown.</UIRethemedAssign_Help_ListShownDoes>
+  <UIRethemedAssign_Help_ListStar>Gold star, or "default"</UIRethemedAssign_Help_ListStar>
+  <UIRethemedAssign_Help_ListStarDoes>The default policy, given to new colonists.</UIRethemedAssign_Help_ListStarDoes>
+  <UIRethemedAssign_Help_ListCount>Number on a policy</UIRethemedAssign_Help_ListCount>
+  <UIRethemedAssign_Help_ListCountDoes>How many colonists are on it. Its tip names them.</UIRethemedAssign_Help_ListCountDoes>
+  <UIRethemedAssign_Help_ListIcon>Icon on a policy</UIRethemedAssign_Help_ListIcon>
+  <UIRethemedAssign_Help_ListIconDoes>Its own icon, in its colour. The game's starting policies come with theirs.</UIRethemedAssign_Help_ListIconDoes>
+  <UIRethemedAssign_Help_TreeTwo>Two lists</UIRethemedAssign_Help_TreeTwo>
+  <UIRethemedAssign_Help_TreeTwoDoes>Which books, and which effects they may have, as the game has them. Each has its own search.</UIRethemedAssign_Help_TreeTwoDoes>
+  <UIRethemedAssign_Help_TreeTick>Click a tick</UIRethemedAssign_Help_TreeTick>
+  <UIRethemedAssign_Help_TreeTickDoes>Allows it, or not.</UIRethemedAssign_Help_TreeTickDoes>
+  <UIRethemedAssign_Help_TreePaint>Drag over ticks</UIRethemedAssign_Help_TreePaint>
+  <UIRethemedAssign_Help_TreePaintDoes>Sets each one you pass the same.</UIRethemedAssign_Help_TreePaintDoes>
+  <UIRethemedAssign_Help_TreeCategory>Click a category</UIRethemedAssign_Help_TreeCategory>
+  <UIRethemedAssign_Help_TreeCategoryDoes>Folds it away, or opens it.</UIRethemedAssign_Help_TreeCategoryDoes>
+  <UIRethemedAssign_Help_TreeCategoryTick>Tick on a category</UIRethemedAssign_Help_TreeCategoryTick>
+  <UIRethemedAssign_Help_TreeCategoryTickDoes>Sets everything under it.</UIRethemedAssign_Help_TreeCategoryTickDoes>
+  <UIRethemedAssign_Help_TreeSearch>Search</UIRethemedAssign_Help_TreeSearch>
+  <UIRethemedAssign_Help_TreeSearchDoes>Shows what matches, and opens what holds it. The × clears it.</UIRethemedAssign_Help_TreeSearchDoes>
+  <UIRethemedAssign_Help_TreeStorage>In storage</UIRethemedAssign_Help_TreeStorage>
+  <UIRethemedAssign_Help_TreeStorageDoes>Shows only what your colony has in storage, with how many of each. Stays on in every apparel window until turned off.</UIRethemedAssign_Help_TreeStorageDoes>
+  <UIRethemedAssign_Help_TreeEra>Era</UIRethemedAssign_Help_TreeEra>
+  <UIRethemedAssign_Help_TreeEraDoes>Shows only apparel from the eras ticked, such as neolithic and medieval. Stays picked in every apparel window until changed.</UIRethemedAssign_Help_TreeEraDoes>
+  <UIRethemedAssign_Help_TreeClearAll>Clear all</UIRethemedAssign_Help_TreeClearAll>
+  <UIRethemedAssign_Help_TreeClearAllDoes>Allows nothing.</UIRethemedAssign_Help_TreeClearAllDoes>
+  <UIRethemedAssign_Help_TreeAllowAll>Allow all</UIRethemedAssign_Help_TreeAllowAll>
+  <UIRethemedAssign_Help_TreeAllowAllDoes>Allows everything listed.</UIRethemedAssign_Help_TreeAllowAllDoes>
+  <UIRethemedAssign_Help_TreeHover>Hover a row</UIRethemedAssign_Help_TreeHover>
+  <UIRethemedAssign_Help_TreeHoverDoes>Shows what it is.</UIRethemedAssign_Help_TreeHoverDoes>
+  <UIRethemedAssign_Help_TreePartial>~ on a tick</UIRethemedAssign_Help_TreePartial>
+  <UIRethemedAssign_Help_TreePartialDoes>Some of what's under it is allowed, not all.</UIRethemedAssign_Help_TreePartialDoes>
+  <UIRethemedAssign_Help_TreeFaint>Faint rows</UIRethemedAssign_Help_TreeFaint>
+  <UIRethemedAssign_Help_TreeFaintDoes>Not a search match themselves. They hold one.</UIRethemedAssign_Help_TreeFaintDoes>
+  <UIRethemedAssign_Help_TreeSmall>/10 before a tick</UIRethemedAssign_Help_TreeSmall>
+  <UIRethemedAssign_Help_TreeSmallDoes>Counted ten to a unit, as the game does for small things.</UIRethemedAssign_Help_TreeSmallDoes>
+  <UIRethemedAssign_Help_TreeUndiscovered>Undiscovered</UIRethemedAssign_Help_TreeUndiscovered>
+  <UIRethemedAssign_Help_TreeUndiscoveredDoes>Things not found yet. Its tick sets them all.</UIRethemedAssign_Help_TreeUndiscoveredDoes>
+  <UIRethemedAssign_Help_TreePictures>Pictures</UIRethemedAssign_Help_TreePictures>
+  <UIRethemedAssign_Help_TreePicturesDoes>Each thing's own picture, as the game shows them. A setting turns them off.</UIRethemedAssign_Help_TreePicturesDoes>
+  <UIRethemedAssign_Help_RangeDrag>Drag a handle</UIRethemedAssign_Help_RangeDrag>
+  <UIRethemedAssign_Help_RangeDragDoes>Sets the range. Clicking the bar moves the nearer handle there.</UIRethemedAssign_Help_RangeDragDoes>
+  <UIRethemedAssign_Help_RangeHitPoints>Hit points</UIRethemedAssign_Help_RangeHitPoints>
+  <UIRethemedAssign_Help_RangeHitPointsDoes>Only allows pieces with this much of their hit points left.</UIRethemedAssign_Help_RangeHitPointsDoes>
+  <UIRethemedAssign_Help_RangeQuality>Quality</UIRethemedAssign_Help_RangeQuality>
+  <UIRethemedAssign_Help_RangeQualityDoes>Only allows these qualities. The bar shades through their colours.</UIRethemedAssign_Help_RangeQualityDoes>
+  <UIRethemedAssign_Help_RangeMentalBreak>Mental break chance</UIRethemedAssign_Help_RangeMentalBreak>
+  <UIRethemedAssign_Help_RangeMentalBreakDoes>Only allows books with this chance of a mental break.</UIRethemedAssign_Help_RangeMentalBreakDoes>
+  <UIRethemedAssign_Help_SpecialTicks>Ticks on top of the list</UIRethemedAssign_Help_SpecialTicks>
+  <UIRethemedAssign_Help_SpecialTicksDoes>What holds for every item, such as smeltable, burnable or tainted. The game picks which show.</UIRethemedAssign_Help_SpecialTicksDoes>
+  <UIRethemedAssign_Help_FiltersPlace>Where they show</UIRethemedAssign_Help_FiltersPlace>
+  <UIRethemedAssign_Help_FiltersPlaceDoes>On top of the list: the ranges across, the special filters under them.</UIRethemedAssign_Help_FiltersPlaceDoes>
+  <UIRethemedAssign_Help_DrugTicks>Ticks on a drug</UIRethemedAssign_Help_DrugTicks>
+  <UIRethemedAssign_Help_DrugTicksDoes>Lets colonists take it for addictions, for recreation, or on a schedule.</UIRethemedAssign_Help_DrugTicksDoes>
+  <UIRethemedAssign_Help_DrugPaint>Drag down a column</UIRethemedAssign_Help_DrugPaint>
+  <UIRethemedAssign_Help_DrugPaintDoes>Sets each tick you pass the same.</UIRethemedAssign_Help_DrugPaintDoes>
+  <UIRethemedAssign_Help_DrugKeep>- and +</UIRethemedAssign_Help_DrugKeep>
+  <UIRethemedAssign_Help_DrugKeepDoes>How many to keep in inventory. Shift + click steps by 10. You can type a number too.</UIRethemedAssign_Help_DrugKeepDoes>
+  <UIRethemedAssign_Help_DrugScheduled>Scheduled</UIRethemedAssign_Help_DrugScheduled>
+  <UIRethemedAssign_Help_DrugScheduledDoes>Shows how often they take it, and the mood and recreation it waits for.</UIRethemedAssign_Help_DrugScheduledDoes>
+  <UIRethemedAssign_Help_DrugFrequency>Frequency</UIRethemedAssign_Help_DrugFrequency>
+  <UIRethemedAssign_Help_DrugFrequencyDoes>From every 25 days up to 10 times a day.</UIRethemedAssign_Help_DrugFrequencyDoes>
+  <UIRethemedAssign_Help_DrugMood>Mood or recreation below</UIRethemedAssign_Help_DrugMood>
+  <UIRethemedAssign_Help_DrugMoodDoes>They take it only then. At 100% it's any.</UIRethemedAssign_Help_DrugMoodDoes>
+  <UIRethemedAssign_Help_DrugInfo>Info button</UIRethemedAssign_Help_DrugInfo>
+  <UIRethemedAssign_Help_DrugInfoDoes>Opens the drug's info card.</UIRethemedAssign_Help_DrugInfoDoes>
+  <UIRethemedAssign_Help_DrugNoTick>No tick</UIRethemedAssign_Help_DrugNoTick>
+  <UIRethemedAssign_Help_DrugNoTickDoes>That drug can't be taken that way, as the game has it.</UIRethemedAssign_Help_DrugNoTickDoes>
+  <UIRethemedAssign_Help_DrugAny>Any</UIRethemedAssign_Help_DrugAny>
+  <UIRethemedAssign_Help_DrugAnyDoes>No mood or recreation it waits for.</UIRethemedAssign_Help_DrugAnyDoes>
+  <UIRethemedAssign_Help_DrugModColumns>Columns after recreation</UIRethemedAssign_Help_DrugModColumns>
+  <UIRethemedAssign_Help_DrugModColumnsDoes>Added by other mods. Each heading's tip says what it does.</UIRethemedAssign_Help_DrugModColumnsDoes>
+  <UIRethemedAssign_Help_DrugUndiscovered>Missing drugs</UIRethemedAssign_Help_DrugUndiscovered>
+  <UIRethemedAssign_Help_DrugUndiscoveredDoes>Drugs not found yet aren't listed. They show once found.</UIRethemedAssign_Help_DrugUndiscoveredDoes>
+  <UIRethemedAssign_Help_GroupClick>Click a group</UIRethemedAssign_Help_GroupClick>
+  <UIRethemedAssign_Help_GroupClickDoes>Folds it away, or opens it. It stays that way.</UIRethemedAssign_Help_GroupClickDoes>
+  <UIRethemedAssign_Help_GroupTick>Tick on a group</UIRethemedAssign_Help_GroupTick>
+  <UIRethemedAssign_Help_GroupTickDoes>Sets it for every drug in the group that has it.</UIRethemedAssign_Help_GroupTickDoes>
+  <UIRethemedAssign_Help_GroupPartial>~ on a group's tick</UIRethemedAssign_Help_GroupPartial>
+  <UIRethemedAssign_Help_GroupPartialDoes>Some drugs in it have it, not all.</UIRethemedAssign_Help_GroupPartialDoes>
+  <UIRethemedAssign_Help_GroupSlider>Slider on a group</UIRethemedAssign_Help_GroupSlider>
+  <UIRethemedAssign_Help_GroupSliderDoes>Sets it for every drug in the group that shows it. Mixed while they differ.</UIRethemedAssign_Help_GroupSliderDoes>
+  <UIRethemedAssign_Help_GroupFoldAll>Arrow over the groups</UIRethemedAssign_Help_GroupFoldAll>
+  <UIRethemedAssign_Help_GroupFoldAllDoes>Folds every group, or opens them all.</UIRethemedAssign_Help_GroupFoldAllDoes>
+  <UIRethemedAssign_Help_DollSlot>Click a slot</UIRethemedAssign_Help_DollSlot>
+  <UIRethemedAssign_Help_DollSlotDoes>Shows only what goes there in the list. Click it again for everything.</UIRethemedAssign_Help_DollSlotDoes>
+  <UIRethemedAssign_Help_DollSlotDyes>Click a slot</UIRethemedAssign_Help_DollSlotDyes>
+  <UIRethemedAssign_Help_DollSlotDyesDoes>Shows only what goes there in the list, and opens its dye. Click it again for everything.</UIRethemedAssign_Help_DollSlotDyesDoes>
+  <UIRethemedAssign_Help_DollRight>Right-click a slot</UIRethemedAssign_Help_DollRight>
+  <UIRethemedAssign_Help_DollRightDoes>Shows the next thing allowed there.</UIRethemedAssign_Help_DollRightDoes>
+  <UIRethemedAssign_Help_DollHover>Hover a row in the list</UIRethemedAssign_Help_DollHover>
+  <UIRethemedAssign_Help_DollHoverDoes>The doll wears it at once, with its card.</UIRethemedAssign_Help_DollHoverDoes>
+  <UIRethemedAssign_Help_DollShowAll>× on the strip over the list</UIRethemedAssign_Help_DollShowAll>
+  <UIRethemedAssign_Help_DollShowAllDoes>Shows everything again.</UIRethemedAssign_Help_DollShowAllDoes>
+  <UIRethemedAssign_Help_DollPick>Try it on</UIRethemedAssign_Help_DollPick>
+  <UIRethemedAssign_Help_DollPickDoes>Picks the colonist the doll shows. Those on the policy come first.</UIRethemedAssign_Help_DollPickDoes>
+  <UIRethemedAssign_Help_DollPause>Pause</UIRethemedAssign_Help_DollPause>
+  <UIRethemedAssign_Help_DollPauseDoes>Stops or starts the slots going through what's allowed.</UIRethemedAssign_Help_DollPauseDoes>
+  <UIRethemedAssign_Help_DollTurn>Turn</UIRethemedAssign_Help_DollTurn>
+  <UIRethemedAssign_Help_DollTurnDoes>Turns the doll a quarter.</UIRethemedAssign_Help_DollTurnDoes>
+  <UIRethemedAssign_Help_DollTurns>2/5 on a slot</UIRethemedAssign_Help_DollTurns>
+  <UIRethemedAssign_Help_DollTurnsDoes>Showing the 2nd of the 5 they can wear there. Each shows for a few seconds.</UIRethemedAssign_Help_DollTurnsDoes>
+  <UIRethemedAssign_Help_DollOpen>Green slot</UIRethemedAssign_Help_DollOpen>
+  <UIRethemedAssign_Help_DollOpenDoes>The slot open: the list shows only what goes there.</UIRethemedAssign_Help_DollOpenDoes>
+  <UIRethemedAssign_Help_DollGhost>Faint picture</UIRethemedAssign_Help_DollGhost>
+  <UIRethemedAssign_Help_DollGhostDoes>Something worn over the slot, so nothing allowed fits.</UIRethemedAssign_Help_DollGhostDoes>
+  <UIRethemedAssign_Help_DollCantWear>Crossed circle on a slot</UIRethemedAssign_Help_DollCantWear>
+  <UIRethemedAssign_Help_DollCantWearDoes>Things are allowed here, but this colonist can't wear any of them.</UIRethemedAssign_Help_DollCantWearDoes>
+  <UIRethemedAssign_Help_DollNarrowed>Clear all and Allow all</UIRethemedAssign_Help_DollNarrowed>
+  <UIRethemedAssign_Help_DollNarrowedDoes>Still set the whole list while a slot is open, not just the slot.</UIRethemedAssign_Help_DollNarrowedDoes>
+  <UIRethemedAssign_Help_DollPicture>The doll</UIRethemedAssign_Help_DollPicture>
+  <UIRethemedAssign_Help_DollPictureDoes>A picture. Nothing they really wear changes.</UIRethemedAssign_Help_DollPictureDoes>
+  <UIRethemedAssign_Help_DollTitleClick>Click a title</UIRethemedAssign_Help_DollTitleClick>
+  <UIRethemedAssign_Help_DollTitleClickDoes>Opens the title's info card.</UIRethemedAssign_Help_DollTitleClickDoes>
+  <UIRethemedAssign_Help_DollGender>Male or Female over the doll</UIRethemedAssign_Help_DollGender>
+  <UIRethemedAssign_Help_DollGenderDoes>Their gender. Some apparel is only for men or only for women. Hover it to see what this policy allows only for the other.</UIRethemedAssign_Help_DollGenderDoes>
+  <UIRethemedAssign_Help_DollTitle>A title under the doll</UIRethemedAssign_Help_DollTitle>
+  <UIRethemedAssign_Help_DollTitleDoes>A royal title they hold. A title needs certain apparel. Hover it to see what, and whether this policy allows it.</UIRethemedAssign_Help_DollTitleDoes>
+  <UIRethemedAssign_Help_DollTitleWarn>Warning on a title</UIRethemedAssign_Help_DollTitleWarn>
+  <UIRethemedAssign_Help_DollTitleWarnDoes>This policy allows nothing for part of what the title needs.</UIRethemedAssign_Help_DollTitleWarnDoes>
+  <UIRethemedAssign_Help_DyeOpen>Click a slot</UIRethemedAssign_Help_DyeOpen>
+  <UIRethemedAssign_Help_DyeOpenDoes>Opens its dye on the card under the doll.</UIRethemedAssign_Help_DyeOpenDoes>
+  <UIRethemedAssign_Help_DyePick>Colours, wheel or hex code</UIRethemedAssign_Help_DyePick>
+  <UIRethemedAssign_Help_DyePickDoes>Picks the slot's colour. The doll wears it as you let go.</UIRethemedAssign_Help_DyePickDoes>
+  <UIRethemedAssign_Help_DyeIdeoButton>Ideoligion colour</UIRethemedAssign_Help_DyeIdeoButton>
+  <UIRethemedAssign_Help_DyeIdeoButtonDoes>Each colonist dyes it their own ideoligion's colour.</UIRethemedAssign_Help_DyeIdeoButtonDoes>
+  <UIRethemedAssign_Help_DyeFavouriteButton>Favourite colour</UIRethemedAssign_Help_DyeFavouriteButton>
+  <UIRethemedAssign_Help_DyeFavouriteButtonDoes>Each colonist dyes it their own favourite colour.</UIRethemedAssign_Help_DyeFavouriteButtonDoes>
+  <UIRethemedAssign_Help_DyeRemoveButton>Remove dye</UIRethemedAssign_Help_DyeRemoveButton>
+  <UIRethemedAssign_Help_DyeRemoveButtonDoes>Takes the dye off the slot.</UIRethemedAssign_Help_DyeRemoveButtonDoes>
+  <UIRethemedAssign_Help_DyeCloseButton>X on the card</UIRethemedAssign_Help_DyeCloseButton>
+  <UIRethemedAssign_Help_DyeCloseButtonDoes>Closes the slot. The list shows everything again.</UIRethemedAssign_Help_DyeCloseButtonDoes>
+  <UIRethemedAssign_Help_DyeClearAll>Reset on the card</UIRethemedAssign_Help_DyeClearAll>
+  <UIRethemedAssign_Help_DyeClearAllDoes>Takes every dye off the policy. Asks first.</UIRethemedAssign_Help_DyeClearAllDoes>
+  <UIRethemedAssign_Help_DyeMark>Mark at a slot's corner</UIRethemedAssign_Help_DyeMark>
+  <UIRethemedAssign_Help_DyeMarkDoes>Its dye: a dot of colour, or the game's mark for an ideoligion or favourite colour.</UIRethemedAssign_Help_DyeMarkDoes>
+  <UIRethemedAssign_Help_DyeHow>Dyeing</UIRethemedAssign_Help_DyeHow>
+  <UIRethemedAssign_Help_DyeHowDoes>Colonists on the policy dye what they wear there at a styling station, one dye a piece.</UIRethemedAssign_Help_DyeHowDoes>
+  <UIRethemedAssign_Help_DyeHowPreview>Without Ideology</UIRethemedAssign_Help_DyeHowPreview>
+  <UIRethemedAssign_Help_DyeHowPreviewDoes>Only the doll shows dyes. Colonists need Ideology to dye their clothes.</UIRethemedAssign_Help_DyeHowPreviewDoes>
+  <UIRethemedAssign_Help_DyeProgressMark>2/3 dyed</UIRethemedAssign_Help_DyeProgressMark>
+  <UIRethemedAssign_Help_DyeProgressMarkDoes>How many pieces worn in the slot by colonists on the policy are dyed so far.</UIRethemedAssign_Help_DyeProgressMarkDoes>
+  <UIRethemedAssign_Help_DyeSkipped>Left as they are</UIRethemedAssign_Help_DyeSkipped>
+  <UIRethemedAssign_Help_DyeSkippedDoes>Locked pieces, pieces in their style's colour, and colonists with no such colour.</UIRethemedAssign_Help_DyeSkippedDoes>
+  <UIRethemedAssign_Help_DyeKept>Where they're kept</UIRethemedAssign_Help_DyeKept>
+  <UIRethemedAssign_Help_DyeKeptDoes>In the save, with the policy.</UIRethemedAssign_Help_DyeKeptDoes>
+  <UIRethemedAssign_Help_WindowDrag>Drag the title bar</UIRethemedAssign_Help_WindowDrag>
+  <UIRethemedAssign_Help_WindowDragDoes>Moves the window.</UIRethemedAssign_Help_WindowDragDoes>
+  <UIRethemedAssign_Help_WindowClose>Escape, or a click outside</UIRethemedAssign_Help_WindowClose>
+  <UIRethemedAssign_Help_WindowCloseDoes>Closes it, as the game's window does.</UIRethemedAssign_Help_WindowCloseDoes>
+  <UIRethemedAssign_Help_WindowGear>Gear</UIRethemedAssign_Help_WindowGear>
+  <UIRethemedAssign_Help_WindowGearDoes>Opens the settings for the policy windows.</UIRethemedAssign_Help_WindowGearDoes>
+
+  <!-- Dye policies -->
+  <UIRethemedAssign_DyePart>Dye policies</UIRethemedAssign_DyePart>
+  <UIRethemedAssign_Settings_Dyes>Dye policies</UIRethemedAssign_Settings_Dyes>
+  <UIRethemedAssign_Settings_DyesTip>Click a slot on the paper doll to give it a dye: a colour, or each colonist's own ideoligion or favourite colour. Colonists on the policy dye what they wear there to match, at a styling station. The dyes are kept in the save.\n\nNeeds Ideology. Without it, only the doll shows dyes.</UIRethemedAssign_Settings_DyesTip>
+  <UIRethemedAssign_Dyes>Dyes</UIRethemedAssign_Dyes>
+  <UIRethemedAssign_DyesCount>Dyes ({0})</UIRethemedAssign_DyesCount>
+  <UIRethemedAssign_DyesHint>Click a slot to dye it.</UIRethemedAssign_DyesHint>
+  <UIRethemedAssign_DyesHintTip>Colonists on this policy dye what they wear in a dyed slot to match. They use a styling station and one dye for each piece.</UIRethemedAssign_DyesHintTip>
+  <UIRethemedAssign_DyesPreviewOnly>Only the doll shows dyes. Colonists need Ideology to dye their clothes.</UIRethemedAssign_DyesPreviewOnly>
+  <UIRethemedAssign_DyesPreviewOnlyShort>Without Ideology, only the doll shows dyes.</UIRethemedAssign_DyesPreviewOnlyShort>
+  <UIRethemedAssign_DyesStopped>Colonists stopped dyeing after a problem. Reload it from Core's settings.</UIRethemedAssign_DyesStopped>
+  <UIRethemedAssign_DyesClear>Clear dyes</UIRethemedAssign_DyesClear>
+  <UIRethemedAssign_DyesClearTip>Takes the dye off every slot.</UIRethemedAssign_DyesClearTip>
+  <UIRethemedAssign_DyesClearNothing>No slot has a dye.</UIRethemedAssign_DyesClearNothing>
+  <UIRethemedAssign_DyesClearConfirm>Take every dye off {0}? Clothes not dyed yet will stay as they are.</UIRethemedAssign_DyesClearConfirm>
+  <UIRethemedAssign_DyeSlot>{0} dye</UIRethemedAssign_DyeSlot>
+  <UIRethemedAssign_DyeSlotCantDye>{0} can't be dyed.</UIRethemedAssign_DyeSlotCantDye>
+  <UIRethemedAssign_DyeCantDyeShort>Can't be dyed</UIRethemedAssign_DyeCantDyeShort>
+  <UIRethemedAssign_DyeCloseTip>Closes the slot. The list shows everything again.</UIRethemedAssign_DyeCloseTip>
+  <UIRethemedAssign_DyeProgress>{0} of {1} worn here are dyed.</UIRethemedAssign_DyeProgress>
+  <UIRethemedAssign_DyeProgressShort>{0}/{1} dyed</UIRethemedAssign_DyeProgressShort>
+  <UIRethemedAssign_DyeIdeo>Ideoligion colour</UIRethemedAssign_DyeIdeo>
+  <UIRethemedAssign_DyeIdeoTip>Each colonist on the policy dyes it their own ideoligion's colour.</UIRethemedAssign_DyeIdeoTip>
+  <UIRethemedAssign_DyeIdeoClassic>Ideoligions have no colour to dye in classic mode.</UIRethemedAssign_DyeIdeoClassic>
+  <UIRethemedAssign_DyeIdeoNeedsIdeology>Needs Ideology.</UIRethemedAssign_DyeIdeoNeedsIdeology>
+  <UIRethemedAssign_DyeIdeoNone>{0} has no ideoligion.</UIRethemedAssign_DyeIdeoNone>
+  <UIRethemedAssign_DyeFavourite>Favourite colour</UIRethemedAssign_DyeFavourite>
+  <UIRethemedAssign_DyeFavouriteTip>Each colonist on the policy dyes it their own favourite colour.</UIRethemedAssign_DyeFavouriteTip>
+  <UIRethemedAssign_DyeFavouriteNone>{0} has no favourite colour.</UIRethemedAssign_DyeFavouriteNone>
+  <UIRethemedAssign_DyeRemove>Remove dye</UIRethemedAssign_DyeRemove>
+  <UIRethemedAssign_DyeRemoveTip>Takes the dye off this slot.</UIRethemedAssign_DyeRemoveTip>
+  <UIRethemedAssign_DyeRemoveNothing>This slot has no dye.</UIRethemedAssign_DyeRemoveNothing>
+
+  <!-- Another mod's presets for everyone (Better Pawn Control's), in a row under the list. Its name and buttons' names are that mod's own words. -->
+  <UIRethemedAssign_PresetTip>Saves what everyone has now to the one in use. Then loads the one you pick.</UIRethemedAssign_PresetTip>
+  <UIRethemedAssign_PresetManage>Manage presets</UIRethemedAssign_PresetManage>
+  <UIRethemedAssign_PresetManageTip>Opens the window to add, rename and remove them.</UIRethemedAssign_PresetManageTip>
+  <UIRethemedAssign_PresetCopy>Copy preset</UIRethemedAssign_PresetCopy>
+  <UIRethemedAssign_PresetCopyTip>Copies the one in use.</UIRethemedAssign_PresetCopyTip>
+  <UIRethemedAssign_PresetPaste>Paste preset</UIRethemedAssign_PresetPaste>
+  <UIRethemedAssign_PresetPasteTip>Pastes the copied one over the one in use.</UIRethemedAssign_PresetPasteTip>
+  <UIRethemedAssign_PresetPasteNoneTip>Nothing copied yet.</UIRethemedAssign_PresetPasteNoneTip>
+  <UIRethemedAssign_Help_Presets>Presets</UIRethemedAssign_Help_Presets>
+  <UIRethemedAssign_Help_PresetPick>Click the preset</UIRethemedAssign_Help_PresetPick>
+  <UIRethemedAssign_Help_PresetPickDoes>Saves what everyone has now to the one in use. Then loads the one you pick.</UIRethemedAssign_Help_PresetPickDoes>
+  <UIRethemedAssign_Help_PresetManage>Gear</UIRethemedAssign_Help_PresetManage>
+  <UIRethemedAssign_Help_PresetManageDoes>Opens the window to add, rename and remove presets.</UIRethemedAssign_Help_PresetManageDoes>
+  <UIRethemedAssign_Help_PresetCopy>Copy and paste</UIRethemedAssign_Help_PresetCopy>
+  <UIRethemedAssign_Help_PresetCopyDoes>Copy takes the preset in use. Paste puts it over the one in use.</UIRethemedAssign_Help_PresetCopyDoes>
+</LanguageData>

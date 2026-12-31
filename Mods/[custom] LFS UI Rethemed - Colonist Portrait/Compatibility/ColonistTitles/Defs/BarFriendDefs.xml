@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Colonist Titles' postfix on each colonist's card draws its title lines under the card, and
+       still runs over the themed card. -->
+  <UIRethemed.ColonistPortrait.BarFriendDef>
+    <defName>UIRethemedColonistPortrait_ColonistTitles</defName>
+    <harmonyId>cruesoe.colonisttitles</harmonyId>
+  </UIRethemed.ColonistPortrait.BarFriendDef>
+</Defs>

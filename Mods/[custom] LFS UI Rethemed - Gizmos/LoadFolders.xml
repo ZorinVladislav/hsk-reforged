@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="zal.atelier">Compatibility/Atelier</li>
+        <li IfModActive="oels.chooseyouroutfit">Compatibility/ChooseYourOutfit</li>
+        <li IfModActive="Leo.CleanCommandBar">Compatibility/CleanCommandBar</li>
+        <li IfModActive="UnlimitedHugs.DefensivePositions">Compatibility/DefensivePositions</li>
+        <li IfModActive="ferny.DragSorting">Compatibility/DragSorting</li>
+        <li IfModActive="JellyCreative.AManaOdyssey">Compatibility/ManaOdyssey</li>
+        <li IfModActive="ferny.PerspectiveShift">Compatibility/PerspectiveShift</li>
+        <li IfModActive="Usagirei.PocketSand">Compatibility/PocketSand</li>
+        <li IfModActive="MRK.spellbook">Compatibility/Spellbook</li>
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Compatibility/VanillaExpandedFramework</li>
+        <li IfModActive="VanillaExpanded.VPsycastsE">Compatibility/VanillaPsycastsExpanded</li>
+    </v1.7>
+</loadFolders>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    The buttons at the end of the card's title bar, laid right to left from its end, lowest order
+    nearest it. A mod adds one with a def of its own or a patch: its icon (a Phosphor icon's name,
+    or a texture's path), the method a click runs (action) and, if it doesn't always show, the
+    method saying when it does (showWhen), each by its full name. Each is given what's selected
+    and the pane, where it asks for them.
+  -->
+
+  <UIRethemed.ColonistCard.CardHeaderButtonDef>
+    <defName>UIRethemedColonistCard_Settings</defName>
+    <label>settings</label>
+    <description>Open UI Rethemed - Colonist Card's settings.</description>
+    <icon>gear-six</icon>
+    <order>0</order>
+    <action>UIRethemed.ColonistCard.CardHeaderActions.OpenSettings</action>
+    <showWhen>UIRethemed.ColonistCard.CardHeaderActions.SettingsGearShown</showWhen>
+  </UIRethemed.ColonistCard.CardHeaderButtonDef>
+
+  <UIRethemed.ColonistCard.CardHeaderButtonDef>
+    <defName>UIRethemedColonistCard_EditLayout</defName>
+    <label>edit this card's layout</label>
+    <description>Open the settings' "Card layouts" page on this kind of card, to change what it shows.</description>
+    <icon>squares-four</icon>
+    <order>10</order>
+    <action>UIRethemed.ColonistCard.CardHeaderActions.EditLayout</action>
+    <showWhen>UIRethemed.ColonistCard.CardHeaderActions.LayoutShown</showWhen>
+  </UIRethemed.ColonistCard.CardHeaderButtonDef>
+</Defs>

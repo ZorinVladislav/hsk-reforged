@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Animals' tab on UI Rethemed - Core's settings page. On it, players can give the
+  Animals tab colours of its own for any of the theme's colours (no <coreColors>, so all of them),
+  pick the colours below, and give the parts under <patterns> a pattern of their own.
+
+  These colours say something at a glance (how an animal is doing, what it's marked for, which level
+  is which), so they're the mod's own, never the theme's: RRGGBB, so no palette turns a healthy
+  animal red, until a player picks one here. Their text takes a lighter shade of each. The mod reads
+  them by <key> (AnimalsWidgets in its code), so another mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedAnimals_Theme</defName>
+    <label>animals</label>
+    <description>The Animals tab: its title bar, panels, table and details, its themed windows, and the colours that say how an animal is doing.</description>
+    <mod>LazyFridayStudio.UIRethemed.Animals</mod>
+    <icon>paw-print</icon>
+    <order>55</order>
+    <colors>
+      <li>
+        <key>good</key>
+        <label>good</label>
+        <description>An animal doing well: the slot and rail of its row and group, a level that's high, wool or milk ready to gather, being in a pen, and medical care with medicine.</description>
+        <group>Levels</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>low</key>
+        <label>low</label>
+        <description>Worth a look: a hurt animal's slot and rail, a level that's middling, wool or milk still growing, being out of a pen, and medical care without medicine.</description>
+        <group>Levels</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>bad</key>
+        <label>bad</label>
+        <description>Something wrong: a level run low, and no medical care at all.</description>
+        <group>Levels</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>slaughter</key>
+        <label>slaughter</label>
+        <description>Marked for slaughter or next to go over an auto-slaughter limit: the glow on its row, its slot and rail, its tags, its tick and its filter, and counts over a limit.</description>
+        <group>Orders</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>release</key>
+        <label>release</label>
+        <description>Marked to be released to the wild, and the orders that can't be undone (release, sterilize): the glow on its row, its tag, its tick and its filter.</description>
+        <group>Orders</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>health</key>
+        <label>health</label>
+        <description>Health wherever it shows: its square and bar in the details and on a gallery card, and its sort.</description>
+        <group>What each level is</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>food</key>
+        <label>food</label>
+        <description>Food wherever it shows: its square and bar in the details and on a gallery card, what the herd eats, and its sort.</description>
+        <group>What each level is</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>rest</key>
+        <label>rest</label>
+        <description>Rest's square and bar in the details.</description>
+        <group>What each level is</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>learned</key>
+        <label>learned</label>
+        <description>Something an animal has learned, in its training card in the details.</description>
+        <group>Training</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>taught</key>
+        <label>being taught</label>
+        <description>Something an animal is being taught but hasn't learned yet, in its training card in the details.</description>
+        <group>Training</group>
+        <color>2C7AAC</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. The mod reads them by <key>
+         (AnimalsWidgets.TitleBarPattern and DetailsHeaderPattern in its code). -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Animals tab's title bar.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>detailsHeader</key>
+        <label>details header</label>
+        <description>The pattern on the details' header, the band behind the animal's picture, name and tags, and on the rename window's.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

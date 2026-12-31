@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  [KV] Save Storage, Outfit, Crafting, Drug, & Operation Settings (savestoragesettings.kv.rw.fishtmp),
+  loaded only while it's active (LoadFolders.xml): its Load As New, Load and Save buttons, which it
+  draws on the game's policy windows, are tools on the themed windows' title bar, left of the help,
+  opening its own windows as its buttons do. Apparel's take its own words, the rest the game's, as its
+  buttons have them.
+
+  <standsInFor> is its Harmony id: its patches on the game's windows are these buttons, so it isn't
+  named in the warning that a mod adds to the game's policy windows while they're all found.
+-->
+<Defs>
+
+  <UIRethemed.Assign.PolicyToolDef>
+    <defName>UIRethemedAssign_SaveStorageSettings_Apparel</defName>
+    <kind>apparel</kind>
+    <standsInFor>com.savestoragesettings.rimworld.mod</standsInFor>
+    <tools>
+      <li>
+        <labelKey>SaveStorageSettings.LoadAsNew</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadAsNewTip</tipKey>
+        <icon>list-plus</icon>
+        <opens>SaveStorageSettings.Dialog.LoadFilterDialog("Apparel_Management", policy)</opens>
+        <newPolicy>true</newPolicy>
+      </li>
+      <li>
+        <labelKey>SaveStorageSettings.LoadOutfit</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadTip</tipKey>
+        <icon>folder-open</icon>
+        <opens>SaveStorageSettings.Dialog.LoadFilterDialog("Apparel_Management", policy)</opens>
+      </li>
+      <li>
+        <labelKey>SaveStorageSettings.SaveOutfit</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_SaveTip</tipKey>
+        <icon>floppy-disk</icon>
+        <opens>SaveStorageSettings.Dialog.SaveFilterDialog("Apparel_Management", policy)</opens>
+      </li>
+    </tools>
+  </UIRethemed.Assign.PolicyToolDef>
+
+  <UIRethemed.Assign.PolicyToolDef>
+    <defName>UIRethemedAssign_SaveStorageSettings_Food</defName>
+    <kind>food</kind>
+    <standsInFor>com.savestoragesettings.rimworld.mod</standsInFor>
+    <tools>
+      <li>
+        <labelKey>SaveStorageSettings.LoadAsNew</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadAsNewTip</tipKey>
+        <icon>list-plus</icon>
+        <opens>SaveStorageSettings.Dialog.LoadFoodRestrictionDialog("FoodRestriction", policy)</opens>
+        <newPolicy>true</newPolicy>
+      </li>
+      <li>
+        <labelKey>LoadGameButton</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadTip</tipKey>
+        <icon>folder-open</icon>
+        <opens>SaveStorageSettings.Dialog.LoadFoodRestrictionDialog("FoodRestriction", policy)</opens>
+      </li>
+      <li>
+        <labelKey>SaveGameButton</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_SaveTip</tipKey>
+        <icon>floppy-disk</icon>
+        <opens>SaveStorageSettings.Dialog.SaveFoodRestrictionDialog("FoodRestriction", policy)</opens>
+      </li>
+    </tools>
+  </UIRethemed.Assign.PolicyToolDef>
+
+  <UIRethemed.Assign.PolicyToolDef>
+    <defName>UIRethemedAssign_SaveStorageSettings_Drug</defName>
+    <kind>drug</kind>
+    <standsInFor>com.savestoragesettings.rimworld.mod</standsInFor>
+    <tools>
+      <li>
+        <labelKey>SaveStorageSettings.LoadAsNew</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadAsNewTip</tipKey>
+        <icon>list-plus</icon>
+        <opens>SaveStorageSettings.Dialog.LoadDrugPolicyDialog("DrugPolicy", policy)</opens>
+        <newPolicy>true</newPolicy>
+      </li>
+      <li>
+        <labelKey>LoadGameButton</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadTip</tipKey>
+        <icon>folder-open</icon>
+        <opens>SaveStorageSettings.Dialog.LoadDrugPolicyDialog("DrugPolicy", policy)</opens>
+      </li>
+      <li>
+        <labelKey>SaveGameButton</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_SaveTip</tipKey>
+        <icon>floppy-disk</icon>
+        <opens>SaveStorageSettings.Dialog.SavePolicyDialog("DrugPolicy", policy)</opens>
+      </li>
+    </tools>
+  </UIRethemed.Assign.PolicyToolDef>
+
+  <UIRethemed.Assign.PolicyToolDef>
+    <defName>UIRethemedAssign_SaveStorageSettings_Reading</defName>
+    <kind>reading</kind>
+    <standsInFor>com.savestoragesettings.rimworld.mod</standsInFor>
+    <tools>
+      <li>
+        <labelKey>SaveStorageSettings.LoadAsNew</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadAsNewTip</tipKey>
+        <icon>list-plus</icon>
+        <opens>SaveStorageSettings.Dialog.LoadReadingPolicyDialog("ReadingPolicy", policy)</opens>
+        <newPolicy>true</newPolicy>
+      </li>
+      <li>
+        <labelKey>LoadGameButton</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_LoadTip</tipKey>
+        <icon>folder-open</icon>
+        <opens>SaveStorageSettings.Dialog.LoadReadingPolicyDialog("ReadingPolicy", policy)</opens>
+      </li>
+      <li>
+        <labelKey>SaveGameButton</labelKey>
+        <tipKey>UIRethemedAssign_SaveStorageSettings_SaveTip</tipKey>
+        <icon>floppy-disk</icon>
+        <opens>SaveStorageSettings.Dialog.SaveReadingPolicyDialog("ReadingPolicy", policy)</opens>
+      </li>
+    </tools>
+  </UIRethemed.Assign.PolicyToolDef>
+
+</Defs>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <UIRethemedLoadingScreen_ModName>UI Rethemed - Loading Screen</UIRethemedLoadingScreen_ModName>
+    <UIRethemedLoadingScreen_Part>The loading screen</UIRethemedLoadingScreen_Part>
+    <UIRethemedLoadingScreen_WindowPart>The loading window</UIRethemedLoadingScreen_WindowPart>
+
+    <!-- Loading window -->
+    <UIRethemedLoadingScreen_NextTip>Next tip</UIRethemedLoadingScreen_NextTip>
+
+    <!-- Settings -->
+    <UIRethemedLoadingScreen_Settings_On>Play a background while a game loads</UIRethemedLoadingScreen_Settings_On>
+    <UIRethemedLoadingScreen_Settings_OnTip>A moving background while the game loads.</UIRethemedLoadingScreen_Settings_OnTip>
+    <UIRethemedLoadingScreen_Settings_Window>Theme the loading window</UIRethemedLoadingScreen_Settings_Window>
+    <UIRethemedLoadingScreen_Settings_WindowTip>What's loading, a tip and your content in one window.</UIRethemedLoadingScreen_Settings_WindowTip>
+    <UIRethemedLoadingScreen_Settings_Official>Core game and DLCs</UIRethemedLoadingScreen_Settings_Official>
+    <UIRethemedLoadingScreen_Settings_OfficialTip>Show the core game and your DLCs.</UIRethemedLoadingScreen_Settings_OfficialTip>
+    <UIRethemedLoadingScreen_Settings_Mods>Mods</UIRethemedLoadingScreen_Settings_Mods>
+    <UIRethemedLoadingScreen_Settings_ModsTip>Show your mods.</UIRethemedLoadingScreen_Settings_ModsTip>
+    <UIRethemedLoadingScreen_Settings_OtherMods>These mods also change the loading window, so their bits may not show: {0}.</UIRethemedLoadingScreen_Settings_OtherMods>
+    <UIRethemedLoadingScreen_Settings_FlightCard>Background</UIRethemedLoadingScreen_Settings_FlightCard>
+    <UIRethemedLoadingScreen_Settings_Background>Default background</UIRethemedLoadingScreen_Settings_Background>
+    <UIRethemedLoadingScreen_Settings_BackgroundTip>Plays on every screen set to Default. Random picks a new one each load.</UIRethemedLoadingScreen_Settings_BackgroundTip>
+    <UIRethemedLoadingScreen_Settings_Scenario>Scenario backgrounds</UIRethemedLoadingScreen_Settings_Scenario>
+    <UIRethemedLoadingScreen_Settings_ScenarioTip>A scenario that sets a background plays it on every screen set to Default. Off, yours always plays.</UIRethemedLoadingScreen_Settings_ScenarioTip>
+    <UIRethemedLoadingScreen_Settings_ScreensSummary>{0} of {1} screens</UIRethemedLoadingScreen_Settings_ScreensSummary>
+    <UIRethemedLoadingScreen_Settings_LoadSave>Loading saves</UIRethemedLoadingScreen_Settings_LoadSave>
+    <UIRethemedLoadingScreen_Settings_LoadSaveTip>Loading a save, from the menu or mid-game.</UIRethemedLoadingScreen_Settings_LoadSaveTip>
+    <UIRethemedLoadingScreen_Settings_NewColony>New colony</UIRethemedLoadingScreen_Settings_NewColony>
+    <UIRethemedLoadingScreen_Settings_NewColonyTip>While your first map is made.</UIRethemedLoadingScreen_Settings_NewColonyTip>
+    <UIRethemedLoadingScreen_Settings_NewMaps>New maps</UIRethemedLoadingScreen_Settings_NewMaps>
+    <UIRethemedLoadingScreen_Settings_NewMapsTip>Settling, camping or the labyrinth, mid-game.</UIRethemedLoadingScreen_Settings_NewMapsTip>
+    <UIRethemedLoadingScreen_Settings_NewWorld>New world</UIRethemedLoadingScreen_Settings_NewWorld>
+    <UIRethemedLoadingScreen_Settings_NewWorldTip>While a new world is generated.</UIRethemedLoadingScreen_Settings_NewWorldTip>
+    <UIRethemedLoadingScreen_Settings_ToMenu>Quit to menu</UIRethemedLoadingScreen_Settings_ToMenu>
+    <UIRethemedLoadingScreen_Settings_ToMenuTip>Going back to the main menu.</UIRethemedLoadingScreen_Settings_ToMenuTip>
+    <UIRethemedLoadingScreen_Settings_LoadingProgress>Loading Progress in the theme</UIRethemedLoadingScreen_Settings_LoadingProgress>
+    <UIRethemedLoadingScreen_Settings_LoadingProgressTip>Show Loading Progress inside this window. Off, it keeps its own.</UIRethemedLoadingScreen_Settings_LoadingProgressTip>
+    <UIRethemedLoadingScreen_Settings_Smooth>Smooth loading (experimental)</UIRethemedLoadingScreen_Settings_Smooth>
+    <UIRethemedLoadingScreen_Settings_SmoothTip>Stops the background stuttering. Loads take a little longer.</UIRethemedLoadingScreen_Settings_SmoothTip>
+    <UIRethemedLoadingScreen_Settings_Preview>Preview</UIRethemedLoadingScreen_Settings_Preview>
+    <UIRethemedLoadingScreen_Settings_PreviewTip>Watch it full screen.</UIRethemedLoadingScreen_Settings_PreviewTip>
+    <UIRethemedLoadingScreen_PreviewHint>Click or press Escape to arrive</UIRethemedLoadingScreen_PreviewHint>
+
+    <UIRethemedLoadingScreen_Settings_TipsCard>Tips</UIRethemedLoadingScreen_Settings_TipsCard>
+    <UIRethemedLoadingScreen_Settings_TipsSummary>{0} of {1} sets</UIRethemedLoadingScreen_Settings_TipsSummary>
+    <UIRethemedLoadingScreen_Settings_TipSetTip>{0} tips from {1}.</UIRethemedLoadingScreen_Settings_TipSetTip>
+    <UIRethemedLoadingScreen_Tips_BaseGame>RimWorld</UIRethemedLoadingScreen_Tips_BaseGame>
+
+    <!-- Backgrounds: each one's name and what it is are in its def (Defs/LoadingBackgroundDefs.xml). -->
+    <UIRethemedLoadingScreen_Background_Random>Random</UIRethemedLoadingScreen_Background_Random>
+    <UIRethemedLoadingScreen_Background_RandomNote>A different one each load.</UIRethemedLoadingScreen_Background_RandomNote>
+    <UIRethemedLoadingScreen_Background_Off>Off</UIRethemedLoadingScreen_Background_Off>
+    <UIRethemedLoadingScreen_Background_OffNote>The game's own picture.</UIRethemedLoadingScreen_Background_OffNote>
+    <UIRethemedLoadingScreen_Background_UseDefault>Default</UIRethemedLoadingScreen_Background_UseDefault>
+    <UIRethemedLoadingScreen_Background_UseDefaultNote>The default background, now {0}.</UIRethemedLoadingScreen_Background_UseDefaultNote>
+    <UIRethemedLoadingScreen_Background_UseDefaultScenarioNote>A scenario's, else the default background, now {0}.</UIRethemedLoadingScreen_Background_UseDefaultScenarioNote>
+
+    <!-- The scenario part: its name and what it is are in its def (Defs/ScenPartDefs.xml). -->
+    <UIRethemedLoadingScreen_ScenPart_Summary>Loading screens play the {0} background.</UIRethemedLoadingScreen_ScenPart_Summary>
+</LanguageData>

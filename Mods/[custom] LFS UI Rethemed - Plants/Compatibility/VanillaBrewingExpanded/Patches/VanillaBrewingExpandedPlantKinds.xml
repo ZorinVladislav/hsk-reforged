@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanilla Brewing Expanded's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <!-- Coffee and tea are brewed into its drinks, tobacco rolled into its smokes. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Drugs"]/plants</xpath>
+        <value>
+            <li>VBE_Plant_Coffee</li>
+            <li>VBE_Plant_Tea</li>
+            <li>VBE_Plant_Tobacco</li>
+        </value>
+    </Operation>
+</Patch>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Life Lessons' bulb, which it puts among the tags at the top of vanilla's character card to
+        open its window of a pawn's proficiencies, as a button on the Bio tab's title bar beside the
+        gear, drawn as the gear is. The themed tab doesn't draw vanilla's tags, so the mod's own bulb
+        isn't there to leave out. Only pawns Life Lessons tracks have it.
+    -->
+    <UIRethemed.InspectorTabs.BioTagDef>
+        <defName>LifeLessons_Proficiencies</defName>
+        <mod>GhostData.lifelessons</mod>
+        <titleBar>true</titleBar>
+        <labelKey>UIRethemedInspectorTabs_LifeLessons_Proficiencies</labelKey>
+        <description>Open Life Lessons' window of this pawn's proficiencies.</description>
+        <icon>UIRethemedCore/Phosphor/lightbulb</icon>
+        <comp>LifeLessons.ProficiencyComp</comp>
+        <action>LifeLessons.ProficiencyViewerWindow</action>
+    </UIRethemed.InspectorTabs.BioTagDef>
+</Defs>

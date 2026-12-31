@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Psycasts²' specializations window (PsycastSynergies.Window_Specializations) in the theme, read through
+  UIRethemed.Psycasts.ModCanvasDef with no code of Psycasts²' in this mod. Its author's one ask was that
+  the constellation keep its own look, so the picture in the middle is Psycasts²' own drawing (DrawTree),
+  run as its window calls it: its stars, orbits, lines and nodes, their glows and badges, and every click,
+  drag and scroll on it work as Psycasts²' do. Round it the theme draws the window: the caster's name and
+  their points on the title bar, its zoom box where Psycasts² puts it, its panel of bonuses and perks, and
+  Apply, Clear and Reset all on the footer. Each is read from Psycasts²' own drawing and a click runs it
+  with that button pressed, so staging, applying and resetting are Psycasts²' own code. What its panel
+  shows of a hovered star is that star's hover card.
+-->
+<Defs>
+  <UIRethemed.Psycasts.ModCanvasDef>
+    <defName>Psycasts2_Specializations</defName>
+    <label>specializations</label>
+    <windowClass>PsycastSynergies.Window_Specializations</windowClass>
+
+    <titleKey>UIRethemedPsycasts_Psycasts2SpecTitle</titleKey>
+    <titleArgs>
+      <li>PsycastSynergies.Window_Specializations.pawn.LabelShortCap</li>
+    </titleArgs>
+    <iconName>shield-star</iconName>
+    <!-- Their points to spend, as the Specializations button in the caster's column has them. -->
+    <tags>
+      <li>
+        <value>PsycastSynergies.Window_Specializations.Data.points</value>
+        <labelKey>UIRethemedPsycasts_Psycasts2SpecPoints</labelKey>
+        <tipKey>UIRethemedPsycasts_Psycasts2SpecPointsTip</tipKey>
+        <icon>star</icon>
+        <colorKey>psycasts2Spec</colorKey>
+      </li>
+    </tags>
+
+    <!-- Its card and its bar of points: the theme's window and title bar stand in for them. -->
+    <leaveOut>
+      <li>PsycastSynergies.Palette.DrawCard</li>
+      <li>Verse.Widgets.DrawBoxSolid</li>
+    </leaveOut>
+
+    <canvas>PsycastSynergies.Window_Specializations.DrawTree</canvas>
+    <panel>PsycastSynergies.Window_Specializations.DrawPanel</panel>
+    <panelParts>
+      <li>PsycastSynergies.Window_Specializations.DrawNodeDetail</li>
+    </panelParts>
+    <panelIconName>sparkle</panelIconName>
+    <overlay>PsycastSynergies.Window_Specializations.DrawViewControls</overlay>
+    <overlayAt>(8, 8)</overlayAt>
+    <overlaySize>(186, 60)</overlaySize>
+
+    <buttons>
+      <li>PsycastSynergies.Window_Specializations.IconButton</li>
+    </buttons>
+    <!-- Each of its buttons by the name of its picture. -->
+    <buttonLooks>
+      <li>
+        <match>zoom_in</match>
+        <icon>plus</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2ZoomIn</labelKey>
+        <place>Overlay</place>
+      </li>
+      <li>
+        <match>zoom_out</match>
+        <icon>minus</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2ZoomOut</labelKey>
+        <place>Overlay</place>
+      </li>
+      <!-- Psycasts²' reset centres the whole constellation, Apotheosis and all, so home goes on to where the
+           window opens, as it does when it opens. -->
+      <li>
+        <match>view_reset</match>
+        <icon>house</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2ResetView</labelKey>
+        <tipKey>UIRethemedPsycasts_Psycasts2ResetViewTip</tipKey>
+        <place>Overlay</place>
+        <thenSet>
+          <li>needsCenter</li>
+        </thenSet>
+      </li>
+      <li>
+        <match>apply</match>
+        <icon>check</icon>
+        <tipKey>UIRethemedPsycasts_Psycasts2ApplyTip</tipKey>
+        <slot>Right</slot>
+        <look>Main</look>
+      </li>
+      <li>
+        <match>clear</match>
+        <icon>eraser</icon>
+        <tipKey>UIRethemedPsycasts_Psycasts2ClearTip</tipKey>
+        <slot>Left</slot>
+      </li>
+      <li>
+        <match>respec</match>
+        <icon>arrow-counter-clockwise</icon>
+        <tipKey>UIRethemedPsycasts_Psycasts2ResetTip</tipKey>
+        <slot>Middle</slot>
+        <look>Danger</look>
+      </li>
+      <li>
+        <match>dev_points</match>
+        <icon>coins</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2DevPoints</labelKey>
+        <place>TitleBar</place>
+        <look>Dev</look>
+      </li>
+      <li>
+        <match>dev_reset</match>
+        <icon>trash</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2DevReset</labelKey>
+        <tipKey>UIRethemedPsycasts_Psycasts2DevResetTip</tipKey>
+        <place>TitleBar</place>
+        <look>Dev</look>
+      </li>
+      <li>
+        <match>dev_edit</match>
+        <icon>pencil-simple</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2DevEdit</labelKey>
+        <tipKey>UIRethemedPsycasts_Psycasts2DevEditTip</tipKey>
+        <place>TitleBar</place>
+        <look>Dev</look>
+        <onWhen>PsycastSynergies.Window_Specializations.editMode</onWhen>
+      </li>
+      <li>
+        <match>dev_log</match>
+        <icon>scroll</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2DevLog</labelKey>
+        <tipKey>UIRethemedPsycasts_Psycasts2DevLogTip</tipKey>
+        <place>TitleBar</place>
+        <look>Dev</look>
+      </li>
+    </buttonLooks>
+
+    <!-- A hovered star, as its panel shows it, is its hover card: its name framed in its branch's colour
+         with its icon, its branch and cost, then what it does first and big, as it's what the card is read
+         for, then how it stands, then what it needs, faint. -->
+    <hoveredField>hoverSpec</hoveredField>
+    <hoverIcon>PsycastSynergies.Window_Specializations.hoverSpec.icon</hoverIcon>
+    <hoverLastIsStatus>true</hoverLastIsStatus>
+    <!-- How it stands, in short words with an icon: had, staged, or why it can't be staged. "Click node to
+         stage" only says what a click does, so it's left out. -->
+    <hoverStatuses>
+      <li>
+        <key>PS_SpecOwned</key>
+        <icon>check</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2StatusOwned</labelKey>
+      </li>
+      <li>
+        <key>PS_SpecStaged</key>
+        <icon>plus</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2StatusStaged</labelKey>
+      </li>
+      <li>
+        <key>PS_SpecLockedApo</key>
+        <icon>lock</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2StatusApotheosis</labelKey>
+      </li>
+      <li>
+        <key>PS_SpecLockedExcl</key>
+        <icon>lock</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2StatusExclusive</labelKey>
+      </li>
+      <li>
+        <key>PS_SpecLockedPrereq</key>
+        <icon>lock</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2StatusPrereqs</labelKey>
+      </li>
+      <li>
+        <key>PS_SpecNeedPoints</key>
+        <icon>star</icon>
+        <labelKey>UIRethemedPsycasts_Psycasts2StatusPoints</labelKey>
+      </li>
+      <li>
+        <key>PS_SpecClickStage</key>
+        <kind>Hidden</kind>
+      </li>
+    </hoverStatuses>
+
+    <!-- Its panel: the perks it has and has staged as a list under its heading, each with a check or a plus
+         for its mark. Its points left are on the title bar, so their line here is left out, with its "dev". -->
+    <panelLines>
+      <li>
+        <pattern>^&#10003;\s*(.+)$</pattern>
+        <kind>Entry</kind>
+        <icon>check</icon>
+      </li>
+      <li>
+        <pattern>^&#9670;\s*(.+)$</pattern>
+        <kind>Entry</kind>
+        <icon>plus</icon>
+      </li>
+      <li>
+        <key>PS_SpecPerksN</key>
+        <kind>Heading</kind>
+      </li>
+      <li>
+        <key>PS_SpecNone</key>
+        <kind>Empty</kind>
+      </li>
+      <li>
+        <key>PS_SpecAvailable</key>
+        <kind>Hidden</kind>
+      </li>
+      <li>
+        <pattern>^dev$</pattern>
+        <kind>Hidden</kind>
+      </li>
+    </panelLines>
+
+    <!-- Psycasts²' colours that mean something, as this mod's colours for them, so players can pick them:
+         owned in its green, staged in its blue, locked in its red, and costs in its gold. -->
+    <colors>
+      <li>
+        <from>66D966</from>
+        <key>psycasts2CardGood</key>
+      </li>
+      <li>
+        <from>73BFFF</from>
+        <key>psycasts2CardAccent</key>
+      </li>
+      <li>
+        <from>E65959</from>
+        <key>psycasts2CardBad</key>
+      </li>
+      <li>
+        <from>D9B859</from>
+        <key>psycasts2CardMax</key>
+      </li>
+    </colors>
+  </UIRethemed.Psycasts.ModCanvasDef>
+</Defs>

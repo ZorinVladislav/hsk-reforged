@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Rimbody_Physique>Physique</UIRethemedInspectorTabs_Rimbody_Physique>
+  <UIRethemedInspectorTabs_Rimbody_Gain>Gain, turning into muscle on rest</UIRethemedInspectorTabs_Rimbody_Gain>
+  <UIRethemedInspectorTabs_Rimbody_Exhaustion>Exhaustion</UIRethemedInspectorTabs_Rimbody_Exhaustion>
+  <UIRethemedInspectorTabs_Rimbody_ExhaustionTip>A pawn gains exhaustion while exercising. Once it reaches 100%, they can't work out again until it drops below 40%.</UIRethemedInspectorTabs_Rimbody_ExhaustionTip>
+  <UIRethemedInspectorTabs_Rimbody_Fatigue>Muscle fatigue</UIRethemedInspectorTabs_Rimbody_Fatigue>
+  <UIRethemedInspectorTabs_Rimbody_Button>Rimbody</UIRethemedInspectorTabs_Rimbody_Button>
+</LanguageData>

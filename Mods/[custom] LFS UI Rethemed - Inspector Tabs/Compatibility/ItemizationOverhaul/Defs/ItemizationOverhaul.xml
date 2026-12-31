@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--
+        The item's affixes on its hover card, in a group of their own: the mod's own tooltip text, so
+        its tier, affixes, corruption or cleansing, and the faction that wants a relic back read as
+        they do in its tooltip, each in the mod's colour for it (the tier's, greater, artifact...).
+    -->
+    <UIRethemed.InspectorTabs.ThingCardDef>
+        <defName>ItemizationOverhaul_Affixes</defName>
+        <label>affixes</label>
+        <mod>astryl.ItemizationOverhaulCore</mod>
+        <comp>LootAffixes.CompAffixes</comp>
+        <lines>
+            <li>
+                <text>LootAffixes.AffixUtility.BuildTooltipBody</text>
+                <keepColors>true</keepColors>
+            </li>
+        </lines>
+    </UIRethemed.InspectorTabs.ThingCardDef>
+
+    <!-- Items that never take damage, and items that can never be repaired, get a badge each. -->
+    <UIRethemed.InspectorTabs.GearStatusDef>
+        <defName>ItemizationOverhaul_Indestructible</defName>
+        <label>indestructible</label>
+        <description>Takes no damage, so it never wears out.</description>
+        <mod>astryl.ItemizationOverhaulCore</mod>
+        <when>LootAffixes.CompAffixes.get_Indestructible</when>
+        <color>TextBlue</color>
+        <icon>UIRethemedCore/Phosphor/shield</icon>
+    </UIRethemed.InspectorTabs.GearStatusDef>
+    <UIRethemed.InspectorTabs.GearStatusDef>
+        <defName>ItemizationOverhaul_Ethereal</defName>
+        <label>ethereal</label>
+        <description>Can never be repaired, so what it loses in hit points is gone for good.</description>
+        <mod>astryl.ItemizationOverhaulCore</mod>
+        <when>LootAffixes.CompAffixes.get_Ethereal</when>
+        <color>TextYellow</color>
+    </UIRethemed.InspectorTabs.GearStatusDef>
+</Defs>

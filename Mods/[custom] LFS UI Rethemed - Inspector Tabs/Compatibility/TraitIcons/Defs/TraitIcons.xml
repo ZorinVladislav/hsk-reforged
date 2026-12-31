@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Trait and Backstory Icons draws its icons on the vanilla character card, which the themed
+        Bio tab doesn't use, so its backstory icons are read here for the backstory cards (its trait
+        icons are read by UI Rethemed - Core, for every mod showing traits). Its badges of the mod a
+        trait or backstory comes from show while the Bio tab's "Mods' badges" setting is on (and,
+        for backstories, its own setting for them).
+    -->
+
+    <UIRethemed.InspectorTabs.BackstoryIconDef>
+        <defName>TraitIcons_Backstories</defName>
+        <mod>Superniquito.TraitIcons</mod>
+        <icon>TraitIcons.BackstoryIcons.GetIcon</icon>
+        <origin>TraitIcons.TraitIcons.GetModIcon</origin>
+        <originShown>TraitIcons.TraitIcons.settings.backstoriesModIcon</originShown>
+    </UIRethemed.InspectorTabs.BackstoryIconDef>
+</Defs>

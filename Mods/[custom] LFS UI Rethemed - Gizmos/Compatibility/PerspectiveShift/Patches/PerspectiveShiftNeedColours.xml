@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The needs panel's colours, on the Gizmos tab of Core's settings only while there's a panel to
+       colour. RRGGBB, the same as Colonist Card's levels, so no palette changes what they mean. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedGizmos_Theme"]/colors</xpath>
+    <value>
+      <li>
+        <key>needGood</key>
+        <label>good</label>
+        <description>A need that's fine, on the needs panel.</description>
+        <group>Needs</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>needLow</key>
+        <label>low</label>
+        <description>A need getting low, on the needs panel.</description>
+        <group>Needs</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>needBad</key>
+        <label>bad</label>
+        <description>A need in danger, on the needs panel.</description>
+        <group>Needs</group>
+        <color>AC3A2C</color>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Hegemony - Faction Territories and Vassalage 2 draws onto vanilla's faction rows, which the
+  themed tab doesn't draw: a power summary and a Manage agreements button (FactionPowerRow), a
+  Vassalage button (FactionVassalShortcut), a hover with the faction's values
+  (FactionDispositionHover) and rebels' icons (RebelFactionIcons). These defs give them back,
+  with what its HegemonyApi tells of territory, wars and agreements. Like Hegemony, they leave out
+  Empire Refactored's faction, whose affairs that mod manages.
+
+  Members are named as ModMember.cs describes; the def types are in FactionButtonDef.cs and
+  ModHookDefs.cs. Another mod can add its own defs of these types the same way.
+-->
+<Defs>
+
+  <!-- Buttons under Actions in the details -->
+
+  <UIRethemed.Factions.FactionButtonDef MayRequire="jaeger972.factionterritories2">
+    <defName>UIRethemedFactions_Hegemony_ManageAgreements</defName>
+    <label>manage agreements</label>
+    <description>Open this faction's diplomacy and negotiated agreements.</description>
+    <iconPath>UIRethemedCore/Phosphor/seal-check</iconPath>
+    <order>100</order>
+    <showWhen>FactionTerritories2.HegemonyApi:IsAvailable</showWhen>
+    <hideWhen>FactionTerritories2.EmpireRefactoredCompatibility:IsFaction</hideWhen>
+    <disableWhen>FactionTerritories2.PlayerDomain:Owns</disableWhen>
+    <disabledTip>You cannot negotiate diplomatic agreements with your own faction.</disabledTip>
+    <opens>FactionTerritories2.StrategicDiplomacyWindow</opens>
+  </UIRethemed.Factions.FactionButtonDef>
+
+  <UIRethemed.Factions.FactionButtonDef MayRequire="jaeger972.factionterritories2">
+    <defName>UIRethemedFactions_Hegemony_Vassalage</defName>
+    <label>vassalage</label>
+    <description>Open the Vassalage tab on this faction's settlement that is your vassal.</description>
+    <iconPath>UIRethemedCore/Phosphor/crown-simple</iconPath>
+    <order>110</order>
+    <settlementWhere>FactionTerritories2.HegemonyApi:IsPlayerVassal</settlementWhere>
+    <calls>FactionTerritories2.VassalageTab:Open</calls>
+  </UIRethemed.Factions.FactionButtonDef>
+
+  <!-- Cards in the details -->
+
+  <UIRethemed.Factions.FactionCardDef MayRequire="jaeger972.factionterritories2">
+    <defName>UIRethemedFactions_Hegemony</defName>
+    <label>hegemony</label>
+    <order>100</order>
+    <showWhen>FactionTerritories2.HegemonyApi:IsAvailable</showWhen>
+    <hideWhen>FactionTerritories2.EmpireRefactoredCompatibility:IsFaction</hideWhen>
+    <rows>
+      <li>
+        <label>territory</label>
+        <description>The world tiles this faction claims, from Hegemony.</description>
+        <iconPath>UIRethemedCore/Phosphor/map-trifold</iconPath>
+        <value>FactionTerritories2.HegemonyApi:GetTerritoryTileCount</value>
+        <format>{0} tiles</format>
+      </li>
+      <li>
+        <label>at war</label>
+        <description>Hegemony has this faction at war with you.</description>
+        <iconPath>UIRethemedCore/Phosphor/flame</iconPath>
+        <color>Red</color>
+        <value>FactionTerritories2.HegemonyApi:AreAtWar(faction, player)</value>
+        <format>With you</format>
+      </li>
+      <li>
+        <label>your vassals</label>
+        <description>Its settlements that are your vassals, in Hegemony. They're marked under Settlements, and the Vassalage button is under Actions.</description>
+        <iconPath>UIRethemedCore/Phosphor/crown-simple</iconPath>
+        <color>Yellow</color>
+        <settlementsWhere>FactionTerritories2.HegemonyApi:IsPlayerVassal</settlementsWhere>
+        <hideIfZero>true</hideIfZero>
+      </li>
+      <li>
+        <label>values</label>
+        <description>What its leader's traits and its memes make it care about, in Hegemony. See a settlement's Overview for faction effects and priorities.</description>
+        <iconPath>UIRethemedCore/Phosphor/scales</iconPath>
+        <value>FactionTerritories2.FactionDispositions:For.names</value>
+        <tip>FactionTerritories2.FactionDispositions:Compact</tip>
+      </li>
+    </rows>
+    <strips>
+      <li>
+        <label>agreements</label>
+        <description>Agreements in force between this faction and you.</description>
+        <iconPath>UIRethemedCore/Phosphor/seal-check</iconPath>
+        <color>Green</color>
+        <chips>
+          <li>
+            <label>truce</label>
+            <description>A truce with you is in force.</description>
+            <color>Green</color>
+            <showWhen>FactionTerritories2.HegemonyApi:GetAgreements(faction, player).Truce</showWhen>
+          </li>
+          <li>
+            <label>defensive pact</label>
+            <description>They'll come to your defence, and you to theirs.</description>
+            <color>Green</color>
+            <showWhen>FactionTerritories2.HegemonyApi:GetAgreements(faction, player).DefensivePact</showWhen>
+          </li>
+          <li>
+            <label>open borders</label>
+            <description>Your people may cross their territory.</description>
+            <color>Green</color>
+            <showWhen>FactionTerritories2.HegemonyApi:GetAgreements(faction, player).OpenBorders</showWhen>
+          </li>
+          <li>
+            <label>your borders open</label>
+            <description>Their people may cross your territory.</description>
+            <color>Green</color>
+            <showWhen>FactionTerritories2.HegemonyApi:GetAgreements(faction, player).ReverseOpenBorders</showWhen>
+          </li>
+          <li>
+            <label>trade agreement</label>
+            <description>A trade agreement with you is in force.</description>
+            <color>Green</color>
+            <showWhen>FactionTerritories2.HegemonyApi:GetAgreements(faction, player).TradeAgreement</showWhen>
+          </li>
+        </chips>
+      </li>
+      <li>
+        <label>at war with</label>
+        <description>The other factions Hegemony has it at war with.</description>
+        <iconPath>UIRethemedCore/Phosphor/flame</iconPath>
+        <color>Red</color>
+        <factionsWhere>FactionTerritories2.HegemonyApi:AreAtWar(faction, other)</factionsWhere>
+        <factionTip>{0} is at war with {1}.</factionTip>
+      </li>
+    </strips>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <UIRethemed.Factions.FactionCardDef MayRequire="jaeger972.factionterritories2">
+    <defName>UIRethemedFactions_Hegemony_Power</defName>
+    <label>power</label>
+    <order>110</order>
+    <showWhen>FactionTerritories2.HegemonyApi:IsAvailable</showWhen>
+    <hideWhen>FactionTerritories2.EmpireRefactoredCompatibility:IsFaction</hideWhen>
+    <rows>
+      <li>
+        <label>economy</label>
+        <description>Recorded prosperity, materials, food and travelling wealth; player colonies use map wealth.</description>
+        <iconPath>thing:Silver</iconPath>
+        <color>Silver</color>
+        <value>FactionTerritories2.FactionPowers:For.economy</value>
+      </li>
+      <li>
+        <label>military</label>
+        <description>Estimated healthy troops, active mechs, armed slaves, equipment and technology. This is not a prediction of victory.</description>
+        <iconPath>UIRethemedCore/Phosphor/sword</iconPath>
+        <value>FactionTerritories2.FactionPowers:For.military</value>
+      </li>
+      <li>
+        <label>settlements</label>
+        <description>Settlements included in this faction's recorded domain.</description>
+        <iconPath>UIRethemedCore/Phosphor/buildings</iconPath>
+        <value>FactionTerritories2.FactionPowers:For.settlements</value>
+      </li>
+      <li>
+        <label>people</label>
+        <description>Recorded population included in this faction's power estimate.</description>
+        <iconPath>UIRethemedCore/Phosphor/users</iconPath>
+        <value>FactionTerritories2.FactionPowers:For.people</value>
+      </li>
+      <li>
+        <label>technology</label>
+        <description>Technology used in this faction's power estimate.</description>
+        <iconPath>UIRethemedCore/Phosphor/atom</iconPath>
+        <value>FactionTerritories2.FactionPowers:For.tech</value>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <!-- A badge in the list -->
+
+  <UIRethemed.Factions.FactionBadgeDef MayRequire="jaeger972.factionterritories2">
+    <defName>UIRethemedFactions_Hegemony_AtWar</defName>
+    <label>at war</label>
+    <description>Hegemony has this faction at war with you.</description>
+    <iconPath>UIRethemedCore/Phosphor/flame</iconPath>
+    <color>Red</color>
+    <order>100</order>
+    <showWhen>FactionTerritories2.HegemonyApi:AreAtWar(faction, player)</showWhen>
+  </UIRethemed.Factions.FactionBadgeDef>
+
+  <!-- Vassals among a faction's settlements -->
+
+  <UIRethemed.Factions.SettlementMarkDef MayRequire="jaeger972.factionterritories2">
+    <defName>UIRethemedFactions_Hegemony_Vassal</defName>
+    <label>vassal</label>
+    <description>Your vassal, in Hegemony. Its Vassalage button is under Actions.</description>
+    <iconPath>UIRethemedCore/Phosphor/crown-simple</iconPath>
+    <color>Yellow</color>
+    <order>100</order>
+    <showWhen>FactionTerritories2.HegemonyApi:IsPlayerVassal</showWhen>
+  </UIRethemed.Factions.SettlementMarkDef>
+
+  <!-- Rebels show the icon of the faction they rose from -->
+
+  <UIRethemed.Factions.FactionIconDef MayRequire="jaeger972.factionterritories2">
+    <defName>UIRethemedFactions_Hegemony_Rebels</defName>
+    <label>rebel icon</label>
+    <order>100</order>
+    <icon>FactionTerritories2.RebelVisuals:Icon</icon>
+  </UIRethemed.Factions.FactionIconDef>
+
+</Defs>

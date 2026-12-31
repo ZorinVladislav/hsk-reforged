@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- UI Rethemed - Notifications' calendar shows the rituals' dates. -->
+  <UIRethemed.Ideology.RitualLinkDef>
+    <defName>UIRethemedIdeology_Calendar</defName>
+    <description>Open the calendar, with this ideoligion's ritual dates.</description>
+    <tab>UIRethemedNotifications_Calendar</tab>
+    <iconPath>UIRethemedIdeology/Phosphor/calendar-blank</iconPath>
+  </UIRethemed.Ideology.RitualLinkDef>
+</Defs>

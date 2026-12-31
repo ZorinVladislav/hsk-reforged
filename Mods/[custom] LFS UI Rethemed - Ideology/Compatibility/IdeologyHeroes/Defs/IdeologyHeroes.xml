@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Cybranian - Ideology Heroes adds heroes as precepts of their own issue, and a Heroes section to
+    vanilla's precepts. The Precepts page shows them as a bubble of their own, named and drawn
+    as the mod names and draws them. The editor gives them a tray of their own with a card for
+    adding one, as that section has an add button, and each hero's gender after its name, as the
+    mod's box shows it.
+  -->
+  <UIRethemed.Ideology.PreceptGroupDef>
+    <defName>UIRethemedIdeology_Group_IdeologyHeroes</defName>
+    <issue>Heroes</issue>
+    <preceptClass>IdeoHeroes.Precept_Hero</preceptClass>
+    <labelKey>IdeoHeroes.Heroes</labelKey>
+    <addLabelKey>IdeoHeroes.Hero</addLabelKey>
+    <gender>gender</gender>
+    <description>The great figures of its history: heroes, arch-traitors and prophets, as Ideology Heroes adds them.</description>
+  </UIRethemed.Ideology.PreceptGroupDef>
+
+  <!-- Its only patch on vanilla's window draws that section, which the bubble above shows. -->
+  <UIRethemed.Ideology.TabFriendDef>
+    <defName>UIRethemedIdeology_Friend_IdeologyHeroes</defName>
+    <harmonyId>dimonsever000.ideologyheroes</harmonyId>
+  </UIRethemed.Ideology.TabFriendDef>
+</Defs>

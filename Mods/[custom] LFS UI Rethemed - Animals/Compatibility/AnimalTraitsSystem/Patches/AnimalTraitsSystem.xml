@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Its traits are a card of UI Rethemed - Core's (Core's own Compatibility/AnimalTraitsSystem), shown
+       in its traits column and in each animal's details, as Wildlife shows them. -->
+
+  <!-- Its traits column shows that card: each trait a tag, green when good and yellow when bad, with
+       what it does on hover, in place of its list as text. The traits are this column's alone, not
+       tags after the name, so hiding it in the column editor hides them. It shows as it comes. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/PawnColumnDef[defName="AnimalTraits_TraitColumn"]</xpath>
+    <value>
+      <li Class="UIRethemed.Animals.ColumnHeadingExtension">
+        <card>UIRethemedCore_AnimalTraits</card>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- Its spare traits column has only an icon in vanilla's table, and its tip is drawn by its own
+       heading, which the themed tab doesn't run. This names it for the heading, the sort menu and
+       the column editor. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/PawnColumnDef[defName="AnimalTraits_SpareTraits"]</xpath>
+    <value>
+      <li Class="UIRethemed.Animals.ColumnHeadingExtension">
+        <title>Spare or cull</title>
+        <tip>A green shield for an animal its traits keep from auto-slaughter, a red mark for one its traits mark for culling. Pick the traits with Spare traits and Cull traits under the filters.</tip>
+      </li>
+    </value>
+  </Operation>
+</Patch>

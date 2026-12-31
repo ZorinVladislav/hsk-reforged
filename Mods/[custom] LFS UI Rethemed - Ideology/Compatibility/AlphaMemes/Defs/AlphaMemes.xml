@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Alpha Memes adds despised animals as precepts of their own class, and a Despised Animals
+    section to vanilla's precepts while an ideoligion has its Biological Defilers meme. The editor
+    shows them with the other kinds (weapons, venerated animals, apparel), with a card for adding
+    one while the meme is held, picked from the gallery venerated animals have. The Precepts page
+    shows them as a bubble of their own, in the meme's icon.
+  -->
+  <UIRethemed.Ideology.PreceptGroupDef>
+    <defName>UIRethemedIdeology_Group_AlphaMemesDespisedAnimals</defName>
+    <issue>AM_AnimalsDespised</issue>
+    <preceptClass>AlphaMemes.Precept_DespisedAnimal</preceptClass>
+    <labelKey>AM_DespisedAnimals</labelKey>
+    <iconPath>UI/Memes/AM_BiologicalDefilers</iconPath>
+    <order>2</order>
+    <section>Others</section>
+    <addLabelKey>AM_AddDespisedAnimals</addLabelKey>
+    <meme>AM_BiologicalDefilers</meme>
+    <description>The animals its believers hold abhorrent and hunt down, as Alpha Memes' Biological Defilers meme adds them.</description>
+  </UIRethemed.Ideology.PreceptGroupDef>
+
+  <!--
+    Its patches on vanilla's window draw that section, and without Vanilla Ideology Expanded -
+    Memes and Structures, raise vanilla's limits as that mod does: more memes laid out smaller,
+    more rituals, relics, buildings and styles. The themed editor takes its meme, ritual, relic and
+    building limits from the game code it patches, and its style limit from AlphaMemesStyles, so
+    nothing it adds is lost. Its fourth meme impact (extreme) has a tray of its own in the meme
+    picker, named by its own patch on the game's label.
+  -->
+  <UIRethemed.Ideology.TabFriendDef>
+    <defName>UIRethemedIdeology_Friend_AlphaMemes</defName>
+    <harmonyId>com.alphamemes</harmonyId>
+  </UIRethemed.Ideology.TabFriendDef>
+</Defs>

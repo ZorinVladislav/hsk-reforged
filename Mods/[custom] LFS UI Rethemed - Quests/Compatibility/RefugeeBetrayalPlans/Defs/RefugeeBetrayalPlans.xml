@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Refugee Betrayal Plans (curaso.RefugeeBetrayalPlans): the line it adds under vanilla's description of a
+       refugee quest, in its own words and colours. In its clue mode it's kept back until the mod reveals it. -->
+  <UIRethemed.Quests.QuestNoteDef>
+    <defName>UIRethemedQuests_RefugeeBetrayalPlan</defName>
+    <labelKey>RBPI_BetrayalPlanLabel</labelKey>
+    <description>Whether these refugees plan to betray you, from Refugee Betrayal Plans.</description>
+    <iconPath>UIRethemedCore/Phosphor/knife</iconPath>
+    <showWhen>RefugeeBetrayalPlanInfo.RefugeeBetrayalPlanUtility:ShouldShowPlan(quest)</showWhen>
+    <secretWhen>RefugeeBetrayalPlanInfo.RefugeeBetrayalPlanInfoMod:ClueMode</secretWhen>
+    <revealedWhen>RefugeeBetrayalPlanInfo.RefugeeBetrayalPlanGameComponent:Current.IsPlanRevealed(quest)</revealedWhen>
+    <value>RefugeeBetrayalPlanInfo.RefugeeBetrayalPlanUtility:HasPlannedMutiny(quest)</value>
+    <yesKey>RBPI_BetrayalPlanYesValue</yesKey>
+    <noKey>RBPI_BetrayalPlanNoValue</noKey>
+    <yesColor>FF6666</yesColor>
+    <noColor>6ECFF6</noColor>
+  </UIRethemed.Quests.QuestNoteDef>
+</Defs>

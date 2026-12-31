@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Loading Screen's tab on UI Rethemed - Core's settings page. On it, players can give
+  the loading screen colours of its own for any of the theme's colours (no <coreColors>, so all of
+  them; its settings page draws in them), and pick the colours below.
+
+  Every background drawn in code (Hyperdrive, its planets aside, and Drop pod; Deep ocean, Neolithic,
+  Archotech, Battle and Throne room keep the game's own colours) is drawn from these and nothing else, so it follows whatever palette the player
+  picks: space (the dark behind them all) is the palette's darkest shade, and the primary its theme
+  colour, each named rather than given as RRGGBB so they follow the palette until picked here. The
+  secondary and tertiary are worked out from the primary (<from>, Core 1.22.0) so the three go
+  together: the primary's neighbour 35 degrees round the colour wheel on the side nearer blue
+  (<towards>240</towards>, the colour of space), and a split complement 150 degrees round the same
+  way. Each follows the primary, the player's pick of it included, until it's picked itself. Those
+  backgrounds use all three, made light as glowing gas is (SceneColours), and no hue of their own:
+  the only other light is white, and most stars are white touched by one of the three. The mod reads
+  them by <key>, so another mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedLoadingScreen_Theme</defName>
+    <label>loading screen</label>
+    <description>The loading backgrounds and the loading window.</description>
+    <mod>LazyFridayStudio.UIRethemed.LoadingScreen</mod>
+    <icon>rocket-launch</icon>
+    <order>90</order>
+    <colors>
+      <li>
+        <key>space</key>
+        <label>space</label>
+        <description>The dark behind every background.</description>
+        <group>Backgrounds</group>
+        <color>Well</color>
+      </li>
+      <li>
+        <key>primary</key>
+        <label>primary</label>
+        <description>The main glow in space and the drop pod. The other two follow it until you pick them.</description>
+        <group>Backgrounds</group>
+        <color>Green</color>
+      </li>
+      <li>
+        <key>secondary</key>
+        <label>secondary</label>
+        <description>The drop pod's sky and most stars.</description>
+        <group>Backgrounds</group>
+        <from>primary</from>
+        <turn>35</turn>
+        <towards>240</towards>
+      </li>
+      <li>
+        <key>tertiary</key>
+        <label>tertiary</label>
+        <description>Cloud shadows, cooling embers and a few stars.</description>
+        <group>Backgrounds</group>
+        <from>primary</from>
+        <turn>150</turn>
+        <towards>240</towards>
+      </li>
+      <!-- A meaning, as the game's yellow mark is: its own RRGGBB, so no palette changes it. -->
+      <li>
+        <key>incompatible</key>
+        <label>not made for this version</label>
+        <description>Marks a mod not made for this version.</description>
+        <group>Loading window</group>
+        <color>AC972C</color>
+      </li>
+    </colors>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Useful Marks' colour square and its tick for a title over the map, drawn over the end of the title's
+       row in the game's rename window, come off for the bar's colour wheel there (a player's ask), while
+       "Title colour when renaming" is on as the game starts. The rest of Useful Marks works as before. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedColonistPortrait_Override_UsefulMarksRename</defName>
+    <harmonyId>Andromeda.UsefulMarks</harmonyId>
+    <owner>UI Rethemed - Colonist Portrait</owner>
+    <what>the title's colour in the rename window</what>
+    <setting>renameTitleColour</setting>
+    <methods>
+      <li>Verse.Dialog_NamePawn:DoWindowContents</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+
+  <!-- Its tick for a colonist's title over the map, back before the wheel. -->
+  <UIRethemed.ColonistPortrait.RenameTickDef>
+    <defName>UIRethemedColonistPortrait_UsefulMarks_TitleOverMap</defName>
+    <icon>map-trifold</icon>
+    <tipTitleKey>UIRethemedColonistPortrait_UsefulMarks_TitleOverMap</tipTitleKey>
+    <tipKey>UIRethemedColonistPortrait_UsefulMarks_TitleOverMapTip</tipKey>
+    <isOn>UsefulMarks.PawnLabelCustomColors_WorldComponent.instance.ShouldToDrawMarkLabelInWorld(this)</isOn>
+    <turnOn>UsefulMarks.PawnLabelCustomColors_WorldComponent.instance.SetDrawMarkLabelInWorld(this, true)</turnOn>
+    <turnOff>UsefulMarks.PawnLabelCustomColors_WorldComponent.instance.SetDrawMarkLabelInWorld(this, false)</turnOff>
+  </UIRethemed.ColonistPortrait.RenameTickDef>
+
+  <!-- Its title over the map in the colour picked with the wheel, as the square that coloured it is gone,
+       and shown with one picked, even for a colonist Useful Marks had at no colour, which hid it. -->
+  <UIRethemed.ColonistPortrait.TitleColorFollowDef>
+    <defName>UIRethemedColonistPortrait_UsefulMarks_TitleColour</defName>
+    <color>UsefulMarks.LabelUtils:GetMarkLabelColorForPawn</color>
+    <shown>UsefulMarks.PawnLabelCustomColors_WorldComponent:ShouldToDrawMarkLabel</shown>
+  </UIRethemed.ColonistPortrait.TitleColorFollowDef>
+</Defs>

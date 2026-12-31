@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Pawn Control Forked (KyleMHB.BetterPawnControlForked): its schedule presets, as a row under the list
+  where it puts its own under the game's Schedule table, loaded only while it's active (LoadFolders.xml). As Better Pawn
+  Control's, calling what the mod's own row calls, for the pawns it hands its row (everyone of the colony's on the map who has a schedule), with its line to make the preset in use follow the default again.
+
+  The mod also patches the themed tab's drawing, to put its row in a strip across the window's foot.
+  That is taken off (the UIModOverrideDef below), so the row shows once, in the tab's look.
+-->
+<Defs>
+  <UIRethemed.Schedule.PresetSourceDef>
+    <defName>UIRethemedSchedule_BetterPawnControlForked</defName>
+    <label>Better Pawn Control Forked</label>
+    <captionKey>BPC.CurrentRestrictPolicy</captionKey>
+    <manageKey>BPC.Settings</manageKey>
+    <copyKey>BPC.CopySchedule</copyKey>
+    <pasteKey>BPC.PasteSchedule</pasteKey>
+    <followDefaultKey>BPC.FollowDefaultPreset</followDefaultKey>
+    <presets>BetterPawnControlForked.ScheduleManager.policies</presets>
+    <active>BetterPawnControlForked.ScheduleManager.GetActivePolicy()</active>
+    <name>BetterPawnControlForked.Policy.label</name>
+    <id>BetterPawnControlForked.Policy.id</id>
+    <pawns>BetterPawnControlForked.PawnCompatibility.HumanlikePolicyPawns(this)</pawns>
+    <pawnWhen>BetterPawnControlForked.PawnCompatibility.SupportsSchedule(this)</pawnWhen>
+    <!-- A policy removed: the one in use goes on everyone again, as the mod's row does as it draws. -->
+    <dirty>BetterPawnControlForked.ScheduleManager.DirtyPolicy</dirty>
+    <refresh>
+      <li>BetterPawnControlForked.ScheduleManager.LoadState(BetterPawnControlForked.ScheduleManager.links, pawns, BetterPawnControlForked.ScheduleManager.GetActivePolicy())</li>
+      <li>BetterPawnControlForked.ScheduleManager.DirtyPolicy = false</li>
+    </refresh>
+    <beforePick>
+      <li>BetterPawnControlForked.ScheduleManager.SaveCurrentState(pawns)</li>
+    </beforePick>
+    <load>
+      <li>BetterPawnControlForked.ScheduleManager.LoadState(BetterPawnControlForked.ScheduleManager.links, pawns, preset)</li>
+    </load>
+    <copy>
+      <li>BetterPawnControlForked.ScheduleManager.CopyToClipboard()</li>
+      <li>BetterPawnControlForked.ScheduleManager.showPaste = true</li>
+    </copy>
+    <canPaste>BetterPawnControlForked.ScheduleManager.showPaste</canPaste>
+    <paste>
+      <li>BetterPawnControlForked.ScheduleManager.PasteToActivePolicy()</li>
+    </paste>
+    <defaultPreset>BetterPawnControlForked.ScheduleManager.DefaultPreset</defaultPreset>
+    <followDefault>
+      <li>BetterPawnControlForked.ScheduleManager.ResetActivePresetToDefault(pawns)</li>
+    </followDefault>
+    <manage>BetterPawnControlForked.Dialog_ManagePolicies</manage>
+  </UIRethemed.Schedule.PresetSourceDef>
+
+  <!-- Its strip across the themed tab's foot, which would show the row a second time. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedSchedule_BetterPawnControlForked_Strip</defName>
+    <harmonyId>KyleMHB.BetterPawnControlForked</harmonyId>
+    <owner>UI Rethemed - Schedule</owner>
+    <what>the Schedule tab's presets</what>
+    <methods>
+      <li>UIRethemed.Schedule.ScheduleTab:Draw</li>
+    </methods>
+    <setting>scheduleTab</setting>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Perspective Shift asks before the pawn it controls puts an item into storage whose settings
+        leave the item's kind out, and offers to tick it. Gear dropped on such storage from the Gear
+        tab's interactive inventory puts the same question, in the mod's own words, rather than being
+        turned away. Yes ticks the kind and stores the item there.
+    -->
+    <UIRethemed.InspectorTabs.StorageAskDef>
+        <defName>PerspectiveShift_StorageNotPermitted</defName>
+        <mod>ferny.PerspectiveShift</mod>
+        <askKey>PS_StorageNotPermitted</askKey>
+    </UIRethemed.InspectorTabs.StorageAskDef>
+
+    <!--
+        Perspective Shift puts a pin on the need bars of the pawn you play as, and pinned needs show
+        on the screen while you play. The Needs tab draws its own rows, so it draws the pin itself, a
+        star at the end of each row, kept in the mod's own list. A need that draws itself (Vanilla
+        Cooking Expanded's food variety) gets the same star, with the mod's own pin turned off while
+        it draws, as the mod does for the needs on its own screen.
+    -->
+    <UIRethemed.InspectorTabs.NeedPinDef>
+        <defName>PerspectiveShift_NeedPins</defName>
+        <mod>ferny.PerspectiveShift</mod>
+        <pinned>PerspectiveShift.PerspectiveShiftMod.settings.pinnedNeeds</pinned>
+        <showFor>PerspectiveShift.State.IsAvatar</showFor>
+        <save>PerspectiveShift.PerspectiveShiftMod.settings.Write</save>
+        <quiet>PerspectiveShift.Avatar.DrawingAvatarNeeds</quiet>
+        <tipKey>UIRethemedInspectorTabs_PerspectiveShift_PinTip</tipKey>
+        <covers>
+            <li>PerspectiveShift.Need_DrawOnGUI_Patch</li>
+        </covers>
+    </UIRethemed.InspectorTabs.NeedPinDef>
+</Defs>

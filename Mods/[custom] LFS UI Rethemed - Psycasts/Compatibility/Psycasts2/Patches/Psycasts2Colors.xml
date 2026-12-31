@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Psycasts²' marks in the themed Psycasts tab keep Psycasts²' own colours (the style guide's §3 rule 7,
+  "another mod's mark keeps that mod's colour"), added to this mod's colours under a group of their own
+  so players pick them on its tab in Core's settings. Each default is the colour Psycasts² draws it in.
+  Psycasts2Hooks.xml names them by key.
+-->
+<Patch>
+  <Operation Class="PatchOperationInsert">
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedPsycasts_Theme"]/colors/li[key="chart"]</xpath>
+    <order>Append</order>
+    <value>
+      <li>
+        <key>psycasts2Level</key>
+        <label>level</label>
+        <description>A learned psycast's level. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>99E0FF</color>
+      </li>
+      <li>
+        <key>psycasts2LevelMax</key>
+        <label>top level</label>
+        <description>A psycast's level once it can't be raised further. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>FFD94D</color>
+      </li>
+      <li>
+        <key>psycasts2Invest</key>
+        <label>can raise</label>
+        <description>The plus on a psycast that a point can raise. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>33C752</color>
+      </li>
+      <li>
+        <key>psycasts2Fog</key>
+        <label>undiscovered</label>
+        <description>The question mark on a psycast not found yet. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>D1BD6B</color>
+      </li>
+      <li>
+        <key>psycasts2EmpoweredBy</key>
+        <label>empowers it</label>
+        <description>The ring round each psycast empowering the one under the mouse. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>4DFF73</color>
+      </li>
+      <li>
+        <key>psycasts2Empowers</key>
+        <label>it empowers</label>
+        <description>The ring round each psycast the one under the mouse empowers, while Ctrl is held. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>FFC740</color>
+      </li>
+      <li>
+        <key>psycasts2AutoStats</key>
+        <label>grown stats</label>
+        <description>What a stat has grown to by itself, beside its value. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>8CC7FF</color>
+      </li>
+      <li>
+        <key>psycasts2Spec</key>
+        <label>specialization points</label>
+        <description>The specializations button and its points. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>D9B859</color>
+      </li>
+      <li>
+        <key>psycasts2Tier</key>
+        <label>enlightenment</label>
+        <description>The enlightenment on the caster's name. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>73BFFF</color>
+      </li>
+      <li>
+        <key>psycasts2CardAccent</key>
+        <label>skill card</label>
+        <description>What the next level makes a skill card's stats, and what a click does. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>73BFFF</color>
+      </li>
+      <li>
+        <key>psycasts2CardMax</key>
+        <label>skill card at its top</label>
+        <description>A skill card's level once the skill is as high as it goes. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>D9B859</color>
+      </li>
+      <li>
+        <key>psycasts2CardGood</key>
+        <label>skill card gains</label>
+        <description>What the psycasts boosting a skill add to it on its card. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>66D966</color>
+      </li>
+      <li>
+        <key>psycasts2CardBad</key>
+        <label>skill card costs</label>
+        <description>A cost the next level raises on a skill card, and what stops it being learned or raised. From Psycasts².</description>
+        <group>Psycasts²</group>
+        <color>FF8080</color>
+      </li>
+    </value>
+  </Operation>
+</Patch>

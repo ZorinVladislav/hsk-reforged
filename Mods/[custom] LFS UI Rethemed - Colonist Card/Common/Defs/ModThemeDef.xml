@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Colonist Card's tab on UI Rethemed - Core's settings page. On it, players can give
+  the card colours of its own for any of the theme's colours (no <coreColors>, so all of them), and
+  pick the colours below, which say something at a glance: what a selection is to you (the slot's
+  outline, the title bar's cap and the kind tag), how a level stands (needs, health, mood, hit points
+  and the rest of the readouts and blocks) and a pawn's gender. They're fixed (RRGGBB), as they mean
+  the same under every palette, the theme's own accents by default. Under them, the patterns its title
+  bar and its slot wear, the theme's until picked. The mod reads them by <key> (CardColors in its
+  code), so another mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedColonistCard_Theme</defName>
+    <label>colonist card</label>
+    <description>The colonist card in the bottom-left corner, and the tab buttons on it.</description>
+    <mod>LazyFridayStudio.UIRethemed.ColonistCard</mod>
+    <icon>identification-card</icon>
+    <order>15</order>
+    <colors>
+      <li>
+        <key>own</key>
+        <label>yours</label>
+        <description>What's the colony's own: colonists, slaves, its animals, mechs, buildings and zones.</description>
+        <group>What it is to you</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>ally</key>
+        <label>ally</label>
+        <description>An ally's people and things.</description>
+        <group>What it is to you</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>hostile</key>
+        <label>hostile</label>
+        <description>Anything hostile to you: raiders, manhunters, an enemy's turrets.</description>
+        <group>What it is to you</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>neutral</key>
+        <label>neutral</label>
+        <description>Anything neutral or no one's: wild animals, items, a neutral faction's people.</description>
+        <group>What it is to you</group>
+        <color>8A8A8A</color>
+      </li>
+      <li>
+        <key>prisoner</key>
+        <label>prisoner</label>
+        <description>A prisoner of the colony: the title bar's cap runs from their faction's colour into this.</description>
+        <group>What it is to you</group>
+        <color>B8702C</color>
+      </li>
+      <li>
+        <key>slave</key>
+        <label>slave</label>
+        <description>A slave of the colony: the title bar's cap runs from the colony's colour into this.</description>
+        <group>What it is to you</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>good</key>
+        <label>good</label>
+        <description>A level that's fine, and what's going well: a need, health, mood, hit points, a crop's growth, a meal's freshness.</description>
+        <group>Levels</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>low</key>
+        <label>low</label>
+        <description>A level getting low, and what needs watching: a need under half, a minor break risk, a rotting meal, an illness being beaten.</description>
+        <group>Levels</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>bad</key>
+        <label>bad</label>
+        <description>A level in danger, and what's going wrong: a need nearly empty, a major break risk, a dying plant, an illness ahead of its immunity.</description>
+        <group>Levels</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>male</key>
+        <label>male</label>
+        <description>The gender tag of a male pawn.</description>
+        <group>Gender</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>female</key>
+        <label>female</label>
+        <description>The gender tag of a female pawn.</description>
+        <group>Gender</group>
+        <color>F4A6C8</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the card's title bar, fading out from the left, in the title bar's accent.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>slot</key>
+        <label>portrait slot</label>
+        <description>The pattern behind the portrait or icon in the card's slot, in the colour of what's selected to you.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vanilla Expanded Framework's animal art (Alpha Animals' and the other Vanilla Expanded animals'
+  big pictures), in XML alone. Loaded only while the framework is active (LoadFolders.xml). The
+  framework draws the picture over the game's card at the game's own places, from a patch on its
+  page drawing; the themed card has none of those places, so the details show it instead, on a card
+  of its own under the band, while they show the animal's description. Every name below is text, so
+  a rename in the framework is an XML fix here.
+
+  The framework's own stats for these animals (its AnimalStatExtension's statToAdd) come through the
+  game's stats list, so they're already on the card.
+-->
+<Defs>
+
+  <UIRethemed.InfoCard.CardArtDef>
+    <defName>UIRethemedInfoCard_VanillaExpandedFramework_AnimalArt</defName>
+    <mod>OskarPotocki.VanillaFactionsExpanded.Core</mod>
+    <extension>VEF.AnimalBehaviours.AnimalStatExtension</extension>
+    <show>VEF.AnimalBehaviours.AnimalStatExtension.showImageInInfoCard</show>
+    <image>VEF.AnimalBehaviours.AnimalStatExtension.ImageToShowInInfoCard</image>
+  </UIRethemed.InfoCard.CardArtDef>
+
+</Defs>

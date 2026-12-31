@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    The kinds of card for what isn't a pawn, each with the layout its card starts with under its
+    head. Players change a kind's layout, or turn the kind off, in the settings' "Card layouts"
+    page. The first kind by priority whose worker takes the selection is the one used, so a crop
+    goes ahead of any plant and a turret ahead of any building.
+
+    <parent> makes a kind one kind of another: a workbench, a bed or a drill is a kind of building.
+    The settings page lists it in its parent's menu rather than at the top, and the block picker
+    offers it its parent's blocks after its own, so a block made for buildings is a drill's too.
+    It still needs a priority above its parent's to be picked first.
+
+    With <head> the card's head is in the layout too (every kind here): its tags, and a pawn's
+    readouts, activity and status effects, are blocks, the first rows beside the portrait or icon
+    while they fit there, so a layout can hold anything or nothing. Without it the card draws the
+    head itself, and the layout goes under it (a kind covering pawns, <pawns>, under the pawn's head).
+
+    With <picture>true</picture> a kind's cards start with its picture at the top left, as a
+    creature's card has its portrait: only the body's here, whose picture is the portrait of who it
+    was. A thing's title already says what it is, so the rest start without, their rows running
+    the card's full width. Players turn it on or off for each kind, by the kind's eye.
+
+    A layout is rows down the card: <cells> with one to six blocks side by side (a block's
+    defName from CardBlockDefs.xml, or "Stat:" and any stat's defName), "*2" or "*3" after one for
+    a wider share of the row; or <splitter>true</splitter>, a rule, with an optional <title>.
+    <group>true</group> puts a row's blocks on one shared panel, with the rows next to it that
+    have it, rather than each on a face of its own; "!" after a block ("HitPoints*2!") leaves its
+    own face out anywhere, and <noBackground>true</noBackground> leaves a whole row's out, panel
+    and all. Blocks side by side with no faces have a faint line between them, and a row of them
+    sits from the left, each as wide as what it shows, the last taking the rest; <align>Fixed</align>
+    keeps a row's widths to its shares, <align>Left</align> lines up any row from the left.
+    "~" or "&gt;" after a block puts what it shows in the middle or at the right of its space.
+    A person's head is one grouped panel: its health across it (a mod's readouts beside it, only
+    while a mod adds one), then its tags and readouts four to a row, in fixed columns so they line
+    up; its status effects and activity sit under it on faces of their own, centred, and its needs
+    and skills on a panel at the foot. An animal's health, tags and readouts are one grouped panel,
+    its activity and status effects under it, centred, then its needs. Each reads as lines rather
+    than a stack of little cards.
+    A mod adds a kind with a def of its own and a UIRethemed.ColonistCard.CardKindWorker class.
+
+    The defaults follow RimHUD's lead: what you'd act on, nothing the title already says. A thing's material and kind are in its name, so they're blocks to add, not
+    defaults; what's worn or wielded starts with its quality beside whether it's deteriorating. Rows
+    are on grouped panels in fixed columns, so they line up down the card, and a readout with no
+    bar never runs the card's width alone, as its value would sit across the card from its name.
+    Every card but a person's ends with the game's info text (InfoText), mostly
+    under a rule, for what mods add: it leaves out every line a block on the card already shows.
+  -->
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Person</defName>
+    <label>person</label>
+    <description>Colonists and anyone else humanlike: prisoners, slaves, visitors, raiders. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.</description>
+    <icon>person</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Person</workerClass>
+    <pawns>true</pawns>
+    <head>true</head>
+    <priority>150</priority>
+    <order>1</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnHealth*3</li><li>PawnModReadouts</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnGender</li><li>PawnMood</li><li>PawnIdeoligion</li><li>PawnFaction</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnAge</li><li>PawnXenotype</li><li>PawnSchedule</li><li>PawnArea</li></cells></li>
+      <li><align>Fixed</align><cells><li>PawnStatusEffects~</li><li>PawnActivity~</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Needs*2</li><li>Skills*3</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Animal</defName>
+    <label>animal</label>
+    <description>Tame animals, yours or another faction's. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.</description>
+    <icon>paw-print</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Animal</workerClass>
+    <head>true</head>
+    <pawns>true</pawns>
+    <priority>150</priority>
+    <order>2</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnHealth</li><li>PawnGender</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnKind</li><li>PawnArea</li><li>PawnFaction</li><li>PawnModReadouts</li></cells></li>
+      <li><align>Fixed</align><cells><li>PawnActivity~</li><li>PawnStatusEffects~</li></cells></li>
+      <li><align>Fixed</align><cells><li>Needs~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <!-- Checked ahead of Animal. Its layout is the animal's with the rule above its needs rather than its info text. -->
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>WildAnimal</defName>
+    <label>wild animal</label>
+    <description>Animals that belong to no faction, manhunters too. Beside the portrait, then the card's width under it: the tags, readouts, activity and status effects are blocks like the rest.</description>
+    <icon>rabbit</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_WildAnimal</workerClass>
+    <head>true</head>
+    <pawns>true</pawns>
+    <priority>160</priority>
+    <order>3</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnHealth</li><li>PawnGender</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnKind</li><li>PawnArea</li><li>PawnFaction</li><li>PawnModReadouts</li></cells></li>
+      <li><align>Fixed</align><cells><li>PawnActivity~</li><li>PawnStatusEffects~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><align>Fixed</align><cells><li>Needs~</li></cells></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Crop</defName>
+    <label>crop</label>
+    <description>A plant sown by your colonists, or growing in a growing zone.</description>
+    <icon>grains</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Crop</workerClass>
+    <head>true</head>
+    <priority>100</priority>
+    <order>10</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>PlantGrowth*2</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PlantGrowthRate</li><li>PlantState</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PlantFertility</li><li>PlantLight</li><li>PlantTemperature</li></cells></li>
+      <li><splitter>true</splitter><title>Yield</title></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PlantYield~</li><li>PlantHarvest~</li></cells></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Plant</defName>
+    <label>wild plant or tree</label>
+    <description>Any other plant: grass, bushes, trees.</description>
+    <icon>tree</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Plant</workerClass>
+    <head>true</head>
+    <priority>90</priority>
+    <order>20</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints</li><li>PlantState</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PlantGrowth*2</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>PlantYield</li><li>PlantLifespan</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>GrowingZone</defName>
+    <things>false</things>
+    <label>growing zone</label>
+    <description>A growing zone, and how its crop is doing across it.</description>
+    <icon>plant</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_GrowingZone</workerClass>
+    <head>true</head>
+    <priority>80</priority>
+    <order>30</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>ZoneCrop</li><li>ZonePlanted</li><li>ZoneGrowth</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>ZoneMature</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>ZoneFertility</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>GrowingSeason*2~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>FishingZone</defName>
+    <things>false</things>
+    <label>fishing zone</label>
+    <description>A fishing zone, and how much fish is in its water.</description>
+    <icon>fish</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_FishingZone</workerClass>
+    <head>true</head>
+    <priority>80</priority>
+    <order>40</order>
+    <layout>
+      <li><cells><li>FishPopulation*2</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>FishStock*3</li><li>ZoneSize~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Stockpile</defName>
+    <things>false</things>
+    <label>stockpile</label>
+    <description>A stockpile zone, how full it is and what's in it.</description>
+    <icon>stack</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Stockpile</workerClass>
+    <head>true</head>
+    <priority>80</priority>
+    <order>50</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>StorageSpace*3</li><li>StoragePriority~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><align>Fixed</align><cells><li>StorageContents</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Storage</defName>
+    <label>storage building</label>
+    <description>A shelf or any other building that stores things, how full it is and what's in it.</description>
+    <icon>archive</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Storage</workerClass>
+    <parent>Building</parent>
+    <head>true</head>
+    <priority>70</priority>
+    <order>60</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>StorageSpace*3</li><li>StoragePriority~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><group>true</group><align>Fixed</align><cells><li>StorageContents</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>RangedWeapon</defName>
+    <label>ranged weapon</label>
+    <description>A gun, bow or any other ranged weapon lying about.</description>
+    <icon>crosshair</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_RangedWeapon</workerClass>
+    <head>true</head>
+    <priority>60</priority>
+    <order>70</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>StackValue~</li></cells></li>
+      <li><cells><li>Quality</li><li>Deteriorating</li></cells></li>
+      <li><splitter>true</splitter><title>Combat</title></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WeaponArmorPen*2</li><li>WeaponDps</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WeaponRange*2</li><li>WeaponTiming</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WeaponAccuracy~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>MeleeWeapon</defName>
+    <label>melee weapon</label>
+    <description>A blade, club or any other melee weapon lying about.</description>
+    <icon>sword</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_MeleeWeapon</workerClass>
+    <head>true</head>
+    <priority>60</priority>
+    <order>80</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*2</li><li>StackValue</li></cells></li>
+      <li><cells><li>Quality</li><li>Deteriorating</li></cells></li>
+      <li><splitter>true</splitter><title>Combat</title></li>
+      <li><group>true</group><align>Fixed</align><cells><li>MeleeDps</li><li>MeleeArmorPen</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Apparel</defName>
+    <label>apparel</label>
+    <description>Clothes, armor and anything else to wear.</description>
+    <icon>t-shirt</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Apparel</workerClass>
+    <head>true</head>
+    <priority>60</priority>
+    <order>90</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>ApparelCondition*2</li><li>StackValue</li></cells></li>
+      <li><align>Fixed</align><cells><li>Quality</li><li>Deteriorating</li></cells></li>
+      <li><splitter>true</splitter><title>Protection</title></li>
+      <li><group>true</group><align>Fixed</align><cells><li>ArmorSharp</li><li>ArmorBlunt</li><li>ArmorHeat</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Insulation</li><li>WearableBy</li><li>ApparelLayers</li><li>ApparelCoverage</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Medicine</defName>
+    <label>medicine or drug</label>
+    <description>Medicine, and drugs from beer to luciferium.</description>
+    <icon>first-aid</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Medicine</workerClass>
+    <head>true</head>
+    <priority>55</priority>
+    <order>100</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>StackValue</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Freshness</li><li>Deteriorating</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Stat:MedicalPotency</li><li>Stat:MedicalQualityMax</li><li>Addiction*2</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Food</defName>
+    <label>food</label>
+    <description>Meals, raw food and anything else that feeds.</description>
+    <icon>bowl-food</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Food</workerClass>
+    <head>true</head>
+    <priority>50</priority>
+    <order>110</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>StackValue</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Freshness</li><li>Deteriorating</li></cells></li>
+      <li><align>Fixed</align><cells><li>Nutrition</li><li>FoodPoison</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Turret</defName>
+    <label>turret</label>
+    <description>A turret, and its gun.</description>
+    <icon>crosshair-simple</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Turret</workerClass>
+    <parent>Building</parent>
+    <head>true</head>
+    <priority>70</priority>
+    <order>120</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>Power~</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>GridExcess</li><li>Fuel</li></cells></li>
+      <li><splitter>true</splitter><title>Gun</title></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WeaponDps</li><li>WeaponArmorPen*3</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WeaponRange*3</li><li>WeaponTiming</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WeaponAccuracy</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Workbench</defName>
+    <label>workbench</label>
+    <description>A bench that takes bills: crafting spots, stoves, smithies, butcher's tables, drug labs.</description>
+    <icon>hammer</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Workbench</workerClass>
+    <parent>Building</parent>
+    <head>true</head>
+    <priority>30</priority>
+    <order>125</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>Power</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WorkSpeed*3</li><li>Fuel</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>WorkSpeedModifiers</li></cells></li>
+      <li><splitter>true</splitter><title>Work</title></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Bills~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>ResearchBench</defName>
+    <label>research bench</label>
+    <description>A research bench, simple or hi-tech.</description>
+    <icon>flask</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_ResearchBench</workerClass>
+    <parent>Building</parent>
+    <head>true</head>
+    <priority>30</priority>
+    <order>126</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>Power</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>ResearchSpeed</li><li>ResearchProject*2</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>ResearchSpeedModifiers</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Bed</defName>
+    <label>bed</label>
+    <description>A bed or sleeping spot, a person's or an animal's, and the room it's in.</description>
+    <icon>bed</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Bed</workerClass>
+    <parent>Building</parent>
+    <head>true</head>
+    <priority>30</priority>
+    <order>127</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>Quality</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Room*3</li><li>BedFor</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>BedOwners~</li><li>Stat:BedRestEffectiveness~</li><li>Stat:Comfort~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Drill</defName>
+    <label>deep drill</label>
+    <description>A deep drill, what it brings up from below and how far it is to the next portion.</description>
+    <icon>shovel</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Drill</workerClass>
+    <parent>Building</parent>
+    <head>true</head>
+    <priority>30</priority>
+    <order>128</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>Power</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>DrillResource</li><li>DrillProgress</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Building</defName>
+    <label>building</label>
+    <description>Any other building: furniture, art, power, walls.</description>
+    <icon>buildings</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Building</workerClass>
+    <head>true</head>
+    <priority>20</priority>
+    <order>130</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*2</li><li>Power</li><li>Fuel</li><li>Battery</li><li>Stat:Comfort</li></cells></li>
+      <li><cells><li>Quality</li><li>Stat:Beauty</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Corpse</defName>
+    <label>body</label>
+    <description>A person's or an animal's body, with the portrait of who it was. Beside the portrait, then the card's width under it.</description>
+    <icon>skull</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Corpse</workerClass>
+    <head>true</head>
+    <picture>true</picture>
+    <priority>45</priority>
+    <order>135</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>PawnGender</li><li>PawnAge</li><li>PawnXenotype</li><li>PawnKind</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints</li><li>StackValue</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Freshness</li><li>Deteriorating</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Item</defName>
+    <label>item</label>
+    <description>Any other item: resources, materials, bodies, artifacts.</description>
+    <icon>package</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Item</workerClass>
+    <head>true</head>
+    <priority>10</priority>
+    <order>140</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>HitPoints*3</li><li>StackValue</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Freshness*3</li><li>StackCount</li><li>Stat:Mass</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>Settlement</defName>
+    <things>false</things>
+    <label>settlement</label>
+    <description>A settlement on the world map, yours or another faction's.</description>
+    <icon>flag</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_Settlement</workerClass>
+    <head>true</head>
+    <priority>50</priority>
+    <order>150</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>Faction*2</li><li>FactionType</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Biome~</li><li>TileTemperature~</li><li>Distance~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>WorldObject</defName>
+    <things>false</things>
+    <label>world site</label>
+    <description>Any other site on the world map: caravans, camps, quest sites.</description>
+    <icon>map-trifold</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_WorldObject</workerClass>
+    <head>true</head>
+    <priority>10</priority>
+    <order>160</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>Faction~</li><li>Distance~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+
+  <UIRethemed.ColonistCard.CardKindDef>
+    <defName>WorldTile</defName>
+    <things>false</things>
+    <label>world tile</label>
+    <description>A tile on the world map with nothing on it selected.</description>
+    <icon>globe-hemisphere-west</icon>
+    <workerClass>UIRethemed.ColonistCard.KindWorker_WorldTile</workerClass>
+    <head>true</head>
+    <priority>10</priority>
+    <order>170</order>
+    <layout>
+      <li><group>true</group><align>Fixed</align><cells><li>Biome</li><li>TileTemperature</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Elevation</li><li>Rainfall</li><li>Pollution</li></cells></li>
+      <li><group>true</group><align>Fixed</align><cells><li>Terrain~</li><li>Distance~</li><li>MovementDifficulty~</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>TileFeatures</li></cells></li>
+      <li><splitter>true</splitter></li>
+      <li><cells><li>InfoText</li></cells></li>
+    </layout>
+  </UIRethemed.ColonistCard.CardKindDef>
+</Defs>

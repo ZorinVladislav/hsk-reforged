@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Schedule's tab on UI Rethemed - Core's settings page. On it, players can give the
+  Schedule tab colours of its own for any of the theme's colours (no <coreColors>, so all of them),
+  pick the colours below, and give the parts under <patterns> a pattern of their own.
+
+  Each activity (anything, work, recreation, sleep, meditate, a mod's own) wears the colour the game
+  gives it, and each area its own, as the style guide's §3 rule 6 asks, so those aren't here.
+
+  The colours here say something at a glance (night or day, the time it is, what's happening on the
+  map), so they're the mod's own, never the theme's: RRGGBB, so no palette turns night into day,
+  until a player picks one here. The mod reads them by <key> (TimeStrip and ScheduleConditionDef in
+  its code), so another mod can patch a default, or add a colour for a condition of its own.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedSchedule_Theme</defName>
+    <label>schedule</label>
+    <description>The Schedule tab: its title bar, its activities and its colonists' hours and areas, and the colours of the time of day.</description>
+    <mod>LazyFridayStudio.UIRethemed.Schedule</mod>
+    <icon>clock</icon>
+    <order>35</order>
+    <colors>
+      <li>
+        <key>now</key>
+        <label>the time it is</label>
+        <description>The line through the bar of day and night and down every colonist's hours at the time it is.</description>
+        <group>Time of day</group>
+        <color>FFFFFF</color>
+      </li>
+      <li>
+        <key>night</key>
+        <label>night</label>
+        <description>The bar of day and night, over the hours the sun is down.</description>
+        <group>Time of day</group>
+        <color>141A2E</color>
+      </li>
+      <li>
+        <key>twilight</key>
+        <label>twilight</label>
+        <description>The bar of day and night, as the sun rises and sets.</description>
+        <group>Time of day</group>
+        <color>C4763E</color>
+      </li>
+      <li>
+        <key>day</key>
+        <label>day</label>
+        <description>The bar of day and night, over the hours of full daylight.</description>
+        <group>Time of day</group>
+        <color>7FB2DA</color>
+      </li>
+      <li>
+        <key>solarFlare</key>
+        <label>solar flare</label>
+        <description>The hours a solar flare will last, on the bar of day and night.</description>
+        <group>On the map</group>
+        <color>F2B84B</color>
+      </li>
+      <li>
+        <key>eclipse</key>
+        <label>eclipse</label>
+        <description>The hours an eclipse or an unnatural darkness will last, on the bar of day and night.</description>
+        <group>On the map</group>
+        <color>120F24</color>
+      </li>
+      <li>
+        <key>toxicFallout</key>
+        <label>toxic fallout</label>
+        <description>The hours toxic fallout or a noxious haze will last, on the bar of day and night.</description>
+        <group>On the map</group>
+        <color>6FAF3A</color>
+      </li>
+      <li>
+        <key>volcanicWinter</key>
+        <label>volcanic winter</label>
+        <description>The hours a volcanic winter will last, on the bar of day and night.</description>
+        <group>On the map</group>
+        <color>8C8F96</color>
+      </li>
+      <li>
+        <key>delete</key>
+        <label>delete</label>
+        <description>The Delete button on a template of your own: red whatever the theme, as it can't be undone.</description>
+        <group>Buttons</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>reset</key>
+        <label>reset</label>
+        <description>The Reset button on a template that came with a mod: yellow whatever the theme, as it puts back what you changed.</description>
+        <group>Buttons</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>aurora</key>
+        <label>aurora</label>
+        <description>The hours an aurora will last, on the bar of day and night.</description>
+        <group>On the map</group>
+        <color>5FE0B5</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. The mod reads them by <key>
+         (ScheduleWidgets.TitleBarPattern, TemplatesPattern and SlotsPattern in its code). -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Schedule tab's title bar.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>templates</key>
+        <label>templates</label>
+        <description>The pattern on the title bars of a template's window and the template editor. A template's icon sits in a plain well, with none.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>slots</key>
+        <label>portraits</label>
+        <description>The pattern behind each colonist's portrait in the table.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

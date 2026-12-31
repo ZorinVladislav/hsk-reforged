@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Spellbook takes the commands stored in its book off the gizmo grid's list and adds its own button.
+       Every row of the layout is drawn by the game's grid, so each was handed to it as a whole selection,
+       and every line after the first showed the first's gizmos again. It changes the selection's list once
+       instead, before the layout. Loaded only while Spellbook is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.GridListDef>
+    <defName>UIRethemedGizmos_SpellbookGridList</defName>
+    <packageId>MRK.spellbook</packageId>
+  </UIRethemed.Gizmos.GridListDef>
+
+</Defs>

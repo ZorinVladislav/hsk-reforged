@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Each colonist's Compositable Loadouts state shows at the top of the overview; clicking it picks
+        another, as the mod's Assign tab column does, "Default" (no state) first. The menu also opens the
+        mod's loadout editor for the colonist, its tag editor and its state editor: the two buttons the
+        mod adds to vanilla's Gear tab, and the one over its Assign tab column. Only colonists the mod
+        gives a loadout to have the card.
+    -->
+    <UIRethemed.InspectorTabs.GearPolicyDef>
+        <defName>CompositableLoadouts_State</defName>
+        <label>loadout state</label>
+        <mod>Wiri.compositableloadouts</mod>
+        <when>Inventory.Utility.IsValidLoadoutHolder</when>
+        <current>Inventory.Utility.GetActiveState</current>
+        <choices>Inventory.LoadoutManager.States</choices>
+        <assign>Inventory.Utility.SetActiveState</assign>
+        <choiceLabel>name</choiceLabel>
+        <noneLabelKey>CompositableLoadouts.DefaultStateName</noneLabelKey>
+        <menu>
+            <li>
+                <labelKey>CompositableLoadouts.EditXLoadout</labelKey>
+                <action>Inventory.Dialog_LoadoutEditor</action>
+            </li>
+            <li>
+                <labelKey>CompositableLoadouts.EditOrCreateTags</labelKey>
+                <action>Inventory.Dialog_TagEditor</action>
+            </li>
+            <li>
+                <labelKey>CompositableLoadouts.ModifyStates</labelKey>
+                <action>Inventory.Dialog_LoadoutStateEditor</action>
+                <given>Inventory.LoadoutManager.States</given>
+            </li>
+        </menu>
+    </UIRethemed.InspectorTabs.GearPolicyDef>
+</Defs>

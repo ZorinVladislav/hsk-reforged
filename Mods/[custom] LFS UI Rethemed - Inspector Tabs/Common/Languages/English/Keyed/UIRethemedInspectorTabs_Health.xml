@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Health_Care>Care</UIRethemedInspectorTabs_Health_Care>
+  <UIRethemedInspectorTabs_Health_Capacities>Capacities</UIRethemedInspectorTabs_Health_Capacities>
+  <UIRethemedInspectorTabs_Health_Body>Body</UIRethemedInspectorTabs_Health_Body>
+  <UIRethemedInspectorTabs_Health_Current>Current</UIRethemedInspectorTabs_Health_Current>
+  <UIRethemedInspectorTabs_Health_Level>Level</UIRethemedInspectorTabs_Health_Level>
+  <UIRethemedInspectorTabs_Health_On>On</UIRethemedInspectorTabs_Health_On>
+  <UIRethemedInspectorTabs_Health_Off>Off</UIRethemedInspectorTabs_Health_Off>
+  <UIRethemedInspectorTabs_Health_ClickToChange>Click to change.</UIRethemedInspectorTabs_Health_ClickToChange>
+  <UIRethemedInspectorTabs_Health_MedicineOrWorse>{0} or worse</UIRethemedInspectorTabs_Health_MedicineOrWorse>
+  <UIRethemedInspectorTabs_Health_ClickToToggle>Click to turn on or off.</UIRethemedInspectorTabs_Health_ClickToToggle>
+  <UIRethemedInspectorTabs_Health_CannotDoctor>Incapable of doctoring</UIRethemedInspectorTabs_Health_CannotDoctor>
+  <UIRethemedInspectorTabs_Health_DoctorOff>Doctoring is off</UIRethemedInspectorTabs_Health_DoctorOff>
+  <UIRethemedInspectorTabs_Health_DoctorOffDetail>Enable doctoring in the work tab, or self-tending will not happen.</UIRethemedInspectorTabs_Health_DoctorOffDetail>
+  <UIRethemedInspectorTabs_Health_SelfTendQuality>Self-tend quality</UIRethemedInspectorTabs_Health_SelfTendQuality>
+  <UIRethemedInspectorTabs_Health_PainSources>Sources</UIRethemedInspectorTabs_Health_PainSources>
+  <UIRethemedInspectorTabs_Health_PainShockNote>Pain past the pain shock threshold makes the pawn collapse.</UIRethemedInspectorTabs_Health_PainShockNote>
+  <UIRethemedInspectorTabs_Health_Severity>Severity</UIRethemedInspectorTabs_Health_Severity>
+  <UIRethemedInspectorTabs_Health_SeverityChange>Severity change</UIRethemedInspectorTabs_Health_SeverityChange>
+  <UIRethemedInspectorTabs_Health_ImmunityGain>Immunity gain</UIRethemedInspectorTabs_Health_ImmunityGain>
+  <UIRethemedInspectorTabs_Health_PerDay>{0}/day</UIRethemedInspectorTabs_Health_PerDay>
+  <UIRethemedInspectorTabs_Health_Prognosis>Prognosis</UIRethemedInspectorTabs_Health_Prognosis>
+  <UIRethemedInspectorTabs_Health_Tending>Tending</UIRethemedInspectorTabs_Health_Tending>
+  <UIRethemedInspectorTabs_Health_TendedQuality>Tended ({0})</UIRethemedInspectorTabs_Health_TendedQuality>
+  <UIRethemedInspectorTabs_Health_Untended>Untended</UIRethemedInspectorTabs_Health_Untended>
+  <UIRethemedInspectorTabs_Health_TendWearsOff>Tending wears off in</UIRethemedInspectorTabs_Health_TendWearsOff>
+  <UIRethemedInspectorTabs_Health_ImmuneIn>Immune in</UIRethemedInspectorTabs_Health_ImmuneIn>
+  <UIRethemedInspectorTabs_Health_DeathIn>Death in</UIRethemedInspectorTabs_Health_DeathIn>
+  <UIRethemedInspectorTabs_Health_GoneIn>Gone in</UIRethemedInspectorTabs_Health_GoneIn>
+  <UIRethemedInspectorTabs_Health_PeakSeverity>Peak severity</UIRethemedInspectorTabs_Health_PeakSeverity>
+  <UIRethemedInspectorTabs_Health_Outcome_Survive>Will survive</UIRethemedInspectorTabs_Health_Outcome_Survive>
+  <UIRethemedInspectorTabs_Health_Outcome_WillRecover>Will recover</UIRethemedInspectorTabs_Health_Outcome_WillRecover>
+  <UIRethemedInspectorTabs_Health_Outcome_Close>Close call</UIRethemedInspectorTabs_Health_Outcome_Close>
+  <UIRethemedInspectorTabs_Health_Outcome_Fatal>Fatal at this rate</UIRethemedInspectorTabs_Health_Outcome_Fatal>
+  <UIRethemedInspectorTabs_Health_Outcome_Recovering>Recovering</UIRethemedInspectorTabs_Health_Outcome_Recovering>
+  <UIRethemedInspectorTabs_Health_Outcome_Stable>Stable</UIRethemedInspectorTabs_Health_Outcome_Stable>
+  <UIRethemedInspectorTabs_Health_Row_ImmuneIn>immune in {0}</UIRethemedInspectorTabs_Health_Row_ImmuneIn>
+  <UIRethemedInspectorTabs_Health_Row_DeathIn>death in {0}</UIRethemedInspectorTabs_Health_Row_DeathIn>
+  <UIRethemedInspectorTabs_Health_Row_GoneIn>gone in {0}</UIRethemedInspectorTabs_Health_Row_GoneIn>
+  <UIRethemedInspectorTabs_Health_Row_NeedsTending>needs tending</UIRethemedInspectorTabs_Health_Row_NeedsTending>
+  <UIRethemedInspectorTabs_Health_Row_KeepTended>keep tended</UIRethemedInspectorTabs_Health_Row_KeepTended>
+  <UIRethemedInspectorTabs_Health_NeedsTending>Needs tending</UIRethemedInspectorTabs_Health_NeedsTending>
+  <UIRethemedInspectorTabs_Health_NeedsTendingDetail>It can be tended now. Good tending slows or reverses the severity.</UIRethemedInspectorTabs_Health_NeedsTendingDetail>
+  <UIRethemedInspectorTabs_Health_KeepTended>Keep it tended</UIRethemedInspectorTabs_Health_KeepTended>
+  <UIRethemedInspectorTabs_Health_KeepTendedDetail>Without tending it would become fatal before immunity is reached.</UIRethemedInspectorTabs_Health_KeepTendedDetail>
+  <UIRethemedInspectorTabs_Health_Assumption>Projected from the current immunity gain and severity change, assuming the current tending is kept up.</UIRethemedInspectorTabs_Health_Assumption>
+  <UIRethemedInspectorTabs_Health_Instances>Instances</UIRethemedInspectorTabs_Health_Instances>
+  <UIRethemedInspectorTabs_Health_ViewInLog>Click to see what caused it in the combat log.</UIRethemedInspectorTabs_Health_ViewInLog>
+  <UIRethemedInspectorTabs_Health_RightClickForCare>Right-click to set its care.</UIRethemedInspectorTabs_Health_RightClickForCare>
+  <UIRethemedInspectorTabs_Health_Part>Body part</UIRethemedInspectorTabs_Health_Part>
+  <UIRethemedInspectorTabs_Health_PartHealth>Health</UIRethemedInspectorTabs_Health_PartHealth>
+  <UIRethemedInspectorTabs_Health_Coverage>Coverage</UIRethemedInspectorTabs_Health_Coverage>
+  <UIRethemedInspectorTabs_Health_Conditions>Conditions</UIRethemedInspectorTabs_Health_Conditions>
+  <UIRethemedInspectorTabs_Health_Compact>Compact conditions</UIRethemedInspectorTabs_Health_Compact>
+  <UIRethemedInspectorTabs_Health_CompactTip>Each body part's name sits in a column beside its conditions, with no heading over them, so more fit before the list scrolls.</UIRethemedInspectorTabs_Health_CompactTip>
+  <UIRethemedInspectorTabs_Health_HoverUnfold>Open on hover</UIRethemedInspectorTabs_Health_HoverUnfold>
+  <UIRethemedInspectorTabs_Health_HoverUnfoldTip>A folded body part opens while the mouse is on it and folds again when the mouse leaves. Click its name to keep it open.</UIRethemedInspectorTabs_Health_HoverUnfoldTip>
+  <UIRethemedInspectorTabs_Health_ConditionIcons>Condition icons</UIRethemedInspectorTabs_Health_ConditionIcons>
+  <UIRethemedInspectorTabs_Health_ConditionIconsTip>Each condition starts with an icon on a square in the colour of how it stands. Untick for a quieter list that starts with the names.</UIRethemedInspectorTabs_Health_ConditionIconsTip>
+  <UIRethemedInspectorTabs_Health_PartIcons>Body part icons</UIRethemedInspectorTabs_Health_PartIcons>
+  <UIRethemedInspectorTabs_Health_PartIconsTip>Each body part starts with an icon on a square in the colour of its health. Untick for parts that start with their names.</UIRethemedInspectorTabs_Health_PartIconsTip>
+  <UIRethemedInspectorTabs_Health_GroupScars>Group scars</UIRethemedInspectorTabs_Health_GroupScars>
+  <UIRethemedInspectorTabs_Health_GroupScarsTip>A body part's old scars share one line, each listed on its card. New wounds keep lines of their own.</UIRethemedInspectorTabs_Health_GroupScarsTip>
+  <UIRethemedInspectorTabs_Health_Scars>Scars</UIRethemedInspectorTabs_Health_Scars>
+  <UIRethemedInspectorTabs_Health_WarningsOnTop>Warnings on top</UIRethemedInspectorTabs_Health_WarningsOnTop>
+  <UIRethemedInspectorTabs_Health_WarningsOnTopTip>The red strips for bleeding and other deadly conditions sit over the conditions. Untick for under them.</UIRethemedInspectorTabs_Health_WarningsOnTopTip>
+  <UIRethemedInspectorTabs_Health_DeathWarnings>Death warnings</UIRethemedInspectorTabs_Health_DeathWarnings>
+  <UIRethemedInspectorTabs_Health_DeathWarningsHint>A red strip shows for each while it will kill them if nothing changes.</UIRethemedInspectorTabs_Health_DeathWarningsHint>
+  <UIRethemedInspectorTabs_Health_RisingAssumption>If it keeps rising as fast as it has lately.</UIRethemedInspectorTabs_Health_RisingAssumption>
+  <UIRethemedInspectorTabs_Health_PartHealthBars>Body part health bars</UIRethemedInspectorTabs_Health_PartHealthBars>
+  <UIRethemedInspectorTabs_Health_PartHealthBarsTip>Each body part's heading in the conditions shows its health as a bar. Untick to leave the bar out; the part's icon and its card still show how it stands.</UIRethemedInspectorTabs_Health_PartHealthBarsTip>
+  <UIRethemedInspectorTabs_Health_PartHealthNumbers>Body part health numbers</UIRethemedInspectorTabs_Health_PartHealthNumbers>
+  <UIRethemedInspectorTabs_Health_PartHealthNumbersTip>Each body part's heading in the conditions shows its health as numbers, such as 14 / 27. Untick to leave them out; the part's card still has them.</UIRethemedInspectorTabs_Health_PartHealthNumbersTip>
+  <UIRethemedInspectorTabs_Health_FoldAll>Fold every part</UIRethemedInspectorTabs_Health_FoldAll>
+  <UIRethemedInspectorTabs_Health_OpenAll>Open every part</UIRethemedInspectorTabs_Health_OpenAll>
+  <UIRethemedInspectorTabs_Health_BloodLoss>Blood loss</UIRethemedInspectorTabs_Health_BloodLoss>
+  <UIRethemedInspectorTabs_Health_BleedSources>Bleeding from</UIRethemedInspectorTabs_Health_BleedSources>
+  <UIRethemedInspectorTabs_Health_AddOperation>Add operation</UIRethemedInspectorTabs_Health_AddOperation>
+  <UIRethemedInspectorTabs_Health_OperationsFull>No more than {0} operations can be queued.</UIRethemedInspectorTabs_Health_OperationsFull>
+  <UIRethemedInspectorTabs_Health_NoOperations>No operations queued.</UIRethemedInspectorTabs_Health_NoOperations>
+  <UIRethemedInspectorTabs_Health_Unavailable>Unavailable</UIRethemedInspectorTabs_Health_Unavailable>
+  <UIRethemedInspectorTabs_Health_Suspended>Suspended</UIRethemedInspectorTabs_Health_Suspended>
+  <UIRethemedInspectorTabs_Health_Queued>Queued</UIRethemedInspectorTabs_Health_Queued>
+  <UIRethemedInspectorTabs_Health_Requires>Requires</UIRethemedInspectorTabs_Health_Requires>
+  <UIRethemedInspectorTabs_Health_Work>Work</UIRethemedInspectorTabs_Health_Work>
+  <UIRethemedInspectorTabs_Health_Skills>Skills</UIRethemedInspectorTabs_Health_Skills>
+  <UIRethemedInspectorTabs_Health_Effects>Effects</UIRethemedInspectorTabs_Health_Effects>
+  <UIRethemedInspectorTabs_Health_ClickToQueue>Click to queue this operation.</UIRethemedInspectorTabs_Health_ClickToQueue>
+  <UIRethemedInspectorTabs_Health_Permanent>permanent</UIRethemedInspectorTabs_Health_Permanent>
+  <UIRethemedInspectorTabs_Health_MedicineDefaultsTip>Set the medicine each kind of pawn gets by default.</UIRethemedInspectorTabs_Health_MedicineDefaultsTip>
+  <UIRethemedInspectorTabs_Health_HealedIn>Healed in {0}</UIRethemedInspectorTabs_Health_HealedIn>
+  <UIRethemedInspectorTabs_Health_DiesIn>Dies in {0}</UIRethemedInspectorTabs_Health_DiesIn>
+  <UIRethemedInspectorTabs_Health_Dying>Dying</UIRethemedInspectorTabs_Health_Dying>
+  <UIRethemedInspectorTabs_Health_DyingFrom>Dies from, unless treated</UIRethemedInspectorTabs_Health_DyingFrom>
+  <UIRethemedInspectorTabs_Health_HealedOtherwise>Wounds otherwise healed in {0}</UIRethemedInspectorTabs_Health_HealedOtherwise>
+  <UIRethemedInspectorTabs_Health_HealsIn>Heals in</UIRethemedInspectorTabs_Health_HealsIn>
+  <UIRethemedInspectorTabs_Health_BleedingStops>Stops bleeding by itself in</UIRethemedInspectorTabs_Health_BleedingStops>
+  <UIRethemedInspectorTabs_Health_Recovery>Recovery</UIRethemedInspectorTabs_Health_Recovery>
+  <UIRethemedInspectorTabs_Health_RecoveryNote>The game heals one wound at a time, picked at random, so these times are what to expect rather than exact.</UIRethemedInspectorTabs_Health_RecoveryNote>
+  <UIRethemedInspectorTabs_Health_StarvingNoHealing>Starving: wounds don't heal</UIRethemedInspectorTabs_Health_StarvingNoHealing>
+  <UIRethemedInspectorTabs_Health_HealingSpeed>Healing a day</UIRethemedInspectorTabs_Health_HealingSpeed>
+  <UIRethemedInspectorTabs_Health_ToHeal>Damage to heal</UIRethemedInspectorTabs_Health_ToHeal>
+  <UIRethemedInspectorTabs_Health_HealBase>Base</UIRethemedInspectorTabs_Health_HealBase>
+  <UIRethemedInspectorTabs_Health_HealLying>Lying down</UIRethemedInspectorTabs_Health_HealLying>
+  <UIRethemedInspectorTabs_Health_NotLying>standing</UIRethemedInspectorTabs_Health_NotLying>
+  <UIRethemedInspectorTabs_Health_HealBed>Bed</UIRethemedInspectorTabs_Health_HealBed>
+  <UIRethemedInspectorTabs_Health_NoBed>none</UIRethemedInspectorTabs_Health_NoBed>
+  <UIRethemedInspectorTabs_Health_HealConditions>Conditions</UIRethemedInspectorTabs_Health_HealConditions>
+  <UIRethemedInspectorTabs_Health_HealBodySize>Body size</UIRethemedInspectorTabs_Health_HealBodySize>
+  <UIRethemedInspectorTabs_Health_HealNatural>Natural healing</UIRethemedInspectorTabs_Health_HealNatural>
+  <UIRethemedInspectorTabs_Health_NothingTended>nothing tended</UIRethemedInspectorTabs_Health_NothingTended>
+  <UIRethemedInspectorTabs_Health_HealRegeneration>Regeneration</UIRethemedInspectorTabs_Health_HealRegeneration>
+  <UIRethemedInspectorTabs_Health_TendNeeded>Tend quality needed</UIRethemedInspectorTabs_Health_TendNeeded>
+  <UIRethemedInspectorTabs_Health_TendNotEnough>no tending is enough</UIRethemedInspectorTabs_Health_TendNotEnough>
+  <UIRethemedInspectorTabs_Health_Replaces>replaces {0}</UIRethemedInspectorTabs_Health_Replaces>
+  <UIRethemedInspectorTabs_Health_ClashGone>"{0}" takes this body part first</UIRethemedInspectorTabs_Health_ClashGone>
+  <UIRethemedInspectorTabs_Health_ClashSame>"{0}" already puts a part here</UIRethemedInspectorTabs_Health_ClashSame>
+  <UIRethemedInspectorTabs_Health_ClashBillTip>Drag this operation above the one it clashes with, or remove one of them.</UIRethemedInspectorTabs_Health_ClashBillTip>
+  <UIRethemedInspectorTabs_Health_ClashOptionTip>It can still be queued, but by its turn the earlier operation will have changed this body part.</UIRethemedInspectorTabs_Health_ClashOptionTip>
+  <UIRethemedInspectorTabs_Health_Kills>This kills {0}</UIRethemedInspectorTabs_Health_Kills>
+  <UIRethemedInspectorTabs_Health_DiesHere>Dies here: the operations below won't be done</UIRethemedInspectorTabs_Health_DiesHere>
+  <UIRethemedInspectorTabs_Health_DiesHereTip>The operation above kills the patient, so nothing queued after it will happen.</UIRethemedInspectorTabs_Health_DiesHereTip>
+  <UIRethemedInspectorTabs_Health_DragToReorder>Drag to move this operation.</UIRethemedInspectorTabs_Health_DragToReorder>
+  <UIRethemedInspectorTabs_Health_BackToQueue>Back to the queued operations.</UIRethemedInspectorTabs_Health_BackToQueue>
+  <UIRethemedInspectorTabs_Health_SearchOperations>Search operations</UIRethemedInspectorTabs_Health_SearchOperations>
+  <UIRethemedInspectorTabs_Health_Found>{0} found</UIRethemedInspectorTabs_Health_Found>
+  <UIRethemedInspectorTabs_Health_NoOperationsFound>No operations match.</UIRethemedInspectorTabs_Health_NoOperationsFound>
+  <UIRethemedInspectorTabs_Health_FilterPart>Body part</UIRethemedInspectorTabs_Health_FilterPart>
+  <UIRethemedInspectorTabs_Health_FilterPartTip>Show only the operations on the body parts ticked here, as many as you like.</UIRethemedInspectorTabs_Health_FilterPartTip>
+  <UIRethemedInspectorTabs_Health_AllParts>All body parts</UIRethemedInspectorTabs_Health_AllParts>
+  <UIRethemedInspectorTabs_Health_FilterMod>Mod</UIRethemedInspectorTabs_Health_FilterMod>
+  <UIRethemedInspectorTabs_Health_FilterModTip>Show only the operations from one mod or DLC.</UIRethemedInspectorTabs_Health_FilterModTip>
+  <UIRethemedInspectorTabs_Health_AllMods>All mods</UIRethemedInspectorTabs_Health_AllMods>
+  <UIRethemedInspectorTabs_Health_SuccessChance>Chance of success</UIRethemedInspectorTabs_Health_SuccessChance>
+  <UIRethemedInspectorTabs_Health_NoSurgeon>Nobody in the colony can do this operation</UIRethemedInspectorTabs_Health_NoSurgeon>
+  <UIRethemedInspectorTabs_Health_OddsSurgeon>Surgeon: {0}</UIRethemedInspectorTabs_Health_OddsSurgeon>
+  <UIRethemedInspectorTabs_Health_OddsBed>Bed and room: {0}</UIRethemedInspectorTabs_Health_OddsBed>
+  <UIRethemedInspectorTabs_Health_OddsMedicine>Medicine</UIRethemedInspectorTabs_Health_OddsMedicine>
+  <UIRethemedInspectorTabs_Health_OddsRecipe>Difficulty</UIRethemedInspectorTabs_Health_OddsRecipe>
+  <UIRethemedInspectorTabs_Health_OddsLimit>At most</UIRethemedInspectorTabs_Health_OddsLimit>
+  <UIRethemedInspectorTabs_Health_OddsOther>Other</UIRethemedInspectorTabs_Health_OddsOther>
+  <UIRethemedInspectorTabs_Health_OddsNoBedNote>Not in a bed yet: the bed, its room's cleanliness and light will count once the operation starts, and so will the medicine used.</UIRethemedInspectorTabs_Health_OddsNoBedNote>
+  <UIRethemedInspectorTabs_Health_DeathOnFail>Death if it fails</UIRethemedInspectorTabs_Health_DeathOnFail>
+  <UIRethemedInspectorTabs_Health_DeathOverall>Chance of death</UIRethemedInspectorTabs_Health_DeathOverall>
+  <UIRethemedInspectorTabs_Health_OtherSurgeons>Other surgeons</UIRethemedInspectorTabs_Health_OtherSurgeons>
+  <UIRethemedInspectorTabs_Health_PawnValue>{0}'s market value</UIRethemedInspectorTabs_Health_PawnValue>
+  <UIRethemedInspectorTabs_Health_PartValue>From the part</UIRethemedInspectorTabs_Health_PartValue>
+  <UIRethemedInspectorTabs_Health_PawnValueNote>The part's own price. How the operation changes health and capacities moves the price too.</UIRethemedInspectorTabs_Health_PawnValueNote>
+</LanguageData>

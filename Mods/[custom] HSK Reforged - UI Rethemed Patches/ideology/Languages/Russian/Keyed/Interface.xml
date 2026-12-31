@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedIdeology_Title>Идеолигии</UIRethemedIdeology_Title>
+  <UIRethemedIdeology_TabPart>Вкладка «Идеология»</UIRethemedIdeology_TabPart>
+  <UIRethemedIdeology_LoadIdeoTitle>Загрузить идеолигию</UIRethemedIdeology_LoadIdeoTitle>
+  <UIRethemedIdeology_SaveIdeoTitle>Сохранить идеолигию</UIRethemedIdeology_SaveIdeoTitle>
+  <UIRethemedIdeology_NoneFound>Ничего не найдено.</UIRethemedIdeology_NoneFound>
+  <UIRethemedIdeology_SearchHint>Поиск…</UIRethemedIdeology_SearchHint>
+  <UIRethemedIdeology_Jump>Перейти</UIRethemedIdeology_Jump>
+  <UIRethemedIdeology_Sound>Звук ритуала</UIRethemedIdeology_Sound>
+  <UIRethemedIdeology_Dev>Режим разработчика</UIRethemedIdeology_Dev>
+  <UIRethemedIdeology_DevShowAll>Показать всё</UIRethemedIdeology_DevShowAll>
+  <UIRethemedIdeology_Dev_More>Подробнее…</UIRethemedIdeology_Dev_More>
+  <UIRethemedIdeology_Edit_Ideoligion>Идеолигия</UIRethemedIdeology_Edit_Ideoligion>
+  <UIRethemedIdeology_Picker_FoldAll>Свернуть всё</UIRethemedIdeology_Picker_FoldAll>
+  <UIRethemedIdeology_Picker_OpenAll>Развернуть всё</UIRethemedIdeology_Picker_OpenAll>
+  <UIRethemedIdeology_Looks_Mixed>Разные</UIRethemedIdeology_Looks_Mixed>
+  <UIRethemedIdeology_Symbols_Names>Имена</UIRethemedIdeology_Symbols_Names>
+  <UIRethemedIdeology_Symbols_NothingToReset>Сбрасывать нечего.</UIRethemedIdeology_Symbols_NothingToReset>
+  <UIRethemedIdeology_Symbols_OtherSource>Прочее</UIRethemedIdeology_Symbols_OtherSource>
+  <UIRethemedIdeology_Page_Overview>Обзор</UIRethemedIdeology_Page_Overview>
+  <UIRethemedIdeology_List>Идеолигии</UIRethemedIdeology_List>
+  <UIRethemedIdeology_Filter_Faction>Фракция</UIRethemedIdeology_Filter_Faction>
+  <UIRethemedIdeology_SortName>Имя</UIRethemedIdeology_SortName>
+  <UIRethemedIdeology_MoreThings>Ещё {0}</UIRethemedIdeology_MoreThings>
+  <UIRethemedIdeology_Settings_PartsSummary>{0} из {1}</UIRethemedIdeology_Settings_PartsSummary>
+  <UIRethemedIdeology_Settings_Window>Окно</UIRethemedIdeology_Settings_Window>
+  <UIRethemedIdeology_Settings_PagesBubbles>Круги</UIRethemedIdeology_Settings_PagesBubbles>
+  <UIRethemedIdeology_Settings_PagesList>Список</UIRethemedIdeology_Settings_PagesList>
+</LanguageData>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedHistory_TabPart>Вкладка «История»</UIRethemedHistory_TabPart>
+  <UIRethemedHistory_Settings_HistoryTab>Вкладка «История»</UIRethemedHistory_Settings_HistoryTab>
+  <UIRethemedHistory_Settings_Graphs>Графики</UIRethemedHistory_Settings_Graphs>
+  <UIRethemedHistory_Title>История</UIRethemedHistory_Title>
+  <UIRethemedHistory_Page_Graphs>Графики</UIRethemedHistory_Page_Graphs>
+  <UIRethemedHistory_Page_Wealth>Богатство</UIRethemedHistory_Page_Wealth>
+  <UIRethemedHistory_Page_Archive>Архив</UIRethemedHistory_Page_Archive>
+  <UIRethemedHistory_Page_Combat>Бой</UIRethemedHistory_Page_Combat>
+  <UIRethemedHistory_Page_Statistics>Статистика</UIRethemedHistory_Page_Statistics>
+  <UIRethemedHistory_Page_Work>Работа</UIRethemedHistory_Page_Work>
+  <UIRethemedHistory_Sum_Colonists>Поселенцы</UIRethemedHistory_Sum_Colonists>
+  <UIRethemedHistory_SearchFound>Найдено: {0}</UIRethemedHistory_SearchFound>
+  <UIRethemedHistory_Filters>Фильтры</UIRethemedHistory_Filters>
+  <UIRethemedHistory_Reset>Сбросить</UIRethemedHistory_Reset>
+  <UIRethemedHistory_Graphs>Графики</UIRethemedHistory_Graphs>
+  <UIRethemedHistory_IdeoligionsGraph>Идеолигии</UIRethemedHistory_IdeoligionsGraph>
+  <UIRethemedHistory_RelationsGraph>Связи</UIRethemedHistory_RelationsGraph>
+  <UIRethemedHistory_AllWealth>Все</UIRethemedHistory_AllWealth>
+  <UIRethemedHistory_NoWealth>Нет данных.</UIRethemedHistory_NoWealth>
+  <UIRethemedHistory_MoreTiles>Ещё {0}</UIRethemedHistory_MoreTiles>
+  <UIRethemedHistory_Sort>Сортировка</UIRethemedHistory_Sort>
+  <UIRethemedHistory_Sort_Value>Значение</UIRethemedHistory_Sort_Value>
+  <UIRethemedHistory_Sort_Name>Имя</UIRethemedHistory_Sort_Name>
+  <UIRethemedHistory_Group_Colonists>Поселенцы</UIRethemedHistory_Group_Colonists>
+  <UIRethemedHistory_Group_Slaves>Рабы</UIRethemedHistory_Group_Slaves>
+  <UIRethemedHistory_Group_Animals>Животные</UIRethemedHistory_Group_Animals>
+  <UIRethemedHistory_Show>Показать</UIRethemedHistory_Show>
+  <UIRethemedHistory_Age_All>Все</UIRethemedHistory_Age_All>
+  <UIRethemedHistory_Today>Сегодня</UIRethemedHistory_Today>
+  <UIRethemedHistory_Yesterday>Вчера</UIRethemedHistory_Yesterday>
+  <UIRethemedHistory_Preview>Предпросмотр</UIRethemedHistory_Preview>
+  <UIRethemedHistory_CombatSearchHint>Поиск…</UIRethemedHistory_CombatSearchHint>
+  <UIRethemedHistory_H2H_Damage>Урон</UIRethemedHistory_H2H_Damage>
+  <UIRethemedHistory_Health>Здоровье</UIRethemedHistory_Health>
+  <UIRethemedHistory_Injuries>Травмы</UIRethemedHistory_Injuries>
+  <UIRethemedHistory_Wealth>Богатство</UIRethemedHistory_Wealth>
+  <UIRethemedHistory_Work_Colonists>Поселенцы</UIRethemedHistory_Work_Colonists>
+  <UIRethemedHistory_Work_Range_Today>Сегодня</UIRethemedHistory_Work_Range_Today>
+  <UIRethemedHistory_Work_Today>Сегодня</UIRethemedHistory_Work_Today>
+  <UIRethemedHistory_Work_Yesterday>Вчера</UIRethemedHistory_Work_Yesterday>
+  <UIRethemedHistory_Work_Activities>Занятия</UIRethemedHistory_Work_Activities>
+</LanguageData>

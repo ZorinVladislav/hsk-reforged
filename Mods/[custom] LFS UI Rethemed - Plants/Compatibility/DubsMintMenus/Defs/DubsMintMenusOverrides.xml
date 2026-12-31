@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Dubs Mint Menus' prefix on the "Set plant to grow" button skips the game's menu and opens its
+       own plant window (with its "Mint Plant Menu" setting on, as it comes, or Left Ctrl held), so
+       with both loaded the picker would never see the game's menu. Its patch on that button comes
+       off while the picker is on, so the theme is what shows (the style guide's §13 rule 10). The
+       rest of Dubs Mint Menus (bills, architect, research, its other menus) keeps working. Turn the
+       picker off in UI Rethemed - Plants' settings and restart to have Mint's plant window back. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedPlants_Override_DubsMintMenus</defName>
+    <harmonyId>Dubwise.DubsMintMenus</harmonyId>
+    <owner>UI Rethemed - Plants</owner>
+    <what>the plant picker</what>
+    <setting>plantPicker</setting>
+    <methods>
+      <li>Verse.Command_SetPlantToGrow:ProcessInput</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

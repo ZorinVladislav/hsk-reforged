@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- The world's Terrain tab: its cards -->
+  <UIRethemedInspectorTabs_Terrain_Land>Land</UIRethemedInspectorTabs_Terrain_Land>
+  <UIRethemedInspectorTabs_Terrain_Climate>Climate</UIRethemedInspectorTabs_Terrain_Climate>
+  <UIRethemedInspectorTabs_Terrain_Pollution>Pollution</UIRethemedInspectorTabs_Terrain_Pollution>
+  <UIRethemedInspectorTabs_Terrain_Other>Other</UIRethemedInspectorTabs_Terrain_Other>
+
+  <!-- The world's Planet tab: its card -->
+  <UIRethemedInspectorTabs_Planet_World>World</UIRethemedInspectorTabs_Planet_World>
+
+  <!-- Both: the card for what other mods add, named for them, else this -->
+  <UIRethemedInspectorTabs_World_OtherMods>Other mods</UIRethemedInspectorTabs_World_OtherMods>
+</LanguageData>

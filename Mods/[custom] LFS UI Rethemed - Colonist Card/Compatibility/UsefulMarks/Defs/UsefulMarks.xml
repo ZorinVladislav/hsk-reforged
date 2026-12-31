@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Useful Marks (Andromeda.UsefulMarks) draws the name row's buttons itself, from a prefix that
+    skips the game's, with its marker button among them and the game's guilty mark copied in. On
+    the card that prefix doesn't run (replaces), so the game draws the row and the card handles its
+    guilty mark; its marker button is on the card's title bar instead, opening its menu of markers.
+    Anywhere the card isn't drawn, Useful Marks draws the row as ever.
+  -->
+  <UIRethemed.ColonistCard.CardHeaderButtonDef>
+    <defName>UIRethemedColonistCard_UsefulMarks_Markers</defName>
+    <label>markers</label>
+    <description>Pick the markers Useful Marks shows on this pawn.</description>
+    <icon>AddMarker</icon>
+    <order>20</order>
+    <selectionClass>Verse.Pawn</selectionClass>
+    <action>UsefulMarks.Patch_MainTabWindow_Inspect_DoInspectPaneButtons.SetupFloatMarkersMenu</action>
+    <showWhen>UsefulMarks.Patch_MainTabWindow_Inspect_DoInspectPaneButtons.CanMarkThis</showWhen>
+    <replaces>
+      <li>UsefulMarks.Patch_MainTabWindow_Inspect_DoInspectPaneButtons.Prefix</li>
+    </replaces>
+  </UIRethemed.ColonistCard.CardHeaderButtonDef>
+
+  <!--
+    The markers Useful Marks shows on a pawn on the colonist bar (those assigned to it, and the
+    automatic ones whose conditions it meets), down the sides of the card's portrait after any
+    guilty mark: each its icon in its colour, its accent over it in its own, its description on
+    hover. A tick under the card's options turns them off.
+  -->
+  <UIRethemed.ColonistCard.PortraitMarkDef>
+    <defName>UIRethemedColonistCard_UsefulMarks_Marks</defName>
+    <label>Useful Marks marker</label>
+    <description>A marker from Useful Marks.</description>
+    <mod>Andromeda.UsefulMarks</mod>
+    <marks>UsefulMarks.PawnLabelCustomColors_WorldComponent.instance.ProcessMarkersFor(this)</marks>
+    <markIcon>UsefulMarks.MarkerSettings.icon</markIcon>
+    <markColor>UsefulMarks.MarkerSettings.GetColorFor</markColor>
+    <markAccentIcon>UsefulMarks.MarkerSettings.iconAccent</markAccentIcon>
+    <markAccentColor>UsefulMarks.MarkerSettings.GetColorAccentFor</markAccentColor>
+    <markName>UsefulMarks.MarkerSettings.description</markName>
+  </UIRethemed.ColonistCard.PortraitMarkDef>
+</Defs>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Animals</name>
+    <author>Lazy Friday Studio</author>
+    <description>A clean, dark restyle of the Animals tab, matching UI Rethemed - Inspector Tabs, Main Bar, Notifications, Colonist Card, Wildlife, History, Factions, Quests and Architect.
+
+Filters on the left, every animal in a sortable table to read at a glance, and the one you pick on the right, where it's changed. Click a kind of animal to choose the whole herd and act on it, keep any number of areas in a searchable picker, and manage auto-slaughter and areas in themed windows.
+
+It stays vanilla underneath: the columns are the game's own, so training and columns from other mods still show. Safe to add to or remove from existing saves.</description>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.8.0</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.Animals</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+</ModMetaData>

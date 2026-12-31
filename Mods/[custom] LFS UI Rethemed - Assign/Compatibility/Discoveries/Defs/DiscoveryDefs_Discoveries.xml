@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Discoveries (ferny.Discoveries), loaded only while it's active (LoadFolders.xml): what the colony
+  hasn't found yet goes in the policy windows' line for things not yet discovered, as the game's own
+  hidden things do, and is left out of the drug table, the paper doll and the icon picker.
+
+  <known> is its own test of whether a thing has been found, the one it hides recipes with: a corpse
+  is known once its creature is, and what it leaves out of discovery is always known. Its two switches
+  for discovering things turn this off as they turn its own off.
+-->
+<Defs>
+
+  <UIRethemed.Assign.DiscoveryDef>
+    <defName>UIRethemedAssign_Discoveries</defName>
+    <known>Discoveries.DiscoveryTracker:IsIngredientDiscovered(def)</known>
+    <onlyWhen>
+      <li>Discoveries.DiscoveriesMod:settings.discoveryEnabled</li>
+      <li>Discoveries.DiscoveriesMod:settings.enableDiscoveryForThings</li>
+    </onlyWhen>
+  </UIRethemed.Assign.DiscoveryDef>
+
+</Defs>

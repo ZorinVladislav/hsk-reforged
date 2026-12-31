@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vanilla Factions Expanded mods draw a button each at the top left of the Factions tab, after
+  the list; the title bar leaves room for them. See ModCompat.cs.
+-->
+<Defs>
+  <UIRethemed.Factions.TitleBarSpaceDef MayRequire="OskarPotocki.VFE.Classical">
+    <defName>UIRethemedFactions_VFEClassical_ViewPerks</defName>
+    <label>view perks</label>
+    <width>135</width>
+  </UIRethemed.Factions.TitleBarSpaceDef>
+
+  <UIRethemed.Factions.TitleBarSpaceDef MayRequire="OskarPotocki.VFE.Tribals">
+    <defName>UIRethemedFactions_VFETribals_Cornerstones</defName>
+    <label>cornerstones</label>
+    <width>135</width>
+  </UIRethemed.Factions.TitleBarSpaceDef>
+</Defs>

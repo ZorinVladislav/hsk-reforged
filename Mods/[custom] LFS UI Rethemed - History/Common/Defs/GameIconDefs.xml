@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Pictures for factions the game gives no icon (Core's GameIconDef, read through GameIcons).
+    Anomaly's dark entities have no factionIconPath, so the game would draw its missing texture:
+    they show the Inhuman meme's skull, Anomaly's own art, drawn as it is on the Combat page.
+  -->
+  <UIRethemed.Core.GameIconDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>UIRethemedHistory_EntitiesIcon</defName>
+    <forDef>Entities</forDef>
+    <defType>FactionDef</defType>
+    <iconPath>UI/Memes/Inhuman</iconPath>
+  </UIRethemed.Core.GameIconDef>
+
+</Defs>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanilla Factions Expanded - Settlers's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <!-- Chemroot is farmed for its chemfuel. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Materials"]/plants</xpath>
+        <value>
+            <li>Plant_Chemroot</li>
+        </value>
+    </Operation>
+</Patch>

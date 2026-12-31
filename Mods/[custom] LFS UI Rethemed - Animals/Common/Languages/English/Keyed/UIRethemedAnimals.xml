@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedAnimals_ModName>UI Rethemed - Animals</UIRethemedAnimals_ModName>
+  <UIRethemedAnimals_Title>Animals</UIRethemedAnimals_Title>
+
+  <!-- Its parts, as Core's Reload card names them -->
+  <UIRethemedAnimals_TabPart>The Animals tab</UIRethemedAnimals_TabPart>
+  <UIRethemedAnimals_TabName>Animals tab</UIRethemedAnimals_TabName>
+  <UIRethemedAnimals_WindowsPart>The Animals tab's themed windows</UIRethemedAnimals_WindowsPart>
+  <UIRethemedAnimals_SortMenuPart>The Animals tab's sort menu</UIRethemedAnimals_SortMenuPart>
+
+  <!-- Title bar -->
+  <UIRethemedAnimals_OpenSettingsTip>Size the Animals tab, choose its panels and where its details go, and its columns.</UIRethemedAnimals_OpenSettingsTip>
+  <UIRethemedAnimals_Search>Search</UIRethemedAnimals_Search>
+  <UIRethemedAnimals_SearchHint>Search animals...</UIRethemedAnimals_SearchHint>
+  <UIRethemedAnimals_SearchTip>Looks through each animal's name, kind, master and area. Every word must match.</UIRethemedAnimals_SearchTip>
+  <UIRethemedAnimals_SearchFound>{0} found</UIRethemedAnimals_SearchFound>
+  <UIRethemedAnimals_Stat_Animals>Animals</UIRethemedAnimals_Stat_Animals>
+  <UIRethemedAnimals_Stat_AnimalsTip>How many animals the colony has on this map.</UIRethemedAnimals_Stat_AnimalsTip>
+  <UIRethemedAnimals_Stat_PregnantTip>How many are pregnant.</UIRethemedAnimals_Stat_PregnantTip>
+  <UIRethemedAnimals_Stat_BondedTip>How many are bonded to a colonist.</UIRethemedAnimals_Stat_BondedTip>
+  <UIRethemedAnimals_Stat_TrainedTip>How many have learned obedience, so can have a master.</UIRethemedAnimals_Stat_TrainedTip>
+  <UIRethemedAnimals_Stat_Nutrition>Nutrition a day</UIRethemedAnimals_Stat_Nutrition>
+  <UIRethemedAnimals_Stat_NutritionTip>How much nutrition the whole herd eats in a day at their current hunger rate. One pack of hay or kibble is 0.05 per piece; a meal is 0.9.</UIRethemedAnimals_Stat_NutritionTip>
+  <UIRethemedAnimals_Stat_Value>Herd value</UIRethemedAnimals_Stat_Value>
+  <UIRethemedAnimals_Stat_ValueTip>What every animal on this map is worth together, in silver.</UIRethemedAnimals_Stat_ValueTip>
+  <UIRethemedAnimals_Stat_ToGo>To be slaughtered</UIRethemedAnimals_Stat_ToGo>
+  <UIRethemedAnimals_Stat_ToGoTip>{0} marked for slaughter, and {1} over an auto-slaughter limit.</UIRethemedAnimals_Stat_ToGoTip>
+
+  <!-- Filters -->
+  <UIRethemedAnimals_Filters>Filters</UIRethemedAnimals_Filters>
+  <UIRethemedAnimals_Reset>Clear filters</UIRethemedAnimals_Reset>
+  <UIRethemedAnimals_ResetTip>Show every animal again.</UIRethemedAnimals_ResetTip>
+  <UIRethemedAnimals_FoldedFiltersTip>{0} of {1} animals shown. Click to open</UIRethemedAnimals_FoldedFiltersTip>
+  <UIRethemedAnimals_Group_Kinds>Animals</UIRethemedAnimals_Group_Kinds>
+  <UIRethemedAnimals_KindTip>Show only {0}, so the buttons under the list act on all of them.</UIRethemedAnimals_KindTip>
+  <UIRethemedAnimals_Group_Sex>Sex</UIRethemedAnimals_Group_Sex>
+  <UIRethemedAnimals_Group_Age>Age</UIRethemedAnimals_Group_Age>
+  <UIRethemedAnimals_Group_Traits>Traits</UIRethemedAnimals_Group_Traits>
+  <UIRethemedAnimals_Group_Orders>Orders</UIRethemedAnimals_Group_Orders>
+  <UIRethemedAnimals_Group_Areas>Kept in</UIRethemedAnimals_Group_Areas>
+  <UIRethemedAnimals_FilterGroupOn>{0} on</UIRethemedAnimals_FilterGroupOn>
+  <UIRethemedAnimals_FilterGroupTip>Click to fold or open. It stays that way.</UIRethemedAnimals_FilterGroupTip>
+  <UIRethemedAnimals_FilterGroupOnTip>{0} of its filters are on.</UIRethemedAnimals_FilterGroupOnTip>
+  <UIRethemedAnimals_Sex_Male>Male</UIRethemedAnimals_Sex_Male>
+  <UIRethemedAnimals_Sex_Female>Female</UIRethemedAnimals_Sex_Female>
+  <UIRethemedAnimals_Stage_Young>Young</UIRethemedAnimals_Stage_Young>
+  <UIRethemedAnimals_Stage_YoungTip>Not old enough to breed.</UIRethemedAnimals_Stage_YoungTip>
+  <UIRethemedAnimals_Stage_Adult>Adult</UIRethemedAnimals_Stage_Adult>
+  <UIRethemedAnimals_Stage_AdultTip>Old enough to breed.</UIRethemedAnimals_Stage_AdultTip>
+  <UIRethemedAnimals_TraitCycleTip>Click to show only these, again to hide them, and again to stop filtering.</UIRethemedAnimals_TraitCycleTip>
+  <UIRethemedAnimals_Trait_Pregnant>Pregnant</UIRethemedAnimals_Trait_Pregnant>
+  <UIRethemedAnimals_Trait_PregnantTip>Carrying young, as far as anyone can tell.</UIRethemedAnimals_Trait_PregnantTip>
+  <UIRethemedAnimals_Trait_Bonded>Bonded</UIRethemedAnimals_Trait_Bonded>
+  <UIRethemedAnimals_Trait_BondedTip>Bonded to a colonist.</UIRethemedAnimals_Trait_BondedTip>
+  <UIRethemedAnimals_Trait_Trained>Obedient</UIRethemedAnimals_Trait_Trained>
+  <UIRethemedAnimals_Trait_TrainedTip>Has learned obedience, so can have a master.</UIRethemedAnimals_Trait_TrainedTip>
+  <UIRethemedAnimals_Trait_Sterile>Sterile</UIRethemedAnimals_Trait_Sterile>
+  <UIRethemedAnimals_Trait_SterileTip>Can't have young.</UIRethemedAnimals_Trait_SterileTip>
+  <UIRethemedAnimals_Trait_Hurt>Hurt</UIRethemedAnimals_Trait_Hurt>
+  <UIRethemedAnimals_Trait_HurtTip>Below full health, or needing tending.</UIRethemedAnimals_Trait_HurtTip>
+  <UIRethemedAnimals_PenAnimals>Pen animals</UIRethemedAnimals_PenAnimals>
+  <UIRethemedAnimals_PenAnimalsTip>Farm animals, handled with rope and kept in pens. Areas don't apply to them.</UIRethemedAnimals_PenAnimalsTip>
+  <UIRethemedAnimals_PenChipTip>Animals {0} takes.</UIRethemedAnimals_PenChipTip>
+  <UIRethemedAnimals_NoPenChipTip>Pen animals that no pen takes.</UIRethemedAnimals_NoPenChipTip>
+  <UIRethemedAnimals_Mark_Slaughter>Slaughter</UIRethemedAnimals_Mark_Slaughter>
+  <UIRethemedAnimals_Mark_SlaughterTip>Marked for slaughter.</UIRethemedAnimals_Mark_SlaughterTip>
+  <UIRethemedAnimals_Mark_Release>Release</UIRethemedAnimals_Mark_Release>
+  <UIRethemedAnimals_Mark_ReleaseTip>Marked to be released to the wild.</UIRethemedAnimals_Mark_ReleaseTip>
+  <UIRethemedAnimals_Mark_Culled>Next to go</UIRethemedAnimals_Mark_Culled>
+  <UIRethemedAnimals_Mark_CulledTip>Over an auto-slaughter limit: a handler will slaughter this animal when free.</UIRethemedAnimals_Mark_CulledTip>
+  <UIRethemedAnimals_Mark_Unmarked>No orders</UIRethemedAnimals_Mark_Unmarked>
+  <UIRethemedAnimals_Mark_UnmarkedTip>Not marked for anything, and under every auto-slaughter limit.</UIRethemedAnimals_Mark_UnmarkedTip>
+  <UIRethemedAnimals_AutoSlaughterTip>Set how many of each animal to keep. Any over the limit are slaughtered.</UIRethemedAnimals_AutoSlaughterTip>
+  <UIRethemedAnimals_ManageAreasTip>Make, rename, recolour and remove the areas you can keep animals to.</UIRethemedAnimals_ManageAreasTip>
+
+  <!-- The table -->
+  <UIRethemedAnimals_Animals>Animals</UIRethemedAnimals_Animals>
+  <UIRethemedAnimals_AnimalCount>{0} animals</UIRethemedAnimals_AnimalCount>
+  <UIRethemedAnimals_OneAnimal>1 animal</UIRethemedAnimals_OneAnimal>
+  <UIRethemedAnimals_ShownOf>{0} of {1} shown</UIRethemedAnimals_ShownOf>
+  <UIRethemedAnimals_NoAnimals>The colony has no animals here yet.</UIRethemedAnimals_NoAnimals>
+  <UIRethemedAnimals_NoneShown>No animals match these filters.</UIRethemedAnimals_NoneShown>
+  <UIRethemedAnimals_Name>Name</UIRethemedAnimals_Name>
+  <UIRethemedAnimals_SortTip>Click to sort by this column, again to reverse it, and again to go back to the usual order.</UIRethemedAnimals_SortTip>
+  <UIRethemedAnimals_RowTip>Click to select just it: Ctrl adds or drops one, Shift adds a run. Drag over others to select them too. Double-click to go to it, right-click for more.</UIRethemedAnimals_RowTip>
+  <UIRethemedAnimals_RowPickedTip>Click to clear the selection: Ctrl drops just this one, Shift adds a run. Double-click to go to it, right-click for more.</UIRethemedAnimals_RowPickedTip>
+  <UIRethemedAnimals_AreaTip>Click to choose where this animal is kept.</UIRethemedAnimals_AreaTip>
+  <!-- Pens, while Vanilla Ranching Expanded (or another mod with a PenAssignmentDef) lets each animal have its own -->
+  <UIRethemedAnimals_Pen>Pen</UIRethemedAnimals_Pen>
+  <UIRethemedAnimals_NoPen>No pen</UIRethemedAnimals_NoPen>
+  <UIRethemedAnimals_PenTip>Click to choose its pen.</UIRethemedAnimals_PenTip>
+  <UIRethemedAnimals_InPenNow>It's in {0} now.</UIRethemedAnimals_InPenNow>
+  <UIRethemedAnimals_NotInPenNow>It isn't in a pen now.</UIRethemedAnimals_NotInPenNow>
+  <UIRethemedAnimals_Menu_OnlyIn>Only in</UIRethemedAnimals_Menu_OnlyIn>
+  <UIRethemedAnimals_Menu_AllowedIn>Allowed in</UIRethemedAnimals_Menu_AllowedIn>
+  <UIRethemedAnimals_PenByKind>By kind</UIRethemedAnimals_PenByKind>
+  <UIRethemedAnimals_PenByKindNote>Each pen's filter decides</UIRethemedAnimals_PenByKindNote>
+  <UIRethemedAnimals_PenByKindAlready>The pens' filters decide for these already.</UIRethemedAnimals_PenByKindAlready>
+  <UIRethemedAnimals_PenNote>Takes {0}</UIRethemedAnimals_PenNote>
+  <UIRethemedAnimals_NoPens>There are no pens on this map.</UIRethemedAnimals_NoPens>
+  <UIRethemedAnimals_NoPenAnimals>None of these animals are kept in pens.</UIRethemedAnimals_NoPenAnimals>
+  <!-- A food policy, where a mod such as Animal Controls adds the game's column for it -->
+  <UIRethemedAnimals_FoodPolicy>Food policy</UIRethemedAnimals_FoodPolicy>
+  <UIRethemedAnimals_FoodPolicyTip>Click to choose what this animal may eat.</UIRethemedAnimals_FoodPolicyTip>
+  <UIRethemedAnimals_Col_FoodPolicyTip>What each animal may eat. Click one to choose another, or set many at once with Batch changes.</UIRethemedAnimals_Col_FoodPolicyTip>
+  <UIRethemedAnimals_DefaultFoodPolicy>Default</UIRethemedAnimals_DefaultFoodPolicy>
+  <UIRethemedAnimals_EditFoodPolicyNote>Opens {0} to change it.</UIRethemedAnimals_EditFoodPolicyNote>
+  <UIRethemedAnimals_NoFoodPolicyAnimals>None of these animals have a food policy.</UIRethemedAnimals_NoFoodPolicyAnimals>
+  <UIRethemedAnimals_NextToGo>Next to go</UIRethemedAnimals_NextToGo>
+  <!-- The table or the gallery -->
+  <UIRethemedAnimals_View_Table>Table</UIRethemedAnimals_View_Table>
+  <UIRethemedAnimals_View_TableTip>Show the animals as a table, with a column for each thing about them.</UIRethemedAnimals_View_TableTip>
+  <UIRethemedAnimals_View_Gallery>Gallery</UIRethemedAnimals_View_Gallery>
+  <UIRethemedAnimals_View_GalleryTip>Show the animals as a gallery of picture cards. The filters, sorting, details and changing many at once work the same.</UIRethemedAnimals_View_GalleryTip>
+  <UIRethemedAnimals_Age>Age</UIRethemedAnimals_Age>
+  <!-- Things on other mods' cards (AnimalsCardDef), such as an animal's traits -->
+  <UIRethemedAnimals_CardGood>Good</UIRethemedAnimals_CardGood>
+  <UIRethemedAnimals_CardBad>Bad</UIRethemedAnimals_CardBad>
+  <UIRethemedAnimals_CardMore>+{0}</UIRethemedAnimals_CardMore>
+  <UIRethemedAnimals_CardMoreTitle>{0} more</UIRethemedAnimals_CardMoreTitle>
+  <UIRethemedAnimals_GroupRowTip>Click to fold or open this group.</UIRethemedAnimals_GroupRowTip>
+  <UIRethemedAnimals_NameKind>{0}, {1}</UIRethemedAnimals_NameKind>
+  <UIRethemedAnimals_GroupTickTip>{0} of {1} in this group who can learn it are being taught it. Click to set it for all of them.</UIRethemedAnimals_GroupTickTip>
+  <UIRethemedAnimals_GroupTickSome>{0} in this group can't learn it, so they stay as they are.</UIRethemedAnimals_GroupTickSome>
+  <UIRethemedAnimals_GroupOrderTip>It's on for {0} of the {1} in this group who can have it. Click to set it for all of them.</UIRethemedAnimals_GroupOrderTip>
+  <UIRethemedAnimals_GroupOrderSome>{0} in this group can't have it, so they stay as they are.</UIRethemedAnimals_GroupOrderSome>
+  <UIRethemedAnimals_GroupMixedTip>The animals in this group differ.</UIRethemedAnimals_GroupMixedTip>
+  <UIRethemedAnimals_GroupAverageTip>The average of the {0} animals in this group.</UIRethemedAnimals_GroupAverageTip>
+  <UIRethemedAnimals_PickGroup>Select all of these</UIRethemedAnimals_PickGroup>
+  <UIRethemedAnimals_PickGroupTip>Select every animal in this group, to change them together. Click again to drop them.</UIRethemedAnimals_PickGroupTip>
+  <UIRethemedAnimals_GroupBy>Group by</UIRethemedAnimals_GroupBy>
+  <UIRethemedAnimals_GroupByTip>Choose what the list's groups are.</UIRethemedAnimals_GroupByTip>
+  <UIRethemedAnimals_SortMenu>Sort and group</UIRethemedAnimals_SortMenu>
+  <UIRethemedAnimals_SortButtonTip>Sorted by {0}, {1}. Grouped by {2}.</UIRethemedAnimals_SortButtonTip>
+  <UIRethemedAnimals_SortDefault>Default</UIRethemedAnimals_SortDefault>
+  <UIRethemedAnimals_SortMore>More columns</UIRethemedAnimals_SortMore>
+  <UIRethemedAnimals_SortMoreHint>Find a column...</UIRethemedAnimals_SortMoreHint>
+  <UIRethemedAnimals_Ascending>Ascending</UIRethemedAnimals_Ascending>
+  <UIRethemedAnimals_Descending>Descending</UIRethemedAnimals_Descending>
+  <UIRethemedAnimals_FollowDrafted>Follow when drafted</UIRethemedAnimals_FollowDrafted>
+  <UIRethemedAnimals_FollowFieldwork>Follow on field work</UIRethemedAnimals_FollowFieldwork>
+  <UIRethemedAnimals_RandomizeTip>Pick a new name at random.</UIRethemedAnimals_RandomizeTip>
+  <UIRethemedAnimals_GroupBy_Species>Species</UIRethemedAnimals_GroupBy_Species>
+  <UIRethemedAnimals_GroupBy_Area>Area</UIRethemedAnimals_GroupBy_Area>
+  <UIRethemedAnimals_GroupBy_Master>Master</UIRethemedAnimals_GroupBy_Master>
+  <UIRethemedAnimals_GroupBy_Stage>Life stage</UIRethemedAnimals_GroupBy_Stage>
+  <UIRethemedAnimals_GroupBy_None>No groups</UIRethemedAnimals_GroupBy_None>
+  <UIRethemedAnimals_NoMaster>No master</UIRethemedAnimals_NoMaster>
+  <UIRethemedAnimals_Col_Health>Health</UIRethemedAnimals_Col_Health>
+  <UIRethemedAnimals_Col_HealthTip>How close each animal is to full health.</UIRethemedAnimals_Col_HealthTip>
+  <UIRethemedAnimals_Col_Food>Food</UIRethemedAnimals_Col_Food>
+  <UIRethemedAnimals_Col_FoodTip>How full each animal is.</UIRethemedAnimals_Col_FoodTip>
+  <UIRethemedAnimals_Col_Product>Production</UIRethemedAnimals_Col_Product>
+  <UIRethemedAnimals_Col_ProductTip>How close wool or milk is to ready, or the next egg.</UIRethemedAnimals_Col_ProductTip>
+  <UIRethemedAnimals_Col_Handling>Handling</UIRethemedAnimals_Col_Handling>
+  <UIRethemedAnimals_Col_HandlingTip>The Animals skill each kind takes to tame, train and handle. It's green while someone here has that skill. Grouped by species, it's on the species' card.</UIRethemedAnimals_Col_HandlingTip>
+  <UIRethemedAnimals_Col_Trainability>Trainability</UIRethemedAnimals_Col_Trainability>
+  <UIRethemedAnimals_Col_TrainabilityTip>How much each kind can learn. Grouped by species, it's on the species' card.</UIRethemedAnimals_Col_TrainabilityTip>
+  <UIRethemedAnimals_HandlingTip>It takes Animals {0} to handle. Its wildness is {1}.</UIRethemedAnimals_HandlingTip>
+  <UIRethemedAnimals_HandlingBest>Your best handler, {0}, has {1}.</UIRethemedAnimals_HandlingBest>
+  <UIRethemedAnimals_HandlingShort>Your best handler, {0}, has only {1}.</UIRethemedAnimals_HandlingShort>
+  <UIRethemedAnimals_HandlingNone>No colonist here can handle animals.</UIRethemedAnimals_HandlingNone>
+  <UIRethemedAnimals_Col_Training>Training</UIRethemedAnimals_Col_Training>
+  <UIRethemedAnimals_Col_TrainingTip>A tick for each thing an animal can be taught: lit while it's being taught, its progress along the foot, and bright once learned. Click one to turn it on or off, or hold and drag down the column to set it for every animal you pass.</UIRethemedAnimals_Col_TrainingTip>
+  <UIRethemedAnimals_Col_Orders>Orders</UIRethemedAnimals_Col_Orders>
+  <UIRethemedAnimals_Col_OrdersTip>A checkbox for each order, such as following its master, slaughter or release: lit while it's on. Click one to turn it on or off, or hold and drag down the column to set it for every animal you pass.</UIRethemedAnimals_Col_OrdersTip>
+  <UIRethemedAnimals_TrainSteps>Trained {0} of {1} steps.</UIRethemedAnimals_TrainSteps>
+  <UIRethemedAnimals_ConfirmOrder>{0}: {1} animals. Are you sure?</UIRethemedAnimals_ConfirmOrder>
+  <UIRethemedAnimals_Locate>Go to on the map</UIRethemedAnimals_Locate>
+  <UIRethemedAnimals_InfoCard>Info card</UIRethemedAnimals_InfoCard>
+  <UIRethemedAnimals_Rename>Rename</UIRethemedAnimals_Rename>
+  <UIRethemedAnimals_LocateTip>Close this tab and go to this animal on the map.</UIRethemedAnimals_LocateTip>
+  <UIRethemedAnimals_InfoCardTip>Open the game's info card for this animal.</UIRethemedAnimals_InfoCardTip>
+  <UIRethemedAnimals_RenameTip>Give this animal a new name.</UIRethemedAnimals_RenameTip>
+
+  <!-- Handlers -->
+  <UIRethemedAnimals_Handler>Handler</UIRethemedAnimals_Handler>
+  <UIRethemedAnimals_Anyone>Anyone</UIRethemedAnimals_Anyone>
+  <UIRethemedAnimals_AnyoneTip>Anyone with Handling on can train it.</UIRethemedAnimals_AnyoneTip>
+  <UIRethemedAnimals_AnyoneNote>Anyone with Handling on trains them</UIRethemedAnimals_AnyoneNote>
+  <UIRethemedAnimals_HandlerTip>Only {0} trains it, so its bond and the work go to them. Ordering someone else to train it still works.</UIRethemedAnimals_HandlerTip>
+  <UIRethemedAnimals_HandlerClickTip>Click to choose who trains it.</UIRethemedAnimals_HandlerClickTip>
+  <UIRethemedAnimals_HandlerNote>{0} {1} · trains {2}</UIRethemedAnimals_HandlerNote>
+  <UIRethemedAnimals_HandlerGone>{0}, who trained {1}, is gone. Anyone can train it again.</UIRethemedAnimals_HandlerGone>
+  <UIRethemedAnimals_NotHandler>{1} is {0}'s handler</UIRethemedAnimals_NotHandler>
+  <UIRethemedAnimals_HandlerDisabled>{0} can never handle animals.</UIRethemedAnimals_HandlerDisabled>
+  <UIRethemedAnimals_HandlerNotAssigned>{0} doesn't have Handling on in the Work tab.</UIRethemedAnimals_HandlerNotAssigned>
+  <UIRethemedAnimals_HandlerTooLow>{0} has Animals {1}, and it takes {2}.</UIRethemedAnimals_HandlerTooLow>
+  <UIRethemedAnimals_HandlerAway>{0} isn't on this map.</UIRethemedAnimals_HandlerAway>
+  <UIRethemedAnimals_HandlerTooLowSome>{0} lacks the Animals skill for {1} of these {2}.</UIRethemedAnimals_HandlerTooLowSome>
+  <UIRethemedAnimals_NoHandlerAnimals>None of these animals can be trained.</UIRethemedAnimals_NoHandlerAnimals>
+  <UIRethemedAnimals_Bulk_Handler>Handler</UIRethemedAnimals_Bulk_Handler>
+  <UIRethemedAnimals_Bulk_HandlerTip>Choose who alone trains these animals, or let anyone.</UIRethemedAnimals_Bulk_HandlerTip>
+  <UIRethemedAnimals_Col_Handler>Handler</UIRethemedAnimals_Col_Handler>
+  <UIRethemedAnimals_Col_HandlerTip>Who trains each animal. Click one to choose another, or set many at once with Batch changes.</UIRethemedAnimals_Col_HandlerTip>
+  <UIRethemedAnimals_AlertHandler>Handler can't train</UIRethemedAnimals_AlertHandler>
+  <UIRethemedAnimals_AlertHandlerTip>These animals have a handler who can't train them now, so no one will until that's sorted or the handler changes:\n\n{0}</UIRethemedAnimals_AlertHandlerTip>
+
+  <!-- Batch changes -->
+  <UIRethemedAnimals_BatchChanges>Batch changes</UIRethemedAnimals_BatchChanges>
+  <UIRethemedAnimals_BatchOnTip>Each animal has a checkbox to select it, and Batch changes under the list changes those selected together. Click to turn it off.</UIRethemedAnimals_BatchOnTip>
+  <UIRethemedAnimals_BatchOffTip>Click to give each animal a checkbox and put Batch changes under the list, to change many animals together.</UIRethemedAnimals_BatchOffTip>
+  <UIRethemedAnimals_BatchPicked>{0} selected</UIRethemedAnimals_BatchPicked>
+  <UIRethemedAnimals_BatchNonePicked>Select animals to change them together</UIRethemedAnimals_BatchNonePicked>
+  <UIRethemedAnimals_BatchOpenTip>Click to fold the row away. The buttons still change those selected.</UIRethemedAnimals_BatchOpenTip>
+  <UIRethemedAnimals_BatchFoldedTip>Click to open a row that sets training, medical care and the area for everyone selected.</UIRethemedAnimals_BatchFoldedTip>
+  <UIRethemedAnimals_BatchRow>Set for all {0}</UIRethemedAnimals_BatchRow>
+  <UIRethemedAnimals_BatchRowTip>Change a training or order checkbox, the medical care, the area, the handler or a food policy here as you would an animal's, and it's set for everyone selected who can have it. The other cells show what they share, or a dash where they differ.</UIRethemedAnimals_BatchRowTip>
+  <UIRethemedAnimals_BatchMixedTip>Those selected differ.</UIRethemedAnimals_BatchMixedTip>
+  <UIRethemedAnimals_BatchAverageTip>The average of the {0} selected.</UIRethemedAnimals_BatchAverageTip>
+  <UIRethemedAnimals_BatchTickTip>{0} of {1} selected who can learn it are being taught it. Click to set it for all of them.</UIRethemedAnimals_BatchTickTip>
+  <UIRethemedAnimals_BatchTickSome>{0} selected can't learn it, so they stay as they are.</UIRethemedAnimals_BatchTickSome>
+  <UIRethemedAnimals_BatchOrderTip>It's on for {0} of the {1} selected who can have it. Click to set it for all of them.</UIRethemedAnimals_BatchOrderTip>
+  <UIRethemedAnimals_BatchOrderSome>{0} selected can't have it, so they stay as they are.</UIRethemedAnimals_BatchOrderSome>
+  <UIRethemedAnimals_BatchAreaTip>Click to pick one area for all of them.</UIRethemedAnimals_BatchAreaTip>
+  <UIRethemedAnimals_BatchMedicalTip>Click to pick one medical care for all of them.</UIRethemedAnimals_BatchMedicalTip>
+  <UIRethemedAnimals_BatchHandlerTip>Click to pick one handler for all of them.</UIRethemedAnimals_BatchHandlerTip>
+  <UIRethemedAnimals_BatchFoodPolicyTip>Click to pick one food policy for all of them.</UIRethemedAnimals_BatchFoodPolicyTip>
+  <UIRethemedAnimals_BatchPenTip>Click to pick pens for all of them.</UIRethemedAnimals_BatchPenTip>
+  <UIRethemedAnimals_PickAll>Select all {0}</UIRethemedAnimals_PickAll>
+  <UIRethemedAnimals_PickAllTip>Select every animal shown, to change them all at once.</UIRethemedAnimals_PickAllTip>
+  <UIRethemedAnimals_PickTick>Select</UIRethemedAnimals_PickTick>
+  <UIRethemedAnimals_PickTickTip>Select to change with the others selected, in Batch changes under the list. Shift-click selects a run. Drag down the checkboxes to select many.</UIRethemedAnimals_PickTickTip>
+  <UIRethemedAnimals_PickAllTick>Select every animal shown</UIRethemedAnimals_PickAllTick>
+  <UIRethemedAnimals_PickAllTickTip>Select every animal shown, or none if they all are.</UIRethemedAnimals_PickAllTickTip>
+  <UIRethemedAnimals_MenuAnimals>{0} animals</UIRethemedAnimals_MenuAnimals>
+  <UIRethemedAnimals_ClearPicked>Clear selection</UIRethemedAnimals_ClearPicked>
+  <UIRethemedAnimals_ClearPickedTip>Select no animals.</UIRethemedAnimals_ClearPickedTip>
+  <UIRethemedAnimals_Bulk_Area>Area</UIRethemedAnimals_Bulk_Area>
+  <UIRethemedAnimals_Bulk_AreaTip>Keep these animals to one area. Penned animals aren't changed.</UIRethemedAnimals_Bulk_AreaTip>
+  <UIRethemedAnimals_Bulk_PenTip>Choose the pens these animals are kept in. Animals kept to areas aren't changed.</UIRethemedAnimals_Bulk_PenTip>
+  <UIRethemedAnimals_Bulk_FoodPolicyTip>Set the food policy these animals eat by.</UIRethemedAnimals_Bulk_FoodPolicyTip>
+  <UIRethemedAnimals_Bulk_Master>Master</UIRethemedAnimals_Bulk_Master>
+  <UIRethemedAnimals_Bulk_MasterTip>Give these animals a master. Only those who've learned obedience are changed, and only with a colonist who can handle them.</UIRethemedAnimals_Bulk_MasterTip>
+  <UIRethemedAnimals_Bulk_Medical>Medical care</UIRethemedAnimals_Bulk_Medical>
+  <UIRethemedAnimals_Bulk_MedicalTip>Set the medical care these animals get.</UIRethemedAnimals_Bulk_MedicalTip>
+  <UIRethemedAnimals_Bulk_Orders>Training and orders</UIRethemedAnimals_Bulk_Orders>
+  <UIRethemedAnimals_Bulk_OrdersTip>Turn a tick on or off for all of these animals, from training to slaughter.</UIRethemedAnimals_Bulk_OrdersTip>
+  <UIRethemedAnimals_Menu_Colonists>Colonists</UIRethemedAnimals_Menu_Colonists>
+  <UIRethemedAnimals_Menu_Obedient>{0} of {1} obedient</UIRethemedAnimals_Menu_Obedient>
+  <UIRethemedAnimals_Menu_CareLevel>Care level</UIRethemedAnimals_Menu_CareLevel>
+  <UIRethemedAnimals_Menu_Mixed>Mixed</UIRethemedAnimals_Menu_Mixed>
+  <UIRethemedAnimals_Menu_Training>Training</UIRethemedAnimals_Menu_Training>
+  <UIRethemedAnimals_Menu_Orders>Orders</UIRethemedAnimals_Menu_Orders>
+  <UIRethemedAnimals_MasterNote>{0} {1} · master of {2}</UIRethemedAnimals_MasterNote>
+  <UIRethemedAnimals_MasterNoneNote>Follows no one</UIRethemedAnimals_MasterNoneNote>
+  <UIRethemedAnimals_MasterSome>Can handle {0} of these {1} animals. The others stay as they are.</UIRethemedAnimals_MasterSome>
+  <UIRethemedAnimals_NoOrder>None of these animals can have this.</UIRethemedAnimals_NoOrder>
+  <UIRethemedAnimals_CantBeMaster>This colonist can't handle any of these animals.</UIRethemedAnimals_CantBeMaster>
+  <UIRethemedAnimals_NoTrainedAnimals>None of these animals have learned obedience.</UIRethemedAnimals_NoTrainedAnimals>
+
+  <!-- Details -->
+  <UIRethemedAnimals_Details>Details</UIRethemedAnimals_Details>
+  <UIRethemedAnimals_PickAnimal>Pick an animal to see more.</UIRethemedAnimals_PickAnimal>
+  <UIRethemedAnimals_KindAge>{0}, {1}</UIRethemedAnimals_KindAge>
+  <UIRethemedAnimals_HealthTip>How close this animal is to full health.</UIRethemedAnimals_HealthTip>
+  <UIRethemedAnimals_MasterTip>Click to choose who this animal follows.</UIRethemedAnimals_MasterTip>
+  <UIRethemedAnimals_MedicalTip>Click to choose the medical care this animal gets.</UIRethemedAnimals_MedicalTip>
+  <UIRethemedAnimals_Card_Condition>Condition</UIRethemedAnimals_Card_Condition>
+  <UIRethemedAnimals_Card_Production>Production</UIRethemedAnimals_Card_Production>
+  <UIRethemedAnimals_Card_Training>Training</UIRethemedAnimals_Card_Training>
+  <UIRethemedAnimals_Card_Orders>Care and orders</UIRethemedAnimals_Card_Orders>
+  <UIRethemedAnimals_Card_Bonds>Bonds</UIRethemedAnimals_Card_Bonds>
+  <UIRethemedAnimals_Card_Worth>Upkeep and worth</UIRethemedAnimals_Card_Worth>
+  <UIRethemedAnimals_StepsShort>{0}/{1}</UIRethemedAnimals_StepsShort>
+  <UIRethemedAnimals_Stat_NutritionOne>Nutrition a day</UIRethemedAnimals_Stat_NutritionOne>
+  <UIRethemedAnimals_Stat_NutritionOneTip>How much nutrition this animal eats in a day at its current hunger rate.</UIRethemedAnimals_Stat_NutritionOneTip>
+  <UIRethemedAnimals_Stat_ValueOne>Market value</UIRethemedAnimals_Stat_ValueOne>
+  <UIRethemedAnimals_Stat_ValueOneTip>What this animal is worth.</UIRethemedAnimals_Stat_ValueOneTip>
+
+  <!-- Auto-slaughter -->
+  <UIRethemedAnimals_SlaughterSearchHint>Search all animals...</UIRethemedAnimals_SlaughterSearchHint>
+  <UIRethemedAnimals_Going>Going</UIRethemedAnimals_Going>
+  <UIRethemedAnimals_GoingTip>How many are over a limit, so will be slaughtered when a handler is free.</UIRethemedAnimals_GoingTip>
+  <UIRethemedAnimals_GoingList>Next to go: {0}</UIRethemedAnimals_GoingList>
+  <UIRethemedAnimals_NoLimitsShown>Nothing to show. Turn off "Only animals you have" or search for one.</UIRethemedAnimals_NoLimitsShown>
+  <UIRethemedAnimals_ClearLimit>Remove this limit</UIRethemedAnimals_ClearLimit>
+  <UIRethemedAnimals_OnlyOwned>Only animals you have</UIRethemedAnimals_OnlyOwned>
+  <UIRethemedAnimals_OnlyOwnedTip>List only the animals the colony has here or has limits set for. A search still finds every animal.</UIRethemedAnimals_OnlyOwnedTip>
+  <UIRethemedAnimals_ClearLimits>Clear limits</UIRethemedAnimals_ClearLimits>
+  <UIRethemedAnimals_ClearLimitsTip>Remove every limit on this map.</UIRethemedAnimals_ClearLimitsTip>
+  <UIRethemedAnimals_ClearLimitsConfirm>Remove every auto-slaughter limit on this map?</UIRethemedAnimals_ClearLimitsConfirm>
+  <UIRethemedAnimals_NoLimitsTip>No limits are set on this map.</UIRethemedAnimals_NoLimitsTip>
+
+
+  <!-- Settings -->
+  <UIRethemedAnimals_Settings_Parts>What to theme</UIRethemedAnimals_Settings_Parts>
+  <UIRethemedAnimals_Settings_PartsSummary>{0} of {1}</UIRethemedAnimals_Settings_PartsSummary>
+  <UIRethemedAnimals_Settings_PartsHint>Each can be switched back to the game's own.</UIRethemedAnimals_Settings_PartsHint>
+  <UIRethemedAnimals_Settings_Window>Window</UIRethemedAnimals_Settings_Window>
+  <UIRethemedAnimals_Settings_FitToAnimals>Height fits the animals</UIRethemedAnimals_Settings_FitToAnimals>
+  <UIRethemedAnimals_Settings_FitToAnimalsTip>Make the Animals tab only as tall as its animals need, as the game's own is. It sits on the bottom bar, grows upwards as animals join and shrinks as they leave. The height above is the most it grows to, and past that the list scrolls.
+
+Searching, filtering and folding groups don't change its height, so nothing moves under the mouse.</UIRethemedAnimals_Settings_FitToAnimalsTip>
+  <UIRethemedAnimals_Settings_WindowFitSummary>{0} × fits animals</UIRethemedAnimals_Settings_WindowFitSummary>
+  <UIRethemedAnimals_Settings_ResetSize>Reset window size</UIRethemedAnimals_Settings_ResetSize>
+  <UIRethemedAnimals_Settings_ResetSizeTip>Puts the Animals tab back to its usual width and height, not fit to the screen.</UIRethemedAnimals_Settings_ResetSizeTip>
+  <UIRethemedAnimals_Settings_ResetSizeNothing>The window is already its usual size.</UIRethemedAnimals_Settings_ResetSizeNothing>
+  <UIRethemedAnimals_Settings_ResetSizeConfirm>Put the Animals tab back to its usual size? The width and height you set will be lost.</UIRethemedAnimals_Settings_ResetSizeConfirm>
+  <UIRethemedAnimals_Settings_AnimalsTab>Animals tab</UIRethemedAnimals_Settings_AnimalsTab>
+  <UIRethemedAnimals_Settings_AnimalsTabTip>Show the themed Animals tab in place of the game's.</UIRethemedAnimals_Settings_AnimalsTabTip>
+  <UIRethemedAnimals_Settings_Replaced>{0} has its own Animals window, so the themed tab stays out of its way.</UIRethemedAnimals_Settings_Replaced>
+  <UIRethemedAnimals_Settings_ThemedWindows>Themed windows</UIRethemedAnimals_Settings_ThemedWindows>
+  <UIRethemedAnimals_Settings_ThemedWindowsTip>Show the Manage Areas, Auto-slaughter and rename windows in the theme. Turn it off to see the game's own, with anything other mods add to them.</UIRethemedAnimals_Settings_ThemedWindowsTip>
+  <UIRethemedAnimals_Settings_OtherMods>Other mods patch the game's Manage Areas, Auto-slaughter or rename window: {0}. The themed windows stay on, so anything they add there may not show in them. Turn the themed windows off to see the game's own.</UIRethemedAnimals_Settings_OtherMods>
+  <UIRethemedAnimals_Settings_Panels>Panels</UIRethemedAnimals_Settings_Panels>
+  <UIRethemedAnimals_Settings_Filters>Filters</UIRethemedAnimals_Settings_Filters>
+  <UIRethemedAnimals_Settings_FiltersTip>Show the filters on the left. The arrow on their title bar folds them to a strip, and they leave themselves off when the window is too narrow.</UIRethemedAnimals_Settings_FiltersTip>
+  <UIRethemedAnimals_Settings_Details>Details</UIRethemedAnimals_Settings_Details>
+  <UIRethemedAnimals_Settings_DetailsTip>Show the picked animal's details on the right. The arrow on their title bar folds them to a strip, and they leave themselves off when the window is too narrow.</UIRethemedAnimals_Settings_DetailsTip>
+  <UIRethemedAnimals_Settings_List>List</UIRethemedAnimals_Settings_List>
+  <UIRethemedAnimals_Settings_Grouped>Group the animals</UIRethemedAnimals_Settings_Grouped>
+  <UIRethemedAnimals_Settings_GroupControls>Controls on group cards</UIRethemedAnimals_Settings_GroupControls>
+  <UIRethemedAnimals_Settings_GroupControlsTip>Put the training and order checkboxes, the medical care and the area on each group's card, to set them for every animal in the group. Grouped by species, that's every animal of a kind.</UIRethemedAnimals_Settings_GroupControlsTip>
+  <UIRethemedAnimals_Settings_BatchChangesTip>A checkbox on each animal to select it, and the Batch changes section under the list, to change those selected together. Turned off, both go.</UIRethemedAnimals_Settings_BatchChangesTip>
+  <UIRethemedAnimals_Settings_GroupedTip>Put the animals under a card for each species, area, master or life stage, picked in the sort menu. Each card folds with a click. Turn it off for one long list of every animal, as in the game's own tab.</UIRethemedAnimals_Settings_GroupedTip>
+
+  <UIRethemedAnimals_Settings_Opacity>Background opacity</UIRethemedAnimals_Settings_Opacity>
+  <UIRethemedAnimals_Settings_OpacityTip>How solid the window, its title bar and its panels are. Lower it to see the map through them; the rows, cards, buttons, text and icons stay solid. At 0% only those show.</UIRethemedAnimals_Settings_OpacityTip>
+  <UIRethemedAnimals_Settings_DetailsCard>Details</UIRethemedAnimals_Settings_DetailsCard>
+  <UIRethemedAnimals_Settings_DetailsSide>At the side</UIRethemedAnimals_Settings_DetailsSide>
+  <UIRethemedAnimals_Settings_DetailsTop>At the top</UIRethemedAnimals_Settings_DetailsTop>
+  <UIRethemedAnimals_Settings_DetailsTopCompact>At the top, compact</UIRethemedAnimals_Settings_DetailsTopCompact>
+  <UIRethemedAnimals_Settings_DetailsFoldSummary>{0}, on hover</UIRethemedAnimals_Settings_DetailsFoldSummary>
+  <UIRethemedAnimals_Settings_DetailsAbove>Details at the top</UIRethemedAnimals_Settings_DetailsAbove>
+  <UIRethemedAnimals_Settings_DetailsAboveTip>Shows the details as a strip along the top of the tab, laid out from left to right, in place of a column beside the table. The table gets its width.</UIRethemedAnimals_Settings_DetailsAboveTip>
+  <UIRethemedAnimals_Settings_DetailsCompact>Compact mode</UIRethemedAnimals_Settings_DetailsCompact>
+  <UIRethemedAnimals_Settings_DetailsCompactTip>Makes the title bar and the details one block, only as wide as the details need, standing on the filters and the table, so the map shows beside it. Off, the strip runs across the whole tab, its cards stretched to fill it.</UIRethemedAnimals_Settings_DetailsCompactTip>
+  <UIRethemedAnimals_Settings_DetailsFold>Only while hovering or picked</UIRethemedAnimals_Settings_DetailsFold>
+  <UIRethemedAnimals_Settings_DetailsFoldTip>The details show the animal under the mouse. With none under it, they keep showing the animal you picked last; with none picked, they close, and the tab gives up their room so more of the map shows. The table doesn't move as they come and go, and they stay while the mouse is on them.</UIRethemedAnimals_Settings_DetailsFoldTip>
+  <UIRethemedAnimals_Settings_DetailsHeightName>Strip height</UIRethemedAnimals_Settings_DetailsHeightName>
+  <UIRethemedAnimals_Settings_DetailsHeightTip>How tall the details strip is. It gives way where the window is too short to keep room for the table under it.</UIRethemedAnimals_Settings_DetailsHeightTip>
+  <UIRethemedAnimals_Settings_Pixels>{0} px</UIRethemedAnimals_Settings_Pixels>
+
+  <!-- Column layout -->
+  <UIRethemedAnimals_Columns>Columns</UIRethemedAnimals_Columns>
+  <UIRethemedAnimals_ColumnsHint>Every column of the table, in order, with the ones mods add. Drag them into order or hide the ones you don't use; the sort menu can still sort by a hidden one. Production leaves itself out while no animal here makes anything.</UIRethemedAnimals_ColumnsHint>
+  <UIRethemedAnimals_ColumnsPageTip>The table's columns: which show, and in what order.</UIRethemedAnimals_ColumnsPageTip>
+  <UIRethemedAnimals_DetailsPageTip>The details' parts: which show, and in what order.</UIRethemedAnimals_DetailsPageTip>
+  <UIRethemedAnimals_DetailsLayoutHint>The details' parts, after the band with the animal's picture and name, which always shows: top to bottom in the column at the side, left to right in the strip at the top. Drag a row by its handle, or use the arrows, to move a part; the eye shows or hides it. Changes show in the tab at once.</UIRethemedAnimals_DetailsLayoutHint>
+  <UIRethemedAnimals_ResetDetails>Reset details</UIRethemedAnimals_ResetDetails>
+  <UIRethemedAnimals_ResetDetailsTip>Put the details' parts back in their usual order, and show them all.</UIRethemedAnimals_ResetDetailsTip>
+  <UIRethemedAnimals_ResetDetailsNothing>The details' parts are already as they come.</UIRethemedAnimals_ResetDetailsNothing>
+  <UIRethemedAnimals_ResetDetailsConfirm>Put the details' parts back in their usual order, and show them all?</UIRethemedAnimals_ResetDetailsConfirm>
+  <UIRethemedAnimals_Part_Cards>Cards from other mods</UIRethemedAnimals_Part_Cards>
+  <UIRethemedAnimals_Part_CardsTip>What other mods show about an animal, such as its traits, a card for each.</UIRethemedAnimals_Part_CardsTip>
+  <UIRethemedAnimals_Part_Condition>Condition</UIRethemedAnimals_Part_Condition>
+  <UIRethemedAnimals_Part_ConditionTip>Its age, health, food and rest.</UIRethemedAnimals_Part_ConditionTip>
+  <UIRethemedAnimals_Part_Production>Production</UIRethemedAnimals_Part_Production>
+  <UIRethemedAnimals_Part_ProductionTip>The wool, milk or eggs it makes, and how far on they are.</UIRethemedAnimals_Part_ProductionTip>
+  <UIRethemedAnimals_Part_Training>Training</UIRethemedAnimals_Part_Training>
+  <UIRethemedAnimals_Part_TrainingTip>Everything it can be taught, with a tick for each and its steps.</UIRethemedAnimals_Part_TrainingTip>
+  <UIRethemedAnimals_Part_Orders>Care and orders</UIRethemedAnimals_Part_Orders>
+  <UIRethemedAnimals_Part_OrdersTip>Its medical care, its master and every order the table has a tick for.</UIRethemedAnimals_Part_OrdersTip>
+  <UIRethemedAnimals_Part_Bonds>Bonds</UIRethemedAnimals_Part_Bonds>
+  <UIRethemedAnimals_Part_BondsTip>The colonists it's bonded to.</UIRethemedAnimals_Part_BondsTip>
+  <UIRethemedAnimals_Part_Worth>Upkeep and worth</UIRethemedAnimals_Part_Worth>
+  <UIRethemedAnimals_Part_WorthTip>What it eats in a day, what it's worth and how wild it is.</UIRethemedAnimals_Part_WorthTip>
+  <UIRethemedAnimals_ResetColumns>Reset columns</UIRethemedAnimals_ResetColumns>
+  <UIRethemedAnimals_ResetColumnsTip>Put every column back where the game has it, and show them all.</UIRethemedAnimals_ResetColumnsTip>
+  <UIRethemedAnimals_ResetColumnsNothing>The columns are already as the game has them.</UIRethemedAnimals_ResetColumnsNothing>
+  <UIRethemedAnimals_ResetColumnsConfirm>Put every column back where the game has it, and show them all?</UIRethemedAnimals_ResetColumnsConfirm>
+
+  <!-- Help (the button beside the gear) -->
+  <UIRethemedAnimals_Help>Help</UIRethemedAnimals_Help>
+  <UIRethemedAnimals_HelpTip>Every click, key and mark in the tab, explained.</UIRethemedAnimals_HelpTip>
+  <UIRethemedAnimals_HelpTitle>Animals tab help</UIRethemedAnimals_HelpTitle>
+  <UIRethemedAnimals_Help_FoldTip>Click to fold or open.</UIRethemedAnimals_Help_FoldTip>
+  <UIRethemedAnimals_Help_PageAnimals>Animals</UIRethemedAnimals_Help_PageAnimals>
+  <UIRethemedAnimals_Help_PageGroups>Groups</UIRethemedAnimals_Help_PageGroups>
+  <UIRethemedAnimals_Help_PageBatch>Batch changes</UIRethemedAnimals_Help_PageBatch>
+  <UIRethemedAnimals_Help_PageGeneral>General</UIRethemedAnimals_Help_PageGeneral>
+  <UIRethemedAnimals_Help_Controls>Clicks and keys</UIRethemedAnimals_Help_Controls>
+  <UIRethemedAnimals_Help_Marks>What you see</UIRethemedAnimals_Help_Marks>
+  <UIRethemedAnimals_Help_Sorting>Sorting and search</UIRethemedAnimals_Help_Sorting>
+  <UIRethemedAnimals_Help_Panels>Panels</UIRethemedAnimals_Help_Panels>
+  <UIRethemedAnimals_Help_RowClick>Click an animal</UIRethemedAnimals_Help_RowClick>
+  <UIRethemedAnimals_Help_RowClickDoes>Selects just it, and shows it in the details.</UIRethemedAnimals_Help_RowClickDoes>
+  <UIRethemedAnimals_Help_RowClickBatch>Click an animal</UIRethemedAnimals_Help_RowClickBatch>
+  <UIRethemedAnimals_Help_RowClickBatchDoes>Selects just it, and shows it in the details. Clicking a selected one clears the selection.</UIRethemedAnimals_Help_RowClickBatchDoes>
+  <UIRethemedAnimals_Help_RowCtrl>Ctrl + click</UIRethemedAnimals_Help_RowCtrl>
+  <UIRethemedAnimals_Help_RowCtrlDoes>Adds it to the selection, or takes it out.</UIRethemedAnimals_Help_RowCtrlDoes>
+  <UIRethemedAnimals_Help_RowShift>Shift + click</UIRethemedAnimals_Help_RowShift>
+  <UIRethemedAnimals_Help_RowShiftDoes>Selects every animal from the last one you clicked.</UIRethemedAnimals_Help_RowShiftDoes>
+  <UIRethemedAnimals_Help_RowDrag>Drag over animals</UIRethemedAnimals_Help_RowDrag>
+  <UIRethemedAnimals_Help_RowDragDoes>Selects them all. Hold Ctrl to add them to the selection. Near the list's top or bottom, it scrolls.</UIRethemedAnimals_Help_RowDragDoes>
+  <UIRethemedAnimals_Help_RowDouble>Double-click</UIRethemedAnimals_Help_RowDouble>
+  <UIRethemedAnimals_Help_RowDoubleDoes>Goes to it on the map.</UIRethemedAnimals_Help_RowDoubleDoes>
+  <UIRethemedAnimals_Help_RowRight>Right-click</UIRethemedAnimals_Help_RowRight>
+  <UIRethemedAnimals_Help_RowRightDoes>Opens its menu: go to it, rename it, or open its info card.</UIRethemedAnimals_Help_RowRightDoes>
+  <UIRethemedAnimals_Help_RowTick>Checkbox at the start</UIRethemedAnimals_Help_RowTick>
+  <UIRethemedAnimals_Help_RowTickDoes>Selects it. Drag down to select several, or use the heading's to select every animal shown.</UIRethemedAnimals_Help_RowTickDoes>
+  <UIRethemedAnimals_Help_TrainTick>Training checkbox</UIRethemedAnimals_Help_TrainTick>
+  <UIRethemedAnimals_Help_TrainTickDoes>Teaches it, or stops. Drag down a column of them to set it for every animal you pass.</UIRethemedAnimals_Help_TrainTickDoes>
+  <UIRethemedAnimals_Help_OrderTick>Order checkbox</UIRethemedAnimals_Help_OrderTick>
+  <UIRethemedAnimals_Help_OrderTickDoes>Turns an order on or off, such as slaughter or release. Drag down a column of them to set it for every animal you pass.</UIRethemedAnimals_Help_OrderTickDoes>
+  <UIRethemedAnimals_Help_AreaCell>Area</UIRethemedAnimals_Help_AreaCell>
+  <UIRethemedAnimals_Help_AreaCellDoes>Picks where it may go. Hover to see the area on the map.</UIRethemedAnimals_Help_AreaCellDoes>
+  <UIRethemedAnimals_Help_HandlerPick>Handler</UIRethemedAnimals_Help_HandlerPick>
+  <UIRethemedAnimals_Help_HandlerPickDoes>Picks the one colonist who trains it. Others won't, unless you order them to.</UIRethemedAnimals_Help_HandlerPickDoes>
+  <UIRethemedAnimals_Help_HandlerRed>Handler in red</UIRethemedAnimals_Help_HandlerRed>
+  <UIRethemedAnimals_Help_HandlerRedDoes>Its handler can't train it now. Hover to see why. An alert lists them too.</UIRethemedAnimals_Help_HandlerRedDoes>
+  <UIRethemedAnimals_Help_PenCell>Pen</UIRethemedAnimals_Help_PenCell>
+  <UIRethemedAnimals_Help_PenCellDoes>Picks the pens it's kept in. Only in takes it out of every other pen.</UIRethemedAnimals_Help_PenCellDoes>
+  <UIRethemedAnimals_Help_FoodPolicyCell>Food policy</UIRethemedAnimals_Help_FoodPolicyCell>
+  <UIRethemedAnimals_Help_FoodPolicyCellDoes>Picks what it may eat.</UIRethemedAnimals_Help_FoodPolicyCellDoes>
+  <UIRethemedAnimals_Help_MedicalCell>Medical care icon</UIRethemedAnimals_Help_MedicalCell>
+  <UIRethemedAnimals_Help_MedicalCellDoes>Picks the medical care it gets.</UIRethemedAnimals_Help_MedicalCellDoes>
+  <UIRethemedAnimals_Help_SlotColour>Slot colour</UIRethemedAnimals_Help_SlotColour>
+  <UIRethemedAnimals_Help_SlotColourDoes>Green is doing well, yellow is hurt, and red is marked to go.</UIRethemedAnimals_Help_SlotColourDoes>
+  <UIRethemedAnimals_Help_Glow>Glow at the right end</UIRethemedAnimals_Help_Glow>
+  <UIRethemedAnimals_Help_GlowDoes>Marked for slaughter, or to be released. With both, it's split in two.</UIRethemedAnimals_Help_GlowDoes>
+  <UIRethemedAnimals_Help_NextToGo>Next to go tag</UIRethemedAnimals_Help_NextToGo>
+  <UIRethemedAnimals_Help_NextToGoDoes>Over an auto-slaughter limit. It's slaughtered when a handler is free.</UIRethemedAnimals_Help_NextToGoDoes>
+  <UIRethemedAnimals_Help_Tags>Trait tags</UIRethemedAnimals_Help_Tags>
+  <UIRethemedAnimals_Help_TagsDoes>Traits and the like, from other mods, in a column of their own. Green helps and yellow hurts. Hover one to see what it does.</UIRethemedAnimals_Help_TagsDoes>
+  <UIRethemedAnimals_Help_TrainFaint>Faint training icon</UIRethemedAnimals_Help_TrainFaint>
+  <UIRethemedAnimals_Help_TrainFaintDoes>Being taught, not learned yet. The bar along its foot is how far along.</UIRethemedAnimals_Help_TrainFaintDoes>
+  <UIRethemedAnimals_Help_Levels>Numbers over bars</UIRethemedAnimals_Help_Levels>
+  <UIRethemedAnimals_Help_LevelsDoes>Health and food: green when fine, then yellow and red. Production turns green when it's ready.</UIRethemedAnimals_Help_LevelsDoes>
+  <UIRethemedAnimals_Help_OrderSterile>Sterile mark under Orders</UIRethemedAnimals_Help_OrderSterile>
+  <UIRethemedAnimals_Help_OrderSterileDoes>It's sterile already, so it has no checkbox to sterilize it.</UIRethemedAnimals_Help_OrderSterileDoes>
+  <UIRethemedAnimals_Help_CardCorners>Gallery card corners</UIRethemedAnimals_Help_CardCorners>
+  <UIRethemedAnimals_Help_CardCornersDoes>Its sex at the top left. Pregnant and bonded at the top right.</UIRethemedAnimals_Help_CardCornersDoes>
+  <UIRethemedAnimals_Help_AgeTag>Age tag</UIRethemedAnimals_Help_AgeTag>
+  <UIRethemedAnimals_Help_AgeTagDoes>Where it is in its life, from teal while young to red past its life expectancy. Hover for more.</UIRethemedAnimals_Help_AgeTagDoes>
+  <UIRethemedAnimals_Help_GroupClick>Click a group</UIRethemedAnimals_Help_GroupClick>
+  <UIRethemedAnimals_Help_GroupClickDoes>Folds it away, or opens it. It stays that way.</UIRethemedAnimals_Help_GroupClickDoes>
+  <UIRethemedAnimals_Help_GroupCheck>Check at its name's end</UIRethemedAnimals_Help_GroupCheck>
+  <UIRethemedAnimals_Help_GroupCheckDoes>Selects every animal in it, or drops them if they all are.</UIRethemedAnimals_Help_GroupCheckDoes>
+  <UIRethemedAnimals_Help_GroupControls>Checkboxes and buttons on a group</UIRethemedAnimals_Help_GroupControls>
+  <UIRethemedAnimals_Help_GroupControlsDoes>Set training, orders, medical care, the area, the handler or a food policy for every animal in the group.</UIRethemedAnimals_Help_GroupControlsDoes>
+  <UIRethemedAnimals_Help_GroupBy>Group by, in the sort menu</UIRethemedAnimals_Help_GroupBy>
+  <UIRethemedAnimals_Help_GroupByDoes>Groups the animals by species, area, master or life stage, or not at all.</UIRethemedAnimals_Help_GroupByDoes>
+  <UIRethemedAnimals_Help_GroupCount>Number on its picture</UIRethemedAnimals_Help_GroupCount>
+  <UIRethemedAnimals_Help_GroupCountDoes>How many animals it holds.</UIRethemedAnimals_Help_GroupCountDoes>
+  <UIRethemedAnimals_Help_GroupTally>Small icons under its name</UIRethemedAnimals_Help_GroupTally>
+  <UIRethemedAnimals_Help_GroupTallyDoes>How many are male, female, young, pregnant and bonded.</UIRethemedAnimals_Help_GroupTallyDoes>
+  <UIRethemedAnimals_Help_GroupLevels>Numbers in its columns</UIRethemedAnimals_Help_GroupLevels>
+  <UIRethemedAnimals_Help_GroupLevelsDoes>The average of its animals.</UIRethemedAnimals_Help_GroupLevelsDoes>
+  <UIRethemedAnimals_Help_GroupKind>Handling and Trainability</UIRethemedAnimals_Help_GroupKind>
+  <UIRethemedAnimals_Help_GroupKindDoes>What's the same for every animal of a kind, once on its species' card. Show these columns in the settings' column editor.</UIRethemedAnimals_Help_GroupKindDoes>
+  <UIRethemedAnimals_Help_GroupLit>Lit card</UIRethemedAnimals_Help_GroupLit>
+  <UIRethemedAnimals_Help_GroupLitDoes>Every animal in it is selected. A green outline means some are.</UIRethemedAnimals_Help_GroupLitDoes>
+  <UIRethemedAnimals_Help_GroupArea>An area's group</UIRethemedAnimals_Help_GroupArea>
+  <UIRethemedAnimals_Help_GroupAreaDoes>Wears the area's colour.</UIRethemedAnimals_Help_GroupAreaDoes>
+  <UIRethemedAnimals_Help_GroupPen>A pen's group</UIRethemedAnimals_Help_GroupPen>
+  <UIRethemedAnimals_Help_GroupPenDoes>Holds the pen animals its pens take, when grouped by area.</UIRethemedAnimals_Help_GroupPenDoes>
+  <UIRethemedAnimals_Help_BatchSwitch>Switch by the list's name</UIRethemedAnimals_Help_BatchSwitch>
+  <UIRethemedAnimals_Help_BatchSwitchDoes>Turns the checkboxes and Batch changes on or off.</UIRethemedAnimals_Help_BatchSwitchDoes>
+  <UIRethemedAnimals_Help_BatchPickAll>Select all</UIRethemedAnimals_Help_BatchPickAll>
+  <UIRethemedAnimals_Help_BatchPickAllDoes>With none selected, selects every animal shown.</UIRethemedAnimals_Help_BatchPickAllDoes>
+  <UIRethemedAnimals_Help_BatchHeading>Its heading's buttons</UIRethemedAnimals_Help_BatchHeading>
+  <UIRethemedAnimals_Help_BatchHeadingDoes>Set the area, pen, master, handler, food policy, medical care, or training and orders for everyone selected.</UIRethemedAnimals_Help_BatchHeadingDoes>
+  <UIRethemedAnimals_Help_BatchRow>Its row</UIRethemedAnimals_Help_BatchRow>
+  <UIRethemedAnimals_Help_BatchRowDoes>Sets a training or order checkbox, the medical care, the area, the handler or a food policy for everyone selected who can have it.</UIRethemedAnimals_Help_BatchRowDoes>
+  <UIRethemedAnimals_Help_BatchFold>Click its heading</UIRethemedAnimals_Help_BatchFold>
+  <UIRethemedAnimals_Help_BatchFoldDoes>Folds the row away, or opens it.</UIRethemedAnimals_Help_BatchFoldDoes>
+  <UIRethemedAnimals_Help_BatchClear>Reset button</UIRethemedAnimals_Help_BatchClear>
+  <UIRethemedAnimals_Help_BatchClearDoes>Clears the selection.</UIRethemedAnimals_Help_BatchClearDoes>
+  <UIRethemedAnimals_Help_BatchDash>Dash in its row</UIRethemedAnimals_Help_BatchDash>
+  <UIRethemedAnimals_Help_BatchDashDoes>Those selected differ there.</UIRethemedAnimals_Help_BatchDashDoes>
+  <UIRethemedAnimals_Help_BatchNotch>Notch on a checkbox</UIRethemedAnimals_Help_BatchNotch>
+  <UIRethemedAnimals_Help_BatchNotchDoes>Some of those selected have it, but not all.</UIRethemedAnimals_Help_BatchNotchDoes>
+  <UIRethemedAnimals_Help_BatchOwn>An animal's own controls</UIRethemedAnimals_Help_BatchOwn>
+  <UIRethemedAnimals_Help_BatchOwnDoes>Only ever change that animal.</UIRethemedAnimals_Help_BatchOwnDoes>
+  <UIRethemedAnimals_Help_BatchAsk>Slaughter or release for several</UIRethemedAnimals_Help_BatchAsk>
+  <UIRethemedAnimals_Help_BatchAskDoes>Asks first, as it can't be undone.</UIRethemedAnimals_Help_BatchAskDoes>
+  <UIRethemedAnimals_Help_HeadClick>Click a heading</UIRethemedAnimals_Help_HeadClick>
+  <UIRethemedAnimals_Help_HeadClickDoes>Sorts by it, most first, or names from A. Click again to reverse it, and a third time to reset.</UIRethemedAnimals_Help_HeadClickDoes>
+  <UIRethemedAnimals_Help_HeadRight>Right-click a heading</UIRethemedAnimals_Help_HeadRight>
+  <UIRethemedAnimals_Help_HeadRightDoes>Sorts the other way round first.</UIRethemedAnimals_Help_HeadRightDoes>
+  <UIRethemedAnimals_Help_SortMenu>Sort button</UIRethemedAnimals_Help_SortMenu>
+  <UIRethemedAnimals_Help_SortMenuDoes>Sorts by any column, hidden ones too, picks which way round, and what to group by.</UIRethemedAnimals_Help_SortMenuDoes>
+  <UIRethemedAnimals_Help_Search>Search</UIRethemedAnimals_Help_Search>
+  <UIRethemedAnimals_Help_SearchDoes>Finds animals by name, kind, master, area or trait.</UIRethemedAnimals_Help_SearchDoes>
+  <UIRethemedAnimals_Help_Filters>Filter chips</UIRethemedAnimals_Help_Filters>
+  <UIRethemedAnimals_Help_FiltersDoes>Show only the animals that match. Any chip in a group lets an animal through, and it must get through every group.</UIRethemedAnimals_Help_FiltersDoes>
+  <UIRethemedAnimals_Help_FilterGroups>Click a filter group's heading</UIRethemedAnimals_Help_FilterGroups>
+  <UIRethemedAnimals_Help_FilterGroupsDoes>Folds it away, or opens it. A green count says how many of its filters are on.</UIRethemedAnimals_Help_FilterGroupsDoes>
+  <UIRethemedAnimals_Help_TraitChips>Trait chips</UIRethemedAnimals_Help_TraitChips>
+  <UIRethemedAnimals_Help_TraitChipsDoes>Click once for animals with it, again for those without it, and again to stop.</UIRethemedAnimals_Help_TraitChipsDoes>
+  <UIRethemedAnimals_Help_View>Table and gallery buttons</UIRethemedAnimals_Help_View>
+  <UIRethemedAnimals_Help_ViewDoes>Show the animals as rows or as picture cards.</UIRethemedAnimals_Help_ViewDoes>
+  <UIRethemedAnimals_Help_Fold>Arrow on a panel's title bar</UIRethemedAnimals_Help_Fold>
+  <UIRethemedAnimals_Help_FoldDoes>Folds the filters or details to a strip, giving the table their width.</UIRethemedAnimals_Help_FoldDoes>
+  <UIRethemedAnimals_Help_Windows>Auto-slaughter, Manage areas</UIRethemedAnimals_Help_Windows>
+  <UIRethemedAnimals_Help_WindowsDoes>Open the game's windows, in the theme.</UIRethemedAnimals_Help_WindowsDoes>
+  <UIRethemedAnimals_Help_Gear>Gear</UIRethemedAnimals_Help_Gear>
+  <UIRethemedAnimals_Help_GearDoes>Opens the settings: size, panels, groups, columns and the details' parts.</UIRethemedAnimals_Help_GearDoes>
+
+  <!-- Another mod's presets for every animal (Better Pawn Control's), in a row under the list. Its name and buttons' names are that mod's own words. -->
+  <UIRethemedAnimals_PresetTip>Saves what every animal has now to the one in use. Then loads the one you pick.</UIRethemedAnimals_PresetTip>
+  <UIRethemedAnimals_PresetManage>Manage presets</UIRethemedAnimals_PresetManage>
+  <UIRethemedAnimals_PresetManageTip>Opens the window to add, rename and remove them.</UIRethemedAnimals_PresetManageTip>
+  <UIRethemedAnimals_PresetCopy>Copy preset</UIRethemedAnimals_PresetCopy>
+  <UIRethemedAnimals_PresetCopyTip>Copies the one in use.</UIRethemedAnimals_PresetCopyTip>
+  <UIRethemedAnimals_PresetPaste>Paste preset</UIRethemedAnimals_PresetPaste>
+  <UIRethemedAnimals_PresetPasteTip>Pastes the copied one over the one in use.</UIRethemedAnimals_PresetPasteTip>
+  <UIRethemedAnimals_PresetPasteNoneTip>Nothing copied yet.</UIRethemedAnimals_PresetPasteNoneTip>
+  <UIRethemedAnimals_Help_Presets>Presets</UIRethemedAnimals_Help_Presets>
+  <UIRethemedAnimals_Help_PresetPick>Click the preset</UIRethemedAnimals_Help_PresetPick>
+  <UIRethemedAnimals_Help_PresetPickDoes>Saves what every animal has now to the one in use. Then loads the one you pick.</UIRethemedAnimals_Help_PresetPickDoes>
+  <UIRethemedAnimals_Help_PresetManage>Gear</UIRethemedAnimals_Help_PresetManage>
+  <UIRethemedAnimals_Help_PresetManageDoes>Opens the window to add, rename and remove presets.</UIRethemedAnimals_Help_PresetManageDoes>
+  <UIRethemedAnimals_Help_PresetCopy>Copy and paste</UIRethemedAnimals_Help_PresetCopy>
+  <UIRethemedAnimals_Help_PresetCopyDoes>Copy takes the preset in use. Paste puts it over the one in use.</UIRethemedAnimals_Help_PresetCopyDoes>
+</LanguageData>

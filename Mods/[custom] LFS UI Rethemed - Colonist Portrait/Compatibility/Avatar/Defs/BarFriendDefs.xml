@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Avatar's transpiler on each colonist's card swaps the game's portrait for its avatar, while its
+       "Show avatars in colonist bar" is on. The themed bar draws the avatar itself
+       (BarPortraitDefs.xml), so what it adds shows. Its prefix on GetPawnTextureRect only sizes the
+       game's own portrait, which the themed bar doesn't use. -->
+  <UIRethemed.ColonistPortrait.BarFriendDef>
+    <defName>UIRethemedColonistPortrait_Avatar</defName>
+    <harmonyId>AvatarMod</harmonyId>
+  </UIRethemed.ColonistPortrait.BarFriendDef>
+</Defs>

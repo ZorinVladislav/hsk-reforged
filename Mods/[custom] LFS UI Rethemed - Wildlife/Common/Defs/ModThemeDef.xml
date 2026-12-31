@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Wildlife's tab on UI Rethemed - Core's settings page. On it, players can give the
+  Wildlife tab colours of its own for any of the theme's colours (no <coreColors>, so all of them),
+  pick the threats' colours below, and give the parts under <patterns> a pattern of their own.
+
+  The threats' colours say how dangerous an animal is at a glance, so they're the mod's own, never
+  the theme's: RRGGBB, so no palette turns a passive animal red, until a player picks one here. Each
+  has the lighter colour its text and icons take, under Threat text. Leather wears the aggressive
+  orange wherever a hunt's yield shows. The mod reads them by <key> (WildlifeWidgets.ThreatColor and
+  ThreatTextColor in its code, the text's key being the threat's + "Text"), so another mod can patch
+  a default. The same goes for the levels (good, low, bad and information, with their text colours),
+  an animal's age (young and old, with the levels between), and the marks: what's good or bad, how
+  old and what's marked mean the same under every palette.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedWildlife_Theme</defName>
+    <label>wildlife</label>
+    <description>The Wildlife tab: its title bar, panels, list and details, and the threats' colours.</description>
+    <mod>LazyFridayStudio.UIRethemed.Wildlife</mod>
+    <icon>paw-print</icon>
+    <order>50</order>
+    <colors>
+      <li>
+        <key>passive</key>
+        <label>passive</label>
+        <description>An animal that never turns on anyone: its threat's tag, slot and rail, and its header in the details.</description>
+        <group>Threats</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>wary</key>
+        <label>wary</label>
+        <description>An animal that may turn on its hunter: its threat's tag, slot and rail, and its header in the details.</description>
+        <group>Threats</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>aggressive</key>
+        <label>aggressive</label>
+        <description>An animal likely to turn on its hunter: its threat's tag, slot and rail, and its header in the details. Leather wears it too, wherever a hunt's yield shows.</description>
+        <group>Threats</group>
+        <color>B8702C</color>
+      </li>
+      <li>
+        <key>dangerous</key>
+        <label>dangerous</label>
+        <description>An animal strong enough to kill: its threat's tag, slot and rail, and its header in the details.</description>
+        <group>Threats</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>wildPerson</key>
+        <label>wild people</label>
+        <description>Wild men and women: their tag, slot and rail, and their header in the details. Vanilla's colour for a wild person's name, deepened to the theme's strength.</description>
+        <group>Threats</group>
+        <color>AC4CAC</color>
+      </li>
+      <li>
+        <key>passiveText</key>
+        <label>passive</label>
+        <description>Text and icons in the passive colour: the threat's name, and its icon on a tag.</description>
+        <group>Threat text</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>waryText</key>
+        <label>wary</label>
+        <description>Text and icons in the wary colour: the threat's name, its icon on a tag, and its revenge chance.</description>
+        <group>Threat text</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>aggressiveText</key>
+        <label>aggressive</label>
+        <description>Text and icons in the aggressive colour: the threat's name, its icon on a tag, its revenge chance, and leather amounts.</description>
+        <group>Threat text</group>
+        <color>F2B27A</color>
+      </li>
+      <li>
+        <key>dangerousText</key>
+        <label>dangerous</label>
+        <description>Text and icons in the dangerous colour: the threat's name, its icon on a tag, and its revenge chance.</description>
+        <group>Threat text</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>wildPersonText</key>
+        <label>wild people</label>
+        <description>Text and icons in wild people's colour.</description>
+        <group>Threat text</group>
+        <color>FFCCFF</color>
+      </li>
+      <!-- What's good, middling and bad, and plain information, wherever the tab shows a level or a
+           number with a meaning: wildness, the taming skill, health, combat power, size, speed,
+           training. The mod's own, so they mean the same under every palette (style guide §3). -->
+      <li>
+        <key>good</key>
+        <label>good</label>
+        <description>What's easy or well: low wildness, a taming skill your tamers have, good health, the most trainable, what an animal gives once tamed.</description>
+        <group>Levels</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>low</key>
+        <label>low</label>
+        <description>What's middling: a taming skill only some of a kind need, health that's getting low, a sick animal, the chance it turns on its tamer.</description>
+        <group>Levels</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>bad</key>
+        <label>bad</label>
+        <description>What's hard or dangerous: high wildness, a taming skill none of your tamers have, poor health, combat power past Dangerous, a predator, manhunters.</description>
+        <group>Levels</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>info</key>
+        <label>information</label>
+        <description>Plain facts with no good or bad to them: body size, speed, combat power below Dangerous, training between the least and the most, a pregnancy.</description>
+        <group>Levels</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>excellent</key>
+        <label>excellent</label>
+        <description>The best there is: a colonist's Animals or Shooting skill from 15 in Who's picker. From 10 it's good, from 5 information.</description>
+        <group>Levels</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>goodText</key>
+        <label>good</label>
+        <description>Text and icons in the good colour.</description>
+        <group>Level text</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>lowText</key>
+        <label>low</label>
+        <description>Text and icons in the low colour.</description>
+        <group>Level text</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>badText</key>
+        <label>bad</label>
+        <description>Text and icons in the bad colour.</description>
+        <group>Level text</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>infoText</key>
+        <label>information</label>
+        <description>Text and icons in the information colour.</description>
+        <group>Level text</group>
+        <color>9FD3FF</color>
+      </li>
+      <!-- An animal's age, on its tag, in the Age column and in the details: young, then the levels'
+           good, low, old and bad as it nears and passes its life expectancy. -->
+      <li>
+        <key>young</key>
+        <label>young</label>
+        <description>An animal not yet grown.</description>
+        <group>Age</group>
+        <color>2CA49A</color>
+      </li>
+      <li>
+        <key>old</key>
+        <label>old</label>
+        <description>An animal nearing its life expectancy, between the low and bad colours.</description>
+        <group>Age</group>
+        <color>B8702C</color>
+      </li>
+      <!-- The marks and what a hunt brings in, as vanilla colours them. -->
+      <li>
+        <key>hunt</key>
+        <label>hunting</label>
+        <description>Marked for hunting: its box, the glow on its row and the summary's count.</description>
+        <group>Marks</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>tame</key>
+        <label>taming</label>
+        <description>Marked for taming: its box, the glow on its row and the summary's count.</description>
+        <group>Marks</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>meat</key>
+        <label>meat</label>
+        <description>Meat wherever a hunt's yield shows: its slot in the details and the summary.</description>
+        <group>Marks</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>meatText</key>
+        <label>meat amounts</label>
+        <description>How much meat, wherever a hunt's yield shows.</description>
+        <group>Marks</group>
+        <color>EE7474</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. The mod reads them by <key>
+         (WildlifeWidgets.TitleBarPattern and DetailsHeaderPattern in its code). -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Wildlife tab's title bar, in the window or, in compact mode, on the block over it.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>detailsHeader</key>
+        <label>details header</label>
+        <description>The pattern on the details' header, the band in the threat's colour behind the kind's picture, name and chips.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

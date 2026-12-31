@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Info Card's tab on UI Rethemed - Core's settings page. On it, players can give the
+  info card colours of its own for any of the theme's colours (no <coreColors>, so all of them),
+  pick the colours below, which the theme has none of, and give its title bar a pattern of its own
+  (the theme's until picked).
+
+  The colours below are the stats list's categories (StatCategoryLookDefs.xml names them by
+  <key>): each means one kind of stat, so they're RRGGBB rather than following the palette, as no
+  palette should turn the combat stats the colour of the health ones. Another mod can patch a
+  default, or add a colour of its own here for its categories' look. The arrow by the better of
+  two compared values is RRGGBB too, as it means better under every palette.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedInfoCard_Theme</defName>
+    <label>info card</label>
+    <description>The info card the "i" buttons open: its title bar, head, stats list and details.</description>
+    <mod>LazyFridayStudio.UIRethemed.InfoCard</mod>
+    <icon>info</icon>
+    <order>90</order>
+    <colors>
+      <li>
+        <key>basics</key>
+        <label>basics</label>
+        <description>The Basics category of the stats list: its heading's icon and the rail its stats hang off.</description>
+        <group>Stat categories</group>
+        <color>4F7FC4</color>
+      </li>
+      <li>
+        <key>combat</key>
+        <label>combat</label>
+        <description>Weapons and a creature's combat stats in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>B8402F</color>
+      </li>
+      <li>
+        <key>protection</key>
+        <label>protection</label>
+        <description>Apparel, and a creature's resistances and sensitivities, in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>D98A2B</color>
+      </li>
+      <li>
+        <key>health</key>
+        <label>health</label>
+        <description>Health, surgery, implants and effects on the body in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>C4508F</color>
+      </li>
+      <li>
+        <key>food</key>
+        <label>food</label>
+        <description>A creature's food stats in the stats list: their heading's icon and the rail they hang off.</description>
+        <group>Stat categories</group>
+        <color>8CB82F</color>
+      </li>
+      <li>
+        <key>social</key>
+        <label>social</label>
+        <description>A creature's social stats in the stats list: their heading's icon and the rail they hang off.</description>
+        <group>Stat categories</group>
+        <color>E07AB0</color>
+      </li>
+      <li>
+        <key>work</key>
+        <label>work</label>
+        <description>A creature's work stats in the stats list: their heading's icon and the rail they hang off.</description>
+        <group>Stat categories</group>
+        <color>C4A02C</color>
+      </li>
+      <li>
+        <key>nature</key>
+        <label>nature</label>
+        <description>Animals, what they produce, terrain and genetics in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>5FAF7A</color>
+      </li>
+      <li>
+        <key>psychic</key>
+        <label>psychic</label>
+        <description>Psyfocus, meditation, abilities and psychic rituals in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>9A5FD0</color>
+      </li>
+      <li>
+        <key>drugs</key>
+        <label>drugs</label>
+        <description>Drugs, addiction and serums in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>6A5FC4</color>
+      </li>
+      <li>
+        <key>tech</key>
+        <label>buildings and machines</label>
+        <description>Buildings, mechanoids, mechanitors and containment in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>4FA3C4</color>
+      </li>
+      <li>
+        <key>materials</key>
+        <label>materials and equipment</label>
+        <description>What a material or a piece of equipment changes, in the stats list: their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>2CA69A</color>
+      </li>
+      <li>
+        <key>other</key>
+        <label>other</label>
+        <description>Every other category of the stats list (where it comes from, misc, a mod's own with no look of its own): their headings' icons and the rails their stats hang off.</description>
+        <group>Stat categories</group>
+        <color>8A8A8A</color>
+      </li>
+      <li>
+        <key>compareBetter</key>
+        <label>better</label>
+        <description>While comparing two things, the arrow by the better of their values. It means better, so it stays the same whatever palette is picked.</description>
+        <group>Comparing</group>
+        <color>3FAE55</color>
+      </li>
+    </colors>
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the info card's title bar.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

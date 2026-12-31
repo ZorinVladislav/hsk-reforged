@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Needs_Thoughts>Thoughts</UIRethemedInspectorTabs_Needs_Thoughts>
+  <UIRethemedInspectorTabs_Needs_TotalMoodEffect>Total mood effect</UIRethemedInspectorTabs_Needs_TotalMoodEffect>
+  <UIRethemedInspectorTabs_Needs_TotalMoodEffectTip>The sum of every thought's effect on mood. Mood drifts towards its base level plus this total.</UIRethemedInspectorTabs_Needs_TotalMoodEffectTip>
+  <UIRethemedInspectorTabs_Needs_Major>Essential needs</UIRethemedInspectorTabs_Needs_Major>
+  <UIRethemedInspectorTabs_Needs_Minor>Minor needs</UIRethemedInspectorTabs_Needs_Minor>
+  <UIRethemedInspectorTabs_Needs_BreakThresholds>Mental break thresholds</UIRethemedInspectorTabs_Needs_BreakThresholds>
+  <UIRethemedInspectorTabs_Needs_Level>Level</UIRethemedInspectorTabs_Needs_Level>
+  <UIRethemedInspectorTabs_Needs_Current>Current</UIRethemedInspectorTabs_Needs_Current>
+  <UIRethemedInspectorTabs_Needs_Target>Heading to</UIRethemedInspectorTabs_Needs_Target>
+  <UIRethemedInspectorTabs_Needs_Trend>Trend</UIRethemedInspectorTabs_Needs_Trend>
+  <UIRethemedInspectorTabs_Needs_Rising>Rising</UIRethemedInspectorTabs_Needs_Rising>
+  <UIRethemedInspectorTabs_Needs_Falling>Falling</UIRethemedInspectorTabs_Needs_Falling>
+  <UIRethemedInspectorTabs_Needs_LearningDesire>Learning desire</UIRethemedInspectorTabs_Needs_LearningDesire>
+  <UIRethemedInspectorTabs_Needs_MoodEffect>Mood {0}</UIRethemedInspectorTabs_Needs_MoodEffect>
+  <UIRethemedInspectorTabs_Needs_Duration>Duration</UIRethemedInspectorTabs_Needs_Duration>
+  <UIRethemedInspectorTabs_Needs_ExpiresIn>Expires in</UIRethemedInspectorTabs_Needs_ExpiresIn>
+  <UIRethemedInspectorTabs_Needs_FirstExpires>First expires in</UIRethemedInspectorTabs_Needs_FirstExpires>
+  <UIRethemedInspectorTabs_Needs_LastExpires>Last expires in</UIRethemedInspectorTabs_Needs_LastExpires>
+  <UIRethemedInspectorTabs_Needs_Stacked>Stacked</UIRethemedInspectorTabs_Needs_Stacked>
+  <UIRethemedInspectorTabs_Needs_FromPrecept>From precept</UIRethemedInspectorTabs_Needs_FromPrecept>
+  <UIRethemedInspectorTabs_Needs_Positive>Positive</UIRethemedInspectorTabs_Needs_Positive>
+  <UIRethemedInspectorTabs_Needs_Negative>Negative</UIRethemedInspectorTabs_Needs_Negative>
+</LanguageData>

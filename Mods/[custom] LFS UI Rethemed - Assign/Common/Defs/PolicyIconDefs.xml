@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The icons the game's starting policies are shown with, matched by the policy's name as the game
+  writes it (its translation key), or for a drug policy made from a DrugPolicyDef, by that def. A
+  player's own policy, or one renamed, has its kind's icon until the player picks one in its window.
+
+  Any mod can add one for its own starting policies, or patch one here (the README, "Policy icons").
+  <icon> is one of UI Rethemed - Core's Phosphor icons, or thing:defName for an item's own picture;
+  <color> is the icon's colour (RRGGBB), which the player can pick again in the policy's window.
+-->
+<Defs>
+
+  <!-- Apparel: the game's OutfitDatabase -->
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_OutfitAnything</defName>
+    <kind>apparel</kind>
+    <labelKey>OutfitAnything</labelKey>
+    <icon>infinity</icon>
+    <color>5B9BD5</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_OutfitWorker</defName>
+    <kind>apparel</kind>
+    <labelKey>OutfitWorker</labelKey>
+    <icon>hard-hat</icon>
+    <color>D4A62A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_OutfitSoldier</defName>
+    <kind>apparel</kind>
+    <labelKey>OutfitSoldier</labelKey>
+    <icon>shield</icon>
+    <color>C8473A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_OutfitNudist</defName>
+    <kind>apparel</kind>
+    <labelKey>OutfitNudist</labelKey>
+    <icon>person-arms-spread</icon>
+    <color>E08E9B</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_OutfitSlave</defName>
+    <kind>apparel</kind>
+    <labelKey>OutfitSlave</labelKey>
+    <icon>link</icon>
+    <color>9C7A5B</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_OutfitSpacefarer</defName>
+    <kind>apparel</kind>
+    <labelKey>OutfitSpacefarer</labelKey>
+    <icon>rocket</icon>
+    <color>8A7BE0</color>
+  </UIRethemed.Assign.PolicyIconDef>
+
+  <!-- Food: the game's FoodRestrictionDatabase -->
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodLavish</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionLavish</labelKey>
+    <icon>crown</icon>
+    <color>E0B23A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodFine</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionFine</labelKey>
+    <icon>cooking-pot</icon>
+    <color>5FB8E0</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodSimple</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionSimple</labelKey>
+    <icon>bowl-food</icon>
+    <color>9CB85A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodPaste</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionPaste</labelKey>
+    <icon>drop</icon>
+    <color>4FC2B0</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodRaw</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionRaw</labelKey>
+    <icon>carrot</icon>
+    <color>E0823A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodNothing</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionNothing</labelKey>
+    <icon>prohibit</icon>
+    <color>9A9A9A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodVegetarian</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionVegetarian</labelKey>
+    <icon>leaf</icon>
+    <color>5FC26A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodCarnivore</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionCarnivore</labelKey>
+    <icon>bone</icon>
+    <color>D0564A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodCannibal</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionCannibal</labelKey>
+    <icon>skull</icon>
+    <color>A8324E</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_FoodInsectMeat</defName>
+    <kind>food</kind>
+    <labelKey>FoodRestrictionInsectMeat</labelKey>
+    <icon>bug</icon>
+    <color>B8A33A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+
+  <!-- Drugs: the game's DrugPolicyDefs -->
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_DrugSocial</defName>
+    <kind>drug</kind>
+    <drugPolicy>SocialDrugs</drugPolicy>
+    <icon>handshake</icon>
+    <color>5B9BD5</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_DrugNone</defName>
+    <kind>drug</kind>
+    <drugPolicy>NoDrugs</drugPolicy>
+    <icon>prohibit</icon>
+    <color>5FC26A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_DrugUnrestricted</defName>
+    <kind>drug</kind>
+    <drugPolicy>Unrestricted</drugPolicy>
+    <icon>infinity</icon>
+    <color>D0564A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_DrugOneDrink</defName>
+    <kind>drug</kind>
+    <drugPolicy>OneDrinkPerDay</drugPolicy>
+    <icon>beer-stein</icon>
+    <color>E0A23A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+
+  <!-- Reading: the game's ReadingPolicyDatabase -->
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_ReadingAll</defName>
+    <kind>reading</kind>
+    <labelKey>AllReadingPolicy</labelKey>
+    <icon>books</icon>
+    <color>5B9BD5</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_ReadingTextbooks</defName>
+    <kind>reading</kind>
+    <labelKey>TextbookPolicy</labelKey>
+    <icon>graduation-cap</icon>
+    <color>5FC26A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_ReadingSchematics</defName>
+    <kind>reading</kind>
+    <labelKey>SchematicPolicy</labelKey>
+    <icon>compass-tool</icon>
+    <color>4FC2D8</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_ReadingNovels</defName>
+    <kind>reading</kind>
+    <labelKey>NovelPolicy</labelKey>
+    <icon>feather</icon>
+    <color>D47FC8</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_ReadingTomes</defName>
+    <kind>reading</kind>
+    <labelKey>TomePolicy</labelKey>
+    <icon>scroll</icon>
+    <color>9A6BE0</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_ReadingMaps</defName>
+    <kind>reading</kind>
+    <labelKey>MapPolicy</labelKey>
+    <icon>map-trifold</icon>
+    <color>E0A23A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+  <UIRethemed.Assign.PolicyIconDef>
+    <defName>UIRethemedAssign_ReadingNone</defName>
+    <kind>reading</kind>
+    <labelKey>NoneReadingPolicy</labelKey>
+    <icon>prohibit</icon>
+    <color>9A9A9A</color>
+  </UIRethemed.Assign.PolicyIconDef>
+
+</Defs>

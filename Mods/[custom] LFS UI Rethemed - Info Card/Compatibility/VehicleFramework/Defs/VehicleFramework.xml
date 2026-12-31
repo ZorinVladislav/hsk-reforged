@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vehicle Framework's vehicles (Vanilla Vehicles Expanded's and every other mod's built on it), in
+  XML alone, as UI Rethemed - Colonist Card and Architect have them. Loaded only while Vehicle
+  Framework is active (LoadFolders.xml), with no code of its own: every name below is text, so a
+  rename in Vehicle Framework is an XML fix here.
+
+  Vehicle Framework draws a vehicle's info card itself, from stats of its own that the game's card
+  never reads. Here it fills that list for the themed card instead, and the Stats page shows it as
+  the game's: its categories, values, explanations and links. A vehicle's card has only the Stats
+  page, as Vehicle Framework's has. Its picture is Vehicle Framework's own, side on in its paint, as
+  the framework draws it wherever the game draws a thing's icon.
+-->
+<Defs>
+
+  <UIRethemed.InfoCard.StatListDef>
+    <defName>UIRethemedInfoCard_VehicleFramework</defName>
+    <mod>SmashPhil.VehicleFramework</mod>
+    <subjects>
+      <li><thingClass>Vehicles.VehiclePawn</thingClass></li>
+      <!-- A vehicle being built, and a vehicle's build def (the Architect's "i"): the vehicle def they make. -->
+      <li>
+        <thingClass>Vehicles.VehicleBuilding</thingClass>
+        <given>Vehicles.VehicleBuilding.VehicleDef</given>
+      </li>
+      <li>
+        <defClass>Vehicles.VehicleBuildDef</defClass>
+        <given>Vehicles.VehicleBuildDef.thingToSpawn</given>
+      </li>
+    </subjects>
+    <!-- Its card's own steps: begun for the vehicle (or its def) and the card, the list filled, then let go. -->
+    <begin>Vehicles.VehicleInfoCard:Init</begin>
+    <read>Vehicles.VehicleInfoCard:TryRecacheEntries</read>
+    <list>Vehicles.VehicleInfoCard:cachedDrawEntries</list>
+    <end>Vehicles.VehicleInfoCard:Clear</end>
+    <!-- Each VehicleStatDrawEntry's members. -->
+    <entry>
+      <label>LabelCap</label>
+      <value>ValueString</value>
+      <category>category</category>
+      <categoryLabel>CategoryLabel</categoryLabel>
+      <categoryOrder>CategoryDisplayOrder</categoryOrder>
+      <priority>DisplayPriorityWithinCategory</priority>
+      <shows>ShouldDisplay</shows>
+      <explanation>GetExplanationText</explanation>
+      <links>GetHyperlinks</links>
+      <!-- Its VehicleStatDef, whose icon is below. -->
+      <def>stat</def>
+    </entry>
+    <pages>
+      <li>Stats</li>
+    </pages>
+    <!-- Each turret's stats are a category of their own, named for it, with no def: they wear the turrets' look. -->
+    <madeCategoryLook>UIRethemedInfoCard_Look_VehicleTurrets</madeCategoryLook>
+  </UIRethemed.InfoCard.StatListDef>
+
+  <!--
+    Icons for Vehicle Framework's own stats (VehicleStatDefs), as the game's stats have theirs from
+    Core's GameIconDefs, so any UI Rethemed mod shows the same one.
+  -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_MoveSpeed</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>MoveSpeed</li></forDefs><icon>gauge</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_Acceleration</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>AccelerationRate</li></forDefs><icon>chart-line-up</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_Cargo</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>CargoCapacity</li></forDefs><icon>package</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_Repair</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>RepairRate</li></forDefs><icon>wrench</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_Mass</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>Mass</li></forDefs><icon>scales</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_Integrity</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>BodyIntegrity</li></forDefs><icon>shield-check</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_Sabotage</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>WorkToSabotage</li></forDefs><icon>bomb</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_FlightSpeed</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>FlightSpeed</li></forDefs><icon>airplane</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_VehicleStatIcon_FlightControl</defName><defType>Vehicles.VehicleStatDef</defType><forDefs><li>FlightControl</li></forDefs><icon>compass</icon></UIRethemed.Core.GameIconDef>
+
+  <!--
+    Icons for the rows Vehicle Framework writes itself (a vehicle's crew, fuel and upgrades, each
+    turret's), found by their translation keys, so they match in any language. Vanilla Vehicles
+    Expanded's tier row too; a key of a mod that isn't loaded is skipped.
+  -->
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Crew</defName><labelKeys><li>VF_CrewCount</li></labelKeys><icon>users</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_FuelType</defName><labelKeys><li>VF_FuelType</li></labelKeys><icon>gas-pump</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_FuelUse</defName><labelKeys><li>VF_FuelConsumptionRate</li></labelKeys><icon>drop</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_FuelCapacity</defName><labelKeys><li>VF_FuelCapacity</li></labelKeys><icon>battery-high</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_SpaceFlight</defName><labelKeys><li>VF_SpaceFlight</li></labelKeys><icon>rocket</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Upgradeable</defName><labelKeys><li>VF_Upgradeable</li></labelKeys><icon>arrow-fat-up</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Tier</defName><labelKeys><li>VVE_VehicleTier</li></labelKeys><icon>medal</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_FireModes</defName><labelKeys><li>VF_FireModes</li></labelKeys><icon>crosshair-simple</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Rotatable</defName><labelKeys><li>VF_Rotatable</li></labelKeys><icon>arrow-clockwise</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Magazine</defName><labelKeys><li>VF_MagazineCapacity</li></labelKeys><icon>stack</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_MinRange</defName><labelKeys><li>VF_MinRange</li></labelKeys><icon>arrows-in</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_MaxRange</defName><labelKeys><li>VF_MaxRange</li></labelKeys><icon>arrows-out</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Warmup</defName><labelKeys><li>VF_WarmupTime</li></labelKeys><icon>timer</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Reload</defName><labelKeys><li>VF_ReloadTime</li></labelKeys><icon>hourglass</icon></UIRethemed.InfoCard.StatRowIconDef>
+  <UIRethemed.InfoCard.StatRowIconDef><defName>UIRethemedInfoCard_VehicleRowIcon_Turning</defName><labelKeys><li>VF_RotationSpeed</li></labelKeys><icon>compass</icon></UIRethemed.InfoCard.StatRowIconDef>
+
+  <!-- Its stat categories' looks, as the game's own have theirs. -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_VehicleBasics</defName>
+    <categories>
+      <li>VehicleBasicsImportant</li>
+      <li>VehicleBasics</li>
+    </categories>
+    <icon>info</icon>
+    <colorKey>basics</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_VehicleAerial</defName>
+    <categories>
+      <li>VehicleAerial</li>
+    </categories>
+    <icon>airplane-tilt</icon>
+    <colorKey>tech</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_VehicleRefuelable</defName>
+    <categories>
+      <li>VehicleRefuelable</li>
+    </categories>
+    <icon>gas-pump</icon>
+    <colorKey>materials</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_VehicleCombat</defName>
+    <categories>
+      <li>VehicleCombat</li>
+    </categories>
+    <icon>shield</icon>
+    <colorKey>combat</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_VehicleTurrets</defName>
+    <categories>
+      <li>VehicleTurrets</li>
+    </categories>
+    <icon>crosshair</icon>
+    <colorKey>combat</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+</Defs>

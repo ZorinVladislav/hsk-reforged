@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Combat Extended swaps every pawn's Gear tab for its own inventory tab, a subclass of the vanilla
+        one. This draws it as the themed Gear tab; the other files here bring over what CE's tab adds.
+    -->
+    <UIRethemed.InspectorTabs.ThemedTabDef>
+        <defName>CombatExtended_Inventory</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <tabClass>CombatExtended.ITab_Inventory</tabClass>
+    </UIRethemed.InspectorTabs.ThemedTabDef>
+
+    <!--
+        CE puts its helmets on its two extra head layers as well as Overhead. They stay in the Head slot,
+        and the two layers' slots show as covered by them. Items only on those layers (a war veil, say)
+        still go in the layers' own slots, as do webbing, backpacks and shields.
+    -->
+    <UIRethemed.InspectorTabs.GearLayerDef>
+        <defName>CombatExtended_OnHead</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <layer>OnHead</layer>
+        <yieldTo>
+            <li>Overhead</li>
+        </yieldTo>
+    </UIRethemed.InspectorTabs.GearLayerDef>
+    <UIRethemed.InspectorTabs.GearLayerDef>
+        <defName>CombatExtended_StrappedHead</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <layer>StrappedHead</layer>
+        <yieldTo>
+            <li>Overhead</li>
+        </yieldTo>
+    </UIRethemed.InspectorTabs.GearLayerDef>
+</Defs>

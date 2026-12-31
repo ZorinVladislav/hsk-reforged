@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInfoCard_CardPart>Карточка сведений</UIRethemedInfoCard_CardPart>
+  <UIRethemedInfoCard_FromMod>Источник: {0}</UIRethemedInfoCard_FromMod>
+  <UIRethemedInfoCard_SearchHint>Поиск характеристик</UIRethemedInfoCard_SearchHint>
+  <UIRethemedInfoCard_Found>Найдено: {0}</UIRethemedInfoCard_Found>
+  <UIRethemedInfoCard_NoStats>Нет данных.</UIRethemedInfoCard_NoStats>
+  <UIRethemedInfoCard_OtherStats>Прочее</UIRethemedInfoCard_OtherStats>
+  <UIRethemedInfoCard_Pinned>Закреплено</UIRethemedInfoCard_Pinned>
+  <UIRethemedInfoCard_FoldAll>Свернуть все категории</UIRethemedInfoCard_FoldAll>
+  <UIRethemedInfoCard_OpenAll>Развернуть все категории</UIRethemedInfoCard_OpenAll>
+  <UIRethemedInfoCard_Details>Подробности</UIRethemedInfoCard_Details>
+  <UIRethemedInfoCard_PickIconTitle>Значок для {0}</UIRethemedInfoCard_PickIconTitle>
+  <UIRethemedInfoCard_PickColourTitle>Цвет для {0}</UIRethemedInfoCard_PickColourTitle>
+  <UIRethemedInfoCard_Sections>Фильтры</UIRethemedInfoCard_Sections>
+  <UIRethemedInfoCard_Overview>Обзор</UIRethemedInfoCard_Overview>
+  <UIRethemedInfoCard_Overview_Wildlife>Дикая природа</UIRethemedInfoCard_Overview_Wildlife>
+  <UIRethemedInfoCard_Overview_Plants>Растения</UIRethemedInfoCard_Overview_Plants>
+  <UIRethemedInfoCard_Overview_Faction>Фракция</UIRethemedInfoCard_Overview_Faction>
+  <UIRethemedInfoCard_Overview_Ideoligion>Идеолигия</UIRethemedInfoCard_Overview_Ideoligion>
+  <UIRethemedInfoCard_Overview_Recovering>Выздоровеет</UIRethemedInfoCard_Overview_Recovering>
+  <UIRethemedInfoCard_Overview_From>Источник: {0}</UIRethemedInfoCard_Overview_From>
+  <UIRethemedInfoCard_Permits_Ready>Готово</UIRethemedInfoCard_Permits_Ready>
+  <UIRethemedInfoCard_Help>Помощь</UIRethemedInfoCard_Help>
+  <UIRethemedInfoCard_Help_FoldTip>Нажмите, чтобы свернуть или развернуть.</UIRethemedInfoCard_Help_FoldTip>
+  <UIRethemedInfoCard_Help_Marks>Отображение</UIRethemedInfoCard_Help_Marks>
+  <UIRethemedInfoCard_Help_Details>Подробности</UIRethemedInfoCard_Help_Details>
+  <UIRethemedInfoCard_Help_Filters>Фильтры</UIRethemedInfoCard_Help_Filters>
+  <UIRethemedInfoCard_Help_Search>Поиск</UIRethemedInfoCard_Help_Search>
+  <UIRethemedInfoCard_Help_FilterClick>ЛКМ</UIRethemedInfoCard_Help_FilterClick>
+  <UIRethemedInfoCard_Help_FilterRight>ПКМ</UIRethemedInfoCard_Help_FilterRight>
+  <UIRethemedInfoCard_Help_RecentClick>ЛКМ</UIRethemedInfoCard_Help_RecentClick>
+  <UIRethemedInfoCard_Help_Gear>Экипировка</UIRethemedInfoCard_Help_Gear>
+  <UIRethemedInfoCard_Settings_WindowCard>Окно</UIRethemedInfoCard_Settings_WindowCard>
+  <UIRethemedInfoCard_Settings_Width>Ширина</UIRethemedInfoCard_Settings_Width>
+  <UIRethemedInfoCard_Settings_Height>Высота</UIRethemedInfoCard_Settings_Height>
+  <UIRethemedInfoCard_Settings_ListShare>Список</UIRethemedInfoCard_Settings_ListShare>
+  <UIRethemedInfoCard_Settings_DetailsShare>Подробности</UIRethemedInfoCard_Settings_DetailsShare>
+  <UIRethemedInfoCard_Settings_DetailsColumn>Подробности</UIRethemedInfoCard_Settings_DetailsColumn>
+  <UIRethemedInfoCard_Settings_LooksNone>Нет</UIRethemedInfoCard_Settings_LooksNone>
+</LanguageData>

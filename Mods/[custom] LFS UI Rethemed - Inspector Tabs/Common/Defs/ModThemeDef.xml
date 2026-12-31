@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Inspector Tabs' tab on UI Rethemed - Core's settings page: the theme's colours it draws in
+     (all of them), and colours of its own that mean one thing each, so players pick them there.
+     Read with Theme.ModColor("LazyFridayStudio.UIRethemed.InspectorTabs", key), or from XML as
+     LazyFridayStudio.UIRethemed.InspectorTabs/key (a GearStatDef's or any def's colour). -->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedInspectorTabs_Theme</defName>
+    <label>inspector tabs</label>
+    <description>The Bio, Gear, Social, Needs, Health, Training and Log tabs, and the world's Terrain and Planet.</description>
+    <mod>LazyFridayStudio.UIRethemed.InspectorTabs</mod>
+    <icon>user</icon>
+    <order>20</order>
+    <!-- The theme's colours it draws in: all of them, so no <coreColors>. -->
+    <colors>
+      <!-- A stat's own colour on the Gear tab: its bar, its icon square and its card. -->
+      <li>
+        <key>statMelee</key>
+        <label>melee</label>
+        <description>Melee damage and melee stats on the Gear tab.</description>
+        <group>Gear stats</group>
+        <color>B8402F</color>
+      </li>
+      <li>
+        <key>statRanged</key>
+        <label>ranged</label>
+        <description>Ranged damage and ranged stats on the Gear tab.</description>
+        <group>Gear stats</group>
+        <color>B84A8C</color>
+      </li>
+      <li>
+        <key>statRange</key>
+        <label>range</label>
+        <description>A weapon's range.</description>
+        <group>Gear stats</group>
+        <color>2CA69A</color>
+      </li>
+      <li>
+        <key>statSharp</key>
+        <label>sharp armour</label>
+        <description>Protection from sharp damage.</description>
+        <group>Gear stats</group>
+        <color>4F7FC4</color>
+      </li>
+      <li>
+        <key>statBlunt</key>
+        <label>blunt armour</label>
+        <description>Protection from blunt damage.</description>
+        <group>Gear stats</group>
+        <color>7C8A3C</color>
+      </li>
+      <li>
+        <key>statHeat</key>
+        <label>heat armour</label>
+        <description>Protection from heat.</description>
+        <group>Gear stats</group>
+        <color>D98A2B</color>
+      </li>
+      <li>
+        <key>statVacuum</key>
+        <label>vacuum resistance</label>
+        <description>Protection from vacuum.</description>
+        <group>Gear stats</group>
+        <color>6A5FC4</color>
+      </li>
+      <li>
+        <key>statToxic</key>
+        <label>toxic resistance</label>
+        <description>Protection from toxins.</description>
+        <group>Gear stats</group>
+        <color>8CB82F</color>
+      </li>
+      <li>
+        <key>statPsychic</key>
+        <label>psychic</label>
+        <description>Psychic sensitivity and psychic stats.</description>
+        <group>Gear stats</group>
+        <color>A45FD9</color>
+      </li>
+      <li>
+        <key>statSocialImpact</key>
+        <label>social impact</label>
+        <description>Social impact.</description>
+        <group>Gear stats</group>
+        <color>4FA3C4</color>
+      </li>
+      <li>
+        <key>statNegotiation</key>
+        <label>negotiation</label>
+        <description>Negotiation ability.</description>
+        <group>Gear stats</group>
+        <color>5FAF7A</color>
+      </li>
+      <li>
+        <key>statConversion</key>
+        <label>conversion</label>
+        <description>Conversion power.</description>
+        <group>Gear stats</group>
+        <color>9A6FC4</color>
+      </li>
+      <li>
+        <key>statHitPoints</key>
+        <label>hit points</label>
+        <description>An item's hit points, on its icon in the Gear tab's hover cards.</description>
+        <group>Gear stats</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>statCold</key>
+        <label>cold</label>
+        <description>The coldest a pawn is comfortable at, and insulation against the cold.</description>
+        <group>Gear stats</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>statHot</key>
+        <label>hot</label>
+        <description>The hottest a pawn is comfortable at, and insulation against the heat.</description>
+        <group>Gear stats</group>
+        <color>AC3A2C</color>
+      </li>
+      <!-- How a level stands, the same under every palette: a capacity, a need, a body part's
+           health, a mood and the thoughts moving it. -->
+      <li>
+        <key>good</key>
+        <label>good</label>
+        <description>A level that's fine and what's going well: a capacity or body part at full health, a need that's met, a good mood and the thoughts lifting it, a backstory's skill gains.</description>
+        <group>Levels</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>low</key>
+        <label>low</label>
+        <description>A level getting low and what needs watching: a weakened capacity, a hurt body part, a need under half, a minor break risk, pain.</description>
+        <group>Levels</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>bad</key>
+        <label>bad</label>
+        <description>A level in danger and what's going wrong: a capacity that's poor or gone, a badly hurt or missing part, a need nearly empty, an extreme break risk and the thoughts dragging the mood down, work a colonist can't do.</description>
+        <group>Levels</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>enhanced</key>
+        <label>above normal</label>
+        <description>A capacity above what's usual, from a bionic part or a drug.</description>
+        <group>Levels</group>
+        <color>2C7AAC</color>
+      </li>
+      <!-- The moods past the levels' colours, used while "coloured moods" is on. -->
+      <li>
+        <key>moodNeutral</key>
+        <label>neutral</label>
+        <description>A neutral mood, between the minor break and content, and a thought that lifts the mood a little, with coloured moods on.</description>
+        <group>Moods</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>moodBreak</key>
+        <label>mental break</label>
+        <description>The mood bar and its line once a colonist is at an extreme break risk, with coloured moods on.</description>
+        <group>Moods</group>
+        <color>7A2CAC</color>
+      </li>
+      <li>
+        <key>moodJoy</key>
+        <label>very happy</label>
+        <description>The mood bar at its happiest, with coloured moods on.</description>
+        <group>Moods</group>
+        <color>C4508F</color>
+      </li>
+      <!-- How well a wound or illness was tended, on the Health tab's bandages: the game's brown,
+           lifted a little for the theme's dark rows, going to silver. -->
+      <li>
+        <key>tendPoor</key>
+        <label>tended poorly</label>
+        <description>A bandage on the Health tab for tending of no quality; better tending goes towards the other colour.</description>
+        <group>Tending</group>
+        <color>8E7752</color>
+      </li>
+      <li>
+        <key>tendWell</key>
+        <label>tended well</label>
+        <description>A bandage on the Health tab for the best tending; poorer tending goes towards the other colour.</description>
+        <group>Tending</group>
+        <color>CBD3DC</color>
+      </li>
+      <!-- An untended wound's mark on the Health tab, by its kind (Common/Defs/WoundLooks.xml),
+           drawn as it is; bleeding and every other wound are the red of "bad". -->
+      <li>
+        <key>woundBurn</key>
+        <label>burn</label>
+        <description>An untended burn's mark at the end of its line on the Health tab: from fire, electricity, chemicals, acid or vacuum.</description>
+        <group>Wounds</group>
+        <color>E8782E</color>
+      </li>
+      <li>
+        <key>woundBlunt</key>
+        <label>blunt wound</label>
+        <description>An untended bruise's, crush's or crack's mark at the end of its line on the Health tab.</description>
+        <group>Wounds</group>
+        <color>9E9082</color>
+      </li>
+      <!-- Each death warning's icon on the Health tab, and what moves around it, in the colour the
+           condition has in the game's world (Common/Defs/DeathWarnings.xml). -->
+      <li>
+        <key>warnInfection</key>
+        <label>infection</label>
+        <description>The infection warning's icon on the Health tab, and the spores coming off it.</description>
+        <group>Death warnings</group>
+        <color>D9B23A</color>
+      </li>
+      <li>
+        <key>warnFlu</key>
+        <label>flu</label>
+        <description>The flu warning's icon on the Health tab, and the spores coming off it.</description>
+        <group>Death warnings</group>
+        <color>7FC4B0</color>
+      </li>
+      <li>
+        <key>warnPlague</key>
+        <label>plague</label>
+        <description>The plague warning's icon on the Health tab, and the spores coming off it.</description>
+        <group>Death warnings</group>
+        <color>9A6AB8</color>
+      </li>
+      <li>
+        <key>warnMalaria</key>
+        <label>malaria</label>
+        <description>The malaria warning's icon on the Health tab, and the spores coming off it.</description>
+        <group>Death warnings</group>
+        <color>D99A3A</color>
+      </li>
+      <li>
+        <key>warnSleepingSickness</key>
+        <label>sleeping sickness</label>
+        <description>The sleeping sickness warning's icon on the Health tab, and the "z"s rising off it.</description>
+        <group>Death warnings</group>
+        <color>7A90D0</color>
+      </li>
+      <li>
+        <key>warnLungRot</key>
+        <label>lung rot</label>
+        <description>The lung rot warning's icon on the Health tab, and the rot stink clouds rising off it.</description>
+        <group>Death warnings</group>
+        <color>B8742E</color>
+      </li>
+      <li>
+        <key>warnBloodRot</key>
+        <label>blood rot</label>
+        <description>The blood rot warning's icon on the Health tab, and the drops falling from it.</description>
+        <group>Death warnings</group>
+        <color>B0303C</color>
+      </li>
+      <li>
+        <key>warnInfantIllness</key>
+        <label>infant illness</label>
+        <description>The infant illness warning's icon on the Health tab, and the spores coming off it.</description>
+        <group>Death warnings</group>
+        <color>D9A0A0</color>
+      </li>
+      <li>
+        <key>warnToxicBuildup</key>
+        <label>toxic buildup</label>
+        <description>The toxic buildup warning's icon on the Health tab, and the tox gas clouds rising off it.</description>
+        <group>Death warnings</group>
+        <color>9CCB3A</color>
+      </li>
+      <li>
+        <key>warnMalnutrition</key>
+        <label>malnutrition</label>
+        <description>The malnutrition warning's icon on the Health tab, and the crumbs falling from it.</description>
+        <group>Death warnings</group>
+        <color>C4A46A</color>
+      </li>
+      <li>
+        <key>warnHypothermia</key>
+        <label>hypothermia</label>
+        <description>The hypothermia warning's icon on the Health tab, and the frost drifting around it.</description>
+        <group>Death warnings</group>
+        <color>8CCBF0</color>
+      </li>
+      <li>
+        <key>warnHeatstroke</key>
+        <label>heatstroke</label>
+        <description>The heatstroke warning's icon on the Health tab, and the embers rising off it.</description>
+        <group>Death warnings</group>
+        <color>E8782E</color>
+      </li>
+      <li>
+        <key>warnVacuumExposure</key>
+        <label>vacuum exposure</label>
+        <description>The vacuum exposure warning's icon on the Health tab, and the air streaming off it.</description>
+        <group>Death warnings</group>
+        <color>8C8FE0</color>
+      </li>
+      <li>
+        <key>warnHeartAttack</key>
+        <label>heart attack</label>
+        <description>The heart attack warning's icon on the Health tab, thumping.</description>
+        <group>Death warnings</group>
+        <color>E05050</color>
+      </li>
+      <li>
+        <key>warnArteryBlockage</key>
+        <label>artery blockage</label>
+        <description>The artery blockage warning's icon on the Health tab, thumping.</description>
+        <group>Death warnings</group>
+        <color>B85A5A</color>
+      </li>
+      <li>
+        <key>warnDrugOverdose</key>
+        <label>drug overdose</label>
+        <description>The drug overdose warning's icon on the Health tab, and the specks coming off it.</description>
+        <group>Death warnings</group>
+        <color>D060B0</color>
+      </li>
+      <li>
+        <key>warnOrganDecay</key>
+        <label>organ decay</label>
+        <description>The organ decay warning's icon on the Health tab, and the crumbs falling from it.</description>
+        <group>Death warnings</group>
+        <color>A0907A</color>
+      </li>
+      <li>
+        <key>warnChemicalDependency</key>
+        <label>chemical dependency</label>
+        <description>The chemical dependency warning's icon on the Health tab, and the rings spreading from it.</description>
+        <group>Death warnings</group>
+        <color>A07AD0</color>
+      </li>
+      <li>
+        <key>warnResurrectionPsychosis</key>
+        <label>resurrection psychosis</label>
+        <description>The resurrection psychosis warning's icon on the Health tab, and the rings spreading from it.</description>
+        <group>Death warnings</group>
+        <color>B070E0</color>
+      </li>
+      <!-- Colours the tabs show one thing in, under every palette. -->
+      <li>
+        <key>severePain</key>
+        <label>severe pain</label>
+        <description>Pain that's past serious, on the Health tab.</description>
+        <group>Tabs</group>
+        <color>AC6A2C</color>
+      </li>
+      <li>
+        <key>prisoner</key>
+        <label>prisoner</label>
+        <description>The Prisoner tab's head and a prisoner's tags, as the game names them.</description>
+        <group>Tabs</group>
+        <color>E8822A</color>
+      </li>
+      <li>
+        <key>slave</key>
+        <label>slave</label>
+        <description>The Slave tab's head and a slave's tags, as the game names them.</description>
+        <group>Tabs</group>
+        <color>DEC016</color>
+      </li>
+      <li>
+        <key>titleDisabledWork</key>
+        <label>work a title rules out</label>
+        <description>Work a royal title rules out, on the Bio tab, as the game shows it.</description>
+        <group>Tabs</group>
+        <color>ABD6E6</color>
+      </li>
+      <li>
+        <key>genderMale</key>
+        <label>male</label>
+        <description>The gender tag on the Bio tab's nameplate.</description>
+        <group>Tabs</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>genderFemale</key>
+        <label>female</label>
+        <description>The gender tag on the Bio tab's nameplate.</description>
+        <group>Tabs</group>
+        <color>F4A6C8</color>
+      </li>
+      <li>
+        <key>relLover</key>
+        <label>lover</label>
+        <description>The romance button on the Social tab.</description>
+        <group>Tabs</group>
+        <color>E07AB0</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. Read with
+         Theme.ModPattern("LazyFridayStudio.UIRethemed.InspectorTabs", key). -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on every tab's title bar, fading out from the left, in the title bar's accent.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>portrait</key>
+        <label>portrait slot</label>
+        <description>The pattern behind a pawn's portrait on the Bio and Prisoner tabs and the Gear tab's paper doll.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>slot</key>
+        <label>item slots</label>
+        <description>The pattern behind what sits in a coloured slot: the Gear tab's equipment by its quality, the items compared, and the Health tab's operations.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

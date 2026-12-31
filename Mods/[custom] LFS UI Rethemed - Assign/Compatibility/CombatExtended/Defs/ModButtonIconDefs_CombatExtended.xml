@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Combat Extended (CETeam.CombatExtended), loaded only while it's active (LoadFolders.xml): the
+  picture buttons on its loadout column, should its own code ever draw it on the Assign tab again
+  (its PickColumnDef stopped working), drawn as the theme's icon buttons with Core's icons in place
+  of its pictures (ModColumnLook). Its own windows keep its pictures.
+-->
+<Defs>
+
+  <!-- Edit the colonist's loadout. -->
+  <UIRethemed.Core.ModButtonIconDef>
+    <defName>UIRethemedAssign_CombatExtended_EditLoadout</defName>
+    <texPath>UI/Icons/edit</texPath>
+    <icon>pencil</icon>
+  </UIRethemed.Core.ModButtonIconDef>
+
+  <!-- Let go of what the colonist was told to hold on to. -->
+  <UIRethemed.Core.ModButtonIconDef>
+    <defName>UIRethemedAssign_CombatExtended_ClearHeld</defName>
+    <texPath>UI/Icons/clear</texPath>
+    <icon>x</icon>
+  </UIRethemed.Core.ModButtonIconDef>
+
+</Defs>

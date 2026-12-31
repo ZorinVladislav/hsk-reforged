@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- Simple Sidearms: pawns carry extra weapons in their inventory and swap them in when needed. -->
+    <UIRethemed.InspectorTabs.SidearmsDef>
+        <defName>SimpleSidearms</defName>
+        <label>sidearm</label>
+        <mod>PeteTimesSix.SimpleSidearms</mod>
+        <sidearmsIn>Inventory</sidearmsIn>
+    </UIRethemed.InspectorTabs.SidearmsDef>
+</Defs>

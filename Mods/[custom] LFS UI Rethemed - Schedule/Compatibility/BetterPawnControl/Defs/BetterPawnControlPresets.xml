@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Pawn Control (VouLT.BetterPawnControl): its schedule policies, as a row under the list where it puts its
+  own under the game's Schedule table, loaded only while it's active (LoadFolders.xml). Its own row is drawn by the game's
+  table, which the themed tab doesn't draw, so the tab draws this one in its own look, with the mod's own
+  words, calling what the mod's row calls. As the menu opens, what everyone has is saved to the policy in
+  use. A policy picked is loaded on everyone. Copy, paste and its policies window work as its buttons do.
+-->
+<Defs>
+  <UIRethemed.Schedule.PresetSourceDef>
+    <defName>UIRethemedSchedule_BetterPawnControl</defName>
+    <label>Better Pawn Control</label>
+    <captionKey>BPC.CurrentRestrictPolicy</captionKey>
+    <manageKey>BPC.Settings</manageKey>
+    <copyKey>BPC.CopySchedule</copyKey>
+    <pasteKey>BPC.PasteSchedule</pasteKey>
+    <presets>BetterPawnControl.ScheduleManager.policies</presets>
+    <active>BetterPawnControl.ScheduleManager.GetActivePolicy()</active>
+    <name>BetterPawnControl.Policy.label</name>
+    <id>BetterPawnControl.Policy.id</id>
+    <pawns>BetterPawnControl.ScheduleManager.Colonists()</pawns>
+    <!-- A policy removed: the one in use goes on everyone again, as the mod's row does as it draws. -->
+    <dirty>BetterPawnControl.ScheduleManager.DirtyPolicy</dirty>
+    <refresh>
+      <li>BetterPawnControl.ScheduleManager.LoadState(BetterPawnControl.ScheduleManager.links, pawns, BetterPawnControl.ScheduleManager.GetActivePolicy())</li>
+      <li>BetterPawnControl.ScheduleManager.DirtyPolicy = false</li>
+    </refresh>
+    <beforePick>
+      <li>BetterPawnControl.ScheduleManager.SaveCurrentState(pawns)</li>
+    </beforePick>
+    <load>
+      <li>BetterPawnControl.ScheduleManager.LoadState(BetterPawnControl.ScheduleManager.links, pawns, preset)</li>
+    </load>
+    <copy>
+      <li>BetterPawnControl.ScheduleManager.CopyToClipboard()</li>
+      <li>BetterPawnControl.ScheduleManager.showPaste = true</li>
+    </copy>
+    <canPaste>BetterPawnControl.ScheduleManager.showPaste</canPaste>
+    <paste>
+      <li>BetterPawnControl.ScheduleManager.PasteToActivePolicy()</li>
+    </paste>
+    <manage>BetterPawnControl.Dialog_ManagePolicies</manage>
+  </UIRethemed.Schedule.PresetSourceDef>
+</Defs>

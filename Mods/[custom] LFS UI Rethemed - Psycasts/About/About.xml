@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Psycasts</name>
+    <author>Lazy Friday Studio</author>
+    <description>Vanilla Psycasts Expanded in the style of the UI Rethemed series. Its Psycasts tab is themed, with the caster's level, points, stats, focus types and psysets beside their paths, and so are its psyset and psyring windows. Everything the mod's own tab and windows do is still there, through the mod's own code. With Psycasts², its psycast levels, fog, synergies, skill card, badges, buttons, Enlightenment card pick, dialogs, Psycasters tab and specializations window show in the theme too, its constellation kept as Psycasts² draws it. Each part can be turned off in the settings. Needs Vanilla Psycasts Expanded, and UI Rethemed - Core 1.43.0 or later, which holds what every UI Rethemed mod shares.</description>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.7.0</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.Psycasts</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+        <li>
+            <packageId>VanillaExpanded.VPsycastsE</packageId>
+            <displayName>Vanilla Psycasts Expanded</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2842502659</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+        <li>VanillaExpanded.VPsycastsE</li>
+        <!-- Mods the tab and windows bring in, so their patches are in before the theme's -->
+        <li>astryl.Psycasts</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+</ModMetaData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Inspector Tabs: a pawn's Character page in the info card is its Bio tab, and its
+  Health page its Health tab, exactly as the inspect pane shows them: Bio's buttons on the card's
+  title bar, Health with what other mods put beside and under it where the card has room. Loaded
+  only while Inspector Tabs is active (LoadFolders.xml). While one of its tabs isn't themed (its
+  setting off, or a problem this session), the card shows the game's own page.
+-->
+<Defs>
+  <UIRethemed.InfoCard.InfoCardPageDef>
+    <defName>UIRethemedInfoCard_InspectorTabsBio</defName>
+    <mod>LazyFridayStudio.UIRethemed.InspectorTabs</mod>
+    <tab>Character</tab>
+    <method>UIRethemed.InspectorTabs.BioTab:DrawElsewhere</method>
+  </UIRethemed.InfoCard.InfoCardPageDef>
+
+  <UIRethemed.InfoCard.InfoCardPageDef>
+    <defName>UIRethemedInfoCard_InspectorTabsHealth</defName>
+    <mod>LazyFridayStudio.UIRethemed.InspectorTabs</mod>
+    <tab>Health</tab>
+    <method>UIRethemed.InspectorTabs.HealthTab:DrawElsewhere</method>
+  </UIRethemed.InfoCard.InfoCardPageDef>
+</Defs>

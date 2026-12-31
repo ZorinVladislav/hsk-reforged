@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Set to show beside a pawn's name rather than over the card, Busywork hands its markers to Useful
+       Marks, whose marks are status squares (Compatibility/UsefulMarks). Its own markers say what task a
+       colonist is on, which the square for what they're doing shows with Busywork's icon, so they give
+       way to it rather than showing twice. Busywork needs Useful Marks, but a player can still run it
+       without, so this only applies where Useful Marks' def is loaded, and never errors where it isn't. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/UIRethemed.ColonistPortrait.BarMarkSourceDef[defName="UIRethemedColonistPortrait_UsefulMarks"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/UIRethemed.ColonistPortrait.BarMarkSourceDef[defName="UIRethemedColonistPortrait_UsefulMarks"]</xpath>
+      <value>
+        <doingMark>Busywork.MarkerProvider.IsOwnMarker</doingMark>
+      </value>
+    </match>
+  </Operation>
+</Patch>

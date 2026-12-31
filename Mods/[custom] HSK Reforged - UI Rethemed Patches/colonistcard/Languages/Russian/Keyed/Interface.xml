@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedColonistCard_Settings_Card>Карточка поселенца</UIRethemedColonistCard_Settings_Card>
+  <UIRethemedColonistCard_Glance_Level>Уровень</UIRethemedColonistCard_Glance_Level>
+  <UIRethemedColonistCard_Idle>Бездействует</UIRethemedColonistCard_Idle>
+  <UIRethemedColonistCard_Page_Layouts>Макеты карточек</UIRethemedColonistCard_Page_Layouts>
+  <UIRethemedColonistCard_Page_Tabs>Вкладки</UIRethemedColonistCard_Page_Tabs>
+  <UIRethemedColonistCard_TabOrder_Width>Ширина</UIRethemedColonistCard_TabOrder_Width>
+  <UIRethemedColonistCard_TabOrder_AlignLeft>Слева</UIRethemedColonistCard_TabOrder_AlignLeft>
+  <UIRethemedColonistCard_TabOrder_AlignRight>Справа</UIRethemedColonistCard_TabOrder_AlignRight>
+  <UIRethemedColonistCard_TabOrder_FromMod>Источник: {0}</UIRethemedColonistCard_TabOrder_FromMod>
+  <UIRethemedColonistCard_Settings_PortraitHeading>Портрет</UIRethemedColonistCard_Settings_PortraitHeading>
+  <UIRethemedColonistCard_Settings_SkillsHeading>Навыки</UIRethemedColonistCard_Settings_SkillsHeading>
+  <UIRethemedColonistCard_Settings_NeedsHeading>Потребности</UIRethemedColonistCard_Settings_NeedsHeading>
+  <UIRethemedColonistCard_Settings_PortraitsHeading>Другие моды</UIRethemedColonistCard_Settings_PortraitsHeading>
+  <UIRethemedColonistCard_Layouts>Макеты карточек</UIRethemedColonistCard_Layouts>
+  <UIRethemedColonistCard_ResetLayout>Сбросить</UIRethemedColonistCard_ResetLayout>
+  <UIRethemedColonistCard_MoveRowUp>Переместить выше</UIRethemedColonistCard_MoveRowUp>
+  <UIRethemedColonistCard_MoveRowDown>Переместить ниже</UIRethemedColonistCard_MoveRowDown>
+  <UIRethemedColonistCard_RemoveCell>Убрать</UIRethemedColonistCard_RemoveCell>
+  <UIRethemedColonistCard_Preview>Предпросмотр</UIRethemedColonistCard_Preview>
+  <UIRethemedColonistCard_Blk_Ready>Готово</UIRethemedColonistCard_Blk_Ready>
+  <UIRethemedColonistCard_Blk_Off>Выкл.</UIRethemedColonistCard_Blk_Off>
+  <UIRethemedColonistCard_Blk_BedForColonists>Поселенцы</UIRethemedColonistCard_Blk_BedForColonists>
+  <UIRethemedColonistCard_Blk_BedForPrisoners>Пленники</UIRethemedColonistCard_Blk_BedForPrisoners>
+  <UIRethemedColonistCard_Blk_BedForSlaves>Рабы</UIRethemedColonistCard_Blk_BedForSlaves>
+  <UIRethemedColonistCard_Blk_Apparel>Одежда</UIRethemedColonistCard_Blk_Apparel>
+  <UIRethemedColonistCard_Blk_Drugs>Препараты</UIRethemedColonistCard_Blk_Drugs>
+  <UIRethemedColonistCard_Blk_Food>Еда</UIRethemedColonistCard_Blk_Food>
+  <UIRethemedColonistCard_Settings_PartsSummary>{0} из {1}</UIRethemedColonistCard_Settings_PartsSummary>
+  <UIRethemedColonistCard_KindOff>Выкл.</UIRethemedColonistCard_KindOff>
+</LanguageData>

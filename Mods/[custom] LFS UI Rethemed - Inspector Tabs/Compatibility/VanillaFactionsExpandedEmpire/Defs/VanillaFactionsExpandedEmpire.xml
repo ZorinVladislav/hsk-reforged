@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Vanilla Factions Expanded - Empire's honors, which it adds to vanilla's character card as a
+        section of its own, as one of the Bio tab's panels: the honors a pawn holds as gold tags on
+        a dark card, as the traits are, each with its description on hover. Its own drawing of the
+        section is left out, so it isn't there twice.
+    -->
+    <UIRethemed.InspectorTabs.BioSectionDef>
+        <defName>VFEEmpire_Honors</defName>
+        <mod>OskarPotocki.VFE.Empire</mod>
+        <labelKey>VFEE.Honors</labelKey>
+        <items>VFEEmpire.HonorUtility.Honors</items>
+        <list>Honors</list>
+        <itemLabel>Label</itemLabel>
+        <itemTip>Description</itemTip>
+        <icon>UIRethemedCore/Phosphor/medal</icon>
+        <color>HighlightYellow</color>
+        <replaces>VFEEmpire.RoyaltyTabWorker_Honors</replaces>
+    </UIRethemed.InspectorTabs.BioSectionDef>
+</Defs>

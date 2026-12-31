@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedGizmos_EditModePart>Режим редактирования</UIRethemedGizmos_EditModePart>
+  <UIRethemedGizmos_NewFolderName>Новая папка</UIRethemedGizmos_NewFolderName>
+  <UIRethemedGizmos_NoName>Без названия</UIRethemedGizmos_NoName>
+  <UIRethemedGizmos_NewFolder>Новая папка</UIRethemedGizmos_NewFolder>
+  <UIRethemedGizmos_Rename>Переименовать</UIRethemedGizmos_Rename>
+  <UIRethemedGizmos_MoveUp>Переместить выше</UIRethemedGizmos_MoveUp>
+  <UIRethemedGizmos_MoveDown>Переместить ниже</UIRethemedGizmos_MoveDown>
+  <UIRethemedGizmos_DeleteFolder>Удалить</UIRethemedGizmos_DeleteFolder>
+  <UIRethemedGizmos_PickIconFor>Значок для {0}</UIRethemedGizmos_PickIconFor>
+  <UIRethemedGizmos_PickColourFor>Цвет для {0}</UIRethemedGizmos_PickColourFor>
+  <UIRethemedGizmos_Show>Показать</UIRethemedGizmos_Show>
+  <UIRethemedGizmos_OpenSettings>Настройки</UIRethemedGizmos_OpenSettings>
+  <UIRethemedGizmos_Copy>Копировать</UIRethemedGizmos_Copy>
+  <UIRethemedGizmos_EditMode>Режим редактирования</UIRethemedGizmos_EditMode>
+  <UIRethemedGizmos_Editor_NewFolder>Новая папка</UIRethemedGizmos_Editor_NewFolder>
+  <UIRethemedGizmos_Editor_Reset>Сбросить</UIRethemedGizmos_Editor_Reset>
+  <UIRethemedGizmos_Editor_ResetNothing>Сбрасывать нечего.</UIRethemedGizmos_Editor_ResetNothing>
+  <UIRethemedGizmos_Editor_Icon>Значок</UIRethemedGizmos_Editor_Icon>
+  <UIRethemedGizmos_Editor_Delete>Удалить</UIRethemedGizmos_Editor_Delete>
+  <UIRethemedGizmos_Editor_Colour>Цвет</UIRethemedGizmos_Editor_Colour>
+  <UIRethemedGizmos_Editor_MoveUp>Переместить выше</UIRethemedGizmos_Editor_MoveUp>
+  <UIRethemedGizmos_Editor_MoveDown>Переместить ниже</UIRethemedGizmos_Editor_MoveDown>
+  <UIRethemedGizmos_Editor_Hidden>Скрыто</UIRethemedGizmos_Editor_Hidden>
+  <UIRethemedGizmos_Editor_ShowAll>Показать всё</UIRethemedGizmos_Editor_ShowAll>
+</LanguageData>

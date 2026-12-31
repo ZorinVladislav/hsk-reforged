@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- How the social stats look on the Social tab's Social stats card, the same
+       looks as the Gear tab's (GearStats.xml). socialOrder puts a stat on the card in that order
+       (psychic sensitivity and market value have theirs in GearStats.xml); a patch changes them. -->
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_SocialImpact</defName>
+    <stat>SocialImpact</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statSocialImpact</color>
+    <icon>UIRethemedCore/Phosphor/megaphone</icon>
+    <barMax>2</barMax>
+    <socialOrder>1</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_NegotiationAbility</defName>
+    <stat>NegotiationAbility</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statNegotiation</color>
+    <icon>UIRethemedCore/Phosphor/chats</icon>
+    <barMax>2</barMax>
+    <socialOrder>2</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_TradePriceImprovement</defName>
+    <stat>TradePriceImprovement</stat>
+    <color>TextSilver</color>
+    <iconDef>Silver</iconDef>
+    <barMax>0.5</barMax>
+    <socialOrder>3</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_ArrestSuccessChance</defName>
+    <stat>ArrestSuccessChance</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/prisoner</color>
+    <icon>UIRethemedCore/Phosphor/lock</icon>
+    <barMax>2</barMax>
+    <socialOrder>4</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_SuppressionPower</defName>
+    <mod>Ludeon.RimWorld.Ideology</mod>
+    <stat MayRequire="Ludeon.RimWorld.Ideology">SuppressionPower</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/slave</color>
+    <icon>UIRethemedCore/Phosphor/hand-fist</icon>
+    <barMax>2</barMax>
+    <socialOrder>5</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_ConversionPower</defName>
+    <mod>Ludeon.RimWorld.Ideology</mod>
+    <stat MayRequire="Ludeon.RimWorld.Ideology">ConversionPower</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statConversion</color>
+    <icon>UIRethemedCore/Phosphor/hands-praying</icon>
+    <barMax>2</barMax>
+    <socialOrder>6</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+</Defs>

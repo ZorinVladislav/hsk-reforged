@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- How numbers look in the Gear tab: the overview's bars and the rows on item hover cards. Each
+       has a colour of its own, with theme colour names or RGB, and barMax is the value that fills
+       its bar. Any mod can change these with a patch, or give a stat of its own a def. -->
+
+  <!-- The overview's bars -->
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Melee</defName>
+    <label>melee</label>
+    <description>Damage per second in melee, counting how often this colonist hits.</description>
+    <stat>MeleeDPS</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statMelee</color>
+    <icon>UIRethemedCore/Phosphor/sword</icon>
+    <barMax>20</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Ranged</defName>
+    <label>ranged</label>
+    <description>Damage per second if every shot hits, from the weapon's damage, burst, aiming and cooldown. Accuracy and distance aren't counted.</description>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRanged</color>
+    <icon>UIRethemedCore/Phosphor/crosshair</icon>
+    <barMax>20</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Range</defName>
+    <label>range</label>
+    <description>How many tiles away the equipped weapon can fire.</description>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRange</color>
+    <icon>UIRethemedCore/Phosphor/ruler</icon>
+    <barMax>50</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <!-- Armor. A worn item's bar on its hover card and the overview's share one colour. -->
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Sharp</defName>
+    <stat>ArmorRating_Sharp</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statSharp</color>
+    <icon>UIRethemedCore/Phosphor/knife</icon>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Blunt</defName>
+    <stat>ArmorRating_Blunt</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statBlunt</color>
+    <icon>UIRethemedCore/Phosphor/hammer</icon>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Heat</defName>
+    <stat>ArmorRating_Heat</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statHeat</color>
+    <icon>UIRethemedCore/Phosphor/fire</icon>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <!-- The overview's comfort and vacuum cards -->
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_ComfyMin</defName>
+    <stat>ComfyTemperatureMin</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statCold</color>
+    <icon>UIRethemedCore/Phosphor/thermometer-cold</icon>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_ComfyMax</defName>
+    <stat>ComfyTemperatureMax</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statHot</color>
+    <icon>UIRethemedCore/Phosphor/thermometer-hot</icon>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>UIRethemedInspectorTabs_Stat_Vacuum</defName>
+    <stat>VacuumResistance</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statVacuum</color>
+    <barMax>1</barMax>
+    <icon>UIRethemedCore/Phosphor/planet</icon>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <!-- The overview's Resistances card, each shown where a pawn's genes, traits or gear change it -->
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_ToxicResistance</defName>
+    <stat>ToxicResistance</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statToxic</color>
+    <barMax>1</barMax>
+    <icon>UIRethemedCore/Phosphor/biohazard</icon>
+    <resistance>true</resistance>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_ToxicEnvironmentResistance</defName>
+    <stat>ToxicEnvironmentResistance</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statToxic</color>
+    <barMax>1</barMax>
+    <icon>UIRethemedCore/Phosphor/cloud-warning</icon>
+    <resistance>true</resistance>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_PsychicSensitivity</defName>
+    <stat>PsychicSensitivity</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statPsychic</color>
+    <barMax>2</barMax>
+    <icon>UIRethemedCore/Phosphor/brain</icon>
+    <resistance>true</resistance>
+    <socialOrder>7</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <!-- Item hover cards -->
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Damage</defName>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statMelee</color>
+    <icon>UIRethemedCore/Phosphor/lightning</icon>
+    <barMax>50</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_ArmorPenetration</defName>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statSharp</color>
+    <icon>UIRethemedCore/Phosphor/shield-slash</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_MeleeArmorPenetration</defName>
+    <stat>MeleeWeapon_AverageArmorPenetration</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statSharp</color>
+    <icon>UIRethemedCore/Phosphor/shield-slash</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_MeleeDamage</defName>
+    <stat>MeleeWeapon_AverageDPS</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statMelee</color>
+    <icon>UIRethemedCore/Phosphor/sword</icon>
+    <barMax>20</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_HitChance</defName>
+    <stat>MeleeHitChance</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRange</color>
+    <icon>UIRethemedCore/Phosphor/crosshair</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_AccuracyTouch</defName>
+    <stat>AccuracyTouch</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRange</color>
+    <icon>UIRethemedCore/Phosphor/crosshair</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_AccuracyShort</defName>
+    <stat>AccuracyShort</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRange</color>
+    <icon>UIRethemedCore/Phosphor/crosshair</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_AccuracyMedium</defName>
+    <stat>AccuracyMedium</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRange</color>
+    <icon>UIRethemedCore/Phosphor/crosshair</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_AccuracyLong</defName>
+    <stat>AccuracyLong</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRange</color>
+    <icon>UIRethemedCore/Phosphor/crosshair</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Burst</defName>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statRanged</color>
+    <icon>UIRethemedCore/Phosphor/repeat</icon>
+    <barMax>10</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_AimTime</defName>
+    <color>HighlightBlue</color>
+    <icon>UIRethemedCore/Phosphor/timer</icon>
+    <barMax>5</barMax>
+    <lowerIsBetter>true</lowerIsBetter>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Cooldown</defName>
+    <stat>RangedWeapon_Cooldown</stat>
+    <color>HighlightBlue</color>
+    <icon>UIRethemedCore/Phosphor/hourglass</icon>
+    <barMax>5</barMax>
+    <lowerIsBetter>true</lowerIsBetter>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_InsulationCold</defName>
+    <stat>Insulation_Cold</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statCold</color>
+    <icon>UIRethemedCore/Phosphor/thermometer-cold</icon>
+    <barMax>60</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_InsulationHeat</defName>
+    <stat>Insulation_Heat</stat>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statHot</color>
+    <icon>UIRethemedCore/Phosphor/thermometer-hot</icon>
+    <barMax>60</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_Mass</defName>
+    <stat>Mass</stat>
+    <color>HighlightGray</color>
+    <icon>UIRethemedCore/Phosphor/scales</icon>
+    <barMax>10</barMax>
+    <lowerIsBetter>true</lowerIsBetter>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_MarketValue</defName>
+    <stat>MarketValue</stat>
+    <color>TextSilver</color>
+    <iconDef>Silver</iconDef>
+    <barMax>2000</barMax>
+    <socialOrder>8</socialOrder>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+  <UIRethemed.InspectorTabs.GearStatDef>
+    <defName>UIRethemedInspectorTabs_Stat_HitPoints</defName>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statHitPoints</color>
+    <icon>UIRethemedCore/Phosphor/heart</icon>
+    <barMax>1</barMax>
+  </UIRethemed.InspectorTabs.GearStatDef>
+
+</Defs>

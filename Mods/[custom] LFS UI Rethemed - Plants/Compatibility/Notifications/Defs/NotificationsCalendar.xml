@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Notifications, loaded only while it is (LoadFolders.xml). XML only, in
+  Notifications' own defs: it reads and fills the members of this mod's named here, so no code of
+  either mod names the other.
+  - The harvests on its Calendar: a kind of date of its own, which the player turns on or off in
+    Notifications' settings.
+  - The picker's "Ready in" tile opens the Calendar on that day.
+-->
+<Defs>
+  <UIRethemed.Notifications.CalendarSourceDef>
+    <defName>UIRethemedPlants_Harvests</defName>
+    <label>harvests</label>
+    <description>When each growing zone and hydroponics room will be ready to harvest.</description>
+    <color>UIRethemedNotifications_Green</color>
+    <icon>UIRethemedCore/Phosphor/plant</icon>
+    <order>100</order>
+    <dates>
+      <list>UIRethemed.Plants.HarvestDates.Collect</list>
+      <tick>UIRethemed.Plants.HarvestDate.tick</tick>
+      <label>UIRethemed.Plants.HarvestDate.label</label>
+      <detail>UIRethemed.Plants.HarvestDate.Detail</detail>
+      <target>UIRethemed.Plants.HarvestDate.target</target>
+      <click>UIRethemed.Plants.HarvestDate.Select</click>
+      <!-- The plant's own picture, in its own colours. -->
+      <icon>UIRethemed.Plants.HarvestDate.Icon</icon>
+      <tintIcon>false</tintIcon>
+      <!-- Not a deadline: never a Due Soon reminder. -->
+      <remind>false</remind>
+    </dates>
+  </UIRethemed.Notifications.CalendarSourceDef>
+
+  <!-- The picker's "Ready in" tile: Notifications fills these fields, so a click opens its Calendar on that day. -->
+  <UIRethemed.Notifications.CalendarLinkDef>
+    <defName>UIRethemedPlants_ReadyIn</defName>
+    <open>UIRethemed.Plants.DateLinks.open</open>
+    <canOpen>UIRethemed.Plants.DateLinks.canOpen</canOpen>
+  </UIRethemed.Notifications.CalendarLinkDef>
+</Defs>

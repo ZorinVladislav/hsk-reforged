@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Medieval Overhaul's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <!-- Wheat is grown for flour, even where another mod makes its raw grain inedible. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Food"]/plants</xpath>
+        <value>
+            <li>DankPyon_Plant_Cabbages</li>
+            <li>DankPyon_Plant_Carrots</li>
+            <li>DankPyon_Plant_Garlic</li>
+            <li>DankPyon_Plant_Grape</li>
+            <li>DankPyon_Plant_Herb</li>
+            <li>DankPyon_Plant_Lentils</li>
+            <li>DankPyon_Plant_Mushrooms</li>
+            <li>DankPyon_Plant_Onions</li>
+            <li>DankPyon_Plant_Pumpkins</li>
+            <li>DankPyon_Plant_Sugarcane</li>
+            <li>DankPyon_Plant_Tomatoes</li>
+            <li>DankPyon_Plant_Wheat</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Medicine"]/plants</xpath>
+        <value>
+            <li>DankPyon_Plant_Fleawort</li>
+            <li>DankPyon_Plant_FlyAgaric</li>
+            <li>DankPyon_Plant_Mindwort</li>
+            <li>DankPyon_Plant_Poppy</li>
+        </value>
+    </Operation>
+    <!-- Flax is grown for linen, though animals could eat its raw stalks. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Materials"]/plants</xpath>
+        <value>
+            <li>DankPyon_Plant_Flax</li>
+        </value>
+    </Operation>
+    <!-- Fruit trees and bushes are trees, whatever they give. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+        <value>
+            <li>DankPyon_GreatFir</li>
+            <li>DankPyon_GreatIter</li>
+            <li>DankPyon_GreatOak</li>
+            <li>DankPyon_GreatWillow</li>
+            <li>DankPyon_Tree_Apple</li>
+            <li>DankPyon_Tree_GriffonBerry</li>
+            <li>DankPyon_Tree_Lemon</li>
+            <li>DankPyon_Tree_Mulberry</li>
+        </value>
+    </Operation>
+</Patch>

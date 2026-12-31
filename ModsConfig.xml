@@ -161,7 +161,6 @@
     <li>mlie.areaunlocker</li>
     <li>glucocorticoid.timebombs</li>
     <li>m00nl1ght.unofficialupdates.preparelanding</li>
-	<li>andromeda.niceplantsmenu</li>
     <li>petetimessix.simplesidearms</li>
     <li>maxzicode.dws.zitools</li>
     <li>merthsoft.designatorshapes</li>
@@ -224,7 +223,24 @@
     <li>lazyfridaystudio.uirethemed.architect</li>
     <li>jongsh.endlesshorizon</li>
     <li>lazyfridaystudio.uirethemed.saves</li>
+    <li>lazyfridaystudio.uirethemed.inspectortabs</li>
+    <li>lazyfridaystudio.uirethemed.colonistcard</li>
+    <li>lazyfridaystudio.uirethemed.colonistportrait</li>
+    <li>lazyfridaystudio.uirethemed.relationships</li>
+    <li>lazyfridaystudio.uirethemed.factions</li>
+    <li>lazyfridaystudio.uirethemed.ideology</li>
+    <li>lazyfridaystudio.uirethemed.history</li>
+    <li>lazyfridaystudio.uirethemed.quests</li>
+    <li>lazyfridaystudio.uirethemed.animals</li>
+    <li>lazyfridaystudio.uirethemed.wildlife</li>
+    <li>lazyfridaystudio.uirethemed.schedule</li>
+    <li>lazyfridaystudio.uirethemed.assign</li>
+    <li>lazyfridaystudio.uirethemed.infocard</li>
+    <li>lazyfridaystudio.uirethemed.plants</li>
+    <li>lazyfridaystudio.uirethemed.gizmos</li>
+    <li>lazyfridaystudio.uirethemed.loadingscreen</li>
     <li>hskreforged.patches</li>
+    <li>hskreforged.uirethemed.patches</li>
     <li>local.blocksmenucrafting</li>
   </activeMods>
   <knownExpansions>

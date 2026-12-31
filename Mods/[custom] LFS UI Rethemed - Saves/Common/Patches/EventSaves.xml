@@ -43,7 +43,7 @@
     <value>
       <li Class="UIRethemed.Saves.EventSaveExtension">
         <kind>Good</kind>
-        <label>вербовка</label>
+        <label>recruited</label>
         <icon>user-plus</icon>
       </li>
     </value>
@@ -55,7 +55,7 @@
     <value>
       <li Class="UIRethemed.Saves.EventSaveExtension">
         <kind>Good</kind>
-        <label>приручение</label>
+        <label>tamed</label>
         <icon>paw-print</icon>
       </li>
     </value>
@@ -67,7 +67,7 @@
     <value>
       <li Class="UIRethemed.Saves.EventSaveExtension">
         <kind>Good</kind>
-        <label>новая пара</label>
+        <label>new lovers</label>
         <icon>heart</icon>
       </li>
     </value>
@@ -101,7 +101,7 @@
     <value>
       <li Class="UIRethemed.Saves.EventSaveExtension">
         <kind>Good</kind>
-        <label>порабощение</label>
+        <label>enslaved</label>
         <icon>hand-grabbing</icon>
       </li>
     </value>
@@ -113,7 +113,7 @@
     <value>
       <li Class="UIRethemed.Saves.EventSaveExtension">
         <kind>Good</kind>
-        <label>смена идеолигии</label>
+        <label>converted</label>
         <icon>hands-praying</icon>
       </li>
     </value>

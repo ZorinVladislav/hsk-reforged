@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedAnimals_Title>Животные</UIRethemedAnimals_Title>
+  <UIRethemedAnimals_TabPart>Вкладка «Животные»</UIRethemedAnimals_TabPart>
+  <UIRethemedAnimals_TabName>Вкладка «Животные»</UIRethemedAnimals_TabName>
+  <UIRethemedAnimals_Search>Поиск</UIRethemedAnimals_Search>
+  <UIRethemedAnimals_SearchHint>Поиск животных…</UIRethemedAnimals_SearchHint>
+  <UIRethemedAnimals_SearchFound>Найдено: {0}</UIRethemedAnimals_SearchFound>
+  <UIRethemedAnimals_Stat_Animals>Животные</UIRethemedAnimals_Stat_Animals>
+  <UIRethemedAnimals_Stat_Nutrition>Питание в сутки</UIRethemedAnimals_Stat_Nutrition>
+  <UIRethemedAnimals_Stat_Value>Стоимость стада</UIRethemedAnimals_Stat_Value>
+  <UIRethemedAnimals_Stat_ToGo>На убой</UIRethemedAnimals_Stat_ToGo>
+  <UIRethemedAnimals_Filters>Фильтры</UIRethemedAnimals_Filters>
+  <UIRethemedAnimals_Reset>Сбросить фильтры</UIRethemedAnimals_Reset>
+  <UIRethemedAnimals_Group_Kinds>Животные</UIRethemedAnimals_Group_Kinds>
+  <UIRethemedAnimals_Group_Age>Возраст</UIRethemedAnimals_Group_Age>
+  <UIRethemedAnimals_Group_Orders>Приказы</UIRethemedAnimals_Group_Orders>
+  <UIRethemedAnimals_Animals>Животные</UIRethemedAnimals_Animals>
+  <UIRethemedAnimals_Name>Имя</UIRethemedAnimals_Name>
+  <UIRethemedAnimals_FoodPolicy>Рацион</UIRethemedAnimals_FoodPolicy>
+  <UIRethemedAnimals_DefaultFoodPolicy>По умолчанию</UIRethemedAnimals_DefaultFoodPolicy>
+  <UIRethemedAnimals_Age>Возраст</UIRethemedAnimals_Age>
+  <UIRethemedAnimals_CardMoreTitle>Ещё {0}</UIRethemedAnimals_CardMoreTitle>
+  <UIRethemedAnimals_SortDefault>По умолчанию</UIRethemedAnimals_SortDefault>
+  <UIRethemedAnimals_GroupBy_Area>Зона</UIRethemedAnimals_GroupBy_Area>
+  <UIRethemedAnimals_Col_Health>Здоровье</UIRethemedAnimals_Col_Health>
+  <UIRethemedAnimals_Col_Food>Еда</UIRethemedAnimals_Col_Food>
+  <UIRethemedAnimals_Col_Training>Дрессировка</UIRethemedAnimals_Col_Training>
+  <UIRethemedAnimals_Col_Orders>Приказы</UIRethemedAnimals_Col_Orders>
+  <UIRethemedAnimals_InfoCard>Сведения</UIRethemedAnimals_InfoCard>
+  <UIRethemedAnimals_Rename>Переименовать</UIRethemedAnimals_Rename>
+  <UIRethemedAnimals_BatchChanges>Массовые изменения</UIRethemedAnimals_BatchChanges>
+  <UIRethemedAnimals_Bulk_Area>Зона</UIRethemedAnimals_Bulk_Area>
+  <UIRethemedAnimals_Menu_Colonists>Поселенцы</UIRethemedAnimals_Menu_Colonists>
+  <UIRethemedAnimals_Menu_Mixed>Разные</UIRethemedAnimals_Menu_Mixed>
+  <UIRethemedAnimals_Menu_Training>Дрессировка</UIRethemedAnimals_Menu_Training>
+  <UIRethemedAnimals_Menu_Orders>Приказы</UIRethemedAnimals_Menu_Orders>
+  <UIRethemedAnimals_Details>Подробности</UIRethemedAnimals_Details>
+  <UIRethemedAnimals_Card_Training>Дрессировка</UIRethemedAnimals_Card_Training>
+  <UIRethemedAnimals_Stat_NutritionOne>Питание в сутки</UIRethemedAnimals_Stat_NutritionOne>
+  <UIRethemedAnimals_Settings_PartsSummary>{0} из {1}</UIRethemedAnimals_Settings_PartsSummary>
+  <UIRethemedAnimals_Settings_Window>Окно</UIRethemedAnimals_Settings_Window>
+  <UIRethemedAnimals_Settings_ResetSize>Сбросить размер окна</UIRethemedAnimals_Settings_ResetSize>
+  <UIRethemedAnimals_Settings_AnimalsTab>Вкладка «Животные»</UIRethemedAnimals_Settings_AnimalsTab>
+  <UIRethemedAnimals_Settings_Filters>Фильтры</UIRethemedAnimals_Settings_Filters>
+  <UIRethemedAnimals_Settings_Details>Подробности</UIRethemedAnimals_Settings_Details>
+  <UIRethemedAnimals_Settings_List>Список</UIRethemedAnimals_Settings_List>
+  <UIRethemedAnimals_Settings_DetailsCard>Подробности</UIRethemedAnimals_Settings_DetailsCard>
+  <UIRethemedAnimals_Settings_DetailsSide>Сбоку</UIRethemedAnimals_Settings_DetailsSide>
+  <UIRethemedAnimals_Settings_DetailsTop>Сверху</UIRethemedAnimals_Settings_DetailsTop>
+  <UIRethemedAnimals_Settings_DetailsCompact>Компактный режим</UIRethemedAnimals_Settings_DetailsCompact>
+  <UIRethemedAnimals_Part_Training>Дрессировка</UIRethemedAnimals_Part_Training>
+  <UIRethemedAnimals_Help>Помощь</UIRethemedAnimals_Help>
+  <UIRethemedAnimals_Help_FoldTip>Нажмите, чтобы свернуть или развернуть.</UIRethemedAnimals_Help_FoldTip>
+  <UIRethemedAnimals_Help_PageAnimals>Животные</UIRethemedAnimals_Help_PageAnimals>
+  <UIRethemedAnimals_Help_PageBatch>Массовые изменения</UIRethemedAnimals_Help_PageBatch>
+  <UIRethemedAnimals_Help_Marks>Отображение</UIRethemedAnimals_Help_Marks>
+  <UIRethemedAnimals_Help_AreaCell>Зона</UIRethemedAnimals_Help_AreaCell>
+  <UIRethemedAnimals_Help_FoodPolicyCell>Рацион</UIRethemedAnimals_Help_FoodPolicyCell>
+  <UIRethemedAnimals_Help_BatchPickAll>Выбрать всех</UIRethemedAnimals_Help_BatchPickAll>
+  <UIRethemedAnimals_Help_Search>Поиск</UIRethemedAnimals_Help_Search>
+  <UIRethemedAnimals_Help_Gear>Экипировка</UIRethemedAnimals_Help_Gear>
+  <UIRethemedAnimals_Help_PresetManage>Экипировка</UIRethemedAnimals_Help_PresetManage>
+</LanguageData>

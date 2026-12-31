@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Log_Today>Today</UIRethemedInspectorTabs_Log_Today>
+  <UIRethemedInspectorTabs_Log_Yesterday>Yesterday</UIRethemedInspectorTabs_Log_Yesterday>
+  <UIRethemedInspectorTabs_Log_Entry>{0} entry</UIRethemedInspectorTabs_Log_Entry>
+  <UIRethemedInspectorTabs_Log_Entries>{0} entries</UIRethemedInspectorTabs_Log_Entries>
+  <UIRethemedInspectorTabs_Log_Combat>Combat</UIRethemedInspectorTabs_Log_Combat>
+  <UIRethemedInspectorTabs_Log_Event>Event</UIRethemedInspectorTabs_Log_Event>
+  <UIRethemedInspectorTabs_Log_Details>Details</UIRethemedInspectorTabs_Log_Details>
+  <UIRethemedInspectorTabs_Log_Initiator>Started by</UIRethemedInspectorTabs_Log_Initiator>
+  <UIRethemedInspectorTabs_Log_Recipient>With</UIRethemedInspectorTabs_Log_Recipient>
+  <UIRethemedInspectorTabs_Log_With>Involving</UIRethemedInspectorTabs_Log_With>
+  <UIRethemedInspectorTabs_Log_When>When</UIRethemedInspectorTabs_Log_When>
+  <UIRethemedInspectorTabs_Log_ShowSocialTip>Show social interactions, a card for each day.</UIRethemedInspectorTabs_Log_ShowSocialTip>
+  <UIRethemedInspectorTabs_Log_ShowCombatTip>Show fights, a card for each battle.</UIRethemedInspectorTabs_Log_ShowCombatTip>
+  <UIRethemedInspectorTabs_Log_ShowAllTip>Show every combat entry, not only the main ones.</UIRethemedInspectorTabs_Log_ShowAllTip>
+  <UIRethemedInspectorTabs_Log_ClickToJump>Click to go to the other one on the map.</UIRethemedInspectorTabs_Log_ClickToJump>
+</LanguageData>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanilla Plants Expanded - More Plants's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Food"]/plants</xpath>
+        <value>
+            <li>VCE_Barley</li>
+            <li>VCE_Beans</li>
+            <li>VCE_BellPepper</li>
+            <li>VCE_Blueberry</li>
+            <li>VCE_BrusselsSprout</li>
+            <li>VCE_Buckwheat</li>
+            <li>VCE_ButternutSquash</li>
+            <li>VCE_Carrot</li>
+            <li>VCE_Cassava</li>
+            <li>VCE_Celery</li>
+            <li>VCE_Chickpea</li>
+            <li>VCE_Cucumber</li>
+            <li>VCE_Garlic</li>
+            <li>VCE_Lettuce</li>
+            <li>VCE_Lotus</li>
+            <li>VCE_Melon</li>
+            <li>VCE_Oats</li>
+            <li>VCE_Okra</li>
+            <li>VCE_Peanut</li>
+            <li>VCE_Pineapple</li>
+            <li>VCE_Radish</li>
+            <li>VCE_Rye</li>
+            <li>VCE_Sorghum</li>
+            <li>VCE_Sunflower</li>
+            <li>VCE_SweetPotato</li>
+            <li>VCE_Taro</li>
+            <li>VCE_WaterChestnut</li>
+            <li>VCE_Watercress</li>
+        </value>
+    </Operation>
+    <!-- Cave moss feeds cave animals, never people. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_AnimalFeed"]/plants</xpath>
+        <value>
+            <li>VCE_Moss</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Medicine"]/plants</xpath>
+        <value>
+            <li>VCE_AloeVera</li>
+            <li>VCE_Healshroom</li>
+        </value>
+    </Operation>
+    <!-- Canola is refined into chemfuel; tinctshroom gives dye, as tinctoria does. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Materials"]/plants</xpath>
+        <value>
+            <li>VCE_Canola</li>
+            <li>VCE_Tinctshroom</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Decoration"]/plants</xpath>
+        <value>
+            <li>VCE_FragrantbloomRose</li>
+            <li>VCE_Hyacinth</li>
+            <li>VCE_Jasmine</li>
+            <li>VCE_Lavender</li>
+            <li>VCE_Lily</li>
+            <li>VCE_Orchid</li>
+            <li>VCE_Plumeria</li>
+            <li>VCE_Tulip</li>
+            <li>VCE_Vanilla</li>
+            <li>VCE_Violet</li>
+            <li>VCE_YlangYlang</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+        <value>
+            <li>VCE_CoconutPalm</li>
+            <li>VCE_TreeAlmond</li>
+            <li>VCE_TreeAvocado</li>
+            <li>VCE_TreeMango</li>
+            <li>VCE_TreeOlive</li>
+        </value>
+    </Operation>
+</Patch>

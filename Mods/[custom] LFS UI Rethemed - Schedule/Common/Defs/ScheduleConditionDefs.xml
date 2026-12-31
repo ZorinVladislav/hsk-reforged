@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What's happening on the map that shows on the Schedule tab's bar of day and night: while one of a
+  def's conditions is on, the hours it will last are washed in its colour with its icon where it
+  starts, and the bar's hover card says how long is left.
+
+  conditions are GameConditionDef names, as text, so one from a DLC that isn't loaded is skipped.
+  icon is one of UI Rethemed - Core's icons. colorKey is one of the colours in ModThemeDef.xml, so
+  players can change it in the theme settings; a def another mod adds can give <color> instead and
+  needs no colour there. A mod adds its own condition with a def like these (README, "For other mods").
+-->
+<Defs>
+  <UIRethemed.Schedule.ScheduleConditionDef>
+    <defName>UIRethemedSchedule_SolarFlare</defName>
+    <label>solar flare</label>
+    <conditions>
+      <li>SolarFlare</li>
+    </conditions>
+    <icon>sun</icon>
+    <colorKey>solarFlare</colorKey>
+  </UIRethemed.Schedule.ScheduleConditionDef>
+
+  <UIRethemed.Schedule.ScheduleConditionDef>
+    <defName>UIRethemedSchedule_Eclipse</defName>
+    <label>eclipse</label>
+    <conditions>
+      <li>Eclipse</li>
+      <li>UnnaturalDarkness</li>
+    </conditions>
+    <icon>moon</icon>
+    <colorKey>eclipse</colorKey>
+  </UIRethemed.Schedule.ScheduleConditionDef>
+
+  <UIRethemed.Schedule.ScheduleConditionDef>
+    <defName>UIRethemedSchedule_ToxicFallout</defName>
+    <label>toxic fallout</label>
+    <conditions>
+      <li>ToxicFallout</li>
+      <li>NoxiousHaze</li>
+    </conditions>
+    <icon>biohazard</icon>
+    <colorKey>toxicFallout</colorKey>
+  </UIRethemed.Schedule.ScheduleConditionDef>
+
+  <UIRethemed.Schedule.ScheduleConditionDef>
+    <defName>UIRethemedSchedule_VolcanicWinter</defName>
+    <label>volcanic winter</label>
+    <conditions>
+      <li>VolcanicWinter</li>
+    </conditions>
+    <icon>mountains</icon>
+    <colorKey>volcanicWinter</colorKey>
+  </UIRethemed.Schedule.ScheduleConditionDef>
+
+  <UIRethemed.Schedule.ScheduleConditionDef>
+    <defName>UIRethemedSchedule_Aurora</defName>
+    <label>aurora</label>
+    <conditions>
+      <li>Aurora</li>
+    </conditions>
+    <icon>sparkle</icon>
+    <colorKey>aurora</colorKey>
+  </UIRethemed.Schedule.ScheduleConditionDef>
+</Defs>

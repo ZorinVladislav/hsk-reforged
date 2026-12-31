@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedPlants_Title>Посадить: {0}</UIRethemedPlants_Title>
+  <UIRethemedPlants_Plants>Растения</UIRethemedPlants_Plants>
+  <UIRethemedPlants_Details>Подробности</UIRethemedPlants_Details>
+  <UIRethemedPlants_Search>Поиск</UIRethemedPlants_Search>
+  <UIRethemedPlants_SearchHint>Поиск растений…</UIRethemedPlants_SearchHint>
+  <UIRethemedPlants_InfoCard>Сведения</UIRethemedPlants_InfoCard>
+  <UIRethemedPlants_GrowingNow>Сейчас растёт</UIRethemedPlants_GrowingNow>
+  <UIRethemedPlants_GroupByKind>Группировать по типу</UIRethemedPlants_GroupByKind>
+  <UIRethemedPlants_FoldAll>Свернуть всё</UIRethemedPlants_FoldAll>
+  <UIRethemedPlants_OpenAll>Развернуть всё</UIRethemedPlants_OpenAll>
+  <UIRethemedPlants_SortBy>Сортировка</UIRethemedPlants_SortBy>
+  <UIRethemedPlants_Sort_Usual>По умолчанию</UIRethemedPlants_Sort_Usual>
+  <UIRethemedPlants_Sort_Nutrition>Питание в сутки</UIRethemedPlants_Sort_Nutrition>
+  <UIRethemedPlants_ReadyTitle>Готово</UIRethemedPlants_ReadyTitle>
+  <UIRethemedPlants_Food>Еда</UIRethemedPlants_Food>
+  <UIRethemedPlants_Who_Colonists>Поселенцы</UIRethemedPlants_Who_Colonists>
+  <UIRethemedPlants_Who_Animals>Животные</UIRethemedPlants_Who_Animals>
+  <UIRethemedPlants_FeedsColonists>Поселенцев: {0}</UIRethemedPlants_FeedsColonists>
+  <UIRethemedPlants_Needs>Потребности</UIRethemedPlants_Needs>
+  <UIRethemedPlants_SeasonNever>Нет</UIRethemedPlants_SeasonNever>
+  <UIRethemedPlants_Harvests_Title>Урожай</UIRethemedPlants_Harvests_Title>
+  <UIRethemedPlants_HarvestSort_Nutrition>Питание в сутки</UIRethemedPlants_HarvestSort_Nutrition>
+  <UIRethemedPlants_HarvestSort_Name>Имя</UIRethemedPlants_HarvestSort_Name>
+  <UIRethemedPlants_Harvests_Stat_Ready>Готово</UIRethemedPlants_Harvests_Stat_Ready>
+  <UIRethemedPlants_Harvests_On>Вкл.</UIRethemedPlants_Harvests_On>
+  <UIRethemedPlants_Harvests_Off>Выкл.</UIRethemedPlants_Harvests_Off>
+  <UIRethemedPlants_PeekingPlants_None>Нет</UIRethemedPlants_PeekingPlants_None>
+  <UIRethemedPlants_Settings_Width>Ширина</UIRethemedPlants_Settings_Width>
+  <UIRethemedPlants_Settings_Height>Высота</UIRethemedPlants_Settings_Height>
+  <UIRethemedPlants_Settings_NothingToReset>Сбрасывать нечего.</UIRethemedPlants_Settings_NothingToReset>
+  <UIRethemedPlants_Help>Помощь</UIRethemedPlants_Help>
+  <UIRethemedPlants_Help_FoldTip>Нажмите, чтобы свернуть или развернуть.</UIRethemedPlants_Help_FoldTip>
+  <UIRethemedPlants_Help_PagePlants>Растения</UIRethemedPlants_Help_PagePlants>
+  <UIRethemedPlants_Help_PageDetails>Подробности</UIRethemedPlants_Help_PageDetails>
+  <UIRethemedPlants_Help_PageWindow>Окно</UIRethemedPlants_Help_PageWindow>
+  <UIRethemedPlants_Help_Marks>Отображение</UIRethemedPlants_Help_Marks>
+  <UIRethemedPlants_Help_Window>Окно</UIRethemedPlants_Help_Window>
+  <UIRethemedPlants_Help_MoveKind>ПКМ</UIRethemedPlants_Help_MoveKind>
+  <UIRethemedPlants_Help_Sort>Сортировка</UIRethemedPlants_Help_Sort>
+  <UIRethemedPlants_Help_Group>Группировать по типу</UIRethemedPlants_Help_Group>
+  <UIRethemedPlants_Help_FoldAll>Свернуть всё</UIRethemedPlants_Help_FoldAll>
+  <UIRethemedPlants_Help_Pick>ЛКМ</UIRethemedPlants_Help_Pick>
+  <UIRethemedPlants_Help_PickClose>ЛКМ</UIRethemedPlants_Help_PickClose>
+  <UIRethemedPlants_Help_PickerSearch>Поиск</UIRethemedPlants_Help_PickerSearch>
+  <UIRethemedPlants_Help_GrowingDate>Сейчас растёт</UIRethemedPlants_Help_GrowingDate>
+  <UIRethemedPlants_Help_PickerGear>Экипировка</UIRethemedPlants_Help_PickerGear>
+  <UIRethemedPlants_Help_CropClick>ЛКМ</UIRethemedPlants_Help_CropClick>
+  <UIRethemedPlants_Help_CropSearch>Поиск</UIRethemedPlants_Help_CropSearch>
+  <UIRethemedPlants_Help_StatReady>Готово</UIRethemedPlants_Help_StatReady>
+  <UIRethemedPlants_Help_TabGear>Экипировка</UIRethemedPlants_Help_TabGear>
+</LanguageData>

@@ -1,0 +1,918 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    The blocks a card's layout can hold (CardKindDefs.xml), offered in the settings' block picker:
+    first on the cards of the kinds each lists, then on any card. Any of the game's stats can be a
+    block too ("Stat:" and its defName), so stats need no def here. A mod adds a block with a def
+    of its own and a UIRethemed.ColonistCard.CardBlock class; icons are Phosphor icons' names.
+    A block's infoLines are the game's translation keys for the info text lines it already shows
+    ("PowerNeeded"): while it's on the card, the info text leaves them out. A stat's line goes
+    without one. A block's givesWayTo names blocks that say what it says: while one of them shows
+    on the card, it's left out (the quality readout beside the quality tag).
+  -->
+
+  <!-- Any card -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>InfoText</defName>
+    <label>info text</label>
+    <description>The game's info text about what's selected, as the card's list, with lines that mods add. It gives room first when the card is full.</description>
+    <icon>rows</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_InfoText</blockClass>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>HitPoints</defName>
+    <label>hit points</label>
+    <description>How damaged it is.</description>
+    <icon>heart</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_HitPoints</blockClass>
+    <kinds><li>Item</li><li>Building</li><li>RangedWeapon</li><li>MeleeWeapon</li><li>Apparel</li><li>Food</li><li>Medicine</li><li>Crop</li><li>Plant</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>StackValue</defName>
+    <label>value</label>
+    <description>What it's worth: the whole stack together, or one alone.</description>
+    <icon>coins</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StackValue</blockClass>
+    <kinds><li>Item</li><li>RangedWeapon</li><li>MeleeWeapon</li><li>Apparel</li><li>Food</li><li>Medicine</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>StackCount</defName>
+    <label>stack</label>
+    <description>How many are in the stack, against the most that stack together.</description>
+    <icon>stack</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StackCount</blockClass>
+    <kinds><li>Item</li><li>Food</li><li>Medicine</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Quality</defName>
+    <label>quality</label>
+    <description>Its quality, from awful to legendary. Left out while the quality tag is on the card, as it says the same.</description>
+    <icon>star</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Quality</blockClass>
+    <givesWayTo><li>ThingQuality</li></givesWayTo>
+    <infoLines><li>QualityIs</li></infoLines>
+    <kinds><li>Item</li><li>RangedWeapon</li><li>MeleeWeapon</li><li>Apparel</li><li>Building</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Material</defName>
+    <label>material</label>
+    <description>What it's made of. Left out while the material tag is on the card, as it says the same.</description>
+    <icon>cube</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Material</blockClass>
+    <givesWayTo><li>ThingStuff</li></givesWayTo>
+    <kinds><li>Item</li><li>Building</li><li>MeleeWeapon</li><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Deteriorating</defName>
+    <label>deteriorating</label>
+    <description>That it's deteriorating where it lies, and why: unroofed, outdoors, raining or its floor, with how much it loses a day. Yellow, red once it would fall apart within three days. Shows only while it's deteriorating. Hover it for how long it lasts at this rate.</description>
+    <icon>cloud-rain</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Deteriorating</blockClass>
+    <infoLines><li>DeterioratingBecauseOf</li></infoLines>
+    <kinds><li>Item</li><li>RangedWeapon</li><li>MeleeWeapon</li><li>Apparel</li><li>Food</li><li>Medicine</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- A thing's head: the tags beside its icon -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ThingCategory</defName>
+    <label>category tag</label>
+    <description>What kind of thing it is ("Ranged weapons", "Furniture"), as a tag.</description>
+    <icon>squares-four</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ThingTag</blockClass>
+    <part>Category</part>
+    <kinds><li>Item</li><li>Building</li><li>RangedWeapon</li><li>MeleeWeapon</li><li>Apparel</li><li>Food</li><li>Medicine</li><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ThingStuff</defName>
+    <label>material tag</label>
+    <description>What it's made of, as a tag with that material's icon. Shows only for a thing made of something.</description>
+    <icon>cube</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ThingTag</blockClass>
+    <part>Stuff</part>
+    <kinds><li>Item</li><li>Building</li><li>RangedWeapon</li><li>MeleeWeapon</li><li>Apparel</li><li>Food</li><li>Medicine</li><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ThingQuality</defName>
+    <label>quality tag</label>
+    <description>Its quality, as a tag. Shows only for a thing with a quality.</description>
+    <icon>star</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ThingTag</blockClass>
+    <part>Quality</part>
+    <infoLines><li>QualityIs</li></infoLines>
+    <kinds><li>Item</li><li>Building</li><li>RangedWeapon</li><li>MeleeWeapon</li><li>Apparel</li><li>Food</li><li>Medicine</li><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- A person's or animal's head: the tags, readouts, activity and status effects beside the portrait (a body's tags too) -->
+  <!-- Not in any layout to begin with: picked in the block picker, as a pawn's records are (Records). -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnInjuries</defName>
+    <label>injuries</label>
+    <description>How many injuries it has now, scars counted, and on hover how many wounds are waiting to be tended. Green with none, red while one waits to be tended, yellow while they heal. The game keeps no count of every injury it's had; its records keep the damage taken.</description>
+    <icon>bandaids</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Injuries</blockClass>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnGender</defName>
+    <label>gender</label>
+    <description>The person's gender, its tag in blue or pink. Click it for the Bio tab.</description>
+    <icon>gender-intersex</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnTag</blockClass>
+    <part>Gender</part>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnAge</defName>
+    <label>age</label>
+    <description>The person's age, its biological age first and their age in years in brackets, tinted by how far through their life they are. Hover it for their age's card.</description>
+    <icon>hourglass</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnTag</blockClass>
+    <part>Age</part>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnXenotype</defName>
+    <label>xenotype</label>
+    <description>The person's xenotype, with Biotech. Click it for their genes.</description>
+    <icon>dna</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnTag</blockClass>
+    <part>Xenotype</part>
+    <kinds><li>Person</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnKind</defName>
+    <label>kind</label>
+    <description>What kind of person they are, as the game names anyone not of your colony ("pirate gunner", "ghoul"), tinted by what they are to you. Shows only for them.</description>
+    <icon>identification-card</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnTag</blockClass>
+    <part>Kind</part>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnFaction</defName>
+    <label>faction</label>
+    <description>The person's faction, its icon and tag in its colour, with the game's words for them ("guest of", "prisoner of") on hover. Click it to see the faction.</description>
+    <icon>flag</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnTag</blockClass>
+    <part>Faction</part>
+    <infoLines><li>Faction</li></infoLines>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnIdeoligion</defName>
+    <label>ideoligion</label>
+    <description>The person's ideoligion, with Ideology, its icon and tag in its colour, their certainty and role on hover. Click it to see the ideoligion.</description>
+    <icon>hands-praying</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnTag</blockClass>
+    <part>Ideoligion</part>
+    <kinds><li>Person</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnHealth</defName>
+    <label>health</label>
+    <description>How healthy the person is, naming an illness when they have one, glowing red when it's critical. Hover it for their health; click it for the Health tab.</description>
+    <icon>heart</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnReadout</blockClass>
+    <part>Health</part>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnMood</defName>
+    <label>mood</label>
+    <description>The person's mood, yellow past a minor break and red past an extreme one. Click it for the Needs tab.</description>
+    <icon>smiley</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnReadout</blockClass>
+    <part>Mood</part>
+    <kinds><li>Person</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnHunger</defName>
+    <label>hunger</label>
+    <description>How hungry the person is, for a ghoul, which has hunger in place of a mood. Click it for the Needs tab.</description>
+    <icon>fork-knife</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnReadout</blockClass>
+    <part>Hunger</part>
+    <kinds><li>Person</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnSchedule</defName>
+    <label>schedule</label>
+    <description>What the person's schedule has them doing this hour, in its colour. Click it for the Schedule tab.</description>
+    <icon>clock</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnReadout</blockClass>
+    <part>Schedule</part>
+    <kinds><li>Person</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnArea</defName>
+    <label>allowed area</label>
+    <description>Where the person is allowed to go, in the area's colour, shown on the map on hover. Click it to pick another.</description>
+    <icon>map-trifold</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnReadout</blockClass>
+    <part>Area</part>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnApparelPolicy</defName>
+    <label>apparel policy</label>
+    <description>What the person may wear, as the Assign tab sets it. Click it to pick another.</description>
+    <icon>t-shirt</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnPolicy</blockClass>
+    <part>Apparel</part>
+    <kinds><li>Person</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnDrugPolicy</defName>
+    <label>drug policy</label>
+    <description>Which drugs the person may take, as the Assign tab sets it. Click it to pick another.</description>
+    <icon>pill</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnPolicy</blockClass>
+    <part>Drugs</part>
+    <kinds><li>Person</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnFoodPolicy</defName>
+    <label>food policy</label>
+    <description>What the person may eat, as the Assign tab sets it. Click it to pick another.</description>
+    <icon>fork-knife</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PawnPolicy</blockClass>
+    <part>Food</part>
+    <kinds><li>Person</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnModReadouts</defName>
+    <label>mods' readouts</label>
+    <description>The bars other mods add beside the game's on the inspect pane, side by side. Shows only while there are any.</description>
+    <icon>chart-bar</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ModReadouts</blockClass>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnActivity</defName>
+    <label>activity</label>
+    <description>What the person is doing, its task's icon in its colour, with what they're carrying and what's queued next.</description>
+    <icon>person-simple-run</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Activity</blockClass>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PawnStatusEffects</defName>
+    <label>status effects</label>
+    <description>What's affecting the person (burning, stunned, a mental state, inspired, bleeding) on one bar in their colours, saying when there's nothing. Hover it for them all.</description>
+    <icon>sparkle</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StatusEffects</blockClass>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- People and animals -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Needs</defName>
+    <label>needs</label>
+    <description>The pawn's needs, as the glance's needs card, in as many columns as fit. It lists the ones ticked in the settings' "Needs shown", which leaves minor ones such as beauty and comfort off to begin with. Mood and mech energy are readouts of their own.</description>
+    <icon>fork-knife</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Needs</blockClass>
+    <kinds><li>Person</li><li>Animal</li><li>WildAnimal</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Skills</defName>
+    <label>skills</label>
+    <description>The pawn's skills, as the glance's skills card, in as many columns as fit.</description>
+    <icon>book-open</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Skills</blockClass>
+    <kinds><li>Person</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Plants -->  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantGrowth</defName>
+    <label>growth</label>
+    <description>How far the plant has grown.</description>
+    <icon>plant</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantGrowth</blockClass>
+    <infoLines><li>PercentGrowth</li><li>Mature</li></infoLines>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantHarvest</defName>
+    <label>harvest</label>
+    <description>How long until it's fully grown, counting the nights it rests and the seasons ahead.</description>
+    <icon>timer</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantHarvest</blockClass>
+    <infoLines><li>ReadyToHarvest</li></infoLines>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantYield</defName>
+    <label>yield</label>
+    <description>What it yields if it's harvested now, out of what it yields fully grown.</description>
+    <icon>grains</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantYield</blockClass>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantGrowthRate</defName>
+    <label>growth rate</label>
+    <description>How fast it grows against its usual rate. Hover for what makes it up.</description>
+    <icon>leaf</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantGrowthRate</blockClass>
+    <infoLines><li>GrowthRate</li></infoLines>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantFertility</defName>
+    <label>fertility</label>
+    <description>The soil's fertility, and how much it speeds or slows the plant.</description>
+    <icon>shovel</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantFertility</blockClass>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantLight</defName>
+    <label>light</label>
+    <description>The light where it grows, and how much it speeds or slows the plant.</description>
+    <icon>sun</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantLight</blockClass>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantTemperature</defName>
+    <label>temperature</label>
+    <description>The temperature where it grows, and how much it speeds or slows the plant.</description>
+    <icon>thermometer</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantTemperature</blockClass>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantLifespan</defName>
+    <label>lifespan</label>
+    <description>How long it has left to live, for a plant that dies of age.</description>
+    <icon>hourglass</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantLifespan</blockClass>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>PlantState</defName>
+    <label>condition</label>
+    <description>What's wrong with it: dying, blighted or leafless. Shows only then. Hover it for why.</description>
+    <icon>warning</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_PlantState</blockClass>
+    <infoLines><li>DyingBecauseExposedToLight</li><li>DyingBecauseExposedToVacuum</li><li>DyingBecauseOfTerrain</li></infoLines>
+    <kinds><li>Crop</li><li>Plant</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Growing zones -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ZoneCrop</defName>
+    <label>crop</label>
+    <description>The crop the zone grows, and whether it's being sown.</description>
+    <icon>plant</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ZoneCrop</blockClass>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ZonePlanted</defName>
+    <label>planted</label>
+    <description>How many of the zone's cells have its crop in them.</description>
+    <icon>grid-four</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ZonePlanted</blockClass>
+    <infoLines><li>Contains</li><li>Size</li></infoLines>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ZoneGrowth</defName>
+    <label>growth</label>
+    <description>How far the zone's crop has grown, on average. Hover it for the plants' average and oldest age.</description>
+    <icon>leaf</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ZoneGrowth</blockClass>
+    <infoLines><li>AveragePlantAge</li></infoLines>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ZoneMature</defName>
+    <label>ready</label>
+    <description>How many of the zone's plants are ready to harvest.</description>
+    <icon>grains</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ZoneMature</blockClass>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ZoneFertility</defName>
+    <label>fertility</label>
+    <description>The zone's soil's fertility, on average.</description>
+    <icon>shovel</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ZoneFertility</blockClass>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>GrowingSeason</defName>
+    <label>growing season</label>
+    <description>When the crop grows on this map through the year.</description>
+    <icon>sun</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_GrowingSeason</blockClass>
+    <infoLines><li>OutdoorGrowingPeriod</li><li>GrowSeasonHereNow</li><li>CannotGrowBadSeasonTemperature</li><li>OldestPlantAge</li></infoLines>
+    <kinds><li>GrowingZone</li><li>Crop</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ZoneSize</defName>
+    <label>size</label>
+    <description>How many cells the zone has.</description>
+    <icon>selection</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ZoneSize</blockClass>
+    <infoLines><li>Size</li></infoLines>
+    <kinds><li>GrowingZone</li><li>FishingZone</li><li>Stockpile</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Fishing zones -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>FishPopulation</defName>
+    <label>fish</label>
+    <description>How full of fish the zone's water is, on average, with the population it stops at marked. Hover it for how many fish there are.</description>
+    <icon>fish</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_FishPopulation</blockClass>
+    <infoLines><li>FishPopulation</li></infoLines>
+    <kinds><li>FishingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>FishingState</defName>
+    <label>fishing</label>
+    <description>Whether the zone is being fished, or why not.</description>
+    <icon>fish</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_FishingState</blockClass>
+    <kinds><li>FishingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>FishStock</defName>
+    <label>fish stored</label>
+    <description>How much fish the colony has, against the count the zone stops at.</description>
+    <icon>package</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_FishStock</blockClass>
+    <kinds><li>FishingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Storage -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>StorageSpace</defName>
+    <label>space</label>
+    <description>How many of its cells, or a shelf's slots, are in use.</description>
+    <icon>archive</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StorageSpace</blockClass>
+    <infoLines><li>Size</li></infoLines>
+    <kinds><li>Stockpile</li><li>Storage</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>StoragePriority</defName>
+    <label>priority</label>
+    <description>Its storage priority.</description>
+    <icon>arrow-up</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StoragePriority</blockClass>
+    <kinds><li>Stockpile</li><li>Storage</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>StorageContents</defName>
+    <label>contents</label>
+    <description>Every kind of thing it holds, the most first, with how many.</description>
+    <icon>package</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StorageContents</blockClass>
+    <infoLines><li>StoresThings</li></infoLines>
+    <kinds><li>Stockpile</li><li>Storage</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Buildings -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Power</defName>
+    <label>power</label>
+    <description>What it draws from the power net, or gives it, and whether it's on.</description>
+    <icon>plug</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Power</blockClass>
+    <infoLines><li>PowerNeeded</li><li>PowerOutput</li><li>PowerConnectedRateStored</li><li>PowerNotConnected</li></infoLines>
+    <kinds><li>Building</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Battery</defName>
+    <label>stored power</label>
+    <description>How much power a battery holds.</description>
+    <icon>battery-high</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Battery</blockClass>
+    <infoLines><li>PowerBatteryStored</li></infoLines>
+    <kinds><li>Building</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>GridExcess</defName>
+    <label>grid excess</label>
+    <description>What its power grid makes beyond what it uses, and what the grid's batteries hold. Green with power to spare, yellow while batteries cover the shortfall, red once they're empty. Hover it for what the grid makes, uses and stores.</description>
+    <icon>lightning</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_GridExcess</blockClass>
+    <infoLines><li>PowerConnectedRateStored</li></infoLines>
+    <kinds><li>Building</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Fuel</defName>
+    <label>fuel</label>
+    <description>How full of fuel, shells or charges it is.</description>
+    <icon>gas-pump</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Fuel</blockClass>
+    <kinds><li>Building</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Room</defName>
+    <label>room</label>
+    <description>The room it stands in, and how impressive it is.</description>
+    <icon>door-open</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Room</blockClass>
+    <kinds><li>Building</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Deep drills -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>DrillResource</defName>
+    <label>resource below</label>
+    <description>What the drill brings up next, with its picture. Green with a resource within reach, yellow once only the rock's chunks are left, red with nothing below at all. Hover it for how much is left within reach.</description>
+    <icon>mountains</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_DrillResource</blockClass>
+    <infoLines><li>ResourceBelow</li><li>DeepDrillNoResources</li></infoLines>
+    <kinds><li>Drill</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>DrillProgress</defName>
+    <label>next portion</label>
+    <description>How far the drilling is to the next portion it brings up, as a bar. Gray while it can't be drilled for want of power. Hover it for whether it's being drilled and what a portion brings up.</description>
+    <icon>hourglass-medium</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_DrillProgress</blockClass>
+    <infoLines><li>ProgressToNextPortion</li></infoLines>
+    <kinds><li>Drill</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Workbenches, research benches and beds -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WorkSpeed</defName>
+    <label>work speed</label>
+    <description>How fast work goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it and red well under it, as at a crafting spot. Hover it for the game's whole breakdown.</description>
+    <icon>gauge</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_SpeedStat</blockClass>
+    <stat>WorkTableWorkSpeedFactor</stat>
+    <kinds><li>Workbench</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WorkSpeedModifiers</defName>
+    <label>work speed changes</label>
+    <description>What changes the bench's work speed now. Linked facilities such as a tool cabinet show their picture, and a click selects them. No power, a bad temperature or the wrong room show in red. Shows only while something changes it.</description>
+    <icon>sliders</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StatModifiers</blockClass>
+    <stat>WorkTableWorkSpeedFactor</stat>
+    <kinds><li>Workbench</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Bills</defName>
+    <label>bills</label>
+    <description>The bench's bills in order, each with what it makes and how many. Suspended and paused bills are faint. Click it for the Bills tab.</description>
+    <icon>clipboard-text</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Bills</blockClass>
+    <kinds><li>Workbench</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ResearchSpeed</defName>
+    <label>research speed</label>
+    <description>How fast research goes at the bench, its bar full at full speed. Green at full speed, yellow a little under it, as at a simple research bench, and red well under it. Hover it for the game's whole breakdown.</description>
+    <icon>gauge</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_SpeedStat</blockClass>
+    <stat>ResearchSpeedFactor</stat>
+    <kinds><li>ResearchBench</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ResearchSpeedModifiers</defName>
+    <label>research speed changes</label>
+    <description>What changes the bench's research speed now. Linked facilities such as a multi-analyzer show their picture, and a click selects them. Working outdoors or in a dirty room show in red, a very clean room in green. Shows only while something changes it.</description>
+    <icon>sliders</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StatModifiers</blockClass>
+    <stat>ResearchSpeedFactor</stat>
+    <kinds><li>ResearchBench</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ResearchProject</defName>
+    <label>research project</label>
+    <description>The project being researched and how far along it is. Click it for the Research tab.</description>
+    <icon>flask</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ResearchProject</blockClass>
+    <infoLines><li>CurrentProject</li><li>ResearchProgress</li></infoLines>
+    <kinds><li>ResearchBench</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>BedOwners</defName>
+    <label>owners</label>
+    <description>Who the bed belongs to. A prisoner's name is orange, and a medical bed says so.</description>
+    <icon>user</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_BedOwners</blockClass>
+    <infoLines><li>Owner</li><li>Owners</li><li>MedicalBed</li></infoLines>
+    <kinds><li>Bed</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>BedFor</defName>
+    <label>bed for</label>
+    <description>Who the bed is for: colonists, prisoners in orange or slaves, or a mod's guests.</description>
+    <icon>users</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_BedFor</blockClass>
+    <infoLines><li>ForColonistUse</li><li>ForPrisonerUse</li><li>ForSlaveUse</li></infoLines>
+    <kinds><li>Bed</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Weapons and turrets -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WeaponDps</defName>
+    <label>damage a second</label>
+    <description>The gun's damage a second if every shot hits, from its damage, burst and how long a full cycle takes.</description>
+    <icon>gauge</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WeaponDps</blockClass>
+    <kinds><li>RangedWeapon</li><li>Turret</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WeaponDamage</defName>
+    <label>damage</label>
+    <description>The gun's damage a shot, and what kind.</description>
+    <icon>sword</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WeaponDamage</blockClass>
+    <kinds><li>RangedWeapon</li><li>Turret</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WeaponArmorPen</defName>
+    <label>armor penetration</label>
+    <description>How well the gun's shot gets through armor.</description>
+    <icon>shield</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WeaponArmorPen</blockClass>
+    <kinds><li>RangedWeapon</li><li>Turret</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WeaponRange</defName>
+    <label>range</label>
+    <description>How far the gun shoots, in cells.</description>
+    <icon>ruler</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WeaponRange</blockClass>
+    <kinds><li>RangedWeapon</li><li>Turret</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WeaponTiming</defName>
+    <label>aim / cooldown</label>
+    <description>How long the gun aims before it fires, then cools down after.</description>
+    <icon>timer</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WeaponTiming</blockClass>
+    <kinds><li>RangedWeapon</li><li>Turret</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WeaponBurst</defName>
+    <label>burst</label>
+    <description>How many shots the gun fires a burst. Shows only for more than one.</description>
+    <icon>crosshair-simple</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WeaponBurst</blockClass>
+    <kinds><li>RangedWeapon</li><li>Turret</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WeaponAccuracy</defName>
+    <label>accuracy</label>
+    <description>The gun's accuracy at touch, short, medium and long range, side by side, each its range's name and percentage. Ranges past the gun's own are greyed.</description>
+    <icon>target</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WeaponAccuracy</blockClass>
+    <kinds><li>RangedWeapon</li><li>Turret</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <!-- A melee weapon's, in the colours and icons of a gun's, so the same number reads the same on either card. -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>MeleeDps</defName>
+    <label>damage a second</label>
+    <description>The weapon's average melee damage a second, across its attacks.</description>
+    <icon>gauge</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_MeleeDps</blockClass>
+    <kinds><li>MeleeWeapon</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>MeleeArmorPen</defName>
+    <label>armor penetration</label>
+    <description>How well the weapon's attacks get through armor, on average.</description>
+    <icon>shield</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_MeleeArmorPen</blockClass>
+    <kinds><li>MeleeWeapon</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>MeleeCooldown</defName>
+    <label>cooldown</label>
+    <description>How long the weapon takes between attacks, against the usual. Shows only where it differs.</description>
+    <icon>timer</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_MeleeCooldown</blockClass>
+    <kinds><li>MeleeWeapon</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Apparel -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ArmorSharp</defName>
+    <label>sharp armor</label>
+    <description>Its armor against sharp damage, the bar full at 200%.</description>
+    <icon>shield</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StatBar</blockClass>
+    <stat>ArmorRating_Sharp</stat>
+    <most>2</most>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ArmorBlunt</defName>
+    <label>blunt armor</label>
+    <description>Its armor against blunt damage, the bar full at 200%.</description>
+    <icon>shield</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StatBar</blockClass>
+    <stat>ArmorRating_Blunt</stat>
+    <most>2</most>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ArmorHeat</defName>
+    <label>heat armor</label>
+    <description>Its armor against heat, the bar full at 200%.</description>
+    <icon>fire</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_StatBar</blockClass>
+    <stat>ArmorRating_Heat</stat>
+    <most>2</most>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Insulation</defName>
+    <label>insulation</label>
+    <description>How far it lets its wearer go into the cold, and into the heat.</description>
+    <icon>snowflake</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Insulation</blockClass>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ApparelLayers</defName>
+    <label>layers</label>
+    <description>Which layers it's worn on.</description>
+    <icon>t-shirt</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ApparelLayers</blockClass>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ApparelCoverage</defName>
+    <label>covers</label>
+    <description>What it covers on a person.</description>
+    <icon>person</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ApparelCoverage</blockClass>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>WearableBy</defName>
+    <label>wearable by</label>
+    <description>Who can wear it: adults, children or babies, with the game's picture for the one where only one can. Shows only with Biotech.</description>
+    <icon>users</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_WearableBy</blockClass>
+    <infoLines><li>WearableBy</li></infoLines>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ApparelCondition</defName>
+    <label>condition</label>
+    <description>How worn it is, and whether it was taken off the dead.</description>
+    <icon>heart</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_ApparelCondition</blockClass>
+    <infoLines><li>WasWornByCorpse</li></infoLines>
+    <kinds><li>Apparel</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- Food, medicine and drugs -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Nutrition</defName>
+    <label>nutrition</label>
+    <description>Its nutrition: one's, and the stack's together in brackets.</description>
+    <icon>fork-knife</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Nutrition</blockClass>
+    <kinds><li>Food</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>FoodKind</defName>
+    <label>food</label>
+    <description>What kind of food it is, from raw to lavish.</description>
+    <icon>bowl-food</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_FoodKind</blockClass>
+    <kinds><li>Food</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Freshness</defName>
+    <label>freshness</label>
+    <description>How fresh it is, and how long until it rots where it is.</description>
+    <icon>hourglass</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Freshness</blockClass>
+    <kinds><li>Food</li><li>Medicine</li><li>Item</li><li>Corpse</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>FoodPoison</defName>
+    <label>food poisoning</label>
+    <description>The chance it gives food poisoning. Shows only while there's any.</description>
+    <icon>biohazard</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_FoodPoison</blockClass>
+    <kinds><li>Food</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Addiction</defName>
+    <label>addiction</label>
+    <description>Whether a drug is addictive, how much, and to what.</description>
+    <icon>flask</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Addiction</blockClass>
+    <kinds><li>Medicine</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <!-- The world -->
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Faction</defName>
+    <label>faction</label>
+    <description>The faction it belongs to, and its goodwill with you from -100 to 100, its natural goodwill marked.</description>
+    <icon>flag</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Faction</blockClass>
+    <infoLines><li>Faction</li></infoLines>
+    <kinds><li>Settlement</li><li>WorldObject</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>FactionType</defName>
+    <label>faction type</label>
+    <description>What kind of faction it is, and its tech level.</description>
+    <icon>handshake</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_FactionType</blockClass>
+    <kinds><li>Settlement</li><li>WorldObject</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Biome</defName>
+    <label>biome</label>
+    <description>The tile's biome.</description>
+    <icon>tree-evergreen</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Biome</blockClass>
+    <kinds><li>WorldTile</li><li>Settlement</li><li>WorldObject</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Terrain</defName>
+    <label>terrain</label>
+    <description>How hilly the tile is.</description>
+    <icon>mountains</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Terrain</blockClass>
+    <kinds><li>WorldTile</li><li>Settlement</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>MovementDifficulty</defName>
+    <label>movement difficulty</label>
+    <description>How hard the tile is for a caravan to cross, roads and all.</description>
+    <icon>footprints</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_MovementDifficulty</blockClass>
+    <infoLines><li>MovementDifficulty</li></infoLines>
+    <kinds><li>WorldTile</li><li>Settlement</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>TileFeatures</defName>
+    <label>features</label>
+    <description>What's special about the tile, with Odyssey: a lone mountain, geysers, less animal life. Shows only on a tile with any.</description>
+    <icon>map-pin</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_TileFeatures</blockClass>
+    <infoLines><li>TileMutators</li></infoLines>
+    <kinds><li>WorldTile</li><li>Settlement</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>TileTemperature</defName>
+    <label>temperature</label>
+    <description>The tile's average temperature, with its year's lowest and highest on hover.</description>
+    <icon>thermometer</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_TileTemperature</blockClass>
+    <infoLines><li>AvgTemp</li></infoLines>
+    <kinds><li>WorldTile</li><li>Settlement</li><li>WorldObject</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Rainfall</defName>
+    <label>rainfall</label>
+    <description>How much rain the tile has a year.</description>
+    <icon>cloud-rain</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Rainfall</blockClass>
+    <kinds><li>WorldTile</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Elevation</defName>
+    <label>elevation</label>
+    <description>The tile's height above the sea.</description>
+    <icon>mountains</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Elevation</blockClass>
+    <kinds><li>WorldTile</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>TileGrowingSeason</defName>
+    <label>growing season</label>
+    <description>When things grow on the tile through the year.</description>
+    <icon>sun</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_TileGrowingSeason</blockClass>
+    <kinds><li>WorldTile</li><li>Settlement</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Pollution</defName>
+    <label>pollution</label>
+    <description>How polluted the tile is. Shows only once it's polluted at all.</description>
+    <icon>biohazard</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Pollution</blockClass>
+    <infoLines><li>TilePollution</li></infoLines>
+    <kinds><li>WorldTile</li><li>Settlement</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>Distance</defName>
+    <label>distance</label>
+    <description>How far it is from your nearest colony, in tiles.</description>
+    <icon>globe-hemisphere-west</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Distance</blockClass>
+    <kinds><li>WorldTile</li><li>Settlement</li><li>WorldObject</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+</Defs>

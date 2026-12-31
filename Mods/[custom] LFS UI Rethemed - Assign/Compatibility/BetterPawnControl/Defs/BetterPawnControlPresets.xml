@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Pawn Control (VouLT.BetterPawnControl): its assign policies, as a row under the list where it puts its
+  own under the game's Assign table, loaded only while it's active (LoadFolders.xml). Its own row is drawn by the game's
+  table, which the themed tab doesn't draw, so the tab draws this one in its own look, with the mod's own
+  words, calling what the mod's row calls. As the menu opens, what everyone has is saved to the policy in
+  use. A policy picked is loaded on everyone. Copy, paste and its policies window work as its buttons do.
+-->
+<Defs>
+  <UIRethemed.Assign.PresetSourceDef>
+    <defName>UIRethemedAssign_BetterPawnControl</defName>
+    <label>Better Pawn Control</label>
+    <captionKey>BPC.CurrentAssignPolicy</captionKey>
+    <manageKey>BPC.Settings</manageKey>
+    <copyKey>BPC.Copy</copyKey>
+    <pasteKey>BPC.Paste</pasteKey>
+    <presets>BetterPawnControl.AssignManager.policies</presets>
+    <active>BetterPawnControl.AssignManager.GetActivePolicy()</active>
+    <name>BetterPawnControl.Policy.label</name>
+    <id>BetterPawnControl.Policy.id</id>
+    <pawns>BetterPawnControl.AssignManager.Colonists()</pawns>
+    <!-- A policy removed: the one in use goes on everyone again, as the mod's row does as it draws. -->
+    <dirty>BetterPawnControl.AssignManager.DirtyPolicy</dirty>
+    <refresh>
+      <li>BetterPawnControl.AssignManager.LoadState(BetterPawnControl.AssignManager.links, pawns, BetterPawnControl.AssignManager.GetActivePolicy())</li>
+      <li>BetterPawnControl.AssignManager.DirtyPolicy = false</li>
+    </refresh>
+    <beforePick>
+      <li>BetterPawnControl.AssignManager.SaveCurrentState(pawns)</li>
+    </beforePick>
+    <load>
+      <li>BetterPawnControl.AssignManager.LoadState(BetterPawnControl.AssignManager.links, pawns, preset)</li>
+    </load>
+    <copy>
+      <li>BetterPawnControl.AssignManager.CopyToClipboard()</li>
+      <li>BetterPawnControl.AssignManager.showPaste = true</li>
+    </copy>
+    <canPaste>BetterPawnControl.AssignManager.showPaste</canPaste>
+    <paste>
+      <li>BetterPawnControl.AssignManager.PasteToActivePolicy()</li>
+    </paste>
+    <manage>BetterPawnControl.Dialog_ManagePolicies</manage>
+  </UIRethemed.Assign.PresetSourceDef>
+</Defs>

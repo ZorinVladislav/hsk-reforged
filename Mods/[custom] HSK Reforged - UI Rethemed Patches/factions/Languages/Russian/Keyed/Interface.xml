@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedFactions_TabPart>Вкладка «Фракции»</UIRethemedFactions_TabPart>
+  <UIRethemedFactions_Settings_FactionsTab>Вкладка «Фракции»</UIRethemedFactions_Settings_FactionsTab>
+  <UIRethemedFactions_Settings_TabName>Вкладка «Фракции»</UIRethemedFactions_Settings_TabName>
+  <UIRethemedFactions_Settings_LeftColumn>Фракции</UIRethemedFactions_Settings_LeftColumn>
+  <UIRethemedFactions_Settings_CentreColumn>Карта</UIRethemedFactions_Settings_CentreColumn>
+  <UIRethemedFactions_Settings_RightColumn>Подробности</UIRethemedFactions_Settings_RightColumn>
+  <UIRethemedFactions_Settings_WindowCard>Окно</UIRethemedFactions_Settings_WindowCard>
+  <UIRethemedFactions_Settings_Size>Размер</UIRethemedFactions_Settings_Size>
+  <UIRethemedFactions_Settings_GraphCard>Карта</UIRethemedFactions_Settings_GraphCard>
+  <UIRethemedFactions_Settings_BubblesShort>Круги</UIRethemedFactions_Settings_BubblesShort>
+  <UIRethemedFactions_Settings_ListShort>Список</UIRethemedFactions_Settings_ListShort>
+  <UIRethemedFactions_Title>Фракции</UIRethemedFactions_Title>
+  <UIRethemedFactions_SearchFound>Найдено: {0}</UIRethemedFactions_SearchFound>
+  <UIRethemedFactions_Filters>Фильтры</UIRethemedFactions_Filters>
+  <UIRethemedFactions_Reset>Сбросить</UIRethemedFactions_Reset>
+  <UIRethemedFactions_Trait_Quests>Задания</UIRethemedFactions_Trait_Quests>
+  <UIRethemedFactions_Factions>Фракции</UIRethemedFactions_Factions>
+  <UIRethemedFactions_Col_Faction>Фракция</UIRethemedFactions_Col_Faction>
+  <UIRethemedFactions_Group_Sort>Сортировка</UIRethemedFactions_Group_Sort>
+  <UIRethemedFactions_Pinned>Закреплено</UIRethemedFactions_Pinned>
+  <UIRethemedFactions_Page_Overview>Обзор</UIRethemedFactions_Page_Overview>
+  <UIRethemedFactions_Details>Подробности</UIRethemedFactions_Details>
+  <UIRethemedFactions_Hidden>Скрыто</UIRethemedFactions_Hidden>
+  <UIRethemedFactions_Card_Actions>Действия</UIRethemedFactions_Card_Actions>
+  <UIRethemedFactions_Card_Relations>Связи</UIRethemedFactions_Card_Relations>
+  <UIRethemedFactions_Card_Ideoligion>Идеолигия</UIRethemedFactions_Card_Ideoligion>
+  <UIRethemedFactions_MoreSettlements>Ещё {0}</UIRethemedFactions_MoreSettlements>
+  <UIRethemedFactions_RequestReady>Готово</UIRethemedFactions_RequestReady>
+</LanguageData>

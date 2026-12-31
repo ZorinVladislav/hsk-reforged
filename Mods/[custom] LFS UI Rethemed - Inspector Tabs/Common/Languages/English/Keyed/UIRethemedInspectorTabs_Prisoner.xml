@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Prisoner_Status>Status</UIRethemedInspectorTabs_Prisoner_Status>
+  <UIRethemedInspectorTabs_Prisoner_Care>Care</UIRethemedInspectorTabs_Prisoner_Care>
+  <UIRethemedInspectorTabs_Prisoner_Medicine>Medical care</UIRethemedInspectorTabs_Prisoner_Medicine>
+  <UIRethemedInspectorTabs_Prisoner_Interaction>Interaction</UIRethemedInspectorTabs_Prisoner_Interaction>
+  <UIRethemedInspectorTabs_Prisoner_Ongoing>Ongoing</UIRethemedInspectorTabs_Prisoner_Ongoing>
+  <UIRethemedInspectorTabs_Prisoner_Study>Study</UIRethemedInspectorTabs_Prisoner_Study>
+  <UIRethemedInspectorTabs_Prisoner_Chosen>Chosen</UIRethemedInspectorTabs_Prisoner_Chosen>
+  <UIRethemedInspectorTabs_Prisoner_NotChosen>Not chosen</UIRethemedInspectorTabs_Prisoner_NotChosen>
+  <UIRethemedInspectorTabs_Prisoner_ClickToChoose>Click to choose.</UIRethemedInspectorTabs_Prisoner_ClickToChoose>
+  <UIRethemedInspectorTabs_Prisoner_Guilty>Guilty</UIRethemedInspectorTabs_Prisoner_Guilty>
+  <UIRethemedInspectorTabs_Prisoner_ReadyToRecruit>Ready to recruit</UIRethemedInspectorTabs_Prisoner_ReadyToRecruit>
+  <UIRethemedInspectorTabs_Prisoner_Now>Now</UIRethemedInspectorTabs_Prisoner_Now>
+  <UIRethemedInspectorTabs_Prisoner_Rebelling>Rebelling</UIRethemedInspectorTabs_Prisoner_Rebelling>
+  <UIRethemedInspectorTabs_Prisoner_OtherInteractions>Other interactions</UIRethemedInspectorTabs_Prisoner_OtherInteractions>
+  <UIRethemedInspectorTabs_Prisoner_NoTarget>None picked</UIRethemedInspectorTabs_Prisoner_NoTarget>
+  <UIRethemedInspectorTabs_Prisoner_TargetUnavailable>{0} (can't be used now)</UIRethemedInspectorTabs_Prisoner_TargetUnavailable>
+</LanguageData>

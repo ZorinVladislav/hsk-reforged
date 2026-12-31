@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Nice Bill Tab sizes its bills window to the screen's height less the room vanilla's inspect
+       pane takes (260), so with the taller card under it the window ran off the top of the screen,
+       its search and buttons out of reach. While the card raises the pane, that room is raised by
+       as much (Nice Bill Tab - Expansion's side-by-side window reads the same room). -->
+  <UIRethemed.ColonistCard.PaneRoomDef>
+    <defName>NiceBillTab_PaneRoom</defName>
+    <mod>Andromeda.NiceBillTab</mod>
+    <room>NiceBillTab.ITab_Bills_Constructor_Patch.inspectPanelHeight</room>
+  </UIRethemed.ColonistCard.PaneRoomDef>
+</Defs>

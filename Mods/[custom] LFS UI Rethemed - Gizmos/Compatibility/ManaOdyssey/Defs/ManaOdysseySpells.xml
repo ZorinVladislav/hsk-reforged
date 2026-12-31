@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Mana Odyssey's spell buttons are one class, and their pictures, made as the game runs, all have the
+       same name, so putting one spell in a folder moved every spell. Each is kept by its spell instead.
+       Loaded only while Mana Odyssey is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.KeyByMemberDef>
+    <defName>UIRethemedGizmos_ManaOdysseySpell</defName>
+    <command>ManaOdyssey.Command_Spell</command>
+    <member>ManaOdyssey.Command_Spell.spell</member>
+  </UIRethemed.Gizmos.KeyByMemberDef>
+
+  <!-- A summon's own spells. -->
+  <UIRethemed.Gizmos.KeyByMemberDef>
+    <defName>UIRethemedGizmos_ManaOdysseySummonSpell</defName>
+    <command>ManaOdyssey.Command_SummonSpell</command>
+    <member>ManaOdyssey.Command_SummonSpell.spell</member>
+  </UIRethemed.Gizmos.KeyByMemberDef>
+
+  <!-- Both draw a whole button 75 wide whatever room they're given, so in a cluster they spilled over
+       each other. Scaled to fit there, without the words and numbers too small to read. -->
+  <UIRethemed.Gizmos.FixedIconDef>
+    <defName>UIRethemedGizmos_ManaOdysseySpellIcon</defName>
+    <command>ManaOdyssey.Command_Spell</command>
+    <size>75</size>
+    <leaveOut>
+      <li>ManaOdyssey.Hud.SpellButton.NamePlate</li>
+      <li>ManaOdyssey.Hud.SpellButton.AutoChip</li>
+      <li>ManaOdyssey.Hud.SpellButton.CostChip</li>
+      <li>ManaOdyssey.Hud.SpellButton.TextChip</li>
+    </leaveOut>
+  </UIRethemed.Gizmos.FixedIconDef>
+
+  <UIRethemed.Gizmos.FixedIconDef>
+    <defName>UIRethemedGizmos_ManaOdysseySummonSpellIcon</defName>
+    <command>ManaOdyssey.Command_SummonSpell</command>
+    <size>75</size>
+    <leaveOut>
+      <li>ManaOdyssey.Hud.SpellButton.NamePlate</li>
+      <li>ManaOdyssey.Hud.SpellButton.AutoChip</li>
+    </leaveOut>
+  </UIRethemed.Gizmos.FixedIconDef>
+
+</Defs>

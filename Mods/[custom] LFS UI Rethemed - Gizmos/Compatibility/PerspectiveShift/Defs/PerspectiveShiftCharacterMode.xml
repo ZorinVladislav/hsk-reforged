@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Perspective Shift's character mode: it takes the played colonist's gizmos off the game's row and
+       draws them in a corner itself, with a panel of their needs beside them. Where they go, their keys,
+       clicks and size stay its own. Loaded only while Perspective Shift is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.GizmoLoopDef>
+    <defName>UIRethemedGizmos_PerspectiveShiftGizmos</defName>
+    <methods>
+      <li>PerspectiveShift.Avatar.DrawPlayerGizmos</li>
+    </methods>
+  </UIRethemed.Gizmos.GizmoLoopDef>
+
+  <UIRethemed.Gizmos.NeedsPanelDef>
+    <defName>UIRethemedGizmos_PerspectiveShiftNeeds</defName>
+    <panel>PerspectiveShift.Avatar.DrawNeeds</panel>
+    <rowWidth>200</rowWidth>
+    <rowHeight>40</rowHeight>
+    <controls>
+      <li>PerspectiveShift.Avatar.DrawCornerRotateButton</li>
+      <li>PerspectiveShift.Avatar.DrawScaleGrip</li>
+    </controls>
+    <buttonIcon>arrow-clockwise</buttonIcon>
+  </UIRethemed.Gizmos.NeedsPanelDef>
+
+</Defs>

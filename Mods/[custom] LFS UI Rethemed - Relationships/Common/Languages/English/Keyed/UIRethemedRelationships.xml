@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <UIRethemedRelationships_ModName>UI Rethemed - Relationships</UIRethemedRelationships_ModName>
+    <UIRethemedRelationships_Title>Relationships</UIRethemedRelationships_Title>
+    <UIRethemedRelationships_TabPart>The Relationships tab</UIRethemedRelationships_TabPart>
+
+    <!-- Title bar -->
+    <UIRethemedRelationships_SearchHint>Search by name</UIRethemedRelationships_SearchHint>
+    <UIRethemedRelationships_Stat_Colony>The colony</UIRethemedRelationships_Stat_Colony>
+    <UIRethemedRelationships_Stat_ColonyTip>Colonists, slaves and prisoners, wherever they are.</UIRethemedRelationships_Stat_ColonyTip>
+    <UIRethemedRelationships_Stat_Couples>Couples</UIRethemedRelationships_Stat_Couples>
+    <UIRethemedRelationships_Stat_CouplesTip>Husbands and wives, fiancés and lovers within the colony.</UIRethemedRelationships_Stat_CouplesTip>
+    <UIRethemedRelationships_Stat_Friendships>Friendships</UIRethemedRelationships_Stat_Friendships>
+    <UIRethemedRelationships_Stat_FriendshipsTip>Pairs in the colony where at least one counts the other a friend.</UIRethemedRelationships_Stat_FriendshipsTip>
+    <UIRethemedRelationships_Stat_Rivalries>Rivalries</UIRethemedRelationships_Stat_Rivalries>
+    <UIRethemedRelationships_Stat_RivalriesTip>Pairs in the colony where at least one counts the other a rival.</UIRethemedRelationships_Stat_RivalriesTip>
+
+    <!-- Colonists -->
+    <UIRethemedRelationships_Rail>Colonists</UIRethemedRelationships_Rail>
+    <UIRethemedRelationships_RailFoldedTip>{0} in the colony. Click to open.</UIRethemedRelationships_RailFoldedTip>
+    <UIRethemedRelationships_Slaves>Slaves</UIRethemedRelationships_Slaves>
+    <UIRethemedRelationships_Prisoners>Prisoners</UIRethemedRelationships_Prisoners>
+    <UIRethemedRelationships_NoColony>No one in the colony.</UIRethemedRelationships_NoColony>
+    <UIRethemedRelationships_NoneFound>No one by that name.</UIRethemedRelationships_NoneFound>
+    <UIRethemedRelationships_PartnerLine>With {0}</UIRethemedRelationships_PartnerLine>
+    <UIRethemedRelationships_RowTip>Click to put them in the middle. Double-click to find them on the map.</UIRethemedRelationships_RowTip>
+    <UIRethemedRelationships_TrayFamilyTip>{0} living family the colony knows of.</UIRethemedRelationships_TrayFamilyTip>
+    <UIRethemedRelationships_TrayFriendsTip>{0} in the colony they count as friends.</UIRethemedRelationships_TrayFriendsTip>
+    <UIRethemedRelationships_TrayRivalsTip>{0} in the colony they count as rivals.</UIRethemedRelationships_TrayRivalsTip>
+
+    <!-- The web -->
+    <UIRethemedRelationships_WebOf>{0}'s family and friends</UIRethemedRelationships_WebOf>
+    <UIRethemedRelationships_NoOne>No one to show. Pick a colonist on the left.</UIRethemedRelationships_NoOne>
+    <UIRethemedRelationships_GraphHint>Drag to move, scroll to zoom out to the wider family. Click someone to put them in the middle.</UIRethemedRelationships_GraphHint>
+    <UIRethemedRelationships_InView>{0} of {1} in view</UIRethemedRelationships_InView>
+    <UIRethemedRelationships_RelationOf>{0} of {1}</UIRethemedRelationships_RelationOf>
+    <UIRethemedRelationships_Friend>Friend</UIRethemedRelationships_Friend>
+    <UIRethemedRelationships_CloseFriend>Close friend</UIRethemedRelationships_CloseFriend>
+    <UIRethemedRelationships_Rival>Rival</UIRethemedRelationships_Rival>
+    <UIRethemedRelationships_Enemy>Enemy</UIRethemedRelationships_Enemy>
+    <UIRethemedRelationships_Colonist>Colonist</UIRethemedRelationships_Colonist>
+    <UIRethemedRelationships_Prisoner>Prisoner</UIRethemedRelationships_Prisoner>
+    <UIRethemedRelationships_Slave>Slave</UIRethemedRelationships_Slave>
+    <UIRethemedRelationships_Dead>Dead</UIRethemedRelationships_Dead>
+    <UIRethemedRelationships_NoFaction>No faction</UIRethemedRelationships_NoFaction>
+
+    <!-- Hover cards and menus -->
+    <UIRethemedRelationships_TieTo>{0} to {1}.</UIRethemedRelationships_TieTo>
+    <UIRethemedRelationships_AgeAndStanding>Age {0}. {1}.</UIRethemedRelationships_AgeAndStanding>
+    <UIRethemedRelationships_Remembered>No longer in the world: the game only remembers their name.</UIRethemedRelationships_Remembered>
+    <UIRethemedRelationships_UnmetTip>The colony has never met them.</UIRethemedRelationships_UnmetTip>
+    <UIRethemedRelationships_Opinions>{0} thinks {1} of them; they think {2} of {0}.</UIRethemedRelationships_Opinions>
+    <UIRethemedRelationships_ClickTip>Click to put them in the middle. Right-click for more.</UIRethemedRelationships_ClickTip>
+    <UIRethemedRelationships_KnotTip>Joins relatives who show. Hidden by the filters: {0}.</UIRethemedRelationships_KnotTip>
+    <UIRethemedRelationships_PutInMiddle>Put in the middle</UIRethemedRelationships_PutInMiddle>
+    <UIRethemedRelationships_ShowOnMap>Show on the map</UIRethemedRelationships_ShowOnMap>
+    <UIRethemedRelationships_NotOnMap>They aren't on a map or in a caravan.</UIRethemedRelationships_NotOnMap>
+    <UIRethemedRelationships_InfoCard>Info card</UIRethemedRelationships_InfoCard>
+
+    <!-- Filters -->
+    <UIRethemedRelationships_Filters>Filters</UIRethemedRelationships_Filters>
+    <UIRethemedRelationships_FiltersFoldedTip>Some kinds of tie are left out of the web. Click to open.</UIRethemedRelationships_FiltersFoldedTip>
+    <UIRethemedRelationships_Show>Show</UIRethemedRelationships_Show>
+    <UIRethemedRelationships_AlsoShow>Also show</UIRethemedRelationships_AlsoShow>
+    <UIRethemedRelationships_Chip_Family>Family</UIRethemedRelationships_Chip_Family>
+    <UIRethemedRelationships_Chip_FamilyTip>Parents, children, brothers and sisters, and the wider family out from them.</UIRethemedRelationships_Chip_FamilyTip>
+    <UIRethemedRelationships_Chip_Partners>Partners</UIRethemedRelationships_Chip_Partners>
+    <UIRethemedRelationships_Chip_PartnersTip>Husbands, wives, fiancés and lovers, and those of the family.</UIRethemedRelationships_Chip_PartnersTip>
+    <UIRethemedRelationships_Chip_Exes>Exes</UIRethemedRelationships_Chip_Exes>
+    <UIRethemedRelationships_Chip_ExesTip>Former husbands, wives and lovers.</UIRethemedRelationships_Chip_ExesTip>
+    <UIRethemedRelationships_Chip_Bonds>Animals</UIRethemedRelationships_Chip_Bonds>
+    <UIRethemedRelationships_Chip_BondsTip>Bonded animals.</UIRethemedRelationships_Chip_BondsTip>
+    <UIRethemedRelationships_Chip_Friends>Friends</UIRethemedRelationships_Chip_Friends>
+    <UIRethemedRelationships_Chip_FriendsTip>Those the one in the middle thinks well of: an opinion of +20 or more.</UIRethemedRelationships_Chip_FriendsTip>
+    <UIRethemedRelationships_Chip_Rivals>Rivals</UIRethemedRelationships_Chip_Rivals>
+    <UIRethemedRelationships_Chip_RivalsTip>Those the one in the middle can't stand: an opinion of -20 or less. Enemies are rivals at -50 or less.</UIRethemedRelationships_Chip_RivalsTip>
+    <UIRethemedRelationships_Chip_Dead>Dead</UIRethemedRelationships_Chip_Dead>
+    <UIRethemedRelationships_Chip_DeadTip>The dead, and those the game only remembers. Left out, one who joins living relatives stays as a small knot. The count is how many it would bring in.</UIRethemedRelationships_Chip_DeadTip>
+    <UIRethemedRelationships_Chip_Unmet>Never met</UIRethemedRelationships_Chip_Unmet>
+    <UIRethemedRelationships_Chip_UnmetTip>Relatives the colony has never met, which the game's own Social tab doesn't show. The count is how many it would bring in.</UIRethemedRelationships_Chip_UnmetTip>
+    <UIRethemedRelationships_Capped>The web stops at the nearest {0} people. The limit is in the mod settings.</UIRethemedRelationships_Capped>
+    <UIRethemedRelationships_LinesNote>Each line and ring is in the colour of how that person is tied to the one they hang off, and the words under them say what they are to the one in the middle.</UIRethemedRelationships_LinesNote>
+    <UIRethemedRelationships_ViewButton>View: {0}</UIRethemedRelationships_ViewButton>
+    <UIRethemedRelationships_ViewButtonTip>Pick how the web is shown.</UIRethemedRelationships_ViewButtonTip>
+    <UIRethemedRelationships_ViewMenu>Show the web as</UIRethemedRelationships_ViewMenu>
+    <UIRethemedRelationships_View_Kinds>Grouped by kind</UIRethemedRelationships_View_Kinds>
+    <UIRethemedRelationships_View_KindsTip>A bubble for each kind round the one in the middle, those of it in an arc beyond.</UIRethemedRelationships_View_KindsTip>
+    <UIRethemedRelationships_View_Families>Family groups</UIRethemedRelationships_View_Families>
+    <UIRethemedRelationships_View_FamiliesTip>Partners side by side, children branching from the couple.</UIRethemedRelationships_View_FamiliesTip>
+    <UIRethemedRelationships_View_List>List</UIRethemedRelationships_View_List>
+    <UIRethemedRelationships_View_ListTip>Each kind as a card, those of it listed under it.</UIRethemedRelationships_View_ListTip>
+    <UIRethemedRelationships_List_Fold>Fold</UIRethemedRelationships_List_Fold>
+    <UIRethemedRelationships_List_Unfold>Unfold</UIRethemedRelationships_List_Unfold>
+
+    <!-- The kinds the web groups people by -->
+    <UIRethemedRelationships_Kin_Parents>Parents</UIRethemedRelationships_Kin_Parents>
+    <UIRethemedRelationships_Kin_ParentsTip>Mothers and fathers, birth parents included.</UIRethemedRelationships_Kin_ParentsTip>
+    <UIRethemedRelationships_Kin_Grandparents>Grandparents</UIRethemedRelationships_Kin_Grandparents>
+    <UIRethemedRelationships_Kin_GrandparentsTip>Grandparents and those before them.</UIRethemedRelationships_Kin_GrandparentsTip>
+    <UIRethemedRelationships_Kin_Friends>Friends</UIRethemedRelationships_Kin_Friends>
+    <UIRethemedRelationships_Kin_FriendsTip>Those the one in the middle thinks well of: an opinion of +20 or more.</UIRethemedRelationships_Kin_FriendsTip>
+    <UIRethemedRelationships_Kin_Partners>Partners</UIRethemedRelationships_Kin_Partners>
+    <UIRethemedRelationships_Kin_PartnersTip>Husbands, wives, fiancés and lovers.</UIRethemedRelationships_Kin_PartnersTip>
+    <UIRethemedRelationships_Kin_Exes>Exes</UIRethemedRelationships_Kin_Exes>
+    <UIRethemedRelationships_Kin_ExesTip>Former husbands, wives and lovers.</UIRethemedRelationships_Kin_ExesTip>
+    <UIRethemedRelationships_Kin_Children>Children</UIRethemedRelationships_Kin_Children>
+    <UIRethemedRelationships_Kin_ChildrenTip>Sons and daughters.</UIRethemedRelationships_Kin_ChildrenTip>
+    <UIRethemedRelationships_Kin_Grandchildren>Grandchildren</UIRethemedRelationships_Kin_Grandchildren>
+    <UIRethemedRelationships_Kin_GrandchildrenTip>Grandchildren and those after them.</UIRethemedRelationships_Kin_GrandchildrenTip>
+    <UIRethemedRelationships_Kin_Animals>Animals</UIRethemedRelationships_Kin_Animals>
+    <UIRethemedRelationships_Kin_AnimalsTip>Animals bonded to the one in the middle.</UIRethemedRelationships_Kin_AnimalsTip>
+    <UIRethemedRelationships_Kin_Siblings>Siblings</UIRethemedRelationships_Kin_Siblings>
+    <UIRethemedRelationships_Kin_SiblingsTip>Brothers and sisters, half brothers and sisters included.</UIRethemedRelationships_Kin_SiblingsTip>
+    <UIRethemedRelationships_Kin_AuntsAndUncles>Aunts and uncles</UIRethemedRelationships_Kin_AuntsAndUncles>
+    <UIRethemedRelationships_Kin_AuntsAndUnclesTip>Their parents' brothers and sisters, and their grandparents'.</UIRethemedRelationships_Kin_AuntsAndUnclesTip>
+    <UIRethemedRelationships_Kin_Cousins>Cousins</UIRethemedRelationships_Kin_Cousins>
+    <UIRethemedRelationships_Kin_CousinsTip>Children of aunts and uncles, and further cousins.</UIRethemedRelationships_Kin_CousinsTip>
+    <UIRethemedRelationships_Kin_NiecesAndNephews>Nieces and nephews</UIRethemedRelationships_Kin_NiecesAndNephews>
+    <UIRethemedRelationships_Kin_NiecesAndNephewsTip>Their brothers' and sisters' children, and their children.</UIRethemedRelationships_Kin_NiecesAndNephewsTip>
+    <UIRethemedRelationships_Kin_InLaws>Family by marriage</UIRethemedRelationships_Kin_InLaws>
+    <UIRethemedRelationships_Kin_InLawsTip>Family reached through a partner: in-laws, step-family, and their families' partners.</UIRethemedRelationships_Kin_InLawsTip>
+    <UIRethemedRelationships_Kin_Others>Other kin</UIRethemedRelationships_Kin_Others>
+    <UIRethemedRelationships_Kin_OthersTip>Anyone else on the web: distant kin, and relatives' bonded animals.</UIRethemedRelationships_Kin_OthersTip>
+    <UIRethemedRelationships_Kin_Rivals>Rivals</UIRethemedRelationships_Kin_Rivals>
+    <UIRethemedRelationships_Kin_RivalsTip>Those the one in the middle can't stand: an opinion of -20 or less. Enemies are rivals at -50 or less.</UIRethemedRelationships_Kin_RivalsTip>
+
+    <!-- Settings -->
+    <UIRethemedRelationships_Settings_Tab>Relationships tab</UIRethemedRelationships_Settings_Tab>
+    <UIRethemedRelationships_Settings_TabTip>A tab on the bottom bar showing a colonist's family, partners, friends and rivals as a web around them.</UIRethemedRelationships_Settings_TabTip>
+    <UIRethemedRelationships_Settings_TabName>Relationships tab</UIRethemedRelationships_Settings_TabName>
+    <UIRethemedRelationships_Settings_WebCard>The web</UIRethemedRelationships_Settings_WebCard>
+    <UIRethemedRelationships_Settings_ReachCard>Big families</UIRethemedRelationships_Settings_ReachCard>
+    <UIRethemedRelationships_Settings_WebSummary>{0} people, {1} steps</UIRethemedRelationships_Settings_WebSummary>
+    <UIRethemedRelationships_Settings_OthersBonds>Other people's bonded animals</UIRethemedRelationships_Settings_OthersBonds>
+    <UIRethemedRelationships_Settings_OthersBondsTip>Animals bonded to someone else on the web, such as a partner's or a parent's. Off, only the animals bonded to whoever's in the middle show. The Animals filter chip hides them all.</UIRethemedRelationships_Settings_OthersBondsTip>
+    <UIRethemedRelationships_Settings_FiltersColumn>Filters column</UIRethemedRelationships_Settings_FiltersColumn>
+    <UIRethemedRelationships_Settings_FiltersColumnTip>The column of filter chips on the right of the tab. Off, it's left out altogether and the web takes its room, and the filters you last set still apply.</UIRethemedRelationships_Settings_FiltersColumnTip>
+    <UIRethemedRelationships_Settings_WebHint>How far the web reaches. Only what's in view is drawn, so a big family costs little until you zoom out to all of it.</UIRethemedRelationships_Settings_WebHint>
+    <UIRethemedRelationships_Settings_MostRelatives>Most people</UIRethemedRelationships_Settings_MostRelatives>
+    <UIRethemedRelationships_Settings_MostRelativesTip>The web stops once it has found this many, nearest first.</UIRethemedRelationships_Settings_MostRelativesTip>
+    <UIRethemedRelationships_Settings_MostSteps>Steps out</UIRethemedRelationships_Settings_MostSteps>
+    <UIRethemedRelationships_Settings_MostStepsTip>How far out the family goes: 1 is parents, partners and children; 2 adds grandparents, grandchildren, aunts and nephews; and so on.</UIRethemedRelationships_Settings_MostStepsTip>
+    <UIRethemedRelationships_Settings_Portraits>New portraits a frame</UIRethemedRelationships_Settings_Portraits>
+    <UIRethemedRelationships_Settings_PortraitsTip>How many portraits are drawn for the first time each frame as you move round the web. Fewer keeps it smooth on a slow computer; the rest show a silhouette for a moment.</UIRethemedRelationships_Settings_PortraitsTip>
+    <UIRethemedRelationships_Settings_WindowCard>Window</UIRethemedRelationships_Settings_WindowCard>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Training_Orders>Orders</UIRethemedInspectorTabs_Training_Orders>
+  <UIRethemedInspectorTabs_Training_Trainables>Trainables</UIRethemedInspectorTabs_Training_Trainables>
+  <UIRethemedInspectorTabs_Training_On>On</UIRethemedInspectorTabs_Training_On>
+  <UIRethemedInspectorTabs_Training_Off>Off</UIRethemedInspectorTabs_Training_Off>
+  <UIRethemedInspectorTabs_Training_ClickToChange>Click to change.</UIRethemedInspectorTabs_Training_ClickToChange>
+  <UIRethemedInspectorTabs_Training_ClickToToggle>Click to turn on or off.</UIRethemedInspectorTabs_Training_ClickToToggle>
+  <UIRethemedInspectorTabs_Training_ClickToTrain>Click to turn training on or off. Drag across rows to set several.</UIRethemedInspectorTabs_Training_ClickToTrain>
+  <UIRethemedInspectorTabs_Training_Learned>Learned</UIRethemedInspectorTabs_Training_Learned>
+  <UIRethemedInspectorTabs_Training_NotLearned>Not learned</UIRethemedInspectorTabs_Training_NotLearned>
+  <UIRethemedInspectorTabs_Training_Training>Being trained</UIRethemedInspectorTabs_Training_Training>
+  <UIRethemedInspectorTabs_Training_NotTraining>Not being trained</UIRethemedInspectorTabs_Training_NotTraining>
+  <UIRethemedInspectorTabs_Training_Progress>Progress</UIRethemedInspectorTabs_Training_Progress>
+  <UIRethemedInspectorTabs_Training_Steps>Steps</UIRethemedInspectorTabs_Training_Steps>
+  <UIRethemedInspectorTabs_Training_Requires>Requires</UIRethemedInspectorTabs_Training_Requires>
+  <UIRethemedInspectorTabs_Training_Needs>Needs more trainability</UIRethemedInspectorTabs_Training_Needs>
+  <UIRethemedInspectorTabs_Training_BodySize>Body size</UIRethemedInspectorTabs_Training_BodySize>
+</LanguageData>

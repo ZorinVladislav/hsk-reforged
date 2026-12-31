@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ReGrowth 2, loaded only while it is (LoadFolders.xml). XML only: it names the mod's
+  members, so no code of either mod names the other.
+  - Its Smart Farming puts a sow mode (on, smart, force, off) in place of a growing zone's "Allow
+    sowing", and sets the zone's sowing from it every in-game hour. So the Harvests tab's sowing tile
+    shows the zone's sow mode and a click moves it on, as the zone's own button does, rather than
+    turning the zone's sowing on or off for Smart Farming to set it back.
+  - Its "Allow harvest" switch on a zone, used while that option is on in its settings: while it's
+    off, the tab warns that the zone's crop isn't harvested.
+  Its data is kept by map and zone ID (compCache, then growZoneRegistry), read with the zone's own.
+  While Smart Farming is off in its settings, or a zone isn't in its records yet, the zone's own
+  "Allow sowing" stands.
+-->
+<Defs>
+  <UIRethemed.Plants.ZoneSwitchesDef>
+    <defName>UIRethemedPlants_ReGrowthSmartFarming</defName>
+    <active>ReGrowthCore.ReGrowthCore_SmartFarming.ModSettings.enabled</active>
+    <sowing>ReGrowthCore.ReGrowthCore_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].sowGizmo</sowing>
+    <harvesting>ReGrowthCore.ReGrowthCore_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].allowHarvestGizmo</harvesting>
+    <harvestingActive>ReGrowthCore.AllowHarvest.allowHarvestGizmoPatched</harvestingActive>
+  </UIRethemed.Plants.ZoneSwitchesDef>
+</Defs>

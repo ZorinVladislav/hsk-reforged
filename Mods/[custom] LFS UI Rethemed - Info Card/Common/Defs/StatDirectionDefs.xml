@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Which way is better, for comparing two things on the info card: the better of two values is
+  marked with an arrow. Stats are named by defName (one from a DLC that isn't loaded is never met);
+  rows that aren't stats (a weapon's damage, its range) by the translation key of their name, as
+  StatRowIconDefs.xml finds them. Anything not named is compared without a mark, as more isn't always
+  better: market value, psychic sensitivity, hunger. A mod names its own with a def of its own.
+-->
+<Defs>
+
+  <UIRethemed.InfoCard.StatDirectionDef>
+    <defName>UIRethemedInfoCard_Better_Game</defName>
+    <higherIsBetter>
+      <!-- What it is -->
+      <li>MaxHitPoints</li>
+      <li>Beauty</li>
+      <li>Comfort</li>
+      <li>Cleanliness</li>
+      <li>SellPriceFactor</li>
+      <li>Nutrition</li>
+      <li>JoyGainFactor</li>
+      <li>DoorOpenSpeed</li>
+      <li>BedRestEffectiveness</li>
+      <li>ImmunityGainSpeedFactor</li>
+      <li>MedicalTendQualityOffset</li>
+      <li>SurgerySuccessChanceFactor</li>
+      <li>MedicalPotency</li>
+      <li>MedicalQualityMax</li>
+      <li>WorkTableWorkSpeedFactor</li>
+      <li>WorkTableEfficiencyFactor</li>
+      <li>ResearchSpeedFactor</li>
+      <li>ShootingAccuracyTurret</li>
+      <!-- Apparel and materials -->
+      <li>ArmorRating_Sharp</li>
+      <li>ArmorRating_Blunt</li>
+      <li>ArmorRating_Heat</li>
+      <li>Insulation_Cold</li>
+      <li>Insulation_Heat</li>
+      <li>StuffPower_Armor_Sharp</li>
+      <li>StuffPower_Armor_Blunt</li>
+      <li>StuffPower_Armor_Heat</li>
+      <li>StuffPower_Insulation_Cold</li>
+      <li>StuffPower_Insulation_Heat</li>
+      <li>EnergyShieldEnergyMax</li>
+      <li>EnergyShieldRechargeRate</li>
+      <li>SharpDamageMultiplier</li>
+      <li>BluntDamageMultiplier</li>
+      <!-- Weapons -->
+      <li>MeleeWeapon_AverageDPS</li>
+      <li>MeleeWeapon_AverageArmorPenetration</li>
+      <li>MeleeWeapon_DamageMultiplier</li>
+      <li>RangedWeapon_DamageMultiplier</li>
+      <li>RangedWeapon_ArmorPenetrationMultiplier</li>
+      <li>AccuracyTouch</li>
+      <li>AccuracyShort</li>
+      <li>AccuracyMedium</li>
+      <li>AccuracyLong</li>
+      <!-- Creatures -->
+      <li>MoveSpeed</li>
+      <li>CarryingCapacity</li>
+      <li>WorkSpeedGlobal</li>
+      <li>ShootingAccuracyPawn</li>
+      <li>MeleeHitChance</li>
+      <li>MeleeDodgeChance</li>
+      <li>MeleeDPS</li>
+      <li>MeleeArmorPenetration</li>
+      <li>ImmunityGainSpeed</li>
+      <li>InjuryHealingFactor</li>
+      <li>MedicalTendQuality</li>
+      <li>MedicalTendSpeed</li>
+      <li>MedicalSurgerySuccessChance</li>
+      <li>SocialImpact</li>
+      <li>NegotiationAbility</li>
+      <li>TradePriceImprovement</li>
+      <li>ConstructionSpeed</li>
+      <li>ConstructSuccessChance</li>
+      <li>MiningSpeed</li>
+      <li>MiningYield</li>
+      <li>PlantWorkSpeed</li>
+      <li>PlantHarvestYield</li>
+      <li>ResearchSpeed</li>
+      <li>AnimalGatherSpeed</li>
+      <li>AnimalGatherYield</li>
+      <li>TameAnimalChance</li>
+      <li>TrainAnimalChance</li>
+      <li>HuntingStealth</li>
+      <li>CookSpeed</li>
+      <li>ButcheryFleshSpeed</li>
+      <li>ButcheryFleshEfficiency</li>
+      <li>ButcheryMechanoidSpeed</li>
+      <li>ButcheryMechanoidEfficiency</li>
+      <li>GeneralLaborSpeed</li>
+      <li>DrugSynthesisSpeed</li>
+      <li>DrugCookingSpeed</li>
+      <li>SmoothingSpeed</li>
+      <li>FixBrokenDownBuildingSuccessChance</li>
+      <li>CleaningSpeed</li>
+      <li>ArrestSuccessChance</li>
+      <li>RestRateMultiplier</li>
+      <li>EatingSpeed</li>
+      <li>PainShockThreshold</li>
+      <li>ToxicResistance</li>
+      <li>ToxicEnvironmentResistance</li>
+      <li>GlobalLearningFactor</li>
+      <li>ComfyTemperatureMax</li>
+      <li>PawnBeauty</li>
+      <li>MaxNutrition</li>
+      <!-- Royalty, Ideology, Biotech -->
+      <li>MeditationFocusGain</li>
+      <li>PsychicEntropyMax</li>
+      <li>PsychicEntropyRecoveryRate</li>
+      <li>SuppressionPower</li>
+      <li>ConversionPower</li>
+      <li>MechBandwidth</li>
+      <li>MechControlGroups</li>
+      <li>MechFormingSpeed</li>
+    </higherIsBetter>
+    <lowerIsBetter>
+      <li>Mass</li>
+      <li>Flammability</li>
+      <li>WorkToMake</li>
+      <li>WorkToBuild</li>
+      <li>DeteriorationRate</li>
+      <li>RangedWeapon_Cooldown</li>
+      <li>AimingDelayFactor</li>
+      <li>RangedCooldownFactor</li>
+      <li>MeleeWeapon_CooldownMultiplier</li>
+      <li>EquipDelay</li>
+      <li>MentalBreakThreshold</li>
+      <li>FilthRate</li>
+      <li>FoodPoisonChance</li>
+      <li>FoodPoisonChanceFixedHuman</li>
+      <li>ComfyTemperatureMin</li>
+      <li>CertaintyLossFactor</li>
+      <li>SlaveSuppressionFallRate</li>
+      <li>StaggerDurationFactor</li>
+      <li>BandwidthCost</li>
+      <li>ControlTakingTime</li>
+      <li>MechEnergyUsageFactor</li>
+    </lowerIsBetter>
+    <higherLabelKeys>
+      <li>HitPointsBasic</li>
+      <li>Damage</li>
+      <li>ArmorPenetration</li>
+      <li>StoppingPower</li>
+      <li>Range</li>
+      <li>BurstShotCount</li>
+      <li>BurstShotFireRate</li>
+      <li>DirectHitChance</li>
+      <li>BuildingDamageFactor</li>
+      <li>CoverEffectiveness</li>
+      <li>HarvestYield</li>
+      <li>Stat_Animal_AdultMeatAmount</li>
+      <li>Stat_Animal_MilkAmount</li>
+      <li>Stat_Animal_MilkPerYear</li>
+      <li>Stat_Animal_WoolAmount</li>
+      <li>Stat_Animal_WoolPerYear</li>
+      <li>Stat_Animal_EggsPerYear</li>
+    </higherLabelKeys>
+    <lowerLabelKeys>
+      <li>RangedWarmupTime</li>
+      <li>MissRadius</li>
+    </lowerLabelKeys>
+  </UIRethemed.InfoCard.StatDirectionDef>
+
+</Defs>

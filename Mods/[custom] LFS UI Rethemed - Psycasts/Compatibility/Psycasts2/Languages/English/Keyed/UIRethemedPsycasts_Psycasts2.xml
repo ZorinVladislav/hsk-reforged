@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- The help buttons on Psycasts²' panels in the caster's column -->
+  <UIRethemedPsycasts_Psycasts2MeditationHelp>Psycasts² counts their meditation here. Next level fills toward their next psycaster level. Pilgrimage and Transcendence fill toward their next tier. Past today's safe hours, meditating risks a coma. Hover a bar for more.</UIRethemedPsycasts_Psycasts2MeditationHelp>
+  <UIRethemedPsycasts_Psycasts2ButtonsHelp>Specializations opens theirs and glows while points wait. Journey type picks the road to their next tier. Default focus is the one they use where a building sets none. Reset skills refunds their psycasts and Reset path gives up their highest tier. Both ask first.</UIRethemedPsycasts_Psycasts2ButtonsHelp>
+
+  <!-- Its specializations window -->
+  <UIRethemedPsycasts_Psycasts2SpecTitle>{0}'s specializations</UIRethemedPsycasts_Psycasts2SpecTitle>
+  <UIRethemedPsycasts_Psycasts2SpecPoints>{0} points</UIRethemedPsycasts_Psycasts2SpecPoints>
+  <UIRethemedPsycasts_Psycasts2SpecPointsTip>Specialization points to spend on the constellation. Staged stars spend them once applied.</UIRethemedPsycasts_Psycasts2SpecPointsTip>
+  <UIRethemedPsycasts_Psycasts2ZoomIn>Zoom in</UIRethemedPsycasts_Psycasts2ZoomIn>
+  <UIRethemedPsycasts_Psycasts2ZoomOut>Zoom out</UIRethemedPsycasts_Psycasts2ZoomOut>
+  <UIRethemedPsycasts_Psycasts2ResetView>Reset view</UIRethemedPsycasts_Psycasts2ResetView>
+  <UIRethemedPsycasts_Psycasts2ResetViewTip>Back to where it opens, at the zoom it opens at.</UIRethemedPsycasts_Psycasts2ResetViewTip>
+  <UIRethemedPsycasts_Psycasts2ApplyTip>Learns the staged perks and spends their points.</UIRethemedPsycasts_Psycasts2ApplyTip>
+  <UIRethemedPsycasts_Psycasts2ClearTip>Unstages every perk. Nothing is spent.</UIRethemedPsycasts_Psycasts2ClearTip>
+  <UIRethemedPsycasts_Psycasts2ResetTip>Refunds every perk they have. Asks first.</UIRethemedPsycasts_Psycasts2ResetTip>
+  <UIRethemedPsycasts_Psycasts2DevPoints>Add 20 points</UIRethemedPsycasts_Psycasts2DevPoints>
+  <UIRethemedPsycasts_Psycasts2DevReset>Reset perks</UIRethemedPsycasts_Psycasts2DevReset>
+  <UIRethemedPsycasts_Psycasts2DevResetTip>Refunds every perk at once, without asking.</UIRethemedPsycasts_Psycasts2DevResetTip>
+  <UIRethemedPsycasts_Psycasts2DevEdit>Move stars</UIRethemedPsycasts_Psycasts2DevEdit>
+  <UIRethemedPsycasts_Psycasts2DevEditTip>Drag stars to new places on the constellation.</UIRethemedPsycasts_Psycasts2DevEditTip>
+  <UIRethemedPsycasts_Psycasts2DevLog>Log places</UIRethemedPsycasts_Psycasts2DevLog>
+  <UIRethemedPsycasts_Psycasts2DevLogTip>Writes where each star sits to the log.</UIRethemedPsycasts_Psycasts2DevLogTip>
+
+  <!-- How a hovered star stands, on its hover card -->
+  <UIRethemedPsycasts_Psycasts2StatusOwned>Owned</UIRethemedPsycasts_Psycasts2StatusOwned>
+  <UIRethemedPsycasts_Psycasts2StatusStaged>Staged</UIRethemedPsycasts_Psycasts2StatusStaged>
+  <UIRethemedPsycasts_Psycasts2StatusApotheosis>Another Apotheosis path is chosen</UIRethemedPsycasts_Psycasts2StatusApotheosis>
+  <UIRethemedPsycasts_Psycasts2StatusExclusive>Another of its set is picked</UIRethemedPsycasts_Psycasts2StatusExclusive>
+  <UIRethemedPsycasts_Psycasts2StatusPrereqs>Locked</UIRethemedPsycasts_Psycasts2StatusPrereqs>
+  <UIRethemedPsycasts_Psycasts2StatusPoints>Not enough points</UIRethemedPsycasts_Psycasts2StatusPoints>
+
+</LanguageData>

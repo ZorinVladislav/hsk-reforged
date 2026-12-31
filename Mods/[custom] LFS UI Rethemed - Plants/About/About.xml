@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Plants</name>
+    <author>Lazy Friday Studio</author>
+    <description>The game's "Set plant to grow" menu in the style of the UI Rethemed series: every plant a growing zone, hydroponics basin or plant pot can grow, as cards with their pictures, sorted into food, animal feed, medicine, drugs, materials, decoration and trees, with a search, sorts and filters. The plant under the mouse shows, big, when it'll be ready where you're planting, its harvest for that many cells and how much you have in storage, then who it feeds and for how long, the fertility it needs and its safest temperatures. With UI Rethemed - Notifications, each crop's harvest date is on its Calendar, moving with the weather. It warns where it won't work: cold that kills it before it's grown, too dark, no grower who can sow it, a cave plant in the light, a roof in a tree's way. The pick is the game's own, so its rules, messages and other mods' changes to the menu all still apply. A Harvests tab on the main bar (a setting turns it off) shows every crop you grow, buildings that grow one by themselves too, and, with a button, the wild plants you can harvest: how many colonists and animals they feed, when each is ready, what they're worth, and which are dying, blighted, freezing or held back. Needs UI Rethemed - Core 1.39.0 or later, which holds what every UI Rethemed mod shares.</description>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.6.0</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.Plants</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+    <!-- Menus of their own in the "Set plant to grow" menu's place: never loaded with this one -->
+    <incompatibleWith>
+        <li>Andromeda.NicePlantsMenu</li>
+    </incompatibleWith>
+</ModMetaData>

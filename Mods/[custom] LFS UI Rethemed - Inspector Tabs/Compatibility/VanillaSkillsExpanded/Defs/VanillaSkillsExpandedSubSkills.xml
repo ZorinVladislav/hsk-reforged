@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Vanilla Skills Expanded: each expertise shows as a sub-skill under its skill.
+
+        The first def covers every row named after one of VSE's own defs, including expertise VSE
+        adds later. Each def after it covers one expertise (<row> is its defName in VSE) and can set
+        its own <under>, <barColor> and <icon>; anything it leaves out comes from the first def.
+    -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Expertise</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <barColor>(255, 243, 99)</barColor> <!-- the gold of VSE's expertise star -->
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Shooting -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Precision</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Precision</row> <!-- Sharpshooting -->
+        <under>Shooting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_CloseQuarters</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>CloseQuarters</row> <!-- Aiming -->
+        <under>Shooting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Gunner</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Gunner</row> <!-- Reloading -->
+        <under>Shooting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_VSE_Sniping</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>VSE_Sniping</row> <!-- Sniping -->
+        <under>Shooting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Melee -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Sharp</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Sharp</row> <!-- Piercing -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Blunt</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Blunt</row> <!-- Dueling -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_VSE_Striking</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>VSE_Striking</row> <!-- Striking -->
+        <under>Melee</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Animals -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Tamer</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Tamer</row> <!-- Taming -->
+        <under>Animals</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Rancher</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Rancher</row> <!-- Ranching -->
+        <under>Animals</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Hunter</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Hunter</row> <!-- Hunting -->
+        <under>Animals</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Trainer</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Trainer</row> <!-- Handling -->
+        <under>Animals</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Artistic -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_QualityExpert</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>QualityExpert</row> <!-- Art Quality -->
+        <under>Artistic</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_QuantityExpert</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>QuantityExpert</row> <!-- Art Quantity -->
+        <under>Artistic</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Construction -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Flooring</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Flooring</row> <!-- Flooring -->
+        <under>Construction</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Repairman</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Repairman</row> <!-- Repairing -->
+        <under>Construction</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Architect</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Architect</row> <!-- Architecture -->
+        <under>Construction</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Foreman</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Foreman</row> <!-- Building -->
+        <under>Construction</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_VSE_Smoothing</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>VSE_Smoothing</row> <!-- Smoothing -->
+        <under>Construction</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Cooking -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Butcher</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Butcher</row> <!-- Butchering -->
+        <under>Cooking</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_DrugChef</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>DrugChef</row> <!-- Drug Cooking -->
+        <under>Cooking</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_TopChef</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>TopChef</row> <!-- Food Hygiene -->
+        <under>Cooking</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_IndustrialChef</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>IndustrialChef</row> <!-- Feeding -->
+        <under>Cooking</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Crafting -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_MechanoidExpert</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>MechanoidExpert</row> <!-- Disassembler -->
+        <under>Crafting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Tailor</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Tailor</row> <!-- Tailoring -->
+        <under>Crafting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Weaponsmith</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Weaponsmith</row> <!-- Weaponsmithing -->
+        <under>Crafting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_IndustrialProcessExpert</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>IndustrialProcessExpert</row> <!-- Fabricating -->
+        <under>Crafting</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Medicine -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Surgeon</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Surgeon</row> <!-- Surgery -->
+        <under>Medicine</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_BattlefieldMedic</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>BattlefieldMedic</row> <!-- First Aid -->
+        <under>Medicine</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_InfectiousDiseaseExpert</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>InfectiousDiseaseExpert</row> <!-- Nursing -->
+        <under>Medicine</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_VSE_Operating</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>VSE_Operating</row> <!-- Operating -->
+        <under>Medicine</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Mining -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Driller</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Driller</row> <!-- Drilling -->
+        <under>Mining</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_OreExpert</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>OreExpert</row> <!-- Prospecting -->
+        <under>Mining</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Tunneller</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Tunneller</row> <!-- Tunnelling -->
+        <under>Mining</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Geologist</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Geologist</row> <!-- Geology -->
+        <under>Mining</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Intellectual -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Pharmacologist</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Pharmacologist</row> <!-- Synthesizing -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Hacker</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Hacker</row> <!-- Hacking -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Researcher</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Researcher</row> <!-- Researching -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_VSE_Writing</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>VSE_Writing</row> <!-- Writing -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_VSE_DarkStudy</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>VSE_DarkStudy</row> <!-- Dark study -->
+        <under>Intellectual</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Plants -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Forager</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Forager</row> <!-- Foraging -->
+        <under>Plants</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Treespeaker</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Treespeaker</row> <!-- Pruning -->
+        <under>Plants</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_HarvesterCareful</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>HarvesterCareful</row> <!-- Harvesting -->
+        <under>Plants</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_GreenThumb</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>GreenThumb</row> <!-- Sowing -->
+        <under>Plants</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+
+    <!-- Social -->
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Warden</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Warden</row> <!-- Wardening -->
+        <under>Social</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Negotiator</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Negotiator</row> <!-- Negotiating -->
+        <under>Social</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_Proselytizer</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>Proselytizer</row> <!-- Proselytizing -->
+        <under>Social</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+    <UIRethemed.InspectorTabs.SubSkillDef>
+        <defName>VanillaSkillsExpanded_VSE_Lovin</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <row>VSE_Lovin</row> <!-- Lovin' -->
+        <under>Social</under>
+    </UIRethemed.InspectorTabs.SubSkillDef>
+</Defs>

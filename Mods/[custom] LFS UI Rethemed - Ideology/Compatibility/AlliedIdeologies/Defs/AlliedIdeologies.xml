@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Allied Ideologies (heartray.alliedideologies) adds a button to the game's Ideoligions window from a
+    postfix on its drawing, which the theme's title bar covers. Its button comes off while the themed
+    tab is on, and one on the title bar beside Save opens its window, as the mod draws it.
+  -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedIdeology_AlliedIdeologies_Button</defName>
+    <harmonyId>heartray.alliedideologies</harmonyId>
+    <owner>UI Rethemed - Ideology</owner>
+    <what>the Ideoligions tab</what>
+    <setting>ideologyTab</setting>
+    <methods>
+      <li>RimWorld.MainTabWindow_Ideos:DoWindowContents</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+
+  <UIRethemed.Ideology.IdeoTabButtonDef>
+    <defName>UIRethemedIdeology_AlliedIdeologies</defName>
+    <label>Allied Ideologies</label>
+    <labelKey>AlliedIdeologies.Title</labelKey>
+    <description>Set which ideoligions are allied, and which of two is dominant.</description>
+    <windowClass>AlliedIdeologies.UI.Dialog_AllianceManager</windowClass>
+    <icon>handshake</icon>
+  </UIRethemed.Ideology.IdeoTabButtonDef>
+</Defs>

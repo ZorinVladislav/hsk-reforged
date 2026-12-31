@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  An icon for every one of the game's and DLCs' stats, as UI Rethemed - Core gives jobs, skills,
+  needs and capacities theirs: GameIconDefs, so any UI Rethemed mod asking Core's GameIcons for a
+  stat shows the same one. The info card draws them before each stat's name, white on a square in
+  the stat's category's colour. Each icon is one of Core's Phosphor icons (only those in the Core
+  that's out on the Workshop), matching Inspector Tabs' Gear tab where it shows the same stat.
+  A stat of a DLC that isn't loaded is skipped. A mod gives its own stats icons the same way:
+
+    <UIRethemed.Core.GameIconDef>
+      <defName>MyMod_StatIcon</defName>
+      <defType>StatDef</defType>
+      <forDefs><li>MyMod_Stat</li></forDefs>
+      <icon>lightning</icon>
+    </UIRethemed.Core.GameIconDef>
+
+  Where two defs name the same stat, the first loaded wins, so a mod changes one by patching it.
+  These belong in Core's GameIconDefs.xml once a Core release takes them, as needs' and
+  capacities' did from Colonist Card.
+-->
+<Defs>
+
+  <!-- Combat -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Crosshair</defName><defType>StatDef</defType><forDefs><li>AccuracyTouch</li><li>AccuracyShort</li><li>AccuracyMedium</li><li>AccuracyLong</li><li>ShootingAccuracyFactor_Touch</li><li>ShootingAccuracyFactor_Short</li><li>ShootingAccuracyFactor_Medium</li><li>ShootingAccuracyFactor_Long</li><li>ShootingAccuracyPawn</li><li>ShootingAccuracyTurret</li><li>ShootingAccuracyChildFactor</li><li>MeleeHitChance</li></forDefs><icon>crosshair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Dark</defName><defType>StatDef</defType><forDefs><li>ShootingAccuracyIndoorsDarkOffset</li><li>ShootingAccuracyOutdoorsDarkOffset</li><li>MeleeDodgeChanceIndoorsDarkOffset</li><li>MeleeDodgeChanceOutdoorsDarkOffset</li><li>MeleeHitChanceIndoorsDarkOffset</li><li>MeleeHitChanceOutdoorsDarkOffset</li></forDefs><icon>moon</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Lit</defName><defType>StatDef</defType><forDefs><li>ShootingAccuracyIndoorsLitOffset</li><li>ShootingAccuracyOutdoorsLitOffset</li><li>MeleeDodgeChanceIndoorsLitOffset</li><li>MeleeDodgeChanceOutdoorsLitOffset</li><li>MeleeHitChanceIndoorsLitOffset</li><li>MeleeHitChanceOutdoorsLitOffset</li></forDefs><icon>sun</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Sword</defName><defType>StatDef</defType><forDefs><li>MeleeDPS</li><li>MeleeWeapon_AverageDPS</li></forDefs><icon>sword</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Damage</defName><defType>StatDef</defType><forDefs><li>MeleeDamageFactor</li><li>MeleeWeapon_DamageMultiplier</li><li>RangedWeapon_DamageMultiplier</li><li>TrapMeleeDamage</li></forDefs><icon>lightning</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Penetration</defName><defType>StatDef</defType><forDefs><li>MeleeArmorPenetration</li><li>MeleeWeapon_AverageArmorPenetration</li><li>RangedWeapon_ArmorPenetrationMultiplier</li></forDefs><icon>target</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Cooldown</defName><defType>StatDef</defType><forDefs><li>MeleeCooldownFactor</li><li>RangedCooldownFactor</li><li>RangedWeapon_Cooldown</li><li>MeleeWeapon_CooldownMultiplier</li><li>LifespanFactor</li><li>Ability_Duration</li></forDefs><icon>hourglass</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Aim</defName><defType>StatDef</defType><forDefs><li>AimingDelayFactor</li><li>RangedWeapon_WarmupMultiplier</li><li>ControlTakingTime</li><li>Ability_CastingTime</li><li>EquipDelay</li></forDefs><icon>timer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Range</defName><defType>StatDef</defType><forDefs><li>RangedWeapon_RangeMultiplier</li><li>Ability_Range</li></forDefs><icon>ruler</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Dodge</defName><defType>StatDef</defType><forDefs><li>MeleeDodgeChance</li></forDefs><icon>sneaker-move</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Door</defName><defType>StatDef</defType><forDefs><li>MeleeDoorDamageFactor</li></forDefs><icon>door</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Mortar</defName><defType>StatDef</defType><forDefs><li>MortarMissRadiusFactor</li></forDefs><icon>bomb</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Trap</defName><defType>StatDef</defType><forDefs><li>PawnTrapSpringChance</li><li>TrapSpringChance</li></forDefs><icon>warning-octagon</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Stagger</defName><defType>StatDef</defType><forDefs><li>StaggerDurationFactor</li></forDefs><icon>hourglass-medium</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Incoming</defName><defType>StatDef</defType><forDefs><li>IncomingDamageFactor</li><li>StuffEffectMultiplierArmor</li></forDefs><icon>shield</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Armour and temperature -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Sharp</defName><defType>StatDef</defType><forDefs><li>ArmorRating_Sharp</li><li>StuffPower_Armor_Sharp</li><li>SharpDamageMultiplier</li></forDefs><icon>knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Blunt</defName><defType>StatDef</defType><forDefs><li>ArmorRating_Blunt</li><li>StuffPower_Armor_Blunt</li><li>BluntDamageMultiplier</li></forDefs><icon>hammer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Heat</defName><defType>StatDef</defType><forDefs><li>ArmorRating_Heat</li><li>StuffPower_Armor_Heat</li></forDefs><icon>fire</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Cold</defName><defType>StatDef</defType><forDefs><li>Insulation_Cold</li><li>StuffPower_Insulation_Cold</li><li>StuffEffectMultiplierInsulation_Cold</li><li>ComfyTemperatureMin</li></forDefs><icon>thermometer-cold</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Hot</defName><defType>StatDef</defType><forDefs><li>Insulation_Heat</li><li>StuffPower_Insulation_Heat</li><li>StuffEffectMultiplierInsulation_Heat</li><li>ComfyTemperatureMax</li></forDefs><icon>thermometer-hot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Shield</defName><defType>StatDef</defType><forDefs><li>EnergyShieldEnergyMax</li><li>EnergyShieldRechargeRate</li><li>MechRemoteShieldDistance</li><li>MechRemoteShieldEnergy</li><li>ImmunityGainSpeed</li><li>ImmunityGainSpeedFactor</li></forDefs><icon>shield-check</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Basics -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_MarketValue</defName><defType>StatDef</defType><forDefs><li>MarketValue</li><li>MarketValueIgnoreHp</li></forDefs><iconPath>thing:Silver</iconPath></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_SellPrice</defName><defType>StatDef</defType><forDefs><li>SellPriceFactor</li></forDefs><icon>storefront</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Honor</defName><defType>StatDef</defType><forDefs><li>RoyalFavorValue</li></forDefs><icon>crown</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Flammability</defName><defType>StatDef</defType><forDefs><li>Flammability</li></forDefs><icon>flame</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Mass</defName><defType>StatDef</defType><forDefs><li>Mass</li></forDefs><icon>scales</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_HitPoints</defName><defType>StatDef</defType><forDefs><li>MaxHitPoints</li></forDefs><icon>heart</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_InstallCount</defName><defType>StatDef</defType><forDefs><li>MaxInstallCount</li></forDefs><icon>list-numbers</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Deterioration</defName><defType>StatDef</defType><forDefs><li>DeteriorationRate</li></forDefs><icon>hourglass-low</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Beauty</defName><defType>StatDef</defType><forDefs><li>Beauty</li><li>BeautyOutdoors</li><li>PawnBeauty</li></forDefs><icon>flower</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Comfort</defName><defType>StatDef</defType><forDefs><li>Comfort</li></forDefs><icon>armchair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Clean</defName><defType>StatDef</defType><forDefs><li>Cleanliness</li><li>CleaningSpeed</li><li>CleaningTimeFactor</li></forDefs><icon>sparkle</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Filth</defName><defType>StatDef</defType><forDefs><li>FilthRate</li><li>FilthMultiplier</li></forDefs><icon>bug</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Style</defName><defType>StatDef</defType><forDefs><li>StyleDominance</li></forDefs><icon>palette</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Work</defName><defType>StatDef</defType><forDefs><li>WorkToBuild</li><li>WorkToMake</li></forDefs><icon>clock</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Terror</defName><defType>StatDef</defType><forDefs><li>Terror</li><li>TerrorSource</li><li>CancerRate</li></forDefs><icon>skull</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Moving and carrying -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Move</defName><defType>StatDef</defType><forDefs><li>MoveSpeed</li></forDefs><icon>person-simple-run</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Crawl</defName><defType>StatDef</defType><forDefs><li>CrawlSpeed</li></forDefs><icon>hand</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Carry</defName><defType>StatDef</defType><forDefs><li>CarryingCapacity</li></forDefs><icon>package</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Caravan</defName><defType>StatDef</defType><forDefs><li>CaravanBonusSpeedFactor</li><li>CaravanRidingSpeedFactor</li></forDefs><icon>horse</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Flight</defName><defType>StatDef</defType><forDefs><li>FlightCooldown</li><li>MaxFlightTime</li></forDefs><icon>feather</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Jump</defName><defType>StatDef</defType><forDefs><li>JumpRange</li></forDefs><icon>arrow-fat-up</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Radius</defName><defType>StatDef</defType><forDefs><li>Ability_EffectRadius</li><li>PackRadius</li></forDefs><icon>arrows-out</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- What a body gives -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Meat</defName><defType>StatDef</defType><forDefs><li>MeatAmount</li></forDefs><icon>bone</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Leather</defName><defType>StatDef</defType><forDefs><li>LeatherAmount</li></forDefs><icon>scroll</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Butchery</defName><defType>StatDef</defType><forDefs><li>ButcheryFleshEfficiency</li><li>ButcheryFleshSpeed</li></forDefs><icon>knife</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Food -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Eating</defName><defType>StatDef</defType><forDefs><li>EatingSpeed</li><li>BedHungerRateFactor</li></forDefs><icon>fork-knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Nutrition</defName><defType>StatDef</defType><forDefs><li>Nutrition</li><li>MaxNutrition</li></forDefs><icon>bowl-food</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Raw</defName><defType>StatDef</defType><forDefs><li>RawNutritionFactor</li></forDefs><icon>carrot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Forage</defName><defType>StatDef</defType><forDefs><li>ForagedNutritionPerDay</li></forDefs><icon>leaf</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Poison</defName><defType>StatDef</defType><forDefs><li>FoodPoisonChance</li><li>FoodPoisonChanceFixedHuman</li></forDefs><icon>virus</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Health and body -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Healing</defName><defType>StatDef</defType><forDefs><li>InjuryHealingFactor</li><li>MedicalTendQuality</li><li>MedicalTendSpeed</li><li>MedicalTendQualityOffset</li></forDefs><icon>bandaids</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Surgery</defName><defType>StatDef</defType><forDefs><li>MedicalOperationSpeed</li><li>MedicalSurgerySuccessChance</li><li>SurgerySuccessChanceFactor</li></forDefs><icon>first-aid-kit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Medicine</defName><defType>StatDef</defType><forDefs><li>MedicalPotency</li><li>MedicalQualityMax</li></forDefs><icon>first-aid</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Rest</defName><defType>StatDef</defType><forDefs><li>BedRestEffectiveness</li><li>RestFallRateFactor</li><li>RestRateMultiplier</li></forDefs><icon>bed</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Joy</defName><defType>StatDef</defType><forDefs><li>JoyFallRateFactor</li><li>JoyGainFactor</li></forDefs><icon>smiley</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Pain</defName><defType>StatDef</defType><forDefs><li>PainShockThreshold</li><li>BiosculpterOccupantSpeed</li><li>BiosculpterPodSpeedFactor</li></forDefs><icon>heartbeat</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Break</defName><defType>StatDef</defType><forDefs><li>MentalBreakThreshold</li></forDefs><icon>smiley-nervous</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Toxic</defName><defType>StatDef</defType><forDefs><li>ToxicResistance</li></forDefs><icon>biohazard</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_ToxicAir</defName><defType>StatDef</defType><forDefs><li>ToxicEnvironmentResistance</li></forDefs><icon>cloud-warning</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Vacuum</defName><defType>StatDef</defType><forDefs><li>VacuumResistance</li></forDefs><icon>planet</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Emp</defName><defType>StatDef</defType><forDefs><li>EMPResistance</li></forDefs><icon>lightning-slash</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Fertility</defName><defType>StatDef</defType><forDefs><li>Fertility</li><li>BabyPlayGainFactor</li><li>BirthRitualQualityOffset</li></forDefs><icon>baby</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Learning</defName><defType>StatDef</defType><forDefs><li>GlobalLearningFactor</li><li>LearningRateFactor</li></forDefs><icon>graduation-cap</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_GrowthVat</defName><defType>StatDef</defType><forDefs><li>GrowthVatOccupantSpeed</li></forDefs><icon>test-tube</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Hemogen</defName><defType>StatDef</defType><forDefs><li>HemogenGainFactor</li></forDefs><icon>drop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Genes</defName><defType>StatDef</defType><forDefs><li>GeneticComplexityIncrease</li></forDefs><icon>dna</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Psychic -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Sensitivity</defName><defType>StatDef</defType><forDefs><li>PsychicSensitivity</li><li>PsychicSensitivityFactor</li><li>PsychicSensitivityOffset</li><li>Ability_RequiredPsylink</li></forDefs><icon>brain</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Entropy</defName><defType>StatDef</defType><forDefs><li>PsychicEntropyMax</li><li>PsychicEntropyRecoveryRate</li><li>PsychicEntropyGain</li><li>PsychicEntropyMaxOffset</li><li>PsychicEntropyRecoveryRateOffset</li><li>Ability_EntropyGain</li></forDefs><icon>thermometer</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Psyfocus</defName><defType>StatDef</defType><forDefs><li>Ability_PsyfocusCost</li></forDefs><icon>spiral</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Meditation</defName><defType>StatDef</defType><forDefs><li>MeditationFocusGain</li><li>MeditationFocusStrength</li><li>MeditationPlantGrowthOffset</li></forDefs><icon>flower-lotus</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Detect</defName><defType>StatDef</defType><forDefs><li>Ability_DetectChancePerEntropy</li></forDefs><icon>eye</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Goodwill</defName><defType>StatDef</defType><forDefs><li>Ability_GoodwillImpact</li><li>TradePriceImprovement</li></forDefs><icon>handshake</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Ritual</defName><defType>StatDef</defType><forDefs><li>PsychicRitualQuality</li><li>PsychicRitualQualityOffset</li><li>ActivitySuppressionRate</li></forDefs><icon>ghost</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Social -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_SocialImpact</defName><defType>StatDef</defType><forDefs><li>SocialImpact</li><li>SocialIdeoSpreadFrequencyFactor</li></forDefs><icon>megaphone</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Negotiation</defName><defType>StatDef</defType><forDefs><li>NegotiationAbility</li></forDefs><icon>chats</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Arrest</defName><defType>StatDef</defType><forDefs><li>ArrestSuccessChance</li><li>ContainmentStrength</li><li>MinimumContainmentStrength</li></forDefs><icon>lock</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Suppression</defName><defType>StatDef</defType><forDefs><li>SuppressionPower</li><li>SlaveSuppressionFallRate</li><li>SlaveSuppressionOffset</li></forDefs><icon>hand-fist</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Conversion</defName><defType>StatDef</defType><forDefs><li>ConversionPower</li><li>CertaintyLossFactor</li></forDefs><icon>hands-praying</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Tame</defName><defType>StatDef</defType><forDefs><li>TameAnimalChance</li><li>AnimalsLearningFactor</li><li>MinimumHandlingSkill</li></forDefs><icon>paw-print</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Train</defName><defType>StatDef</defType><forDefs><li>TrainAnimalChance</li></forDefs><icon>dog</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Bond</defName><defType>StatDef</defType><forDefs><li>BondAnimalChanceFactor</li></forDefs><icon>hand-heart</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Animals</defName><defType>StatDef</defType><forDefs><li>AnimalProductsSellImprovement</li><li>AnimalGatherSpeed</li><li>AnimalGatherYield</li></forDefs><icon>cow</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Drugs</defName><defType>StatDef</defType><forDefs><li>DrugSellPriceImprovement</li><li>DrugCookingSpeed</li><li>DrugSynthesisSpeed</li><li>DrugHarvestYield</li></forDefs><icon>pill</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Wildness</defName><defType>StatDef</defType><forDefs><li>Wildness</li></forDefs><icon>tree-evergreen</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Work -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_WorkSpeed</defName><defType>StatDef</defType><forDefs><li>WorkSpeedGlobal</li><li>WorkSpeedGlobalOffsetMech</li><li>WorkTableEfficiencyFactor</li><li>WorkTableWorkSpeedFactor</li></forDefs><icon>gauge</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Labor</defName><defType>StatDef</defType><forDefs><li>GeneralLaborSpeed</li></forDefs><icon>toolbox</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Construction</defName><defType>StatDef</defType><forDefs><li>ConstructionSpeed</li><li>ConstructSuccessChance</li><li>ConstructionSpeedFactor</li></forDefs><icon>hard-hat</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Repair</defName><defType>StatDef</defType><forDefs><li>FixBrokenDownBuildingSuccessChance</li><li>MechRepairSpeed</li><li>MechRemoteRepairDistance</li><li>ButcheryMechanoidEfficiency</li><li>ButcheryMechanoidSpeed</li></forDefs><icon>wrench</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Cook</defName><defType>StatDef</defType><forDefs><li>CookSpeed</li></forDefs><icon>cooking-pot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Mining</defName><defType>StatDef</defType><forDefs><li>MiningSpeed</li><li>MiningYield</li></forDefs><icon>shovel</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Drill</defName><defType>StatDef</defType><forDefs><li>DeepDrillingSpeed</li></forDefs><icon>arrow-line-down</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Plants</defName><defType>StatDef</defType><forDefs><li>PlantWorkSpeed</li><li>PlantHarvestYield</li></forDefs><icon>plant</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Prune</defName><defType>StatDef</defType><forDefs><li>PruningSpeed</li></forDefs><icon>tree</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Fish</defName><defType>StatDef</defType><forDefs><li>FishingSpeed</li><li>FishingYield</li></forDefs><icon>fish</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Hunt</defName><defType>StatDef</defType><forDefs><li>HuntingStealth</li></forDefs><icon>binoculars</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Hack</defName><defType>StatDef</defType><forDefs><li>HackingSpeed</li><li>HackingStealth</li><li>SubcoreEncodingSpeed</li></forDefs><icon>desktop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Research</defName><defType>StatDef</defType><forDefs><li>ResearchSpeed</li><li>ResearchSpeedFactor</li></forDefs><icon>flask</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Study</defName><defType>StatDef</defType><forDefs><li>EntityStudyRate</li><li>StudyEfficiency</li></forDefs><icon>microscope</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Reading</defName><defType>StatDef</defType><forDefs><li>ReadingSpeed</li><li>RoomReadingBonus</li></forDefs><icon>book-open</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Smooth</defName><defType>StatDef</defType><forDefs><li>SmoothingSpeed</li></forDefs><icon>wall</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Factory</defName><defType>StatDef</defType><forDefs><li>SmeltingSpeed</li><li>AssemblySpeedFactor</li><li>MechFormingSpeed</li></forDefs><icon>factory</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Pilot</defName><defType>StatDef</defType><forDefs><li>PilotingAbility</li></forDefs><icon>rocket</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Buildings and machines -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_DoorSpeed</defName><defType>StatDef</defType><forDefs><li>DoorOpenSpeed</li></forDefs><icon>door-open</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Power</defName><defType>StatDef</defType><forDefs><li>PowerPlantMaxPowerOuput</li></forDefs><icon>battery-full</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Gravship</defName><defType>StatDef</defType><forDefs><li>GravshipRange</li></forDefs><icon>rocket-launch</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Substructure</defName><defType>StatDef</defType><forDefs><li>SubstructureSupport</li></forDefs><icon>grid-four</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_ColdContainment</defName><defType>StatDef</defType><forDefs><li>ColdContainmentBonus</li></forDefs><icon>snowflake</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Bandwidth</defName><defType>StatDef</defType><forDefs><li>BandwidthCost</li><li>MechBandwidth</li></forDefs><icon>radio</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_ControlGroups</defName><defType>StatDef</defType><forDefs><li>MechControlGroups</li></forDefs><icon>users-three</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_MechEnergy</defName><defType>StatDef</defType><forDefs><li>MechEnergyLossPerHP</li><li>MechEnergyUsageFactor</li></forDefs><icon>battery-high</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_StatIcon_Wastepacks</defName><defType>StatDef</defType><forDefs><li>WastepacksPerRecharge</li></forDefs><icon>radioactive</icon></UIRethemed.Core.GameIconDef>
+
+</Defs>

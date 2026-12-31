@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Medieval Overhaul, loaded only while it is (LoadFolders.xml). XML only: it names the mod's
+  members, so no code of either mod names the other.
+  - Its secondary drops (SecondaryPlantDropExtension on a plant), given beside the game's harvest:
+    wheat's hay, the mulberry's silkworms, the great trees' amber. The count is the middle of its
+    range. Every plant it ships drops one every time, so its chance isn't read. Wheat's hay grows
+    with the grower's skill and the difficulty's crop yield as a harvest does; the rest don't, so
+    the difficulty isn't counted for any.
+-->
+<Defs>
+  <UIRethemed.Plants.SecondHarvestDef>
+    <defName>UIRethemedPlants_MedievalOverhaulSecondaryDrop</defName>
+    <harvest>MedievalOverhaul.SecondaryPlantDropExtension.secondaryDrop</harvest>
+    <count>MedievalOverhaul.SecondaryPlantDropExtension.secondaryDropAmountRange.Average</count>
+  </UIRethemed.Plants.SecondHarvestDef>
+</Defs>

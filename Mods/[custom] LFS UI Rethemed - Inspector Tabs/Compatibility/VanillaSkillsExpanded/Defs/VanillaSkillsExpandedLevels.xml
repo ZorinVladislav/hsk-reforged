@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Vanilla Skills Expanded: what each level of an expertise gives, for the card beside its hover card.
+
+        Each expertise row shows one of VSE's ExpertiseDefs (Alpha Skills' expertise are ExpertiseDefs too).
+        Its statFactors and statOffsets are so much per level, scaled by VSE's stat multiplier setting.
+    -->
+    <UIRethemed.InspectorTabs.SkillLevelsDef>
+        <defName>VanillaSkillsExpanded_ExpertiseLevels</defName>
+        <mod>vanillaexpanded.skills</mod>
+        <defType>VSE.Expertise.ExpertiseDef</defType>
+        <statFactors>statFactors</statFactors>
+        <statOffsets>statOffsets</statOffsets>
+        <multiplier>VSE.SkillsMod.Settings.StatMultiplier</multiplier>
+    </UIRethemed.InspectorTabs.SkillLevelsDef>
+</Defs>

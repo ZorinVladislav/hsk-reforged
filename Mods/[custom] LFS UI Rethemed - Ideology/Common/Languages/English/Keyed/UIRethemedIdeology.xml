@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedIdeology_ModName>UI Rethemed - Ideology</UIRethemedIdeology_ModName>
+  <UIRethemedIdeology_Title>Ideoligions</UIRethemedIdeology_Title>
+  <UIRethemedIdeology_TabPart>The Ideology tab</UIRethemedIdeology_TabPart>
+  <UIRethemedIdeology_WindowsPart>The ideoligion windows</UIRethemedIdeology_WindowsPart>
+  <UIRethemedIdeology_LoadIdeoTitle>Load ideoligion</UIRethemedIdeology_LoadIdeoTitle>
+  <UIRethemedIdeology_SaveIdeoTitle>Save ideoligion</UIRethemedIdeology_SaveIdeoTitle>
+  <UIRethemedIdeology_NoIdeo>There are no ideoligions to show.</UIRethemedIdeology_NoIdeo>
+  <UIRethemedIdeology_NoneFound>Nothing found.</UIRethemedIdeology_NoneFound>
+  <UIRethemedIdeology_SearchHint>Search...</UIRethemedIdeology_SearchHint>
+  <UIRethemedIdeology_Jump>Go to</UIRethemedIdeology_Jump>
+  <UIRethemedIdeology_JumpHint>Click to go to one.</UIRethemedIdeology_JumpHint>
+  <UIRethemedIdeology_SaveTip>Save {0} to a file, to use in another game.</UIRethemedIdeology_SaveTip>
+  <UIRethemedIdeology_Sound>Ritual sound</UIRethemedIdeology_Sound>
+
+  <UIRethemedIdeology_Dev>Dev mode</UIRethemedIdeology_Dev>
+  <UIRethemedIdeology_DevTip>The game's dev editor for what this page shows. Changes apply to the ideoligion at once.</UIRethemedIdeology_DevTip>
+  <UIRethemedIdeology_DevShowAll>Show all</UIRethemedIdeology_DevShowAll>
+  <UIRethemedIdeology_DevShowAllTip>Also shows hidden factions and precepts.</UIRethemedIdeology_DevShowAllTip>
+  <UIRethemedIdeology_Dev_More>More...</UIRethemedIdeology_Dev_More>
+  <UIRethemedIdeology_Dev_Memes>Memes...</UIRethemedIdeology_Dev_Memes>
+  <UIRethemedIdeology_Dev_MemesTip>Opens the game's meme picker, to add or take away memes.</UIRethemedIdeology_Dev_MemesTip>
+  <UIRethemedIdeology_Dev_Structure>Structure...</UIRethemedIdeology_Dev_Structure>
+  <UIRethemedIdeology_Dev_StructureTip>Opens the game's picker for its structure meme.</UIRethemedIdeology_Dev_StructureTip>
+  <UIRethemedIdeology_Dev_Culture>Culture...</UIRethemedIdeology_Dev_Culture>
+  <UIRethemedIdeology_Dev_CultureTip>Changes its culture, which rerolls its styles, its gods and its description.</UIRethemedIdeology_Dev_CultureTip>
+  <UIRethemedIdeology_Dev_Symbols>Name and symbol...</UIRethemedIdeology_Dev_Symbols>
+  <UIRethemedIdeology_Dev_SymbolsTip>Opens the window for its names, symbol and colour.</UIRethemedIdeology_Dev_SymbolsTip>
+  <UIRethemedIdeology_Dev_Description>Description...</UIRethemedIdeology_Dev_Description>
+  <UIRethemedIdeology_Dev_DescriptionTip>Opens the window to write its narrative.</UIRethemedIdeology_Dev_DescriptionTip>
+  <UIRethemedIdeology_Dev_FillPoints>Fill development</UIRethemedIdeology_Dev_FillPoints>
+  <UIRethemedIdeology_Dev_FillPointsTip>Gives it the development points it needs to reform now.</UIRethemedIdeology_Dev_FillPointsTip>
+  <UIRethemedIdeology_Dev_Reform>Reform now</UIRethemedIdeology_Dev_Reform>
+  <UIRethemedIdeology_Dev_ReformTip>Opens the game's reform window, whatever its development points. Finishing a reform starts them again from nothing.</UIRethemedIdeology_Dev_ReformTip>
+  <UIRethemedIdeology_Dev_SinglePrecept>Single precept...</UIRethemedIdeology_Dev_SinglePrecept>
+  <UIRethemedIdeology_Dev_SinglePreceptTip>Takes away every precept and leaves only the one picked.</UIRethemedIdeology_Dev_SinglePreceptTip>
+  <UIRethemedIdeology_Dev_TestDescriptions>Test descriptions</UIRethemedIdeology_Dev_TestDescriptions>
+  <UIRethemedIdeology_Dev_TestDescriptionsTip>Writes a hundred generated descriptions to the log, leaving the last one in place.</UIRethemedIdeology_Dev_TestDescriptionsTip>
+  <UIRethemedIdeology_Dev_TestNames>Test names...</UIRethemedIdeology_Dev_TestNames>
+  <UIRethemedIdeology_Dev_TestNamesTip>Writes two hundred generated names, of the ideoligion or one of its precepts, to the log.</UIRethemedIdeology_Dev_TestNamesTip>
+  <UIRethemedIdeology_Dev_AddPrecept>Add precept...</UIRethemedIdeology_Dev_AddPrecept>
+  <UIRethemedIdeology_Dev_AddPreceptTip>Adds any precept, as the game's dev editor does.</UIRethemedIdeology_Dev_AddPreceptTip>
+  <UIRethemedIdeology_Dev_Randomize>Randomize precepts</UIRethemedIdeology_Dev_Randomize>
+  <UIRethemedIdeology_Dev_RandomizeTip>Rerolls every precept from its memes.</UIRethemedIdeology_Dev_RandomizeTip>
+  <UIRethemedIdeology_Dev_AddOther>Add weapon, animal...</UIRethemedIdeology_Dev_AddOther>
+  <UIRethemedIdeology_Dev_AddOtherTip>Adds a noble or despised weapon, a venerated animal, a preferred xenotype or desired apparel.</UIRethemedIdeology_Dev_AddOtherTip>
+  <UIRethemedIdeology_Dev_AddRole>Add role...</UIRethemedIdeology_Dev_AddRole>
+  <UIRethemedIdeology_Dev_AddRoleTip>Adds any role, as the game's dev editor does.</UIRethemedIdeology_Dev_AddRoleTip>
+  <UIRethemedIdeology_Dev_AddRitual>Add ritual...</UIRethemedIdeology_Dev_AddRitual>
+  <UIRethemedIdeology_Dev_AddRitualTip>Adds any ritual, as the game's dev editor does.</UIRethemedIdeology_Dev_AddRitualTip>
+  <UIRethemedIdeology_Dev_AddBuilding>Add building...</UIRethemedIdeology_Dev_AddBuilding>
+  <UIRethemedIdeology_Dev_AddBuildingTip>Adds any building it asks for, as the game's dev editor does.</UIRethemedIdeology_Dev_AddBuildingTip>
+  <UIRethemedIdeology_Dev_AddRelic>Add relic...</UIRethemedIdeology_Dev_AddRelic>
+  <UIRethemedIdeology_Dev_AddRelicTip>Adds a relic, as the game's dev editor does.</UIRethemedIdeology_Dev_AddRelicTip>
+  <UIRethemedIdeology_Dev_EditPicked>Edit picked...</UIRethemedIdeology_Dev_EditPicked>
+  <UIRethemedIdeology_Dev_EditPickedTip>What the game's dev editor offers for {0}: its own edits, regenerating it or what can take its place, and removing it.</UIRethemedIdeology_Dev_EditPickedTip>
+  <UIRethemedIdeology_Dev_EditSection>Edit</UIRethemedIdeology_Dev_EditSection>
+  <UIRethemedIdeology_Dev_ChangeTo>Change to</UIRethemedIdeology_Dev_ChangeTo>
+  <UIRethemedIdeology_Dev_ChangeMeme>Change meme...</UIRethemedIdeology_Dev_ChangeMeme>
+  <UIRethemedIdeology_Dev_ChangeMemeTip>Opens the game's meme picker, to swap {0} or the others like it.</UIRethemedIdeology_Dev_ChangeMemeTip>
+  <UIRethemedIdeology_Dev_StyleItemsTip>Opens the game's style window with every style editable, as its dev editor does.</UIRethemedIdeology_Dev_StyleItemsTip>
+  <UIRethemedIdeology_Dev_AddStyle>Add style...</UIRethemedIdeology_Dev_AddStyle>
+  <UIRethemedIdeology_Dev_AddStyleTip>Adds a style to what it builds like, up to three, fixed ones included.</UIRethemedIdeology_Dev_AddStyleTip>
+  <UIRethemedIdeology_Dev_EditStyleTip>Removes {0}, or swaps it for another style.</UIRethemedIdeology_Dev_EditStyleTip>
+
+  <UIRethemedIdeology_Edit>Edit</UIRethemedIdeology_Edit>
+  <UIRethemedIdeology_EditTip>What the game's editor offers for what this page shows. Pick something on the page to change it.</UIRethemedIdeology_EditTip>
+  <UIRethemedIdeology_Edit_AddTip>Opens the game's list of each {0} that can be added.</UIRethemedIdeology_Edit_AddTip>
+  <UIRethemedIdeology_Edit_RandomizePreceptsTip>Rerolls every precept from its memes. Asks first once any has been changed by hand.</UIRethemedIdeology_Edit_RandomizePreceptsTip>
+  <UIRethemedIdeology_Edit_LockStory>Lock description</UIRethemedIdeology_Edit_LockStory>
+  <UIRethemedIdeology_Edit_RandomizeGodsTip>Makes a new set of gods, and renames the precepts and rewrites the description to match.</UIRethemedIdeology_Edit_RandomizeGodsTip>
+  <UIRethemedIdeology_Edit_AddGodTip>Adds a new god, up to as many as it may have.</UIRethemedIdeology_Edit_AddGodTip>
+  <UIRethemedIdeology_Edit_GodTip>Remove {0}, make them again, or change their name and what they're god of.</UIRethemedIdeology_Edit_GodTip>
+  <UIRethemedIdeology_Edit_Change>Change...</UIRethemedIdeology_Edit_Change>
+  <UIRethemedIdeology_Edit_ChangeTip>What the game's editor offers for {0}: its own edits, regenerating it or what can take its place, and removing it.</UIRethemedIdeology_Edit_ChangeTip>
+  <UIRethemedIdeology_Unmade>Pick its structure and memes first.</UIRethemedIdeology_Unmade>
+  <UIRethemedIdeology_Edit_Ideoligion>Ideoligion</UIRethemedIdeology_Edit_Ideoligion>
+  <UIRethemedIdeology_Edit_Fold>Click to fold this section away.</UIRethemedIdeology_Edit_Fold>
+  <UIRethemedIdeology_Edit_Unfold>Click to open this section.</UIRethemedIdeology_Edit_Unfold>
+  <UIRethemedIdeology_Edit_NameTip>Click to change its name, adjective, members' name, ritual room, symbol and colour.</UIRethemedIdeology_Edit_NameTip>
+  <UIRethemedIdeology_Reform_ChangeStructure>Change structure</UIRethemedIdeology_Reform_ChangeStructure>
+  <UIRethemedIdeology_Reform_AddMeme>Add or remove</UIRethemedIdeology_Reform_AddMeme>
+  <UIRethemedIdeology_Edit_Others>Weapons, animals and apparel</UIRethemedIdeology_Edit_Others>
+  <UIRethemedIdeology_Edit_AddStyle>Add style</UIRethemedIdeology_Edit_AddStyle>
+  <UIRethemedIdeology_Edit_ChangeMemes>Change memes</UIRethemedIdeology_Edit_ChangeMemes>
+  <UIRethemedIdeology_Edit_CantRemove>This can't be removed.</UIRethemedIdeology_Edit_CantRemove>
+  <UIRethemedIdeology_Edit_RemoveTip>Takes {0} away.</UIRethemedIdeology_Edit_RemoveTip>
+  <UIRethemedIdeology_Add_InColony>In the colony</UIRethemedIdeology_Add_InColony>
+  <UIRethemedIdeology_Add_OtherAnimals>Other animals</UIRethemedIdeology_Add_OtherAnimals>
+  <UIRethemedIdeology_Add_ColonyCount>{0} in the colony</UIRethemedIdeology_Add_ColonyCount>
+  <UIRethemedIdeology_Add_OtherApparel>Other apparel</UIRethemedIdeology_Add_OtherApparel>
+  <UIRethemedIdeology_Memes_Picked>{0} picked</UIRethemedIdeology_Memes_Picked>
+  <UIRethemedIdeology_Picker_FoldAll>Fold all</UIRethemedIdeology_Picker_FoldAll>
+  <UIRethemedIdeology_Picker_FoldAllTip>Folds every section down to its heading.</UIRethemedIdeology_Picker_FoldAllTip>
+  <UIRethemedIdeology_Picker_OpenAll>Open all</UIRethemedIdeology_Picker_OpenAll>
+  <UIRethemedIdeology_Picker_OpenAllTip>Opens every section.</UIRethemedIdeology_Picker_OpenAllTip>
+  <UIRethemedIdeology_Picker_CantPick>Can't be picked</UIRethemedIdeology_Picker_CantPick>
+  <UIRethemedIdeology_Picker_HideCantPick>Pickable only</UIRethemedIdeology_Picker_HideCantPick>
+  <UIRethemedIdeology_Picker_HideCantPickTip>Hides the choices that can't be picked, in every picker.</UIRethemedIdeology_Picker_HideCantPickTip>
+  <UIRethemedIdeology_Picker_ShowCantPickTip>Shows the choices that can't be picked again.</UIRethemedIdeology_Picker_ShowCantPickTip>
+  <UIRethemedIdeology_NewGame_Start>How to start</UIRethemedIdeology_NewGame_Start>
+  <UIRethemedIdeology_NewGame_Presets>Preset ideoligions</UIRethemedIdeology_NewGame_Presets>
+  <UIRethemedIdeology_Reform_Changed>Changed</UIRethemedIdeology_Reform_Changed>
+  <UIRethemedIdeology_Reform_OneChange>One change per reform</UIRethemedIdeology_Reform_OneChange>
+  <UIRethemedIdeology_Reform_ResetConfirm>Put the structure, memes and styles back as they were? The change you made here will be lost.</UIRethemedIdeology_Reform_ResetConfirm>
+  <UIRethemedIdeology_Reform_RandomizeTip>Rerolls the name, symbol, culture, gods, precepts and description of the reformed ideoligion.</UIRethemedIdeology_Reform_RandomizeTip>
+  <UIRethemedIdeology_Reform_RandomizeConfirm>Reroll the name, symbol, culture, gods, precepts and description? Every change made on these pages will be lost.</UIRethemedIdeology_Reform_RandomizeConfirm>
+
+  <UIRethemedIdeology_NewGame_ClassicShort>Classic RimWorld, with no ideoligions.</UIRethemedIdeology_NewGame_ClassicShort>
+  <UIRethemedIdeology_NewGame_FluidShort>Start simple and develop it over time.</UIRethemedIdeology_NewGame_FluidShort>
+  <UIRethemedIdeology_NewGame_FixedShort>Make one and set every detail.</UIRethemedIdeology_NewGame_FixedShort>
+  <UIRethemedIdeology_NewGame_LoadShort>Use one saved in another game.</UIRethemedIdeology_NewGame_LoadShort>
+  <UIRethemedIdeology_Looks_Mixed>Mixed</UIRethemedIdeology_Looks_Mixed>
+  <UIRethemedIdeology_Looks_Tip>How often believers wear it. Set it underneath, from never (the cross) and rare (1) up to frequent (5). Drag across to set several.</UIRethemedIdeology_Looks_Tip>
+  <UIRethemedIdeology_Looks_GenderTip>Click to change who wears it: men and women, men, or women.</UIRethemedIdeology_Looks_GenderTip>
+  <UIRethemedIdeology_Symbols_Names>Names</UIRethemedIdeology_Symbols_Names>
+  <UIRethemedIdeology_Symbols_Colours>Colours</UIRethemedIdeology_Symbols_Colours>
+  <UIRethemedIdeology_Symbols_Symbols>Symbols</UIRethemedIdeology_Symbols_Symbols>
+  <UIRethemedIdeology_Symbols_ResetRoomTip>Puts back the usual name, {0}.</UIRethemedIdeology_Symbols_ResetRoomTip>
+  <UIRethemedIdeology_Symbols_NothingToReset>Nothing to reset.</UIRethemedIdeology_Symbols_NothingToReset>
+  <UIRethemedIdeology_Symbols_Suits>Suits {0}.</UIRethemedIdeology_Symbols_Suits>
+  <UIRethemedIdeology_Symbols_OtherSource>Other</UIRethemedIdeology_Symbols_OtherSource>
+  <UIRethemedIdeology_Ritual_Participants>Participants</UIRethemedIdeology_Ritual_Participants>
+  <UIRethemedIdeology_Ritual_Outcome>Outcome</UIRethemedIdeology_Ritual_Outcome>
+  <UIRethemedIdeology_Ritual_Chances>Chances</UIRethemedIdeology_Ritual_Chances>
+  <UIRethemedIdeology_Ritual_Development>Development points</UIRethemedIdeology_Ritual_Development>
+  <UIRethemedIdeology_Looks_ResetConfirm>Put every hairstyle, beard and tattoo back as they were when this window opened? The changes made here will be lost.</UIRethemedIdeology_Looks_ResetConfirm>
+  <UIRethemedIdeology_NewGame_LoadTip>Start with an ideoligion you saved in another game.</UIRethemedIdeology_NewGame_LoadTip>
+  <UIRethemedIdeology_NewGame_LoadOverTip>Load a saved ideoligion in place of {0}, for every faction that follows it.</UIRethemedIdeology_NewGame_LoadOverTip>
+  <UIRethemedIdeology_NewGame_DeleteConfirm>Delete {0}? Everything made for it will be lost, and your faction goes back to another ideoligion.</UIRethemedIdeology_NewGame_DeleteConfirm>
+  <UIRethemedIdeology_NewGame_RandomizeTip>Rerolls everything about the ideoligion on show, its memes included.</UIRethemedIdeology_NewGame_RandomizeTip>
+  <UIRethemedIdeology_NewGame_RandomizeConfirm>Reroll everything about {0}, its memes included? Every change made to it will be lost.</UIRethemedIdeology_NewGame_RandomizeConfirm>
+
+  <UIRethemedIdeology_Stat_Believers>Believers</UIRethemedIdeology_Stat_Believers>
+  <UIRethemedIdeology_Stat_BelieversTip>Colonists: {0}\nSlaves: {1}\nPrisoners: {2}</UIRethemedIdeology_Stat_BelieversTip>
+  <UIRethemedIdeology_Stat_Certainty>Average certainty</UIRethemedIdeology_Stat_Certainty>
+  <UIRethemedIdeology_Stat_CertaintyTip>How sure its believers in your colony are, on average.</UIRethemedIdeology_Stat_CertaintyTip>
+  <UIRethemedIdeology_Stat_AtRisk>At risk</UIRethemedIdeology_Stat_AtRisk>
+  <UIRethemedIdeology_Stat_AtRiskTip>Believers at {0} certainty or less, or less sure than a day ago.</UIRethemedIdeology_Stat_AtRiskTip>
+  <UIRethemedIdeology_Stat_EmptyRoles>Empty roles</UIRethemedIdeology_Stat_EmptyRoles>
+  <UIRethemedIdeology_Stat_EmptyRolesTip>Active roles nobody holds.</UIRethemedIdeology_Stat_EmptyRolesTip>
+  <UIRethemedIdeology_Stat_Owed>Rituals due</UIRethemedIdeology_Stat_Owed>
+  <UIRethemedIdeology_Stat_OwedTip>Dated and event rituals that can be held now.</UIRethemedIdeology_Stat_OwedTip>
+
+  <UIRethemedIdeology_Page_Overview>Overview</UIRethemedIdeology_Page_Overview>
+  <UIRethemedIdeology_Page_Believers>Believers</UIRethemedIdeology_Page_Believers>
+  <UIRethemedIdeology_Page_Precepts>Precepts</UIRethemedIdeology_Page_Precepts>
+  <UIRethemedIdeology_Page_Roles>Roles</UIRethemedIdeology_Page_Roles>
+  <UIRethemedIdeology_Page_Rituals>Rituals</UIRethemedIdeology_Page_Rituals>
+  <UIRethemedIdeology_Tab_Places>Places</UIRethemedIdeology_Tab_Places>
+  <UIRethemedIdeology_Page_Places>Buildings and relics</UIRethemedIdeology_Page_Places>
+  <UIRethemedIdeology_Page_Appearance>Appearance</UIRethemedIdeology_Page_Appearance>
+  <UIRethemedIdeology_Page_Compare>Compare</UIRethemedIdeology_Page_Compare>
+
+  <UIRethemedIdeology_List>Ideoligions</UIRethemedIdeology_List>
+  <UIRethemedIdeology_Filter_Colony>Colony</UIRethemedIdeology_Filter_Colony>
+  <UIRethemedIdeology_Filter_ColonyTip>Ideoligions someone in your colony follows.</UIRethemedIdeology_Filter_ColonyTip>
+  <UIRethemedIdeology_Filter_Faction>Faction</UIRethemedIdeology_Filter_Faction>
+  <UIRethemedIdeology_Filter_FactionTip>Your faction's main and minor ideoligions.</UIRethemedIdeology_Filter_FactionTip>
+  <UIRethemedIdeology_Filter_Others>Others</UIRethemedIdeology_Filter_Others>
+  <UIRethemedIdeology_Filter_OthersTip>Ideoligions with no part in your colony.</UIRethemedIdeology_Filter_OthersTip>
+
+  <UIRethemedIdeology_FactionPrimary>This is the faction's main ideoligion.</UIRethemedIdeology_FactionPrimary>
+  <UIRethemedIdeology_FactionMinor>Some of this faction follow this ideoligion.</UIRethemedIdeology_FactionMinor>
+  <UIRethemedIdeology_FactionMainShort>Main ideoligion</UIRethemedIdeology_FactionMainShort>
+  <UIRethemedIdeology_FactionMinorShort>Some follow it</UIRethemedIdeology_FactionMinorShort>
+  <UIRethemedIdeology_FactionClick>Click to open the Factions tab.</UIRethemedIdeology_FactionClick>
+  <UIRethemedIdeology_Fluid>Development</UIRethemedIdeology_Fluid>
+  <UIRethemedIdeology_Reformed>Reformed {0} times</UIRethemedIdeology_Reformed>
+  <UIRethemedIdeology_Reform>Reform</UIRethemedIdeology_Reform>
+  <UIRethemedIdeology_FluidConversionTip>Each person converted to this ideoligion earns a development point.</UIRethemedIdeology_FluidConversionTip>
+  <UIRethemedIdeology_FluidRitualTip>Holding this ritual earns development points: more the better it goes.</UIRethemedIdeology_FluidRitualTip>
+  <UIRethemedIdeology_FluidQuestTip>Completing this quest earns development points.</UIRethemedIdeology_FluidQuestTip>
+  <UIRethemedIdeology_FluidPoints>Development points: {0}</UIRethemedIdeology_FluidPoints>
+  <UIRethemedIdeology_Starting>Starting ideoligion</UIRethemedIdeology_Starting>
+  <UIRethemedIdeology_StyleAffects>Changes the look of</UIRethemedIdeology_StyleAffects>
+  <UIRethemedIdeology_Card_Meme>Meme</UIRethemedIdeology_Card_Meme>
+  <UIRethemedIdeology_Card_Ability>Ability</UIRethemedIdeology_Card_Ability>
+  <UIRethemedIdeology_ReformReady>There are enough development points to reform this ideoligion.</UIRethemedIdeology_ReformReady>
+  <UIRethemedIdeology_ReformWaiting>{0} more development points are needed.</UIRethemedIdeology_ReformWaiting>
+  <UIRethemedIdeology_RelatedPrecepts>Related precepts</UIRethemedIdeology_RelatedPrecepts>
+  <UIRethemedIdeology_Moods>Effect on mood</UIRethemedIdeology_Moods>
+  <UIRethemedIdeology_MoodRow>{0} mood, felt by {1}</UIRethemedIdeology_MoodRow>
+  <UIRethemedIdeology_Unlock_Buildings>Unlocked buildings</UIRethemedIdeology_Unlock_Buildings>
+  <UIRethemedIdeology_Unlock_Items>Unlocked items</UIRethemedIdeology_Unlock_Items>
+  <UIRethemedIdeology_Unlock_Research>Starting research</UIRethemedIdeology_Unlock_Research>
+  <UIRethemedIdeology_Unlock_Roles>Unlocked roles</UIRethemedIdeology_Unlock_Roles>
+  <UIRethemedIdeology_Unlock_Rituals>Unlocked rituals</UIRethemedIdeology_Unlock_Rituals>
+  <UIRethemedIdeology_BelieverCount>{0} believers</UIRethemedIdeology_BelieverCount>
+  <UIRethemedIdeology_BelieversHubTip>Click to see whose traits fit it, who's being converted and its following by day.</UIRethemedIdeology_BelieversHubTip>
+  <UIRethemedIdeology_KindTip>{0} follow it here, {1} sure on average.</UIRethemedIdeology_KindTip>
+  <UIRethemedIdeology_CardClick>Click to see them at the side.</UIRethemedIdeology_CardClick>
+  <UIRethemedIdeology_PerDay>Recovers {0} a day</UIRethemedIdeology_PerDay>
+  <UIRethemedIdeology_PreceptsHubTip>Click to see the precepts moving moods now.</UIRethemedIdeology_PreceptsHubTip>
+  <UIRethemedIdeology_NoMoods>No precept is moving anyone's mood right now.</UIRethemedIdeology_NoMoods>
+  <UIRethemedIdeology_PickHint>Click a bubble to see it here.</UIRethemedIdeology_PickHint>
+  <UIRethemedIdeology_HubTip>Click to see the ideoligion at the side.</UIRethemedIdeology_HubTip>
+  <UIRethemedIdeology_Structure>Structure</UIRethemedIdeology_Structure>
+  <UIRethemedIdeology_BuiltOn>Built on</UIRethemedIdeology_BuiltOn>
+  <UIRethemedIdeology_BackTo>Back to {0}</UIRethemedIdeology_BackTo>
+  <UIRethemedIdeology_PreceptCount>{0} precepts</UIRethemedIdeology_PreceptCount>
+  <UIRethemedIdeology_ChosenFreely>Chosen freely</UIRethemedIdeology_ChosenFreely>
+  <UIRethemedIdeology_ChosenFreelyTip>Precepts none of the memes ask for or rule out.</UIRethemedIdeology_ChosenFreelyTip>
+  <UIRethemedIdeology_RoleCount>{0} roles</UIRethemedIdeology_RoleCount>
+  <UIRethemedIdeology_RitualCount>{0} rituals</UIRethemedIdeology_RitualCount>
+  <UIRethemedIdeology_Holders>Held by</UIRethemedIdeology_Holders>
+  <UIRethemedIdeology_Abilities>Abilities</UIRethemedIdeology_Abilities>
+  <UIRethemedIdeology_AbilityNobody>Nobody holds the role</UIRethemedIdeology_AbilityNobody>
+  <UIRethemedIdeology_RitualsHint>Click a ritual to see it here.</UIRethemedIdeology_RitualsHint>
+  <UIRethemedIdeology_RitualsRootTip>Click to see what's running and what can be held now.</UIRethemedIdeology_RitualsRootTip>
+  <UIRethemedIdeology_Now>Now</UIRethemedIdeology_Now>
+  <UIRethemedIdeology_CanHold>Can hold</UIRethemedIdeology_CanHold>
+  <UIRethemedIdeology_Record>How it has gone</UIRethemedIdeology_Record>
+  <UIRethemedIdeology_NothingDue>Nothing is running or due right now.</UIRethemedIdeology_NothingDue>
+
+  <UIRethemedIdeology_NoBelievers>Nobody in your colony follows {0}.</UIRethemedIdeology_NoBelievers>
+  <UIRethemedIdeology_Side>Following</UIRethemedIdeology_Side>
+  <UIRethemedIdeology_SortMenu>Sort</UIRethemedIdeology_SortMenu>
+  <UIRethemedIdeology_SortTip>Sorted by {0}, {1}. Click to change it.</UIRethemedIdeology_SortTip>
+  <UIRethemedIdeology_SortAscending>Ascending</UIRethemedIdeology_SortAscending>
+  <UIRethemedIdeology_SortDescending>Descending</UIRethemedIdeology_SortDescending>
+  <UIRethemedIdeology_SortCertainty>Certainty</UIRethemedIdeology_SortCertainty>
+  <UIRethemedIdeology_SortName>Name</UIRethemedIdeology_SortName>
+  <UIRethemedIdeology_Kind_Colonist>Colonist</UIRethemedIdeology_Kind_Colonist>
+  <UIRethemedIdeology_Kind_Slave>Slave</UIRethemedIdeology_Kind_Slave>
+  <UIRethemedIdeology_Kind_Prisoner>Prisoner</UIRethemedIdeology_Kind_Prisoner>
+  <UIRethemedIdeology_Falling>Falling</UIRethemedIdeology_Falling>
+  <UIRethemedIdeology_FallingTip>{0} is less sure than a day ago.</UIRethemedIdeology_FallingTip>
+  <UIRethemedIdeology_AtRisk>At risk</UIRethemedIdeology_AtRisk>
+  <UIRethemedIdeology_AtRiskTip>{0} could soon be converted: at no certainty, they change ideoligion.</UIRethemedIdeology_AtRiskTip>
+  <UIRethemedIdeology_CertaintyTip>Certainty: {0}\nRecovers {1} a day, with mood.</UIRethemedIdeology_CertaintyTip>
+  <UIRethemedIdeology_Clashes>Traits that clash</UIRethemedIdeology_Clashes>
+  <UIRethemedIdeology_Suits>Traits that suit it</UIRethemedIdeology_Suits>
+  <UIRethemedIdeology_Converting>Being converted to it</UIRethemedIdeology_Converting>
+  <UIRethemedIdeology_ConvertingTip>{0} is being converted from {1} to {2}. The bar is their certainty in {1}.</UIRethemedIdeology_ConvertingTip>
+  <UIRethemedIdeology_History>Believers by day</UIRethemedIdeology_History>
+  <UIRethemedIdeology_Comings>Joined and left</UIRethemedIdeology_Comings>
+  <UIRethemedIdeology_HistoryEmpty>The count starts from the next hour of play, and fills in a day at a time.</UIRethemedIdeology_HistoryEmpty>
+  <UIRethemedIdeology_Joined>{0} joined</UIRethemedIdeology_Joined>
+  <UIRethemedIdeology_Left>{0} left</UIRethemedIdeology_Left>
+
+  <UIRethemedIdeology_NoRoles>This ideoligion has no roles.</UIRethemedIdeology_NoRoles>
+  <UIRethemedIdeology_NoRoleRitual>This ideoligion has no role change ritual.</UIRethemedIdeology_NoRoleRitual>
+  <UIRethemedIdeology_Assign>Assign...</UIRethemedIdeology_Assign>
+  <UIRethemedIdeology_AssignTip>See who can take this role, and start the role change ritual for them.</UIRethemedIdeology_AssignTip>
+  <UIRethemedIdeology_RoleInactive>Needs {0} more</UIRethemedIdeology_RoleInactive>
+  <UIRethemedIdeology_RoleEmpty>Empty</UIRethemedIdeology_RoleEmpty>
+  <UIRethemedIdeology_RoleEmptyTip>Nobody holds this role, and it's active.</UIRethemedIdeology_RoleEmptyTip>
+  <UIRethemedIdeology_RoleFilled>{0} assigned</UIRethemedIdeology_RoleFilled>
+  <UIRethemedIdeology_Dressed>Dressed</UIRethemedIdeology_Dressed>
+  <UIRethemedIdeology_Undressed>Not dressed</UIRethemedIdeology_Undressed>
+  <UIRethemedIdeology_NotDressedFor>Not dressed for it</UIRethemedIdeology_NotDressedFor>
+  <UIRethemedIdeology_AbilityReady>Ready.</UIRethemedIdeology_AbilityReady>
+  <UIRethemedIdeology_AbilityWaiting>Ready in {0}.</UIRethemedIdeology_AbilityWaiting>
+  <UIRethemedIdeology_CanTake>Can take it</UIRethemedIdeology_CanTake>
+  <UIRethemedIdeology_CannotTake>Can't take it</UIRethemedIdeology_CannotTake>
+  <UIRethemedIdeology_RemoveFrom>Holds this role: click to remove them from it</UIRethemedIdeology_RemoveFrom>
+  <UIRethemedIdeology_NowHolds>Now {0}</UIRethemedIdeology_NowHolds>
+  <UIRethemedIdeology_LeaderPrimary>Only your main ideoligion can have your leader</UIRethemedIdeology_LeaderPrimary>
+
+  <UIRethemedIdeology_NoRituals>This ideoligion has no rituals.</UIRethemedIdeology_NoRituals>
+  <UIRethemedIdeology_Running>Running now</UIRethemedIdeology_Running>
+  <UIRethemedIdeology_Ready>Can be held now</UIRethemedIdeology_Ready>
+  <UIRethemedIdeology_NoTarget>No place for it</UIRethemedIdeology_NoTarget>
+  <UIRethemedIdeology_ExpiresIn>{0} left</UIRethemedIdeology_ExpiresIn>
+  <UIRethemedIdeology_Anytime>Anytime</UIRethemedIdeology_Anytime>
+  <UIRethemedIdeology_AnytimeTip>It can be held whenever you choose.</UIRethemedIdeology_AnytimeTip>
+  <UIRethemedIdeology_Dated>Dated</UIRethemedIdeology_Dated>
+  <UIRethemedIdeology_DatedTip>It falls on the same date each year.</UIRethemedIdeology_DatedTip>
+  <UIRethemedIdeology_Event>Event</UIRethemedIdeology_Event>
+  <UIRethemedIdeology_EventTip>Something happening brings it about.</UIRethemedIdeology_EventTip>
+  <UIRethemedIdeology_NextDate>Next on {0}, in {1}</UIRethemedIdeology_NextDate>
+  <UIRethemedIdeology_LastHeld>Last held {0} ago</UIRethemedIdeology_LastHeld>
+  <UIRethemedIdeology_NeverHeld>Not held yet</UIRethemedIdeology_NeverHeld>
+  <UIRethemedIdeology_RecordTip>Quality {0}, {1} ago.</UIRethemedIdeology_RecordTip>
+  <UIRethemedIdeology_Penalty>Repeat penalty</UIRethemedIdeology_Penalty>
+  <UIRethemedIdeology_PenaltyTip>Held again now, its quality takes {0}. That fades over the next {1}.</UIRethemedIdeology_PenaltyTip>
+
+  <UIRethemedIdeology_NoPlaces>This ideoligion has no buildings or relics.</UIRethemedIdeology_NoPlaces>
+  <UIRethemedIdeology_Built>Built</UIRethemedIdeology_Built>
+  <UIRethemedIdeology_RoomLacking>Room falls short</UIRethemedIdeology_RoomLacking>
+  <UIRethemedIdeology_RoomLackingTip>It's built, but its room doesn't meet what's listed here.</UIRethemedIdeology_RoomLackingTip>
+  <UIRethemedIdeology_NotBuilt>Not built</UIRethemedIdeology_NotBuilt>
+  <UIRethemedIdeology_NotBuiltDue>Your colonists expect this here by now.</UIRethemedIdeology_NotBuiltDue>
+  <UIRethemedIdeology_NotBuiltYet>Your colonists don't expect this here yet.</UIRethemedIdeology_NotBuiltYet>
+  <UIRethemedIdeology_RelicHeld>Held</UIRethemedIdeology_RelicHeld>
+  <UIRethemedIdeology_RelicHeldTip>Your colony has this relic.</UIRethemedIdeology_RelicHeldTip>
+  <UIRethemedIdeology_RelicLost>Elsewhere</UIRethemedIdeology_RelicLost>
+  <UIRethemedIdeology_RelicLostTip>This relic exists, but your colony doesn't have it.</UIRethemedIdeology_RelicLostTip>
+  <UIRethemedIdeology_RelicDestroyed>Destroyed</UIRethemedIdeology_RelicDestroyed>
+  <UIRethemedIdeology_RelicDestroyedTip>This relic has been destroyed.</UIRethemedIdeology_RelicDestroyedTip>
+  <UIRethemedIdeology_RelicUnfound>Not found</UIRethemedIdeology_RelicUnfound>
+  <UIRethemedIdeology_RelicUnfoundTip>This relic hasn't turned up yet.</UIRethemedIdeology_RelicUnfoundTip>
+  <UIRethemedIdeology_BuiltTip>It's built, in a room that meets what's listed here.</UIRethemedIdeology_BuiltTip>
+  <UIRethemedIdeology_PlaceCount>{0} places</UIRethemedIdeology_PlaceCount>
+  <UIRethemedIdeology_PlacesHubTip>The buildings it asks for and the relics it holds sacred. Pick one to see where it stands.</UIRethemedIdeology_PlacesHubTip>
+  <UIRethemedIdeology_BuiltOf>{0} of {1} built</UIRethemedIdeology_BuiltOf>
+  <UIRethemedIdeology_HeldOf>{0} of {1} held</UIRethemedIdeology_HeldOf>
+  <UIRethemedIdeology_BuildingsTip>Buildings its believers expect in the colony, once it has enough of them. Green is built, yellow is built in a room that falls short, red is expected and missing.</UIRethemedIdeology_BuildingsTip>
+  <UIRethemedIdeology_RelicsTip>Relics it holds sacred. Green is held by your colony, yellow is somewhere else, red is destroyed, and gray hasn't turned up yet.</UIRethemedIdeology_RelicsTip>
+  <UIRethemedIdeology_PlacesAttention>Needs seeing to</UIRethemedIdeology_PlacesAttention>
+  <UIRethemedIdeology_PlacesInOrder>Everything's built and every relic is held.</UIRethemedIdeology_PlacesInOrder>
+  <UIRethemedIdeology_PlacesHint>Pick a building or relic to see where it stands on each of your maps, what its room needs, and to go to it.</UIRethemedIdeology_PlacesHint>
+  <UIRethemedIdeology_OnYourMaps>On your maps</UIRethemedIdeology_OnYourMaps>
+  <UIRethemedIdeology_RoomNeeds>What its room needs</UIRethemedIdeology_RoomNeeds>
+  <UIRethemedIdeology_WhereItIs>Where it is</UIRethemedIdeology_WhereItIs>
+  <UIRethemedIdeology_CarriedBy>Carried by {0}</UIRethemedIdeology_CarriedBy>
+  <UIRethemedIdeology_OutThere>Somewhere out in the world</UIRethemedIdeology_OutThere>
+
+  <UIRethemedIdeology_Dominance>Style around them</UIRethemedIdeology_Dominance>
+  <UIRethemedIdeology_StylePleased>Pleased</UIRethemedIdeology_StylePleased>
+  <UIRethemedIdeology_StylePleasedTip>This believer's surroundings show enough of the ideoligion's style.</UIRethemedIdeology_StylePleasedTip>
+  <UIRethemedIdeology_StyleDispleased>Displeased</UIRethemedIdeology_StyleDispleased>
+  <UIRethemedIdeology_StyleDispleasedTip>This believer's surroundings show too much of another ideoligion's style.</UIRethemedIdeology_StyleDispleasedTip>
+  <UIRethemedIdeology_StyleCount>{0} styles</UIRethemedIdeology_StyleCount>
+  <UIRethemedIdeology_AppearanceHubTip>How its followers look and what they build like. Pick hair, tattoos or a style to see everything it allows.</UIRethemedIdeology_AppearanceHubTip>
+  <UIRethemedIdeology_LookNow>How it looks now</UIRethemedIdeology_LookNow>
+  <UIRethemedIdeology_AllowedCount>{0} allowed</UIRethemedIdeology_AllowedCount>
+  <UIRethemedIdeology_AllowedHeading>Allowed</UIRethemedIdeology_AllowedHeading>
+  <UIRethemedIdeology_NoneAllowed>It allows none.</UIRethemedIdeology_NoneAllowed>
+  <UIRethemedIdeology_WornNotAllowed>Worn here, not allowed</UIRethemedIdeology_WornNotAllowed>
+  <UIRethemedIdeology_WornBy>Worn by {0}.</UIRethemedIdeology_WornBy>
+  <UIRethemedIdeology_FitsTip>{0} allows this.</UIRethemedIdeology_FitsTip>
+  <UIRethemedIdeology_DoesntFitTip>{0} doesn't allow this, so those wearing it may want a new look.</UIRethemedIdeology_DoesntFitTip>
+  <UIRethemedIdeology_NobodyWears>It allows this, though nobody here wears it.</UIRethemedIdeology_NobodyWears>
+  <UIRethemedIdeology_OpenStyles>Open the full list</UIRethemedIdeology_OpenStyles>
+  <UIRethemedIdeology_OpenStylesTip>Opens the game's own window of every style, and how often its followers choose each.</UIRethemedIdeology_OpenStylesTip>
+  <UIRethemedIdeology_StyleInColony>{0} in the colony</UIRethemedIdeology_StyleInColony>
+  <UIRethemedIdeology_ThingCount>{0} things</UIRethemedIdeology_ThingCount>
+  <UIRethemedIdeology_ThingsInColony>{0} things in this style, {1} in the colony</UIRethemedIdeology_ThingsInColony>
+  <UIRethemedIdeology_StyleThings>What it changes the look of</UIRethemedIdeology_StyleThings>
+  <UIRethemedIdeology_InColony>{0} in the colony in this style, on its maps or worn by its people.</UIRethemedIdeology_InColony>
+  <UIRethemedIdeology_NoneInColonyTip>None in the colony in this style, on its maps or worn by its people.</UIRethemedIdeology_NoneInColonyTip>
+  <UIRethemedIdeology_MoreThings>{0} more</UIRethemedIdeology_MoreThings>
+  <UIRethemedIdeology_MoreThingsTip>Pick the style to see them all.</UIRethemedIdeology_MoreThingsTip>
+  <UIRethemedIdeology_MoreLooksTip>Click to see every one worn here at the side.</UIRethemedIdeology_MoreLooksTip>
+  <UIRethemedIdeology_LookChange>Want a new look</UIRethemedIdeology_LookChange>
+  <UIRethemedIdeology_NewLook>New look</UIRethemedIdeology_NewLook>
+  <UIRethemedIdeology_NewLookTip>{0} wants a look that suits their ideoligion, and will get one at a styling station.</UIRethemedIdeology_NewLookTip>
+  <UIRethemedIdeology_NobodyMinds>Nobody's minding how things look just now.</UIRethemedIdeology_NobodyMinds>
+  <UIRethemedIdeology_AppearanceHint>Pick hair, tattoos or a style to see everything it allows, what's worn and what's built.</UIRethemedIdeology_AppearanceHint>
+
+  <UIRethemedIdeology_NothingToCompare>There's no other ideoligion to compare with.</UIRethemedIdeology_NothingToCompare>
+  <UIRethemedIdeology_OnlyDifferences>Only differences</UIRethemedIdeology_OnlyDifferences>
+  <UIRethemedIdeology_OnlyDifferencesTip>Leave out what the two agree on.</UIRethemedIdeology_OnlyDifferencesTip>
+  <UIRethemedIdeology_Alike>{0} of {1} alike</UIRethemedIdeology_Alike>
+  <UIRethemedIdeology_CompareShown>On show</UIRethemedIdeology_CompareShown>
+  <UIRethemedIdeology_CompareWith>Compare with</UIRethemedIdeology_CompareWith>
+  <UIRethemedIdeology_CompareWithTip>Click to pick another ideoligion.</UIRethemedIdeology_CompareWithTip>
+  <UIRethemedIdeology_Has>Has it</UIRethemedIdeology_Has>
+  <UIRethemedIdeology_HasNot>-</UIRethemedIdeology_HasNot>
+  <UIRethemedIdeology_NoDifferences>These two agree on everything.</UIRethemedIdeology_NoDifferences>
+
+  <UIRethemedIdeology_OpenSettingsTip>Opens these settings at the window's card, where the tab's width is set.</UIRethemedIdeology_OpenSettingsTip>
+  <UIRethemedIdeology_Settings_Parts>Themed parts</UIRethemedIdeology_Settings_Parts>
+  <UIRethemedIdeology_Settings_PartsSummary>{0} of {1}</UIRethemedIdeology_Settings_PartsSummary>
+  <UIRethemedIdeology_Settings_PartsHint>Which parts are drawn in the theme. Any turned off are the game's own.</UIRethemedIdeology_Settings_PartsHint>
+  <UIRethemedIdeology_Settings_IdeologyTab>Themed Ideology tab</UIRethemedIdeology_Settings_IdeologyTab>
+  <UIRethemedIdeology_Settings_IdeologyTabTip>Show the Ideology tab in the theme. Turn it off for the game's own.</UIRethemedIdeology_Settings_IdeologyTabTip>
+  <UIRethemedIdeology_Settings_IdeoWindows>Themed ideoligion windows</UIRethemedIdeology_Settings_IdeoWindows>
+  <UIRethemedIdeology_Settings_IdeoWindowsTip>Show the reform window, the meme and structure pickers, names and symbols, the narrative, starting or cancelling a ritual, the tab opened over another window, loading and saving and the new-game ideoligion pages in the theme. Turn it off for the game's own.</UIRethemedIdeology_Settings_IdeoWindowsTip>
+  <UIRethemedIdeology_Settings_NewGameWindows>Themed when starting a game</UIRethemedIdeology_Settings_NewGameWindows>
+  <UIRethemedIdeology_Settings_NewGameWindowsTip>Also show choosing and making your ideoligion for a new game in the theme. Turn it off to keep the game's own windows while setting up a colony; once the game is running they're themed.</UIRethemedIdeology_Settings_NewGameWindowsTip>
+  <UIRethemedIdeology_Settings_OtherMods>Also patched by: {0}. The themed tab stays on, so anything these add to the game's window may not show in it.</UIRethemedIdeology_Settings_OtherMods>
+  <UIRethemedIdeology_Settings_TabName>Ideology tab</UIRethemedIdeology_Settings_TabName>
+  <UIRethemedIdeology_Settings_Window>Window</UIRethemedIdeology_Settings_Window>
+  <UIRethemedIdeology_Settings_ResetSize>Reset width</UIRethemedIdeology_Settings_ResetSize>
+  <UIRethemedIdeology_Settings_ResetSizeTip>Puts the tab back to its usual width.</UIRethemedIdeology_Settings_ResetSizeTip>
+  <UIRethemedIdeology_Settings_ResetSizeNothing>The tab is already at its usual width.</UIRethemedIdeology_Settings_ResetSizeNothing>
+  <UIRethemedIdeology_Settings_ResetSizeConfirm>Put the Ideology tab back to its usual width? The width you set will be lost.</UIRethemedIdeology_Settings_ResetSizeConfirm>
+  <UIRethemedIdeology_Settings_ListColumn>ideoligions list</UIRethemedIdeology_Settings_ListColumn>
+  <UIRethemedIdeology_Settings_PageColumn>page</UIRethemedIdeology_Settings_PageColumn>
+  <UIRethemedIdeology_Settings_PagesCard>Pages</UIRethemedIdeology_Settings_PagesCard>
+  <UIRethemedIdeology_Settings_PagesBubbles>Bubbles</UIRethemedIdeology_Settings_PagesBubbles>
+  <UIRethemedIdeology_Settings_PagesList>List</UIRethemedIdeology_Settings_PagesList>
+  <UIRethemedIdeology_Settings_ListView>List instead of bubbles</UIRethemedIdeology_Settings_ListView>
+  <UIRethemedIdeology_Settings_ListViewTip>Shows each page's graph as a list rather than bubbles: the ideoligion at the top, then a card for each bubble round it with what hangs off it in rows underneath. Click a card or row to pick it, as you would a bubble; the arrow at a card's end folds it.</UIRethemedIdeology_Settings_ListViewTip>
+  <UIRethemedIdeology_Settings_RitualEffect>Ritual effect behind the graphs</UIRethemedIdeology_Settings_RitualEffect>
+  <UIRethemedIdeology_Settings_RitualEffectTip>Play the ideoligion's ritual effect faintly behind every page's graph, in its colour: smoke showing through its symbol, cut out of the inner circle; rays of light, totems, spike pipes or Techist lines, as its ritual has round the altar; and sparkles flowing out from the centre if its ritual throws sparks, leaves or other particles. It stands still while animations are off in UI Rethemed - Core's settings.</UIRethemedIdeology_Settings_RitualEffectTip>
+  <UIRethemedIdeology_Settings_Risk>At risk at</UIRethemedIdeology_Settings_Risk>
+  <UIRethemedIdeology_Settings_RiskTip>A believer at or under this certainty is marked as at risk.</UIRethemedIdeology_Settings_RiskTip>
+</LanguageData>

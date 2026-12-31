@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The kinds the plant picker sorts plants into, each under a heading of its own with its icon and
+  colour (the colour's key is in ModThemeDef.xml, so players can change it in Core's settings).
+
+  A plant goes to the first kind, by order, that names it in <plants>. Every plant of the game and
+  its expansions is named below, and each Vanilla Expanded mod's in a patch of its own
+  (Compatibility/<Mod>/Patches/<Mod>PlantKinds.xml). A tree is under Trees, whatever it gives.
+
+  Only a plant no kind names is worked out from what it is, by each kind's <rule>: Trees for a tree,
+  Decoration for a plant grown for its looks, Drugs for one whose harvest is a drug or made into
+  one, Medicine for one grown for health or whose harvest is a medicine, Food or AnimalFeed for one
+  whose harvest is eaten (by people or only animals), Materials for one whose harvest is a material
+  (cloth), Other for the rest.
+
+  Another mod puts its plants in a kind with a patch adding to <plants>, or adds a kind of its own.
+-->
+<Defs>
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_Food</defName>
+    <label>food</label>
+    <description>Plants grown for food people eat: raw, or cooked into meals.</description>
+    <icon>carrot</icon>
+    <order>10</order>
+    <colorKey>food</colorKey>
+    <rule>Food</rule>
+    <plants>
+      <li>Plant_Potato</li>
+      <li>Plant_Rice</li>
+      <li>Plant_Corn</li>
+      <li>Plant_Strawberry</li>
+      <!-- Ideology -->
+      <li>Plant_Nutrifungus</li>
+      <!-- Biotech -->
+      <li>Plant_Toxipotato</li>
+    </plants>
+  </UIRethemed.Plants.PlantKindDef>
+
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_AnimalFeed</defName>
+    <label>animal feed</label>
+    <description>Plants grown to feed animals, which people won't eat.</description>
+    <icon>cow</icon>
+    <order>20</order>
+    <colorKey>animalFeed</colorKey>
+    <rule>AnimalFeed</rule>
+    <plants>
+      <li>Plant_Haygrass</li>
+    </plants>
+  </UIRethemed.Plants.PlantKindDef>
+
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_Medicine</defName>
+    <label>medicine</label>
+    <description>Plants grown for medicine.</description>
+    <icon>first-aid</icon>
+    <order>30</order>
+    <colorKey>medicine</colorKey>
+    <rule>Medicine</rule>
+    <plants>
+      <li>Plant_Healroot</li>
+    </plants>
+  </UIRethemed.Plants.PlantKindDef>
+
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_Drugs</defName>
+    <label>drugs</label>
+    <description>Plants grown for drugs: a drug itself, or what drugs and drinks are made from.</description>
+    <icon>pill</icon>
+    <order>40</order>
+    <colorKey>drugs</colorKey>
+    <rule>Drugs</rule>
+    <plants>
+      <!-- Smokeleaf is rolled into joints; animals would eat its leaves, but that's not what it's grown for. -->
+      <li>Plant_Smokeleaf</li>
+      <li>Plant_Psychoid</li>
+      <!-- Hops are brewed into beer, through wort, which no recipe calls a drug. -->
+      <li>Plant_Hops</li>
+    </plants>
+  </UIRethemed.Plants.PlantKindDef>
+
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_Materials</defName>
+    <label>materials</label>
+    <description>Plants grown for a material things are made of, such as cloth.</description>
+    <icon>t-shirt</icon>
+    <order>50</order>
+    <colorKey>materials</colorKey>
+    <rule>Materials</rule>
+    <plants>
+      <li>Plant_Cotton</li>
+      <li>Plant_Devilstrand</li>
+      <!-- Tinctoria gives the dye clothes are coloured with. -->
+      <li>Plant_Tinctoria</li>
+      <!-- Ideology: fibercorn is grown for wood, and it's no tree. -->
+      <li>Plant_Fibercorn</li>
+    </plants>
+  </UIRethemed.Plants.PlantKindDef>
+
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_Decoration</defName>
+    <label>decoration</label>
+    <description>Plants grown for how they look.</description>
+    <icon>flower-tulip</icon>
+    <order>60</order>
+    <colorKey>decoration</colorKey>
+    <rule>Decoration</rule>
+    <plants>
+      <li>Plant_Rose</li>
+      <li>Plant_Daylily</li>
+      <li>Plant_Dandelion</li>
+      <!-- Ideology: a bonsai is a tree in a pot, grown for its looks. -->
+      <li>Plant_TreeBonsai</li>
+    </plants>
+  </UIRethemed.Plants.PlantKindDef>
+
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_Trees</defName>
+    <label>trees</label>
+    <description>Trees, grown for wood or what else they give.</description>
+    <icon>tree</icon>
+    <order>70</order>
+    <colorKey>trees</colorKey>
+    <rule>Trees</rule>
+    <plants>
+      <li>Plant_TreeOak</li>
+      <li>Plant_TreePoplar</li>
+      <li>Plant_TreeBirch</li>
+      <li>Plant_TreeWillow</li>
+      <li>Plant_TreeCypress</li>
+      <li>Plant_TreeMaple</li>
+      <li>Plant_TreePine</li>
+      <li>Plant_TreeTeak</li>
+      <li>Plant_TreeCecropia</li>
+      <li>Plant_TreePalm</li>
+      <li>Plant_TreeBamboo</li>
+      <li>Plant_TreeDrago</li>
+      <li>Plant_TreeCocoa</li>
+      <li>Plant_SaguaroCactus</li>
+      <li>Plant_Timbershroom</li>
+      <!-- Biotech -->
+      <li>Plant_TreeGrayPine</li>
+      <li>Plant_Witchwood</li>
+      <li>Plant_PebbleCactus</li>
+      <li>Plant_RatPalm</li>
+      <!-- Odyssey -->
+      <li>Plant_TreeSnagroot</li>
+    </plants>
+  </UIRethemed.Plants.PlantKindDef>
+
+  <UIRethemed.Plants.PlantKindDef>
+    <defName>UIRethemedPlants_Other</defName>
+    <label>other</label>
+    <description>Plants for anything else.</description>
+    <icon>leaf</icon>
+    <order>80</order>
+    <colorKey>other</colorKey>
+    <rule>Other</rule>
+    <plants />
+  </UIRethemed.Plants.PlantKindDef>
+</Defs>

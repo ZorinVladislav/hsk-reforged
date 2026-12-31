@@ -1,0 +1,30 @@
+<loadFolders>
+    <v1.6>
+        <li>Common</li>
+        <li>Versions/1.6</li>
+        <li IfModActive="guezzy.modernui">Compatibility/PrettyUI</li>
+        <li IfModActive="assssssqwww.BetterInspectPane">Compatibility/BetterInspectPane</li>
+        <li IfModActive="Andromeda.UsefulMarks">Compatibility/UsefulMarks</li>
+        <li IfModActive="cruesoe.colonisttitles">Compatibility/ColonistTitles</li>
+        <li IfModActive="Dark.JobInBar">Compatibility/JobInBar</li>
+        <li IfModActive="bolphen.avatar">Compatibility/Avatar</li>
+        <li IfModActive="TwoPenny.PortraitsOfTheRim">Compatibility/PortraitsOfTheRim</li>
+        <li IfModActive="Andromeda.Busywork">Compatibility/Busywork</li>
+        <li IfModActive="RedMattis.BetterPrerequisites">Compatibility/BigAndSmall</li>
+        <li IfModActive="SaucyPigeon.PawnBadge">Compatibility/PawnBadge</li>
+    </v1.6>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="guezzy.modernui">Compatibility/PrettyUI</li>
+        <li IfModActive="assssssqwww.BetterInspectPane">Compatibility/BetterInspectPane</li>
+        <li IfModActive="Andromeda.UsefulMarks">Compatibility/UsefulMarks</li>
+        <li IfModActive="cruesoe.colonisttitles">Compatibility/ColonistTitles</li>
+        <li IfModActive="Dark.JobInBar">Compatibility/JobInBar</li>
+        <li IfModActive="bolphen.avatar">Compatibility/Avatar</li>
+        <li IfModActive="TwoPenny.PortraitsOfTheRim">Compatibility/PortraitsOfTheRim</li>
+        <li IfModActive="Andromeda.Busywork">Compatibility/Busywork</li>
+        <li IfModActive="RedMattis.BetterPrerequisites">Compatibility/BigAndSmall</li>
+        <li IfModActive="SaucyPigeon.PawnBadge">Compatibility/PawnBadge</li>
+    </v1.7>
+</loadFolders>

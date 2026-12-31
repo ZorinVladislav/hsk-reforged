@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Big and Small draws each pawn's body, head and the head's place bigger or smaller by its own
+       sizes (a postfix on PawnRenderNodeWorker.ScaleFor and on PawnRenderer.BaseHeadOffsetAt), the
+       game's portraits too, so a big colonist broke far out of their portrait. These are the numbers
+       it scales by, kept in its cache of each pawn (BSCache), read through its own public
+       BSCacheExtensions.GetCache. The bar stands each colonist about as tall as the rest, the share
+       of the difference picked on the settings' Pawn card showing. -->
+  <UIRethemed.ColonistPortrait.PortraitSizeSourceDef>
+    <defName>UIRethemedColonistPortrait_BigAndSmall</defName>
+    <mod>RedMattis.BetterPrerequisites</mod>
+    <body>BigAndSmall.BSCacheExtensions.GetCache(this).bodyRenderSize</body>
+    <head>BigAndSmall.BSCacheExtensions.GetCache(this).headRenderSize</head>
+    <headPlace>BigAndSmall.BSCacheExtensions.GetCache(this).headPositionMultiplier</headPlace>
+  </UIRethemed.ColonistPortrait.PortraitSizeSourceDef>
+</Defs>

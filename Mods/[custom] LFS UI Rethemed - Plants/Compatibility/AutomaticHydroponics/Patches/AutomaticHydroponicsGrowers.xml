@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Automatic Hydroponics, loaded only while it is (LoadFolders.xml). XML only: its bays grow a harvest
+  by themselves with Vanilla Expanded Framework's PipeSystem processor, not plants in their cells, so
+  each gets this mod's AutoGrowerExtension and shows on the Harvests tab beside the growing zones.
+  The paths name the processor's members (VEF's PipeSystem.dll): what the bay is set to make now
+  (the first of its processes that can run), how many each time, how far along it is and how long
+  one takes. Its power, switch and breakdowns are read from the game's own comps.
+-->
+<Patch>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="AutoHydroponic" or defName="SmallAutoHydroponic"]</xpath>
+    <value>
+      <li Class="UIRethemed.Plants.AutoGrowerExtension">
+        <comp>PipeSystem.CompAdvancedResourceProcessor</comp>
+        <harvest>PipeSystem.CompAdvancedResourceProcessor.Process.Def.results[0].thing</harvest>
+        <count>PipeSystem.CompAdvancedResourceProcessor.Process.Def.results[0].count</count>
+        <progress>PipeSystem.CompAdvancedResourceProcessor.Process.Progress</progress>
+        <ticksLeft>PipeSystem.CompAdvancedResourceProcessor.Process.TickLeft</ticksLeft>
+        <ticksPerHarvest>PipeSystem.CompAdvancedResourceProcessor.Process.ticksOrQualityTicks</ticksPerHarvest>
+        <!-- Its bays put what they grow out on their own; a process that waits to be emptied says so here. -->
+        <grown>PipeSystem.CompAdvancedResourceProcessor.Process.PickUpReady</grown>
+        <growTab>PipeSystem.ITab_Processor</growTab>
+      </li>
+    </value>
+  </Operation>
+</Patch>

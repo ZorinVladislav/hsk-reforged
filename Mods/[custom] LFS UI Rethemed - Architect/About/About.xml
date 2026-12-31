@@ -2,13 +2,11 @@
 <ModMetaData>
     <name>[LFS] UI Rethemed - Architect</name>
     <author>Lazy Friday Studio</author>
-    <description>Тёмное оформление меню «Архитектор» в стиле остальных модулей UI Rethemed.
+    <description>A clean, dark restyle of the Architect tab, matching UI Rethemed - Inspector Tabs, Main Bar, Notifications, Colonist Card, Wildlife, History, Factions and Quests.
 
-Категории слева, карточки построек в центре, сведения о выбранной постройке справа. Видны стоимость, запасы колонии, объём работ, красота, мощность, необходимые навыки и исследования. Поиск работает по всем категориям. Карточки можно добавлять в избранное и сортировать по названию, стоимости, объёму работ, красоте, комфорту, прочности, размеру, мощности, уровню технологий, навыку или моду.
+One window with your categories on the left, what they hold as cards in the middle and the details of what you hover on the right: cost against what the colony has, work, beauty, power, and the skills and research it needs. Search every category at once, sort by name, cost, work, beauty, comfort, hit points, size, power, tech level, skill or mod, and star favourites. In the mod settings, give the category buttons your own icons and names, hide them, and put categories into groups of your own (a "Placeables" group holding Furniture and Production), and set the window's width and height. Categories from other mods join in on their own, and every card clicks through the game's own code, so modded buildings work as they always have.
 
-В настройках можно менять значки и названия категорий, скрывать их, объединять в группы и задавать размеры окна. Категории других модов подхватываются автоматически. Карточки используют обычные команды строительства игры.
-
-Мод можно добавлять в существующие сохранения и убирать из них. Стандартную вкладку можно вернуть в настройках.</description>
+Safe to add to or remove from existing saves. Turn the themed tab off in the mod settings to get vanilla's back.</description>
     <supportedVersions>
         <li>1.6</li>
         <li>1.7</li>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sourcing Only in Dev Mode: the game names the mod a thing comes from only while dev mode is on, so
+  the card's head does too. Loaded only while that mod is active (LoadFolders.xml). The mod hides the
+  game's own Source row itself, which the Stats page reads from the game, so that row needs nothing here.
+-->
+<Defs>
+
+  <UIRethemed.InfoCard.ModSourceDef>
+    <defName>UIRethemedInfoCard_SourcingOnlyinDevMode</defName>
+    <devModeOnly>true</devModeOnly>
+  </UIRethemed.InfoCard.ModSourceDef>
+
+</Defs>

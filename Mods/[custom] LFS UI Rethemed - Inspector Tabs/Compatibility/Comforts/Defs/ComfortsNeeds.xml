@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Comforts draws an icon for each of a pawn's wants under the game's bar itself (favourite foods,
+        liked clothes and weapons, enjoyed recreation, other mods' wants), so the Needs tab left it as it
+        was. The card draws it as one of the tab's own rows, with a button for each want in a row under
+        the bar, as Learning shows its desires. The mod keeps them in its own list, refreshed as the
+        need is listed, as (texture path, tip, state): lit while met (state 1), red while gone against
+        (-1), dim otherwise, with the mod's own tip (what it is, what the pawn likes, and when it was
+        last met).
+    -->
+    <UIRethemed.InspectorTabs.NeedCardDef>
+        <defName>Comforts_Comforts</defName>
+        <mod>astryl.Comforts</mod>
+        <need>PP_Comforts</need>
+        <buttons>
+            <li>
+                <each>icons</each>
+                <iconFrom>Item1</iconFrom>
+                <tipPath>Item2</tipPath>
+                <state>Item3</state>
+            </li>
+        </buttons>
+    </UIRethemed.InspectorTabs.NeedCardDef>
+
+    <!-- Its icon wherever a UI Rethemed mod shows the need: wants and tastes looked after. -->
+    <UIRethemed.Core.GameIconDef>
+        <defName>Comforts_Icon_Comforts</defName>
+        <forDef>PP_Comforts</forDef>
+        <defType>NeedDef</defType>
+        <icon>hand-heart</icon>
+    </UIRethemed.Core.GameIconDef>
+</Defs>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedSchedule_Title>Распорядок</UIRethemedSchedule_Title>
+  <UIRethemedSchedule_TabPart>Вкладка «Распорядок»</UIRethemedSchedule_TabPart>
+  <UIRethemedSchedule_Undo>Отменить</UIRethemedSchedule_Undo>
+  <UIRethemedSchedule_ActivitiesTitle>Занятия</UIRethemedSchedule_ActivitiesTitle>
+  <UIRethemedSchedule_Source_Other>Другие моды</UIRethemedSchedule_Source_Other>
+  <UIRethemedSchedule_NewGroupName>Новая группа</UIRethemedSchedule_NewGroupName>
+  <UIRethemedSchedule_GroupFoldTip>Нажмите, чтобы свернуть.</UIRethemedSchedule_GroupFoldTip>
+  <UIRethemedSchedule_GroupOpenTip>Нажмите, чтобы открыть.</UIRethemedSchedule_GroupOpenTip>
+  <UIRethemedSchedule_Help>Помощь</UIRethemedSchedule_Help>
+  <UIRethemedSchedule_Help_FoldTip>Нажмите, чтобы свернуть или развернуть.</UIRethemedSchedule_Help_FoldTip>
+  <UIRethemedSchedule_Help_PageColonists>Поселенцы</UIRethemedSchedule_Help_PageColonists>
+  <UIRethemedSchedule_Help_PageBatch>Массовые изменения</UIRethemedSchedule_Help_PageBatch>
+  <UIRethemedSchedule_Help_Marks>Отображение</UIRethemedSchedule_Help_Marks>
+  <UIRethemedSchedule_Help_BatchPickAll>Выбрать всех</UIRethemedSchedule_Help_BatchPickAll>
+  <UIRethemedSchedule_Help_BatchMixed>Разные</UIRethemedSchedule_Help_BatchMixed>
+  <UIRethemedSchedule_Help_Gear>Экипировка</UIRethemedSchedule_Help_Gear>
+  <UIRethemedSchedule_ColonistsTitle>Поселенцы</UIRethemedSchedule_ColonistsTitle>
+  <UIRethemedSchedule_ColonistCount>Поселенцев: {0}</UIRethemedSchedule_ColonistCount>
+  <UIRethemedSchedule_ColonistCountOne>1 поселенец</UIRethemedSchedule_ColonistCountOne>
+  <UIRethemedSchedule_Colonists>Поселенцев: {0}</UIRethemedSchedule_Colonists>
+  <UIRethemedSchedule_Name>Имя</UIRethemedSchedule_Name>
+  <UIRethemedSchedule_PasteFrom>Источник: {0}</UIRethemedSchedule_PasteFrom>
+  <UIRethemedSchedule_BatchChanges>Массовые изменения</UIRethemedSchedule_BatchChanges>
+  <UIRethemedSchedule_BatchMixed>Разные</UIRethemedSchedule_BatchMixed>
+  <UIRethemedSchedule_BulkPaste>Вставить</UIRethemedSchedule_BulkPaste>
+  <UIRethemedSchedule_TemplateOnIt>Поселенцы</UIRethemedSchedule_TemplateOnIt>
+  <UIRethemedSchedule_Duplicate>Копировать</UIRethemedSchedule_Duplicate>
+  <UIRethemedSchedule_ShowTemplate>Показать</UIRethemedSchedule_ShowTemplate>
+  <UIRethemedSchedule_Delete>Удалить</UIRethemedSchedule_Delete>
+  <UIRethemedSchedule_ResetTemplate>Сбросить</UIRethemedSchedule_ResetTemplate>
+  <UIRethemedSchedule_TemplateNameHint>Имя</UIRethemedSchedule_TemplateNameHint>
+  <UIRethemedSchedule_TemplateIcon>Значок</UIRethemedSchedule_TemplateIcon>
+  <UIRethemedSchedule_PickTemplateIcon>Значок для {0}</UIRethemedSchedule_PickTemplateIcon>
+  <UIRethemedSchedule_TemplateColour>Цвет</UIRethemedSchedule_TemplateColour>
+  <UIRethemedSchedule_PickTemplateColour>Цвет для {0}</UIRethemedSchedule_PickTemplateColour>
+  <UIRethemedSchedule_Save>Сохранить</UIRethemedSchedule_Save>
+  <UIRethemedSchedule_Settings_ScheduleTab>Вкладка «Распорядок»</UIRethemedSchedule_Settings_ScheduleTab>
+  <UIRethemedSchedule_Settings_Activities>Занятия</UIRethemedSchedule_Settings_Activities>
+  <UIRethemedSchedule_Layout_NewGroup>Новая группа</UIRethemedSchedule_Layout_NewGroup>
+  <UIRethemedSchedule_Layout_Icon>Значок</UIRethemedSchedule_Layout_Icon>
+  <UIRethemedSchedule_Layout_PickIcon>Значок для {0}</UIRethemedSchedule_Layout_PickIcon>
+  <UIRethemedSchedule_Layout_Colour>Цвет</UIRethemedSchedule_Layout_Colour>
+  <UIRethemedSchedule_Layout_PickColour>Цвет для {0}</UIRethemedSchedule_Layout_PickColour>
+  <UIRethemedSchedule_Layout_MoveUp>Переместить выше</UIRethemedSchedule_Layout_MoveUp>
+  <UIRethemedSchedule_Layout_MoveDown>Переместить ниже</UIRethemedSchedule_Layout_MoveDown>
+  <UIRethemedSchedule_Settings_Window>Окно</UIRethemedSchedule_Settings_Window>
+  <UIRethemedSchedule_Settings_TabName>Вкладка «Распорядок»</UIRethemedSchedule_Settings_TabName>
+  <UIRethemedSchedule_Help_PresetManage>Экипировка</UIRethemedSchedule_Help_PresetManage>
+</LanguageData>

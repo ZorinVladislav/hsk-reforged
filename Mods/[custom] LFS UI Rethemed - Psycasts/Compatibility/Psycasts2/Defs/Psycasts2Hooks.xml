@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Psycasts² (astryl.Psycasts) in the themed Psycasts tab, read through the tab's hook
+  (UIRethemed.Psycasts.PsycastHookDef) with no code of Psycasts²' in this mod. Each path is Core's
+  MemberPath, read from UIRethemed.Psycasts.PsycastsHook (who and what it's for), so every argument
+  is one of its fields. What each part does is Psycasts²' own code: the levels and their raising, the
+  fog, which psycasts empower which, its skill card, its paths kept hidden until enlightenment, its
+  stats growing by themselves, its specialization and enlightenment badges, its meditation bars and
+  the buttons its own patch draws on the tab. Its colours are its own, patched into this mod's colours
+  (Patches/Psycasts2Colors.xml), so players pick them on this mod's tab in Core's settings.
+-->
+<Defs>
+  <UIRethemed.Psycasts.PsycastHookDef>
+    <defName>Psycasts2_Hooks</defName>
+    <label>Psycasts²</label>
+
+    <!-- Psycasts: a level on each learned one, raised by a click as Psycasts² raises it. -->
+    <level>PsycastSynergies.SkillSystem.GetLevel(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.ability)</level>
+    <maxLevel>PsycastSynergies.SkillSystem.MaxLevel(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.ability)</maxLevel>
+    <levelText>PsycastSynergies.RomanNumerals.ToRoman(UIRethemed.Psycasts.PsycastsHook.level)</levelText>
+    <startLevel>PsycastSynergies.GameComponent_PsycastSynergies.Instance.SetLevel(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.ability, 1)</startLevel>
+    <investCost>1</investCost>
+    <invest>
+      <type>PsycastSynergies.Dialog_ConfirmInvest</type>
+      <args>
+        <li>UIRethemed.Psycasts.PsycastsHook.pawn</li>
+        <li>UIRethemed.Psycasts.PsycastsHook.hediff</li>
+        <li>PsycastSynergies.GameComponent_PsycastSynergies.Instance</li>
+        <li>UIRethemed.Psycasts.PsycastsHook.ability</li>
+        <li>1</li>
+      </args>
+    </invest>
+    <investNow>
+      <li>PsycastSynergies.GameComponent_PsycastSynergies.Instance.AddLevel(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.ability, 1)</li>
+      <li>PsycastSynergies.SkillFx.OnSkillInvest(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.ability, UIRethemed.Psycasts.PsycastsHook.level)</li>
+    </investNow>
+
+    <!-- Its fog of war: psycasts not found yet are veiled, unless one they need is learned. -->
+    <fogWhen>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.fogOfWar</li>
+    </fogWhen>
+    <revealNextWhen>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.fogRevealNext</li>
+    </revealNextWhen>
+    <fogKey>PS_Undiscovered</fogKey>
+
+    <!-- Its synergies: what empowers the psycast hovered, and with ctrl what it empowers. -->
+    <empoweredBy>PsycastSynergies.PsycastInfo.SynergySources(UIRethemed.Psycasts.PsycastsHook.ability)</empoweredBy>
+    <empowersWhen>
+      <li>!PsycastSynergies.PsycastSynergiesMod.Settings.disableSynergies</li>
+    </empowersWhen>
+
+    <!-- Its skill card for a hovered psycast, in the theme and laid out as Psycasts²' own, read from the
+         model its card is drawn from (SkillTooltip.Build). Its role at the head's right, its first
+         sentence (all of it while alt is held) and its effect, then a table of its level, the stats that
+         grow and its costs, each with what the next level makes it, the stats that stay the same, the
+         psycasts boosting it (each level's part, or with alt the total) and those it boosts, and at the
+         foot what it needs, what a click does or that it's as high as it goes. Psycasts² picks each
+         number's colour as it builds them, so they're matched to this mod's own keys for players to pick. -->
+    <card>
+      <model>PsycastSynergies.SkillTooltip.Build(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.ability, UIRethemed.Psycasts.PsycastsHook.learned)</model>
+      <aside>
+        <icon>PsycastSynergies.SkillTooltip+Model.roleIcon</icon>
+        <text>PsycastSynergies.SkillTooltip+Model.role</text>
+        <color>
+          <li><path>PsycastSynergies.SkillTooltip+Model.roleColor</path></li>
+        </color>
+      </aside>
+      <description>PsycastSynergies.SkillTooltip+Model.desc</description>
+      <altDescription>PsycastSynergies.SkillTooltip+Model.descFull</altDescription>
+      <summary>PsycastSynergies.SkillTooltip+Model.effect</summary>
+      <summaryColor>
+        <li><theme>White</theme></li>
+      </summaryColor>
+      <parts>
+        <li>
+          <kind>Table</kind>
+          <lead>true</lead>
+          <items>PsycastSynergies.SkillTooltip+Model.table</items>
+          <icon>PsycastSynergies.SkillTooltip+StatRow.icon</icon>
+          <label>PsycastSynergies.SkillTooltip+StatRow.label</label>
+          <value>PsycastSynergies.SkillTooltip+StatRow.now</value>
+          <valueColor>
+            <li>
+              <key>psycasts2CardMax</key>
+              <path>PsycastSynergies.SkillTooltip+StatRow.nowColor</path>
+              <same>PsycastSynergies.Palette.Gold</same>
+            </li>
+          </valueColor>
+          <next>PsycastSynergies.SkillTooltip+StatRow.next</next>
+          <nextColor>
+            <li>
+              <key>psycasts2CardBad</key>
+              <path>PsycastSynergies.SkillTooltip+StatRow.nextColor</path>
+              <same>PsycastSynergies.SkillTooltip.Red</same>
+            </li>
+            <li>
+              <key>psycasts2CardAccent</key>
+              <path>PsycastSynergies.SkillTooltip+StatRow.nextColor</path>
+              <same>PsycastSynergies.Palette.Accent</same>
+            </li>
+          </nextColor>
+        </li>
+        <li>
+          <kind>Pairs</kind>
+          <items>PsycastSynergies.SkillTooltip+Model.same</items>
+          <icon>PsycastSynergies.SkillTooltip+StatRow.icon</icon>
+          <label>PsycastSynergies.SkillTooltip+StatRow.label</label>
+          <value>PsycastSynergies.SkillTooltip+StatRow.now</value>
+        </li>
+        <li>
+          <kind>Links</kind>
+          <titleKey>PS_TipBoostedBy</titleKey>
+          <altTitleKey>PS_TipBoostedByTotal</altTitleKey>
+          <items>PsycastSynergies.SkillTooltip+Model.links</items>
+          <picture>PsycastSynergies.SkillTooltip+LinkRow.def.icon</picture>
+          <icon>PsycastSynergies.SkillTooltip+LinkRow.icon</icon>
+          <label>PsycastSynergies.SkillTooltip+LinkRow.name</label>
+          <note>PsycastSynergies.SkillTooltip+LinkRow.lv</note>
+          <altNote>PsycastSynergies.SkillTooltip+LinkRow.stat</altNote>
+          <value>PsycastSynergies.SkillTooltip+LinkRow.perLevel</value>
+          <altValue>PsycastSynergies.SkillTooltip+LinkRow.total</altValue>
+          <valueColor>
+            <li>
+              <key>psycasts2CardGood</key>
+              <when><li>PsycastSynergies.SkillTooltip+LinkRow.level</li></when>
+            </li>
+            <li><theme>Dim</theme></li>
+          </valueColor>
+          <litWhen>
+            <li>PsycastSynergies.SkillTooltip+LinkRow.level</li>
+          </litWhen>
+        </li>
+        <li>
+          <kind>Icons</kind>
+          <titleKey>PS_TipBoosts</titleKey>
+          <items>PsycastSynergies.SkillTooltip+Model.boosts</items>
+          <picture>VEF.Abilities.AbilityDef.icon</picture>
+        </li>
+      </parts>
+      <foot>
+        <icon>PsycastSynergies.SkillTooltip+Model.footIcon</icon>
+        <text>PsycastSynergies.SkillTooltip+Model.foot</text>
+        <color>
+          <li>
+            <key>psycasts2CardMax</key>
+            <path>PsycastSynergies.SkillTooltip+Model.footColor</path>
+            <same>PsycastSynergies.Palette.Gold</same>
+          </li>
+          <li>
+            <key>psycasts2CardBad</key>
+            <path>PsycastSynergies.SkillTooltip+Model.footColor</path>
+            <same>PsycastSynergies.SkillTooltip.Red</same>
+          </li>
+          <li>
+            <key>psycasts2CardAccent</key>
+            <path>PsycastSynergies.SkillTooltip+Model.footColor</path>
+            <same>PsycastSynergies.Palette.Accent</same>
+          </li>
+          <li><theme>Dim</theme></li>
+        </color>
+        <right>PsycastSynergies.SkillTooltip+Model.footRight</right>
+        <rightColor>
+          <li>
+            <key>psycasts2CardBad</key>
+            <path>PsycastSynergies.SkillTooltip+Model.footRightColor</path>
+            <same>PsycastSynergies.SkillTooltip.Red</same>
+          </li>
+          <li><theme>Dim</theme></li>
+        </rightColor>
+      </foot>
+    </card>
+
+    <!-- Its own card, if the one above can't be read (a Psycasts² update renaming what it reads). -->
+    <hover>PsycastSynergies.SkillTooltip.NotifyHover(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.ability, UIRethemed.Psycasts.PsycastsHook.rect, UIRethemed.Psycasts.PsycastsHook.learned)</hover>
+
+    <levelColorKey>psycasts2Level</levelColorKey>
+    <levelMaxColorKey>psycasts2LevelMax</levelMaxColorKey>
+    <investColorKey>psycasts2Invest</investColorKey>
+    <fogColorKey>psycasts2Fog</fogColorKey>
+    <empoweredByColorKey>psycasts2EmpoweredBy</empoweredByColorKey>
+    <empowersColorKey>psycasts2Empowers</empowersColorKey>
+
+    <!-- Paths: hidden until enlightenment unlocks them, and undiscovered rather than locked. -->
+    <hideLockedPathsWhen>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.hideUnlearnedPaths</li>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.lockPathsToEnlightenment</li>
+    </hideLockedPathsWhen>
+    <noPathsKey>PS_NoUnlockedPaths</noPathsKey>
+    <undiscoveredWhen>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.lockPathsToEnlightenment</li>
+    </undiscoveredWhen>
+    <undiscoveredKey>PS_Undiscovered</undiscoveredKey>
+
+    <!-- The caster's stats grow by themselves with each level, so Upgrade gives way to its note (behind
+         a help button), and each stat says what the next level adds: its base gain times the caster's
+         rate at their enlightenment, as Psycasts² adds it. What it has grown to so far is on its card,
+         in Psycasts²' own account (statTip), and shows in statPerLevel's place if that can't be read. -->
+    <autoStatsWhen>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.autoPsycasterStats</li>
+    </autoStatsWhen>
+    <statsNoteKey>PS_AutoStatsNote</statsNoteKey>
+    <statText>PsycastSynergies.AutoStats.ValStr(UIRethemed.Psycasts.PsycastsHook.stat, PsycastSynergies.AutoStats.Total(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.stat, UIRethemed.Psycasts.PsycastsHook.casterLevel))</statText>
+    <statShowWhen>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.autoPsycasterStats</li>
+      <li>PsycastSynergies.AutoStats.BaseFor(UIRethemed.Psycasts.PsycastsHook.stat)</li>
+    </statShowWhen>
+    <statTip>PsycastSynergies.AutoStats.Tooltip(UIRethemed.Psycasts.PsycastsHook.pawn, UIRethemed.Psycasts.PsycastsHook.stat, UIRethemed.Psycasts.PsycastsHook.casterLevel)</statTip>
+    <statColorKey>psycasts2AutoStats</statColorKey>
+    <statPerLevel>
+      <li>PsycastSynergies.AutoStats.BaseFor(UIRethemed.Psycasts.PsycastsHook.stat)</li>
+      <li>PsycastSynergies.AutoStats.RateMult(PsycastSynergies.EnlightenmentTier.TierOf(UIRethemed.Psycasts.PsycastsHook.pawn))</li>
+    </statPerLevel>
+
+    <!-- Their specializations, as the first button in the Psycasts² panel with their points at its end,
+         opening Psycasts²' window for them and glowing while there are some to spend; and on the
+         caster's name their enlightenment once they have one. -->
+    <tags>
+      <li>
+        <place>Buttons</place>
+        <value>PsycastSynergies.GameComponent_PsycastSynergies.Instance.GetSpec(UIRethemed.Psycasts.PsycastsHook.pawn, true).points</value>
+        <icon>shield-star</icon>
+        <colorKey>psycasts2Spec</colorKey>
+        <glowWhen>
+          <li>PsycastSynergies.GameComponent_PsycastSynergies.Instance.GetSpec(UIRethemed.Psycasts.PsycastsHook.pawn, true).points</li>
+        </glowWhen>
+        <label>specializations</label>
+        <tipKey>PS_SpecTabTip</tipKey>
+        <tipArgs>
+          <li>PsycastSynergies.GameComponent_PsycastSynergies.Instance.GetSpec(UIRethemed.Psycasts.PsycastsHook.pawn, true).points</li>
+        </tipArgs>
+        <window>
+          <type>PsycastSynergies.Window_Specializations</type>
+          <args>
+            <li>UIRethemed.Psycasts.PsycastsHook.pawn</li>
+          </args>
+          <unlessOpen>true</unlessOpen>
+        </window>
+      </li>
+      <li>
+        <value>PsycastSynergies.RomanNumerals.ToRoman(PsycastSynergies.EnlightenmentTier.TierOf(UIRethemed.Psycasts.PsycastsHook.pawn))</value>
+        <icon>crown</icon>
+        <colorKey>psycasts2Tier</colorKey>
+        <showWhen>
+          <li>PsycastSynergies.EnlightenmentTier.TierOf(UIRethemed.Psycasts.PsycastsHook.pawn)</li>
+        </showWhen>
+        <label>enlightenment</label>
+        <tipKey>PS_TierBadgeTip</tipKey>
+        <tipArgs>
+          <li>PsycastSynergies.EnlightenmentTier.Name(PsycastSynergies.EnlightenmentTier.TierOf(UIRethemed.Psycasts.PsycastsHook.pawn))</li>
+          <li>PsycastSynergies.EnlightenmentTier.TierOf(UIRethemed.Psycasts.PsycastsHook.pawn)</li>
+        </tipArgs>
+      </li>
+    </tags>
+
+    <!-- Its meditation bars, drawn by Psycasts² in a panel of the caster's column while its setting shows them. -->
+    <panels>
+      <li>
+        <label>meditation</label>
+        <icon>flower-lotus</icon>
+        <helpKey>UIRethemedPsycasts_Psycasts2MeditationHelp</helpKey>
+        <height>PsycastSynergies.MeditationBars.HeightFor(UIRethemed.Psycasts.PsycastsHook.pawn)</height>
+        <draw>PsycastSynergies.MeditationBars.Draw(UIRethemed.Psycasts.PsycastsHook.rect, UIRethemed.Psycasts.PsycastsHook.pawn)</draw>
+        <!-- Its first row, the coma risk, is left out while its settings switch comas off (a safe window of a
+             full day), as it then says only "None". It draws that row only with enlightenment on. -->
+        <hideTop>PsycastSynergies.MeditationBars.RowH</hideTop>
+        <hideTopWhen>
+          <li>PsycastSynergies.PsycastSynergiesMod.Settings.enlightenmentEnabled</li>
+          <li>PsycastSynergies.PsycastSynergiesMod.Settings.ComaRiskOff</li>
+        </hideTopWhen>
+      </li>
+    </panels>
+
+    <!-- The buttons its own patch on the tab draws (its pilgrimage, default focus and resets, and in
+         dev mode its balance editor), as the theme's buttons in the caster's column. -->
+    <buttons>
+      <label>Psycasts²</label>
+      <icon>sparkle</icon>
+      <helpKey>UIRethemedPsycasts_Psycasts2ButtonsHelp</helpKey>
+      <from>
+        <li>PsycastSynergies.Patch_PsycastTabRespec.Postfix</li>
+      </from>
+      <buttons>
+        <li>PsycastSynergies.MXStyle.Button</li>
+      </buttons>
+      <leaveOut>
+        <li>PsycastSynergies.MXStyle.Fill</li>
+      </leaveOut>
+    </buttons>
+  </UIRethemed.Psycasts.PsycastHookDef>
+</Defs>

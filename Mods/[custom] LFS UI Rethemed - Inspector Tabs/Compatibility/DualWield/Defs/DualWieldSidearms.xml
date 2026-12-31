@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- Dual Wield: pawns hold a second weapon in their off hand, as equipment beside the main one. -->
+    <UIRethemed.InspectorTabs.SidearmsDef>
+        <defName>DualWield</defName>
+        <label>off-hand</label>
+        <mod>MemeGoddess.DualWield</mod>
+        <sidearmsIn>Equipment</sidearmsIn>
+    </UIRethemed.InspectorTabs.SidearmsDef>
+</Defs>

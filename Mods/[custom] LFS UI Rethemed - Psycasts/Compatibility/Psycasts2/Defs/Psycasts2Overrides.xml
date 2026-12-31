@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Psycasts²' own patches on Vanilla Psycasts Expanded's Psycasts tab come off while the themed tab is
+  on when the game starts (the style guide's §13 rule 10, "what priority can't beat is taken off"):
+  its postfixes draw its specialization and enlightenment badges, its buttons and its meditation bars
+  at the places the mod's own tab has them, which would land over the theme's. The themed tab shows
+  each of them itself, through Psycasts2Hooks.xml, so nothing of Psycasts² is lost, and the rest of
+  Psycasts² works as before.
+-->
+<Defs>
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedPsycasts_Psycasts2Tab</defName>
+    <harmonyId>astryl.psycastsynergies</harmonyId>
+    <owner>UI Rethemed - Psycasts</owner>
+    <what>the Psycasts tab</what>
+    <methods>
+      <li>VanillaPsycastsExpanded.UI.ITab_Pawn_Psycasts:FillTab</li>
+    </methods>
+    <setting>psycastsTab</setting>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

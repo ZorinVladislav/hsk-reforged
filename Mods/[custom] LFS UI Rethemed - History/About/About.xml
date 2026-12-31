@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - History</name>
+    <author>Lazy Friday Studio</author>
+    <description>A clean, dark restyle of the History tab, matching UI Rethemed - Inspector Tabs, Main Bar, Notifications, Colonist Card and Wildlife, with more to see in it:
+
+- Graphs: every graph (and any a mod adds), lines you can show and hide, a crosshair with every value on the day under the mouse, drag to zoom into any stretch of days, the colony's milestones as flags, and each line's start, end, lowest and highest.
+- Wealth: where your wealth is, thing by thing, adding up to the game's own count. A treemap of where it sits, a list to search and sort, a click to find any of it on the map, and a view weighing it as raids do.
+- Archive: letters and messages under a heading for each day, filtered by kind, kind of letter, pinned and age, with a search through their text and a preview to read, open, look at and pin.
+- Statistics: the colony, its wealth and threats as cards, a hall of fame of the colonists leading every record, and a timeline of the colony's milestones.
+
+Pages other mods add to the History tab are still there, in vanilla's window. Needs UI Rethemed - Core, which holds what every UI Rethemed mod shares; its settings pick the pattern and colours and turn the animations off.</description>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.3.0</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.History</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+</ModMetaData>

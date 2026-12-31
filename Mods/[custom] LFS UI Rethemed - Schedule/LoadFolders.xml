@@ -1,0 +1,16 @@
+<loadFolders>
+    <v1.6>
+        <li>Common</li>
+        <li>Versions/1.6</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.ColonistPortrait">Compatibility/ColonistPortrait</li>
+        <li IfModActive="VouLT.BetterPawnControl">Compatibility/BetterPawnControl</li>
+        <li IfModActive="KyleMHB.BetterPawnControlForked">Compatibility/BetterPawnControlForked</li>
+    </v1.6>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.ColonistPortrait">Compatibility/ColonistPortrait</li>
+        <li IfModActive="VouLT.BetterPawnControl">Compatibility/BetterPawnControl</li>
+        <li IfModActive="KyleMHB.BetterPawnControlForked">Compatibility/BetterPawnControlForked</li>
+    </v1.7>
+</loadFolders>

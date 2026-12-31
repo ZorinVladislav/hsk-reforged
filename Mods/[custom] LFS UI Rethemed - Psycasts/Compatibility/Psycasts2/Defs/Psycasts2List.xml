@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Psycasts²' Psycasters tab (PsycastSynergies.MainTabWindow_Psycasters) in the theme, read through
+  UIRethemed.Psycasts.CasterListDef with no code of Psycasts²' in this mod. It stays Psycasts²' window,
+  keeping the size and place it saves. Its rows are its own (PsycasterRoster.Rows, worked out by its
+  EnsureBuilt as its own window does), each column read from a row in the words and colours it gives
+  them; its counts go on the title bar, its two switches set its own settings and write them as it does,
+  and its buttons are read from its own drawing of them (DrawActions), so a click runs its own code:
+  jumping to the pawn, opening their path cards or psycast tab, the constellation and the default focus.
+  A click on a row picks it, a double click opens their psycast tab, as its own rows do.
+-->
+<Defs>
+  <UIRethemed.Psycasts.CasterListDef>
+    <defName>Psycasts2_Psycasters</defName>
+    <label>psycasters list</label>
+    <windowClass>PsycastSynergies.MainTabWindow_Psycasters</windowClass>
+    <titleKey>PS_RosterTitle</titleKey>
+    <icon>users-three</icon>
+    <minWidth>700</minWidth>
+    <minHeight>360</minHeight>
+
+    <before>
+      <li>PsycastSynergies.PsycasterRoster.EnsureBuilt(PsycastSynergies.PsycastSynergiesMod.Settings.rosterIncludeCaptives, PsycastSynergies.PsycastSynergiesMod.Settings.rosterHideIncapable)</li>
+    </before>
+    <rows>PsycastSynergies.PsycasterRoster.Rows</rows>
+
+    <!-- Its line over the list, as counts: psycasters in psycasting's purple, those on their way in blue, those stalled in yellow. -->
+    <counts>
+      <li>
+        <value>PsycastSynergies.PsycasterRoster.NPsycasters</value>
+        <icon>sparkle</icon>
+        <accent>Psychic</accent>
+        <labelKey>PS_GrpPsycasters</labelKey>
+      </li>
+      <li>
+        <value>PsycastSynergies.PsycasterRoster.NPath</value>
+        <icon>path</icon>
+        <accent>Blue</accent>
+        <labelKey>PS_GrpOnThePath</labelKey>
+      </li>
+      <li>
+        <value>PsycastSynergies.PsycasterRoster.NStalled</value>
+        <icon>pause</icon>
+        <accent>Yellow</accent>
+        <labelKey>PS_GrpNotProgressing</labelKey>
+        <tipKey>PS_GrpNotProgressingWhy</tipKey>
+      </li>
+    </counts>
+
+    <switches>
+      <li>
+        <labelKey>PS_RosterOptCaptives</labelKey>
+        <field>PsycastSynergies.PsycastSynergiesMod.Settings.rosterIncludeCaptives</field>
+      </li>
+      <li>
+        <labelKey>PS_RosterOptHide</labelKey>
+        <field>PsycastSynergies.PsycastSynergiesMod.Settings.rosterHideIncapable</field>
+      </li>
+    </switches>
+    <onSwitch>
+      <li>PsycastSynergies.PsycasterRoster.Invalidate()</li>
+    </onSwitch>
+    <writeSettings>true</writeSettings>
+
+    <group>PsycastSynergies.RosterRow.group</group>
+    <groups>
+      <li>
+        <value>0</value>
+        <labelKey>PS_GrpPsycasters</labelKey>
+        <icon>sparkle</icon>
+        <accent>Psychic</accent>
+      </li>
+      <li>
+        <value>1</value>
+        <labelKey>PS_GrpOnThePath</labelKey>
+        <icon>path</icon>
+        <accent>Blue</accent>
+      </li>
+      <li>
+        <value>2</value>
+        <labelKey>PS_GrpNotProgressing</labelKey>
+        <noteKey>PS_GrpNotProgressingWhy</noteKey>
+        <icon>pause</icon>
+        <accent>Yellow</accent>
+      </li>
+    </groups>
+
+    <pawn>PsycastSynergies.RosterRow.pawn</pawn>
+    <rowTip>PsycastSynergies.RosterRow.tip</rowTip>
+    <selectedField>selected</selectedField>
+    <open>PsycastSynergies.MainTabWindow_Psycasters.OpenPsycastTab(PsycastSynergies.MainTabWindow_Psycasters.selected)</open>
+
+    <!-- Its columns, as wide as its own, the paths only on a wide window as it has them. -->
+    <columns>
+      <li>
+        <headingKey>PS_ColPawn</headingKey>
+        <width>244</width>
+        <portrait>true</portrait>
+        <text>PsycastSynergies.RosterRow.name</text>
+        <sub>PsycastSynergies.RosterRow.sub</sub>
+        <note>PsycastSynergies.RosterRow.flag</note>
+        <noteColor>PsycastSynergies.RosterRow.flagCol</noteColor>
+      </li>
+      <li>
+        <headingKey>PS_ColTier</headingKey>
+        <width>100</width>
+        <text>PsycastSynergies.RosterRow.tier</text>
+        <textColor>PsycastSynergies.RosterRow.tierCol</textColor>
+        <sub>PsycastSynergies.RosterRow.tierSub</sub>
+      </li>
+      <li>
+        <headingKey>PS_ColLevel</headingKey>
+        <width>56</width>
+        <right>true</right>
+        <text>PsycastSynergies.RosterRow.level</text>
+      </li>
+      <li>
+        <headingKey>PS_ColPaths</headingKey>
+        <width>190</width>
+        <showFrom>900</showFrom>
+        <small>true</small>
+        <text>PsycastSynergies.RosterRow.paths</text>
+      </li>
+      <li>
+        <headingKey>PS_ColMeditation</headingKey>
+        <width>120</width>
+        <text>PsycastSynergies.RosterRow.med</text>
+        <textColor>PsycastSynergies.RosterRow.medCol</textColor>
+        <sub>PsycastSynergies.RosterRow.medSub</sub>
+      </li>
+      <li>
+        <headingKey>PS_ColMilestone</headingKey>
+        <width>150</width>
+        <grow>true</grow>
+        <barLabel>PsycastSynergies.RosterRow.msLabel</barLabel>
+        <barValue>PsycastSynergies.RosterRow.msValue</barValue>
+        <barFill>PsycastSynergies.RosterRow.msFrac</barFill>
+        <barColor>PsycastSynergies.RosterRow.msCol</barColor>
+      </li>
+      <li>
+        <headingKey>PS_ColExpected</headingKey>
+        <width>126</width>
+        <text>PsycastSynergies.RosterRow.eta</text>
+        <textColor>PsycastSynergies.RosterRow.etaCol</textColor>
+        <sub>PsycastSynergies.RosterRow.etaSub</sub>
+      </li>
+    </columns>
+
+    <!-- Its buttons, from its own drawing: opening the psycast tab is the main one. -->
+    <actions>
+      <from>PsycastSynergies.MainTabWindow_Psycasters.DrawActions</from>
+      <buttons>
+        <li>PsycastSynergies.MainTabWindow_Psycasters.Btn</li>
+      </buttons>
+      <leaveOut>
+        <li>Verse.Widgets.DrawLineHorizontal</li>
+      </leaveOut>
+      <looks>
+        <li>
+          <labelKey>PS_BtnOpenTab</labelKey>
+          <icon>arrow-square-out</icon>
+          <main>true</main>
+        </li>
+        <li>
+          <labelKey>PS_BtnJump</labelKey>
+          <icon>crosshair</icon>
+        </li>
+        <li>
+          <labelKey>PS_BtnPick</labelKey>
+          <icon>cards</icon>
+        </li>
+        <li>
+          <labelKey>PS_BtnConstellation</labelKey>
+          <icon>star</icon>
+        </li>
+        <li>
+          <labelKey>PS_BtnFocus</labelKey>
+          <icon>flower-lotus</icon>
+        </li>
+      </looks>
+    </actions>
+
+    <footerKey>PS_RosterFooter</footerKey>
+    <footerArgs>
+      <li>PsycastSynergies.PsycasterRoster.ColonyHoursToday.ToString("F1")</li>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.awakenGuaranteeHours.ToString("F0")</li>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.pilgrimGuaranteeHours.ToString("F0")</li>
+      <li>PsycastSynergies.PsycastSynergiesMod.Settings.transcendBaseHours.ToString("F0")</li>
+    </footerArgs>
+  </UIRethemed.Psycasts.CasterListDef>
+</Defs>

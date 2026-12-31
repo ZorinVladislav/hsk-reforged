@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vanilla Expanded Framework, loaded only while it is (LoadFolders.xml). XML only: it names the
+  framework's members, so no code of either mod names the other.
+  - Its dual crops (DualCropExtension on a plant), which give a second harvest beside the game's:
+    Vanilla Plants Expanded - More Plants' barley gives hay beside its flour, its oats raw oats.
+    Some give one of a list at random (Alpha Biomes' trees, a stone chunk). As the framework gives
+    it, the difficulty's crop yield doesn't count for it.
+-->
+<Defs>
+  <UIRethemed.Plants.SecondHarvestDef>
+    <defName>UIRethemedPlants_VanillaExpandedFrameworkDualCrop</defName>
+    <harvest>VEF.Plants.DualCropExtension.secondaryOutput</harvest>
+    <count>VEF.Plants.DualCropExtension.outPutAmount</count>
+    <random>VEF.Plants.DualCropExtension.randomOutput</random>
+    <anyOf>VEF.Plants.DualCropExtension.randomSecondaryOutput</anyOf>
+  </UIRethemed.Plants.SecondHarvestDef>
+</Defs>

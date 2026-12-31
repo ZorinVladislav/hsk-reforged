@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The stats people open an info card to find, each with a bar beside its value in the stats list, so
+  the eye lands on them first. max is the value that fills the bar, in the stat's own value: a
+  percentage is a share (1 is 100%). Stats are named by defName (one from a DLC that isn't loaded is
+  never met); rows that aren't stats (a weapon's damage, its range) by the translation key of their
+  name, as StatDirectionDefs.xml finds them. The scales are UI Rethemed - Inspector Tabs' Gear tab's,
+  so a bar reads the same in both. A mod adds its own with a def of its own, or a max of 0 for no bar;
+  one for a mod (<mod>) stands over these while that mod is active.
+-->
+<Defs>
+
+  <UIRethemed.InfoCard.StatBarDef>
+    <defName>UIRethemedInfoCard_Bars_Game</defName>
+    <bars>
+      <!-- Creatures: how fast, how well they fight -->
+      <li><stat>MoveSpeed</stat><max>6</max></li>
+      <li><stat>MeleeDPS</stat><max>20</max></li>
+      <li><stat>MeleeHitChance</stat><max>1</max></li>
+      <li><stat>MeleeDodgeChance</stat><max>1</max></li>
+      <li><stat>MeleeArmorPenetration</stat><max>1</max></li>
+      <li><stat>PainShockThreshold</stat><max>1</max></li>
+      <li><stat>PsychicSensitivity</stat><max>2</max></li>
+      <li><stat>ToxicResistance</stat><max>1</max></li>
+      <li><stat>ToxicEnvironmentResistance</stat><max>1</max></li>
+      <li><stat>Wildness</stat><max>1</max></li>
+      <!-- Armor, worn or a creature's own -->
+      <li><stat>ArmorRating_Sharp</stat><max>1</max></li>
+      <li><stat>ArmorRating_Blunt</stat><max>1</max></li>
+      <li><stat>ArmorRating_Heat</stat><max>1</max></li>
+      <li><stat>Insulation_Cold</stat><max>60</max></li>
+      <li><stat>Insulation_Heat</stat><max>60</max></li>
+      <!-- Weapons -->
+      <li><stat>AccuracyTouch</stat><max>1</max></li>
+      <li><stat>AccuracyShort</stat><max>1</max></li>
+      <li><stat>AccuracyMedium</stat><max>1</max></li>
+      <li><stat>AccuracyLong</stat><max>1</max></li>
+      <li><stat>RangedWeapon_Cooldown</stat><max>5</max></li>
+      <li><stat>MeleeWeapon_AverageDPS</stat><max>20</max></li>
+      <li><stat>MeleeWeapon_AverageArmorPenetration</stat><max>1</max></li>
+      <li><labelKey>Damage</labelKey><max>50</max></li>
+      <li><labelKey>ArmorPenetration</labelKey><max>1</max></li>
+      <li><labelKey>Range</labelKey><max>50</max></li>
+      <li><labelKey>BurstShotCount</labelKey><max>10</max></li>
+      <li><labelKey>RangedWarmupTime</labelKey><max>5</max></li>
+    </bars>
+  </UIRethemed.InfoCard.StatBarDef>
+
+  <!--
+    Combat Extended's armor adds up in mm RHA for sharp and MPa for blunt, and its melee and range run
+    higher: full at about the best its apparel, races and weapons have, as Inspector Tabs' are. Its
+    armor penetration is in mm too, with no scale to fill, so it has no bar.
+  -->
+  <UIRethemed.InfoCard.StatBarDef>
+    <defName>UIRethemedInfoCard_Bars_CombatExtended</defName>
+    <mod>CETeam.CombatExtended</mod>
+    <bars>
+      <li><stat>ArmorRating_Sharp</stat><max>20</max></li>
+      <li><stat>ArmorRating_Blunt</stat><max>45</max></li>
+      <li><stat>MeleeDPS</stat><max>40</max></li>
+      <li><stat>MeleeWeapon_AverageDPS</stat><max>40</max></li>
+      <li><stat>MeleeArmorPenetration</stat><max>0</max></li>
+      <li><stat>MeleeWeapon_AverageArmorPenetration</stat><max>0</max></li>
+      <li><labelKey>ArmorPenetration</labelKey><max>0</max></li>
+      <li><labelKey>Range</labelKey><max>100</max></li>
+    </bars>
+  </UIRethemed.InfoCard.StatBarDef>
+
+</Defs>

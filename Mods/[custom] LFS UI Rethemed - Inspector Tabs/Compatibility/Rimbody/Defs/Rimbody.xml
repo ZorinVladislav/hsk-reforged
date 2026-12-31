@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Rimbody's muscle, fat and part fatigue, as its body info window shows them, in a column of
+        their own beside the Health tab, drawn in the theme; players can put it in a strip under the
+        tab instead in the mod settings. The goals are set here as in its window, for colonists and
+        prisoners. Exhaustion and part fatigue show only while they're on in Rimbody's settings.
+        Pawns Rimbody doesn't track have no column.
+    -->
+    <UIRethemed.InspectorTabs.TabColumnDef>
+        <defName>Rimbody_Physique</defName>
+        <mod>Maux36.Rimbody</mod>
+        <tab>RimWorld.ITab_Pawn_Health</tab>
+        <labelKey>UIRethemedInspectorTabs_Rimbody_Physique</labelKey>
+        <width>240</width>
+        <comp>Maux36.Rimbody.CompPhysique</comp>
+        <showFor>Maux36.Rimbody.CompPhysique.get_HasPhysique</showFor>
+        <gauges>
+            <li>
+                <labelKey>RimbodyMuscleMass</labelKey>
+                <icon>UIRethemedCore/Phosphor/barbell</icon>
+                <color>HighlightGreen</color>
+                <value>MuscleMass</value>
+                <max>50</max>
+                <tipKey>RimbodyMuscleTooltip</tipKey>
+                <progress>gain</progress>
+                <progressMax>gainMax</progressMax>
+                <progressLabelKey>UIRethemedInspectorTabs_Rimbody_Gain</progressLabelKey>
+                <goal>MuscleGoal</goal>
+                <goalOn>useMuscleGoal</goalOn>
+                <goalTipKey>RimbodyGainGoalTooltip</goalTipKey>
+            </li>
+            <li>
+                <labelKey>RimbodyBodyFat</labelKey>
+                <icon>UIRethemedCore/Phosphor/scales</icon>
+                <color>HighlightGreen</color>
+                <value>BodyFat</value>
+                <max>50</max>
+                <tipKey>RimbodyFatTooltip</tipKey>
+                <goal>FatGoal</goal>
+                <goalOn>useFatgoal</goalOn>
+                <goalTipKey>RimbodyDietGoalTooltip</goalTipKey>
+            </li>
+            <li>
+                <labelKey>UIRethemedInspectorTabs_Rimbody_Exhaustion</labelKey>
+                <icon>UIRethemedCore/Phosphor/battery-low</icon>
+                <color>HighlightGreen</color>
+                <colorFull>HighlightRed</colorFull>
+                <value>exhaustion</value>
+                <max>100</max>
+                <percent>true</percent>
+                <tipKey>UIRethemedInspectorTabs_Rimbody_ExhaustionTip</tipKey>
+                <showIf>Maux36.Rimbody.RimbodySettings.useExhaustion</showIf>
+            </li>
+        </gauges>
+        <!-- Rimbody's own pictures, front and back, each part as lit as it's tired. -->
+        <figures>
+            <labelKey>UIRethemedInspectorTabs_Rimbody_Fatigue</labelKey>
+            <tipKey>RimbodyFatigueTooltip</tipKey>
+            <showIf>Maux36.Rimbody.RimbodySettings.useFatigue</showIf>
+            <max>10</max>
+            <color>LazyFridayStudio.UIRethemed.InspectorTabs/severePain</color>
+            <views>
+                <li>
+                    <picture>UI/Parts/Rimbody_partBase</picture>
+                    <layers>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsShoulders</picture>
+                            <value>partFatigue.0</value>
+                            <labelKey>Rimbody_Shoulder</labelKey>
+                        </li>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsChest</picture>
+                            <pictureFemale>UI/Parts/Rimbody_partsChest_w</pictureFemale>
+                            <value>partFatigue.1</value>
+                            <labelKey>Rimbody_Chest</labelKey>
+                        </li>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsBiceps</picture>
+                            <value>partFatigue.2</value>
+                            <labelKey>Rimbody_Biceps</labelKey>
+                        </li>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsAbs</picture>
+                            <value>partFatigue.5</value>
+                            <labelKey>Rimbody_Core</labelKey>
+                        </li>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsQuads</picture>
+                            <value>partFatigue.7</value>
+                            <labelKey>Rimbody_Quads</labelKey>
+                        </li>
+                    </layers>
+                </li>
+                <li>
+                    <picture>UI/Parts/Rimbody_partBase</picture>
+                    <layers>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsTriceps</picture>
+                            <value>partFatigue.3</value>
+                            <labelKey>Rimbody_Triceps</labelKey>
+                        </li>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsBack</picture>
+                            <pictureFemale>UI/Parts/Rimbody_partsBack_w</pictureFemale>
+                            <value>partFatigue.4</value>
+                            <labelKey>Rimbody_Back</labelKey>
+                        </li>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsGlutes</picture>
+                            <pictureFemale>UI/Parts/Rimbody_partsGlutes_w</pictureFemale>
+                            <value>partFatigue.6</value>
+                            <labelKey>Rimbody_Glutes</labelKey>
+                        </li>
+                        <li>
+                            <picture>UI/Parts/Rimbody_partsHams</picture>
+                            <value>partFatigue.8</value>
+                            <labelKey>Rimbody_Hams</labelKey>
+                        </li>
+                    </layers>
+                </li>
+            </views>
+        </figures>
+    </UIRethemed.InspectorTabs.TabColumnDef>
+
+    <!--
+        Rimbody's button on vanilla's character card, which opens its window of a pawn's muscle,
+        fat and goals, as a button on the Bio tab's title bar beside the gear, drawn as it is. Its
+        own button is left out, so it isn't there twice.
+    -->
+    <UIRethemed.InspectorTabs.BioTagDef>
+        <defName>Rimbody_BioButton</defName>
+        <mod>Maux36.Rimbody</mod>
+        <titleBar>true</titleBar>
+        <labelKey>UIRethemedInspectorTabs_Rimbody_Button</labelKey>
+        <description>Open Rimbody's window of this pawn's muscle, fat, fatigue and fitness goals.</description>
+        <icon>UIRethemedCore/Phosphor/barbell</icon>
+        <when><li>Maux36.Rimbody.CompPhysique.get_HasPhysique</li></when>
+        <action>Maux36.Rimbody.Dialog_ViewRimobdy</action>
+        <replaces>Buttons/Rimbody</replaces>
+    </UIRethemed.InspectorTabs.BioTagDef>
+</Defs>

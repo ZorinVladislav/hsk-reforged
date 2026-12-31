@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        CE's armor adds up layer on layer, in mm RHA for sharp and MPa for blunt, so the overview sums
+        each body part and averages the parts by coverage, as CE's own tab does. A body part's value
+        comes from CE's PartialStat, which knows armor that differs across the parts an item covers
+        (when CE's partial armor setting is on). A shield is counted as CE's tab counts it: on the parts
+        it guards beyond those it covers, standing or crouching as the pawn is. CE also adds electric
+        armor. A bar is full at about the best armor CE's apparel and races have.
+    -->
+    <UIRethemed.InspectorTabs.GearStatDef>
+        <defName>CombatExtended_Stat_Electric</defName>
+        <stat>ArmorRating_Electric</stat>
+        <color>HighlightYellow</color>
+        <icon>UIRethemedCore/Phosphor/plug</icon>
+    </UIRethemed.InspectorTabs.GearStatDef>
+
+    <UIRethemed.InspectorTabs.ArmorDef>
+        <defName>CombatExtended_Armor</defName>
+        <mod>CETeam.CombatExtended</mod>
+        <combine>Sum</combine>
+        <apparelPartValue>CombatExtended.ArmorUtilityCE.PartialStat</apparelPartValue>
+        <pawnPartValue>CombatExtended.ArmorUtilityCE.PartialStat</pawnPartValue>
+        <shieldClass>CombatExtended.Apparel_Shield</shieldClass>
+        <shieldGuards>CombatExtended.ShieldDefExtension.PartIsCoveredByShield</shieldGuards>
+        <crouching>CombatExtended.CE_Utility.IsCrouching</crouching>
+        <stats>
+            <li>
+                <stat>ArmorRating_Sharp</stat>
+                <barMax>20</barMax>
+            </li>
+            <li>
+                <stat>ArmorRating_Blunt</stat>
+                <barMax>45</barMax>
+            </li>
+            <li>
+                <stat>ArmorRating_Heat</stat>
+            </li>
+            <li>
+                <stat>ArmorRating_Electric</stat>
+                <label>electric</label>
+            </li>
+        </stats>
+    </UIRethemed.InspectorTabs.ArmorDef>
+</Defs>

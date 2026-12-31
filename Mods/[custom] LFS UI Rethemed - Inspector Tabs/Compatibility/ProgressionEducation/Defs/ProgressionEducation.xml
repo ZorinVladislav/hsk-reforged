@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Progression: Education's Knowledge section, which it adds to vanilla's character card, rebuilt
+        as one of the Bio tab's panels: a row for each knowledge track it has turned on, with the
+        tier the pawn is on (its icon on a blue square and its name), then every tier of the track as
+        a small square with the mod's own icon, the pawn's lit, those below it reached and those above
+        it dim. Each tier's trait name and description show on hover, as they do in the mod. It shows
+        only while the mod's own panel would (its "Knowledge panel" setting, and a pawn that can have
+        knowledge), and the mod's own drawing of it is left out, so it isn't there twice.
+    -->
+    <UIRethemed.InspectorTabs.BioPanelDef>
+        <defName>ProgressionEducation_Knowledge</defName>
+        <mod>ferny.ProgressionEducation</mod>
+        <labelKey>PE_Knowledge</labelKey>
+        <column>Left</column>
+        <when>
+            <li>ProgressionEducation.ProficiencyUtility.CanHaveProficiencies</li>
+        </when>
+        <shownIf>
+            <li>ProgressionEducation.EducationMod.settings.enableKnowledgePanel</li>
+        </shownIf>
+        <rows>
+            <defType>ProgressionEducation.ProficiencyDef</defType>
+            <rowShown>ProgressionEducation.ProficiencyUtility.IsTrackEnabled</rowShown>
+            <current>ProgressionEducation.ProficiencyUtility.GetCurrentTier</current>
+            <steps>tiers</steps>
+            <stepIcon>icon</stepIcon>
+            <stepLabel>label</stepLabel>
+            <stepTipTitle>traitDef.degreeDatas.0.label</stepTipTitle>
+            <stepTip>traitDef.degreeDatas.0.description</stepTip>
+            <color>HighlightBlue</color>
+        </rows>
+        <replaces>ProgressionEducation.CharacterCardUtility_DoLeftSection_Patch</replaces>
+    </UIRethemed.InspectorTabs.BioPanelDef>
+</Defs>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The game's starting food policies' icons and colours while UI Rethemed - Assign isn't loaded,
+     the same as Assign's own, so a policy looks the same in both tabs. With Assign loaded, its look is
+     used, the player's picks included. -->
+<Defs>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodLavish</defName>
+    <labelKey>FoodRestrictionLavish</labelKey>
+    <icon>crown</icon>
+    <color>E0B23A</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodFine</defName>
+    <labelKey>FoodRestrictionFine</labelKey>
+    <icon>cooking-pot</icon>
+    <color>5FB8E0</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodSimple</defName>
+    <labelKey>FoodRestrictionSimple</labelKey>
+    <icon>bowl-food</icon>
+    <color>9CB85A</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodPaste</defName>
+    <labelKey>FoodRestrictionPaste</labelKey>
+    <icon>drop</icon>
+    <color>4FC2B0</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodRaw</defName>
+    <labelKey>FoodRestrictionRaw</labelKey>
+    <icon>carrot</icon>
+    <color>E0823A</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodNothing</defName>
+    <labelKey>FoodRestrictionNothing</labelKey>
+    <icon>prohibit</icon>
+    <color>9A9A9A</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodVegetarian</defName>
+    <labelKey>FoodRestrictionVegetarian</labelKey>
+    <icon>leaf</icon>
+    <color>5FC26A</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodCarnivore</defName>
+    <labelKey>FoodRestrictionCarnivore</labelKey>
+    <icon>bone</icon>
+    <color>D0564A</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodCannibal</defName>
+    <labelKey>FoodRestrictionCannibal</labelKey>
+    <icon>skull</icon>
+    <color>A8324E</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+  <UIRethemed.Animals.FoodPolicyIconDef>
+    <defName>UIRethemedAnimals_FoodInsectMeat</defName>
+    <labelKey>FoodRestrictionInsectMeat</labelKey>
+    <icon>bug</icon>
+    <color>B8A33A</color>
+  </UIRethemed.Animals.FoodPolicyIconDef>
+</Defs>

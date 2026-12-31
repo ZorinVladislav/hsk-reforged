@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The colonist card's status lines: lines of a pawn's or a thing's info that tell of something
+  affecting it, each with its colour (red, green, blue from 0 to 255) and its icon (iconPath, a
+  texture path, or a folder for its first texture; iconColor tints it, white leaves a coloured icon
+  as it is). A pawn's go on the status bar at the end of its activity's row, in place of the info
+  list, so the card keeps its height as they come and go: the bar is tinted in the effect's colour,
+  running from one effect's colour to the next when there are several (in the order of the defs
+  here, so put a mod's own where it should sit), and its hover card lists them all. A thing's stay
+  in the info list, each drawn as a row tinted towards its colour with its icon at its start.
+
+  A line is a def's when it starts with the text of one of its keys (translation keys, so it works
+  in every language) or texts (plain text, for a line not written from a key), the longest match
+  winning, or when it is one of its states:
+    MentalState, AggroMentalState (the pawn's mental state's line), Inspiration (its
+    inspiration's line), OutOfFuel (the line a thing out of fuel shows).
+  Bleeding isn't a line of the info: the card adds it itself while a pawn is bleeding, with how long
+  until it bleeds out, so its def has the Bleeding state only for its colour and icon. Nor is guilt
+  (the game marks it with a picture by the name, which the card leaves out): the card adds it while
+  a pawn is guilty, with how long it lasts and what it means, and puts its icon on the portrait as
+  a mark outlined in its colour, so its def has the Guilty state.
+
+  A mod adds its own lines with a def of its own, or with a patch adding its keys to one of these,
+  for example:
+    <Operation Class="PatchOperationAdd">
+      <xpath>Defs/UIRethemed.ColonistCard.StatusLineDef[defName="UIRethemedColonistCard_Stunned"]/keys</xpath>
+      <value><li>MyMod_Frozen</li></value>
+    </Operation>
+  Keys that aren't loaded (another DLC's, a mod's) are fine.
+
+  A rotting thing's freshness has its own card, in its stage's colour with a line for how fresh
+  it still is, so it isn't here.
+-->
+<Defs>
+
+  <!-- Bleeding, with the time until the pawn bleeds out: first, as the most urgent. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Bleeding</defName>
+    <label>bleeding</label>
+    <color>(172, 58, 44)</color>
+    <iconPath>UI/Icons/Medical/Bleeding</iconPath>
+    <states>
+      <li>Bleeding</li>
+    </states>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Fire: the game's own flickering fire. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Burning</defName>
+    <label>burning</label>
+    <color>(255, 153, 31)</color>
+    <iconPath>Things/Special/Fire</iconPath>
+    <keys>
+      <li>Burning</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Stunned by a blow. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Stunned</defName>
+    <label>stunned</label>
+    <color>(230, 195, 74)</color>
+    <iconPath>Things/Mote/Disoriented</iconPath>
+    <iconColor>(255, 232, 150)</iconColor>
+    <keys>
+      <li>StunLower</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Stunned by an EMP: electric blue. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_StunnedByEMP</defName>
+    <label>stunned by EMP</label>
+    <color>(95, 185, 255)</color>
+    <iconPath>Things/Mote/Disoriented</iconPath>
+    <iconColor>(170, 220, 255)</iconColor>
+    <keys>
+      <li>StunnedByEMP</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- In a trance (hypnotised). -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Trance</defName>
+    <label>in trance</label>
+    <color>(155, 107, 214)</color>
+    <iconPath>Things/Mote/Disoriented</iconPath>
+    <iconColor>(214, 190, 255)</iconColor>
+    <keys>
+      <li>InTrance</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Slowed by damage (staggered). -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Slowed</defName>
+    <label>slowed</label>
+    <color>(217, 130, 43)</color>
+    <iconPath>UI/Icons/MoveSpeedBonus</iconPath>
+    <keys>
+      <li>SlowedByDamage</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Bleeding, in pain and other battle states of the pawn's health. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_BattleState</defName>
+    <label>battle state</label>
+    <color>(214, 69, 69)</color>
+    <iconPath>UI/Icons/Medical/Bleeding</iconPath>
+    <keys>
+      <li>State</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A mental break that isn't violent. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_MentalState</defName>
+    <label>mental state</label>
+    <color>(172, 151, 44)</color>
+    <iconPath>UI/Icons/ColonistBar/MentalStateNonAggro</iconPath>
+    <states>
+      <li>MentalState</li>
+    </states>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A violent mental break. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_AggroMentalState</defName>
+    <label>violent mental state</label>
+    <color>(172, 58, 44)</color>
+    <iconPath>UI/Icons/ColonistBar/MentalStateAggro</iconPath>
+    <states>
+      <li>AggroMentalState</li>
+    </states>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Guilty: others won't mind if the pawn is banished, arrested or executed. After the violent
+       mental state, which can be what makes a pawn guilty. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Guilty</defName>
+    <label>guilty</label>
+    <color>(172, 58, 44)</color>
+    <iconPath>UI/Icons/Guilty</iconPath>
+    <states>
+      <li>Guilty</li>
+    </states>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Inspired. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Inspired</defName>
+    <label>inspired</label>
+    <color>(44, 172, 65)</color>
+    <iconPath>UI/Icons/ColonistBar/Inspired</iconPath>
+    <states>
+      <li>Inspiration</li>
+    </states>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A prisoner in restraints: prisoner orange. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Restraints</defName>
+    <label>in restraints</label>
+    <color>(184, 112, 44)</color>
+    <iconPath>UI/Icons/Prisoner</iconPath>
+    <keys>
+      <li>InRestraints</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Unwaveringly loyal, or not recruitable. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Unrecruitable</defName>
+    <label>unrecruitable</label>
+    <color>(138, 138, 138)</color>
+    <iconPath>UI/Icons/UnwaveringlyLoyal</iconPath>
+    <keys>
+      <li>Unrecruitable</li>
+      <li>UnrecruitableNoFaction</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Roped to a pawn, a thing or a spot. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Roped</defName>
+    <label>roped</label>
+    <color>(166, 124, 82)</color>
+    <iconPath>UI/Overlays/Rope</iconPath>
+    <keys>
+      <li>RopedByPawn</li>
+      <li>RopedToThing</li>
+      <li>RopedToSpot</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A mech that has run out of energy, or is resting dormant. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Shutdown</defName>
+    <label>shut down</label>
+    <color>(172, 151, 44)</color>
+    <iconPath>UI/Overlays/SelfShutdown</iconPath>
+    <keys>
+      <li>MustBeCarriedToRecharger</li>
+      <li>SelfShutdown</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A metalhorror bursting out (Anomaly). -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Emerging</defName>
+    <label>emerging</label>
+    <color>(172, 58, 44)</color>
+    <iconPath>Things/Mote/ThoughtSymbol/GenericBad</iconPath>
+    <keys>
+      <li>Emerging</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- Left out in the rain, and so on: deteriorating. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_Deteriorating</defName>
+    <label>deteriorating</label>
+    <color>(172, 151, 44)</color>
+    <iconPath>UIRethemedCore/Events/Warning</iconPath>
+    <iconColor>(255, 246, 147)</iconColor>
+    <keys>
+      <li>DeterioratingBecauseOf</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A building that has broken down. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_BrokenDown</defName>
+    <label>broken down</label>
+    <color>(172, 58, 44)</color>
+    <iconPath>UI/Overlays/BrokenDown</iconPath>
+    <keys>
+      <li>BrokenDown</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A building not connected to power. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_NoPower</defName>
+    <label>no power</label>
+    <color>(172, 151, 44)</color>
+    <iconPath>UI/Overlays/NeedsPower</iconPath>
+    <keys>
+      <li>PowerNotConnected</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <!-- A building out of fuel. -->
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>UIRethemedColonistCard_OutOfFuel</defName>
+    <label>out of fuel</label>
+    <color>(217, 130, 43)</color>
+    <iconPath>UI/Overlays/OutOfFuel</iconPath>
+    <states>
+      <li>OutOfFuel</li>
+    </states>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+</Defs>

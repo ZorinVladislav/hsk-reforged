@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Progression: Ammunition (ferny.ProgressionAmmunition), loaded only while it's active (LoadFolders.xml):
+  its ammo column on the Assign tab drawn as the tab's own Carry column is, for its ammo group
+  (CarryColumnDef): the ammo's picture on a button with a menu of its kinds, how many on the quiet
+  picker, painted down the rows, set under Batch changes, undone with Ctrl+Z, copied and pasted. It shows
+  while the mod's ammo is turned on, as its own column does.
+-->
+<Defs>
+
+  <UIRethemed.Assign.CarryColumnDef>
+    <defName>UIRethemedAssign_ProgressionAmmunition_Ammo</defName>
+    <column>PA_AmmoCarry</column>
+    <group>PA_AmmoStock</group>
+    <icon>target</icon>
+  </UIRethemed.Assign.CarryColumnDef>
+
+</Defs>

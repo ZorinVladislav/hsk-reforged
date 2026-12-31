@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Inspector Tabs</name>
+    <author>Lazy Friday Studio</author>
+    <description>A clean, dark restyle of the pawn inspect tabs: Bio, Gear, Social, Needs, Health, Training and Log.
+
+- Gear: a paper doll with a slot for every piece of apparel, slots covered by armour shown as blocked, a large weapon slot and armour, comfort and mass cards.
+- Bio: centred portrait, card-row skills and richer backstory cards.
+- Social: themed role and romance menus.
+- Needs: need, mood and thought cards.
+- Health: body parts as cards with health bars, conditions with severity percentages, healing times and a survival prognosis, medicine as buttons, and a searchable operations list with success chances.
+- Training: trainability and wildness, the master and follow orders as switches, and trainables with their progress and prerequisites.
+- Themed hover cards on everything.
+
+Every tab can be switched back to vanilla in the mod settings.</description>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>2.8.0</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.InspectorTabs</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+</ModMetaData>

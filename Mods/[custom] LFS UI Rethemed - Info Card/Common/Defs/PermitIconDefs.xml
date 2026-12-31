@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  An icon for each of the game's royal permits that has no picture to show, for the info card's
+  Permits page: GameIconDefs, as the stats' are, so any UI Rethemed mod asking Core's GameIcons for
+  a permit shows the same one. A permit that drops items shows the first item's own picture
+  without one. Each icon is one of Core's Phosphor icons (only those in the Core that's out on the
+  Workshop). A permit from a DLC that isn't loaded is skipped. A mod gives its own permits icons the
+  same way:
+
+    <UIRethemed.Core.GameIconDef>
+      <defName>MyMod_PermitIcon</defName>
+      <defType>RoyalTitlePermitDef</defType>
+      <forDefs><li>MyMod_CallBombers</li></forDefs>
+      <icon>airplane</icon>
+    </UIRethemed.Core.GameIconDef>
+
+  Where two defs name the same permit, the first loaded wins, so a mod changes one by patching it.
+-->
+<Defs>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_PermitIcon_Laborers</defName><defType>RoyalTitlePermitDef</defType><forDefs><li>CallLaborerTeam</li><li>CallLaborerGang</li></forDefs><icon>users-three</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_PermitIcon_Troops</defName><defType>RoyalTitlePermitDef</defType><forDefs><li>CallMilitaryAidSmall</li><li>CallMilitaryAidLarge</li><li>CallMilitaryAidGrand</li></forDefs><icon>shield</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_PermitIcon_Strike</defName><defType>RoyalTitlePermitDef</defType><forDefs><li>CallOrbitalStrike</li><li>CallOrbitalSalvo</li></forDefs><icon>crosshair</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedInfoCard_PermitIcon_Shuttle</defName><defType>RoyalTitlePermitDef</defType><forDefs><li>CallTransportShuttle</li></forDefs><icon>airplane-tilt</icon></UIRethemed.Core.GameIconDef>
+</Defs>

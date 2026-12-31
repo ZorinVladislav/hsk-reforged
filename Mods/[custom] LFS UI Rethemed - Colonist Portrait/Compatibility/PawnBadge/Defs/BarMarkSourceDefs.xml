@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Pawn Badge's two badges on a colonist, shown as status squares at the portrait's sides with the
+       rest of other mods' marks, as they are in their own colours, its description on hover as in its
+       Badges tab. It keeps them as the names of its BadgeDefs, on a comp of the colonist's; an empty
+       slot, or a badge whose mod is gone, is left out. Its own drawing over the card's corners comes
+       off (UIModOverrideDefs.xml). -->
+  <UIRethemed.ColonistPortrait.BarMarkSourceDef>
+    <defName>UIRethemedColonistPortrait_PawnBadge</defName>
+    <marks>RR_PawnBadge.CompBadge.badges</marks>
+    <icon>RR_PawnBadge.BadgeDef.Symbol</icon>
+    <tip>Verse.Def.description</tip>
+  </UIRethemed.ColonistPortrait.BarMarkSourceDef>
+</Defs>

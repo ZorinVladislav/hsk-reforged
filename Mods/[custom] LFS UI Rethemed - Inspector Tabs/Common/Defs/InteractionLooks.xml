@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- How the prisoner and slave interaction modes look on the Prisoner and Slave tabs: the icon
+       on each one's square and the colour it's lit in while chosen. Red for what kills or harms,
+       blue for letting go, slave gold for what makes a slave, prisoner orange for imprisoning,
+       yellow for what learns from them, gray for leaving them be, green for the rest. Any mod
+       can change these with a patch, or give its own modes a look. -->
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_MaintainOnly</defName>
+    <prisonerMode>MaintainOnly</prisonerMode>
+    <color>HighlightGray</color>
+    <icon>UIRethemedCore/Phosphor/bowl-food</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_AttemptRecruit</defName>
+    <prisonerMode>AttemptRecruit</prisonerMode>
+    <color>HighlightGreen</color>
+    <icon>UIRethemedCore/Phosphor/user-plus</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_ReduceResistance</defName>
+    <prisonerMode>ReduceResistance</prisonerMode>
+    <color>HighlightGreen</color>
+    <icon>UIRethemedCore/Phosphor/chats</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Enslave</defName>
+    <prisonerMode MayRequire="Ludeon.RimWorld.Ideology">Enslave</prisonerMode>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/slave</color>
+    <icon>UIRethemedCore/Phosphor/link</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_ReduceWill</defName>
+    <prisonerMode MayRequire="Ludeon.RimWorld.Ideology">ReduceWill</prisonerMode>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/slave</color>
+    <icon>UIRethemedCore/Phosphor/hand-fist</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Convert</defName>
+    <prisonerMode MayRequire="Ludeon.RimWorld.Ideology">Convert</prisonerMode>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/statConversion</color>
+    <icon>UIRethemedCore/Phosphor/hands-praying</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Interrogate</defName>
+    <prisonerMode MayRequire="Ludeon.RimWorld.Anomaly">Interrogate</prisonerMode>
+    <color>HighlightYellow</color>
+    <icon>UIRethemedCore/Phosphor/question</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Study</defName>
+    <prisonerMode MayRequire="Ludeon.RimWorld.Anomaly">Study</prisonerMode>
+    <color>HighlightYellow</color>
+    <icon>UIRethemedCore/Phosphor/magnifying-glass</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Release</defName>
+    <prisonerMode>Release</prisonerMode>
+    <color>HighlightBlue</color>
+    <icon>UIRethemedCore/Phosphor/door-open</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Execution</defName>
+    <prisonerMode>Execution</prisonerMode>
+    <color>HighlightRed</color>
+    <icon>UIRethemedCore/Phosphor/skull</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Bloodfeed</defName>
+    <prisonerMode MayRequire="Ludeon.RimWorld.Biotech">Bloodfeed</prisonerMode>
+    <color>HighlightRed</color>
+    <icon>UIRethemedCore/Phosphor/drop</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_HemogenFarm</defName>
+    <prisonerMode MayRequire="Ludeon.RimWorld.Biotech">HemogenFarm</prisonerMode>
+    <color>HighlightRed</color>
+    <icon>UIRethemedCore/Phosphor/syringe</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_SlaveNoInteraction</defName>
+    <slaveMode MayRequire="Ludeon.RimWorld.Ideology">NoInteraction</slaveMode>
+    <color>HighlightGray</color>
+    <icon>UIRethemedCore/Phosphor/prohibit</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Suppress</defName>
+    <slaveMode MayRequire="Ludeon.RimWorld.Ideology">Suppress</slaveMode>
+    <color>HighlightGreen</color>
+    <icon>UIRethemedCore/Phosphor/gavel</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Imprison</defName>
+    <slaveMode MayRequire="Ludeon.RimWorld.Ideology">Imprison</slaveMode>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/prisoner</color>
+    <icon>UIRethemedCore/Phosphor/lock</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_Emancipate</defName>
+    <slaveMode MayRequire="Ludeon.RimWorld.Ideology">Emancipate</slaveMode>
+    <color>HighlightBlue</color>
+    <icon>UIRethemedCore/Phosphor/link-break</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+  <UIRethemed.InspectorTabs.InteractionLookDef>
+    <defName>UIRethemedInspectorTabs_Look_SlaveExecute</defName>
+    <slaveMode MayRequire="Ludeon.RimWorld.Ideology">Execute</slaveMode>
+    <color>HighlightRed</color>
+    <icon>UIRethemedCore/Phosphor/skull</icon>
+  </UIRethemed.InspectorTabs.InteractionLookDef>
+
+</Defs>

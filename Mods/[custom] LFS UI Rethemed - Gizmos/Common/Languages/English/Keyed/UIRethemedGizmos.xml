@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <UIRethemedGizmos_ModName>UI Rethemed - Gizmos</UIRethemedGizmos_ModName>
+  <UIRethemedGizmos_GizmosPart>the gizmos</UIRethemedGizmos_GizmosPart>
+  <UIRethemedGizmos_LayoutPart>the gizmos' layout</UIRethemedGizmos_LayoutPart>
+  <UIRethemedGizmos_MarksPart>the gizmos' marks</UIRethemedGizmos_MarksPart>
+  <UIRethemedGizmos_StatusPart>the status gizmos</UIRethemedGizmos_StatusPart>
+  <UIRethemedGizmos_PsyfocusPart>the psyfocus gizmo</UIRethemedGizmos_PsyfocusPart>
+  <UIRethemedGizmos_RoomPart>the room stats gizmo</UIRethemedGizmos_RoomPart>
+  <UIRethemedGizmos_NeedsPart>the needs panel</UIRethemedGizmos_NeedsPart>
+  <UIRethemedGizmos_CastAllPart>casting with everyone</UIRethemedGizmos_CastAllPart>
+  <UIRethemedGizmos_AutoCastAllPart>auto casting for everyone</UIRethemedGizmos_AutoCastAllPart>
+  <UIRethemedGizmos_PickCasterPart>picking who casts</UIRethemedGizmos_PickCasterPart>
+  <UIRethemedGizmos_EditModePart>edit mode</UIRethemedGizmos_EditModePart>
+  <UIRethemedGizmos_CastWith>Cast with</UIRethemedGizmos_CastWith>
+
+  <!-- Folders and clusters on the map -->
+  <UIRethemedGizmos_NewFolderName>New folder</UIRethemedGizmos_NewFolderName>
+  <UIRethemedGizmos_NoName>No name</UIRethemedGizmos_NoName>
+  <UIRethemedGizmos_MoveTo>Move to</UIRethemedGizmos_MoveTo>
+  <UIRethemedGizmos_NoFolder>No folder</UIRethemedGizmos_NoFolder>
+  <UIRethemedGizmos_NoFolderNote>The game's row</UIRethemedGizmos_NoFolderNote>
+  <UIRethemedGizmos_RowNote>Opens a row above</UIRethemedGizmos_RowNote>
+  <UIRethemedGizmos_InFolderNote>In {0}</UIRethemedGizmos_InFolderNote>
+  <UIRethemedGizmos_ClusterNote>Small, on one card</UIRethemedGizmos_ClusterNote>
+  <UIRethemedGizmos_OnlyCommands>A cluster only holds buttons with a picture. This one stays on the row.</UIRethemedGizmos_OnlyCommands>
+  <UIRethemedGizmos_NewTitle>New</UIRethemedGizmos_NewTitle>
+  <UIRethemedGizmos_NewFolder>New folder</UIRethemedGizmos_NewFolder>
+  <UIRethemedGizmos_NewCluster>New cluster</UIRethemedGizmos_NewCluster>
+  <UIRethemedGizmos_FolderLook>Look</UIRethemedGizmos_FolderLook>
+  <UIRethemedGizmos_Rename>Rename</UIRethemedGizmos_Rename>
+  <UIRethemedGizmos_PickIcon>Pick icon</UIRethemedGizmos_PickIcon>
+  <UIRethemedGizmos_PickColour>Pick colour</UIRethemedGizmos_PickColour>
+  <UIRethemedGizmos_AsCluster>Show as a cluster</UIRethemedGizmos_AsCluster>
+  <UIRethemedGizmos_AsClusterNote>Its gizmos small on one card</UIRethemedGizmos_AsClusterNote>
+  <UIRethemedGizmos_SitsIn>Sits in</UIRethemedGizmos_SitsIn>
+  <UIRethemedGizmos_HoldsFolders>Other folders sit in this one. Folders only go one deep.</UIRethemedGizmos_HoldsFolders>
+  <UIRethemedGizmos_Shows>Shows</UIRethemedGizmos_Shows>
+  <UIRethemedGizmos_ShowsAlways>Always</UIRethemedGizmos_ShowsAlways>
+  <UIRethemedGizmos_ShowsDrafted>When drafted</UIRethemedGizmos_ShowsDrafted>
+  <UIRethemedGizmos_ShowsNotDrafted>When not drafted</UIRethemedGizmos_ShowsNotDrafted>
+  <UIRethemedGizmos_ShowsDraftedTip>Only while a colonist picked is drafted. Its hotkeys work the rest of the time.</UIRethemedGizmos_ShowsDraftedTip>
+  <UIRethemedGizmos_ShowsNotDraftedTip>Only while a colonist picked isn't drafted. Its hotkeys work the rest of the time.</UIRethemedGizmos_ShowsNotDraftedTip>
+  <UIRethemedGizmos_FolderPlace>Place</UIRethemedGizmos_FolderPlace>
+  <UIRethemedGizmos_MoveUp>Move up</UIRethemedGizmos_MoveUp>
+  <UIRethemedGizmos_MoveDown>Move down</UIRethemedGizmos_MoveDown>
+  <UIRethemedGizmos_AllFolders>All folders</UIRethemedGizmos_AllFolders>
+  <UIRethemedGizmos_DeleteFolder>Delete</UIRethemedGizmos_DeleteFolder>
+  <UIRethemedGizmos_DeleteFolderConfirm>Delete {0}? Its gizmos go back to the game's row.</UIRethemedGizmos_DeleteFolderConfirm>
+  <UIRethemedGizmos_PickIconFor>Icon for {0}</UIRethemedGizmos_PickIconFor>
+  <UIRethemedGizmos_PickColourFor>Colour for {0}</UIRethemedGizmos_PickColourFor>
+  <UIRethemedGizmos_FoldersColour>Reset colour</UIRethemedGizmos_FoldersColour>
+  <UIRethemedGizmos_FoldersColourTip>Back to the colour every folder wears, picked in Core's settings.</UIRethemedGizmos_FoldersColourTip>
+  <UIRethemedGizmos_ClustersColour>Reset colour</UIRethemedGizmos_ClustersColour>
+  <UIRethemedGizmos_ClustersColourTip>Back to the colour every cluster wears, picked in Core's settings.</UIRethemedGizmos_ClustersColourTip>
+  <UIRethemedGizmos_ColourCard>Colour card</UIRethemedGizmos_ColourCard>
+  <UIRethemedGizmos_ColourIcon>Colour icon</UIRethemedGizmos_ColourIcon>
+  <UIRethemedGizmos_ColourIconNote>Its colour on its icon</UIRethemedGizmos_ColourIconNote>
+  <UIRethemedGizmos_ColourIconTip>Puts its colour on its icon, and the card keeps the folders' colour. Off, the colour goes on the card.</UIRethemedGizmos_ColourIconTip>
+  <UIRethemedGizmos_ColourIconNeedsColour>Pick a colour for it first.</UIRethemedGizmos_ColourIconNeedsColour>
+  <UIRethemedGizmos_ColourOn>What it colours</UIRethemedGizmos_ColourOn>
+  <UIRethemedGizmos_ColourOnTip>The icon itself, or the card behind it. A coloured icon stands out more from the other cards.</UIRethemedGizmos_ColourOnTip>
+  <UIRethemedGizmos_ColourCancelTip>Puts back the colour it had, where it was.</UIRethemedGizmos_ColourCancelTip>
+  <UIRethemedGizmos_NameFolder>Name the folder</UIRethemedGizmos_NameFolder>
+  <UIRethemedGizmos_Done>Done</UIRethemedGizmos_Done>
+  <UIRethemedGizmos_CostRange>{0} to {1}</UIRethemedGizmos_CostRange>
+  <UIRethemedGizmos_Hide>Hide</UIRethemedGizmos_Hide>
+  <UIRethemedGizmos_Show>Show</UIRethemedGizmos_Show>
+  <UIRethemedGizmos_HideNote>Its hotkey still works</UIRethemedGizmos_HideNote>
+  <UIRethemedGizmos_HideTip>Hides it from this bar. It's shown again from the mod's settings.</UIRethemedGizmos_HideTip>
+  <UIRethemedGizmos_HideRoom>Hide in this room type</UIRethemedGizmos_HideRoom>
+  <UIRethemedGizmos_HideRoomTip>Hides the stats in every room of this type. They're shown again from the mod's settings.</UIRethemedGizmos_HideRoomTip>
+  <UIRethemedGizmos_HideFolderTip>Hides the folder and its gizmos. It's shown again from the mod's settings.</UIRethemedGizmos_HideFolderTip>
+  <UIRethemedGizmos_Carrying>Carrying</UIRethemedGizmos_Carrying>
+  <UIRethemedGizmos_CarryingNote>With several picked</UIRethemedGizmos_CarryingNote>
+  <UIRethemedGizmos_Guns>Guns</UIRethemedGizmos_Guns>
+  <UIRethemedGizmos_Linkables>Linkables</UIRethemedGizmos_Linkables>
+  <UIRethemedGizmos_Weapons>Weapons</UIRethemedGizmos_Weapons>
+  <UIRethemedGizmos_WeaponTip>Left click equips it. Right click drops it.</UIRethemedGizmos_WeaponTip>
+  <UIRethemedGizmos_Unarmed>Unarmed</UIRethemedGizmos_Unarmed>
+  <UIRethemedGizmos_UnarmedTip>Left click puts the weapon away.</UIRethemedGizmos_UnarmedTip>
+  <UIRethemedGizmos_OpenSettings>Settings</UIRethemedGizmos_OpenSettings>
+  <UIRethemedGizmos_AlsoIn>Also in</UIRethemedGizmos_AlsoIn>
+  <UIRethemedGizmos_AlsoInTip>Shows a copy of it in this folder too. It still lives where it is.</UIRethemedGizmos_AlsoInTip>
+  <UIRethemedGizmos_LivesHere>It lives here</UIRethemedGizmos_LivesHere>
+  <UIRethemedGizmos_LivesHereTip>It lives in this folder. Move it under Move to.</UIRethemedGizmos_LivesHereTip>
+  <UIRethemedGizmos_Copy>Copy</UIRethemedGizmos_Copy>
+  <UIRethemedGizmos_CopyOf>{0} (copy)</UIRethemedGizmos_CopyOf>
+  <UIRethemedGizmos_Recent>Recently used</UIRethemedGizmos_Recent>
+  <UIRethemedGizmos_RecentNote>Fills itself</UIRethemedGizmos_RecentNote>
+  <UIRethemedGizmos_RecentTip>Fills itself with the last {0} gizmos used, the latest first.</UIRethemedGizmos_RecentTip>
+  <UIRethemedGizmos_RecentFills>A recently used folder fills itself.</UIRethemedGizmos_RecentFills>
+
+  <!-- Hotkeys -->
+  <UIRethemedGizmos_Hotkey>Hotkey</UIRethemedGizmos_Hotkey>
+  <UIRethemedGizmos_SetHotkey>Set hotkey</UIRethemedGizmos_SetHotkey>
+  <UIRethemedGizmos_SetHotkeyTip>Gives it any key in place of the game's. It works in a shut folder and while hidden too.</UIRethemedGizmos_SetHotkeyTip>
+  <UIRethemedGizmos_HotkeyGameNote>The game's key</UIRethemedGizmos_HotkeyGameNote>
+  <UIRethemedGizmos_ClearHotkey>Clear hotkey</UIRethemedGizmos_ClearHotkey>
+  <UIRethemedGizmos_ClearHotkeyNote>Back to {0}</UIRethemedGizmos_ClearHotkeyNote>
+  <UIRethemedGizmos_ClearHotkeyTip>Takes your key off. It has the game's key again.</UIRethemedGizmos_ClearHotkeyTip>
+  <UIRethemedGizmos_ClearHotkeyNothing>It has the game's key.</UIRethemedGizmos_ClearHotkeyNothing>
+  <UIRethemedGizmos_PressKey>Press a key for it</UIRethemedGizmos_PressKey>
+  <UIRethemedGizmos_HotkeyNow>Now {0}. Esc cancels.</UIRethemedGizmos_HotkeyNow>
+  <UIRethemedGizmos_HotkeyGame>Now {0}, the game's key. Esc cancels.</UIRethemedGizmos_HotkeyGame>
+  <UIRethemedGizmos_HotkeyNone>No key now. Esc cancels.</UIRethemedGizmos_HotkeyNone>
+  <UIRethemedGizmos_HotkeyCancelTip>Keeps the key it has.</UIRethemedGizmos_HotkeyCancelTip>
+  <UIRethemedGizmos_HotkeyMoved>{0} was on {1}. It's on this one now.</UIRethemedGizmos_HotkeyMoved>
+
+  <!-- Edit mode and the quick buttons -->
+  <UIRethemedGizmos_EditMode>Edit mode</UIRethemedGizmos_EditMode>
+  <UIRethemedGizmos_EditModeTip>Drag gizmos, folders and clusters to move them. Holding a gizmo for a second starts it too.</UIRethemedGizmos_EditModeTip>
+  <UIRethemedGizmos_EditModeOnTip>Ends edit mode. So does a click away from the gizmos.</UIRethemedGizmos_EditModeOnTip>
+  <UIRethemedGizmos_QuickNewFolderTip>Adds an empty folder. Drag gizmos onto its card.</UIRethemedGizmos_QuickNewFolderTip>
+  <UIRethemedGizmos_QuickSettingsTip>Opens the mod's settings.</UIRethemedGizmos_QuickSettingsTip>
+
+  <!-- Bars -->
+  <UIRethemedGizmos_BarTitle>Bar</UIRethemedGizmos_BarTitle>
+  <UIRethemedGizmos_DefaultBar>Default bar</UIRethemedGizmos_DefaultBar>
+  <UIRethemedGizmos_DefaultBarTip>Every pawn or building picked alone shows it.</UIRethemedGizmos_DefaultBarTip>
+  <UIRethemedGizmos_DefaultBarPawnTip>Every pawn or building picked alone shows it. Left click gives {0} a custom bar. Right click for more.</UIRethemedGizmos_DefaultBarPawnTip>
+  <UIRethemedGizmos_MultiBar>Multi select bar</UIRethemedGizmos_MultiBar>
+  <UIRethemedGizmos_MultiBarTip>Shown while two or more pawns are picked. Right click for more.</UIRethemedGizmos_MultiBarTip>
+  <UIRethemedGizmos_CustomBar>Custom bar</UIRethemedGizmos_CustomBar>
+  <UIRethemedGizmos_CustomBarOf>{0}'s bar</UIRethemedGizmos_CustomBarOf>
+  <UIRethemedGizmos_CustomBarFor>Just for {0}</UIRethemedGizmos_CustomBarFor>
+  <UIRethemedGizmos_CustomBarTip>Shown while {0} is picked alone. Left click goes back to the Default and keeps this bar for later. Right click for more.</UIRethemedGizmos_CustomBarTip>
+  <UIRethemedGizmos_CustomBarOnTip>{0} gets a bar of their own. The first time, it's a copy of the Default.</UIRethemedGizmos_CustomBarOnTip>
+  <UIRethemedGizmos_CustomBarOffTip>{0} goes back to the Default. Their bar is kept for later.</UIRethemedGizmos_CustomBarOffTip>
+  <UIRethemedGizmos_DefaultBarNote>Anything picked alone</UIRethemedGizmos_DefaultBarNote>
+  <UIRethemedGizmos_MultiBarNote>Two or more pawns picked</UIRethemedGizmos_MultiBarNote>
+  <UIRethemedGizmos_CustomBars>Custom bars</UIRethemedGizmos_CustomBars>
+  <UIRethemedGizmos_NoCustomBars>None yet</UIRethemedGizmos_NoCustomBars>
+  <UIRethemedGizmos_NoCustomBarsTip>Pick a pawn and turn on their custom bar from the quick buttons.</UIRethemedGizmos_NoCustomBarsTip>
+  <UIRethemedGizmos_CustomBarOnePawn>Pick one pawn alone to give them a custom bar.</UIRethemedGizmos_CustomBarOnePawn>
+  <UIRethemedGizmos_CopyDefault>Copy the Default</UIRethemedGizmos_CopyDefault>
+  <UIRethemedGizmos_CopyDefaultTip>Starts this bar over as a copy of the Default bar.</UIRethemedGizmos_CopyDefaultTip>
+  <UIRethemedGizmos_CopyDefaultNothing>This is the Default bar.</UIRethemedGizmos_CopyDefaultNothing>
+  <UIRethemedGizmos_CopyDefaultConfirm>Start {0} over as a copy of the Default bar?</UIRethemedGizmos_CopyDefaultConfirm>
+
+  <!-- Settings -->
+  <UIRethemedGizmos_Settings_Gizmos>Themed gizmos</UIRethemedGizmos_Settings_Gizmos>
+  <UIRethemedGizmos_Settings_GizmosTip>Turns the whole mod on or off. Off, the gizmos are the game's own and your folders are kept.</UIRethemedGizmos_Settings_GizmosTip>
+  <UIRethemedGizmos_Settings_OffHint>Your folders and settings are kept for when you turn it back on.</UIRethemedGizmos_Settings_OffHint>
+  <UIRethemedGizmos_Settings_ColoursHint>Their colours are picked in Core's settings.</UIRethemedGizmos_Settings_ColoursHint>
+  <UIRethemedGizmos_Settings_OtherMods>How gizmos are drawn is changed by {0}. What they draw may not show.</UIRethemedGizmos_Settings_OtherMods>
+  <UIRethemedGizmos_Settings_OnOf>{0} of {1} on</UIRethemedGizmos_Settings_OnOf>
+
+  <UIRethemedGizmos_Settings_Layout>Layout</UIRethemedGizmos_Settings_Layout>
+  <UIRethemedGizmos_Settings_GameLayout>The game's</UIRethemedGizmos_Settings_GameLayout>
+  <UIRethemedGizmos_Settings_Arrange>Folders and sizes</UIRethemedGizmos_Settings_Arrange>
+  <UIRethemedGizmos_Settings_ArrangeTip>Lays out the gizmos in your folders, at the size you pick. Off, the game lays them out.</UIRethemedGizmos_Settings_ArrangeTip>
+  <UIRethemedGizmos_Settings_SingleRow>Single row</UIRethemedGizmos_Settings_SingleRow>
+  <UIRethemedGizmos_Settings_SingleRowTip>Each row stays one line. The mouse wheel scrolls it.</UIRethemedGizmos_Settings_SingleRowTip>
+  <UIRethemedGizmos_Settings_HoverOpen>Open on hover</UIRethemedGizmos_Settings_HoverOpen>
+  <UIRethemedGizmos_Settings_HoverOpenTip>A shut folder opens while the mouse is on it. A click keeps it open.</UIRethemedGizmos_Settings_HoverOpenTip>
+  <UIRethemedGizmos_Settings_OneFolder>Show one folder</UIRethemedGizmos_Settings_OneFolder>
+  <UIRethemedGizmos_Settings_OneFolderTip>Opening a folder hides the one that was open, at once.</UIRethemedGizmos_Settings_OneFolderTip>
+  <UIRethemedGizmos_Settings_FolderAnimation>Folder animation</UIRethemedGizmos_Settings_FolderAnimation>
+  <UIRethemedGizmos_Settings_FolderAnimationTip>Folders slide open and shut. Off, they do it at once.</UIRethemedGizmos_Settings_FolderAnimationTip>
+  <UIRethemedGizmos_Settings_ReadyMarks>Ready marks</UIRethemedGizmos_Settings_ReadyMarks>
+  <UIRethemedGizmos_Settings_ReadyMarksTip>A shut folder's card glows in its own colour while an ability in it is ready after a cooldown. It counts how many are ready.</UIRethemedGizmos_Settings_ReadyMarksTip>
+  <UIRethemedGizmos_Settings_CarryCluster>Cluster carrying</UIRethemedGizmos_Settings_CarryCluster>
+  <UIRethemedGizmos_Settings_CarryClusterTip>With several colonists picked, what they carry shares one small card.</UIRethemedGizmos_Settings_CarryClusterTip>
+  <UIRethemedGizmos_Settings_GunCluster>Merge guns into a cluster</UIRethemedGizmos_Settings_GunCluster>
+  <UIRethemedGizmos_Settings_GunClusterTip>With several picked, such as raiders, their different weapons share one small card.</UIRethemedGizmos_Settings_GunClusterTip>
+  <UIRethemedGizmos_Settings_LinkableCluster>Cluster linkables</UIRethemedGizmos_Settings_LinkableCluster>
+  <UIRethemedGizmos_Settings_LinkableClusterTip>What picked buildings can link to, such as a bed's end table and dresser, shares one small card. One alone stays full size.</UIRethemedGizmos_Settings_LinkableClusterTip>
+  <UIRethemedGizmos_Settings_WeaponCluster>Cluster weapons</UIRethemedGizmos_Settings_WeaponCluster>
+  <UIRethemedGizmos_Settings_WeaponClusterTip>Another mod's weapons panel becomes one card of small gizmos. Off keeps the mod's own panel.</UIRethemedGizmos_Settings_WeaponClusterTip>
+  <UIRethemedGizmos_Settings_QuickButtons>Quick buttons</UIRethemedGizmos_Settings_QuickButtons>
+  <UIRethemedGizmos_Settings_QuickButtonsTip>A small card first on the bar with the bar showing, Edit mode and the settings.</UIRethemedGizmos_Settings_QuickButtonsTip>
+  <UIRethemedGizmos_Settings_SetRowWidth>Set row width</UIRethemedGizmos_Settings_SetRowWidth>
+  <UIRethemedGizmos_Settings_SetRowWidthTip>Rows stop at the width you pick. Off, they run as far as the screen allows.</UIRethemedGizmos_Settings_SetRowWidthTip>
+  <UIRethemedGizmos_Settings_RowWidth>Row width</UIRethemedGizmos_Settings_RowWidth>
+  <UIRethemedGizmos_Settings_RowWidthTip>How many gizmos fit across a row. Wide ones take the room of two or more.</UIRethemedGizmos_Settings_RowWidthTip>
+  <UIRethemedGizmos_Settings_RowWidthGuide>{0} gizmos</UIRethemedGizmos_Settings_RowWidthGuide>
+  <UIRethemedGizmos_Settings_CardHeight>Card height</UIRethemedGizmos_Settings_CardHeight>
+  <UIRethemedGizmos_Settings_CardHeightTip>How big the gizmos are. Everything on them grows with them.</UIRethemedGizmos_Settings_CardHeightTip>
+  <UIRethemedGizmos_Settings_CardWidth>Card width</UIRethemedGizmos_Settings_CardWidth>
+  <UIRethemedGizmos_Settings_CardWidthTip>How wide a command's card is.</UIRethemedGizmos_Settings_CardWidthTip>
+  <UIRethemedGizmos_Settings_FolderOpening>Folders open</UIRethemedGizmos_Settings_FolderOpening>
+  <UIRethemedGizmos_Settings_FolderOpeningTip>Where an open folder's gizmos go.</UIRethemedGizmos_Settings_FolderOpeningTip>
+  <UIRethemedGizmos_Settings_OpenHorizontal>Horizontal</UIRethemedGizmos_Settings_OpenHorizontal>
+  <UIRethemedGizmos_Settings_OpenHorizontalTip>Along the game's row, after the folder's card.</UIRethemedGizmos_Settings_OpenHorizontalTip>
+  <UIRethemedGizmos_Settings_OpenVertical>Vertical</UIRethemedGizmos_Settings_OpenVertical>
+  <UIRethemedGizmos_Settings_OpenVerticalTip>In a column rising from the folder's card. A gizmo wider than a card stands on its side.</UIRethemedGizmos_Settings_OpenVerticalTip>
+  <UIRethemedGizmos_Settings_OpenAbove>Above</UIRethemedGizmos_Settings_OpenAbove>
+  <UIRethemedGizmos_Settings_OpenAboveTip>In a row over the folder's card. Open folders share rows.</UIRethemedGizmos_Settings_OpenAboveTip>
+  <UIRethemedGizmos_Settings_TrayColour>Tray colour</UIRethemedGizmos_Settings_TrayColour>
+  <UIRethemedGizmos_Settings_TrayColourTip>The colour behind an open folder's gizmos.</UIRethemedGizmos_Settings_TrayColourTip>
+  <UIRethemedGizmos_Settings_TrayFolders>Folder's colour</UIRethemedGizmos_Settings_TrayFolders>
+  <UIRethemedGizmos_Settings_TrayFoldersTip>Each folder's tray is in its own colour.</UIRethemedGizmos_Settings_TrayFoldersTip>
+  <UIRethemedGizmos_Settings_TrayOne>One colour</UIRethemedGizmos_Settings_TrayOne>
+  <UIRethemedGizmos_Settings_TrayOneTip>Every tray is the tray colour. Pick it in Core's settings.</UIRethemedGizmos_Settings_TrayOneTip>
+  <UIRethemedGizmos_Settings_TrayOpacity>Tray opacity</UIRethemedGizmos_Settings_TrayOpacity>
+  <UIRethemedGizmos_Settings_TrayOpacityTip>How strong the colour behind an open folder is. None hides it.</UIRethemedGizmos_Settings_TrayOpacityTip>
+  <UIRethemedGizmos_Settings_ArrangeHint>Hold a gizmo for a second to move things by dragging. Ctrl and right click a gizmo to put it in a folder or hide it.</UIRethemedGizmos_Settings_ArrangeHint>
+
+  <UIRethemedGizmos_Settings_Marks>Marks</UIRethemedGizmos_Settings_Marks>
+  <UIRethemedGizmos_Settings_Status>Status gizmos</UIRethemedGizmos_Settings_Status>
+  <UIRethemedGizmos_Settings_StatusTip>Gizmos with bars, like psyfocus and a shield's energy, get the theme's face and bars. A shield belt's name shows its quality by its colour.</UIRethemedGizmos_Settings_StatusTip>
+  <UIRethemedGizmos_Settings_Merge>Merge abilities</UIRethemedGizmos_Settings_Merge>
+  <UIRethemedGizmos_Settings_MergeTip>One gizmo for an ability several colonists have. Ctrl click casts it with everyone who can. Shift click targets after that to split them up, one colonist to each.</UIRethemedGizmos_Settings_MergeTip>
+  <UIRethemedGizmos_Settings_RoomIcons>Room icons</UIRethemedGizmos_Settings_RoomIcons>
+  <UIRethemedGizmos_Settings_RoomIconsTip>A room's stats show as icons and bars instead of words. The gizmo gets narrower.</UIRethemedGizmos_Settings_RoomIconsTip>
+  <UIRethemedGizmos_Settings_Rooms>Room stats</UIRethemedGizmos_Settings_Rooms>
+  <UIRethemedGizmos_Settings_RoomsTip>Picks which types of room show their stats. Right click a room's stats to hide them in that type.</UIRethemedGizmos_Settings_RoomsTip>
+  <UIRethemedGizmos_Settings_RoomsAll>Every room</UIRethemedGizmos_Settings_RoomsAll>
+  <UIRethemedGizmos_Settings_RoomsHidden>{0} hidden</UIRethemedGizmos_Settings_RoomsHidden>
+  <UIRethemedGizmos_Settings_NeedsPanel>Needs panel</UIRethemedGizmos_Settings_NeedsPanel>
+  <UIRethemedGizmos_Settings_NeedsPanelTip>Another mod's panel of needs on the screen is in the theme. Off keeps the mod's own look.</UIRethemedGizmos_Settings_NeedsPanelTip>
+  <UIRethemedGizmos_Settings_Cooldowns>Cooldown outlines</UIRethemedGizmos_Settings_Cooldowns>
+  <UIRethemedGizmos_Settings_CooldownsTip>A cooldown fills round the card's edge. The time left shows at its top.</UIRethemedGizmos_Settings_CooldownsTip>
+  <UIRethemedGizmos_Settings_Psyfocus>Psyfocus outlines</UIRethemedGizmos_Settings_Psyfocus>
+  <UIRethemedGizmos_Settings_PsyfocusTip>A psycast's card shows the caster's psyfocus inside its edge. Its cost is lit, or red when short.</UIRethemedGizmos_Settings_PsyfocusTip>
+  <UIRethemedGizmos_Settings_CasterCounts>Caster counts</UIRethemedGizmos_Settings_CasterCounts>
+  <UIRethemedGizmos_Settings_CasterCountsTip>An ability several colonists have shows how many of them can use it now, in its top left.</UIRethemedGizmos_Settings_CasterCountsTip>
+  <UIRethemedGizmos_Settings_Labels>Themed labels</UIRethemedGizmos_Settings_Labels>
+  <UIRethemedGizmos_Settings_LabelsTip>A gizmo's words sit over its outlines, on the game's grey strip. A psycast's heat and cost get icons.</UIRethemedGizmos_Settings_LabelsTip>
+  <UIRethemedGizmos_Settings_Toggles>Themed toggles</UIRethemedGizmos_Settings_Toggles>
+  <UIRethemedGizmos_Settings_TogglesTip>A toggle's tick is the theme's. Its card is ringed while it's on.</UIRethemedGizmos_Settings_TogglesTip>
+
+  <UIRethemedGizmos_Settings_Motion>Motion</UIRethemedGizmos_Settings_Motion>
+  <UIRethemedGizmos_Settings_ClickMotion>Click rings</UIRethemedGizmos_Settings_ClickMotion>
+  <UIRethemedGizmos_Settings_ClickMotionTip>A ring goes out from a gizmo as it's used.</UIRethemedGizmos_Settings_ClickMotionTip>
+  <UIRethemedGizmos_Settings_DoingGlow>Casting glow</UIRethemedGizmos_Settings_DoingGlow>
+  <UIRethemedGizmos_Settings_DoingGlowTip>An ability's card glows while it's being cast or aimed.</UIRethemedGizmos_Settings_DoingGlowTip>
+  <UIRethemedGizmos_Settings_BarLooksTip>Bars move to show what's in them, here and in other mods. Needs Status gizmos.</UIRethemedGizmos_Settings_BarLooksTip>
+  <!-- One for each look a bar can wear, by its def's name -->
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_HexField>Shield hexagons</UIRethemedGizmos_Settings_Look_UIRethemedCore_HexField>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_HexFieldTip>A shield's energy shimmers with hexagons. Off, the bar is plain.</UIRethemedGizmos_Settings_Look_UIRethemedCore_HexFieldTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Mana>Psyfocus mist</UIRethemedGizmos_Settings_Look_UIRethemedCore_Mana>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_ManaTip>Psyfocus swirls along its bar. Off, the bar is plain.</UIRethemedGizmos_Settings_Look_UIRethemedCore_ManaTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Heat>Heat glow</UIRethemedGizmos_Settings_Look_UIRethemedCore_Heat>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_HeatTip>Neural heat flickers along its bar. Off, the bar is plain.</UIRethemedGizmos_Settings_Look_UIRethemedCore_HeatTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Fuel>Liquid fuel</UIRethemedGizmos_Settings_Look_UIRethemedCore_Fuel>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_FuelTip>A building's fuel flows and bubbles along its bar. Off, the bar is plain.</UIRethemedGizmos_Settings_Look_UIRethemedCore_FuelTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Barrel>Gun barrels</UIRethemedGizmos_Settings_Look_UIRethemedCore_Barrel>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_BarrelTip>A turret's barrel wear shows as a steel barrel. Off, the bar is plain.</UIRethemedGizmos_Settings_Look_UIRethemedCore_BarrelTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Ammo>Ammo rounds</UIRethemedGizmos_Settings_Look_UIRethemedCore_Ammo>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_AmmoTip>A turret's ammo shows as a row of rounds. Off, the bar is plain.</UIRethemedGizmos_Settings_Look_UIRethemedCore_AmmoTip>
+  <UIRethemedGizmos_Settings_MotionHint>Animations are turned on or off in Core's settings.</UIRethemedGizmos_Settings_MotionHint>
+
+  <!-- The folder list in the settings -->
+  <UIRethemedGizmos_Editor_Title>Folders</UIRethemedGizmos_Editor_Title>
+  <UIRethemedGizmos_Editor_BarTip>Picks the bar this list edits. It starts on the bar showing now.</UIRethemedGizmos_Editor_BarTip>
+  <UIRethemedGizmos_Editor_BarTitle>Edit bar</UIRethemedGizmos_Editor_BarTitle>
+  <UIRethemedGizmos_Editor_Hint>Each folder is a card on the game's row, in this order until it's moved in edit mode. A cluster's gizmos sit small on one card. Drag a cluster or a folder onto a folder to put it in that row. Folders only go one deep.</UIRethemedGizmos_Editor_Hint>
+  <UIRethemedGizmos_Editor_NoFolders>No folders yet. Make one here, or Ctrl and right click a gizmo.</UIRethemedGizmos_Editor_NoFolders>
+  <UIRethemedGizmos_Editor_FolderEmpty>Empty. Drag a gizmo here, or Ctrl and right click one.</UIRethemedGizmos_Editor_FolderEmpty>
+  <UIRethemedGizmos_Editor_NewFolder>New folder</UIRethemedGizmos_Editor_NewFolder>
+  <UIRethemedGizmos_Editor_NewFolderTip>Adds a folder first in the list.</UIRethemedGizmos_Editor_NewFolderTip>
+  <UIRethemedGizmos_Editor_Reset>Reset</UIRethemedGizmos_Editor_Reset>
+  <UIRethemedGizmos_Editor_ResetTip>Deletes this bar's folders and shows its hidden gizmos. Everything goes back to the game's row, in the game's order.</UIRethemedGizmos_Editor_ResetTip>
+  <UIRethemedGizmos_Editor_ResetNothing>Nothing to reset.</UIRethemedGizmos_Editor_ResetNothing>
+  <UIRethemedGizmos_Editor_ResetConfirm>Delete this bar's folders, show its hidden gizmos and put them back in the game's order?</UIRethemedGizmos_Editor_ResetConfirm>
+  <UIRethemedGizmos_Editor_Drag>Drag</UIRethemedGizmos_Editor_Drag>
+  <UIRethemedGizmos_Editor_DragFolderTip>Drag to move it. Dropped on a folder, it sits in that row.</UIRethemedGizmos_Editor_DragFolderTip>
+  <UIRethemedGizmos_Editor_DragGizmoTip>Drag to change its place, or into another folder.</UIRethemedGizmos_Editor_DragGizmoTip>
+  <UIRethemedGizmos_Editor_Icon>Icon</UIRethemedGizmos_Editor_Icon>
+  <UIRethemedGizmos_Editor_IconTip>Picks the folder's icon.</UIRethemedGizmos_Editor_IconTip>
+  <UIRethemedGizmos_Editor_Delete>Delete</UIRethemedGizmos_Editor_Delete>
+  <UIRethemedGizmos_Editor_DeleteTip>Deletes the folder. Its gizmos go back to the game's row.</UIRethemedGizmos_Editor_DeleteTip>
+  <UIRethemedGizmos_Editor_Colour>Colour</UIRethemedGizmos_Editor_Colour>
+  <UIRethemedGizmos_Editor_ColourTip>Picks its colour, on its icon or its card.</UIRethemedGizmos_Editor_ColourTip>
+  <UIRethemedGizmos_Editor_ClusterTip>Its gizmos sit small on one card, with no row to open. The card grows a gizmo wider when it fills.</UIRethemedGizmos_Editor_ClusterTip>
+  <UIRethemedGizmos_Editor_SitsInTip>Picks the row it sits in. A folder in another opens along that row.</UIRethemedGizmos_Editor_SitsInTip>
+  <UIRethemedGizmos_Editor_ShowsTip>Picks when it shows. Always, or only while drafted, or only while not. Its hotkeys work when it doesn't show.</UIRethemedGizmos_Editor_ShowsTip>
+  <UIRethemedGizmos_Editor_MoveUp>Move up</UIRethemedGizmos_Editor_MoveUp>
+  <UIRethemedGizmos_Editor_MoveUpTip>Moves it up the list, so its card sits further left. Ctrl click moves it to the top.</UIRethemedGizmos_Editor_MoveUpTip>
+  <UIRethemedGizmos_Editor_MoveDown>Move down</UIRethemedGizmos_Editor_MoveDown>
+  <UIRethemedGizmos_Editor_MoveDownTip>Moves it down the list, so its card sits further right. Ctrl click moves it to the bottom.</UIRethemedGizmos_Editor_MoveDownTip>
+  <UIRethemedGizmos_Editor_ChooseFolder>Folder</UIRethemedGizmos_Editor_ChooseFolder>
+  <UIRethemedGizmos_Editor_ChooseFolderTip>Moves it to another folder, or back to the game's row.</UIRethemedGizmos_Editor_ChooseFolderTip>
+  <UIRethemedGizmos_Editor_IntoNewFolder>New folder...</UIRethemedGizmos_Editor_IntoNewFolder>
+  <UIRethemedGizmos_Editor_HideFolderTip>Hides the folder and its gizmos. Their hotkeys still work.</UIRethemedGizmos_Editor_HideFolderTip>
+  <UIRethemedGizmos_Editor_HideGizmoTip>Hides it from this bar. Its hotkey still works.</UIRethemedGizmos_Editor_HideGizmoTip>
+  <UIRethemedGizmos_Editor_Hidden>Hidden</UIRethemedGizmos_Editor_Hidden>
+  <UIRethemedGizmos_Editor_HiddenTip>Gizmos hidden from the game's row. Their hotkeys still work. Drag one into a folder to show it there.</UIRethemedGizmos_Editor_HiddenTip>
+  <UIRethemedGizmos_Editor_HiddenEmpty>Nothing hidden. Drag a gizmo here, or Ctrl and right click one.</UIRethemedGizmos_Editor_HiddenEmpty>
+  <UIRethemedGizmos_Editor_ShowAll>Show all</UIRethemedGizmos_Editor_ShowAll>
+  <UIRethemedGizmos_Editor_ShowAllTip>Shows every gizmo hidden here.</UIRethemedGizmos_Editor_ShowAllTip>
+  <UIRethemedGizmos_Editor_ShowAllNothing>Nothing hidden.</UIRethemedGizmos_Editor_ShowAllNothing>
+  <UIRethemedGizmos_Editor_CopyTip>A copy of a gizmo that lives somewhere else. Ctrl and right click a gizmo to put copies in folders.</UIRethemedGizmos_Editor_CopyTip>
+  <UIRethemedGizmos_Editor_RemoveCopy>Take out</UIRethemedGizmos_Editor_RemoveCopy>
+  <UIRethemedGizmos_Editor_RemoveCopyTip>Takes the copy out of this folder. The gizmo stays where it lives.</UIRethemedGizmos_Editor_RemoveCopyTip>
+  <UIRethemedGizmos_Editor_RecentEmpty>Fills itself with the gizmos you use.</UIRethemedGizmos_Editor_RecentEmpty>
+  <UIRethemedGizmos_Editor_Hotkeys>Hotkeys</UIRethemedGizmos_Editor_Hotkeys>
+  <UIRethemedGizmos_Editor_HotkeysTip>The keys you gave gizmos, in place of the game's. Every bar shares them.</UIRethemedGizmos_Editor_HotkeysTip>
+  <UIRethemedGizmos_Editor_HotkeysEmpty>No keys set. Ctrl and right click a gizmo to give it one.</UIRethemedGizmos_Editor_HotkeysEmpty>
+  <UIRethemedGizmos_Editor_ClearHotkeys>Clear all</UIRethemedGizmos_Editor_ClearHotkeys>
+  <UIRethemedGizmos_Editor_ClearHotkeysTip>Takes every key you gave off. Each gizmo has the game's key again.</UIRethemedGizmos_Editor_ClearHotkeysTip>
+  <UIRethemedGizmos_Editor_ClearHotkeysNothing>No keys set.</UIRethemedGizmos_Editor_ClearHotkeysNothing>
+  <UIRethemedGizmos_Editor_ClearHotkeysConfirm>Clear every hotkey you set?</UIRethemedGizmos_Editor_ClearHotkeysConfirm>
+
+</LanguageData>

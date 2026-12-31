@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Colonist Portrait's tab on UI Rethemed - Core's settings page. On it, players can give
+  the bar colours of its own for any of the theme's colours (no <coreColors>, so all of them), and
+  pick the colours below, which say at a glance how a colonist is doing:
+  - Mood: every mood's colour, on the background, the inner outline and the mood line as the player
+    picks, and on the outline and pulse at a break risk.
+  - Portrait background: what's behind the pawn, and its pattern where no mood colours it. These two follow
+    the theme's Well and Gray until picked (a player's dark-clothed colonists blended into the dark slot, so it
+    can be lit up), not fixed RRGGBB as the rest are.
+  - Health and conditions: how their health, the dangers to it and the danger strip stand.
+  - Pregnancy: a pregnancy's square by the game's trimester, green, yellow then red as Color Coded Mood
+    Bar's stork, so the late ones aren't sent to fight.
+  - Selected: the outline round a selected colonist's portrait, never the same colour as a mood or a
+    palette's accent.
+  - Drafted: a drafted colonist's band, sword square, crossed weapons, portrait background, the
+    reds they pulse to in combat, and the name's colour, underline and box, each its own so any can be picked apart from the rest.
+  - Caravans: a caravan's frame, and the square on a colonist travelling with one or forming one.
+  - Need lines: the rest, food and recreation lines, each its own colour so several are told apart,
+    while the Mood card has them so (as it comes).
+  They're fixed (RRGGBB), as they mean the same under every palette, the theme's own accents by
+  default, selected white as vanilla's, drafted the series' orange. A group's colour is the player's pick from the theme's accents, so it follows the palette,
+  or one of their own from a colour wheel, kept with the group in the save.
+  Under them, the pattern behind the portraits and how strongly it's drawn (Core 1.20.0), the theme's
+  until picked. The mod reads them by <key> (PortraitColors and PortraitCard in its code), so another
+  mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedColonistPortrait_Theme</defName>
+    <label>colonist bar</label>
+    <description>The colonist bar, its groups and its menus.</description>
+    <mod>LazyFridayStudio.UIRethemed.ColonistPortrait</mod>
+    <icon>users-three</icon>
+    <order>16</order>
+    <colors>
+      <li>
+        <key>moodHappy</key>
+        <label>happy</label>
+        <description>A happy mood.</description>
+        <group>Mood</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>moodContent</key>
+        <label>content</label>
+        <description>A content mood, between neutral and happy.</description>
+        <group>Mood</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>moodNeutral</key>
+        <label>neutral</label>
+        <description>A neutral mood.</description>
+        <group>Mood</group>
+        <color>8A8A8A</color>
+      </li>
+      <li>
+        <key>moodMinor</key>
+        <label>minor break risk</label>
+        <description>A mood low enough for a minor mental break.</description>
+        <group>Mood</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>moodMajor</key>
+        <label>major break risk</label>
+        <description>A mood low enough for a major mental break.</description>
+        <group>Mood</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>moodExtreme</key>
+        <label>extreme break risk</label>
+        <description>A mood low enough for an extreme mental break. It pulses.</description>
+        <group>Mood</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>portraitBack</key>
+        <label>behind the pawn</label>
+        <description>The colour behind every colonist in their portrait. Make it lighter so dark clothes stand out.</description>
+        <group>Portrait background</group>
+        <color>Well</color>
+      </li>
+      <li>
+        <key>portraitPattern</key>
+        <label>pattern</label>
+        <description>The pattern or solid colour behind the pawn when their mood doesn't colour it.</description>
+        <group>Portrait background</group>
+        <color>Gray</color>
+      </li>
+      <li>
+        <key>good</key>
+        <label>good</label>
+        <description>Health that's fine, or an illness being beaten.</description>
+        <group>Health and conditions</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>low</key>
+        <label>low</label>
+        <description>Health that needs watching.</description>
+        <group>Health and conditions</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>bad</key>
+        <label>bad</label>
+        <description>Health in danger, and the danger strip.</description>
+        <group>Health and conditions</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>info</key>
+        <label>information</label>
+        <description>Neither good nor bad, like immunity still building.</description>
+        <group>Health and conditions</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>pregnancyFirst</key>
+        <label>first trimester</label>
+        <description>A pregnancy's square in its first trimester.</description>
+        <group>Pregnancy</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>pregnancySecond</key>
+        <label>second trimester</label>
+        <description>A pregnancy's square in its second trimester, slower on their feet.</description>
+        <group>Pregnancy</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>pregnancyThird</key>
+        <label>third trimester</label>
+        <description>A pregnancy's square in its third trimester, at half speed.</description>
+        <group>Pregnancy</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>selected</key>
+        <label>selected</label>
+        <description>The outline round a selected colonist. White, as in the game.</description>
+        <group>Selected</group>
+        <color>FFFFFF</color>
+      </li>
+      <li>
+        <key>drafted</key>
+        <label>drafted</label>
+        <description>A drafted colonist's outline and sword square.</description>
+        <group>Drafted</group>
+        <color>AC662C</color>
+      </li>
+      <li>
+        <key>draftedBackground</key>
+        <label>portrait background</label>
+        <description>The background behind a drafted colonist.</description>
+        <group>Drafted</group>
+        <color>AC662C</color>
+      </li>
+      <li>
+        <key>draftedWeapons</key>
+        <label>crossed weapons</label>
+        <description>The swords or guns behind a drafted colonist.</description>
+        <group>Drafted</group>
+        <color>AC662C</color>
+      </li>
+      <li>
+        <key>draftedCombat</key>
+        <label>weapons pulse</label>
+        <description>The red the crossed weapons pulse to in combat.</description>
+        <group>Drafted</group>
+        <color>E2382A</color>
+      </li>
+      <li>
+        <key>draftedCombatBack</key>
+        <label>name background pulse</label>
+        <description>The red the name box pulses to in combat.</description>
+        <group>Drafted</group>
+        <color>7A1F18</color>
+      </li>
+      <li>
+        <key>draftedName</key>
+        <label>name</label>
+        <description>A drafted colonist's name.</description>
+        <group>Drafted</group>
+        <color>EA9A58</color>
+      </li>
+      <li>
+        <key>draftedUnderline</key>
+        <label>underline</label>
+        <description>The line under a drafted colonist's name.</description>
+        <group>Drafted</group>
+        <color>EA9A58</color>
+      </li>
+      <li>
+        <key>draftedNameBack</key>
+        <label>name background</label>
+        <description>The box behind a drafted colonist's name.</description>
+        <group>Drafted</group>
+        <color>4D2E14</color>
+      </li>
+      <li>
+        <key>caravan</key>
+        <label>caravan</label>
+        <description>A caravan's frame and the square on its colonists.</description>
+        <group>Caravans</group>
+        <color>B08D57</color>
+      </li>
+      <li>
+        <key>lineRest</key>
+        <label>rest line</label>
+        <description>The rest line on a portrait.</description>
+        <group>Need lines</group>
+        <color>7E6BDB</color>
+      </li>
+      <li>
+        <key>lineFood</key>
+        <label>food line</label>
+        <description>The food line on a portrait.</description>
+        <group>Need lines</group>
+        <color>D9853B</color>
+      </li>
+      <li>
+        <key>lineJoy</key>
+        <label>recreation line</label>
+        <description>The recreation line on a portrait.</description>
+        <group>Need lines</group>
+        <color>3DB8A9</color>
+      </li>
+    </colors>
+    <patterns>
+      <li>
+        <key>portrait</key>
+        <label>portrait background</label>
+        <description>The pattern behind each portrait.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

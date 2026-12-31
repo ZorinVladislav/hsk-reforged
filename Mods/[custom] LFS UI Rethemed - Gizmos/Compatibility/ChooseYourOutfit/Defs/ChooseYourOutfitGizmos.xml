@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Choose Your Outfit's button only opens its window from a hotkey and draws nothing, so it
+       takes no room on the gizmo rows. Loaded only while Choose Your Outfit is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.HotkeyOnlyGizmoDef>
+    <defName>UIRethemedGizmos_ChooseYourOutfit</defName>
+    <commands>
+      <li>ChooseYourOutfit.Command_OpenCYODialog</li>
+    </commands>
+  </UIRethemed.Gizmos.HotkeyOnlyGizmoDef>
+
+</Defs>

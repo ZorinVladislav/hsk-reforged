@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedColonistCard_ModName>UI Rethemed - Colonist Card</UIRethemedColonistCard_ModName>
+  <UIRethemedColonistCard_Settings_Card>Colonist card</UIRethemedColonistCard_Settings_Card>
+  <UIRethemedColonistCard_Settings_CardTip>The inspect pane in the bottom-left corner, for colonists and anything else you select, built like the Inspector Tabs windows above it: the name on a dark title bar with the green honeycomb and a settings gear; the pawn's portrait beside tags for gender, age and faction and what the pawn is doing; the bars as readouts with an icon square like the Gear tab's; and the rest of the info as a list. Buttons, bars and info other mods add to it are kept and themed with it.</UIRethemedColonistCard_Settings_CardTip>
+  <UIRethemedColonistCard_Settings_ModPortrait>Portrait from {0}</UIRethemedColonistCard_Settings_ModPortrait>
+  <UIRethemedColonistCard_Settings_ModPortraitTip>Show {0}'s portrait in the card's slot in place of the game's, and leave out the one {0} draws beside the card. Pawns it has no portrait for keep the game's.</UIRethemedColonistCard_Settings_ModPortraitTip>
+  <UIRethemedColonistCard_Settings_ModMarks>Marks from {0}</UIRethemedColonistCard_Settings_ModMarks>
+  <UIRethemedColonistCard_Settings_ModMarksTip>Show the marks {0} gives a pawn down the sides of the card's portrait, after any guilty mark.</UIRethemedColonistCard_Settings_ModMarksTip>
+  <UIRethemedColonistCard_Settings_ModClick>Right click from {0}</UIRethemedColonistCard_Settings_ModClick>
+  <UIRethemedColonistCard_Settings_ModClickTip>Right click the card's portrait to {0}.</UIRethemedColonistCard_Settings_ModClickTip>
+  <UIRethemedColonistCard_PortraitClick>Right click to {0}.</UIRethemedColonistCard_PortraitClick>
+  <UIRethemedColonistCard_Glance_Level>Level</UIRethemedColonistCard_Glance_Level>
+  <UIRethemedColonistCard_Idle>Idle</UIRethemedColonistCard_Idle>
+  <UIRethemedColonistCard_Page_Layouts>Card layouts</UIRethemedColonistCard_Page_Layouts>
+  <UIRethemedColonistCard_Page_LayoutsTip>What each kind of card shows, row by row.</UIRethemedColonistCard_Page_LayoutsTip>
+  <UIRethemedColonistCard_Page_Tabs>Tabs</UIRethemedColonistCard_Page_Tabs>
+  <UIRethemedColonistCard_Page_TabsTip>The order of the tab buttons above the card ({0}).</UIRethemedColonistCard_Page_TabsTip>
+  <UIRethemedColonistCard_TabOrder_Yours>your order</UIRethemedColonistCard_TabOrder_Yours>
+  <UIRethemedColonistCard_TabOrder_Games>the game's order</UIRethemedColonistCard_TabOrder_Games>
+  <UIRethemedColonistCard_TabOrder_Hint>Pick what's selected, then drag its tabs along the row to put them in your order. Every selection follows the same order: a tab moved here keeps its place on anything else that has it. The eye on a tab's row hides it from the row above the card.</UIRethemedColonistCard_TabOrder_Hint>
+  <UIRethemedColonistCard_TabOrder_Width>Width</UIRethemedColonistCard_TabOrder_Width>
+  <UIRethemedColonistCard_TabOrder_WidthGame>Game's</UIRethemedColonistCard_TabOrder_WidthGame>
+  <UIRethemedColonistCard_TabOrder_WidthGameTip>Each tab at the game's width, narrowed only where they wouldn't fit the card.</UIRethemedColonistCard_TabOrder_WidthGameTip>
+  <UIRethemedColonistCard_TabOrder_WidthFill>Fill the card</UIRethemedColonistCard_TabOrder_WidthFill>
+  <UIRethemedColonistCard_TabOrder_WidthFillTip>The tabs share the card's whole width between them, end to end.</UIRethemedColonistCard_TabOrder_WidthFillTip>
+  <UIRethemedColonistCard_TabOrder_Align>Line up</UIRethemedColonistCard_TabOrder_Align>
+  <UIRethemedColonistCard_TabOrder_AlignLeft>Left</UIRethemedColonistCard_TabOrder_AlignLeft>
+  <UIRethemedColonistCard_TabOrder_AlignRight>Right</UIRethemedColonistCard_TabOrder_AlignRight>
+  <UIRethemedColonistCard_TabOrder_PickTip>Which selection's tabs to show and arrange.</UIRethemedColonistCard_TabOrder_PickTip>
+  <UIRethemedColonistCard_TabOrder_SetMore>{0} (and {1} more)</UIRethemedColonistCard_TabOrder_SetMore>
+  <UIRethemedColonistCard_TabOrder_PreviewCard>The card</UIRethemedColonistCard_TabOrder_PreviewCard>
+  <UIRethemedColonistCard_TabOrder_ListHeader>Left to right ({0})</UIRethemedColonistCard_TabOrder_ListHeader>
+  <UIRethemedColonistCard_TabOrder_FromMod>From {0}</UIRethemedColonistCard_TabOrder_FromMod>
+  <UIRethemedColonistCard_TabOrder_Reset>Game's order</UIRethemedColonistCard_TabOrder_Reset>
+  <UIRethemedColonistCard_TabOrder_ResetTip>Put the tabs back in the game's order.</UIRethemedColonistCard_TabOrder_ResetTip>
+  <UIRethemedColonistCard_TabOrder_ResetNothing>Nothing to reset: the tabs are in the game's order.</UIRethemedColonistCard_TabOrder_ResetNothing>
+  <UIRethemedColonistCard_TabOrder_ResetConfirm>Put the tab buttons back in the game's order? The order you've set will be lost.</UIRethemedColonistCard_TabOrder_ResetConfirm>
+  <UIRethemedColonistCard_Glance_OpenNeeds>Click to open the Needs tab.</UIRethemedColonistCard_Glance_OpenNeeds>
+  <UIRethemedColonistCard_Glance_OpenBio>Click to open the Bio tab.</UIRethemedColonistCard_Glance_OpenBio>
+  <UIRethemedColonistCard_OpenHealth>Click to open the Health tab.</UIRethemedColonistCard_OpenHealth>
+  <UIRethemedColonistCard_OpenSchedule>Click to open the Schedule.</UIRethemedColonistCard_OpenSchedule>
+  <UIRethemedColonistCard_OpenAreas>Click to choose the area this pawn is allowed in.</UIRethemedColonistCard_OpenAreas>
+  <UIRethemedColonistCard_OpenFaction>Click to see this faction.</UIRethemedColonistCard_OpenFaction>
+  <UIRethemedColonistCard_OpenGenes>Click to open the Genes tab.</UIRethemedColonistCard_OpenGenes>
+  <UIRethemedColonistCard_OpenIdeo>Click to see this ideoligion.</UIRethemedColonistCard_OpenIdeo>
+  <UIRethemedColonistCard_Glance_CloseNeeds>Click to close the Needs tab.</UIRethemedColonistCard_Glance_CloseNeeds>
+  <UIRethemedColonistCard_Glance_CloseBio>Click to close the Bio tab.</UIRethemedColonistCard_Glance_CloseBio>
+  <UIRethemedColonistCard_CloseHealth>Click to close the Health tab.</UIRethemedColonistCard_CloseHealth>
+  <UIRethemedColonistCard_CloseSchedule>Click to close the Schedule.</UIRethemedColonistCard_CloseSchedule>
+  <UIRethemedColonistCard_CloseFaction>Click to close the Factions tab.</UIRethemedColonistCard_CloseFaction>
+  <UIRethemedColonistCard_CloseGenes>Click to close the Genes tab.</UIRethemedColonistCard_CloseGenes>
+  <UIRethemedColonistCard_CloseIdeo>Click to close the Ideoligions tab.</UIRethemedColonistCard_CloseIdeo>
+  <UIRethemedColonistCard_OpenGear>Click to open the Gear tab.</UIRethemedColonistCard_OpenGear>
+  <UIRethemedColonistCard_CloseGear>Click to close the Gear tab.</UIRethemedColonistCard_CloseGear>
+  <UIRethemedColonistCard_PreviewHead>The card's own tags and readouts go here</UIRethemedColonistCard_PreviewHead>
+  <UIRethemedColonistCard_IdeoCertainty>Certainty: {0}</UIRethemedColonistCard_IdeoCertainty>
+  <UIRethemedColonistCard_IdeoRole>Role: {0}</UIRethemedColonistCard_IdeoRole>
+  <UIRethemedColonistCard_Status_Title>Status effects</UIRethemedColonistCard_Status_Title>
+  <UIRethemedColonistCard_Status_None>No effects</UIRethemedColonistCard_Status_None>
+  <UIRethemedColonistCard_Status_NoneTip>Nothing is affecting {0} right now. Burning, stuns, mental states, inspirations, guilt and other effects show here, in their colours.</UIRethemedColonistCard_Status_NoneTip>
+  <UIRethemedColonistCard_Status_GuiltExpires>expires in {0}</UIRethemedColonistCard_Status_GuiltExpires>
+  <UIRethemedColonistCard_Status_Expires>expires in {0}</UIRethemedColonistCard_Status_Expires>
+  <UIRethemedColonistCard_AreaMenu>Allowed area for {0}</UIRethemedColonistCard_AreaMenu>
+  <UIRethemedColonistCard_PolicyMenu_Apparel>Apparel policy for {0}</UIRethemedColonistCard_PolicyMenu_Apparel>
+  <UIRethemedColonistCard_PolicyMenu_Drugs>Drug policy for {0}</UIRethemedColonistCard_PolicyMenu_Drugs>
+  <UIRethemedColonistCard_PolicyMenu_Food>Food policy for {0}</UIRethemedColonistCard_PolicyMenu_Food>
+  <UIRethemedColonistCard_ClearForced>Clear forced apparel</UIRethemedColonistCard_ClearForced>
+  <UIRethemedColonistCard_SelectKind>Click to keep only these selected.</UIRethemedColonistCard_SelectKind>
+  <UIRethemedColonistCard_SelectOne>Click to select only this one. Shift-click to deselect it.</UIRethemedColonistCard_SelectOne>
+  <UIRethemedColonistCard_Settings_TabsAlign>Tab buttons line up from the card's</UIRethemedColonistCard_Settings_TabsAlign>
+  <UIRethemedColonistCard_Settings_TabsAlignTip>Which edge of the card the row of tab buttons starts from. The end of the row that's free of the card's edge has a rounded corner, until a tab's window sits on it.</UIRethemedColonistCard_Settings_TabsAlignTip>
+  <UIRethemedColonistCard_Settings_TabsLeft>Left edge</UIRethemedColonistCard_Settings_TabsLeft>
+  <UIRethemedColonistCard_Settings_TabsRight>Right edge</UIRethemedColonistCard_Settings_TabsRight>
+  <UIRethemedColonistCard_Settings_MedicineButton>Medicine button on the title bar</UIRethemedColonistCard_Settings_MedicineButton>
+  <UIRethemedColonistCard_Settings_MedicineButtonTip>Beside a pawn's defensive behaviour button, the medicine they may be treated with, as on the Health tab: a click picks another or opens the defaults. Untick to leave it out.</UIRethemedColonistCard_Settings_MedicineButtonTip>
+  <UIRethemedColonistCard_Settings_SelfTendButton>Self-tend toggle on the title bar</UIRethemedColonistCard_Settings_SelfTendButton>
+  <UIRethemedColonistCard_Settings_SelfTendButtonTip>Beside a colonist's defensive behaviour button, whether they may tend their own wounds, lit green while they may, as the Health tab's tick. Untick to leave it out.</UIRethemedColonistCard_Settings_SelfTendButtonTip>
+  <UIRethemedColonistCard_Settings_FoodButton>Food policy button on the title bar</UIRethemedColonistCard_Settings_FoodButton>
+  <UIRethemedColonistCard_Settings_ModButtons>Other mods' buttons on the title bar</UIRethemedColonistCard_Settings_ModButtons>
+  <UIRethemedColonistCard_Settings_ModButtonsTip>Buttons other mods draw beside a selection's name, such as Rimdex's, go on the title bar with the card's own, drawn as they are. Untick to leave them where those mods draw them.</UIRethemedColonistCard_Settings_ModButtonsTip>
+  <UIRethemedColonistCard_Settings_FoodButtonTip>Beside a pawn's medicine button, the food they may eat, as on the Assign tab: a click picks another policy or edits them. Untick to leave it out.</UIRethemedColonistCard_Settings_FoodButtonTip>
+  <UIRethemedColonistCard_Settings_LayoutButton>Card layouts button on the title bar</UIRethemedColonistCard_Settings_LayoutButton>
+  <UIRethemedColonistCard_Settings_LayoutButtonTip>A button beside the settings gear, on a card drawn in a layout (an item, a zone, a vehicle...), that opens the settings' "Card layouts" page on that kind of card, to change what it shows. Untick to hide it; the page is still in the settings.</UIRethemedColonistCard_Settings_LayoutButtonTip>
+  <UIRethemedColonistCard_LookAt>Click to look at {0}.</UIRethemedColonistCard_LookAt>
+  <UIRethemedColonistCard_Settings_Width>Card width</UIRethemedColonistCard_Settings_Width>
+  <UIRethemedColonistCard_Settings_WidthTip>How wide the colonist card is, from 70% to 130% of its usual width. More tabs still widen it, and the buttons beside the card move over with it. Narrower than its row of tabs, the tabs narrow to fit it (unless the tab buttons are vanilla's, when the card stops at their width).</UIRethemedColonistCard_Settings_WidthTip>
+  <UIRethemedColonistCard_Settings_Scale>Card scale</UIRethemedColonistCard_Settings_Scale>
+  <UIRethemedColonistCard_Settings_ScaleTip>How big the colonist card is, on the map and the world map, from 70% to 130%. Everything on it grows or shrinks together, so it keeps its look at any size, and its width is the card width above at this scale. The tabs and the tab windows above it move with its top. A kind of card can have a width and height of its own, set in the card layouts editor beside these options.</UIRethemedColonistCard_Settings_ScaleTip>
+  <!-- What the player reads when a part fails and the game's own draws in its place (Core's Failsafe) -->
+  <UIRethemedColonistCard_PartCard>The colonist card</UIRethemedColonistCard_PartCard>
+  <UIRethemedColonistCard_PartTabs>The colonist card's tab buttons</UIRethemedColonistCard_PartTabs>
+  <UIRethemedColonistCard_Settings_PortraitHeading>Portrait</UIRethemedColonistCard_Settings_PortraitHeading>
+  <UIRethemedColonistCard_Settings_PortraitWeapon>Weapon on portrait</UIRethemedColonistCard_Settings_PortraitWeapon>
+  <UIRethemedColonistCard_Settings_PortraitWeaponTip>Shows the weapon in their hands at the foot of their portrait. Hover it for its name.</UIRethemedColonistCard_Settings_PortraitWeaponTip>
+  <UIRethemedColonistCard_Settings_ActivityHeading>Activity</UIRethemedColonistCard_Settings_ActivityHeading>
+  <UIRethemedColonistCard_Settings_AnimalActivity>What other animals are doing</UIRethemedColonistCard_Settings_AnimalActivity>
+  <UIRethemedColonistCard_Settings_AnimalActivityTip>A wild animal's card, or another faction's animal's, shows what it's doing, as yours do. The game keeps that to itself, so untick to leave their activity row empty.</UIRethemedColonistCard_Settings_AnimalActivityTip>
+  <UIRethemedColonistCard_Settings_VisitorActivity>What visitors and traders are doing</UIRethemedColonistCard_Settings_VisitorActivity>
+  <UIRethemedColonistCard_Settings_VisitorActivityTip>The card of anyone who isn't an enemy (a visitor, a trader, an ally, a wild person) shows what they're doing, as yours do. Untick to leave their activity row empty, as the game has it.</UIRethemedColonistCard_Settings_VisitorActivityTip>
+  <UIRethemedColonistCard_Settings_EnemyActivity>What enemies are doing</UIRethemedColonistCard_Settings_EnemyActivity>
+  <UIRethemedColonistCard_Settings_EnemyActivityTip>An enemy's card shows what they're doing, as yours do. The game keeps that to itself, as it can give away what a raid is about to do.</UIRethemedColonistCard_Settings_EnemyActivityTip>
+  <UIRethemedColonistCard_Settings_SkillsHeading>Skills</UIRethemedColonistCard_Settings_SkillsHeading>
+  <UIRethemedColonistCard_Settings_NeedsHeading>Needs</UIRethemedColonistCard_Settings_NeedsHeading>
+  <UIRethemedColonistCard_Settings_PortraitsHeading>Other mods</UIRethemedColonistCard_Settings_PortraitsHeading>
+  <UIRethemedColonistCard_Settings_SkillProgress>Skill progress</UIRethemedColonistCard_Settings_SkillProgress>
+  <UIRethemedColonistCard_Settings_SkillProgressTip>A thin strip along the foot of each skill's bar shows how far the pawn is towards its next level, the bar's whole width for the whole level. Off, the progress rides faintly on the end of the bar's fill instead.</UIRethemedColonistCard_Settings_SkillProgressTip>
+  <UIRethemedColonistCard_Settings_SkillNotches>Skill bar notches</UIRethemedColonistCard_Settings_SkillNotches>
+  <UIRethemedColonistCard_Settings_SkillNotchesTip>Each skill's bar is ticked at each quarter past its fill. Unticked, as it starts, the bars are plain.</UIRethemedColonistCard_Settings_SkillNotchesTip>
+  <UIRethemedColonistCard_Settings_SkillLevelLeft>Skill level on the left</UIRethemedColonistCard_Settings_SkillLevelLeft>
+  <UIRethemedColonistCard_Settings_SkillLevelLeftTip>Each skill's level sits before its bar, just after the skill's name. Untick to put it at the end of the row, after the bar.</UIRethemedColonistCard_Settings_SkillLevelLeftTip>
+  <UIRethemedColonistCard_Settings_SkillPercent>Skill progress as a percentage</UIRethemedColonistCard_Settings_SkillPercent>
+  <UIRethemedColonistCard_Settings_SkillPercentTip>Each skill shows how far the pawn is towards its next level as a percentage, in place of its bar. The level stays at the end of the row.</UIRethemedColonistCard_Settings_SkillPercentTip>
+  <UIRethemedColonistCard_Settings_SkillBarHeight>Skill bar height</UIRethemedColonistCard_Settings_SkillBarHeight>
+  <UIRethemedColonistCard_Settings_SkillBarHeightTip>How tall each skill's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size.</UIRethemedColonistCard_Settings_SkillBarHeightTip>
+  <UIRethemedColonistCard_Settings_NeedPercent>Needs as a percentage</UIRethemedColonistCard_Settings_NeedPercent>
+  <UIRethemedColonistCard_Settings_NeedPercentTip>Each need shows its level as a percentage alone, centred where its bar was, in place of its bar.</UIRethemedColonistCard_Settings_NeedPercentTip>
+  <UIRethemedColonistCard_Settings_NeedNotches>Need bar notches</UIRethemedColonistCard_Settings_NeedNotches>
+  <UIRethemedColonistCard_Settings_NeedNotchesTip>Each need's bar is ticked at its thresholds, as the Needs tab ticks them. Untick for plain bars.</UIRethemedColonistCard_Settings_NeedNotchesTip>
+  <UIRethemedColonistCard_Settings_NeedBarHeight>Need bar height</UIRethemedColonistCard_Settings_NeedBarHeight>
+  <UIRethemedColonistCard_Settings_NeedBarHeightTip>How tall each need's bar is, as a share of its row: from a thin 10% line to 100%, the row's full height. 75% is the usual size.</UIRethemedColonistCard_Settings_NeedBarHeightTip>
+  <UIRethemedColonistCard_Settings_NeedsCard>Needs shown</UIRethemedColonistCard_Settings_NeedsCard>
+  <UIRethemedColonistCard_Settings_NeedsHint>Which needs a pawn's needs card lists, top to bottom. Drag a need to its place or move it with its arrows, and use its eye to show or hide it. Minor ones such as beauty, comfort and outdoors start hidden, so the card shows what matters. Mood and mech energy aren't here, as the card's readouts show them.</UIRethemedColonistCard_Settings_NeedsHint>
+  <UIRethemedColonistCard_Settings_NeedsDefaults>Defaults</UIRethemedColonistCard_Settings_NeedsDefaults>
+  <UIRethemedColonistCard_Settings_NeedsDefaultsTip>Put the needs back in the game's order, each shown or hidden as it comes.</UIRethemedColonistCard_Settings_NeedsDefaultsTip>
+  <UIRethemedColonistCard_Settings_NeedsDefaultsNothing>Nothing to reset: the needs are in the game's order, each shown or hidden as it comes.</UIRethemedColonistCard_Settings_NeedsDefaultsNothing>
+  <UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>Put the needs back in the game's order, each shown or hidden as it comes? The order and choices you've set will be lost.</UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>
+  <UIRethemedColonistCard_Settings_DrugNeeds>Drug needs</UIRethemedColonistCard_Settings_DrugNeeds>
+  <UIRethemedColonistCard_Settings_DrugNeedsTip>A pawn's dependency on a drug (psychite, luciferium, alcohol and any other, a mod's too), or on any drug at all. They share this one row.</UIRethemedColonistCard_Settings_DrugNeedsTip>
+  <UIRethemedColonistCard_Settings_DynamicHeight>Dynamic height sizing</UIRethemedColonistCard_Settings_DynamicHeight>
+  <UIRethemedColonistCard_Settings_DynamicHeightTip>The card for an item, a building, a zone or an animal is only as tall as what's on it, and grows to fit all of its card layout's rows, up to most of the screen, past which its info scrolls. Off, it's a colonist's card's full height, growing only for a layout that needs more. A colonist's card with its needs and skills always fits what's on it.</UIRethemedColonistCard_Settings_DynamicHeightTip>
+  <UIRethemedColonistCard_Settings_Tabs>Tab buttons</UIRethemedColonistCard_Settings_Tabs>
+  <UIRethemedColonistCard_Settings_TabsTip>The row of buttons above the card that open the Log, Gear, Social, Bio and other tabs, as the theme's dark tabs with the open one lit green. Includes tabs other mods add.</UIRethemedColonistCard_Settings_TabsTip>
+
+  <!-- Settings pages -->
+
+  <!-- Card layouts page -->
+  <UIRethemedColonistCard_Layouts>Card layouts</UIRethemedColonistCard_Layouts>
+  <UIRethemedColonistCard_LayoutsTip>Cards for plants, zones, storage, weapons, apparel, food, buildings, items and the world map are drawn in the layouts set here. Untick to show the game's info on them as before.</UIRethemedColonistCard_LayoutsTip>
+  <UIRethemedColonistCard_KindHide>Show the game's info on {0} cards instead of this layout</UIRethemedColonistCard_KindHide>
+  <UIRethemedColonistCard_KindShow>Use this layout on {0} cards</UIRethemedColonistCard_KindShow>
+  <UIRethemedColonistCard_KindPictureOn>Show the picture at the top left of {0} cards, as a creature's card shows its portrait</UIRethemedColonistCard_KindPictureOn>
+  <UIRethemedColonistCard_KindPictureOff>Leave the picture off {0} cards, so their rows run the card's full width from the top</UIRethemedColonistCard_KindPictureOff>
+  <UIRethemedColonistCard_KindIconsOn>Show the icons beside the words on {0} cards</UIRethemedColonistCard_KindIconsOn>
+  <UIRethemedColonistCard_KindIconsOff>Leave the icons off {0} cards, so each line shows only its words</UIRethemedColonistCard_KindIconsOff>
+  <UIRethemedColonistCard_KindCustomized>You've changed this layout. Reset puts the original back.</UIRethemedColonistCard_KindCustomized>
+  <UIRethemedColonistCard_ResetLayout>Reset</UIRethemedColonistCard_ResetLayout>
+  <UIRethemedColonistCard_ResetLayoutTip>Put this kind's original layout back.</UIRethemedColonistCard_ResetLayoutTip>
+  <UIRethemedColonistCard_ResetLayoutNothing>Nothing to reset: this is the kind's original layout.</UIRethemedColonistCard_ResetLayoutNothing>
+  <UIRethemedColonistCard_ResetLayoutConfirm>Put the original layout back for {0} cards? Your changes to it will be lost.</UIRethemedColonistCard_ResetLayoutConfirm>
+  <UIRethemedColonistCard_AddRow>Row</UIRethemedColonistCard_AddRow>
+  <UIRethemedColonistCard_AddRowTip>Add a row at the foot of the card, starting with a block you pick.</UIRethemedColonistCard_AddRowTip>
+  <UIRethemedColonistCard_AddSplitter>Splitter</UIRethemedColonistCard_AddSplitter>
+  <UIRethemedColonistCard_AddSplitterTip>Add a splitter at the foot of the card: a rule across it, with a title if you type one.</UIRethemedColonistCard_AddSplitterTip>
+  <UIRethemedColonistCard_LayoutHint>Rows run down the card, beside its picture where they start beside it. Each holds up to six blocks side by side; click a block to change it, its width, or move or remove it, drag it to another place or another row, and + to add one. Drag rows by their handle. Rows with nothing to show are left out. A row's buttons set its background (each block its own, one shared panel, or none) and its widths (fixed, or left aligned).</UIRethemedColonistCard_LayoutHint>
+  <UIRethemedColonistCard_RowBackgroundOwn>Background: each block its own</UIRethemedColonistCard_RowBackgroundOwn>
+  <UIRethemedColonistCard_RowBackgroundShared>Background: one shared panel</UIRethemedColonistCard_RowBackgroundShared>
+  <UIRethemedColonistCard_RowBackgroundNone>Background: none</UIRethemedColonistCard_RowBackgroundNone>
+  <UIRethemedColonistCard_RowBackgroundTip>Click to go round them: each block on a background of its own; the row's blocks on one shared panel, shared with the rows next to it that have one; or no background at all, straight on the card. Blocks without a background of their own have a faint line between them.</UIRethemedColonistCard_RowBackgroundTip>
+  <UIRethemedColonistCard_RowAlignFixed>Widths: fixed</UIRethemedColonistCard_RowAlignFixed>
+  <UIRethemedColonistCard_RowAlignLeft>Widths: left aligned</UIRethemedColonistCard_RowAlignLeft>
+  <UIRethemedColonistCard_RowAlignTip>Click to switch. Fixed: the blocks share the row by their widths (1x, 2x, 3x), so they line up with the rows above and below. Left aligned: each block only as wide as what it shows, from the left, the last taking the rest of the row; where they don't all fit, they share it as fixed.</UIRethemedColonistCard_RowAlignTip>
+  <UIRethemedColonistCard_LayoutEmpty>No rows. Add a row or a splitter above.</UIRethemedColonistCard_LayoutEmpty>
+  <UIRethemedColonistCard_DragRow>Drag to move this row</UIRethemedColonistCard_DragRow>
+  <UIRethemedColonistCard_RemoveRow>Remove this row</UIRethemedColonistCard_RemoveRow>
+  <UIRethemedColonistCard_MoveRowUp>Move up</UIRethemedColonistCard_MoveRowUp>
+  <UIRethemedColonistCard_MoveRowDown>Move down</UIRethemedColonistCard_MoveRowDown>
+  <UIRethemedColonistCard_SplitterNoTitle>no title</UIRethemedColonistCard_SplitterNoTitle>
+  <UIRethemedColonistCard_SplitterTip>The splitter's title, in the middle of its rule. Leave it empty for a plain rule.</UIRethemedColonistCard_SplitterTip>
+  <UIRethemedColonistCard_AddCell>Add a block to this row</UIRethemedColonistCard_AddCell>
+  <UIRethemedColonistCard_MissingBlock>Missing: {0}</UIRethemedColonistCard_MissingBlock>
+  <UIRethemedColonistCard_CellTip>Click for its options. Drag to move it.</UIRethemedColonistCard_CellTip>
+  <UIRethemedColonistCard_KindWidth>Card width</UIRethemedColonistCard_KindWidth>
+  <UIRethemedColonistCard_KindWidthFollows>{0} (follows Card width)</UIRethemedColonistCard_KindWidthFollows>
+  <UIRethemedColonistCard_KindWidthTip>How wide {0} cards are, from 70% to 130% of the card's usual width, whatever the "Card width" setting is ({1} now). Until you move it, they follow that setting. "Card scale" still draws them bigger or smaller from there.</UIRethemedColonistCard_KindWidthTip>
+  <UIRethemedColonistCard_KindWidthResetTip>Follow the "Card width" setting again ({0}).</UIRethemedColonistCard_KindWidthResetTip>
+  <UIRethemedColonistCard_KindWidthResetNothing>Nothing to reset: these cards follow the "Card width" setting.</UIRethemedColonistCard_KindWidthResetNothing>
+  <UIRethemedColonistCard_KindWidthResetConfirm>Make {0} cards as wide as the "Card width" setting ({1}) again? The width you set for them will be lost.</UIRethemedColonistCard_KindWidthResetConfirm>
+  <UIRethemedColonistCard_KindHeight>Card height</UIRethemedColonistCard_KindHeight>
+  <UIRethemedColonistCard_KindHeightFit>Fit</UIRethemedColonistCard_KindHeightFit>
+  <UIRethemedColonistCard_KindHeightTip>How tall {0} cards are, from {1} to {2}, before "Card scale". Until you move it they fit what's on them, as "Dynamic height sizing" says. Once it's set they keep that height whatever's on them: a list on them scrolls, and rows that still don't fit are cut short. They never take more than most of the screen.</UIRethemedColonistCard_KindHeightTip>
+  <UIRethemedColonistCard_KindHeightResetTip>Fit what's on them again.</UIRethemedColonistCard_KindHeightResetTip>
+  <UIRethemedColonistCard_KindHeightResetNothing>Nothing to reset: these cards fit what's on them.</UIRethemedColonistCard_KindHeightResetNothing>
+  <UIRethemedColonistCard_KindHeightResetConfirm>Let {0} cards fit what's on them again? The height you set for them will be lost.</UIRethemedColonistCard_KindHeightResetConfirm>
+  <UIRethemedColonistCard_ChangeBlock>Change block...</UIRethemedColonistCard_ChangeBlock>
+  <UIRethemedColonistCard_CellWidth>Width: {0}x</UIRethemedColonistCard_CellWidth>
+  <UIRethemedColonistCard_CellBackgroundOff>Turn its background off</UIRethemedColonistCard_CellBackgroundOff>
+  <UIRethemedColonistCard_CellBackgroundOn>Turn its background on</UIRethemedColonistCard_CellBackgroundOn>
+  <UIRethemedColonistCard_CellBackgroundByRow>Background: set by its row</UIRethemedColonistCard_CellBackgroundByRow>
+  <UIRethemedColonistCard_CellAlignLeft>Contents: left</UIRethemedColonistCard_CellAlignLeft>
+  <UIRethemedColonistCard_CellAlignCenter>Contents: centre</UIRethemedColonistCard_CellAlignCenter>
+  <UIRethemedColonistCard_CellAlignRight>Contents: right</UIRethemedColonistCard_CellAlignRight>
+  <UIRethemedColonistCard_MoveCellLeft>Move left</UIRethemedColonistCard_MoveCellLeft>
+  <UIRethemedColonistCard_MoveCellRight>Move right</UIRethemedColonistCard_MoveCellRight>
+  <UIRethemedColonistCard_RemoveCell>Remove</UIRethemedColonistCard_RemoveCell>
+  <UIRethemedColonistCard_Preview>Preview</UIRethemedColonistCard_Preview>
+  <UIRethemedColonistCard_PreviewNoGame>Load a game to see a preview here.</UIRethemedColonistCard_PreviewNoGame>
+  <UIRethemedColonistCard_PreviewNone>There's no {0} on the current map to preview. Select one in game to see it here.</UIRethemedColonistCard_PreviewNone>
+
+  <!-- Block picker -->
+  <UIRethemedColonistCard_PickerTitle>Choose a block</UIRethemedColonistCard_PickerTitle>
+  <UIRethemedColonistCard_PickerFor>For {0} cards</UIRethemedColonistCard_PickerFor>
+  <UIRethemedColonistCard_PickerAny>For any card</UIRethemedColonistCard_PickerAny>
+  <UIRethemedColonistCard_PickerStats>Stats</UIRethemedColonistCard_PickerStats>
+  <UIRethemedColonistCard_PickerRecords>Records (as the Bio tab keeps them)</UIRethemedColonistCard_PickerRecords>
+  <UIRethemedColonistCard_PickerStatsOf>Stats ({0} has these)</UIRethemedColonistCard_PickerStatsOf>
+
+  <!-- Blocks' values -->
+  <UIRethemedColonistCard_Blk_Mature>Mature</UIRethemedColonistCard_Blk_Mature>
+  <UIRethemedColonistCard_Blk_Ready>Ready</UIRethemedColonistCard_Blk_Ready>
+  <UIRethemedColonistCard_Blk_InjuriesTip>{0} wounds, {1} of them waiting to be tended
+{2} scars</UIRethemedColonistCard_Blk_InjuriesTip>
+  <UIRethemedColonistCard_Blk_NotGrowing>Not growing</UIRethemedColonistCard_Blk_NotGrowing>
+  <UIRethemedColonistCard_Blk_ColdFirst>Cold kills it first</UIRethemedColonistCard_Blk_ColdFirst>
+  <UIRethemedColonistCard_Blk_Blighted>Blighted</UIRethemedColonistCard_Blk_Blighted>
+  <UIRethemedColonistCard_Blk_YieldFrom>It can be harvested from {0} grown.</UIRethemedColonistCard_Blk_YieldFrom>
+  <UIRethemedColonistCard_Blk_YieldBlighted>A blighted plant yields nothing.</UIRethemedColonistCard_Blk_YieldBlighted>
+  <UIRethemedColonistCard_Blk_Dying>Dying</UIRethemedColonistCard_Blk_Dying>
+  <UIRethemedColonistCard_Blk_Leafless>Leafless</UIRethemedColonistCard_Blk_Leafless>
+  <UIRethemedColonistCard_Blk_Sowing>Sowing</UIRethemedColonistCard_Blk_Sowing>
+  <UIRethemedColonistCard_Blk_NotSowing>Not sowing</UIRethemedColonistCard_Blk_NotSowing>
+  <UIRethemedColonistCard_Blk_Cells>{0} cells</UIRethemedColonistCard_Blk_Cells>
+  <UIRethemedColonistCard_Blk_Fishing>Fishing</UIRethemedColonistCard_Blk_Fishing>
+  <UIRethemedColonistCard_Blk_FishingOff>Not allowed</UIRethemedColonistCard_Blk_FishingOff>
+  <UIRethemedColonistCard_Blk_Frozen>Frozen</UIRethemedColonistCard_Blk_Frozen>
+  <UIRethemedColonistCard_Blk_Paused>Paused</UIRethemedColonistCard_Blk_Paused>
+  <UIRethemedColonistCard_Blk_NoFish>No fish</UIRethemedColonistCard_Blk_NoFish>
+  <UIRethemedColonistCard_Blk_More>+{0} more</UIRethemedColonistCard_Blk_More>
+  <UIRethemedColonistCard_Blk_InfoTextPreview>The game's info text goes here</UIRethemedColonistCard_Blk_InfoTextPreview>
+  <UIRethemedColonistCard_Blk_Off>Off</UIRethemedColonistCard_Blk_Off>
+  <UIRethemedColonistCard_Blk_GridStored>{0} Wd stored</UIRethemedColonistCard_Blk_GridStored>
+  <UIRethemedColonistCard_Blk_DpsTip>{0} damage x {1} shots, every {2}s from aiming to cooling down. Misses aren't counted.</UIRethemedColonistCard_Blk_DpsTip>
+  <UIRethemedColonistCard_Blk_TimingTip>Aims for {0}s before firing, then cools down for {1}s.</UIRethemedColonistCard_Blk_TimingTip>
+  <UIRethemedColonistCard_Blk_Touch>Touch ({0} cells)</UIRethemedColonistCard_Blk_Touch>
+  <UIRethemedColonistCard_Blk_Short>Short ({0} cells)</UIRethemedColonistCard_Blk_Short>
+  <UIRethemedColonistCard_Blk_Medium>Medium ({0} cells)</UIRethemedColonistCard_Blk_Medium>
+  <UIRethemedColonistCard_Blk_Long>Long ({0} cells)</UIRethemedColonistCard_Blk_Long>
+  <UIRethemedColonistCard_Blk_RangeTouch>Touch</UIRethemedColonistCard_Blk_RangeTouch>
+  <UIRethemedColonistCard_Blk_RangeShort>Short</UIRethemedColonistCard_Blk_RangeShort>
+  <UIRethemedColonistCard_Blk_RangeMedium>Medium</UIRethemedColonistCard_Blk_RangeMedium>
+  <UIRethemedColonistCard_Blk_RangeLong>Long</UIRethemedColonistCard_Blk_RangeLong>
+  <UIRethemedColonistCard_Blk_Tainted>tainted</UIRethemedColonistCard_Blk_Tainted>
+  <UIRethemedColonistCard_Blk_Rotting>Rotting</UIRethemedColonistCard_Blk_Rotting>
+  <UIRethemedColonistCard_Blk_NotAddictive>Not addictive</UIRethemedColonistCard_Blk_NotAddictive>
+  <UIRethemedColonistCard_Blk_YourFaction>Yours</UIRethemedColonistCard_Blk_YourFaction>
+  <UIRethemedColonistCard_Blk_NaturalGoodwill>Natural goodwill: {0}</UIRethemedColonistCard_Blk_NaturalGoodwill>
+  <UIRethemedColonistCard_Blk_TemperatureRange>Through the year: {0} to {1}</UIRethemedColonistCard_Blk_TemperatureRange>
+  <UIRethemedColonistCard_Blk_Tiles>{0} tiles</UIRethemedColonistCard_Blk_Tiles>
+  <UIRethemedColonistCard_Blk_SelectFacility>Click to select it. Shift-click to add it to what's selected.</UIRethemedColonistCard_Blk_SelectFacility>
+  <UIRethemedColonistCard_Blk_NoBills>No bills</UIRethemedColonistCard_Blk_NoBills>
+  <UIRethemedColonistCard_Blk_Suspended>Suspended</UIRethemedColonistCard_Blk_Suspended>
+  <UIRethemedColonistCard_Blk_OpenBills>Click to open the Bills tab.</UIRethemedColonistCard_Blk_OpenBills>
+  <UIRethemedColonistCard_Blk_CloseBills>Click to close the Bills tab.</UIRethemedColonistCard_Blk_CloseBills>
+  <UIRethemedColonistCard_Blk_NoResearch>Nothing</UIRethemedColonistCard_Blk_NoResearch>
+  <UIRethemedColonistCard_Blk_NoResearchTip>Nothing is being researched, so the bench sits idle. Pick a project on the Research tab.</UIRethemedColonistCard_Blk_NoResearchTip>
+  <UIRethemedColonistCard_Blk_ResearchTip>{0} of {1} research points done</UIRethemedColonistCard_Blk_ResearchTip>
+  <UIRethemedColonistCard_Blk_OpenResearch>Click to open the Research tab.</UIRethemedColonistCard_Blk_OpenResearch>
+  <UIRethemedColonistCard_Blk_CloseResearch>Click to close the Research tab.</UIRethemedColonistCard_Blk_CloseResearch>
+  <UIRethemedColonistCard_Blk_Owner>Owner</UIRethemedColonistCard_Blk_Owner>
+  <UIRethemedColonistCard_Blk_Owners>Owners</UIRethemedColonistCard_Blk_Owners>
+  <UIRethemedColonistCard_Blk_NoOwner>No one</UIRethemedColonistCard_Blk_NoOwner>
+  <UIRethemedColonistCard_Blk_MedicalBed>Medical</UIRethemedColonistCard_Blk_MedicalBed>
+  <UIRethemedColonistCard_Blk_BedForColonists>Colonists</UIRethemedColonistCard_Blk_BedForColonists>
+  <UIRethemedColonistCard_Blk_BedForPrisoners>Prisoners</UIRethemedColonistCard_Blk_BedForPrisoners>
+  <UIRethemedColonistCard_Blk_BedForSlaves>Slaves</UIRethemedColonistCard_Blk_BedForSlaves>
+  <UIRethemedColonistCard_Blk_DeterioratingTip>At this rate it falls apart in {0}.</UIRethemedColonistCard_Blk_DeterioratingTip>
+  <UIRethemedColonistCard_Blk_DrillNothing>Nothing</UIRethemedColonistCard_Blk_DrillNothing>
+  <UIRethemedColonistCard_Blk_DrillLeft>{0} {1} left within the drill's reach.</UIRethemedColonistCard_Blk_DrillLeft>
+  <UIRethemedColonistCard_Blk_DrillRock>Nothing worth more is left within reach, so it brings up {0} for as long as it's drilled.</UIRethemedColonistCard_Blk_DrillRock>
+  <UIRethemedColonistCard_Blk_DrillPortion>Each portion brings up {0} {1}, times the driller's mining yield.</UIRethemedColonistCard_Blk_DrillPortion>
+  <UIRethemedColonistCard_Blk_DrillBusy>Being drilled now.</UIRethemedColonistCard_Blk_DrillBusy>
+  <UIRethemedColonistCard_Blk_DrillNoPower>It can't be drilled without power.</UIRethemedColonistCard_Blk_DrillNoPower>
+  <UIRethemedColonistCard_Blk_Apparel>Apparel</UIRethemedColonistCard_Blk_Apparel>
+  <UIRethemedColonistCard_Blk_Drugs>Drugs</UIRethemedColonistCard_Blk_Drugs>
+  <UIRethemedColonistCard_Blk_Food>Food</UIRethemedColonistCard_Blk_Food>
+  <UIRethemedColonistCard_Blk_ForcedCount>{0} forced</UIRethemedColonistCard_Blk_ForcedCount>
+  <UIRethemedColonistCard_Blk_ForcedTip>Forced to wear {0}.</UIRethemedColonistCard_Blk_ForcedTip>
+  <UIRethemedColonistCard_Blk_PickPolicy>Click to pick another policy.</UIRethemedColonistCard_Blk_PickPolicy>
+  <!-- Settings' option cards -->
+  <UIRethemedColonistCard_Settings_PartsCard>Themed parts</UIRethemedColonistCard_Settings_PartsCard>
+  <UIRethemedColonistCard_Settings_PartsSummary>{0} of {1}</UIRethemedColonistCard_Settings_PartsSummary>
+  <UIRethemedColonistCard_Settings_PartsHint>Which parts are themed. Untick one to use the game's own.</UIRethemedColonistCard_Settings_PartsHint>
+  <UIRethemedColonistCard_Settings_CardCard>Card size</UIRethemedColonistCard_Settings_CardCard>
+  <UIRethemedColonistCard_Settings_CardSummary>{0} wide, {1} scale</UIRethemedColonistCard_Settings_CardSummary>
+  <UIRethemedColonistCard_Settings_PawnsCard>Pawns</UIRethemedColonistCard_Settings_PawnsCard>
+  <UIRethemedColonistCard_PickKindTip>The kind of card being changed. Click to pick another.</UIRethemedColonistCard_PickKindTip>
+  <UIRethemedColonistCard_KindOff>off</UIRethemedColonistCard_KindOff>
+  <UIRethemedColonistCard_KindGroup>{0}...</UIRethemedColonistCard_KindGroup>
+  <UIRethemedColonistCard_SilverEach>{0} silver each, {1} of them.</UIRethemedColonistCard_SilverEach>
+</LanguageData>

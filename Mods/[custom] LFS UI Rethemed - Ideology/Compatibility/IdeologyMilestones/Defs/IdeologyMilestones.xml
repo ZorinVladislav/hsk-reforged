@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Cybranian - Ideology Milestones adds milestones as precepts of their own issue, and a
+    Milestones section to vanilla's precepts. The Precepts page shows them as a bubble of their
+    own, each in the icon the mod gives it. The editor gives them a tray of their own with a card
+    for adding one, as that section has an add button.
+  -->
+  <UIRethemed.Ideology.PreceptGroupDef>
+    <defName>UIRethemedIdeology_Group_IdeologyMilestones</defName>
+    <issue>Milestones</issue>
+    <preceptClass>IdeoMilestones.Precept_Milestone</preceptClass>
+    <labelKey>IdeoMilestones.Milestones</labelKey>
+    <addLabelKey>IdeoMilestones.Milestone</addLabelKey>
+    <order>1</order>
+    <description>The key events in its history, as Ideology Milestones adds them.</description>
+  </UIRethemed.Ideology.PreceptGroupDef>
+
+  <!-- Its only patch on vanilla's window draws that section, which the bubble above shows. -->
+  <UIRethemed.Ideology.TabFriendDef>
+    <defName>UIRethemedIdeology_Friend_IdeologyMilestones</defName>
+    <harmonyId>dimonsever000.ideologicalmilestones</harmonyId>
+  </UIRethemed.Ideology.TabFriendDef>
+</Defs>

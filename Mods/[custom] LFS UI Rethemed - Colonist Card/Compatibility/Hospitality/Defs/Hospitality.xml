@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Hospitality's guest beds, for the card's bed for block. This folder is loaded only while
+    Hospitality is active (LoadFolders.xml). A guest bed writes no "For colonist use" line of its own,
+    and to the game it's a colonists' bed, so without this the block would call it one.
+  -->
+
+  <UIRethemed.ColonistCard.BedUseDef>
+    <defName>Hospitality_GuestBed</defName>
+    <label>guests</label>
+    <bedClass>Hospitality.Building_GuestBed</bedClass>
+    <icon>user-plus</icon>
+    <color>ally</color>
+  </UIRethemed.ColonistCard.BedUseDef>
+</Defs>

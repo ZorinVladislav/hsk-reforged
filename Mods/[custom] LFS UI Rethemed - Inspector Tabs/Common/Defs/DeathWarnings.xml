@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The Health tab's death warnings: a red strip over or under the conditions while a pawn will die
+       of one of these if nothing changes, one strip a kind (an infection in each leg share one), in
+       this order. Each is a tick in the settings. One shows while the condition's course kills, from
+       its race against immunity, its own rate, or for what the world drives (toxic buildup, cold, heat,
+       hunger) how fast it has been rising, and while the game calls its stage life-threatening.
+       These are the game's conditions that kill; a mod's gets no strip unless a def names it.
+       Each strip's icon is in its condition's colour (the tab's own, under Death warnings in
+       UI Rethemed - Core's settings) with an effect moving around it: Spores, Clouds, Drops, Fall,
+       Embers, Frost, Sleep, Beat, Waves or Wind. <previewPart> is where the dev mode action that
+       tries them out puts the condition. -->
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Bleeding</defName>
+    <bleeding>true</bleeding>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Infection</defName>
+    <icon>virus</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnInfection</color>
+    <effect>Spores</effect>
+    <previewPart>Leg</previewPart>
+    <hediffs>
+      <li>WoundInfection</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Flu</defName>
+    <icon>virus</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnFlu</color>
+    <effect>Spores</effect>
+    <hediffs>
+      <li>Flu</li>
+      <li>Animal_Flu</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Plague</defName>
+    <icon>virus</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnPlague</color>
+    <effect>Spores</effect>
+    <hediffs>
+      <li>Plague</li>
+      <li>Animal_Plague</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Malaria</defName>
+    <icon>bug</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnMalaria</color>
+    <effect>Spores</effect>
+    <hediffs>
+      <li>Malaria</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_SleepingSickness</defName>
+    <icon>bed</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnSleepingSickness</color>
+    <effect>Sleep</effect>
+    <hediffs>
+      <li>SleepingSickness</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_LungRot</defName>
+    <icon>biohazard</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnLungRot</color>
+    <effect>Clouds</effect>
+    <previewPart>Lung</previewPart>
+    <hediffs>
+      <li>LungRot</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_BloodRot</defName>
+    <icon>drop</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnBloodRot</color>
+    <effect>Drops</effect>
+    <hediffs>
+      <li>BloodRot</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_InfantIllness</defName>
+    <icon>baby</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnInfantIllness</color>
+    <effect>Spores</effect>
+    <hediffs>
+      <li>InfantIllness</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_ToxicBuildup</defName>
+    <icon>biohazard</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnToxicBuildup</color>
+    <effect>Clouds</effect>
+    <hediffs>
+      <li>ToxicBuildup</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Malnutrition</defName>
+    <icon>bowl-food</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnMalnutrition</color>
+    <effect>Fall</effect>
+    <hediffs>
+      <li>Malnutrition</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Hypothermia</defName>
+    <icon>thermometer-cold</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnHypothermia</color>
+    <effect>Frost</effect>
+    <hediffs>
+      <li>Hypothermia</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_Heatstroke</defName>
+    <icon>thermometer-hot</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnHeatstroke</color>
+    <effect>Embers</effect>
+    <hediffs>
+      <li>Heatstroke</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_VacuumExposure</defName>
+    <icon>wind</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnVacuumExposure</color>
+    <effect>Wind</effect>
+    <hediffs>
+      <li>VacuumExposure</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_HeartAttack</defName>
+    <icon>heartbeat</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnHeartAttack</color>
+    <effect>Beat</effect>
+    <previewPart>Heart</previewPart>
+    <hediffs>
+      <li>HeartAttack</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_ArteryBlockage</defName>
+    <icon>heart</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnArteryBlockage</color>
+    <effect>Beat</effect>
+    <previewPart>Heart</previewPart>
+    <hediffs>
+      <li>HeartArteryBlockage</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_DrugOverdose</defName>
+    <icon>syringe</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnDrugOverdose</color>
+    <effect>Spores</effect>
+    <hediffs>
+      <li>DrugOverdose</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <!-- These two kill over weeks, so their strips wait until death is a quadrum away or their stage is
+       life-threatening: organ decay comes with age, and a gene's chemical dependency counts up the
+       whole time between doses. -->
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_OrganDecay</defName>
+    <icon>leaf</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnOrganDecay</color>
+    <effect>Fall</effect>
+    <previewPart>Kidney</previewPart>
+    <hediffs>
+      <li>OrganDecay</li>
+    </hediffs>
+    <withinDays>15</withinDays>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_ChemicalDependency</defName>
+    <icon>pill</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnChemicalDependency</color>
+    <effect>Waves</effect>
+    <hediffs>
+      <li>GeneticDrugNeed</li>
+    </hediffs>
+    <withinDays>15</withinDays>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+  <UIRethemed.InspectorTabs.DeathWarningDef>
+    <defName>UIRethemedInspectorTabs_Warning_ResurrectionPsychosis</defName>
+    <icon>brain</icon>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/warnResurrectionPsychosis</color>
+    <effect>Waves</effect>
+    <hediffs>
+      <li>ResurrectionPsychosis</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.DeathWarningDef>
+
+</Defs>

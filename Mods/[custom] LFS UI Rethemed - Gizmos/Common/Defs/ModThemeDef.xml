@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Gizmos' tab on UI Rethemed - Core's settings page. On it, players pick the colours a
+  gizmo stands on: its background and its outline, and an ability's, which the game draws apart from
+  the rest, and the colours of the marks over them and of the folders. No <coreColors>, so the
+  theme's own colours can be picked there too.
+
+  The faces, the casting glow, the status bars and the folders name a theme colour, so they follow
+  the palette until the player picks one: a gizmo is a button, so it starts as one (a card's face with
+  a gray outline), an ability's outline is blue, setting it apart as the game's own background does,
+  a plain bar is the theme's bar blue, and folders and clusters are a neutral gray. The marks that
+  say what the game says (its cooldown, heat and pain bonus, a toggle's tick and cross) are RRGGBB, the game's own
+  colours read from its code, so no palette changes what they mean (the style guide's §3). Psyfocus is
+  RRGGBB too, but purple rather than the game's gray teal (Jake's call), on its bar and its marks alike,
+  as is the glow rising over the heat bar (StatusBars.xml). A room's stats are in Core's own
+  colours, shared with every mod. The hold that starts edit mode is a gold
+  RRGGBB (Jake's call), so it stands apart from the theme's green.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedGizmos_Theme</defName>
+    <label>gizmos</label>
+    <description>The gizmos: the command buttons along the bottom of the screen for whatever is selected. Their background and outline, and an ability's.</description>
+    <mod>LazyFridayStudio.UIRethemed.Gizmos</mod>
+    <icon>squares-four</icon>
+    <order>25</order>
+    <colors>
+      <li>
+        <key>background</key>
+        <label>background</label>
+        <description>What a gizmo stands on.</description>
+        <group>Gizmos</group>
+        <color>Card</color>
+      </li>
+      <li>
+        <key>outline</key>
+        <label>outline</label>
+        <description>The line round a gizmo.</description>
+        <group>Gizmos</group>
+        <color>Gray</color>
+      </li>
+      <li>
+        <key>abilityBackground</key>
+        <label>background</label>
+        <description>What an ability's gizmo stands on, such as a psycast's.</description>
+        <group>Abilities</group>
+        <color>Card</color>
+      </li>
+      <li>
+        <key>abilityOutline</key>
+        <label>outline</label>
+        <description>The line round an ability's gizmo.</description>
+        <group>Abilities</group>
+        <color>Blue</color>
+      </li>
+      <li>
+        <key>doing</key>
+        <label>casting</label>
+        <description>The glow round an ability's gizmo while it's being cast or aimed, and the marks saying a ctrl click casts it with everyone.</description>
+        <group>Abilities</group>
+        <color>Green</color>
+      </li>
+      <li>
+        <key>cooldown</key>
+        <label>cooldown</label>
+        <description>The line filling round an ability's gizmo while it cools down. The game's cooldown green as it comes.</description>
+        <group>Abilities</group>
+        <color>09CB04</color>
+      </li>
+      <li>
+        <key>psyfocus</key>
+        <label>psyfocus</label>
+        <description>The caster's psyfocus, on its bar and in the line inside a psycast's gizmo.</description>
+        <group>Psycasts</group>
+        <color>8E5BD6</color>
+      </li>
+      <li>
+        <key>psyfocusCost</key>
+        <label>cost</label>
+        <description>The share of the psyfocus a psycast would use, and its cost tag.</description>
+        <group>Psycasts</group>
+        <color>C9A3FF</color>
+      </li>
+      <li>
+        <key>heat</key>
+        <label>heat</label>
+        <description>The heat a psycast would add, on the heat bar and the flame on its tag.</description>
+        <group>Psycasts</group>
+        <color>C7B8A8</color>
+      </li>
+      <li>
+        <key>shortfall</key>
+        <label>short</label>
+        <description>Not enough psyfocus, or too much heat.</description>
+        <group>Psycasts</group>
+        <color>BF3326</color>
+      </li>
+      <li>
+        <key>painBoost</key>
+        <label>pain bonus</label>
+        <description>How much faster pain makes heat fall, beside the psyfocus bar. The game's green as it comes.</description>
+        <group>Psycasts</group>
+        <color>33A659</color>
+      </li>
+      <li>
+        <key>toggleOn</key>
+        <label>on</label>
+        <description>A toggle's tick while it's on, and the ring round its gizmo.</description>
+        <group>Toggles</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>toggleOff</key>
+        <label>off</label>
+        <description>A toggle's tick while it's off.</description>
+        <group>Toggles</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>bar</key>
+        <label>bar</label>
+        <description>The bar on a status gizmo that the game fills in plain grey, such as a shield's energy. Bars with a colour of their own, as psyfocus has, keep it.</description>
+        <group>Status gizmos</group>
+        <color>Blue</color>
+      </li>
+      <li>
+        <key>heatGlow</key>
+        <label>heat glow</label>
+        <description>The glow rising over the heat bar.</description>
+        <group>Status gizmos</group>
+        <color>FF7A33</color>
+      </li>
+      <li>
+        <key>ammo</key>
+        <label>ammo</label>
+        <description>The rounds on a turret's ammo bar. Brass as it comes.</description>
+        <group>Status gizmos</group>
+        <color>C99A3E</color>
+      </li>
+      <li>
+        <key>folder</key>
+        <label>folder</label>
+        <description>A folder's card on the game's row, until a folder is given its own colour.</description>
+        <group>Folders</group>
+        <color>Gray</color>
+      </li>
+      <li>
+        <key>tray</key>
+        <label>tray</label>
+        <description>What an open folder's gizmos stand on, when every tray is one colour. Its opacity is in the mod's settings.</description>
+        <group>Folders</group>
+        <color>Gray</color>
+      </li>
+      <li>
+        <key>cluster</key>
+        <label>cluster</label>
+        <description>A cluster's card, until a cluster is given its own colour.</description>
+        <group>Folders</group>
+        <color>Gray</color>
+      </li>
+      <li>
+        <key>hold</key>
+        <label>hold</label>
+        <description>The line filling round a gizmo held for a second to start edit mode. Gold as it comes.</description>
+        <group>Edit mode</group>
+        <color>F0B429</color>
+      </li>
+    </colors>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

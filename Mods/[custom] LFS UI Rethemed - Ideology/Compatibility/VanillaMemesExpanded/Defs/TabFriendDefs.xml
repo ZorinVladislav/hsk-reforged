@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Vanilla Ideology Expanded - Memes and Structures patches DoMemes, DoStyles and DoPrecepts,
+    only to raise vanilla's own limits: more than 8 memes laid out smaller, more style slots in
+    edit mode, and its relic and building counts. The themed tab shows every meme and style an
+    ideoligion has. The themed editor takes its meme, ritual, relic and building limits from the game
+    code it patches, and its style limit from StyleLimitDefs.xml, so nothing it adds is lost.
+  -->
+  <UIRethemed.Ideology.TabFriendDef>
+    <defName>UIRethemedIdeology_Friend_VanillaMemesExpanded</defName>
+    <harmonyId>com.vanillamemesexpanded</harmonyId>
+  </UIRethemed.Ideology.TabFriendDef>
+</Defs>

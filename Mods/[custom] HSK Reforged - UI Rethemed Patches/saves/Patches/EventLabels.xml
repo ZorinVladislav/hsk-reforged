@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef/modExtensions/li[@Class="UIRethemed.Saves.EventSaveExtension"]/label[text()="recruited"]</xpath>
+    <value>
+      <label>вербовка</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef/modExtensions/li[@Class="UIRethemed.Saves.EventSaveExtension"]/label[text()="tamed"]</xpath>
+    <value>
+      <label>приручение</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef/modExtensions/li[@Class="UIRethemed.Saves.EventSaveExtension"]/label[text()="new lovers"]</xpath>
+    <value>
+      <label>новая пара</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef/modExtensions/li[@Class="UIRethemed.Saves.EventSaveExtension"]/label[text()="enslaved"]</xpath>
+    <value>
+      <label>порабощение</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/InteractionDef/modExtensions/li[@Class="UIRethemed.Saves.EventSaveExtension"]/label[text()="converted"]</xpath>
+    <value>
+      <label>смена идеолигии</label>
+    </value>
+  </Operation>
+</Patch>

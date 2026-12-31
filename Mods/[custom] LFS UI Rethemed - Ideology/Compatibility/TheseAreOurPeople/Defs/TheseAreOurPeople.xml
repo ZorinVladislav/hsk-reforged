@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    These Are Our People (asunib.TheseAreOurPeople) folds the People, Factions and Ideoligions tabs
+    into one: the Factions button opens its own Factions page, and each page has a row of tabs along
+    its top to the other two. On the Ideoligions page that row comes from a prefix on the game's
+    window, which the themed tab draws over, so there was no way back. It comes off while the themed
+    tab is on, and People and Factions buttons on the title bar beside Save turn to those pages, as
+    its own tabs do, in its own words. Its pages are left as it draws them. That prefix is its only
+    patch on the window, so it isn't warned about either.
+  -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedIdeology_TheseAreOurPeople_PageTabs</defName>
+    <harmonyId>asunib.TheseAreOurPeople</harmonyId>
+    <owner>UI Rethemed - Ideology</owner>
+    <what>the Ideoligions tab</what>
+    <setting>ideologyTab</setting>
+    <methods>
+      <li>RimWorld.MainTabWindow_Ideos:DoWindowContents</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+
+  <UIRethemed.Ideology.TabFriendDef>
+    <defName>UIRethemedIdeology_Friend_TheseAreOurPeople</defName>
+    <harmonyId>asunib.TheseAreOurPeople</harmonyId>
+  </UIRethemed.Ideology.TabFriendDef>
+
+  <!-- Laid out right to left from Save, so Factions comes first and reads after People. -->
+  <UIRethemed.Ideology.IdeoTabButtonDef>
+    <defName>UIRethemedIdeology_TheseAreOurPeople_Factions</defName>
+    <label>Factions</label>
+    <labelKey>TAOP_TabFactions</labelKey>
+    <description>Go to the Factions page: the factions on this world, their charters and how they stand with you.</description>
+    <mainButton>Factions</mainButton>
+    <icon>flag-banner</icon>
+    <labelShown>true</labelShown>
+    <order>1</order>
+  </UIRethemed.Ideology.IdeoTabButtonDef>
+
+  <UIRethemed.Ideology.IdeoTabButtonDef>
+    <defName>UIRethemedIdeology_TheseAreOurPeople_People</defName>
+    <label>People</label>
+    <labelKey>TAOP_TabPeople</labelKey>
+    <description>Go to the People page: the people your colony knows of, where they stand and what they'll do for you.</description>
+    <mainButton>TAOP_People</mainButton>
+    <icon>users</icon>
+    <labelShown>true</labelShown>
+    <order>2</order>
+  </UIRethemed.Ideology.IdeoTabButtonDef>
+</Defs>

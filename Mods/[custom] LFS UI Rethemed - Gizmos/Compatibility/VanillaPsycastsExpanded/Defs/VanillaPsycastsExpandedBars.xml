@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Vanilla Psycasts Expanded draws the psycaster's gizmo itself (its PsychicStatusGizmo) with its
+       own copies of the game's bar textures, so its heat and psyfocus get the same looks as the game's
+       (Common/Defs/StatusBars.xml). Loaded only while Vanilla Psycasts Expanded is (LoadFolders.xml). -->
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_VPE_PsyfocusBar</defName>
+    <textures>
+      <li>VanillaPsycastsExpanded.UI.PsychicStatusGizmo:PsyfocusBarTex</li>
+    </textures>
+    <litTextures>
+      <li>VanillaPsycastsExpanded.UI.PsychicStatusGizmo:PsyfocusBarHighlightTex</li>
+    </litTextures>
+    <color>psyfocus</color>
+    <lighten>0.15</lighten>
+    <look>UIRethemedCore_Mana</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_VPE_PsyfocusCost</defName>
+    <textures>
+      <li>VanillaPsycastsExpanded.UI.PsychicStatusGizmo:PsyfocusBarTexReduce</li>
+    </textures>
+    <color>psyfocusCost</color>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_VPE_HeatBar</defName>
+    <textures>
+      <li>VanillaPsycastsExpanded.UI.PsychicStatusGizmo:EntropyBarTex</li>
+    </textures>
+    <look>UIRethemedCore_Heat</look>
+    <glow>heatGlow</glow>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_VPE_HeatAdded</defName>
+    <textures>
+      <li>VanillaPsycastsExpanded.UI.PsychicStatusGizmo:EntropyBarTexAdd</li>
+    </textures>
+    <color>heat</color>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_VPE_HeatOverLimit</defName>
+    <textures>
+      <li>VanillaPsycastsExpanded.UI.PsychicStatusGizmo:OverLimitBarTex</li>
+    </textures>
+    <look>UIRethemedCore_Heat</look>
+    <glow>heatGlow</glow>
+    <strength>1.6</strength>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+</Defs>

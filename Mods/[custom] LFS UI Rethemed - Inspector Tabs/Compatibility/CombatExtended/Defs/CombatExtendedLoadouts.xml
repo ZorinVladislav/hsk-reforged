@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Each colonist's CE loadout shows at the top of the overview; clicking it picks another, as CE's
+        Assign tab column does. The menu also makes a loadout from what the colonist carries now (CE's
+        "Make loadout"), rearms to the loadout, lets go of everything held, and opens CE's loadout manager.
+        Everything runs through CE's own multiplayer wrappers, so a multiplayer game stays in sync.
+    -->
+    <UIRethemed.InspectorTabs.GearPolicyDef>
+        <defName>CombatExtended_Loadout</defName>
+        <label>loadout</label>
+        <mod>CETeam.CombatExtended</mod>
+        <current>CombatExtended.Utility_Loadouts.GetLoadout</current>
+        <choices>CombatExtended.LoadoutManager.Loadouts</choices>
+        <assign>CombatExtended.PawnColumnWorker_Loadout.SetLoadout</assign>
+        <choiceLabel>LabelCap</choiceLabel>
+        <menu>
+            <li>
+                <labelKey>CE_MakeLoadout</labelKey>
+                <action>CombatExtended.ITab_Inventory.SyncedAddLoadout</action>
+            </li>
+            <li>
+                <labelKey>CE_UpdateLoadoutNow</labelKey>
+                <action>CombatExtended.PawnColumnWorker_Loadout.UpdateLoadoutNow</action>
+                <spawnedOnly>true</spawnedOnly>
+            </li>
+            <li>
+                <label>stop holding everything</label>
+                <action>CombatExtended.PawnColumnWorker_Loadout.HoldTrackerClear</action>
+                <when>CombatExtended.Utility_HoldTracker.HoldTrackerAnythingHeld</when>
+            </li>
+            <li>
+                <labelKey>CE_ManageLoadouts</labelKey>
+                <action>CombatExtended.Dialog_ManageLoadouts</action>
+            </li>
+        </menu>
+    </UIRethemed.InspectorTabs.GearPolicyDef>
+
+    <!--
+        Items CE's hold tracker keeps (picked up on the player's orders) get a pin badge, and "forced"
+        after their name in the list view, as in CE's tab.
+    -->
+    <UIRethemed.InspectorTabs.GearStatusDef>
+        <defName>CombatExtended_Held</defName>
+        <label>held</label>
+        <description>Picked up on your orders, so it stays in the inventory even when the loadout doesn't ask for it. Stop holding it to let it go.</description>
+        <mod>CETeam.CombatExtended</mod>
+        <places>
+            <li>Inventory</li>
+        </places>
+        <when>CombatExtended.Utility_HoldTracker.HoldTrackerIsHeld</when>
+        <color>TextBlue</color>
+        <icon>UI/Icons/Pin</icon>
+        <suffixKey>ApparelForcedLower</suffixKey>
+    </UIRethemed.InspectorTabs.GearStatusDef>
+
+    <UIRethemed.InspectorTabs.GearActionDef>
+        <defName>CombatExtended_StopHolding</defName>
+        <labelKey>CE_HoldTrackerForget</labelKey>
+        <mod>CETeam.CombatExtended</mod>
+        <places>
+            <li>Inventory</li>
+        </places>
+        <when>CombatExtended.Utility_HoldTracker.HoldTrackerIsHeld</when>
+        <action>CombatExtended.ITab_Inventory.SyncedHoldTrackerForget</action>
+        <icon>UI/Icons/Pin</icon>
+    </UIRethemed.InspectorTabs.GearActionDef>
+</Defs>

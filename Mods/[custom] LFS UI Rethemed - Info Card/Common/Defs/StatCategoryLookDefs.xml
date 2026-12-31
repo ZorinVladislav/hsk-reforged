@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  How each of the game's stat categories looks in the info card's stats list: the icon on its
+  heading (one of UI Rethemed - Core's Phosphor icons) and its colour, one of the card's own
+  colours in its ModThemeDef, so players can pick it again on the card's tab in Core's settings.
+  Categories are named as text, so those of a DLC that isn't loaded are simply never met.
+
+  A mod gives its own categories a look with a def of its own, or patches one of these; a category
+  with no look is drawn in the "other" colour with the plain heading icon. <weights> marks a
+  category whose values are multipliers or offsets, coloured as weights are: yellow above, blue
+  below, faint at nothing.
+-->
+<Defs>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Basics</defName>
+    <categories>
+      <li>Basics</li>
+      <li>BasicsImportant</li>
+      <li>BasicsPawnImportant</li>
+      <li>BasicsNonPawnImportant</li>
+      <li>BasicsPawn</li>
+      <li>BasicsNonPawn</li>
+    </categories>
+    <icon>info</icon>
+    <colorKey>basics</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Source</defName>
+    <categories>
+      <li>Source</li>
+    </categories>
+    <icon>puzzle-piece</icon>
+    <colorKey>other</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Misc</defName>
+    <categories>
+      <li>PawnMisc</li>
+    </categories>
+    <icon>dots-three</icon>
+    <colorKey>other</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Combat -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Ranged</defName>
+    <categories>
+      <li>Weapon</li>
+      <li>Weapon_Ranged</li>
+    </categories>
+    <icon>crosshair</icon>
+    <colorKey>combat</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Melee</defName>
+    <categories>
+      <li>Weapon_Melee</li>
+    </categories>
+    <icon>sword</icon>
+    <colorKey>combat</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_PawnCombat</defName>
+    <categories>
+      <li>PawnCombat</li>
+    </categories>
+    <icon>hand-fist</icon>
+    <colorKey>combat</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Protection -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Apparel</defName>
+    <categories>
+      <li>Apparel</li>
+    </categories>
+    <icon>t-shirt</icon>
+    <colorKey>protection</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Resistances</defName>
+    <categories>
+      <li>PawnResistances</li>
+    </categories>
+    <icon>shield</icon>
+    <colorKey>protection</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Health -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Health</defName>
+    <categories>
+      <li>PawnHealth</li>
+    </categories>
+    <icon>first-aid</icon>
+    <colorKey>health</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Surgery</defName>
+    <categories>
+      <li>Surgery</li>
+    </categories>
+    <icon>first-aid-kit</icon>
+    <colorKey>health</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_CapacityEffects</defName>
+    <categories>
+      <li>CapacityEffects</li>
+    </categories>
+    <icon>heartbeat</icon>
+    <colorKey>health</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Implant</defName>
+    <categories>
+      <li>Implant</li>
+    </categories>
+    <icon>plug</icon>
+    <colorKey>health</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Food, social and work -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Food</defName>
+    <categories>
+      <li>PawnFood</li>
+    </categories>
+    <icon>fork-knife</icon>
+    <colorKey>food</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Social</defName>
+    <categories>
+      <li>PawnSocial</li>
+    </categories>
+    <icon>chats</icon>
+    <colorKey>social</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Work</defName>
+    <categories>
+      <li>PawnWork</li>
+    </categories>
+    <icon>hammer</icon>
+    <colorKey>work</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Nature -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Animals</defName>
+    <categories>
+      <li>Animals</li>
+    </categories>
+    <icon>paw-print</icon>
+    <colorKey>nature</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_AnimalProductivity</defName>
+    <categories>
+      <li>AnimalProductivity</li>
+    </categories>
+    <icon>egg</icon>
+    <colorKey>nature</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Terrain</defName>
+    <categories>
+      <li>Terrain</li>
+    </categories>
+    <icon>mountains</icon>
+    <colorKey>nature</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Genetics</defName>
+    <categories>
+      <li>Genetics</li>
+    </categories>
+    <icon>dna</icon>
+    <colorKey>nature</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Psychic -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Psyfocus</defName>
+    <categories>
+      <li>PawnPsyfocus</li>
+    </categories>
+    <icon>spiral</icon>
+    <colorKey>psychic</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Meditation</defName>
+    <categories>
+      <li>Meditation</li>
+    </categories>
+    <icon>flower-lotus</icon>
+    <colorKey>psychic</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Ability</defName>
+    <categories>
+      <li>Ability</li>
+    </categories>
+    <icon>magic-wand</icon>
+    <colorKey>psychic</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_PsychicRituals</defName>
+    <categories>
+      <li>PsychicRituals</li>
+    </categories>
+    <icon>ghost</icon>
+    <colorKey>psychic</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Drugs -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Drug</defName>
+    <categories>
+      <li>Drug</li>
+    </categories>
+    <icon>pill</icon>
+    <colorKey>drugs</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_DrugAddiction</defName>
+    <categories>
+      <li>DrugAddiction</li>
+    </categories>
+    <icon>syringe</icon>
+    <colorKey>drugs</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Serum</defName>
+    <categories>
+      <li>Serum</li>
+    </categories>
+    <icon>test-tube</icon>
+    <colorKey>drugs</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- Buildings and machines -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Building</defName>
+    <categories>
+      <li>Building</li>
+    </categories>
+    <icon>buildings</icon>
+    <colorKey>tech</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Mechanoid</defName>
+    <categories>
+      <li>Mechanoid</li>
+    </categories>
+    <icon>robot</icon>
+    <colorKey>tech</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Mechanitor</defName>
+    <categories>
+      <li>Mechanitor</li>
+    </categories>
+    <icon>radio</icon>
+    <colorKey>tech</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Containment</defName>
+    <categories>
+      <li>Containment</li>
+    </categories>
+    <icon>lock</icon>
+    <colorKey>tech</colorKey>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <!-- What it does to what it's made of or worn by: multipliers and offsets -->
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Equipped</defName>
+    <categories>
+      <li>EquippedStatOffsets</li>
+    </categories>
+    <icon>hand-grabbing</icon>
+    <colorKey>materials</colorKey>
+    <weights>true</weights>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+  <UIRethemed.InfoCard.StatCategoryLookDef>
+    <defName>UIRethemedInfoCard_Look_Stuff</defName>
+    <categories>
+      <li>StuffStatFactors</li>
+      <li>StuffStatOffsets</li>
+      <li>StuffOfEquipmentStatFactors</li>
+    </categories>
+    <icon>stack</icon>
+    <colorKey>materials</colorKey>
+    <weights>true</weights>
+  </UIRethemed.InfoCard.StatCategoryLookDef>
+
+</Defs>

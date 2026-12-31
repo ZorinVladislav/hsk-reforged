@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The groups a drug policy's table sorts its drugs into, each a heading that folds and sets its drugs
+  at once. Listed by <order>, lower first; a group with no drugs in it doesn't show.
+
+  Which drugs a group takes is read from what the game says of each drug, so a mod's drugs find their
+  group with no patch: <chemicals> (what it's addictive to), <ingestSounds> (how it's taken),
+  <drugCategories> (the game's Social, Hard or Medical) and <tradeTags>. Rules of different kinds must
+  all hold, and any one entry of a kind will do. <drugs> names drugs by defName that the group always
+  takes. A drug goes to the group that names it, else to the first group whose rules it meets, else to
+  the first <fallback> group whose rules it meets: the game's three kinds of drug catch whatever the
+  groups before them don't pick out, and Other drugs catches the rest.
+
+  Any mod can add a group or patch one here (the README, "Drug groups"). <icon> is one of UI Rethemed -
+  Core's Phosphor icons; <colorKey> is one of the mod's colours in ModThemeDef.xml, which players can
+  pick again in Core's settings.
+-->
+<Defs>
+
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_Alcohol</defName>
+    <label>alcohol</label>
+    <description>Beer, and anything else addictive as alcohol is, such as a mod's wines and spirits.</description>
+    <order>100</order>
+    <icon>beer-stein</icon>
+    <colorKey>drugAlcohol</colorKey>
+    <chemicals>
+      <li>Alcohol</li>
+    </chemicals>
+  </UIRethemed.Assign.DrugGroupDef>
+
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_Smokes</defName>
+    <label>smokes</label>
+    <description>Social drugs that are smoked, such as smokeleaf joints. Flake is smoked too, but it's a hard drug.</description>
+    <order>200</order>
+    <icon>cloud-fog</icon>
+    <colorKey>drugSmokes</colorKey>
+    <drugCategories>
+      <li>Social</li>
+    </drugCategories>
+    <ingestSounds>
+      <li>Ingest_Smoke</li>
+    </ingestSounds>
+  </UIRethemed.Assign.DrugGroupDef>
+
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_SocialDrugs</defName>
+    <label>social drugs</label>
+    <description>The game's other social drugs, such as psychite tea and ambrosia.</description>
+    <order>300</order>
+    <icon>mask-happy</icon>
+    <colorKey>drugSocial</colorKey>
+    <fallback>true</fallback>
+    <drugCategories>
+      <li>Social</li>
+    </drugCategories>
+  </UIRethemed.Assign.DrugGroupDef>
+
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_Stimulants</defName>
+    <label>stimulants</label>
+    <description>Drugs that keep colonists going: go-juice and wake-up.</description>
+    <order>400</order>
+    <icon>lightning</icon>
+    <colorKey>drugStimulants</colorKey>
+    <chemicals>
+      <li>GoJuice</li>
+      <li>WakeUp</li>
+    </chemicals>
+  </UIRethemed.Assign.DrugGroupDef>
+
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_HardDrugs</defName>
+    <label>hard drugs</label>
+    <description>The game's other hard drugs, such as flake and yayo.</description>
+    <order>500</order>
+    <icon>syringe</icon>
+    <colorKey>drugHard</colorKey>
+    <fallback>true</fallback>
+    <drugCategories>
+      <li>Hard</li>
+    </drugCategories>
+  </UIRethemed.Assign.DrugGroupDef>
+
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_MedicalDrugs</defName>
+    <label>medical drugs</label>
+    <description>The game's medical drugs, such as penoxycyline and luciferium.</description>
+    <order>600</order>
+    <icon>pill</icon>
+    <colorKey>drugMedical</colorKey>
+    <fallback>true</fallback>
+    <drugCategories>
+      <li>Medical</li>
+    </drugCategories>
+  </UIRethemed.Assign.DrugGroupDef>
+
+  <!-- Anomaly's serums are medical drugs to the game; their trade tag picks them out. -->
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_Serums</defName>
+    <label>serums</label>
+    <description>Serums, each taken once for what it does.</description>
+    <order>700</order>
+    <icon>test-tube</icon>
+    <colorKey>drugSerums</colorKey>
+    <tradeTags>
+      <li>Serum</li>
+    </tradeTags>
+  </UIRethemed.Assign.DrugGroupDef>
+
+  <UIRethemed.Assign.DrugGroupDef>
+    <defName>UIRethemedAssign_OtherDrugs</defName>
+    <label>other drugs</label>
+    <description>Every drug no other group takes.</description>
+    <order>1000</order>
+    <icon>flask</icon>
+    <colorKey>drugOther</colorKey>
+    <fallback>true</fallback>
+  </UIRethemed.Assign.DrugGroupDef>
+
+</Defs>

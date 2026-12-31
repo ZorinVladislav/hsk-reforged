@@ -1,0 +1,70 @@
+<loadFolders>
+    <v1.6>
+        <li>Common</li>
+        <li>Versions/1.6</li>
+        <li IfModActive="PeteTimesSix.SimpleSidearms">Compatibility/SimpleSidearms</li>
+        <li IfModActive="Dreadarm.SimpleSidearms">Compatibility/SimpleSidearmsReworked</li>
+        <li IfModActive="MemeGoddess.DualWield">Compatibility/DualWield</li>
+        <li IfModActive="vanillaexpanded.skills">Compatibility/VanillaSkillsExpanded</li>
+        <li IfModActive="sarg.alphaskills">Compatibility/AlphaSkills</li>
+        <li IfModActive="CETeam.CombatExtended">Compatibility/CombatExtended</li>
+        <li IfModActive="Memegoddess.SmartMedicine">Compatibility/SmartMedicine</li>
+        <li IfModActive="V1024.EBFramework">Compatibility/EliteBionicsFramework</li>
+        <li IfModActive="GT.Sam.HealthDisplay">Compatibility/HealthDisplay</li>
+        <li IfModActive="Andromeda.NiceHealthTab">Compatibility/NiceHealthTab</li>
+        <li IfModActive="Maux36.Rimbody">Compatibility/Rimbody</li>
+        <li IfModActive="ferny.RimbodyIntegrationPatch">Compatibility/RimbodyIntegrationPatch</li>
+        <li IfModActive="VanillaExpanded.VanillaAspirationsExpanded">Compatibility/VanillaAspirationsExpanded</li>
+        <li IfModActive="Superniquito.TraitIcons">Compatibility/TraitIcons</li>
+        <li IfModActive="cj.rimtalk">Compatibility/RimTalk</li>
+        <li IfModActive="TwoPenny.PortraitsOfTheRim">Compatibility/PortraitsOfTheRim</li>
+        <li IfModActive="Wiri.compositableloadouts">Compatibility/CompositableLoadouts</li>
+        <li IfModActive="kathanon.SurgeryMeds">Compatibility/SurgeryMeds</li>
+        <li IfModActive="astryl.ItemizationOverhaulCore">Compatibility/ItemizationOverhaul</li>
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Compatibility/VanillaExpandedFramework</li>
+        <li IfModActive="OskarPotocki.VFE.Empire">Compatibility/VanillaFactionsExpandedEmpire</li>
+        <li IfModActive="ferny.ProgressionEducation">Compatibility/ProgressionEducation</li>
+        <li IfModActive="ferny.TraumaAndIntegrity">Compatibility/TraumaAndIntegrity</li>
+        <li IfModActive="Maux36.Rimpsyche">Compatibility/Rimpsyche</li>
+        <li IfModActive="telardo.RomanceOnTheRim">Compatibility/RomanceOnTheRim</li>
+        <li IfModActive="astryl.Comforts">Compatibility/Comforts</li>
+        <li IfModActive="HCFirst.prisonerplacement">Compatibility/PrisonerPlacement</li>
+        <li IfModActive="ferny.PerspectiveShift">Compatibility/PerspectiveShift</li>
+        <li IfModActive="astryl.EverybodysDifferent">Compatibility/EverybodysDifferent</li>
+        <li IfModActive="GhostData.lifelessons">Compatibility/LifeLessons</li>
+    </v1.6>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="PeteTimesSix.SimpleSidearms">Compatibility/SimpleSidearms</li>
+        <li IfModActive="Dreadarm.SimpleSidearms">Compatibility/SimpleSidearmsReworked</li>
+        <li IfModActive="MemeGoddess.DualWield">Compatibility/DualWield</li>
+        <li IfModActive="vanillaexpanded.skills">Compatibility/VanillaSkillsExpanded</li>
+        <li IfModActive="sarg.alphaskills">Compatibility/AlphaSkills</li>
+        <li IfModActive="CETeam.CombatExtended">Compatibility/CombatExtended</li>
+        <li IfModActive="Memegoddess.SmartMedicine">Compatibility/SmartMedicine</li>
+        <li IfModActive="V1024.EBFramework">Compatibility/EliteBionicsFramework</li>
+        <li IfModActive="GT.Sam.HealthDisplay">Compatibility/HealthDisplay</li>
+        <li IfModActive="Andromeda.NiceHealthTab">Compatibility/NiceHealthTab</li>
+        <li IfModActive="Maux36.Rimbody">Compatibility/Rimbody</li>
+        <li IfModActive="ferny.RimbodyIntegrationPatch">Compatibility/RimbodyIntegrationPatch</li>
+        <li IfModActive="VanillaExpanded.VanillaAspirationsExpanded">Compatibility/VanillaAspirationsExpanded</li>
+        <li IfModActive="Superniquito.TraitIcons">Compatibility/TraitIcons</li>
+        <li IfModActive="cj.rimtalk">Compatibility/RimTalk</li>
+        <li IfModActive="TwoPenny.PortraitsOfTheRim">Compatibility/PortraitsOfTheRim</li>
+        <li IfModActive="Wiri.compositableloadouts">Compatibility/CompositableLoadouts</li>
+        <li IfModActive="kathanon.SurgeryMeds">Compatibility/SurgeryMeds</li>
+        <li IfModActive="astryl.ItemizationOverhaulCore">Compatibility/ItemizationOverhaul</li>
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Compatibility/VanillaExpandedFramework</li>
+        <li IfModActive="OskarPotocki.VFE.Empire">Compatibility/VanillaFactionsExpandedEmpire</li>
+        <li IfModActive="ferny.ProgressionEducation">Compatibility/ProgressionEducation</li>
+        <li IfModActive="ferny.TraumaAndIntegrity">Compatibility/TraumaAndIntegrity</li>
+        <li IfModActive="Maux36.Rimpsyche">Compatibility/Rimpsyche</li>
+        <li IfModActive="telardo.RomanceOnTheRim">Compatibility/RomanceOnTheRim</li>
+        <li IfModActive="astryl.Comforts">Compatibility/Comforts</li>
+        <li IfModActive="HCFirst.prisonerplacement">Compatibility/PrisonerPlacement</li>
+        <li IfModActive="ferny.PerspectiveShift">Compatibility/PerspectiveShift</li>
+        <li IfModActive="astryl.EverybodysDifferent">Compatibility/EverybodysDifferent</li>
+        <li IfModActive="GhostData.lifelessons">Compatibility/LifeLessons</li>
+    </v1.7>
+</loadFolders>

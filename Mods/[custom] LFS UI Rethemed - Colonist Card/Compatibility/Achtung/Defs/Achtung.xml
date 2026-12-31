@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Achtung! keeps a copy of each pawn's info text and hands it back for a while, so right
+       after a pawn changes what it's doing the copy still has the old activity. The card forgets
+       the copy before reading the text; Achtung's own "forced" line is still added. -->
+  <UIRethemed.ColonistCard.InspectCacheDef>
+    <defName>Achtung_InspectCache</defName>
+    <mod>brrainz.achtung</mod>
+    <cache>AchtungMod.Pawn_GetInspectString_Patch.cache</cache>
+  </UIRethemed.ColonistCard.InspectCacheDef>
+</Defs>

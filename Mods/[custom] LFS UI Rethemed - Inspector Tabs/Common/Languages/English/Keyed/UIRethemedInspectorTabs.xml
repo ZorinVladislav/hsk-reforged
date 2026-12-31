@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_ModName>UI Rethemed - Inspector Tabs</UIRethemedInspectorTabs_ModName>
+  <UIRethemedInspectorTabs_Settings_Tabs>Restyled tabs</UIRethemedInspectorTabs_Settings_Tabs>
+  <UIRethemedInspectorTabs_Settings_TabsHint>Untick a tab to use the vanilla one. A tab's own options only show while it's restyled.</UIRethemedInspectorTabs_Settings_TabsHint>
+  <UIRethemedInspectorTabs_Settings_TabsSummary>{0} of {1} restyled</UIRethemedInspectorTabs_Settings_TabsSummary>
+  <UIRethemedInspectorTabs_Settings_SizeSummary>{0}: {1} × {2}</UIRethemedInspectorTabs_Settings_SizeSummary>
+  <UIRethemedInspectorTabs_Settings_RowSummary>1 row</UIRethemedInspectorTabs_Settings_RowSummary>
+  <UIRethemedInspectorTabs_Settings_RowsSummary>{0} rows</UIRethemedInspectorTabs_Settings_RowsSummary>
+  <UIRethemedInspectorTabs_Settings_Columns>Other mods' columns</UIRethemedInspectorTabs_Settings_Columns>
+  <UIRethemedInspectorTabs_Settings_ColumnsHint>Columns other mods add beside a tab or under it. Untick one to leave it out.</UIRethemedInspectorTabs_Settings_ColumnsHint>
+  <UIRethemedInspectorTabs_Settings_ColumnsSummary>{0} of {1} shown</UIRethemedInspectorTabs_Settings_ColumnsSummary>
+  <UIRethemedInspectorTabs_Column_Goal>Goal</UIRethemedInspectorTabs_Column_Goal>
+  <UIRethemedInspectorTabs_Settings_ColumnTip>A column another mod adds to the {0} tab. Untick to leave it out, and the tab goes back to its usual size.</UIRethemedInspectorTabs_Settings_ColumnTip>
+  <UIRethemedInspectorTabs_Settings_ColumnPlace>Placed</UIRethemedInspectorTabs_Settings_ColumnPlace>
+  <UIRethemedInspectorTabs_Settings_ColumnPlaceTip>Where {0} goes: in a column beside the tab, with its bars standing up, or in a strip across the bottom of the tab under everything, with its bars lying across.</UIRethemedInspectorTabs_Settings_ColumnPlaceTip>
+  <UIRethemedInspectorTabs_Settings_ColumnBeside>Beside the tab</UIRethemedInspectorTabs_Settings_ColumnBeside>
+  <UIRethemedInspectorTabs_Settings_ColumnUnder>Under the tab</UIRethemedInspectorTabs_Settings_ColumnUnder>
+  <UIRethemedInspectorTabs_Settings_ColumnWidthTip>How wide {0} is beside the tab, from its usual width to twice that; the tab widens with it, never past the edge of the screen. A picture another mod draws in it, such as a body diagram, grows with it.</UIRethemedInspectorTabs_Settings_ColumnWidthTip>
+  <UIRethemedInspectorTabs_Card_Details>Details</UIRethemedInspectorTabs_Card_Details>
+  <UIRethemedInspectorTabs_Settings_LayerSlots>Slots for modded apparel layers</UIRethemedInspectorTabs_Settings_LayerSlots>
+  <UIRethemedInspectorTabs_Settings_LayerSlotsHint>Slots beside the paper doll for layers other mods add. Untick one to hide it.</UIRethemedInspectorTabs_Settings_LayerSlotsHint>
+  <UIRethemedInspectorTabs_Settings_LayerSlotsSummary>{0} of {1} extra slots</UIRethemedInspectorTabs_Settings_LayerSlotsSummary>
+  <UIRethemedInspectorTabs_Settings_LayerSlotTip>A slot beside the paper doll for an apparel layer another mod adds. Untick to hide it: anything worn on that layer moves to the slot it would have without the mod, or beside the doll if that's taken. The tab's own slots always show.</UIRethemedInspectorTabs_Settings_LayerSlotTip>
+  <UIRethemedInspectorTabs_Settings_NoLayerSlots>None of your mods add apparel layers, so there are no extra slots.</UIRethemedInspectorTabs_Settings_NoLayerSlots>
+  <UIRethemedInspectorTabs_Settings_Performance>Performance</UIRethemedInspectorTabs_Settings_Performance>
+  <UIRethemedInspectorTabs_Settings_TabRefresh>Tab updates</UIRethemedInspectorTabs_Settings_TabRefresh>
+  <UIRethemedInspectorTabs_Settings_TabRefreshTip>How often the open tab rebuilds what it shows: its lists, values and hover cards. Less often costs less each frame; anything you click in a tab still shows at once, and bars and animations stay smooth either way. Every frame is the most up to date and costs the most.</UIRethemedInspectorTabs_Settings_TabRefreshTip>
+  <UIRethemedInspectorTabs_TabRefresh_Live>Every frame</UIRethemedInspectorTabs_TabRefresh_Live>
+  <UIRethemedInspectorTabs_TabRefresh_Fast>4 times a second</UIRethemedInspectorTabs_TabRefresh_Fast>
+  <UIRethemedInspectorTabs_TabRefresh_Normal>Twice a second</UIRethemedInspectorTabs_TabRefresh_Normal>
+  <UIRethemedInspectorTabs_TabRefresh_Slow>Once a second</UIRethemedInspectorTabs_TabRefresh_Slow>
+  <UIRethemedInspectorTabs_Settings_DollSizeTip>How big the portrait, its slots and the overview beside them are, as a share of their usual size. They keep their shape, and the tab widens to fit them; the inventory's slots keep their size, so a wider tab fits more of them. On a screen too small for them, they grow only as far as there's room.</UIRethemedInspectorTabs_Settings_DollSizeTip>
+  <UIRethemedInspectorTabs_Settings_InventoryRows>Inventory rows</UIRethemedInspectorTabs_Settings_InventoryRows>
+  <UIRethemedInspectorTabs_Settings_InventoryRowsTip>How many rows of inventory slots the Gear tab shows under the portrait. The tab is as tall as they need; an inventory with more items than fit scrolls.</UIRethemedInspectorTabs_Settings_InventoryRowsTip>
+  <UIRethemedInspectorTabs_Settings_CardBars>Bars on hover cards</UIRethemedInspectorTabs_Settings_CardBars>
+  <UIRethemedInspectorTabs_Settings_CardBarsTip>Hover cards in the Gear tab show bars under their numbers, to compare at a glance. Untick for the numbers on their own.</UIRethemedInspectorTabs_Settings_CardBarsTip>
+  <UIRethemedInspectorTabs_Settings_TakeOffButton>Take off and drop buttons on slots</UIRethemedInspectorTabs_Settings_TakeOffButton>
+  <UIRethemedInspectorTabs_Settings_InteractiveInventory>Interactive inventory</UIRethemedInspectorTabs_Settings_InteractiveInventory>
+  <UIRethemedInspectorTabs_Settings_InteractiveInventoryTip>Pick items up on the Gear tab and put them where they go. Click an item to pick it up, or drag it, then click or let go where it goes. On the paper doll an item from the inventory is worn or equipped, and what it replaces goes into the inventory; on the inventory, worn or equipped gear is put away. On the map it's delivered to a blueprint or frame that needs it, stored in the stockpile or shelf it's put on, or put down on the tile. The colonist does each as a job. Escape or a right-click puts it back, and a right-click on an item opens its options. Off, a click on an item opens its options, as it always has.</UIRethemedInspectorTabs_Settings_InteractiveInventoryTip>
+  <UIRethemedInspectorTabs_Settings_InstantInteraction>Instant interaction</UIRethemedInspectorTabs_Settings_InstantInteraction>
+  <UIRethemedInspectorTabs_Settings_InstantInteractionTip>Gear moved with the interactive inventory goes on, comes off and is put away at once, with none of the time the game's own orders take. Put on the map, it's in the colonist's hands at once, and they still walk it to where it goes. In multiplayer, each player's own setting decides for what they move. Off, each takes as long as the game's orders do.</UIRethemedInspectorTabs_Settings_InstantInteractionTip>
+  <UIRethemedInspectorTabs_Settings_InstantPickup>Instant pickup</UIRethemedInspectorTabs_Settings_InstantPickup>
+  <UIRethemedInspectorTabs_Settings_InstantPickupTip>When you order a colonist to wear something or pick it up, from the map or an outfit stand, it's done the moment they reach it, with none of the time the game's own orders take. Equipping a weapon is already at once. Colonists changing their own clothes still take their time. In multiplayer, each player's own setting decides for what they order. Off, each takes as long as the game's orders do.</UIRethemedInspectorTabs_Settings_InstantPickupTip>
+  <UIRethemedInspectorTabs_Settings_TakeOffButtonTip>Show a small button in the corner of each slot with something in it. On an equipped slot, a colonist takes it off and drops it; on a corpse or prisoner, a colonist comes and strips that one item. On an inventory slot, the item is dropped, in one click.</UIRethemedInspectorTabs_Settings_TakeOffButtonTip>
+  <UIRethemedInspectorTabs_Settings_CompareWeapons>Compare gear</UIRethemedInspectorTabs_Settings_CompareWeapons>
+  <UIRethemedInspectorTabs_Settings_CompareWeaponsTip>Right-clicking another weapon or piece of apparel, in the Gear tab or on the map, offers comparing it with the weapon held or what it would replace, in a window of bars for both.</UIRethemedInspectorTabs_Settings_CompareWeaponsTip>
+  <UIRethemedInspectorTabs_Settings_Resistances>Resistances card</UIRethemedInspectorTabs_Settings_Resistances>
+  <UIRethemedInspectorTabs_Settings_SocialStats>Social stats card</UIRethemedInspectorTabs_Settings_SocialStats>
+  <UIRethemedInspectorTabs_Settings_ColouredMoods>Coloured moods</UIRethemedInspectorTabs_Settings_ColouredMoods>
+  <UIRethemedInspectorTabs_Settings_ColouredMoodsTip>Give each mood a colour of its own on the Needs tab, in place of red, yellow and green: purple for a mental break, then red, orange and yellow as it nears a break, and blue for neutral, green for content and pink for happy. Thoughts are coloured the same way by how strong they are.</UIRethemedInspectorTabs_Settings_ColouredMoodsTip>
+  <UIRethemedInspectorTabs_Settings_ResistancesTip>The overview shows toxic resistance, toxic environment resistance and psychic sensitivity as bars, split by what each item adds, for a pawn whose genes, traits or gear change them.</UIRethemedInspectorTabs_Settings_ResistancesTip>
+  <UIRethemedInspectorTabs_Settings_SkillLevels>Skill level card</UIRethemedInspectorTabs_Settings_SkillLevels>
+  <UIRethemedInspectorTabs_Settings_SkillLevelsTip>Hovering a skill, or a skill row another mod adds (such as an expertise), also shows a card beside its hover card: the level as a track, and for each thing the skill affects its value now, at the next level and how far along it is. Untick for the hover card only.</UIRethemedInspectorTabs_Settings_SkillLevelsTip>
+  <UIRethemedInspectorTabs_Settings_TraitDisplay>Traits and incapable work show</UIRethemedInspectorTabs_Settings_TraitDisplay>
+  <UIRethemedInspectorTabs_Settings_TraitDisplayTip>How each trait and each kind of work the pawn is incapable of shows on the Bio tab: its icon and name, its icon only (its name on hover), or its name only.</UIRethemedInspectorTabs_Settings_TraitDisplayTip>
+  <UIRethemedInspectorTabs_TraitDisplay_IconsAndNames>Icons and names</UIRethemedInspectorTabs_TraitDisplay_IconsAndNames>
+  <UIRethemedInspectorTabs_TraitDisplay_IconsOnly>Icons only</UIRethemedInspectorTabs_TraitDisplay_IconsOnly>
+  <UIRethemedInspectorTabs_TraitDisplay_NamesOnly>Names only</UIRethemedInspectorTabs_TraitDisplay_NamesOnly>
+  <UIRethemedInspectorTabs_Settings_BioColors>Colours on traits and backstories</UIRethemedInspectorTabs_Settings_BioColors>
+  <UIRethemedInspectorTabs_Settings_BioColorsTip>Each trait in its colour (green for what helps, red for what hurts, yellow for what cuts both ways), or a mod's where it gives one, and each backstory's icon outlined in green or red by whether it brings more gains or losses. Untick for them all in the slate gray.</UIRethemedInspectorTabs_Settings_BioColorsTip>
+  <UIRethemedInspectorTabs_Settings_ModBadges>Mods' badges</UIRethemedInspectorTabs_Settings_ModBadges>
+  <UIRethemedInspectorTabs_Settings_ModBadgesTip>Show the badge of the mod a trait or backstory comes from, where a mod gives one (Trait and Backstory Icons).</UIRethemedInspectorTabs_Settings_ModBadgesTip>
+  <UIRethemedInspectorTabs_Settings_NameplateTags>Nameplate tags</UIRethemedInspectorTabs_Settings_NameplateTags>
+  <UIRethemedInspectorTabs_Settings_NameplateTagsHint>Which tags the Bio tab's nameplate shows. The name and faction always show.</UIRethemedInspectorTabs_Settings_NameplateTagsHint>
+  <UIRethemedInspectorTabs_Nameplate_Title>Title</UIRethemedInspectorTabs_Nameplate_Title>
+  <UIRethemedInspectorTabs_Nameplate_Gender>Gender</UIRethemedInspectorTabs_Nameplate_Gender>
+  <UIRethemedInspectorTabs_Nameplate_Age>Age</UIRethemedInspectorTabs_Nameplate_Age>
+  <UIRethemedInspectorTabs_Nameplate_Xenotype>Xenotype</UIRethemedInspectorTabs_Nameplate_Xenotype>
+  <UIRethemedInspectorTabs_Nameplate_Ideoligion>Ideoligion</UIRethemedInspectorTabs_Nameplate_Ideoligion>
+  <UIRethemedInspectorTabs_Nameplate_Role>Ideoligion role</UIRethemedInspectorTabs_Nameplate_Role>
+  <UIRethemedInspectorTabs_Nameplate_Titles>Royal titles</UIRethemedInspectorTabs_Nameplate_Titles>
+  <UIRethemedInspectorTabs_Nameplate_Birthday>Next birthday</UIRethemedInspectorTabs_Nameplate_Birthday>
+  <UIRethemedInspectorTabs_Nameplate_Colony>Time with the colony</UIRethemedInspectorTabs_Nameplate_Colony>
+  <UIRethemedInspectorTabs_Nameplate_Kills>Kills</UIRethemedInspectorTabs_Nameplate_Kills>
+  <UIRethemedInspectorTabs_Nameplate_Quests>Quests</UIRethemedInspectorTabs_Nameplate_Quests>
+  <UIRethemedInspectorTabs_Nameplate_ModTags>Other mods' tags</UIRethemedInspectorTabs_Nameplate_ModTags>
+  <UIRethemedInspectorTabs_Settings_MedicineButtons>Medicine as a row of buttons</UIRethemedInspectorTabs_Settings_MedicineButtons>
+  <UIRethemedInspectorTabs_Settings_MedicineButtonsTip>The Health tab shows every care level as a button, with a gear for the colony's defaults. Untick for one slot that opens a menu. With more than six care levels (other mods' medicines) it's the menu either way.</UIRethemedInspectorTabs_Settings_MedicineButtonsTip>
+  <UIRethemedInspectorTabs_Settings_OperationsMenu>Add operations from a menu</UIRethemedInspectorTabs_Settings_OperationsMenu>
+  <UIRethemedInspectorTabs_Settings_OperationsMenuTip>The Health tab's Add operation button opens a menu at the mouse. Untick to pick operations from a list in the panel, with a search and filters by body part and mod.</UIRethemedInspectorTabs_Settings_OperationsMenuTip>
+  <UIRethemedInspectorTabs_Settings_ModdedMedicine>Modded medicine choices</UIRethemedInspectorTabs_Settings_ModdedMedicine>
+  <UIRethemedInspectorTabs_Settings_ModdedMedicineTip>The medicine menu also offers each medicine other mods add, as "(medicine) or worse", in order of potency between vanilla's choices. Untick for vanilla's choices only: patients set to a modded medicine go back to industrial-tech medicine or worse, or herbal medicine or worse for weaker medicine.</UIRethemedInspectorTabs_Settings_ModdedMedicineTip>
+  <UIRethemedInspectorTabs_Settings_TabSize>Tab size</UIRethemedInspectorTabs_Settings_TabSize>
+  <UIRethemedInspectorTabs_Settings_SizeOf>Tab</UIRethemedInspectorTabs_Settings_SizeOf>
+  <UIRethemedInspectorTabs_Settings_SizeOfTip>Which tab the sliders below resize. Each tab keeps its own size; the gear on a tab opens these settings with that tab picked.</UIRethemedInspectorTabs_Settings_SizeOfTip>
+  <UIRethemedInspectorTabs_Settings_WidthTip>How wide the tab is, as a share of its usual width, never wider than the screen. The extra room goes to the part of the tab that has the most to show, such as the skills, the list or the right-hand column.</UIRethemedInspectorTabs_Settings_WidthTip>
+  <UIRethemedInspectorTabs_Settings_HeightTip>How tall the tab is, as a share of its usual height. It never grows past the room above the inspect pane; shorter, its lists scroll.</UIRethemedInspectorTabs_Settings_HeightTip>
+  <UIRethemedInspectorTabs_Settings_WidthName>Width</UIRethemedInspectorTabs_Settings_WidthName>
+  <UIRethemedInspectorTabs_Settings_HeightName>Height</UIRethemedInspectorTabs_Settings_HeightName>
+  <UIRethemedInspectorTabs_Settings_DollSizeName>Paper doll size</UIRethemedInspectorTabs_Settings_DollSizeName>
+  <UIRethemedInspectorTabs_Settings_ResetSize>Reset size</UIRethemedInspectorTabs_Settings_ResetSize>
+  <UIRethemedInspectorTabs_Settings_ResetSizeTip>Puts the {0} tab back to its usual size.</UIRethemedInspectorTabs_Settings_ResetSizeTip>
+  <UIRethemedInspectorTabs_Settings_ResetSizeNothing>The tab is at its usual size already.</UIRethemedInspectorTabs_Settings_ResetSizeNothing>
+  <UIRethemedInspectorTabs_Settings_ResetSizeConfirm>Put the {0} tab back to its usual size? The width, height and paper doll size you set for it are lost.</UIRethemedInspectorTabs_Settings_ResetSizeConfirm>
+  <UIRethemedInspectorTabs_OpenSettings>Settings</UIRethemedInspectorTabs_OpenSettings>
+  <UIRethemedInspectorTabs_OpenSettingsTip>Resize this tab, and choose what the tabs show.</UIRethemedInspectorTabs_OpenSettingsTip>
+  <!-- Each themed tab as UI Rethemed - Core names it when it hits a problem ("{0} hit a problem and went back to the game's own"). -->
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Character>The themed Bio tab</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Character>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Gear>The themed Gear tab</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Gear>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Needs>The themed Needs tab</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Needs>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Health>The themed Health tab</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Health>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Social>The themed Social tab</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Social>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Training>The themed Training tab</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Training>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Prisoner>The themed Prisoner and Slave tabs</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Prisoner>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Log>The themed Log tab</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Log>
+  <UIRethemedInspectorTabs_TabPart_WITab_Terrain>The themed Terrain tab</UIRethemedInspectorTabs_TabPart_WITab_Terrain>
+  <UIRethemedInspectorTabs_TabPart_WITab_Planet>The themed Planet tab</UIRethemedInspectorTabs_TabPart_WITab_Planet>
+  <UIRethemedInspectorTabs_Menu_Search>Search</UIRethemedInspectorTabs_Menu_Search>
+  <UIRethemedInspectorTabs_Menu_Found>{0} found</UIRethemedInspectorTabs_Menu_Found>
+</LanguageData>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Plants' tab on UI Rethemed - Core's settings page. On it, players can give the plant
+  picker and the Harvests tab colours of their own for any of the theme's colours (no <coreColors>,
+  so all of them), pick the colours below, which the theme has none of, and give the title bars and
+  the card of the plant growing now a pattern of their own (the theme's until picked).
+
+  The colours below say something, so they're RRGGBB rather than following the palette: a problem
+  that stops a plant is red, a caution yellow and good news green under every palette, as the game's
+  messages are, and each kind of plant keeps its colour.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedPlants_Theme</defName>
+    <label>plants</label>
+    <description>The plant picker and the Harvests tab: their title bars, the cards of plants and crops, and their details.</description>
+    <mod>LazyFridayStudio.UIRethemed.Plants</mod>
+    <icon>plant</icon>
+    <order>96</order>
+    <colors>
+      <li>
+        <key>stop</key>
+        <label>won't grow</label>
+        <description>The outline of a plant that won't grow where it's being picked, or can't be sown at all: no cells it grows in, a cold that kills it, nobody with the skill. Also a fact in its details that stops it.</description>
+        <group>How it grows here</group>
+        <color>D9534F</color>
+      </li>
+      <li>
+        <key>caution</key>
+        <label>caution</label>
+        <description>The outline of a plant that's risky to pick: some cells it won't grow in, a cold that may kill some, a roof in a tree's way. Also a fact in its details that holds it back, such as poor soil.</description>
+        <group>How it grows here</group>
+        <color>D4A72C</color>
+      </li>
+      <li>
+        <key>good</key>
+        <label>good</label>
+        <description>A fact in a plant's details that's good news here: someone eats it, it feeds every colonist, the soil or the weather suits it. Also the basket on a Harvests card that can be harvested now, and its words and bar.</description>
+        <group>How it grows here</group>
+        <color>5CB85C</color>
+      </li>
+      <li>
+        <key>food</key>
+        <label>food</label>
+        <description>Plants grown for food people eat: their heading, the icon on their cards and the outline as the mouse passes.</description>
+        <group>Kinds</group>
+        <color>8FBF4F</color>
+      </li>
+      <li>
+        <key>animalFeed</key>
+        <label>animal feed</label>
+        <description>Plants grown to feed animals.</description>
+        <group>Kinds</group>
+        <color>C9A24A</color>
+      </li>
+      <li>
+        <key>medicine</key>
+        <label>medicine</label>
+        <description>Plants grown for medicine.</description>
+        <group>Kinds</group>
+        <color>D86C7E</color>
+      </li>
+      <li>
+        <key>drugs</key>
+        <label>drugs</label>
+        <description>Plants grown for drugs and what drugs and drinks are made from.</description>
+        <group>Kinds</group>
+        <color>9B72D9</color>
+      </li>
+      <li>
+        <key>materials</key>
+        <label>materials</label>
+        <description>Plants grown for a material, such as cloth.</description>
+        <group>Kinds</group>
+        <color>5FA8D3</color>
+      </li>
+      <li>
+        <key>decoration</key>
+        <label>decoration</label>
+        <description>Plants grown for how they look.</description>
+        <group>Kinds</group>
+        <color>E28CC3</color>
+      </li>
+      <li>
+        <key>trees</key>
+        <label>trees</label>
+        <description>Trees.</description>
+        <group>Kinds</group>
+        <color>4F9A55</color>
+      </li>
+      <li>
+        <key>other</key>
+        <label>other</label>
+        <description>Plants for anything else.</description>
+        <group>Kinds</group>
+        <color>9AA3AB</color>
+      </li>
+      <li>
+        <key>wild</key>
+        <label>wild plants</label>
+        <description>The Harvests tab's wild plants: the button that shows them, lit while they show, and the badge on their cards.</description>
+        <group>Kinds</group>
+        <color>4DB6AC</color>
+      </li>
+    </colors>
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the plant picker's title bar.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>growing</key>
+        <label>growing now</label>
+        <description>The pattern playing behind the plant that's growing now.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>harvestsTitleBar</key>
+        <label>Harvests title bar</label>
+        <description>The pattern on the Harvests tab's title bar.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

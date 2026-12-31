@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Food"]/plants</xpath>
+    <value>
+      <li>Plantbean</li>
+      <li>PlantTomato</li>
+      <li>PlantCarrot</li>
+      <li>Plant_Mushroom</li>
+      <li>Plant_Watermelon</li>
+      <li>Plant_Sugarcane</li>
+      <li>Plantwheat</li>
+      <li>Plant_Coffee</li>
+      <li>Plant_Tea</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Materials"]/plants</xpath>
+    <value>
+      <li>Plant_Flax</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Drugs"]/plants</xpath>
+    <value>
+      <li>Plant_Tobacco</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+    <value>
+      <li>Plant_TreeHevea</li>
+      <li>Plant_TreeApple</li>
+      <li>Plant_TreeBanana</li>
+      <li>Plant_TreeOrange</li>
+      <li>Plant_TreePeach</li>
+      <li>Plant_TreeGrape</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Medicine"]/plants</xpath>
+    <value>
+      <li>Plant_Aloe</li>
+      <li>Plant_NeutroFlower</li>
+    </value>
+  </Operation>
+</Patch>

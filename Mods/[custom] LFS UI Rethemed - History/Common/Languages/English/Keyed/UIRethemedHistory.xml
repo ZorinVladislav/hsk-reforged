@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedHistory_ModName>UI Rethemed - History</UIRethemedHistory_ModName>
+  <UIRethemedHistory_TabPart>The History tab</UIRethemedHistory_TabPart>
+
+  <!-- Settings -->
+  <UIRethemedHistory_Settings_HistoryTab>History tab</UIRethemedHistory_Settings_HistoryTab>
+  <UIRethemedHistory_Settings_HistoryTabTip>Replaces the History tab with a bigger themed window: graphs you can zoom into, a breakdown of where your wealth is, the archive with filters and a preview, and statistics with a hall of fame and the colony's milestones. Untick to get vanilla's window back.</UIRethemedHistory_Settings_HistoryTabTip>
+  <UIRethemedHistory_Settings_GraphEvents>Milestones on the graphs</UIRethemedHistory_Settings_GraphEvents>
+  <UIRethemedHistory_Settings_GraphEventsTip>Marks the colony's milestones (the first raid, a colonist's death, a ship launched, ...) as small flags along the foot of the graphs. Hover a flag to see what happened.</UIRethemedHistory_Settings_GraphEventsTip>
+  <UIRethemedHistory_Settings_Graphs>Graphs</UIRethemedHistory_Settings_Graphs>
+  <UIRethemedHistory_Settings_MilestonesShown>Milestones shown</UIRethemedHistory_Settings_MilestonesShown>
+  <UIRethemedHistory_Settings_MilestonesHidden>Milestones hidden</UIRethemedHistory_Settings_MilestonesHidden>
+
+  <!-- Title bar -->
+  <UIRethemedHistory_Title>History</UIRethemedHistory_Title>
+  <UIRethemedHistory_Page_Graphs>Graphs</UIRethemedHistory_Page_Graphs>
+  <UIRethemedHistory_Page_GraphsTip>How the colony's wealth, population and mood have changed over time, and any graph a mod adds.</UIRethemedHistory_Page_GraphsTip>
+  <UIRethemedHistory_Page_Wealth>Wealth</UIRethemedHistory_Page_Wealth>
+  <UIRethemedHistory_Page_WealthTip>Where this map's wealth is, thing by thing, and how much of it the storyteller counts towards raids.</UIRethemedHistory_Page_WealthTip>
+  <UIRethemedHistory_Page_Archive>Archive</UIRethemedHistory_Page_Archive>
+  <UIRethemedHistory_Page_ArchiveTip>Every letter and message the colony has had, to search, filter, pin and read again.</UIRethemedHistory_Page_ArchiveTip>
+  <UIRethemedHistory_Page_Combat>Combat</UIRethemedHistory_Page_Combat>
+  <UIRethemedHistory_Page_CombatTip>Every threat the colony has faced, your colony against theirs, each with a report: who won, the MVP, kills, damage, injuries and wealth lost.</UIRethemedHistory_Page_CombatTip>
+  <UIRethemedHistory_Page_Statistics>Statistics</UIRethemedHistory_Page_Statistics>
+  <UIRethemedHistory_Page_StatisticsTip>The colony in numbers, the colonists leading every record, and the colony's milestones.</UIRethemedHistory_Page_StatisticsTip>
+  <UIRethemedHistory_Page_Work>Work</UIRethemedHistory_Page_Work>
+  <UIRethemedHistory_Page_WorkTip>How each colonist spends their time, hour by hour: the work they do, their sleep, recreation, meals and idle time, for a day, a week, a quadrum or a year.</UIRethemedHistory_Page_WorkTip>
+  <UIRethemedHistory_ModPageTip>A page another mod adds to the History tab. It opens in vanilla's window; click "Back to themed view" at its top right to come back.</UIRethemedHistory_ModPageTip>
+  <UIRethemedHistory_BackToThemed>Back to themed view</UIRethemedHistory_BackToThemed>
+  <UIRethemedHistory_Sum_Wealth>Colony wealth</UIRethemedHistory_Sum_Wealth>
+  <UIRethemedHistory_Sum_WealthTip>The wealth of all your home maps: {0}.\n\nChange over the last 30 days: {1}.</UIRethemedHistory_Sum_WealthTip>
+  <UIRethemedHistory_Sum_RaidPoints>Raid points</UIRethemedHistory_Sum_RaidPoints>
+  <UIRethemedHistory_Sum_RaidPointsTip>How strong a raid the storyteller would send at this map right now, from its wealth, colonists and animals, scaled by the difficulty. The bigger, the tougher the raid. The game stops this figure at 10,000, but a raid can still go past it: a storyteller that rolls each threat can add up to half as much again, and quests and other events can multiply it.</UIRethemedHistory_Sum_RaidPointsTip>
+  <UIRethemedHistory_Sum_Colonists>Colonists</UIRethemedHistory_Sum_Colonists>
+  <UIRethemedHistory_Sum_ColonistsTip>Free colonists alive, on every map and travelling.</UIRethemedHistory_Sum_ColonistsTip>
+  <UIRethemedHistory_Sum_Days>Days survived</UIRethemedHistory_Sum_Days>
+  <UIRethemedHistory_Sum_DaysTip>Days since the colony arrived.</UIRethemedHistory_Sum_DaysTip>
+
+  <!-- Shared -->
+  <UIRethemedHistory_Silver>{0} silver</UIRethemedHistory_Silver>
+  <UIRethemedHistory_SearchFound>{0} found</UIRethemedHistory_SearchFound>
+  <UIRethemedHistory_NothingFound>Nothing matches.</UIRethemedHistory_NothingFound>
+  <UIRethemedHistory_Filters>Filters</UIRethemedHistory_Filters>
+  <UIRethemedHistory_Reset>Reset</UIRethemedHistory_Reset>
+  <UIRethemedHistory_ResetTip>Clear the search and every filter.</UIRethemedHistory_ResetTip>
+  <UIRethemedHistory_FoldedOpen>{0} Click to open.</UIRethemedHistory_FoldedOpen>
+
+  <!-- Graphs -->
+  <UIRethemedHistory_Graphs>Graphs</UIRethemedHistory_Graphs>
+  <UIRethemedHistory_NoGraphs>The game hasn't recorded any graphs yet.</UIRethemedHistory_NoGraphs>
+  <UIRethemedHistory_GraphRowTip>Click to show this graph.</UIRethemedHistory_GraphRowTip>
+  <UIRethemedHistory_Range>Days shown</UIRethemedHistory_Range>
+  <UIRethemedHistory_RangeTip>How far back the graph goes. You can also drag across the graph to zoom into those days, and right-click it to zoom back out.</UIRethemedHistory_RangeTip>
+  <UIRethemedHistory_Range30>30 days</UIRethemedHistory_Range30>
+  <UIRethemedHistory_Range100>100 days</UIRethemedHistory_Range100>
+  <UIRethemedHistory_Range300>300 days</UIRethemedHistory_Range300>
+  <UIRethemedHistory_ResetZoom>Days {0} to {1}: zoom out</UIRethemedHistory_ResetZoom>
+  <UIRethemedHistory_ResetZoomTip>Show every day again. Right-clicking the graph does the same.</UIRethemedHistory_ResetZoomTip>
+  <UIRethemedHistory_Events>Milestones</UIRethemedHistory_Events>
+  <UIRethemedHistory_EventsTip>Marks the colony's milestones as flags along the foot of the graph. Hover a flag to see what happened.</UIRethemedHistory_EventsTip>
+  <UIRethemedHistory_LineHideTip>Click to hide this line.</UIRethemedHistory_LineHideTip>
+  <UIRethemedHistory_LineShowTip>Hidden. Click to show this line again.</UIRethemedHistory_LineShowTip>
+  <UIRethemedHistory_DayN>Day {0}</UIRethemedHistory_DayN>
+  <UIRethemedHistory_Col_Line>Days {0} to {1}</UIRethemedHistory_Col_Line>
+  <UIRethemedHistory_Col_Start>Start</UIRethemedHistory_Col_Start>
+  <UIRethemedHistory_Col_End>End</UIRethemedHistory_Col_End>
+  <UIRethemedHistory_Col_Low>Lowest</UIRethemedHistory_Col_Low>
+  <UIRethemedHistory_Col_High>Highest</UIRethemedHistory_Col_High>
+  <UIRethemedHistory_Col_Change>Change</UIRethemedHistory_Col_Change>
+  <UIRethemedHistory_IdeoligionsGraph>ideoligions</UIRethemedHistory_IdeoligionsGraph>
+  <UIRethemedHistory_IdeoligionsGraphDesc>How many of your colonists, prisoners and slaves follow each ideoligion, wherever they are, a line each in its colour. Hover a day to see each one's split. Counted from when the mod was added; an ideoligion's line starts once it's been counted.</UIRethemedHistory_IdeoligionsGraphDesc>
+  <UIRethemedHistory_IdeoSplit>{0} colonists, {1} prisoners, {2} slaves</UIRethemedHistory_IdeoSplit>
+  <UIRethemedHistory_RelationsGraph>relations</UIRethemedHistory_RelationsGraph>
+  <UIRethemedHistory_RelationsGraphDesc>Each faction's goodwill with your colony, from -100 to 100, a line each in its colour. Hover a day to see whether they were hostile, neutral or allied. Hidden factions aren't shown, nor are permanent enemies such as mechanoids, whose goodwill never moves. Counted from when the mod was added.</UIRethemedHistory_RelationsGraphDesc>
+
+  <!-- Wealth -->
+  <UIRethemedHistory_NoHomeMap>There's no home map to count the wealth of.</UIRethemedHistory_NoHomeMap>
+  <UIRethemedHistory_PickMapTip>Show this map's wealth.</UIRethemedHistory_PickMapTip>
+  <UIRethemedHistory_TotalWealth>Wealth on this map</UIRethemedHistory_TotalWealth>
+  <UIRethemedHistory_RaidWealth>Wealth as raids weigh it</UIRethemedHistory_RaidWealth>
+  <UIRethemedHistory_Kind_Items>Items</UIRethemedHistory_Kind_Items>
+  <UIRethemedHistory_Kind_ItemsTip>Everything that can be carried: in stockpiles and shelves, in containers, and carried or worn by your people. Not what's under fog.</UIRethemedHistory_Kind_ItemsTip>
+  <UIRethemedHistory_Kind_Buildings>Buildings</UIRethemedHistory_Kind_Buildings>
+  <UIRethemedHistory_Kind_BuildingsTip>Your buildings, valued at full health. Raids count them at half.</UIRethemedHistory_Kind_BuildingsTip>
+  <UIRethemedHistory_Kind_Floors>Floors</UIRethemedHistory_Kind_Floors>
+  <UIRethemedHistory_Kind_FloorsTip>Built floors and foundations. The game counts them with the buildings, and raids at half.</UIRethemedHistory_Kind_FloorsTip>
+  <UIRethemedHistory_Kind_Creatures>Creatures</UIRethemedHistory_Kind_Creatures>
+  <UIRethemedHistory_Kind_CreaturesTip>Your colonists, slaves (at three quarters), animals and mechs.</UIRethemedHistory_Kind_CreaturesTip>
+  <UIRethemedHistory_KindHideTip>Click to leave these out of this page.</UIRethemedHistory_KindHideTip>
+  <UIRethemedHistory_KindShowTip>Left out. Click to show these again.</UIRethemedHistory_KindShowTip>
+  <UIRethemedHistory_WealthFoldedKinds>Showing {0} of the {1} kinds of wealth.</UIRethemedHistory_WealthFoldedKinds>
+  <UIRethemedHistory_WealthFoldedRaid>Weighed as raids weigh it.</UIRethemedHistory_WealthFoldedRaid>
+  <UIRethemedHistory_CountedAgo>Counted {0} ago</UIRethemedHistory_CountedAgo>
+  <UIRethemedHistory_MatchesGame>Matches the game's {0}</UIRethemedHistory_MatchesGame>
+  <UIRethemedHistory_GameCount>The game counts {0}</UIRethemedHistory_GameCount>
+  <UIRethemedHistory_GameCountTitle>The game's own count</UIRethemedHistory_GameCountTitle>
+  <UIRethemedHistory_MatchesGameTip>This breakdown comes to the same as the game's own count of this map ({0}), so it's the wealth raids and the wealth graph see.</UIRethemedHistory_MatchesGameTip>
+  <UIRethemedHistory_GameCountTip>The game's own count of this map is {0}. They can differ when another mod changes how the game counts wealth.</UIRethemedHistory_GameCountTip>
+  <UIRethemedHistory_RaidView>Weigh as raids do</UIRethemedHistory_RaidView>
+  <UIRethemedHistory_RaidViewTip>Shows the wealth as the storyteller weighs it when choosing how big a raid to send: buildings and floors count half, everything else in full. See what really draws the raids.</UIRethemedHistory_RaidViewTip>
+  <UIRethemedHistory_StorytellerWealth>Wealth the storyteller sees</UIRethemedHistory_StorytellerWealth>
+  <UIRethemedHistory_StorytellerWealthTip>The wealth the storyteller uses for this map's raids: items and creatures in full, buildings and floors at half.</UIRethemedHistory_StorytellerWealthTip>
+  <UIRethemedHistory_StorytellerWealthFixedTip>You play with fixed wealth mode, so the storyteller ignores your wealth and goes by the colony's age instead.</UIRethemedHistory_StorytellerWealthFixedTip>
+  <UIRethemedHistory_Recount>Count again</UIRethemedHistory_Recount>
+  <UIRethemedHistory_RecountTip>The wealth is counted when the tab opens. Count it again now.</UIRethemedHistory_RecountTip>
+  <UIRethemedHistory_WhereItIs>Wealth by category</UIRethemedHistory_WhereItIs>
+  <UIRethemedHistory_WhereItIsIn>Wealth in {0}</UIRethemedHistory_WhereItIsIn>
+  <UIRethemedHistory_AllWealth>All</UIRethemedHistory_AllWealth>
+  <UIRethemedHistory_NoWealth>Nothing to show.</UIRethemedHistory_NoWealth>
+  <UIRethemedHistory_MoreTiles>{0} more</UIRethemedHistory_MoreTiles>
+  <UIRethemedHistory_MoreTilesTip>The smallest, put together. They're all in the list below.</UIRethemedHistory_MoreTilesTip>
+  <UIRethemedHistory_MoreTilesOthers>...and {0} more.</UIRethemedHistory_MoreTilesOthers>
+  <UIRethemedHistory_TileTip>{0}, {1} of what's shown.\n\n{2}</UIRethemedHistory_TileTip>
+  <UIRethemedHistory_TileOpenTip>Click to open it and see what's in it.</UIRethemedHistory_TileOpenTip>
+  <UIRethemedHistory_TilePickTip>Click to pick it in the list below.</UIRethemedHistory_TilePickTip>
+  <UIRethemedHistory_Breakdown>Breakdown</UIRethemedHistory_Breakdown>
+  <UIRethemedHistory_WealthSearchHint>Search things, materials, categories...</UIRethemedHistory_WealthSearchHint>
+  <UIRethemedHistory_Sort>Sort by</UIRethemedHistory_Sort>
+  <UIRethemedHistory_SortTip>How the things in each category are ordered.</UIRethemedHistory_SortTip>
+  <UIRethemedHistory_Sort_Value>Value</UIRethemedHistory_Sort_Value>
+  <UIRethemedHistory_Sort_Count>Count</UIRethemedHistory_Sort_Count>
+  <UIRethemedHistory_Sort_Name>Name</UIRethemedHistory_Sort_Name>
+  <UIRethemedHistory_Col_Share>Share</UIRethemedHistory_Col_Share>
+  <UIRethemedHistory_FindColumnTip>The crosshair in a row finds those things on the map.</UIRethemedHistory_FindColumnTip>
+  <UIRethemedHistory_Col_Record>Record</UIRethemedHistory_Col_Record>
+  <UIRethemedHistory_Col_RecordTip>Every record your colonists keep, a mod's too.</UIRethemedHistory_Col_RecordTip>
+  <UIRethemedHistory_Col_Leader>Leader</UIRethemedHistory_Col_Leader>
+  <UIRethemedHistory_Col_LeaderTip>The colonist with the most. Click a row to look at them.</UIRethemedHistory_Col_LeaderTip>
+  <UIRethemedHistory_Col_Best>Best</UIRethemedHistory_Col_Best>
+  <UIRethemedHistory_Col_BestTip>The leader's number.</UIRethemedHistory_Col_BestTip>
+  <UIRethemedHistory_Col_TotalTip>Every colonist's added together.</UIRethemedHistory_Col_TotalTip>
+  <UIRethemedHistory_GroupRowTip>{0}: {1} kinds of thing. Click to fold or unfold.</UIRethemedHistory_GroupRowTip>
+  <UIRethemedHistory_EntryValueTip>{0} of them, worth {1} together ({2} each on average).</UIRethemedHistory_EntryValueTip>
+  <UIRethemedHistory_EntryRowTip>Click to pick it. The crosshair on the right finds {0} on the map.</UIRethemedHistory_EntryRowTip>
+  <UIRethemedHistory_Find>Find on the map</UIRethemedHistory_Find>
+  <UIRethemedHistory_FindTip>Jump to the next of these ({0} in all) and select it. Shift-click to keep this tab open and click again for the next.</UIRethemedHistory_FindTip>
+  <UIRethemedHistory_FindGone>None of the {0} counted is still around. Count again.</UIRethemedHistory_FindGone>
+  <UIRethemedHistory_Packed>{0} (packed)</UIRethemedHistory_Packed>
+  <UIRethemedHistory_Group_OtherItems>Other items</UIRethemedHistory_Group_OtherItems>
+  <UIRethemedHistory_Group_OtherBuildings>Other buildings</UIRethemedHistory_Group_OtherBuildings>
+  <UIRethemedHistory_Group_Floors>Floors</UIRethemedHistory_Group_Floors>
+  <UIRethemedHistory_Group_Colonists>Colonists</UIRethemedHistory_Group_Colonists>
+  <UIRethemedHistory_Group_Slaves>Slaves</UIRethemedHistory_Group_Slaves>
+  <UIRethemedHistory_Group_Animals>Animals</UIRethemedHistory_Group_Animals>
+  <UIRethemedHistory_Group_Mechs>Mechs</UIRethemedHistory_Group_Mechs>
+  <UIRethemedHistory_Group_OtherCreatures>Other creatures</UIRethemedHistory_Group_OtherCreatures>
+
+  <!-- Archive -->
+  <UIRethemedHistory_Show>Show</UIRethemedHistory_Show>
+  <UIRethemedHistory_Letters>Letters</UIRethemedHistory_Letters>
+  <UIRethemedHistory_LettersTip>The letters that came in on the right of the screen: raids, visitors, quests, deaths and the like.</UIRethemedHistory_LettersTip>
+  <UIRethemedHistory_Messages>Messages</UIRethemedHistory_Messages>
+  <UIRethemedHistory_MessagesTip>The short messages that showed at the top left of the screen.</UIRethemedHistory_MessagesTip>
+  <UIRethemedHistory_OtherRecords>Other records</UIRethemedHistory_OtherRecords>
+  <UIRethemedHistory_OtherRecordsTip>Everything else the game keeps in the archive, such as conversations, and anything a mod archives.</UIRethemedHistory_OtherRecordsTip>
+  <UIRethemedHistory_PinnedOnly>Pinned only</UIRethemedHistory_PinnedOnly>
+  <UIRethemedHistory_PinnedOnlyTip>Show only what you've pinned. Pinned ones are kept for good; the game drops the oldest of the rest.</UIRethemedHistory_PinnedOnlyTip>
+  <UIRethemedHistory_When>When</UIRethemedHistory_When>
+  <UIRethemedHistory_WhenTip>How far back to look.</UIRethemedHistory_WhenTip>
+  <UIRethemedHistory_Age_Day>Day</UIRethemedHistory_Age_Day>
+  <UIRethemedHistory_Age_Week>Week</UIRethemedHistory_Age_Week>
+  <UIRethemedHistory_Age_Quadrum>Quadrum</UIRethemedHistory_Age_Quadrum>
+  <UIRethemedHistory_Age_Year>Year</UIRethemedHistory_Age_Year>
+  <UIRethemedHistory_Age_All>All</UIRethemedHistory_Age_All>
+  <UIRethemedHistory_LetterKinds>Kinds of letter</UIRethemedHistory_LetterKinds>
+  <UIRethemedHistory_LetterKindTip>Tick kinds to show only those letters; with none ticked, every kind shows.</UIRethemedHistory_LetterKindTip>
+  <UIRethemedHistory_ArchiveFoldedTip>Filters are narrowing the archive to {0} records. Click to open.</UIRethemedHistory_ArchiveFoldedTip>
+  <UIRethemedHistory_ArchiveSearchHint>Search titles and text...</UIRethemedHistory_ArchiveSearchHint>
+  <UIRethemedHistory_Today>Today</UIRethemedHistory_Today>
+  <UIRethemedHistory_Yesterday>Yesterday</UIRethemedHistory_Yesterday>
+  <UIRethemedHistory_DaysAgo>{0} days ago</UIRethemedHistory_DaysAgo>
+  <UIRethemedHistory_DayRowTip>{1}. Records that day: {0}. Click to fold or unfold.</UIRethemedHistory_DayRowTip>
+  <UIRethemedHistory_Pin>Pin</UIRethemedHistory_Pin>
+  <UIRethemedHistory_Unpin>Unpin</UIRethemedHistory_Unpin>
+  <UIRethemedHistory_Preview>Preview</UIRethemedHistory_Preview>
+  <UIRethemedHistory_PickRecord>Pick something in the archive to read it here.</UIRethemedHistory_PickRecord>
+  <UIRethemedHistory_Message>Message</UIRethemedHistory_Message>
+  <UIRethemedHistory_Record>Record</UIRethemedHistory_Record>
+  <UIRethemedHistory_ArrivedAgo>{0}, {1} ago</UIRethemedHistory_ArrivedAgo>
+  <UIRethemedHistory_Open>Open</UIRethemedHistory_Open>
+  <UIRethemedHistory_OpenTip>Open it as it first came, with its choices if it still has any. Double-clicking it in the list does the same.</UIRethemedHistory_OpenTip>
+  <UIRethemedHistory_JumpTo>Look at</UIRethemedHistory_JumpTo>
+  <UIRethemedHistory_JumpToTip>Jump to what it's about and select it. Right-clicking it in the list does the same.</UIRethemedHistory_JumpToTip>
+  <UIRethemedHistory_CantJumpTip>What it's about isn't there to look at any more.</UIRethemedHistory_CantJumpTip>
+
+  <!-- Combat -->
+  <UIRethemedHistory_NoThreats>No threats yet. Every raid, manhunter pack, mech cluster, infestation and other threat that brings attackers is kept here from now on, with a report of what it cost both sides.</UIRethemedHistory_NoThreats>
+  <UIRethemedHistory_Threats>Threats</UIRethemedHistory_Threats>
+  <UIRethemedHistory_CombatSearchHint>Search...</UIRethemedHistory_CombatSearchHint>
+  <UIRethemedHistory_ThreatsFoldedTip>The search is narrowing the threats to {0}. Click to open.</UIRethemedHistory_ThreatsFoldedTip>
+  <UIRethemedHistory_ThreatRowTip>{0} at {1}.\n\nClick to see its report.</UIRethemedHistory_ThreatRowTip>
+  <UIRethemedHistory_AllThreats>Every threat</UIRethemedHistory_AllThreats>
+  <UIRethemedHistory_Sum_Threats>Threats</UIRethemedHistory_Sum_Threats>
+  <UIRethemedHistory_Sum_ThreatsTip>Threats that brought attackers since the record began: raids, manhunter packs, mech clusters, infestations and the like.</UIRethemedHistory_Sum_ThreatsTip>
+  <UIRethemedHistory_Sum_Victories>Victories</UIRethemedHistory_Sum_Victories>
+  <UIRethemedHistory_Sum_VictoriesTip>Threats the colony saw off having taken out more of them than it lost, costly victories included.</UIRethemedHistory_Sum_VictoriesTip>
+  <UIRethemedHistory_Sum_EnemiesKilled>Attackers killed</UIRethemedHistory_Sum_EnemiesKilled>
+  <UIRethemedHistory_Sum_EnemiesKilledTip>Attackers killed in all those threats, by your people or anything else.</UIRethemedHistory_Sum_EnemiesKilledTip>
+  <UIRethemedHistory_Sum_ColonistsLost>Colonists lost</UIRethemedHistory_Sum_ColonistsLost>
+  <UIRethemedHistory_Sum_ColonistsLostTip>Colonists and slaves killed while a threat was under way.</UIRethemedHistory_Sum_ColonistsLostTip>
+  <UIRethemedHistory_Outcome_UnderWay>Under way</UIRethemedHistory_Outcome_UnderWay>
+  <UIRethemedHistory_Outcome_UnderWayTip>Some of the attackers are still at it, or still on their way.</UIRethemedHistory_Outcome_UnderWayTip>
+  <UIRethemedHistory_Outcome_Victory>Victory</UIRethemedHistory_Outcome_Victory>
+  <UIRethemedHistory_Outcome_VictoryTip>Seen off without losing anyone: no one of yours was killed or carried off.</UIRethemedHistory_Outcome_VictoryTip>
+  <UIRethemedHistory_Outcome_Costly>Costly victory</UIRethemedHistory_Outcome_Costly>
+  <UIRethemedHistory_Outcome_CostlyTip>Seen off, but at a price: some of yours were killed or carried off, though more of theirs were killed or captured.</UIRethemedHistory_Outcome_CostlyTip>
+  <UIRethemedHistory_Outcome_Defeat>Defeat</UIRethemedHistory_Outcome_Defeat>
+  <UIRethemedHistory_Outcome_DefeatTip>The colony lost as many of its people (killed or carried off) as it killed or captured of theirs, or more.</UIRethemedHistory_Outcome_DefeatTip>
+  <UIRethemedHistory_Vs>vs</UIRethemedHistory_Vs>
+  <UIRethemedHistory_Report>Report</UIRethemedHistory_Report>
+  <UIRethemedHistory_ReportOf>{0}, {1}</UIRethemedHistory_ReportOf>
+  <UIRethemedHistory_PickThreat>Pick a threat to see its report.</UIRethemedHistory_PickThreat>
+  <UIRethemedHistory_ColonistsThen>{0} colonists on the map</UIRethemedHistory_ColonistsThen>
+  <UIRethemedHistory_AttackersCame>{0} attackers</UIRethemedHistory_AttackersCame>
+  <UIRethemedHistory_PointsOf>{0} raid points</UIRethemedHistory_PointsOf>
+  <UIRethemedHistory_DateLasted>{0}, lasted {1}</UIRethemedHistory_DateLasted>
+  <UIRethemedHistory_HeadToHead>Head to head</UIRethemedHistory_HeadToHead>
+  <UIRethemedHistory_H2H_Fighters>Fighters</UIRethemedHistory_H2H_Fighters>
+  <UIRethemedHistory_H2H_FightersTip>Your colonists on the map as it came, against the attackers it brought.</UIRethemedHistory_H2H_FightersTip>
+  <UIRethemedHistory_H2H_Kills>Kills</UIRethemedHistory_H2H_Kills>
+  <UIRethemedHistory_H2H_KillsTip>Attackers your people killed, against your people, animals and mechs killed while it lasted.</UIRethemedHistory_H2H_KillsTip>
+  <UIRethemedHistory_H2H_Downs>Downed</UIRethemedHistory_H2H_Downs>
+  <UIRethemedHistory_H2H_DownsTip>Attackers your people downed, against your people, animals and mechs downed while it lasted.</UIRethemedHistory_H2H_DownsTip>
+  <UIRethemedHistory_H2H_Damage>Damage</UIRethemedHistory_H2H_Damage>
+  <UIRethemedHistory_H2H_DamageTip>Damage your people dealt the attackers, against the damage the attackers dealt your people. Damage to buildings is on the Wealth card.</UIRethemedHistory_H2H_DamageTip>
+  <UIRethemedHistory_H2H_Taken>Taken</UIRethemedHistory_H2H_Taken>
+  <UIRethemedHistory_H2H_TakenTip>Attackers you captured, against your people they carried off.</UIRethemedHistory_H2H_TakenTip>
+  <UIRethemedHistory_Mvp>MVP</UIRethemedHistory_Mvp>
+  <UIRethemedHistory_MvpTitle>Most valuable</UIRethemedHistory_MvpTitle>
+  <UIRethemedHistory_MvpTip>Who of yours did the most: a kill counts most, then a down, then the damage they dealt.</UIRethemedHistory_MvpTip>
+  <UIRethemedHistory_NoMvp>None of your people struck an attacker.</UIRethemedHistory_NoMvp>
+  <UIRethemedHistory_Kills>Kills</UIRethemedHistory_Kills>
+  <UIRethemedHistory_Downs>Downed</UIRethemedHistory_Downs>
+  <UIRethemedHistory_DamageDealt>Damage dealt</UIRethemedHistory_DamageDealt>
+  <UIRethemedHistory_KillsDowns>{0} killed, {1} downed</UIRethemedHistory_KillsDowns>
+  <UIRethemedHistory_Health>Health</UIRethemedHistory_Health>
+  <UIRethemedHistory_Injuries>Injuries</UIRethemedHistory_Injuries>
+  <UIRethemedHistory_InjuriesTip>New wounds your people carried when it ended, healing or not.</UIRethemedHistory_InjuriesTip>
+  <UIRethemedHistory_LimbsLost>Limbs lost</UIRethemedHistory_LimbsLost>
+  <UIRethemedHistory_LimbsLostTip>Body parts your people lost: shot or cut off, or taken off within a day after.</UIRethemedHistory_LimbsLostTip>
+  <UIRethemedHistory_LastingInjuries>Lasting injuries</UIRethemedHistory_LastingInjuries>
+  <UIRethemedHistory_LastingInjuriesTip>Scars and other injuries that won't heal on their own, and lasting conditions such as brain damage.</UIRethemedHistory_LastingInjuriesTip>
+  <UIRethemedHistory_MissingPart>Missing {0}</UIRethemedHistory_MissingPart>
+  <UIRethemedHistory_NoWounds>No lasting harm to your people.</UIRethemedHistory_NoWounds>
+  <UIRethemedHistory_WoundsLater>Checked once it's over.</UIRethemedHistory_WoundsLater>
+  <UIRethemedHistory_Wealth>Wealth</UIRethemedHistory_Wealth>
+  <UIRethemedHistory_NotYet>Once it's over</UIRethemedHistory_NotYet>
+  <UIRethemedHistory_WealthBefore>Before</UIRethemedHistory_WealthBefore>
+  <UIRethemedHistory_WealthBeforeTip>The map's wealth as the threat arrived, counted as the game counts it.</UIRethemedHistory_WealthBeforeTip>
+  <UIRethemedHistory_WealthAfter>After</UIRethemedHistory_WealthAfter>
+  <UIRethemedHistory_WealthAfterTip>The map's wealth once the last attacker was dead, down, captured or gone.</UIRethemedHistory_WealthAfterTip>
+  <UIRethemedHistory_WealthLost>Wealth lost</UIRethemedHistory_WealthLost>
+  <UIRethemedHistory_WealthChange>Wealth change</UIRethemedHistory_WealthChange>
+  <UIRethemedHistory_WealthChangeTip>From before to after: what was destroyed, stolen or lost with the dead, less what the attackers left behind (their weapons and gear count once they lie on your map).</UIRethemedHistory_WealthChangeTip>
+  <UIRethemedHistory_BuildingDamage>Damage to buildings</UIRethemedHistory_BuildingDamage>
+  <UIRethemedHistory_BuildingDamageTip>Hit points your buildings and things on this map lost while it lasted.</UIRethemedHistory_BuildingDamageTip>
+  <UIRethemedHistory_DamageToPeople>Damage to your people</UIRethemedHistory_DamageToPeople>
+  <UIRethemedHistory_DamageToPeopleTip>Damage the attackers dealt your colonists, slaves, animals and mechs.</UIRethemedHistory_DamageToPeopleTip>
+  <UIRethemedHistory_TheThreat>The threat</UIRethemedHistory_TheThreat>
+  <UIRethemedHistory_Incident>What it was</UIRethemedHistory_Incident>
+  <UIRethemedHistory_Points>Raid points</UIRethemedHistory_Points>
+  <UIRethemedHistory_PointsTip>How strong the storyteller made it. The bigger, the more attackers it sends.</UIRethemedHistory_PointsTip>
+  <UIRethemedHistory_Strategy>Strategy</UIRethemedHistory_Strategy>
+  <UIRethemedHistory_Arrival>Arrival</UIRethemedHistory_Arrival>
+  <UIRethemedHistory_Where>Where</UIRethemedHistory_Where>
+  <UIRethemedHistory_Lasted>Lasted</UIRethemedHistory_Lasted>
+  <UIRethemedHistory_Fallen>Your fallen ({0})</UIRethemedHistory_Fallen>
+  <UIRethemedHistory_NoneFell>No one of yours was killed, downed or carried off.</UIRethemedHistory_NoneFell>
+  <UIRethemedHistory_Loss_Killed>Killed</UIRethemedHistory_Loss_Killed>
+  <UIRethemedHistory_Loss_Downed>Downed</UIRethemedHistory_Loss_Downed>
+  <UIRethemedHistory_Loss_Kidnapped>Carried off</UIRethemedHistory_Loss_Kidnapped>
+  <UIRethemedHistory_ByWhom>by {0}</UIRethemedHistory_ByWhom>
+  <UIRethemedHistory_LossTip>{0} was {1} by {2}, {3}.</UIRethemedHistory_LossTip>
+  <UIRethemedHistory_NoOne>no one in particular</UIRethemedHistory_NoOne>
+  <UIRethemedHistory_Attackers>Attackers ({0})</UIRethemedHistory_Attackers>
+  <UIRethemedHistory_Fate_Killed>Killed</UIRethemedHistory_Fate_Killed>
+  <UIRethemedHistory_Fate_Captured>Captured</UIRethemedHistory_Fate_Captured>
+  <UIRethemedHistory_Fate_Downed>Left downed</UIRethemedHistory_Fate_Downed>
+  <UIRethemedHistory_Fate_Fled>Fled</UIRethemedHistory_Fate_Fled>
+  <UIRethemedHistory_Fate_Calmed>No longer hostile</UIRethemedHistory_Fate_Calmed>
+  <UIRethemedHistory_Fate_Fighting>Still fighting</UIRethemedHistory_Fate_Fighting>
+  <UIRethemedHistory_AttackerTip>{0} ({1}): {2}.</UIRethemedHistory_AttackerTip>
+  <UIRethemedHistory_AttackerByTip>{0} ({1}): {2} by {3}.</UIRethemedHistory_AttackerByTip>
+
+  <!-- Statistics -->
+  <UIRethemedHistory_Card_Colony>Colony</UIRethemedHistory_Card_Colony>
+  <UIRethemedHistory_Card_Wealth>Wealth on this map</UIRethemedHistory_Card_Wealth>
+  <UIRethemedHistory_Card_Threats>Threats</UIRethemedHistory_Card_Threats>
+  <UIRethemedHistory_PlayTime>{0}h {1}m</UIRethemedHistory_PlayTime>
+  <UIRethemedHistory_Arrived>Arrived</UIRethemedHistory_Arrived>
+  <UIRethemedHistory_HallOfFame>Hall of fame</UIRethemedHistory_HallOfFame>
+  <UIRethemedHistory_RecordSearchHint>Search records or colonists...</UIRethemedHistory_RecordSearchHint>
+  <UIRethemedHistory_IncludeDead>The fallen too</UIRethemedHistory_IncludeDead>
+  <UIRethemedHistory_IncludeDeadTip>Count colonists who have died as well as the living.</UIRethemedHistory_IncludeDeadTip>
+  <UIRethemedHistory_NoRecords>No colonist has set a record yet.</UIRethemedHistory_NoRecords>
+  <UIRethemedHistory_ColonyTotal>Colony total</UIRethemedHistory_ColonyTotal>
+  <UIRethemedHistory_RecordTip>{0} leads with {1}. All the colonists together: {2}.\n\n{3}</UIRethemedHistory_RecordTip>
+  <UIRethemedHistory_RecordLook>Click to look at them.</UIRethemedHistory_RecordLook>
+  <UIRethemedHistory_RecordDead>They have died.</UIRethemedHistory_RecordDead>
+  <UIRethemedHistory_Milestones>Milestones</UIRethemedHistory_Milestones>
+  <UIRethemedHistory_NoMilestones>No milestones yet.</UIRethemedHistory_NoMilestones>
+
+  <!-- Work -->
+  <UIRethemedHistory_Work_Colonists>Colonists</UIRethemedHistory_Work_Colonists>
+  <UIRethemedHistory_Work_NoColonists>No colonists.</UIRethemedHistory_Work_NoColonists>
+  <UIRethemedHistory_Work_Range_Today>Today</UIRethemedHistory_Work_Range_Today>
+  <UIRethemedHistory_Work_Range_TodayTip>One day, hour by hour.</UIRethemedHistory_Work_Range_TodayTip>
+  <UIRethemedHistory_Work_Range_Week>Week</UIRethemedHistory_Work_Range_Week>
+  <UIRethemedHistory_Work_Range_WeekTip>Five days, a third of a quadrum, as the calendar splits them. A strip for each day.</UIRethemedHistory_Work_Range_WeekTip>
+  <UIRethemedHistory_Work_Range_Quadrum>Quadrum</UIRethemedHistory_Work_Range_Quadrum>
+  <UIRethemedHistory_Work_Range_QuadrumTip>The quadrum's fifteen days, a strip for each.</UIRethemedHistory_Work_Range_QuadrumTip>
+  <UIRethemedHistory_Work_Range_Year>Year</UIRethemedHistory_Work_Range_Year>
+  <UIRethemedHistory_Work_Range_YearTip>The year's sixty days, a strip for each.</UIRethemedHistory_Work_Range_YearTip>
+  <UIRethemedHistory_Work_Range_AllTime>All time</UIRethemedHistory_Work_Range_AllTime>
+  <UIRethemedHistory_Work_Range_AllTimeTip>Every hour recorded since the mod first saw them, added up. Each day's hours are kept for a year.</UIRethemedHistory_Work_Range_AllTimeTip>
+  <UIRethemedHistory_Work_Today>Today</UIRethemedHistory_Work_Today>
+  <UIRethemedHistory_Work_Yesterday>Yesterday</UIRethemedHistory_Work_Yesterday>
+  <UIRethemedHistory_Work_WeekOf>Week {0} of {1} {2}</UIRethemedHistory_Work_WeekOf>
+  <UIRethemedHistory_Work_QuadrumOf>{0} {1}</UIRethemedHistory_Work_QuadrumOf>
+  <UIRethemedHistory_Work_Since>Since {0}</UIRethemedHistory_Work_Since>
+  <UIRethemedHistory_Work_DayLabel>{0} {1}</UIRethemedHistory_Work_DayLabel>
+  <UIRethemedHistory_Work_Note>{0}, {1} recorded</UIRethemedHistory_Work_Note>
+  <UIRethemedHistory_Work_Earlier>Earlier</UIRethemedHistory_Work_Earlier>
+  <UIRethemedHistory_Work_NothingEarlier>Nothing is recorded before this.</UIRethemedHistory_Work_NothingEarlier>
+  <UIRethemedHistory_Work_Later>Later</UIRethemedHistory_Work_Later>
+  <UIRethemedHistory_Work_BackToNow>Back to now</UIRethemedHistory_Work_BackToNow>
+  <UIRethemedHistory_Work_HourTip>{0} for most of the hour.</UIRethemedHistory_Work_HourTip>
+  <UIRethemedHistory_Work_ToCome>Still to come.</UIRethemedHistory_Work_ToCome>
+  <UIRethemedHistory_Work_NothingKept>Nothing recorded.</UIRethemedHistory_Work_NothingKept>
+  <UIRethemedHistory_Work_TimeSpent>Time spent</UIRethemedHistory_Work_TimeSpent>
+  <UIRethemedHistory_Work_Recorded>recorded</UIRethemedHistory_Work_Recorded>
+  <UIRethemedHistory_Work_TotalTip>{0} recorded. Walking to a job counts as part of it.</UIRethemedHistory_Work_TotalTip>
+  <UIRethemedHistory_Work_PartTip>{0}, {1} of the time recorded.</UIRethemedHistory_Work_PartTip>
+  <UIRethemedHistory_Work_PerDay>About {0} a day.</UIRethemedHistory_Work_PerDay>
+  <UIRethemedHistory_Work_NothingYet>Nothing recorded yet. From now on, what they do is noted ten times an hour.</UIRethemedHistory_Work_NothingYet>
+  <UIRethemedHistory_Work_NothingHere>Nothing recorded for this time.</UIRethemedHistory_Work_NothingHere>
+  <UIRethemedHistory_Work_ClickToOpen>Click to open this day.</UIRethemedHistory_Work_ClickToOpen>
+  <UIRethemedHistory_Work_Activities>Activities</UIRethemedHistory_Work_Activities>
+  <UIRethemedHistory_Work_ActivityTip>{0}, {1} of the time on {2}.</UIRethemedHistory_Work_ActivityTip>
+  <UIRethemedHistory_Work_Sleeping>Sleeping</UIRethemedHistory_Work_Sleeping>
+  <UIRethemedHistory_Work_SleepingRough>Sleeping on the ground</UIRethemedHistory_Work_SleepingRough>
+  <UIRethemedHistory_Work_Skills>Skills practised</UIRethemedHistory_Work_Skills>
+  <UIRethemedHistory_Work_NoSkills>No experience gained.</UIRethemedHistory_Work_NoSkills>
+  <UIRethemedHistory_Work_Xp>+{0} xp</UIRethemedHistory_Work_Xp>
+  <UIRethemedHistory_Work_SkillTip>{0} experience gained. Level {1} now.</UIRethemedHistory_Work_SkillTip>
+  <UIRethemedHistory_Work_LevelGained>Gained a level.</UIRethemedHistory_Work_LevelGained>
+  <UIRethemedHistory_Work_LevelsGained>Gained {0} levels.</UIRethemedHistory_Work_LevelsGained>
+</LanguageData>

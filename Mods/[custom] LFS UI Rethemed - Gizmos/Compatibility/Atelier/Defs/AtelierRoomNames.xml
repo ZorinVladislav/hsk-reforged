@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Atelier (Continued) names a workshop with one worktable after it ("Machining table Workshop"), by
+       changing the game's own drawing of the room's stats, which the themed one stands in for. Its name is
+       asked for instead. Loaded only while Atelier is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.RoomNameDef>
+    <defName>UIRethemedGizmos_AtelierWorkshop</defName>
+    <name>Atelier.Gizmo_RoomStats_GizmoOnGUIPatch.WorkshopLabel(Verse.Room.Role, this)</name>
+  </UIRethemed.Gizmos.RoomNameDef>
+
+</Defs>

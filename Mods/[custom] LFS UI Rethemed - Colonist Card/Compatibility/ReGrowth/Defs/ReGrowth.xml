@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    ReGrowth 2's Smart Farming module (its own copy of Smart Farming, in ReGrowth 2 - Core) gives a
+    growing zone the same forecasts, kept apart from Smart Farming's own. These are its blocks, as
+    Compatibility/SmartFarming has Smart Farming's, read from ReGrowth's copy. This folder is loaded
+    only while ReGrowth 2 is active (LoadFolders.xml), and each block shows only while the module is
+    switched on in ReGrowth's settings, as it stops working them out while it's off.
+  -->
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ReGrowth_WeakestFertility</defName>
+    <label>weakest fertility</label>
+    <description>The least fertile soil in the zone, from ReGrowth 2's Smart Farming module. The crop grows slowest there.</description>
+    <icon>shovel</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>ReGrowthCore.ReGrowthCore_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].fertilityLow</value>
+    <when>
+      <li>ReGrowthCore.ReGrowthCore_SmartFarming.ModSettings.enabled</li>
+      <li>ReGrowthCore.ReGrowthCore_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].fertilityAverage</li>
+    </when>
+    <style>Percent</style>
+    <bar>true</bar>
+    <colorBy>Level</colorBy>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ReGrowth_PotentialNutrition</defName>
+    <label>potential nutrition</label>
+    <description>The nutrition the zone's crop would give at harvest, from ReGrowth 2's Smart Farming module.</description>
+    <icon>bowl-food</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>ReGrowthCore.ReGrowthCore_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].nutritionYield</value>
+    <when>
+      <li>ReGrowthCore.ReGrowthCore_SmartFarming.ModSettings.enabled</li>
+    </when>
+    <format>0.##</format>
+    <hideAtZero>true</hideAtZero>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+
+  <UIRethemed.ColonistCard.CardBlockDef>
+    <defName>ReGrowth_EarliestHarvest</defName>
+    <label>earliest harvest</label>
+    <description>The first day the zone's crop can be harvested, from ReGrowth 2's Smart Farming module's forecast of the weather and seasons. In red when it forecasts the plants dying first. Shows until the crop is ready.</description>
+    <icon>calendar</icon>
+    <blockClass>UIRethemed.ColonistCard.Block_Member</blockClass>
+    <value>ReGrowthCore.ReGrowthCore_SmartFarming.compCache[Verse.Zone.Map.uniqueID].growZoneRegistry[Verse.Zone.ID].minHarvestDay</value>
+    <when>
+      <li>ReGrowthCore.ReGrowthCore_SmartFarming.ModSettings.enabled</li>
+    </when>
+    <style>Date</style>
+    <noText>Dies first</noText>
+    <noColor>(172, 58, 44)</noColor>
+    <kinds><li>GrowingZone</li></kinds>
+  </UIRethemed.ColonistCard.CardBlockDef>
+</Defs>

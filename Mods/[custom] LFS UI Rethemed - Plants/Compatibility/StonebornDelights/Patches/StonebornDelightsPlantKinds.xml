@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stoneborn - Delights' plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <!-- Brewed and rolled into its ales, liquor, elixir and cigars, as hops are. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Drugs"]/plants</xpath>
+        <value>
+            <li>SD_Plant_Bladeroot</li>
+            <li>SD_Plant_BullHorns</li>
+            <li>SD_Plant_Stoutcap</li>
+        </value>
+    </Operation>
+</Patch>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    Vanilla Ideology Expanded - Memes and Structures swaps the game's fixed 3 styles in the editor
+    (IdeoUIUtility.DoStyles) for its own setting, 3 to 5. The themed editor, a reform and dev mode
+    offer as many styles as that setting allows, read each time, so changing it counts at once.
+  -->
+  <UIRethemed.Ideology.StyleLimitDef>
+    <defName>UIRethemedIdeology_StyleLimit_VanillaMemesExpanded</defName>
+    <most>VanillaMemesExpanded.VanillaMemesExpanded_Settings:stylesAmount</most>
+  </UIRethemed.Ideology.StyleLimitDef>
+</Defs>

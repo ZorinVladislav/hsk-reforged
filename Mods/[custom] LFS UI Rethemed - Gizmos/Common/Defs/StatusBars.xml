@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  How the status gizmos' bars look in the theme, by the texture the game fills each with.
+
+    textures     the game's (or a mod's) static Texture2D fields, "Namespace.Type:field"
+    litTextures  the same bar's textures while the mouse is on it, drawn lighter by <lighten>
+    gizmos       the gizmos it's for, "Namespace.Type" (a subclass counts), for a texture several kinds
+                 share; left out, any. Where several defs name a texture, the first for the gizmo wins
+    turrets      whose fuel slider it's for: Any, Only a turret's (its barrel's wear or its ammo) or
+                 Never one. Left out, Any
+    fuelLikeOf   only a fuel slider named as one of these buildings' is, in any language (defNames)
+    fuelWords    only a fuel slider with one of these whole words in its name (or as in fuelLikeOf)
+    buildings    only these buildings' fuel sliders (defNames), over every other def for the texture:
+                 how a mod says what its own building's is
+    color        a colour's key in ModThemeDef.xml, drawn in place of the game's; left out, the game's
+    look         what moves over the fill, a UIRethemed.Core.BarLookDef's defName: Core's UIRethemedCore_HexField
+                 (a shield's field), UIRethemedCore_Mana, UIRethemedCore_Heat, UIRethemedCore_Fuel, UIRethemedCore_Barrel or UIRethemedCore_Ammo, or a mod's own; left
+                 out, nothing. Core draws it, and it follows Living bars in Core's settings. A look that
+                 isn't loaded (an older Core) is one line in the log, and that bar is drawn plain
+    glow         a colour's key for the look; left out, the bar's own
+    strength     how strongly the look shows, 1 as it comes
+
+  A mod's own bar joins with a def of the same kind. A field that can't be read is skipped with a
+  warning, and that bar keeps the game's look. A texture laid over a bar (the psyfocus a psycast would
+  use) can be named for its colour.
+-->
+<Defs>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_ShieldBar</defName>
+    <textures>
+      <li>RimWorld.Gizmo_EnergyShieldStatus:FullShieldBarTex</li>
+      <li>RimWorld.Gizmo_ProjectileInterceptorHitPoints:FullBarTex</li>
+    </textures>
+    <look>UIRethemedCore_HexField</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_PsyfocusBar</defName>
+    <textures>
+      <li>RimWorld.PsychicEntropyGizmo:PsyfocusBarTex</li>
+    </textures>
+    <litTextures>
+      <li>RimWorld.PsychicEntropyGizmo:PsyfocusBarHighlightTex</li>
+    </litTextures>
+    <color>psyfocus</color>
+    <lighten>0.15</lighten>
+    <look>UIRethemedCore_Mana</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_PsyfocusCost</defName>
+    <textures>
+      <li>RimWorld.PsychicEntropyGizmo:PsyfocusBarTexReduce</li>
+    </textures>
+    <color>psyfocusCost</color>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_HeatBar</defName>
+    <textures>
+      <li>RimWorld.PsychicEntropyGizmo:EntropyBarTex</li>
+    </textures>
+    <look>UIRethemedCore_Heat</look>
+    <glow>heatGlow</glow>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_HeatAdded</defName>
+    <textures>
+      <li>RimWorld.PsychicEntropyGizmo:EntropyBarTexAdd</li>
+    </textures>
+    <color>heat</color>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_HeatOverLimit</defName>
+    <textures>
+      <li>RimWorld.PsychicEntropyGizmo:OverLimitBarTex</li>
+    </textures>
+    <look>UIRethemedCore_Heat</look>
+    <glow>heatGlow</glow>
+    <strength>1.6</strength>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <!-- What a turret is refuelled with, told by its slider's name (Jake's call: barrels, ammo and such
+       have bars of their own). The first that fits is drawn, so these come before a building's fuel. -->
+
+  <!-- How worn a barrel is, or another part that wears out ("Core durability"). -->
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_BarrelBar</defName>
+    <textures>
+      <li>Verse.Gizmo_Slider:BarTex</li>
+    </textures>
+    <litTextures>
+      <li>Verse.Gizmo_Slider:BarHighlightTex</li>
+    </litTextures>
+    <gizmos>
+      <li>RimWorld.Gizmo_SetFuelLevel</li>
+    </gizmos>
+    <fuelLikeOf>
+      <li>Turret_MiniTurret</li>
+      <li>Turret_Autocannon</li>
+      <li>Turret_Mortar</li>
+    </fuelLikeOf>
+    <fuelWords>
+      <li>barrel</li>
+      <li>durability</li>
+    </fuelWords>
+    <look>UIRethemedCore_Barrel</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <!-- A turret that sprays or burns what's in it: liquid, as a building's fuel is. -->
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_TurretLiquidBar</defName>
+    <textures>
+      <li>Verse.Gizmo_Slider:BarTex</li>
+    </textures>
+    <litTextures>
+      <li>Verse.Gizmo_Slider:BarHighlightTex</li>
+    </litTextures>
+    <gizmos>
+      <li>RimWorld.Gizmo_SetFuelLevel</li>
+    </gizmos>
+    <turrets>Only</turrets>
+    <fuelLikeOf>
+      <li>Turret_FoamTurret</li>
+    </fuelLikeOf>
+    <fuelWords>
+      <li>foam</li>
+      <li>fuel</li>
+      <li>chemfuel</li>
+      <li>astrofuel</li>
+      <li>propane</li>
+      <li>gas</li>
+      <li>tar</li>
+    </fuelWords>
+    <look>UIRethemedCore_Fuel</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <!-- Any other turret's: slugs, rockets, bolts. -->
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_AmmoBar</defName>
+    <textures>
+      <li>Verse.Gizmo_Slider:BarTex</li>
+    </textures>
+    <litTextures>
+      <li>Verse.Gizmo_Slider:BarHighlightTex</li>
+    </litTextures>
+    <gizmos>
+      <li>RimWorld.Gizmo_SetFuelLevel</li>
+    </gizmos>
+    <turrets>Only</turrets>
+    <look>UIRethemedCore_Ammo</look>
+    <glow>ammo</glow>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <!-- And ammo kept in a building that isn't a turret. -->
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_AmmoStoreBar</defName>
+    <textures>
+      <li>Verse.Gizmo_Slider:BarTex</li>
+    </textures>
+    <litTextures>
+      <li>Verse.Gizmo_Slider:BarHighlightTex</li>
+    </litTextures>
+    <gizmos>
+      <li>RimWorld.Gizmo_SetFuelLevel</li>
+    </gizmos>
+    <fuelWords>
+      <li>ammo</li>
+      <li>ammunition</li>
+    </fuelWords>
+    <look>UIRethemedCore_Ammo</look>
+    <glow>ammo</glow>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+  <!-- A building's fuel (chemfuel, wood, any refuelable): the slider's own fill, which other sliders
+       share, so only on the fuel gizmo, and not a turret's: that's its barrel's wear or its ammo. -->
+  <UIRethemed.Gizmos.StatusBarDef>
+    <defName>UIRethemedGizmos_FuelBar</defName>
+    <textures>
+      <li>Verse.Gizmo_Slider:BarTex</li>
+    </textures>
+    <litTextures>
+      <li>Verse.Gizmo_Slider:BarHighlightTex</li>
+    </litTextures>
+    <gizmos>
+      <li>RimWorld.Gizmo_SetFuelLevel</li>
+    </gizmos>
+    <turrets>Never</turrets>
+    <look>UIRethemedCore_Fuel</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+
+</Defs>

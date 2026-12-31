@@ -1,0 +1,78 @@
+<loadFolders>
+    <v1.6>
+        <li>Common</li>
+        <li>Versions/1.6</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.Notifications">Compatibility/Notifications</li>
+        <!-- A UI mod whose patch on the "Set plant to grow" button comes off while the picker is on -->
+        <li IfModActive="Dubwise.DubsMintMenus">Compatibility/DubsMintMenus</li>
+        <!-- Each mod's plants in the kind they're grown for -->
+        <li IfModActive="VanillaExpanded.VEE">Compatibility/VanillaEventsExpanded</li>
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Compatibility/VanillaFactionsExpandedSettlers</li>
+        <li IfModActive="VanillaExpanded.VCookE">Compatibility/VanillaCookingExpanded</li>
+        <li IfModActive="VanillaExpanded.VPlantsE">Compatibility/VanillaPlantsExpanded</li>
+        <li IfModActive="VanillaExpanded.VCookESushi">Compatibility/VanillaCookingExpandedSushi</li>
+        <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+        <li IfModActive="VanillaExpanded.VPlantsESucculents">Compatibility/VanillaPlantsExpandedSucculents</li>
+        <li IfModActive="VanillaExpanded.VBrewECandT">Compatibility/VanillaBrewingExpandedCoffeesAndTeas</li>
+        <li IfModActive="VanillaExpanded.VMemesE">Compatibility/VanillaIdeologyExpandedMemes</li>
+        <li IfModActive="VanillaExpanded.Ideo.Dryads">Compatibility/VanillaIdeologyExpandedDryads</li>
+        <li IfModActive="VanillaExpanded.VPlantsEMore">Compatibility/VanillaPlantsExpandedMorePlants</li>
+        <li IfModActive="OskarPotocki.VFE.Classical">Compatibility/VanillaFactionsExpandedClassical</li>
+        <li IfModActive="VanillaExpanded.VPlantsEMushrooms">Compatibility/VanillaPlantsExpandedMushrooms</li>
+        <li IfModActive="OskarPotocki.VFE.Medieval2">Compatibility/VanillaFactionsExpandedMedieval2</li>
+        <li IfModActive="VanillaExpanded.VExplorationE">Compatibility/VanillaLandmarksExpanded</li>
+        <li IfModActive="VanillaExpanded.VPEFlowers">Compatibility/VanillaPlantsExpandedFlowers</li>
+        <li IfModActive="vanillaexpanded.gravship">Compatibility/VanillaGravshipExpanded</li>
+        <!-- Medieval Overhaul's also gives its second harvests, and ReGrowth 2's its sow modes on the Harvests tab -->
+        <li IfModActive="DankPyon.Medieval.Overhaul">Compatibility/MedievalOverhaul</li>
+        <li IfModActive="ReGrowth.BOTR.Core">Compatibility/ReGrowth</li>
+        <li IfModActive="ReGrowth.BOTR.BoilingForest">Compatibility/ReGrowthBoiling</li>
+        <li IfModActive="sarg.alphabiomes">Compatibility/AlphaBiomes</li>
+        <li IfModActive="Papito.MedicinesPlus.AT">Compatibility/MedicinesPlus</li>
+        <li IfModActive="det.sbdelights">Compatibility/StonebornDelights</li>
+        <li IfModActive="det.epochsgolems">Compatibility/EpochsGolems</li>
+        <li IfModActive="feb.biopunklivestock">Compatibility/BiopunkLivestock</li>
+        <!-- Buildings that grow a harvest themselves, on the Harvests tab -->
+        <li IfModActive="Poncho.AutomaticHydroponics">Compatibility/AutomaticHydroponics</li>
+        <!-- What some plants give beside their harvest (dual crops: barley's hay beside its flour) -->
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Compatibility/VanillaExpandedFramework</li>
+    </v1.6>
+    <v1.7>
+        <li>Common</li>
+        <li>Versions/1.7</li>
+        <li IfModActive="LazyFridayStudio.UIRethemed.Notifications">Compatibility/Notifications</li>
+        <!-- A UI mod whose patch on the "Set plant to grow" button comes off while the picker is on -->
+        <li IfModActive="Dubwise.DubsMintMenus">Compatibility/DubsMintMenus</li>
+        <!-- Each mod's plants in the kind they're grown for -->
+        <li IfModActive="VanillaExpanded.VEE">Compatibility/VanillaEventsExpanded</li>
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.SettlersModule">Compatibility/VanillaFactionsExpandedSettlers</li>
+        <li IfModActive="VanillaExpanded.VCookE">Compatibility/VanillaCookingExpanded</li>
+        <li IfModActive="VanillaExpanded.VPlantsE">Compatibility/VanillaPlantsExpanded</li>
+        <li IfModActive="VanillaExpanded.VCookESushi">Compatibility/VanillaCookingExpandedSushi</li>
+        <li IfModActive="VanillaExpanded.VBrewE">Compatibility/VanillaBrewingExpanded</li>
+        <li IfModActive="VanillaExpanded.VPlantsESucculents">Compatibility/VanillaPlantsExpandedSucculents</li>
+        <li IfModActive="VanillaExpanded.VBrewECandT">Compatibility/VanillaBrewingExpandedCoffeesAndTeas</li>
+        <li IfModActive="VanillaExpanded.VMemesE">Compatibility/VanillaIdeologyExpandedMemes</li>
+        <li IfModActive="VanillaExpanded.Ideo.Dryads">Compatibility/VanillaIdeologyExpandedDryads</li>
+        <li IfModActive="VanillaExpanded.VPlantsEMore">Compatibility/VanillaPlantsExpandedMorePlants</li>
+        <li IfModActive="OskarPotocki.VFE.Classical">Compatibility/VanillaFactionsExpandedClassical</li>
+        <li IfModActive="VanillaExpanded.VPlantsEMushrooms">Compatibility/VanillaPlantsExpandedMushrooms</li>
+        <li IfModActive="OskarPotocki.VFE.Medieval2">Compatibility/VanillaFactionsExpandedMedieval2</li>
+        <li IfModActive="VanillaExpanded.VExplorationE">Compatibility/VanillaLandmarksExpanded</li>
+        <li IfModActive="VanillaExpanded.VPEFlowers">Compatibility/VanillaPlantsExpandedFlowers</li>
+        <li IfModActive="vanillaexpanded.gravship">Compatibility/VanillaGravshipExpanded</li>
+        <!-- Medieval Overhaul's also gives its second harvests, and ReGrowth 2's its sow modes on the Harvests tab -->
+        <li IfModActive="DankPyon.Medieval.Overhaul">Compatibility/MedievalOverhaul</li>
+        <li IfModActive="ReGrowth.BOTR.Core">Compatibility/ReGrowth</li>
+        <li IfModActive="ReGrowth.BOTR.BoilingForest">Compatibility/ReGrowthBoiling</li>
+        <li IfModActive="sarg.alphabiomes">Compatibility/AlphaBiomes</li>
+        <li IfModActive="Papito.MedicinesPlus.AT">Compatibility/MedicinesPlus</li>
+        <li IfModActive="det.sbdelights">Compatibility/StonebornDelights</li>
+        <li IfModActive="det.epochsgolems">Compatibility/EpochsGolems</li>
+        <li IfModActive="feb.biopunklivestock">Compatibility/BiopunkLivestock</li>
+        <!-- Buildings that grow a harvest themselves, on the Harvests tab -->
+        <li IfModActive="Poncho.AutomaticHydroponics">Compatibility/AutomaticHydroponics</li>
+        <!-- What some plants give beside their harvest (dual crops: barley's hay beside its flour) -->
+        <li IfModActive="OskarPotocki.VanillaFactionsExpanded.Core">Compatibility/VanillaExpandedFramework</li>
+    </v1.7>
+</loadFolders>

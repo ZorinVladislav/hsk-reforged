@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Better Inspect Pane's postfix on each colonist's card draws its drag-box preview over the
+       portrait, in vanilla's card rect, on top of the themed card. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedColonistPortrait_Override_BetterInspectPane</defName>
+    <harmonyId>assssssqwww.MyModTemplate</harmonyId>
+    <owner>UI Rethemed - Colonist Portrait</owner>
+    <what>the colonist bar's portraits</what>
+    <setting>themedBar</setting>
+    <methods>
+      <li>RimWorld.ColonistBarColonistDrawer:DrawColonist</li>
+    </methods>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

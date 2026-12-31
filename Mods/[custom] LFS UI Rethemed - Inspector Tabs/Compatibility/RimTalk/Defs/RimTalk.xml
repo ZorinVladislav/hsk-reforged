@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        RimTalk adds its persona button to the row vanilla's card stacks under a pawn's name, which
+        the Bio tab builds itself, so it goes in as a tag beside the favorite color. It shows for
+        the pawns RimTalk's own button does, and its hover card has the same words.
+    -->
+    <UIRethemed.InspectorTabs.BioTagDef>
+        <defName>RimTalk_Persona</defName>
+        <mod>cj.rimtalk</mod>
+        <labelKey>RimTalk.BioTab.RimTalkPersona</labelKey>
+        <icon>UI/RimTalkIcon</icon>
+        <when>
+            <li>Verse.Pawn.get_IsColonist</li>
+            <li>Verse.Pawn.get_IsPrisonerOfColony</li>
+            <li>RimTalk.Util.PawnUtil.HasVocalLink</li>
+        </when>
+        <action>RimTalk.UI.PersonaEditorWindow</action>
+        <tipTitleKey>RimTalk.PersonaEditor.Title</tipTitleKey>
+        <tip>RimTalk.Data.PersonaService.GetPersonality</tip>
+        <values>
+            <li>
+                <labelKey>RimTalk.PersonaEditor.Chattiness</labelKey>
+                <method>RimTalk.Data.PersonaService.GetTalkInitiationWeight</method>
+                <style>FloatTwo</style>
+            </li>
+        </values>
+    </UIRethemed.InspectorTabs.BioTagDef>
+</Defs>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Clean Command Bar writes "Casters:" over how many of the selection can use an ability or a
+       piece of gear ("Casters:" then "2 / 5"), in place of the game's corner text. The theme counts
+       them itself, so this count is left out and the game's own text comes back. Loaded only while
+       Clean Command Bar is (LoadFolders.xml). -->
+  <UIRethemed.Gizmos.CornerCountDef>
+    <defName>UIRethemedGizmos_CleanCommandBar</defName>
+    <words>
+      <li>CleanCommandBar.CastableCount</li>
+    </words>
+  </UIRethemed.Gizmos.CornerCountDef>
+
+</Defs>

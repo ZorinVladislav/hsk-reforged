@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The loading screen's own backgrounds. Each is drawn by a class of the mod's own (sceneClass); another
+    mod's can be drawn from its pictures instead, with no code (see the README's "Your own backgrounds").
+    The defNames are what the setting saves, so they stay as they are.
+-->
+<Defs>
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef>
+        <defName>Space</defName>
+        <label>hyperdrive</label>
+        <description>Fly past stars and planets.</description>
+        <icon>planet</icon>
+        <order>10</order>
+        <sceneClass>UIRethemed.LoadingScreen.SpaceFlight</sceneClass>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef>
+        <defName>DropPod</defName>
+        <label>drop pod</label>
+        <description>Fall through the sky with the other pods.</description>
+        <icon>meteor</icon>
+        <order>20</order>
+        <sceneClass>UIRethemed.LoadingScreen.DropPodDescent</sceneClass>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef MayRequire="Ludeon.RimWorld.Odyssey">
+        <defName>Ocean</defName>
+        <label>deep ocean</label>
+        <description>Sink past schools of fish.</description>
+        <icon>waves</icon>
+        <order>30</order>
+        <sceneClass>UIRethemed.LoadingScreen.DeepOcean</sceneClass>
+        <!-- Its fish are Odyssey's, the only fish in the game. -->
+        <showWhen>UIRethemed.LoadingScreen.DeepOcean:Available</showWhen>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef>
+        <defName>Neolithic</defName>
+        <label>neolithic</label>
+        <description>A campfire in the forest, day or night.</description>
+        <icon>campfire</icon>
+        <order>40</order>
+        <sceneClass>UIRethemed.LoadingScreen.NeolithicGameArt</sceneClass>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef MayRequire="Ludeon.RimWorld.Royalty,Ludeon.RimWorld.Ideology">
+        <defName>Archotech</defName>
+        <label>archotech</label>
+        <description>The archonexus among anima trees.</description>
+        <icon>circuitry</icon>
+        <order>50</order>
+        <sceneClass>UIRethemed.LoadingScreen.ArchonexusGrove</sceneClass>
+        <!-- Drawn in both DLCs' pictures. -->
+        <showWhen>UIRethemed.LoadingScreen.ArchonexusGrove:Available</showWhen>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef>
+        <defName>Battle</defName>
+        <label>battle</label>
+        <description>Colonists hold off mechanoids.</description>
+        <icon>crosshair</icon>
+        <order>60</order>
+        <sceneClass>UIRethemed.LoadingScreen.MechBattle</sceneClass>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef MayRequire="Ludeon.RimWorld.Royalty">
+        <defName>ThroneRoom</defName>
+        <label>throne room</label>
+        <description>A stellarch on the throne.</description>
+        <icon>crown</icon>
+        <order>70</order>
+        <sceneClass>UIRethemed.LoadingScreen.ThroneRoom</sceneClass>
+        <!-- Drawn in Royalty's pictures. -->
+        <showWhen>UIRethemed.LoadingScreen.ThroneRoom:Available</showWhen>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+
+    <UIRethemed.LoadingScreen.LoadingBackgroundDef MayRequire="Ludeon.RimWorld.Royalty">
+        <defName>RoyalLanding</defName>
+        <label>royal landing</label>
+        <description>A bestower's shuttle sets down.</description>
+        <icon>airplane-tilt</icon>
+        <order>80</order>
+        <sceneClass>UIRethemed.LoadingScreen.RoyalLanding</sceneClass>
+        <!-- Its people are dressed in Royalty's pictures. -->
+        <showWhen>UIRethemed.LoadingScreen.RoyalLanding:Available</showWhen>
+    </UIRethemed.LoadingScreen.LoadingBackgroundDef>
+</Defs>

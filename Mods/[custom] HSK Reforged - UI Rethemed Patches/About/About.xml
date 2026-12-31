@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>HSK Reforged — UI Rethemed Patches</name>
+  <author>HSK Reforged</author>
+  <packageId>hskreforged.uirethemed.patches</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <description>Подкатегории ArchitectSense, управление скоростью HSK, письма RimHUD, значки меню, категории растений и русские переводы UI Rethemed.</description>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName></li>
+    <li><packageId>skyarkhangel.hsk</packageId><displayName>Hardcore SK</displayName></li>
+    <li><packageId>lazyfridaystudio.uirethemed.core</packageId><displayName>[LFS] UI Rethemed - Core</displayName></li>
+  </modDependencies>
+  <loadAfter>
+    <li>jaxe.rimhud</li>
+    <li>lazyfridaystudio.uirethemed.core</li>
+    <li>lazyfridaystudio.uirethemed.mainbar</li>
+    <li>lazyfridaystudio.uirethemed.notifications</li>
+    <li>lazyfridaystudio.uirethemed.architect</li>
+    <li>lazyfridaystudio.uirethemed.saves</li>
+    <li>lazyfridaystudio.uirethemed.inspectortabs</li>
+    <li>lazyfridaystudio.uirethemed.colonistcard</li>
+    <li>lazyfridaystudio.uirethemed.colonistportrait</li>
+    <li>lazyfridaystudio.uirethemed.relationships</li>
+    <li>lazyfridaystudio.uirethemed.factions</li>
+    <li>lazyfridaystudio.uirethemed.ideology</li>
+    <li>lazyfridaystudio.uirethemed.history</li>
+    <li>lazyfridaystudio.uirethemed.quests</li>
+    <li>lazyfridaystudio.uirethemed.animals</li>
+    <li>lazyfridaystudio.uirethemed.wildlife</li>
+    <li>lazyfridaystudio.uirethemed.schedule</li>
+    <li>lazyfridaystudio.uirethemed.assign</li>
+    <li>lazyfridaystudio.uirethemed.infocard</li>
+    <li>lazyfridaystudio.uirethemed.plants</li>
+    <li>lazyfridaystudio.uirethemed.gizmos</li>
+    <li>lazyfridaystudio.uirethemed.loadingscreen</li>
+    <li>hskreforged.patches</li>
+    <li>lazyfridaystudio.uirethemed.psycasts</li>
+  </loadAfter>
+</ModMetaData>

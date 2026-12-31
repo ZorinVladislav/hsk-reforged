@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Social_Ideoligion>Ideoligion</UIRethemedInspectorTabs_Social_Ideoligion>
+  <UIRethemedInspectorTabs_Social_Relations>Relations</UIRethemedInspectorTabs_Social_Relations>
+  <UIRethemedInspectorTabs_Social_NoRelations>No known relations</UIRethemedInspectorTabs_Social_NoRelations>
+  <UIRethemedInspectorTabs_Social_Interactions>Recent interactions</UIRethemedInspectorTabs_Social_Interactions>
+  <UIRethemedInspectorTabs_Social_Unavailable>Unavailable</UIRethemedInspectorTabs_Social_Unavailable>
+  <UIRethemedInspectorTabs_Social_RoleHeldBy>Held by {0}</UIRethemedInspectorTabs_Social_RoleHeldBy>
+  <UIRethemedInspectorTabs_Social_Opinion>Opinion {0}</UIRethemedInspectorTabs_Social_Opinion>
+  <UIRethemedInspectorTabs_Social_Current>Current</UIRethemedInspectorTabs_Social_Current>
+  <UIRethemedInspectorTabs_Social_RoleYours>Assigned</UIRethemedInspectorTabs_Social_RoleYours>
+  <UIRethemedInspectorTabs_Social_RoleTaken>Taken</UIRethemedInspectorTabs_Social_RoleTaken>
+  <UIRethemedInspectorTabs_Social_RoleActivation>Activation</UIRethemedInspectorTabs_Social_RoleActivation>
+  <UIRethemedInspectorTabs_Social_Chance>Chance</UIRethemedInspectorTabs_Social_Chance>
+  <UIRethemedInspectorTabs_Social_ClickToSelect>Click to select</UIRethemedInspectorTabs_Social_ClickToSelect>
+  <UIRethemedInspectorTabs_Social_ClickToViewIdeo>Click to view the ideoligion</UIRethemedInspectorTabs_Social_ClickToViewIdeo>
+  <UIRethemedInspectorTabs_Social_Certainty>Certainty</UIRethemedInspectorTabs_Social_Certainty>
+  <UIRethemedInspectorTabs_Social_ConversionFactors>Conversion</UIRethemedInspectorTabs_Social_ConversionFactors>
+  <UIRethemedInspectorTabs_Social_TraitsAndMemes>Traits and memes</UIRethemedInspectorTabs_Social_TraitsAndMemes>
+  <UIRethemedInspectorTabs_Social_TraitsAndMemesNote>Agreeing traits make conversion attempts weaker; clashing traits make them stronger.</UIRethemedInspectorTabs_Social_TraitsAndMemesNote>
+  <UIRethemedInspectorTabs_Social_Agrees>Agrees</UIRethemedInspectorTabs_Social_Agrees>
+  <UIRethemedInspectorTabs_Social_Clashes>Clashes</UIRethemedInspectorTabs_Social_Clashes>
+
+  <!-- Sorting and the Social stats -->
+  <UIRethemedInspectorTabs_Social_SortBy>Sort by</UIRethemedInspectorTabs_Social_SortBy>
+  <UIRethemedInspectorTabs_Social_SortTip>Choose the order the relations are listed in.</UIRethemedInspectorTabs_Social_SortTip>
+  <UIRethemedInspectorTabs_Social_Sort_Relation>Relation</UIRethemedInspectorTabs_Social_Sort_Relation>
+  <UIRethemedInspectorTabs_Social_Sort_Opinion>Opinion</UIRethemedInspectorTabs_Social_Sort_Opinion>
+  <UIRethemedInspectorTabs_Social_Sort_TheirOpinion>Their opinion</UIRethemedInspectorTabs_Social_Sort_TheirOpinion>
+  <UIRethemedInspectorTabs_Social_Sort_Name>Name</UIRethemedInspectorTabs_Social_Sort_Name>
+  <UIRethemedInspectorTabs_Social_Stats>Social stats</UIRethemedInspectorTabs_Social_Stats>
+  <UIRethemedInspectorTabs_Social_StatsToggleTip>Show the Social stats card at the side, over the recent interactions: social impact, negotiation, trade price, arrest, suppression, conversion, psychic sensitivity and market value.</UIRethemedInspectorTabs_Social_StatsToggleTip>
+  <UIRethemedInspectorTabs_Social_StatsCard>Stats</UIRethemedInspectorTabs_Social_StatsCard>
+  <UIRethemedInspectorTabs_Social_StatIncapable>Incapable</UIRethemedInspectorTabs_Social_StatIncapable>
+  <UIRethemedInspectorTabs_Social_StatIncapableTip>{0} is incapable of what {1} is for, so it doesn't apply to {PAWN_objective}.</UIRethemedInspectorTabs_Social_StatIncapableTip>
+  <UIRethemedInspectorTabs_Social_NoStats>No social stats to show for this pawn.</UIRethemedInspectorTabs_Social_NoStats>
+  <UIRethemedInspectorTabs_Social_ChooseRoleDisabled>No role can be chosen: the ideoligion has no roles to give, or no role change ritual.</UIRethemedInspectorTabs_Social_ChooseRoleDisabled>
+</LanguageData>

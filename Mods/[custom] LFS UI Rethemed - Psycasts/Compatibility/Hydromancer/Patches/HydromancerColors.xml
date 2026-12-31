@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The Hydromancer path's colour on the passive tree, among the mod's own paths' colours on its tab in
+  Core's settings, so players pick it there. Its shape names it (Defs/HydromancerPathShapes.xml).
+  Water's blue, after its art.
+-->
+<Patch>
+  <Operation Class="PatchOperationInsert">
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedPsycasts_Theme"]/colors/li[key="pathNightstalker"]</xpath>
+    <order>Append</order>
+    <value>
+      <li>
+        <key>pathHydromancer</key>
+        <label>hydromancer</label>
+        <description>The Hydromancer path on the passive tree, the drop. From VPE - Hydromancer.</description>
+        <group>Paths</group>
+        <color>3F86D9</color>
+      </li>
+    </value>
+  </Operation>
+</Patch>

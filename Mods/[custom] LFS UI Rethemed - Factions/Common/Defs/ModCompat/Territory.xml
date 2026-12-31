@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Territory and travel mods: what they know about a faction, as cards in the details, and what
+  belongs to the colony itself on the title bar's summary. Hegemony has a file of its own.
+
+  Air Territories has no package id here, and Roads of the Rim has forks under different ids, so
+  those go by requiresType. Members are named as ModMember.cs describes.
+-->
+<Defs>
+
+  <!-- Faction Territories and Vassalage -->
+
+  <UIRethemed.Factions.FactionCardDef MayRequire="jaeger972.factionterritories">
+    <defName>UIRethemedFactions_FactionTerritories</defName>
+    <label>territory</label>
+    <order>120</order>
+    <rows>
+      <li>
+        <label>claimed tiles</label>
+        <description>The world tiles this faction claims, from Faction Territories and Vassalage. A contested tile counts for each faction claiming it.</description>
+        <iconPath>UIRethemedCore/Phosphor/map-trifold</iconPath>
+        <value>FactionTerritories.TerritoryOwnershipCache:TryGetFactionMapUnsafeForMainThreadOnly.where(Value, factionid)</value>
+        <format>{0} tiles</format>
+        <hideIfZero>true</hideIfZero>
+        <slow>true</slow>
+      </li>
+      <li>
+        <label>vassal outposts</label>
+        <description>Its former settlements that are now your vassal outposts.</description>
+        <iconPath>UIRethemedCore/Phosphor/crown-simple</iconPath>
+        <color>Yellow</color>
+        <value>FactionTerritories.Vassalise.FactionTerritories_VassalOutpost:WorldObjects.where(originalFactionLoadID, factionid)</value>
+        <tip>FactionTerritories.Vassalise.FactionTerritories_VassalOutpost:WorldObjects.where(originalFactionLoadID, factionid).join()</tip>
+        <hideIfZero>true</hideIfZero>
+      </li>
+      <li>
+        <label>vassalage points</label>
+        <description>Points your vassals of this faction have built up to spend.</description>
+        <iconPath>UIRethemedCore/Phosphor/medal</iconPath>
+        <color>Yellow</color>
+        <value>FactionTerritories.Vassalise.VassalagePointsComponent:Instance.GetPoints(factionid)</value>
+        <hideIfZero>true</hideIfZero>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <UIRethemed.Factions.FactionTrendDef MayRequire="jaeger972.factionterritories">
+    <defName>UIRethemedFactions_FactionTerritories_Trend</defName>
+    <label>territory</label>
+    <iconPath>UIRethemedCore/Phosphor/map-trifold</iconPath>
+    <color>Green</color>
+    <order>120</order>
+    <value>FactionTerritories.TerritoryOwnershipCache:TryGetFactionMapUnsafeForMainThreadOnly.where(Value, factionid)</value>
+  </UIRethemed.Factions.FactionTrendDef>
+
+  <!-- Air Territories -->
+
+  <UIRethemed.Factions.FactionCardDef>
+    <defName>UIRethemedFactions_AirTerritories</defName>
+    <label>airspace</label>
+    <order>130</order>
+    <requiresType>AirTerritories.Components.AirTerritoriesGameComponent</requiresType>
+    <rows>
+      <li>
+        <label>transit permit</label>
+        <description>You may fly through this faction's airspace.</description>
+        <iconPath>UIRethemedCore/Phosphor/rocket-launch</iconPath>
+        <color>Green</color>
+        <value>AirTerritories.Components.AirTerritoriesGameComponent:Component.HasActivePermit(faction)</value>
+        <format>Active</format>
+      </li>
+      <li>
+        <label>passes left</label>
+        <description>How many more flights your permit covers.</description>
+        <iconPath>UIRethemedCore/Phosphor/path</iconPath>
+        <value>AirTerritories.Components.AirTerritoriesGameComponent:Component.permitsByFaction.item(faction).remainingPasses</value>
+        <showWhen>AirTerritories.Components.AirTerritoriesGameComponent:Component.permitsByFaction.item(faction).remainingPasses.atLeast(0)</showWhen>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <!-- Roads of the Rim -->
+
+  <UIRethemed.Factions.FactionCardDef>
+    <defName>UIRethemedFactions_RoadsOfTheRim</defName>
+    <label>road construction</label>
+    <order>140</order>
+    <requiresType>RoadsOfTheRim.WorldComponent_FactionRoadConstructionHelp</requiresType>
+    <rows>
+      <li>
+        <label>road crews</label>
+        <description>This faction is helping to build one of your roads. Their help costs goodwill when the work finishes.</description>
+        <iconPath>UIRethemedCore/Phosphor/path</iconPath>
+        <color>Green</color>
+        <value>RoadsOfTheRim.WorldComponent_FactionRoadConstructionHelp:Component.getCurrentlyHelping(faction)</value>
+        <format>Helping now</format>
+      </li>
+      <li>
+        <label>road crews</label>
+        <description>This faction helped with a road recently, and can't again for a while.</description>
+        <iconPath>UIRethemedCore/Phosphor/path</iconPath>
+        <color>Yellow</color>
+        <value>RoadsOfTheRim.WorldComponent_FactionRoadConstructionHelp:Component.daysBeforeFactionCanHelp(faction)</value>
+        <format>In {0} days</format>
+        <showWhen>RoadsOfTheRim.WorldComponent_FactionRoadConstructionHelp:Component.inCooldown(faction)</showWhen>
+        <hideWhen>RoadsOfTheRim.WorldComponent_FactionRoadConstructionHelp:Component.getCurrentlyHelping(faction)</hideWhen>
+      </li>
+    </rows>
+  </UIRethemed.Factions.FactionCardDef>
+
+  <UIRethemed.Factions.FactionSummaryDef>
+    <defName>UIRethemedFactions_RoadsOfTheRim_Sites</defName>
+    <label>road sites</label>
+    <description>Road construction sites underway on the world map.</description>
+    <iconPath>UIRethemedCore/Phosphor/path</iconPath>
+    <color>Blue</color>
+    <order>140</order>
+    <requiresType>RoadsOfTheRim.RoadConstructionSite</requiresType>
+    <value>RoadsOfTheRim.RoadConstructionSite:WorldObjects</value>
+  </UIRethemed.Factions.FactionSummaryDef>
+
+  <!-- Vanilla Outposts Expanded: outposts are the colony's, not another faction's -->
+
+  <UIRethemed.Factions.FactionSummaryDef MayRequire="vanillaexpanded.outposts">
+    <defName>UIRethemedFactions_VanillaOutposts</defName>
+    <label>outposts</label>
+    <description>Your outposts on the world map.</description>
+    <iconPath>UIRethemedCore/Phosphor/flag-banner</iconPath>
+    <color>Green</color>
+    <order>150</order>
+    <value>Outposts.Outpost:WorldObjects</value>
+    <lines>
+      <li>
+        <label>yours</label>
+        <value>Outposts.Outpost:WorldObjects.join()</value>
+      </li>
+    </lines>
+  </UIRethemed.Factions.FactionSummaryDef>
+
+</Defs>

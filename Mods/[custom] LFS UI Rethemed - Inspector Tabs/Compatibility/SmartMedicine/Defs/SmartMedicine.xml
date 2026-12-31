@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Smart Medicine draws its UI in vanilla's Gear and Health tabs, which the themed tabs stand in
+        for. These bring it to the themed ones, through the mod's own methods.
+    -->
+
+    <!-- Stock up: what a colonist keeps in their inventory, in place of the Gear tab's rows and button. -->
+    <UIRethemed.InspectorTabs.GearStockDef>
+        <defName>SmartMedicine_StockUp</defName>
+        <label>stocked items</label>
+        <mod>Memegoddess.SmartMedicine</mod>
+        <enabled>SmartMedicine.Mod.settings.stockUp</enabled>
+        <items>SmartMedicine.StockUpUtility.StockingUpList</items>
+        <wanted>SmartMedicine.StockUpUtility.StockUpCount</wanted>
+        <held>SmartMedicine.StockUpUtility.HasItemCount</held>
+        <setWanted>SmartMedicine.StockUpUtility.SetStockCount</setWanted>
+        <available>SmartMedicine.StockUpUtility.EnoughAvailable</available>
+        <stop>SmartMedicine.StockUpUtility.StockUpStop</stop>
+        <settings>SmartMedicine.Dialog_StockUp</settings>
+        <settingsKey>TD.StockUpSettings</settingsKey>
+        <copy>SmartMedicine.StockUpUtility.StockUpCopySettings</copy>
+        <copiedFrom>SmartMedicine.SmartMedicineGameComp.Get.copiedPawn</copiedFrom>
+        <paste>SmartMedicine.StockUpUtility.StockUpPasteSettings</paste>
+        <clear>SmartMedicine.StockUpUtility.StockUpClearSettings</clear>
+        <clearKey>TD.ClearStockUp</clearKey>
+        <pasteKey>TD.CopyStockUpFrom</pasteKey>
+        <cancelCopyKey>TD.CancelCopyStockUp</cancelCopyKey>
+        <pausedKey>TD.Paused</pausedKey>
+        <pausedDetailKey>TD.NotEnoughStockUp</pausedDetailKey>
+        <encumberedKey>TD.Encumbered</encumberedKey>
+    </UIRethemed.InspectorTabs.GearStockDef>
+
+    <!-- Care for one condition: its right-click menu and icons on the Health tab's rows. -->
+    <UIRethemed.InspectorTabs.HediffCareDef>
+        <defName>SmartMedicine_HediffCare</defName>
+        <mod>Memegoddess.SmartMedicine</mod>
+        <menu>SmartMedicine.HediffRowPriorityCare.CreateCareMenuOptionsWithList</menu>
+        <icons>SmartMedicine.HediffRowPriorityCare.GetElementsByList</icons>
+    </UIRethemed.InspectorTabs.HediffCareDef>
+
+    <!-- Surgery uses the best medicine, whatever the pawn's medical care is set to. -->
+    <UIRethemed.InspectorTabs.CareSwitchDef>
+        <defName>SmartMedicine_SurgeryUsesBest</defName>
+        <labelKey>TD.PawnSettingSurgeryUnlimited</labelKey>
+        <descriptionKey>TD.DefaultSurgeryUnlimited</descriptionKey>
+        <mod>Memegoddess.SmartMedicine</mod>
+        <pawnsOn>SmartMedicine.SurgeryUnlimited.SurgeryUnlimitedGameComponent.Get.surgeryUnlimited</pawnsOn>
+        <set>SmartMedicine.SurgeryUnlimited.SurgeryUnlimitedGameComponent.Set</set>
+        <icon>UIRethemedCore/Phosphor/knife</icon>
+    </UIRethemed.InspectorTabs.CareSwitchDef>
+</Defs>

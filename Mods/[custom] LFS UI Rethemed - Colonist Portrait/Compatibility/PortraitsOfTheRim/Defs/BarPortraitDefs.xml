@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Portraits of the Rim keeps a portrait object for each pawn (PortraitUtils.GetPortrait) and draws
+       its layers with RenderPortrait, into a square. It has no colonist bar of its own, so its tick in
+       the settings is off until it's turned on. The bar shows it for humanlike colonists of 7 and over
+       whose portrait the player hasn't hidden with its button on the inspect pane, and leaves the dead
+       to the game's, as Portraits of the Rim does and as UI Rethemed - Colonist Card's slot does.
+       RenderPortrait paints a flat box behind the layers and a grey frame round them, which would
+       cover the portrait's own background and outline, so those two calls are left out while it draws. -->
+  <UIRethemed.ColonistPortrait.BarPortraitDef>
+    <defName>UIRethemedColonistPortrait_PortraitsOfTheRim</defName>
+    <mod>TwoPenny.PortraitsOfTheRim</mod>
+    <portrait>PortraitsOfTheRim.PortraitUtils.GetPortrait</portrait>
+    <showFor>
+      <li>PortraitsOfTheRim.PortraitUtils.ShouldShowPortrait</li>
+      <li>PortraitsOfTheRim.Portrait.get_ShouldShow</li>
+    </showFor>
+    <hideFor>
+      <li>Verse.Pawn.get_Dead</li>
+    </hideFor>
+    <draw>PortraitsOfTheRim.Portrait.RenderPortrait</draw>
+    <aspect>1</aspect>
+    <quiet>
+      <li>Verse.Widgets.DrawBoxSolid</li>
+      <li>Verse.Widgets.DrawBox</li>
+    </quiet>
+  </UIRethemed.ColonistPortrait.BarPortraitDef>
+</Defs>

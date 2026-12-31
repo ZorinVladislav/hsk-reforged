@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ReGrowth 2's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Decoration"]/plants</xpath>
+        <value>
+            <li>Plant_DesertDandelion</li>
+            <li>RG_FlowerCactus</li>
+            <li>RG_Plant_BlueDandelion</li>
+            <li>RG_Plant_Cathedralis</li>
+            <li>RG_Plant_Deathbell</li>
+            <li>RG_Plant_Dervish</li>
+            <li>RG_Plant_LupineIceland</li>
+            <li>RG_Plant_Oxalis</li>
+            <li>RG_Plant_Plumeria</li>
+            <li>RG_Plant_RedDandelion</li>
+            <li>RG_Plant_RedMountainFlower</li>
+            <li>RG_Plant_TigerLily</li>
+        </value>
+    </Operation>
+    <!-- Tundra cotton is grown for its cloth, though it's pretty too. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Materials"]/plants</xpath>
+        <value>
+            <li>RG_Plant_TundraCotton</li>
+        </value>
+    </Operation>
+    <!-- Fruit trees and bushes are trees, whatever they give. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+        <value>
+            <li>RG_Plant_BerryCultivated</li>
+            <li>RG_Plant_BlueTreePine</li>
+            <li>RG_Plant_LargeTreePine</li>
+            <li>RG_Plant_OrangeTreePine</li>
+            <li>RG_Plant_RaspberryCultivated</li>
+            <li>RG_Plant_TallPalmTree</li>
+            <li>RG_Plant_TreeAspenRed</li>
+            <li>RG_Plant_TreeAspenYellow</li>
+            <li>RG_Plant_TreeCornish</li>
+            <li>RG_Plant_TreeDwarfPalm</li>
+            <li>RG_Plant_TreeSplitpine</li>
+            <li>RG_Plant_TreeToxipine</li>
+            <li>RG_Plant_TreeToxiTeak</li>
+            <li>RG_Plant_TreeWhiteWillow</li>
+            <li>RG_Tree_TundraTreePine</li>
+        </value>
+    </Operation>
+</Patch>

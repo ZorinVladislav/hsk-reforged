@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Gear_Overview>Overview</UIRethemedInspectorTabs_Gear_Overview>
+  <UIRethemedInspectorTabs_Gear_Portrait>Portrait</UIRethemedInspectorTabs_Gear_Portrait>
+  <UIRethemedInspectorTabs_Gear_Unarmed>Unarmed</UIRethemedInspectorTabs_Gear_Unarmed>
+  <UIRethemedInspectorTabs_Gear_List>List</UIRethemedInspectorTabs_Gear_List>
+  <UIRethemedInspectorTabs_Gear_ListTip>Show gear as a list instead of around the portrait.</UIRethemedInspectorTabs_Gear_ListTip>
+  <UIRethemedInspectorTabs_Gear_Rotate>Rotate portrait</UIRethemedInspectorTabs_Gear_Rotate>
+  <UIRethemedInspectorTabs_Gear_ToggleHeadgear>Show or hide headgear on the portrait.</UIRethemedInspectorTabs_Gear_ToggleHeadgear>
+  <UIRethemedInspectorTabs_Gear_EmptySlot>{0}: empty</UIRethemedInspectorTabs_Gear_EmptySlot>
+  <UIRethemedInspectorTabs_Gear_Mass>{0} / {1} kg</UIRethemedInspectorTabs_Gear_Mass>
+  <UIRethemedInspectorTabs_Gear_OutOf>{0} / {1}</UIRethemedInspectorTabs_Gear_OutOf>
+  <UIRethemedInspectorTabs_Gear_ClickForOptions>Click for options</UIRethemedInspectorTabs_Gear_ClickForOptions>
+  <UIRethemedInspectorTabs_Gear_RightClickForOptions>Right-click for options</UIRethemedInspectorTabs_Gear_RightClickForOptions>
+  <UIRethemedInspectorTabs_Gear_DragOrRightClick>Click or drag to move it · right-click for options</UIRethemedInspectorTabs_Gear_DragOrRightClick>
+
+  <!-- Picking an item up and putting it somewhere: what the held item's card says a drop there does, or why it can't. -->
+  <UIRethemedInspectorTabs_Gear_Drag_Wear>Wear</UIRethemedInspectorTabs_Gear_Drag_Wear>
+  <UIRethemedInspectorTabs_Gear_Drag_Wield>Equip</UIRethemedInspectorTabs_Gear_Drag_Wield>
+  <UIRethemedInspectorTabs_Gear_Drag_Stow>Put in the inventory</UIRethemedInspectorTabs_Gear_Drag_Stow>
+  <UIRethemedInspectorTabs_Gear_Drag_CantHere>Can't put it here</UIRethemedInspectorTabs_Gear_Drag_CantHere>
+  <UIRethemedInspectorTabs_Gear_Drag_ClickHint>Click where it goes · right-click to put it back</UIRethemedInspectorTabs_Gear_Drag_ClickHint>
+  <UIRethemedInspectorTabs_Gear_Drag_LetGoHint>Let go where it goes · right-click to put it back</UIRethemedInspectorTabs_Gear_Drag_LetGoHint>
+  <UIRethemedInspectorTabs_Gear_Drag_Deliver>Deliver to {0}</UIRethemedInspectorTabs_Gear_Drag_Deliver>
+  <UIRethemedInspectorTabs_Gear_Drag_Store>Store in {0}</UIRethemedInspectorTabs_Gear_Drag_Store>
+  <UIRethemedInspectorTabs_Gear_Drag_PutDown>Put down here</UIRethemedInspectorTabs_Gear_Drag_PutDown>
+  <UIRethemedInspectorTabs_Gear_Drag_Cant>Can't put it there</UIRethemedInspectorTabs_Gear_Drag_Cant>
+  <UIRethemedInspectorTabs_Gear_Drag_CantPutThere>Can't put it there</UIRethemedInspectorTabs_Gear_Drag_CantPutThere>
+  <UIRethemedInspectorTabs_Gear_Drag_CantWear>{0} can't wear {1}</UIRethemedInspectorTabs_Gear_Drag_CantWear>
+  <UIRethemedInspectorTabs_Gear_Drag_WouldRemoveLocked>It would take off {0}, which can't come off</UIRethemedInspectorTabs_Gear_Drag_WouldRemoveLocked>
+  <UIRethemedInspectorTabs_Gear_Drag_CantSwap>{0} can't be put away</UIRethemedInspectorTabs_Gear_Drag_CantSwap>
+  <UIRethemedInspectorTabs_Gear_Drag_NotGear>{0} can't be worn or equipped</UIRethemedInspectorTabs_Gear_Drag_NotGear>
+  <UIRethemedInspectorTabs_Gear_Drag_NoPack>{0} has no inventory</UIRethemedInspectorTabs_Gear_Drag_NoPack>
+  <UIRethemedInspectorTabs_Gear_Drag_OtherMap>{0} isn't on this map</UIRethemedInspectorTabs_Gear_Drag_OtherMap>
+  <UIRethemedInspectorTabs_Gear_Drag_NotNeeded>{0} doesn't need {1}</UIRethemedInspectorTabs_Gear_Drag_NotNeeded>
+  <UIRethemedInspectorTabs_Gear_Drag_NotAllowed>{0} doesn't take {1}</UIRethemedInspectorTabs_Gear_Drag_NotAllowed>
+  <UIRethemedInspectorTabs_Gear_Drag_CantHold>{0} can't hold {1}</UIRethemedInspectorTabs_Gear_Drag_CantHold>
+  <UIRethemedInspectorTabs_Gear_Drag_NotSetFor>{0} isn't set to take {1}</UIRethemedInspectorTabs_Gear_Drag_NotSetFor>
+  <UIRethemedInspectorTabs_Gear_Drag_HitPointsRange>{0} only takes items at {1} to {2} hit points</UIRethemedInspectorTabs_Gear_Drag_HitPointsRange>
+  <UIRethemedInspectorTabs_Gear_Drag_QualityRange>{0} only takes {1} to {2} quality</UIRethemedInspectorTabs_Gear_Drag_QualityRange>
+  <UIRethemedInspectorTabs_Gear_Drag_SpecialOff>{0} has {1} off</UIRethemedInspectorTabs_Gear_Drag_SpecialOff>
+  <UIRethemedInspectorTabs_Gear_Drag_AsksFirst>{0}, so you'll be asked first</UIRethemedInspectorTabs_Gear_Drag_AsksFirst>
+  <UIRethemedInspectorTabs_Gear_Drag_NoRoom>No room for {1} in {0}</UIRethemedInspectorTabs_Gear_Drag_NoRoom>
+
+  <UIRethemedInspectorTabs_Gear_Card_AlsoCovers>Also covers the {0} slot</UIRethemedInspectorTabs_Gear_Card_AlsoCovers>
+  <UIRethemedInspectorTabs_Gear_Card_Protection>Protection</UIRethemedInspectorTabs_Gear_Card_Protection>
+  <UIRethemedInspectorTabs_Gear_Card_WornOn>Worn on</UIRethemedInspectorTabs_Gear_Card_WornOn>
+  <UIRethemedInspectorTabs_Gear_Card_Combat>Combat</UIRethemedInspectorTabs_Gear_Card_Combat>
+  <UIRethemedInspectorTabs_Gear_Card_Resistances>Resistances</UIRethemedInspectorTabs_Gear_Card_Resistances>
+  <UIRethemedInspectorTabs_Gear_Card_Effects>While worn</UIRethemedInspectorTabs_Gear_Card_Effects>
+  <UIRethemedInspectorTabs_Gear_Card_Details>Details</UIRethemedInspectorTabs_Gear_Card_Details>
+  <UIRethemedInspectorTabs_Gear_Card_Damage>Damage</UIRethemedInspectorTabs_Gear_Card_Damage>
+  <UIRethemedInspectorTabs_Gear_Card_ArmorPenetration>Armor penetration</UIRethemedInspectorTabs_Gear_Card_ArmorPenetration>
+  <UIRethemedInspectorTabs_Gear_Card_Range>Range</UIRethemedInspectorTabs_Gear_Card_Range>
+  <UIRethemedInspectorTabs_Gear_Card_Burst>Burst</UIRethemedInspectorTabs_Gear_Card_Burst>
+  <UIRethemedInspectorTabs_Gear_Card_Warmup>Aim time</UIRethemedInspectorTabs_Gear_Card_Warmup>
+  <UIRethemedInspectorTabs_Gear_Card_Seconds>{0} s</UIRethemedInspectorTabs_Gear_Card_Seconds>
+  <UIRethemedInspectorTabs_Gear_Card_FullCycle>Time between bursts</UIRethemedInspectorTabs_Gear_Card_FullCycle>
+  <UIRethemedInspectorTabs_Gear_Card_RangedDps>Damage per second</UIRethemedInspectorTabs_Gear_Card_RangedDps>
+  <UIRethemedInspectorTabs_Gear_Card_PerSecond>{0} damage per second</UIRethemedInspectorTabs_Gear_Card_PerSecond>
+  <UIRethemedInspectorTabs_Gear_Card_DamagePerHit>Damage per hit</UIRethemedInspectorTabs_Gear_Card_DamagePerHit>
+  <UIRethemedInspectorTabs_Gear_Card_DamagePerShot>Damage per shot</UIRethemedInspectorTabs_Gear_Card_DamagePerShot>
+  <UIRethemedInspectorTabs_Gear_Card_Tiles>{0} tiles</UIRethemedInspectorTabs_Gear_Card_Tiles>
+  <UIRethemedInspectorTabs_Gear_Card_TimeBetweenHits>Time between hits</UIRethemedInspectorTabs_Gear_Card_TimeBetweenHits>
+  <UIRethemedInspectorTabs_Gear_TakeOff>Take off</UIRethemedInspectorTabs_Gear_TakeOff>
+  <UIRethemedInspectorTabs_Gear_TakeOffTip>{0} takes this off and drops it.</UIRethemedInspectorTabs_Gear_TakeOffTip>
+  <UIRethemedInspectorTabs_Gear_DropTip>{0} drops this.</UIRethemedInspectorTabs_Gear_DropTip>
+  <UIRethemedInspectorTabs_Gear_TakeOffByColonist>A colonist comes and strips this one item.</UIRethemedInspectorTabs_Gear_TakeOffByColonist>
+  <UIRethemedInspectorTabs_Gear_TakeOffStuck>This can't be stripped.</UIRethemedInspectorTabs_Gear_TakeOffStuck>
+  <UIRethemedInspectorTabs_Gear_StripItem>Strip this</UIRethemedInspectorTabs_Gear_StripItem>
+  <UIRethemedInspectorTabs_Gear_StripItemCancel>Stop stripping this</UIRethemedInspectorTabs_Gear_StripItemCancel>
+  <UIRethemedInspectorTabs_Gear_Compare>Compare with equipped</UIRethemedInspectorTabs_Gear_Compare>
+  <UIRethemedInspectorTabs_Gear_CompareWith>Compare with {0}</UIRethemedInspectorTabs_Gear_CompareWith>
+  <UIRethemedInspectorTabs_Gear_CompareTitle>Compare gear</UIRethemedInspectorTabs_Gear_CompareTitle>
+  <UIRethemedInspectorTabs_Gear_CompareWorn>Worn</UIRethemedInspectorTabs_Gear_CompareWorn>
+  <UIRethemedInspectorTabs_Gear_CompareHeld>Equipped</UIRethemedInspectorTabs_Gear_CompareHeld>
+  <UIRethemedInspectorTabs_Gear_CompareOther>Comparing</UIRethemedInspectorTabs_Gear_CompareOther>
+  <UIRethemedInspectorTabs_Gear_Card_Overall>Overall {0}</UIRethemedInspectorTabs_Gear_Card_Overall>
+  <UIRethemedInspectorTabs_Gear_Card_Sources>Sources</UIRethemedInspectorTabs_Gear_Card_Sources>
+  <UIRethemedInspectorTabs_Gear_Card_Natural>Natural armor</UIRethemedInspectorTabs_Gear_Card_Natural>
+  <UIRethemedInspectorTabs_Gear_Card_NoArmor>Nothing worn protects against this.</UIRethemedInspectorTabs_Gear_Card_NoArmor>
+  <UIRethemedInspectorTabs_Gear_Card_ByBodyPart>By body part</UIRethemedInspectorTabs_Gear_Card_ByBodyPart>
+  <UIRethemedInspectorTabs_Gear_Card_Breakdown>Breakdown</UIRethemedInspectorTabs_Gear_Card_Breakdown>
+  <UIRethemedInspectorTabs_Gear_Card_OtherSources>Traits, genes and health</UIRethemedInspectorTabs_Gear_Card_OtherSources>
+  <UIRethemedInspectorTabs_Gear_Card_Load>Load</UIRethemedInspectorTabs_Gear_Card_Load>
+  <UIRethemedInspectorTabs_Gear_Card_Carried>Carried</UIRethemedInspectorTabs_Gear_Card_Carried>
+  <UIRethemedInspectorTabs_Gear_Card_GearMass>Worn and equipped</UIRethemedInspectorTabs_Gear_Card_GearMass>
+  <UIRethemedInspectorTabs_Gear_Card_FreeSpace>Free space</UIRethemedInspectorTabs_Gear_Card_FreeSpace>
+  <UIRethemedInspectorTabs_Gear_Card_Capacity>Capacity</UIRethemedInspectorTabs_Gear_Card_Capacity>
+  <UIRethemedInspectorTabs_Gear_Card_Heaviest>Heaviest items</UIRethemedInspectorTabs_Gear_Card_Heaviest>
+  <UIRethemedInspectorTabs_Gear_Card_ByItem>{0} by item</UIRethemedInspectorTabs_Gear_Card_ByItem>
+  <UIRethemedInspectorTabs_Gear_Card_LoadEffects>Effects of the load</UIRethemedInspectorTabs_Gear_Card_LoadEffects>
+  <UIRethemedInspectorTabs_Gear_Card_LoadedAmmo>Loaded</UIRethemedInspectorTabs_Gear_Card_LoadedAmmo>
+  <UIRethemedInspectorTabs_Gear_Card_Magazine>Magazine</UIRethemedInspectorTabs_Gear_Card_Magazine>
+  <UIRethemedInspectorTabs_Gear_Card_SpareAmmo>Spare ammo</UIRethemedInspectorTabs_Gear_Card_SpareAmmo>
+
+  <UIRethemedInspectorTabs_Gear_Status_Locked>Locked</UIRethemedInspectorTabs_Gear_Status_Locked>
+  <UIRethemedInspectorTabs_Gear_Status_Lodger>Quest gear</UIRethemedInspectorTabs_Gear_Status_Lodger>
+  <UIRethemedInspectorTabs_Gear_Status_Forced>Forced</UIRethemedInspectorTabs_Gear_Status_Forced>
+  <UIRethemedInspectorTabs_Gear_Status_Tainted>Tainted</UIRethemedInspectorTabs_Gear_Status_Tainted>
+  <UIRethemedInspectorTabs_Gear_Status_Torn>Torn</UIRethemedInspectorTabs_Gear_Status_Torn>
+  <UIRethemedInspectorTabs_Gear_Torn>Worn down past half its durability: wearing it upsets colonists.</UIRethemedInspectorTabs_Gear_Torn>
+  <UIRethemedInspectorTabs_Gear_Status_Biocoded>Biocoded</UIRethemedInspectorTabs_Gear_Status_Biocoded>
+  <UIRethemedInspectorTabs_Gear_Status_Brawler>Brawler</UIRethemedInspectorTabs_Gear_Status_Brawler>
+  <UIRethemedInspectorTabs_Gear_Info>Info</UIRethemedInspectorTabs_Gear_Info>
+  <UIRethemedInspectorTabs_Gear_Force>Force wear</UIRethemedInspectorTabs_Gear_Force>
+  <UIRethemedInspectorTabs_Gear_Unforce>Stop forcing</UIRethemedInspectorTabs_Gear_Unforce>
+  <UIRethemedInspectorTabs_Gear_Biocoded>Biocoded: only its owner can use it.</UIRethemedInspectorTabs_Gear_Biocoded>
+  <UIRethemedInspectorTabs_Gear_ForceAll>Force all worn</UIRethemedInspectorTabs_Gear_ForceAll>
+  <UIRethemedInspectorTabs_Gear_UnforceAll>Stop forcing all</UIRethemedInspectorTabs_Gear_UnforceAll>
+  <UIRethemedInspectorTabs_Gear_ForceNothing>Nothing to change.</UIRethemedInspectorTabs_Gear_ForceNothing>
+  <UIRethemedInspectorTabs_Gear_RightClickForActions>Right-click for gear actions</UIRethemedInspectorTabs_Gear_RightClickForActions>
+  <UIRethemedInspectorTabs_Gear_ActionsFor>Gear for {0}</UIRethemedInspectorTabs_Gear_ActionsFor>
+  <UIRethemedInspectorTabs_Gear_StripEverything>Strip</UIRethemedInspectorTabs_Gear_StripEverything>
+  <UIRethemedInspectorTabs_Gear_StripTainted>Strip tainted</UIRethemedInspectorTabs_Gear_StripTainted>
+  <UIRethemedInspectorTabs_Gear_StripUntainted>Strip untainted</UIRethemedInspectorTabs_Gear_StripUntainted>
+  <UIRethemedInspectorTabs_Gear_StripDamaged>Strip damaged</UIRethemedInspectorTabs_Gear_StripDamaged>
+  <UIRethemedInspectorTabs_Gear_StripWeapons>Strip weapons</UIRethemedInspectorTabs_Gear_StripWeapons>
+  <UIRethemedInspectorTabs_Gear_StripInventory>Strip inventory</UIRethemedInspectorTabs_Gear_StripInventory>
+  <UIRethemedInspectorTabs_Gear_StripNothing>Nothing to strip.</UIRethemedInspectorTabs_Gear_StripNothing>
+  <UIRethemedInspectorTabs_Gear_StripOrdered>Waiting for a colonist. Click to cancel.</UIRethemedInspectorTabs_Gear_StripOrdered>
+  <UIRethemedInspectorTabs_Gear_StripBySelf>{0} takes these off and drops them:</UIRethemedInspectorTabs_Gear_StripBySelf>
+  <UIRethemedInspectorTabs_Gear_StripByColonist>A colonist comes to take:</UIRethemedInspectorTabs_Gear_StripByColonist>
+  <UIRethemedInspectorTabs_Gear_StripNotOnMap>Only a pawn or corpse on the map can be stripped.</UIRethemedInspectorTabs_Gear_StripNotOnMap>
+  <UIRethemedInspectorTabs_Gear_StripNotAllowed>Only your colonists, downed pawns, secure prisoners and corpses can be stripped.</UIRethemedInspectorTabs_Gear_StripNotAllowed>
+  <UIRethemedInspectorTabs_Gear_LodgerKeepsGear>Quest guests keep the gear they came with.</UIRethemedInspectorTabs_Gear_LodgerKeepsGear>
+  <UIRethemedInspectorTabs_Gear_CannotManipulate>{0} can't hold anything.</UIRethemedInspectorTabs_Gear_CannotManipulate>
+
+  <UIRethemedInspectorTabs_Gear_Slot_Head>Head</UIRethemedInspectorTabs_Gear_Slot_Head>
+  <UIRethemedInspectorTabs_Gear_Slot_Face>Face</UIRethemedInspectorTabs_Gear_Slot_Face>
+  <UIRethemedInspectorTabs_Gear_Slot_Outer>Outer</UIRethemedInspectorTabs_Gear_Slot_Outer>
+  <UIRethemedInspectorTabs_Gear_Slot_Middle>Middle</UIRethemedInspectorTabs_Gear_Slot_Middle>
+  <UIRethemedInspectorTabs_Gear_Slot_Shirt>Shirt</UIRethemedInspectorTabs_Gear_Slot_Shirt>
+  <UIRethemedInspectorTabs_Gear_Slot_Belt>Belt</UIRethemedInspectorTabs_Gear_Slot_Belt>
+  <UIRethemedInspectorTabs_Gear_Slot_Hands>Hands</UIRethemedInspectorTabs_Gear_Slot_Hands>
+  <UIRethemedInspectorTabs_Gear_Slot_Legs>Legs</UIRethemedInspectorTabs_Gear_Slot_Legs>
+  <UIRethemedInspectorTabs_Gear_Slot_Feet>Feet</UIRethemedInspectorTabs_Gear_Slot_Feet>
+  <UIRethemedInspectorTabs_Gear_Slot_Extra>Extra</UIRethemedInspectorTabs_Gear_Slot_Extra>
+  <UIRethemedInspectorTabs_Gear_Slot_Primary>Weapon</UIRethemedInspectorTabs_Gear_Slot_Primary>
+  <UIRethemedInspectorTabs_Gear_Slot_Sidearm>Sidearm</UIRethemedInspectorTabs_Gear_Slot_Sidearm>
+  <UIRethemedInspectorTabs_Gear_MoreSidearms>{0} more carried</UIRethemedInspectorTabs_Gear_MoreSidearms>
+
+  <!-- The slot menu: what could go in a slot, to wear or equip from the map, or to make at a bench, in menus that open one beside the other. -->
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Hint>Right-click for gear to wear or make for it</UIRethemedInspectorTabs_Gear_SlotMenu_Hint>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_WeaponHint>Right-click for weapons to equip or make</UIRethemedInspectorTabs_Gear_SlotMenu_WeaponHint>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Open>Other gear for the {0} slot</UIRethemedInspectorTabs_Gear_SlotMenu_Open>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Wear>Wear</UIRethemedInspectorTabs_Gear_SlotMenu_Wear>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Equip>Equip</UIRethemedInspectorTabs_Gear_SlotMenu_Equip>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Make>Make</UIRethemedInspectorTabs_Gear_SlotMenu_Make>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoApparel>{0} can't wear anything as a {1}</UIRethemedInspectorTabs_Gear_SlotMenu_NoApparel>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoApparelHere>Nothing on the map fits {0} here</UIRethemedInspectorTabs_Gear_SlotMenu_NoApparelHere>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoWeaponsHere>No weapons on the map</UIRethemedInspectorTabs_Gear_SlotMenu_NoWeaponsHere>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToWear>Click to wear it</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToWear>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToEquip>Click to equip it</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToEquip>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Gone>{0} isn't there anymore</UIRethemedInspectorTabs_Gear_SlotMenu_Gone>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NotResearched>Nothing for this slot is researched yet</UIRethemedInspectorTabs_Gear_SlotMenu_NotResearched>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoBench>No bench here makes anything for this slot</UIRethemedInspectorTabs_Gear_SlotMenu_NoBench>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoBills>No bills</UIRethemedInspectorTabs_Gear_SlotMenu_NoBills>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_OneBill>1 bill</UIRethemedInspectorTabs_Gear_SlotMenu_OneBill>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Bills>{0} bills</UIRethemedInspectorTabs_Gear_SlotMenu_Bills>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Full>Full with {0} bills</UIRethemedInspectorTabs_Gear_SlotMenu_Full>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NotUsable>Can't be used just now</UIRethemedInspectorTabs_Gear_SlotMenu_NotUsable>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Times>x{0}</UIRethemedInspectorTabs_Gear_SlotMenu_Times>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_MadeAt>Made at the {0}</UIRethemedInspectorTabs_Gear_SlotMenu_MadeAt>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToMake>Click to add a bill to make one</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToMake>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>No colonist has the skill to make it yet</UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>The {0} has all the bills it can take</UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>Added a bill to make {0} at the {1}</UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>
+</LanguageData>

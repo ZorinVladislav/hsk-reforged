@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Quests' tab on UI Rethemed - Core's settings page. On it, players can give the
+  Quests tab and the reward preferences colours of their own for any of the theme's colours (no
+  <coreColors>, so all of them), pick the stages' colours below, and give the parts under
+  <patterns> a pattern of their own.
+
+  Where a quest stands is read at a glance (on offer, under way, succeeded, failed, the offer ran
+  out), so its colours are the mod's own, never the theme's: RRGGBB, so no palette turns a failed
+  quest green, until a player picks one here. Each has the lighter colour its text takes, under
+  Stage text. Ended, dismissed and cancelled quests are the theme's gray. The mod reads them by
+  <key> (QuestWidgets.StageColor and StageTextColor in its code, the text's key being the stage's +
+  "Text"), so another mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedQuests_Theme</defName>
+    <label>quests</label>
+    <description>The Quests tab and the reward preferences: their title bars, panels, list and details, and the colours of where a quest stands.</description>
+    <mod>LazyFridayStudio.UIRethemed.Quests</mod>
+    <icon>scroll</icon>
+    <order>60</order>
+    <colors>
+      <li>
+        <key>offered</key>
+        <label>on offer</label>
+        <description>A quest waiting for you to accept it: its slot and outline in the list, its band in the details and its timeline's offer.</description>
+        <group>Stages</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>underWay</key>
+        <label>under way</label>
+        <description>A quest you've accepted that's still going: its slot and outline in the list and its band in the details.</description>
+        <group>Stages</group>
+        <color>2C7AAC</color>
+      </li>
+      <li>
+        <key>succeeded</key>
+        <label>succeeded</label>
+        <description>A quest that ended in success: its slot, its count on the title bar and its band in the details.</description>
+        <group>Stages</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>failed</key>
+        <label>failed</label>
+        <description>A quest that ended in failure: its slot, its count on the title bar and its band in the details.</description>
+        <group>Stages</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>expired</key>
+        <label>offer expired</label>
+        <description>An offer that ran out before anyone accepted it: its slot, its count on the title bar and its band in the details.</description>
+        <group>Stages</group>
+        <color>AC702C</color>
+      </li>
+      <li>
+        <key>offeredText</key>
+        <label>on offer</label>
+        <description>The words and icons of a quest on offer.</description>
+        <group>Stage text</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>underWayText</key>
+        <label>under way</label>
+        <description>The words and icons of a quest under way.</description>
+        <group>Stage text</group>
+        <color>9FD3FF</color>
+      </li>
+      <li>
+        <key>succeededText</key>
+        <label>succeeded</label>
+        <description>The words and icons of a quest that succeeded.</description>
+        <group>Stage text</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>failedText</key>
+        <label>failed</label>
+        <description>The words and icons of a quest that failed.</description>
+        <group>Stage text</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>expiredText</key>
+        <label>offer expired</label>
+        <description>The words and icons of an offer that ran out.</description>
+        <group>Stage text</group>
+        <color>F2C27A</color>
+      </li>
+    </colors>
+    <!-- The parts the mod draws a pattern on itself (the style guide's §9). With no <pattern>, they
+         wear the theme's until the player picks one. The mod reads them by <key>. -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The Quests tab's and the reward preferences' title bars.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>details</key>
+        <label>details</label>
+        <description>The band at the top of the details, and the cards saying what stands in the way of accepting a quest and what charity it does.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

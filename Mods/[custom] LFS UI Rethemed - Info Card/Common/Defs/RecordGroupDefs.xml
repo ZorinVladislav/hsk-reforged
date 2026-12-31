@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  How the Records page groups a pawn's records: a caption and key strip for each group, in its icon
+  and one of the card's colours (keys as the stat categories', which players can pick again in
+  UI Rethemed - Core's settings). Groups of time records (<time>true</time>) are on the Time panel,
+  each a part of the ring of where the pawn's time went unless <ring>false</ring> (a whole span, such
+  as time as a colonist); groups of counts are on the Deeds panel. Records are named by defName, so
+  one from a DLC that isn't loaded is skipped. A record no group names goes in the group of its kind
+  marked <others>true</others>. A mod moves a record by patching these, or adds a group of its own
+  (see RecordGroupDef in the source, or the README).
+-->
+<Defs>
+
+  <!-- Time -->
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_Lifetime</defName>
+    <label>their time</label>
+    <time>true</time>
+    <ring>false</ring>
+    <icon>hourglass</icon>
+    <colorKey>basics</colorKey>
+    <order>0</order>
+    <records>
+      <li>TimeAsColonistOrColonyAnimal</li>
+      <li>TimeAsChildInColony</li>
+      <li>TimeAsQuestLodger</li>
+      <li>TimeAsPrisoner</li>
+      <li>TimeUnderRoof</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_WorkTime</defName>
+    <label>work</label>
+    <time>true</time>
+    <icon>hammer</icon>
+    <colorKey>work</colorKey>
+    <order>10</order>
+    <records>
+      <li>TimeConstructing</li>
+      <li>TimeMining</li>
+      <li>TimeSowingAndHarvesting</li>
+      <li>TimeHauling</li>
+      <li>TimeCleaning</li>
+      <li>TimeRepairing</li>
+      <li>TimeResearching</li>
+      <li>TimeHunting</li>
+      <li>TimeHandlingAnimals</li>
+      <li>TimeTreatingAndFeeding</li>
+      <li>TimeWardening</li>
+      <li>TimeFirefighting</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_RestTime</defName>
+    <label>rest and needs</label>
+    <time>true</time>
+    <icon>bed</icon>
+    <colorKey>food</colorKey>
+    <order>20</order>
+    <records>
+      <li>TimeInBed</li>
+      <li>TimeGettingFood</li>
+      <li>TimeGettingJoy</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_DraftedTime</defName>
+    <label>drafted</label>
+    <time>true</time>
+    <icon>shield</icon>
+    <colorKey>combat</colorKey>
+    <order>30</order>
+    <records>
+      <li>TimeDrafted</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_TroubleTime</defName>
+    <label>trouble</label>
+    <time>true</time>
+    <icon>warning</icon>
+    <colorKey>health</colorKey>
+    <order>40</order>
+    <records>
+      <li>TimeDowned</li>
+      <li>TimeInBedForMedicalReasons</li>
+      <li>TimeOnFire</li>
+      <li>TimeInMentalState</li>
+    </records>
+    <!-- Time in a bed for medical reasons is part of time in a bed, already in the ring. -->
+    <notInRing>
+      <li>TimeInBedForMedicalReasons</li>
+    </notInRing>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_OtherTime</defName>
+    <label>other</label>
+    <time>true</time>
+    <others>true</others>
+    <icon>dots-three</icon>
+    <colorKey>other</colorKey>
+    <order>90</order>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <!-- Deeds -->
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_Combat</defName>
+    <label>combat</label>
+    <icon>sword</icon>
+    <colorKey>combat</colorKey>
+    <order>100</order>
+    <records>
+      <li>Kills</li>
+      <li>KillsHumanlikes</li>
+      <li>KillsAnimals</li>
+      <li>KillsMechanoids</li>
+      <li>KillsEntities</li>
+      <li>PawnsDowned</li>
+      <li>PawnsDownedHumanlikes</li>
+      <li>PawnsDownedAnimals</li>
+      <li>PawnsDownedMechanoids</li>
+      <li>PawnsDownedEntities</li>
+      <li>ShotsFired</li>
+      <li>Headshots</li>
+      <li>DamageDealt</li>
+      <li>DamageTaken</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_Care</defName>
+    <label>care</label>
+    <icon>first-aid</icon>
+    <colorKey>health</colorKey>
+    <order>110</order>
+    <records>
+      <li>OperationsPerformed</li>
+      <li>OperationsReceived</li>
+      <li>TimesTendedOther</li>
+      <li>TimesTendedTo</li>
+      <li>TimesInMentalState</li>
+      <li>TimesOnFire</li>
+      <li>FiresExtinguished</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_Work</defName>
+    <label>work</label>
+    <icon>hammer</icon>
+    <colorKey>work</colorKey>
+    <order>120</order>
+    <records>
+      <li>ThingsConstructed</li>
+      <li>ThingsDeconstructed</li>
+      <li>ThingsInstalled</li>
+      <li>ThingsUninstalled</li>
+      <li>ThingsRepaired</li>
+      <li>ThingsCrafted</li>
+      <li>ThingsHauled</li>
+      <li>CellsMined</li>
+      <li>MessesCleaned</li>
+      <li>ResearchPointsResearched</li>
+      <li>SwitchesFlicked</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_Nature</defName>
+    <label>food and nature</label>
+    <icon>leaf</icon>
+    <colorKey>nature</colorKey>
+    <order>130</order>
+    <records>
+      <li>MealsCooked</li>
+      <li>NutritionEaten</li>
+      <li>PlantsSown</li>
+      <li>PlantsHarvested</li>
+      <li>AnimalsTamed</li>
+      <li>AnimalsSlaughtered</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_People</defName>
+    <label>people</label>
+    <icon>users</icon>
+    <colorKey>social</colorKey>
+    <order>140</order>
+    <records>
+      <li>PeopleCaptured</li>
+      <li>PrisonersRecruited</li>
+      <li>PrisonersChatted</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+  <UIRethemed.InfoCard.RecordGroupDef>
+    <defName>UIRethemedInfoCard_Records_Other</defName>
+    <label>other</label>
+    <others>true</others>
+    <icon>dots-three</icon>
+    <colorKey>other</colorKey>
+    <order>190</order>
+    <records>
+      <li>CorpsesBuried</li>
+      <li>BodiesStripped</li>
+      <li>ArtifactsActivated</li>
+      <li>ContainersOpened</li>
+    </records>
+  </UIRethemed.InfoCard.RecordGroupDef>
+
+</Defs>

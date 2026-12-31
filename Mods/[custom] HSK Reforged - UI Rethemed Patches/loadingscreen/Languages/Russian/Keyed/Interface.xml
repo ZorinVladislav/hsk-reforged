@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedLoadingScreen_Part>Экран загрузки</UIRethemedLoadingScreen_Part>
+  <UIRethemedLoadingScreen_WindowPart>Окно загрузки</UIRethemedLoadingScreen_WindowPart>
+  <UIRethemedLoadingScreen_NextTip>Следующая подсказка</UIRethemedLoadingScreen_NextTip>
+  <UIRethemedLoadingScreen_Settings_Official>Игра и дополнения</UIRethemedLoadingScreen_Settings_Official>
+  <UIRethemedLoadingScreen_Settings_Mods>Моды</UIRethemedLoadingScreen_Settings_Mods>
+  <UIRethemedLoadingScreen_Settings_FlightCard>Фон</UIRethemedLoadingScreen_Settings_FlightCard>
+  <UIRethemedLoadingScreen_Settings_Background>Стандартный фон</UIRethemedLoadingScreen_Settings_Background>
+  <UIRethemedLoadingScreen_Settings_Scenario>Фоны сценариев</UIRethemedLoadingScreen_Settings_Scenario>
+  <UIRethemedLoadingScreen_Settings_LoadSave>Загрузка сохранений</UIRethemedLoadingScreen_Settings_LoadSave>
+  <UIRethemedLoadingScreen_Settings_NewColony>Новая колония</UIRethemedLoadingScreen_Settings_NewColony>
+  <UIRethemedLoadingScreen_Settings_NewMaps>Новые карты</UIRethemedLoadingScreen_Settings_NewMaps>
+  <UIRethemedLoadingScreen_Settings_NewWorld>Новый мир</UIRethemedLoadingScreen_Settings_NewWorld>
+  <UIRethemedLoadingScreen_Settings_Preview>Предпросмотр</UIRethemedLoadingScreen_Settings_Preview>
+  <UIRethemedLoadingScreen_Background_Off>Выкл.</UIRethemedLoadingScreen_Background_Off>
+  <UIRethemedLoadingScreen_Background_UseDefault>По умолчанию</UIRethemedLoadingScreen_Background_UseDefault>
+</LanguageData>

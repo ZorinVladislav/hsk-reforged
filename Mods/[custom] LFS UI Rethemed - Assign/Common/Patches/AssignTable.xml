@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The gender column (Defs/PawnColumnDefs.xml) in the game's Assign table, just after the names, so
+       before the ideoligion and xenotype. Where a mod has changed the names' column, at the table's start. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnTableDef[defName="Assign"]/columns/li[text()="LabelShortWithIcon"]</xpath>
+    <match Class="PatchOperationInsert">
+      <xpath>Defs/PawnTableDef[defName="Assign"]/columns/li[text()="LabelShortWithIcon"]</xpath>
+      <order>Append</order>
+      <value>
+        <li>UIRethemedAssign_Gender</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <success>Always</success>
+      <xpath>Defs/PawnTableDef[defName="Assign"]/columns</xpath>
+      <order>Prepend</order>
+      <value>
+        <li>UIRethemedAssign_Gender</li>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

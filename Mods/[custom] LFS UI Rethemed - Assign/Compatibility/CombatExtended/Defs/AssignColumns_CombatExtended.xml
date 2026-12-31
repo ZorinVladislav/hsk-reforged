@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Combat Extended (CETeam.CombatExtended), loaded only while it's active (LoadFolders.xml): its columns
+  on the Assign tab drawn as the tab's own. Its loadout is a pick, drawn as a policy is (PickColumnDef):
+  its Manage loadouts button over the heading, the loadout on the dropdown face with a menu of them,
+  painted down the rows, set under Batch changes, undone with Ctrl+Z, copied and pasted; and its own
+  Rearm and stop holding buttons on the row, with the pencil that opens its window at the loadout.
+  Mass and Bulk are drawn by its own code, in the theme, under the tab's headings with these icons.
+-->
+<Defs>
+
+  <UIRethemed.Assign.PickColumnDef>
+    <defName>UIRethemedAssign_CombatExtended_Loadout</defName>
+    <column>Loadout</column>
+    <icon>sword</icon>
+    <pickType>CombatExtended.Loadout</pickType>
+    <options>CombatExtended.LoadoutManager:Loadouts</options>
+    <get>CombatExtended.Utility_Loadouts:GetLoadout(pawn)</get>
+    <!-- Its column's own setter, which Multiplayer syncs. -->
+    <set>CombatExtended.PawnColumnWorker_Loadout:SetLoadout(pawn, pick)</set>
+    <pickLabel>LabelCap</pickLabel>
+    <pickDefault>defaultLoadout</pickDefault>
+    <!-- As its column: only for those with apparel to wear. -->
+    <whenPawnHas>outfits</whenPawnHas>
+    <manageWindow>CombatExtended.Dialog_ManageLoadouts</manageWindow>
+    <manageKey>CE_ManageLoadouts</manageKey>
+    <manageConcept>CE_Loadouts</manageConcept>
+    <manageHighlight>CE_ManageLoadouts</manageHighlight>
+    <buttons>
+      <!-- Go and get what the loadout asks for now, on the map. -->
+      <li>
+        <icon>arrows-clockwise</icon>
+        <labelKey>CE_UpdateLoadoutNow</labelKey>
+        <tipKey>UIRethemedAssign_CombatExtended_RearmTip</tipKey>
+        <whenPawnHas>Spawned</whenPawnHas>
+        <click>CombatExtended.PawnColumnWorker_Loadout:UpdateLoadoutNow(pawn)</click>
+      </li>
+      <!-- Let go of what they were told to hold on to, as an apparel cell's lock lets go of what they were told to wear. -->
+      <li>
+        <icon>hand-grabbing</icon>
+        <labelKey>CE_HoldTrackerForget</labelKey>
+        <tipKey>UIRethemedAssign_CombatExtended_StopHoldingTip</tipKey>
+        <showWhen>
+          <li>CombatExtended.Utility_HoldTracker:HoldTrackerAnythingHeld(pawn)</li>
+        </showWhen>
+        <asForced>true</asForced>
+        <click>CombatExtended.PawnColumnWorker_Loadout:HoldTrackerClear(pawn)</click>
+      </li>
+    </buttons>
+  </UIRethemed.Assign.PickColumnDef>
+
+  <UIRethemed.Core.GameIconDef>
+    <defName>UIRethemedAssign_CombatExtended_MassColumn</defName>
+    <defType>PawnColumnDef</defType>
+    <forDef>CEMass</forDef>
+    <icon>scales</icon>
+  </UIRethemed.Core.GameIconDef>
+
+  <UIRethemed.Core.GameIconDef>
+    <defName>UIRethemedAssign_CombatExtended_BulkColumn</defName>
+    <defType>PawnColumnDef</defType>
+    <forDef>CEBulk</forDef>
+    <icon>package</icon>
+  </UIRethemed.Core.GameIconDef>
+
+</Defs>

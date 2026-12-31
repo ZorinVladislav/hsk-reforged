@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The icons of the kinds of work on the Bio tab's "Incapable of" tags, by the work tag's name,
+       the same icons as Core's for the jobs and skills they go with (GameIconDefs.xml). A patch can change any of them. -->
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_ManualDumb</defName>
+    <workTag>ManualDumb</workTag>
+    <iconPath>UIRethemedCore/Phosphor/hand</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_ManualSkilled</defName>
+    <workTag>ManualSkilled</workTag>
+    <iconPath>UIRethemedCore/Phosphor/wrench</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Violent</defName>
+    <workTag>Violent</workTag>
+    <iconPath>UIRethemedCore/Phosphor/sword</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Caring</defName>
+    <workTag>Caring</workTag>
+    <iconPath>UIRethemedCore/Phosphor/first-aid-kit</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Social</defName>
+    <workTag>Social</workTag>
+    <iconPath>UIRethemedCore/Phosphor/users</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Commoner</defName>
+    <workTag>Commoner</workTag>
+    <iconPath>UIRethemedCore/Phosphor/user</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Intellectual</defName>
+    <workTag>Intellectual</workTag>
+    <iconPath>UIRethemedCore/Phosphor/brain</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Animals</defName>
+    <workTag>Animals</workTag>
+    <iconPath>UIRethemedCore/Phosphor/paw-print</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Artistic</defName>
+    <workTag>Artistic</workTag>
+    <iconPath>UIRethemedCore/Phosphor/paint-brush</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Crafting</defName>
+    <workTag>Crafting</workTag>
+    <iconPath>UIRethemedCore/Phosphor/toolbox</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Cooking</defName>
+    <workTag>Cooking</workTag>
+    <iconPath>UIRethemedCore/Phosphor/cooking-pot</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Firefighting</defName>
+    <workTag>Firefighting</workTag>
+    <iconPath>UIRethemedCore/Phosphor/fire</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Cleaning</defName>
+    <workTag>Cleaning</workTag>
+    <iconPath>UIRethemedCore/Phosphor/sparkle</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Hauling</defName>
+    <workTag>Hauling</workTag>
+    <iconPath>UIRethemedCore/Phosphor/package</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_PlantWork</defName>
+    <workTag>PlantWork</workTag>
+    <iconPath>UIRethemedCore/Phosphor/plant</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Mining</defName>
+    <workTag>Mining</workTag>
+    <iconPath>UIRethemedCore/Phosphor/shovel</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Hunting</defName>
+    <workTag>Hunting</workTag>
+    <iconPath>UIRethemedCore/Phosphor/crosshair</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Constructing</defName>
+    <workTag>Constructing</workTag>
+    <iconPath>UIRethemedCore/Phosphor/hammer</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_Shooting</defName>
+    <workTag>Shooting</workTag>
+    <iconPath>UIRethemedCore/Phosphor/crosshair</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+  <UIRethemed.InspectorTabs.WorkTagIconDef>
+    <defName>UIRethemedInspectorTabs_WorkTag_AllWork</defName>
+    <workTag>AllWork</workTag>
+    <iconPath>UIRethemedCore/Phosphor/prohibit</iconPath>
+  </UIRethemed.InspectorTabs.WorkTagIconDef>
+
+</Defs>

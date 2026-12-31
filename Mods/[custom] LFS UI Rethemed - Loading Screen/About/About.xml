@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Loading Screen</name>
+    <author>Lazy Friday Studio</author>
+    <description>A loading screen in the style of the UI Rethemed series: when a save loads, a colony's map is made, a world is generated or the game goes back to the main menu, the menu's picture zooms out and dissolves into a moving background until it's ready, then fades away into the colony or the menu. Each of those loading screens can be turned off on its own. Pick a neolithic campfire in the forest by day or night, some nights under an aurora; hyperdrive through space past the game's own worlds, from desert and frozen to volcanic and alien; a drop pod's descent through the sky, the colony's other pods plummeting past in flames; the deep ocean among schools of fish (with Odyssey); the archonexus in a grove of anima trees (with Royalty and Ideology); colonists in marine and recon armour behind sandbags holding off mechanoids in a burning forest; a stellarch enthroned among stellic guards and braziers (with Royalty); or a different one each load. The campfire, the ocean, the archonexus, the battle and the throne room are drawn in RimWorld's own pictures and colours. The others are drawn in code, in the palette picked in UI Rethemed - Core's settings, where each colour can be changed. Over it, what's loading, a tip and your DLCs and mods sit in one window in the theme, which can be switched back to the game's own, and each set of tips can be turned off. With Loading Progress, its progress joins that window in the theme, or keeps its own window if you'd rather. Other mods can add backgrounds of their own, from their pictures with no code, and sets of tips, in XML. Needs UI Rethemed - Core 1.22.0 or later, which holds what every UI Rethemed mod shares.</description>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.6.1</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.LoadingScreen</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+    </loadAfter>
+</ModMetaData>

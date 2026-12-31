@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Rules of Engagement (asunib.RulesOfEngagement), loaded only while it's active (LoadFolders.xml): its
+  loadout policy column on the Assign tab drawn as the tab's own policy (PickColumnDef): its Manage
+  loadout policies button over the heading, the policy on the dropdown face with a menu of them (its
+  No loadout first), painted down the rows, set under Batch changes, undone with Ctrl+Z, copied and
+  pasted, with the pencil that opens its window at the policy. It has no setter, so its column's field is
+  set and the policy applied at once, as its own menu does. It shows for the colonists its own column
+  shows for, and not at all while it stands down for Combat Extended.
+-->
+<Defs>
+
+  <UIRethemed.Assign.PickColumnDef>
+    <defName>UIRethemedAssign_RulesOfEngagement_LoadoutPolicy</defName>
+    <column>ASA_WeaponPolicy</column>
+    <icon>sword</icon>
+    <pickType>AsuRim.Armoury.WeaponPolicy</pickType>
+    <options>AsuRim.Armoury.WeaponPolicyDatabase:Current.Policies</options>
+    <get>AsuRim.Armoury.CompArsenal:For(pawn).policy</get>
+    <setField>AsuRim.Armoury.CompArsenal:For(pawn).policy</setField>
+    <afterSet>AsuRim.Armoury.PolicyApplier:Apply(pawn, pick)</afterSet>
+    <noneKey>ASA_Policy_None</noneKey>
+    <!-- Its window keeps the default first. -->
+    <firstIsDefault>true</firstIsDefault>
+    <!-- As its column: those with its comp, who take orders and can carry sidearms, in a game with its policies. -->
+    <showWhen>
+      <li>AsuRim.Armoury.CompArsenal:For(pawn)</li>
+      <li>AsuRim.Armoury.StanceRules:CanTakeOrders(pawn)</li>
+      <li>AsuRim.Armoury.Arsenal:CanCarrySidearms(pawn)</li>
+      <li>AsuRim.Armoury.WeaponPolicyDatabase:Current</li>
+    </showWhen>
+    <hiddenWhen>AsuRim.Armoury.Arsenal:SidearmsStoodDownForCE</hiddenWhen>
+    <manageWindow>AsuRim.Armoury.Dialog_ManageLoadoutPolicies</manageWindow>
+    <manageKey>ASA_ManageLoadoutPolicies</manageKey>
+  </UIRethemed.Assign.PickColumnDef>
+
+</Defs>

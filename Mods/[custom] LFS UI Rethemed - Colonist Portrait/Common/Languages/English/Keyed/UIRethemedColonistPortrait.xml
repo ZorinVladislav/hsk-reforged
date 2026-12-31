@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedColonistPortrait_ModName>UI Rethemed - Colonist Portrait</UIRethemedColonistPortrait_ModName>
+
+  <!-- The part UI Rethemed - Core's message and Reload card name, should it go back to the game's own -->
+  <UIRethemedColonistPortrait_Part_Bar>Colonist bar</UIRethemedColonistPortrait_Part_Bar>
+
+  <!-- Hover cards -->
+  <UIRethemedColonistPortrait_Tip_Actions>Right click for groups and more. Hold right click and drag to move.</UIRethemedColonistPortrait_Tip_Actions>
+  <UIRethemedColonistPortrait_Drafted>Drafted</UIRethemedColonistPortrait_Drafted>
+  <UIRethemedColonistPortrait_MoreSquares>{0} more</UIRethemedColonistPortrait_MoreSquares>
+  <UIRethemedColonistPortrait_MoreWeapons>{0} more</UIRethemedColonistPortrait_MoreWeapons>
+  <UIRethemedColonistPortrait_Tip_Group_Click>Click to select them. Drag to move the group. Right click for orders and more.</UIRethemedColonistPortrait_Tip_Group_Click>
+  <UIRethemedColonistPortrait_Tip_Group_DoubleClick>Double click to select them. Drag to move the group. Right click for orders and more.</UIRethemedColonistPortrait_Tip_Group_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_Group_Never>Drag to move the group. Right click for orders and more.</UIRethemedColonistPortrait_Tip_Group_Never>
+  <UIRethemedColonistPortrait_Tip_FoldClicks>Click {0} times quickly to fold or open it.</UIRethemedColonistPortrait_Tip_FoldClicks>
+  <UIRethemedColonistPortrait_Tip_SelectHere_Click>Everyone here in no group. Click to select them. Drag to move them. Right click for orders and more.</UIRethemedColonistPortrait_Tip_SelectHere_Click>
+  <UIRethemedColonistPortrait_Tip_SelectHere_DoubleClick>Everyone here in no group. Double click to select them. Drag to move them. Right click for orders and more.</UIRethemedColonistPortrait_Tip_SelectHere_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_SelectHere_Never>Everyone here in no group. Drag to move them. Right click for orders and more.</UIRethemedColonistPortrait_Tip_SelectHere_Never>
+  <UIRethemedColonistPortrait_Tip_GoThere_Click>Everyone there in no group. Click to go there. Drag to move them. Right click for orders and more.</UIRethemedColonistPortrait_Tip_GoThere_Click>
+  <UIRethemedColonistPortrait_Tip_GoThere_DoubleClick>Everyone there in no group. Double click to go there. Drag to move them. Right click for orders and more.</UIRethemedColonistPortrait_Tip_GoThere_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_GoThere_Never>Everyone there in no group. Drag to move them. Right click for orders and more.</UIRethemedColonistPortrait_Tip_GoThere_Never>
+  <UIRethemedColonistPortrait_Tip_EmptyMap_Click>Nobody on the bar is here. Click to go there. Right click for more.</UIRethemedColonistPortrait_Tip_EmptyMap_Click>
+  <UIRethemedColonistPortrait_Tip_EmptyMap_Here>Nobody on the bar is here. Right click for more.</UIRethemedColonistPortrait_Tip_EmptyMap_Here>
+  <UIRethemedColonistPortrait_Tip_Caravan_Click>Everyone in this caravan. Click to go to it. Right click for more.</UIRethemedColonistPortrait_Tip_Caravan_Click>
+  <UIRethemedColonistPortrait_Tip_Caravan_DoubleClick>Everyone in this caravan. Double click to go to it. Right click for more.</UIRethemedColonistPortrait_Tip_Caravan_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_Caravan_Never>Everyone in this caravan. Right click for more.</UIRethemedColonistPortrait_Tip_Caravan_Never>
+  <UIRethemedColonistPortrait_Tip_SelectGroup>Select everyone in {0}</UIRethemedColonistPortrait_Tip_SelectGroup>
+  <UIRethemedColonistPortrait_Tip_SelectGroupText>Click to select everyone in the group on this map. With nobody here, it goes to them. Shift click adds them to the selection. Right click for orders and more.</UIRethemedColonistPortrait_Tip_SelectGroupText>
+  <UIRethemedColonistPortrait_Tip_FoldedAway>Folded into its square with {0} colonists. Click to bring it back. Right click for orders and more.</UIRethemedColonistPortrait_Tip_FoldedAway>
+  <UIRethemedColonistPortrait_Tip_Tag>In this group. Click its square at the side of the bar to select them.</UIRethemedColonistPortrait_Tip_Tag>
+  <UIRethemedColonistPortrait_Tip_Hidden>Hidden ({0})</UIRethemedColonistPortrait_Tip_Hidden>
+  <UIRethemedColonistPortrait_Tip_HiddenText>Groups and colonists left off the bar. Click to bring one back.</UIRethemedColonistPortrait_Tip_HiddenText>
+  <UIRethemedColonistPortrait_CountColonists>{0} colonists</UIRethemedColonistPortrait_CountColonists>
+  <UIRethemedColonistPortrait_CountColonist>1 colonist</UIRethemedColonistPortrait_CountColonist>
+  <UIRethemedColonistPortrait_SquareHidden>Hidden</UIRethemedColonistPortrait_SquareHidden>
+
+  <!-- Hover cards for the squares and strips round a portrait -->
+  <UIRethemedColonistPortrait_Card_Prognosis>Prognosis</UIRethemedColonistPortrait_Card_Prognosis>
+  <UIRethemedColonistPortrait_Card_Outcome_Survive>Will recover</UIRethemedColonistPortrait_Card_Outcome_Survive>
+  <UIRethemedColonistPortrait_Card_Outcome_Close>Close call</UIRethemedColonistPortrait_Card_Outcome_Close>
+  <UIRethemedColonistPortrait_Card_Outcome_Fatal>Fatal at this rate</UIRethemedColonistPortrait_Card_Outcome_Fatal>
+  <UIRethemedColonistPortrait_Card_Outcome_Recovering>Recovering</UIRethemedColonistPortrait_Card_Outcome_Recovering>
+  <UIRethemedColonistPortrait_Card_Outcome_Stable>Stable</UIRethemedColonistPortrait_Card_Outcome_Stable>
+  <UIRethemedColonistPortrait_Card_Severity>Severity</UIRethemedColonistPortrait_Card_Severity>
+  <UIRethemedColonistPortrait_Card_Tending>Tending</UIRethemedColonistPortrait_Card_Tending>
+  <UIRethemedColonistPortrait_Card_Tended>Tended ({0})</UIRethemedColonistPortrait_Card_Tended>
+  <UIRethemedColonistPortrait_Card_Untended>Needs tending</UIRethemedColonistPortrait_Card_Untended>
+  <UIRethemedColonistPortrait_Card_ImmuneIn>Immune in</UIRethemedColonistPortrait_Card_ImmuneIn>
+  <UIRethemedColonistPortrait_Card_DeathIn>Death in</UIRethemedColonistPortrait_Card_DeathIn>
+  <UIRethemedColonistPortrait_Card_GoneIn>Gone in</UIRethemedColonistPortrait_Card_GoneIn>
+  <UIRethemedColonistPortrait_Card_HealthLevel>Level</UIRethemedColonistPortrait_Card_HealthLevel>
+  <UIRethemedColonistPortrait_Card_Capacities>Capacities</UIRethemedColonistPortrait_Card_Capacities>
+  <UIRethemedColonistPortrait_Card_HowTheyAre>Needs</UIRethemedColonistPortrait_Card_HowTheyAre>
+  <UIRethemedColonistPortrait_Card_Thoughts>Thoughts</UIRethemedColonistPortrait_Card_Thoughts>
+  <UIRethemedColonistPortrait_Card_BadThoughts>Bad thoughts</UIRethemedColonistPortrait_Card_BadThoughts>
+  <UIRethemedColonistPortrait_Card_MoreThoughts>{0} more</UIRethemedColonistPortrait_Card_MoreThoughts>
+  <UIRethemedColonistPortrait_Card_GearAndGroup>Weapon and group</UIRethemedColonistPortrait_Card_GearAndGroup>
+  <UIRethemedColonistPortrait_Card_TopSkills>Top skills</UIRethemedColonistPortrait_Card_TopSkills>
+  <UIRethemedColonistPortrait_FormingCaravan>Forming a caravan</UIRethemedColonistPortrait_FormingCaravan>
+  <UIRethemedColonistPortrait_FormingCaravanText>Gathering to set off in a caravan.</UIRethemedColonistPortrait_FormingCaravanText>
+  <UIRethemedColonistPortrait_CaravanArriving>On its way, arriving in {0}.</UIRethemedColonistPortrait_CaravanArriving>
+  <UIRethemedColonistPortrait_CaravanMoving>On its way.</UIRethemedColonistPortrait_CaravanMoving>
+  <UIRethemedColonistPortrait_CaravanResting>Resting for the night.</UIRethemedColonistPortrait_CaravanResting>
+  <UIRethemedColonistPortrait_CaravanStopped>Stopped.</UIRethemedColonistPortrait_CaravanStopped>
+  <UIRethemedColonistPortrait_Card_BleedingStops>Bleeding stops in</UIRethemedColonistPortrait_Card_BleedingStops>
+  <UIRethemedColonistPortrait_Card_BloodLoss>Blood loss</UIRethemedColonistPortrait_Card_BloodLoss>
+  <UIRethemedColonistPortrait_Card_BleedSources>Bleeding from</UIRethemedColonistPortrait_Card_BleedSources>
+  <UIRethemedColonistPortrait_HealedIn>Healed in {0}</UIRethemedColonistPortrait_HealedIn>
+  <UIRethemedColonistPortrait_DiesOf>Dies of {0} in {1}</UIRethemedColonistPortrait_DiesOf>
+  <UIRethemedColonistPortrait_NeedsTending>Needs tending</UIRethemedColonistPortrait_NeedsTending>
+  <UIRethemedColonistPortrait_DownedPain>Down from pain shock</UIRethemedColonistPortrait_DownedPain>
+  <UIRethemedColonistPortrait_DownedUnconscious>Down and unconscious</UIRethemedColonistPortrait_DownedUnconscious>
+  <UIRethemedColonistPortrait_DownedCantMove>Down and can't move</UIRethemedColonistPortrait_DownedCantMove>
+  <UIRethemedColonistPortrait_Card_WeaponInHands>In their hands</UIRethemedColonistPortrait_Card_WeaponInHands>
+  <UIRethemedColonistPortrait_Card_WeaponCarried>Carried as a sidearm</UIRethemedColonistPortrait_Card_WeaponCarried>
+  <UIRethemedColonistPortrait_Card_WeaponUtility>Worn as a utility</UIRethemedColonistPortrait_Card_WeaponUtility>
+
+  <!-- Menus -->
+  <UIRethemedColonistPortrait_ColonistsMenu>{0} colonists</UIRethemedColonistPortrait_ColonistsMenu>
+  <UIRethemedColonistPortrait_Menu_Group>Group</UIRethemedColonistPortrait_Menu_Group>
+  <UIRethemedColonistPortrait_Menu_Orders>Orders</UIRethemedColonistPortrait_Menu_Orders>
+  <UIRethemedColonistPortrait_NoGroup>No group</UIRethemedColonistPortrait_NoGroup>
+  <UIRethemedColonistPortrait_NewGroupEllipsis>New group...</UIRethemedColonistPortrait_NewGroupEllipsis>
+  <UIRethemedColonistPortrait_TitleColour>Title colour</UIRethemedColonistPortrait_TitleColour>
+  <UIRethemedColonistPortrait_TitleColourTip>Colours the title under their name. It stays whatever the title says.</UIRethemedColonistPortrait_TitleColourTip>
+  <UIRethemedColonistPortrait_TitleColourNeedsTitles>Needs Titles on in the bar's settings.</UIRethemedColonistPortrait_TitleColourNeedsTitles>
+  <UIRethemedColonistPortrait_TitleColourDefault>Default</UIRethemedColonistPortrait_TitleColourDefault>
+  <UIRethemedColonistPortrait_TitleColourDefaultTip>Goes back to the title's usual colour.</UIRethemedColonistPortrait_TitleColourDefaultTip>
+  <UIRethemedColonistPortrait_RenameTitleColourTip>Colours this title under their name on the colonist bar. It stays whatever the title says.</UIRethemedColonistPortrait_RenameTitleColourTip>
+  <UIRethemedColonistPortrait_RenameTitleColourTipMap>Colours this title on the colonist bar and over the map. It stays whatever the title says.</UIRethemedColonistPortrait_RenameTitleColourTipMap>
+  <UIRethemedColonistPortrait_UsefulMarks_TitleOverMap>Title over the map</UIRethemedColonistPortrait_UsefulMarks_TitleOverMap>
+  <UIRethemedColonistPortrait_UsefulMarks_TitleOverMapTip>Shows Useful Marks' title over this colonist on the map, in the title's colour.</UIRethemedColonistPortrait_UsefulMarks_TitleOverMapTip>
+  <UIRethemedColonistPortrait_HideFromBar>Hide from the bar</UIRethemedColonistPortrait_HideFromBar>
+  <UIRethemedColonistPortrait_HideFromBarTip>Takes this colonist off the bar. The crossed out eye at its side brings them back.</UIRethemedColonistPortrait_HideFromBarTip>
+  <UIRethemedColonistPortrait_ShowHidden>Hidden ({0})</UIRethemedColonistPortrait_ShowHidden>
+  <UIRethemedColonistPortrait_HiddenTitle>Hidden</UIRethemedColonistPortrait_HiddenTitle>
+  <UIRethemedColonistPortrait_HiddenGroups>Hidden groups</UIRethemedColonistPortrait_HiddenGroups>
+  <UIRethemedColonistPortrait_HiddenColonists>Hidden colonists</UIRethemedColonistPortrait_HiddenColonists>
+  <UIRethemedColonistPortrait_GroupCount>{0} colonists</UIRethemedColonistPortrait_GroupCount>
+  <UIRethemedColonistPortrait_ShowGroupTip>Puts this group back on the bar.</UIRethemedColonistPortrait_ShowGroupTip>
+  <UIRethemedColonistPortrait_ShowColonistTip>Puts this colonist back on the bar.</UIRethemedColonistPortrait_ShowColonistTip>
+  <UIRethemedColonistPortrait_ShowEverything>Show everything</UIRethemedColonistPortrait_ShowEverything>
+  <UIRethemedColonistPortrait_NothingHidden>Nothing is hidden.</UIRethemedColonistPortrait_NothingHidden>
+  <UIRethemedColonistPortrait_NoGroupMenuTip>Takes them out of every group.</UIRethemedColonistPortrait_NoGroupMenuTip>
+  <UIRethemedColonistPortrait_BarSettings>Colonist bar settings</UIRethemedColonistPortrait_BarSettings>
+  <UIRethemedColonistPortrait_SelectAll>Select all</UIRethemedColonistPortrait_SelectAll>
+  <UIRethemedColonistPortrait_DraftAll>Draft all</UIRethemedColonistPortrait_DraftAll>
+  <UIRethemedColonistPortrait_UndraftAll>Undraft all</UIRethemedColonistPortrait_UndraftAll>
+  <UIRethemedColonistPortrait_NobodyToDraft>Nobody in this group can be drafted right now.</UIRethemedColonistPortrait_NobodyToDraft>
+  <UIRethemedColonistPortrait_NobodyToDraftHere>Nobody here can be drafted right now.</UIRethemedColonistPortrait_NobodyToDraftHere>
+  <UIRethemedColonistPortrait_GoThere>Go there</UIRethemedColonistPortrait_GoThere>
+  <UIRethemedColonistPortrait_NewGroupOfThem>New group of them...</UIRethemedColonistPortrait_NewGroupOfThem>
+  <UIRethemedColonistPortrait_NewGroupOfThemTip>Makes a group of everyone in this frame.</UIRethemedColonistPortrait_NewGroupOfThemTip>
+  <UIRethemedColonistPortrait_FormCaravanWith>Form caravan...</UIRethemedColonistPortrait_FormCaravanWith>
+  <UIRethemedColonistPortrait_ReformCaravanWith>Reform caravan...</UIRethemedColonistPortrait_ReformCaravanWith>
+  <UIRethemedColonistPortrait_FormCaravanWithTip>Opens the game's caravan window with them ticked.</UIRethemedColonistPortrait_FormCaravanWithTip>
+  <UIRethemedColonistPortrait_CaravanWho>{0} on this map</UIRethemedColonistPortrait_CaravanWho>
+  <UIRethemedColonistPortrait_CaravanNoMap>None of them are on a map.</UIRethemedColonistPortrait_CaravanNoMap>
+  <UIRethemedColonistPortrait_CaravanCantHere>A caravan can't be formed on this map.</UIRethemedColonistPortrait_CaravanCantHere>
+  <UIRethemedColonistPortrait_CaravanNobodyHere>None of them can travel right now.</UIRethemedColonistPortrait_CaravanNobodyHere>
+  <UIRethemedColonistPortrait_Fold>Fold</UIRethemedColonistPortrait_Fold>
+  <UIRethemedColonistPortrait_Unfold>Unfold</UIRethemedColonistPortrait_Unfold>
+  <UIRethemedColonistPortrait_KeepOpen>Keep open</UIRethemedColonistPortrait_KeepOpen>
+  <UIRethemedColonistPortrait_Rename>Rename</UIRethemedColonistPortrait_Rename>
+  <UIRethemedColonistPortrait_IconAndColour>Icon and colour</UIRethemedColonistPortrait_IconAndColour>
+  <UIRethemedColonistPortrait_IconAndColourTip>Picks how this group shows on the bar.</UIRethemedColonistPortrait_IconAndColourTip>
+  <UIRethemedColonistPortrait_Colour>Colour</UIRethemedColonistPortrait_Colour>
+  <UIRethemedColonistPortrait_Icon>Icon</UIRethemedColonistPortrait_Icon>
+  <UIRethemedColonistPortrait_OwnColour>Your own colour</UIRethemedColonistPortrait_OwnColour>
+  <UIRethemedColonistPortrait_OwnColourTip>Pick any colour from a wheel, or type its code.</UIRethemedColonistPortrait_OwnColourTip>
+  <UIRethemedColonistPortrait_GroupColour>Group colour</UIRethemedColonistPortrait_GroupColour>
+  <UIRethemedColonistPortrait_ThemeColour>Theme colour</UIRethemedColonistPortrait_ThemeColour>
+  <UIRethemedColonistPortrait_ThemeColourTip>Goes back to the theme's colour in this row. It follows the look picked in Core's settings.</UIRethemedColonistPortrait_ThemeColourTip>
+  <UIRethemedColonistPortrait_OwnFrame>Own frame</UIRethemedColonistPortrait_OwnFrame>
+  <UIRethemedColonistPortrait_TagOnly>Marks portraits</UIRethemedColonistPortrait_TagOnly>
+  <UIRethemedColonistPortrait_OwnFrameTip>Gathers the group into a frame of its own. Off, its icon marks their portraits instead.</UIRethemedColonistPortrait_OwnFrameTip>
+  <UIRethemedColonistPortrait_NameIcon>Icon on portraits</UIRethemedColonistPortrait_NameIcon>
+  <UIRethemedColonistPortrait_NameIconOff>Icon on portraits: off</UIRethemedColonistPortrait_NameIconOff>
+  <UIRethemedColonistPortrait_NameIconTip>Shows this group's icon over its colonists' portraits. Off, it keeps only its square.</UIRethemedColonistPortrait_NameIconTip>
+  <UIRethemedColonistPortrait_NameIconNeedsSetting>Needs Group icons on in the bar's settings.</UIRethemedColonistPortrait_NameIconNeedsSetting>
+  <UIRethemedColonistPortrait_HideGroup>Hide group</UIRethemedColonistPortrait_HideGroup>
+  <UIRethemedColonistPortrait_HideGroupTip>Takes this group off the bar. The crossed out eye at its side brings it back.</UIRethemedColonistPortrait_HideGroupTip>
+  <UIRethemedColonistPortrait_DeleteGroup>Delete group</UIRethemedColonistPortrait_DeleteGroup>
+  <UIRethemedColonistPortrait_DeleteGroupTip>Removes the group. Its colonists stay on the bar.</UIRethemedColonistPortrait_DeleteGroupTip>
+  <UIRethemedColonistPortrait_DeleteGroupConfirm>Delete the group "{0}"? Its colonists stay on the bar.</UIRethemedColonistPortrait_DeleteGroupConfirm>
+  <UIRethemedColonistPortrait_NewGroup>New group</UIRethemedColonistPortrait_NewGroup>
+  <UIRethemedColonistPortrait_NewGroupName>New group</UIRethemedColonistPortrait_NewGroupName>
+
+  <!-- Settings: the groups -->
+  <UIRethemedColonistPortrait_Groups>Groups</UIRethemedColonistPortrait_Groups>
+  <UIRethemedColonistPortrait_GroupsNeedGame>Groups belong to each save. Load a game to arrange them here.</UIRethemedColonistPortrait_GroupsNeedGame>
+  <UIRethemedColonistPortrait_GroupsHint>Drag a colonist into a group or to a new place. Hold Ctrl as you drop to add them without moving them.</UIRethemedColonistPortrait_GroupsHint>
+  <UIRethemedColonistPortrait_GroupEmpty>Empty. Drag a colonist here.</UIRethemedColonistPortrait_GroupEmpty>
+  <UIRethemedColonistPortrait_NoGroupEmpty>Everyone is in a group.</UIRethemedColonistPortrait_NoGroupEmpty>
+  <UIRethemedColonistPortrait_NoGroupTip>Colonists in no group. Move this to place them on the bar.</UIRethemedColonistPortrait_NoGroupTip>
+  <UIRethemedColonistPortrait_NoGroupMoveTip>Moves them one place. Ctrl click moves them all the way.</UIRethemedColonistPortrait_NoGroupMoveTip>
+  <UIRethemedColonistPortrait_NewGroupTip>Makes a group at the end of the list.</UIRethemedColonistPortrait_NewGroupTip>
+  <UIRethemedColonistPortrait_ClearGroups>Clear groups</UIRethemedColonistPortrait_ClearGroups>
+  <UIRethemedColonistPortrait_ClearGroupsTip>Removes every group in this save and shows every hidden colonist.</UIRethemedColonistPortrait_ClearGroupsTip>
+  <UIRethemedColonistPortrait_ClearGroupsNothing>Nothing to clear.</UIRethemedColonistPortrait_ClearGroupsNothing>
+  <UIRethemedColonistPortrait_ClearGroupsConfirm>Remove every group and show every hidden colonist? This can't be undone.</UIRethemedColonistPortrait_ClearGroupsConfirm>
+  <UIRethemedColonistPortrait_Drag>Drag</UIRethemedColonistPortrait_Drag>
+  <UIRethemedColonistPortrait_DragTip>Drag to move the row.</UIRethemedColonistPortrait_DragTip>
+  <UIRethemedColonistPortrait_MoveUp>Move up</UIRethemedColonistPortrait_MoveUp>
+  <UIRethemedColonistPortrait_MoveUpTip>Moves it up. Ctrl click moves it to the top.</UIRethemedColonistPortrait_MoveUpTip>
+  <UIRethemedColonistPortrait_MoveDown>Move down</UIRethemedColonistPortrait_MoveDown>
+  <UIRethemedColonistPortrait_MoveDownTip>Moves it down. Ctrl click moves it to the bottom.</UIRethemedColonistPortrait_MoveDownTip>
+  <UIRethemedColonistPortrait_MoveToGroup>Choose groups</UIRethemedColonistPortrait_MoveToGroup>
+  <UIRethemedColonistPortrait_MoveToGroupTip>Tick the groups this colonist is in. They can be in several.</UIRethemedColonistPortrait_MoveToGroupTip>
+
+  <!-- Settings: the options -->
+  <UIRethemedColonistPortrait_Settings_Bar>Colonist bar</UIRethemedColonistPortrait_Settings_Bar>
+  <UIRethemedColonistPortrait_Settings_BarOn>Themed</UIRethemedColonistPortrait_Settings_BarOn>
+  <UIRethemedColonistPortrait_Settings_BarOff>The game's own</UIRethemedColonistPortrait_Settings_BarOff>
+  <UIRethemedColonistPortrait_Settings_ThemedBar>Themed colonist bar</UIRethemedColonistPortrait_Settings_ThemedBar>
+  <UIRethemedColonistPortrait_Settings_ThemedBarTip>Replaces the colonist bar with a themed one. Untick for the game's bar.</UIRethemedColonistPortrait_Settings_ThemedBarTip>
+  <UIRethemedColonistPortrait_Settings_PartFailed>It hit a problem and went back to the game's bar. Reload it in Core's settings.</UIRethemedColonistPortrait_Settings_PartFailed>
+  <UIRethemedColonistPortrait_Settings_OtherMods>The colonist bar is changed by {0}. What they add may not show here.</UIRethemedColonistPortrait_Settings_OtherMods>
+  <UIRethemedColonistPortrait_Settings_Layout>Layout</UIRethemedColonistPortrait_Settings_Layout>
+  <UIRethemedColonistPortrait_Settings_LayoutSummary>{0} · {1} rows · {2}</UIRethemedColonistPortrait_Settings_LayoutSummary>
+  <UIRethemedColonistPortrait_Settings_PortraitSize>Portrait size</UIRethemedColonistPortrait_Settings_PortraitSize>
+  <UIRethemedColonistPortrait_Settings_PortraitSizeTip>How big portraits can be. They shrink when everyone wouldn't fit.</UIRethemedColonistPortrait_Settings_PortraitSizeTip>
+  <UIRethemedColonistPortrait_Settings_PortraitWidth>Portrait width</UIRethemedColonistPortrait_Settings_PortraitWidth>
+  <UIRethemedColonistPortrait_Settings_PortraitWidthTip>How wide each portrait is. Under 100% is narrower than the game's square.</UIRethemedColonistPortrait_Settings_PortraitWidthTip>
+  <UIRethemedColonistPortrait_Settings_PortraitHeight>Portrait height</UIRethemedColonistPortrait_Settings_PortraitHeight>
+  <UIRethemedColonistPortrait_Settings_PortraitHeightTip>How tall each portrait is. The pawn and squares grow with it.</UIRethemedColonistPortrait_Settings_PortraitHeightTip>
+  <UIRethemedColonistPortrait_Settings_MaxRows>Most rows</UIRethemedColonistPortrait_Settings_MaxRows>
+  <UIRethemedColonistPortrait_Settings_MaxRowsTip>How many rows of portraits the bar can use.</UIRethemedColonistPortrait_Settings_MaxRowsTip>
+  <UIRethemedColonistPortrait_Settings_WrapFirst>Rows before shrinking</UIRethemedColonistPortrait_Settings_WrapFirst>
+  <UIRethemedColonistPortrait_Settings_WrapFirstTip>Starts a new row before portraits shrink.</UIRethemedColonistPortrait_Settings_WrapFirstTip>
+  <UIRethemedColonistPortrait_Settings_Spacing>Spacing across</UIRethemedColonistPortrait_Settings_Spacing>
+  <UIRethemedColonistPortrait_Settings_SpacingTip>Room between portraits side by side. The side squares never touch.</UIRethemedColonistPortrait_Settings_SpacingTip>
+  <UIRethemedColonistPortrait_Settings_Frames>Group frames</UIRethemedColonistPortrait_Settings_Frames>
+  <UIRethemedColonistPortrait_Settings_FramesSummary>{0} · {1}</UIRethemedColonistPortrait_Settings_FramesSummary>
+  <UIRethemedColonistPortrait_Settings_FrameBackground>Background</UIRethemedColonistPortrait_Settings_FrameBackground>
+  <UIRethemedColonistPortrait_Settings_FrameBackgroundTip>What fills each group's frame.</UIRethemedColonistPortrait_Settings_FrameBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_None>None</UIRethemedColonistPortrait_Settings_FrameBackground_None>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_NoneNote>Just the outline and header.</UIRethemedColonistPortrait_Settings_FrameBackground_NoneNote>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_Solid>Solid</UIRethemedColonistPortrait_Settings_FrameBackground_Solid>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_SolidNote>A dark shade of the group's colour.</UIRethemedColonistPortrait_Settings_FrameBackground_SolidNote>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_Gradient>Gradient</UIRethemedColonistPortrait_Settings_FrameBackground_Gradient>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_GradientNote>The group's colour, fading out to the bottom.</UIRethemedColonistPortrait_Settings_FrameBackground_GradientNote>
+  <UIRethemedColonistPortrait_Settings_FrameBackgroundSummary>{0} background</UIRethemedColonistPortrait_Settings_FrameBackgroundSummary>
+  <UIRethemedColonistPortrait_Settings_FrameGradientSummary>{0} gradient</UIRethemedColonistPortrait_Settings_FrameGradientSummary>
+  <UIRethemedColonistPortrait_Settings_NoFrameBackground>no background</UIRethemedColonistPortrait_Settings_NoFrameBackground>
+  <UIRethemedColonistPortrait_Settings_FrameOutline>Outline</UIRethemedColonistPortrait_Settings_FrameOutline>
+  <UIRethemedColonistPortrait_Settings_FrameOutlineTip>Outlines each frame in its group's colour.</UIRethemedColonistPortrait_Settings_FrameOutlineTip>
+  <UIRethemedColonistPortrait_Settings_FrameOutlineOpacity>Outline opacity</UIRethemedColonistPortrait_Settings_FrameOutlineOpacity>
+  <UIRethemedColonistPortrait_Settings_FrameOutlineOpacityTip>How solid the frame outlines are.</UIRethemedColonistPortrait_Settings_FrameOutlineOpacityTip>
+  <UIRethemedColonistPortrait_Settings_FrameOpacity>Background opacity</UIRethemedColonistPortrait_Settings_FrameOpacity>
+  <UIRethemedColonistPortrait_Settings_FrameOpacityTip>How solid the frame backgrounds are. A gradient is this solid at its top.</UIRethemedColonistPortrait_Settings_FrameOpacityTip>
+  <UIRethemedColonistPortrait_Settings_PadLeft>Left</UIRethemedColonistPortrait_Settings_PadLeft>
+  <UIRethemedColonistPortrait_Settings_PadLeftTip>Room inside each frame on the left.</UIRethemedColonistPortrait_Settings_PadLeftTip>
+  <UIRethemedColonistPortrait_Settings_PadRight>Right</UIRethemedColonistPortrait_Settings_PadRight>
+  <UIRethemedColonistPortrait_Settings_PadRightTip>Room inside each frame on the right.</UIRethemedColonistPortrait_Settings_PadRightTip>
+  <UIRethemedColonistPortrait_Settings_PadTop>Top</UIRethemedColonistPortrait_Settings_PadTop>
+  <UIRethemedColonistPortrait_Settings_PadTopTip>Room inside each frame above the portraits, for heads that break out.</UIRethemedColonistPortrait_Settings_PadTopTip>
+  <UIRethemedColonistPortrait_Settings_PadBottom>Bottom</UIRethemedColonistPortrait_Settings_PadBottom>
+  <UIRethemedColonistPortrait_Settings_PadBottomTip>Room inside each frame below the names.</UIRethemedColonistPortrait_Settings_PadBottomTip>
+  <UIRethemedColonistPortrait_Settings_Heading_FrameSpacing>Spacing</UIRethemedColonistPortrait_Settings_Heading_FrameSpacing>
+  <UIRethemedColonistPortrait_Settings_FrameGapAcross>Between frames</UIRethemedColonistPortrait_Settings_FrameGapAcross>
+  <UIRethemedColonistPortrait_Settings_FrameGapAcrossTip>Room between frames side by side.</UIRethemedColonistPortrait_Settings_FrameGapAcrossTip>
+  <UIRethemedColonistPortrait_Settings_FrameGapDown>Between rows</UIRethemedColonistPortrait_Settings_FrameGapDown>
+  <UIRethemedColonistPortrait_Settings_FrameGapDownTip>Room between rows of frames.</UIRethemedColonistPortrait_Settings_FrameGapDownTip>
+  <UIRethemedColonistPortrait_Settings_ResetFrames>Reset frames</UIRethemedColonistPortrait_Settings_ResetFrames>
+  <UIRethemedColonistPortrait_Settings_ResetFramesTip>Puts the frames back as they come.</UIRethemedColonistPortrait_Settings_ResetFramesTip>
+  <UIRethemedColonistPortrait_Settings_FramesAtDefault>Nothing to reset.</UIRethemedColonistPortrait_Settings_FramesAtDefault>
+  <UIRethemedColonistPortrait_Settings_ResetFramesConfirm>Reset the frames?</UIRethemedColonistPortrait_Settings_ResetFramesConfirm>
+  <UIRethemedColonistPortrait_Settings_GroupCount>Header count</UIRethemedColonistPortrait_Settings_GroupCount>
+  <UIRethemedColonistPortrait_Settings_GroupCountTip>Shows how many colonists are in each frame.</UIRethemedColonistPortrait_Settings_GroupCountTip>
+  <UIRethemedColonistPortrait_Settings_FoldIntoSquare>Fold into square</UIRethemedColonistPortrait_Settings_FoldIntoSquare>
+  <UIRethemedColonistPortrait_Settings_FoldIntoSquareTip>A folded group leaves the bar until you click its square. Off, it stays as one card.</UIRethemedColonistPortrait_Settings_FoldIntoSquareTip>
+  <UIRethemedColonistPortrait_Settings_SquareNames>Square names</UIRethemedColonistPortrait_Settings_SquareNames>
+  <UIRethemedColonistPortrait_Settings_SquareNamesTip>Shows each group's name and count under its square.</UIRethemedColonistPortrait_Settings_SquareNamesTip>
+  <UIRethemedColonistPortrait_Settings_SquareSets>Own frames</UIRethemedColonistPortrait_Settings_SquareSets>
+  <UIRethemedColonistPortrait_Settings_SquareSetsTip>Gives each square a frame in its group's colour.</UIRethemedColonistPortrait_Settings_SquareSetsTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesOutside>Under the frame</UIRethemedColonistPortrait_Settings_SquareNamesOutside>
+  <UIRethemedColonistPortrait_Settings_SquareNamesOutsideTip>Puts the names below the frame, as a colonist's name is below their portrait.</UIRethemedColonistPortrait_Settings_SquareNamesOutsideTip>
+  <UIRethemedColonistPortrait_Settings_SquareSetsPanel>In one frame</UIRethemedColonistPortrait_Settings_SquareSetsPanel>
+  <UIRethemedColonistPortrait_Settings_SquareSetsPanelTip>Keeps the squares' frames together in one panel.</UIRethemedColonistPortrait_Settings_SquareSetsPanelTip>
+  <UIRethemedColonistPortrait_Settings_FillGroups>Groups</UIRethemedColonistPortrait_Settings_FillGroups>
+  <UIRethemedColonistPortrait_Settings_FillGroupsTip>Gives your groups the background.</UIRethemedColonistPortrait_Settings_FillGroupsTip>
+  <UIRethemedColonistPortrait_Settings_FillFolded>Folded groups</UIRethemedColonistPortrait_Settings_FillFolded>
+  <UIRethemedColonistPortrait_Settings_FillFoldedTip>Gives folded groups the background.</UIRethemedColonistPortrait_Settings_FillFoldedTip>
+  <UIRethemedColonistPortrait_Settings_FillLoose>Ungrouped and caravans</UIRethemedColonistPortrait_Settings_FillLoose>
+  <UIRethemedColonistPortrait_Settings_FillLooseTip>Gives colonists in no group and caravans the background.</UIRethemedColonistPortrait_Settings_FillLooseTip>
+  <UIRethemedColonistPortrait_Settings_FillSquares>Group squares</UIRethemedColonistPortrait_Settings_FillSquares>
+  <UIRethemedColonistPortrait_Settings_FillSquaresTip>Gives the group squares the background.</UIRethemedColonistPortrait_Settings_FillSquaresTip>
+  <UIRethemedColonistPortrait_Settings_EdgeGroups>Groups</UIRethemedColonistPortrait_Settings_EdgeGroups>
+  <UIRethemedColonistPortrait_Settings_EdgeGroupsTip>Gives your groups the outline.</UIRethemedColonistPortrait_Settings_EdgeGroupsTip>
+  <UIRethemedColonistPortrait_Settings_EdgeFolded>Folded groups</UIRethemedColonistPortrait_Settings_EdgeFolded>
+  <UIRethemedColonistPortrait_Settings_EdgeFoldedTip>Gives folded groups the outline.</UIRethemedColonistPortrait_Settings_EdgeFoldedTip>
+  <UIRethemedColonistPortrait_Settings_EdgeLoose>Ungrouped and caravans</UIRethemedColonistPortrait_Settings_EdgeLoose>
+  <UIRethemedColonistPortrait_Settings_EdgeLooseTip>Gives colonists in no group and caravans the outline.</UIRethemedColonistPortrait_Settings_EdgeLooseTip>
+  <UIRethemedColonistPortrait_Settings_EdgeSquares>Group squares</UIRethemedColonistPortrait_Settings_EdgeSquares>
+  <UIRethemedColonistPortrait_Settings_EdgeSquaresTip>Gives the group squares the outline.</UIRethemedColonistPortrait_Settings_EdgeSquaresTip>
+  <UIRethemedColonistPortrait_Settings_SquareAlign>Group alignment</UIRethemedColonistPortrait_Settings_SquareAlign>
+  <UIRethemedColonistPortrait_Settings_SquareAlignTip>Where each square and its name sit in their place.</UIRethemedColonistPortrait_Settings_SquareAlignTip>
+  <UIRethemedColonistPortrait_Settings_SquareGap>Room between squares</UIRethemedColonistPortrait_Settings_SquareGap>
+  <UIRethemedColonistPortrait_Settings_SquareGapTip>Room between the group squares, so names don't crowd.</UIRethemedColonistPortrait_Settings_SquareGapTip>
+  <UIRethemedColonistPortrait_Settings_SquaresOneRow>On one line</UIRethemedColonistPortrait_Settings_SquaresOneRow>
+  <UIRethemedColonistPortrait_Settings_SquaresOneRowTip>Keeps every square on one line.</UIRethemedColonistPortrait_Settings_SquaresOneRowTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesBox>Name boxes</UIRethemedColonistPortrait_Settings_SquareNamesBox>
+  <UIRethemedColonistPortrait_Settings_SquareNamesBoxTip>Puts each name on a box. Off, names get a shadow.</UIRethemedColonistPortrait_Settings_SquareNamesBoxTip>
+  <UIRethemedColonistPortrait_Settings_FoldedNameBox>Name box</UIRethemedColonistPortrait_Settings_FoldedNameBox>
+  <UIRethemedColonistPortrait_Settings_FoldedNameBoxTip>Puts the name on a box. Off, it gets a shadow.</UIRethemedColonistPortrait_Settings_FoldedNameBoxTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesCompact>Compact</UIRethemedColonistPortrait_Settings_SquareNamesCompact>
+  <UIRethemedColonistPortrait_Settings_SquareNamesCompactTip>Keeps the squares close and cuts long names short.</UIRethemedColonistPortrait_Settings_SquareNamesCompactTip>
+  <UIRethemedColonistPortrait_Settings_FoldedNameCompact>Compact</UIRethemedColonistPortrait_Settings_FoldedNameCompact>
+  <UIRethemedColonistPortrait_Settings_FoldedNameCompactTip>Keeps the card a portrait wide and cuts long names short.</UIRethemedColonistPortrait_Settings_FoldedNameCompactTip>
+  <UIRethemedColonistPortrait_Settings_FoldedName>Name under card</UIRethemedColonistPortrait_Settings_FoldedName>
+  <UIRethemedColonistPortrait_Settings_FoldedNameTip>Puts a folded group's name under its card, where a colonist's name goes.</UIRethemedColonistPortrait_Settings_FoldedNameTip>
+  <UIRethemedColonistPortrait_Settings_HoverUnfold>Open on hover</UIRethemedColonistPortrait_Settings_HoverUnfold>
+  <UIRethemedColonistPortrait_Settings_HoverUnfoldTip>Opens a folded group while the mouse is on it. It folds again soon after the mouse leaves its frame.</UIRethemedColonistPortrait_Settings_HoverUnfoldTip>
+  <UIRethemedColonistPortrait_Settings_HoverUnfoldStay>Fold delay</UIRethemedColonistPortrait_Settings_HoverUnfoldStay>
+  <UIRethemedColonistPortrait_Settings_HoverUnfoldStayTip>How long a group opened on hover stays open after the mouse leaves its frame.</UIRethemedColonistPortrait_Settings_HoverUnfoldStayTip>
+  <UIRethemedColonistPortrait_Settings_FoldedStatus>Folded card status</UIRethemedColonistPortrait_Settings_FoldedStatus>
+  <UIRethemedColonistPortrait_Settings_FoldedStatusTip>Shows a square on a folded card when someone in it needs attention. Hover the card to see who.</UIRethemedColonistPortrait_Settings_FoldedStatusTip>
+  <UIRethemedColonistPortrait_Settings_FrameClick>Selecting by frame</UIRethemedColonistPortrait_Settings_FrameClick>
+  <UIRethemedColonistPortrait_Settings_FrameClickTip>How clicking a frame selects its group. Dragging a frame always moves it.</UIRethemedColonistPortrait_Settings_FrameClickTip>
+  <UIRethemedColonistPortrait_Settings_FrameClick_Click>Click</UIRethemedColonistPortrait_Settings_FrameClick_Click>
+  <UIRethemedColonistPortrait_Settings_FrameClick_ClickNote>Clicking the frame selects the group.</UIRethemedColonistPortrait_Settings_FrameClick_ClickNote>
+  <UIRethemedColonistPortrait_Settings_FrameClick_DoubleClick>Double click</UIRethemedColonistPortrait_Settings_FrameClick_DoubleClick>
+  <UIRethemedColonistPortrait_Settings_FrameClick_DoubleClickNote>A missed click on a portrait won't select the whole group.</UIRethemedColonistPortrait_Settings_FrameClick_DoubleClickNote>
+  <UIRethemedColonistPortrait_Settings_FrameClick_Header>Header click</UIRethemedColonistPortrait_Settings_FrameClick_Header>
+  <UIRethemedColonistPortrait_Settings_FrameClick_HeaderNote>Clicking the name selects the group. The rest of the frame takes a double click.</UIRethemedColonistPortrait_Settings_FrameClick_HeaderNote>
+  <UIRethemedColonistPortrait_Settings_FoldClicks>Folding by frame</UIRethemedColonistPortrait_Settings_FoldClicks>
+  <UIRethemedColonistPortrait_Settings_FoldClicksTip>How many quick clicks on a frame fold its group. Two clicks replace double click selecting.</UIRethemedColonistPortrait_Settings_FoldClicksTip>
+  <UIRethemedColonistPortrait_Settings_FoldClicks_0>Never</UIRethemedColonistPortrait_Settings_FoldClicks_0>
+  <UIRethemedColonistPortrait_Settings_FoldClicks_2>Two clicks</UIRethemedColonistPortrait_Settings_FoldClicks_2>
+  <UIRethemedColonistPortrait_Settings_FoldClicks_3>Three clicks</UIRethemedColonistPortrait_Settings_FoldClicks_3>
+  <UIRethemedColonistPortrait_Settings_FrameClick_Never>Never</UIRethemedColonistPortrait_Settings_FrameClick_Never>
+  <UIRethemedColonistPortrait_Settings_FrameClick_NeverNote>Frames never select. The group squares still do.</UIRethemedColonistPortrait_Settings_FrameClick_NeverNote>
+  <UIRethemedColonistPortrait_Settings_Heading_FrameClicks>Clicks</UIRethemedColonistPortrait_Settings_Heading_FrameClicks>
+  <UIRethemedColonistPortrait_Settings_Heading_Selected>Selected</UIRethemedColonistPortrait_Settings_Heading_Selected>
+  <UIRethemedColonistPortrait_Settings_SelectionWidth>Outline width</UIRethemedColonistPortrait_Settings_SelectionWidth>
+  <UIRethemedColonistPortrait_Settings_SelectionWidthTip>How thick a selected colonist's outline is. Its colour is in Core's settings.</UIRethemedColonistPortrait_Settings_SelectionWidthTip>
+  <UIRethemedColonistPortrait_Settings_Drafted>Drafted</UIRethemedColonistPortrait_Settings_Drafted>
+  <UIRethemedColonistPortrait_Settings_Heading_DraftedPortrait>Portrait</UIRethemedColonistPortrait_Settings_Heading_DraftedPortrait>
+  <UIRethemedColonistPortrait_Settings_Heading_DraftedName>Name</UIRethemedColonistPortrait_Settings_Heading_DraftedName>
+  <UIRethemedColonistPortrait_Settings_Heading_DraftedCombat>In combat</UIRethemedColonistPortrait_Settings_Heading_DraftedCombat>
+  <UIRethemedColonistPortrait_Settings_DraftCombatPulse>Pulse red</UIRethemedColonistPortrait_Settings_DraftCombatPulse>
+  <UIRethemedColonistPortrait_Settings_DraftCombatPulseTip>Pulses the weapons and name box red while they're in combat. The reds are in Core's settings.</UIRethemedColonistPortrait_Settings_DraftCombatPulseTip>
+  <UIRethemedColonistPortrait_Settings_DraftWeapons>Crossed weapons</UIRethemedColonistPortrait_Settings_DraftWeapons>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsTip>Crosses two weapons behind a drafted colonist's portrait. Their colour is in Core's settings.</UIRethemedColonistPortrait_Settings_DraftWeaponsTip>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsMatch>Match their weapon</UIRethemedColonistPortrait_Settings_DraftWeaponsMatch>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsMatchTip>Shows guns for a ranged weapon and swords for anything else.</UIRethemedColonistPortrait_Settings_DraftWeaponsMatchTip>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKind>Weapons</UIRethemedColonistPortrait_Settings_DraftWeaponsKind>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKindTip>Which weapons everyone gets.</UIRethemedColonistPortrait_Settings_DraftWeaponsKindTip>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Swords>Swords</UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Swords>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Guns>Guns</UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Guns>
+  <UIRethemedColonistPortrait_Settings_DraftBadge>Sword square</UIRethemedColonistPortrait_Settings_DraftBadge>
+  <UIRethemedColonistPortrait_Settings_DraftBadgeTip>Shows a sword in a square beside a drafted colonist. It covers the top left weapon.</UIRethemedColonistPortrait_Settings_DraftBadgeTip>
+  <UIRethemedColonistPortrait_Settings_DraftOutline>Drafted outline</UIRethemedColonistPortrait_Settings_DraftOutline>
+  <UIRethemedColonistPortrait_Settings_DraftOutlineTip>Outlines a drafted colonist's portrait in orange.</UIRethemedColonistPortrait_Settings_DraftOutlineTip>
+  <UIRethemedColonistPortrait_Settings_DraftBackground>Portrait background</UIRethemedColonistPortrait_Settings_DraftBackground>
+  <UIRethemedColonistPortrait_Settings_DraftBackgroundTip>Fills a drafted colonist's background with orange in place of their mood's colour.</UIRethemedColonistPortrait_Settings_DraftBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_DraftBold>Bold</UIRethemedColonistPortrait_Settings_DraftBold>
+  <UIRethemedColonistPortrait_Settings_DraftBoldTip>Shows a drafted colonist's name in bold.</UIRethemedColonistPortrait_Settings_DraftBoldTip>
+  <UIRethemedColonistPortrait_Settings_DraftItalic>Italic</UIRethemedColonistPortrait_Settings_DraftItalic>
+  <UIRethemedColonistPortrait_Settings_DraftItalicTip>Shows a drafted colonist's name in italics.</UIRethemedColonistPortrait_Settings_DraftItalicTip>
+  <UIRethemedColonistPortrait_Settings_DraftUnderline>Underline</UIRethemedColonistPortrait_Settings_DraftUnderline>
+  <UIRethemedColonistPortrait_Settings_DraftUnderlineTip>Underlines a drafted colonist's name.</UIRethemedColonistPortrait_Settings_DraftUnderlineTip>
+  <UIRethemedColonistPortrait_Settings_DraftNameColor>Name colour</UIRethemedColonistPortrait_Settings_DraftNameColor>
+  <UIRethemedColonistPortrait_Settings_DraftNameColorTip>Shows a drafted colonist's name in orange. Its colour is in Core's settings.</UIRethemedColonistPortrait_Settings_DraftNameColorTip>
+  <UIRethemedColonistPortrait_Settings_DraftNameBack>Name background</UIRethemedColonistPortrait_Settings_DraftNameBack>
+  <UIRethemedColonistPortrait_Settings_DraftNameBackTip>Puts a drafted colonist's name on a dark orange box.</UIRethemedColonistPortrait_Settings_DraftNameBackTip>
+  <UIRethemedColonistPortrait_Settings_DraftedNamesOff>Names are off on the On portraits card.</UIRethemedColonistPortrait_Settings_DraftedNamesOff>
+  <UIRethemedColonistPortrait_Settings_Heading_Colonists>Colonists</UIRethemedColonistPortrait_Settings_Heading_Colonists>
+  <UIRethemedColonistPortrait_Settings_Heading_Size>Size</UIRethemedColonistPortrait_Settings_Heading_Size>
+  <UIRethemedColonistPortrait_Settings_Heading_Spacing>Spacing</UIRethemedColonistPortrait_Settings_Heading_Spacing>
+  <UIRethemedColonistPortrait_Settings_Heading_Position>Position</UIRethemedColonistPortrait_Settings_Heading_Position>
+  <UIRethemedColonistPortrait_Settings_Heading_FramesLook>Look</UIRethemedColonistPortrait_Settings_Heading_FramesLook>
+  <UIRethemedColonistPortrait_Settings_Heading_Padding>Padding</UIRethemedColonistPortrait_Settings_Heading_Padding>
+  <UIRethemedColonistPortrait_Settings_Heading_GroupSquares>Group squares</UIRethemedColonistPortrait_Settings_Heading_GroupSquares>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnDefault>Default</UIRethemedColonistPortrait_Settings_Heading_PawnDefault>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnAll>All pawns</UIRethemedColonistPortrait_Settings_Heading_PawnAll>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnFromMods>Other mods</UIRethemedColonistPortrait_Settings_Heading_PawnFromMods>
+  <UIRethemedColonistPortrait_Settings_Heading_MoodMarks>Portrait</UIRethemedColonistPortrait_Settings_Heading_MoodMarks>
+  <UIRethemedColonistPortrait_Settings_Heading_BreakRisk>Break risk</UIRethemedColonistPortrait_Settings_Heading_BreakRisk>
+  <UIRethemedColonistPortrait_Settings_Heading_NamesHeading>Names</UIRethemedColonistPortrait_Settings_Heading_NamesHeading>
+  <UIRethemedColonistPortrait_Settings_Heading_Squares>Squares</UIRethemedColonistPortrait_Settings_Heading_Squares>
+  <UIRethemedColonistPortrait_Settings_Heading_Hover>Hover</UIRethemedColonistPortrait_Settings_Heading_Hover>
+  <UIRethemedColonistPortrait_Settings_SpacingDown>Spacing down</UIRethemedColonistPortrait_Settings_SpacingDown>
+  <UIRethemedColonistPortrait_Settings_SpacingDownTip>Room under each row for the names. A name always fits.</UIRethemedColonistPortrait_Settings_SpacingDownTip>
+  <UIRethemedColonistPortrait_Settings_Alignment>Alignment</UIRethemedColonistPortrait_Settings_Alignment>
+  <UIRethemedColonistPortrait_Settings_AlignmentTip>Which side of the screen the bar keeps to.</UIRethemedColonistPortrait_Settings_AlignmentTip>
+  <UIRethemedColonistPortrait_Settings_Alignment_Left>Left</UIRethemedColonistPortrait_Settings_Alignment_Left>
+  <UIRethemedColonistPortrait_Settings_Alignment_Center>Centre</UIRethemedColonistPortrait_Settings_Alignment_Center>
+  <UIRethemedColonistPortrait_Settings_Alignment_Right>Right</UIRethemedColonistPortrait_Settings_Alignment_Right>
+  <UIRethemedColonistPortrait_Settings_RowAlign>Row alignment</UIRethemedColonistPortrait_Settings_RowAlign>
+  <UIRethemedColonistPortrait_Settings_RowAlignTip>Where portraits sit in a row that isn't full.</UIRethemedColonistPortrait_Settings_RowAlignTip>
+  <UIRethemedColonistPortrait_Settings_OffsetX>Move sideways</UIRethemedColonistPortrait_Settings_OffsetX>
+  <UIRethemedColonistPortrait_Settings_OffsetXTip>Moves the bar left or right.</UIRethemedColonistPortrait_Settings_OffsetXTip>
+  <UIRethemedColonistPortrait_Settings_OffsetY>Move vertically</UIRethemedColonistPortrait_Settings_OffsetY>
+  <UIRethemedColonistPortrait_Settings_OffsetYTip>Moves the bar up or down. Below zero moves it up.</UIRethemedColonistPortrait_Settings_OffsetYTip>
+  <UIRethemedColonistPortrait_Settings_Pixels>{0} px</UIRethemedColonistPortrait_Settings_Pixels>
+  <UIRethemedColonistPortrait_Settings_Seconds>{0} s</UIRethemedColonistPortrait_Settings_Seconds>
+  <UIRethemedColonistPortrait_Settings_SortBy>Sort by</UIRethemedColonistPortrait_Settings_SortBy>
+  <UIRethemedColonistPortrait_Settings_SortByTip>How colonists are ordered in each group. Dragging only reorders them on Manual.</UIRethemedColonistPortrait_Settings_SortByTip>
+  <UIRethemedColonistPortrait_Settings_SortBy_Manual>Manual</UIRethemedColonistPortrait_Settings_SortBy_Manual>
+  <UIRethemedColonistPortrait_Settings_SortBy_Name>Name</UIRethemedColonistPortrait_Settings_SortBy_Name>
+  <UIRethemedColonistPortrait_Settings_SortBy_Mood>Mood</UIRethemedColonistPortrait_Settings_SortBy_Mood>
+  <UIRethemedColonistPortrait_Settings_SortBy_Health>Health</UIRethemedColonistPortrait_Settings_SortBy_Health>
+  <UIRethemedColonistPortrait_Settings_CurrentMapOnly>Current map only</UIRethemedColonistPortrait_Settings_CurrentMapOnly>
+  <UIRethemedColonistPortrait_Settings_CurrentMapOnlyTip>Shows only the colonists on the map you're viewing.</UIRethemedColonistPortrait_Settings_CurrentMapOnlyTip>
+  <UIRethemedColonistPortrait_Settings_CaravanGroups>Group caravan lists</UIRethemedColonistPortrait_Settings_CaravanGroups>
+  <UIRethemedColonistPortrait_Settings_CaravanGroupsTip>Sorts colonists by group when forming a caravan or loading pods and shuttles.</UIRethemedColonistPortrait_Settings_CaravanGroupsTip>
+  <UIRethemedColonistPortrait_CaravanNoGroup>Colonists in no group</UIRethemedColonistPortrait_CaravanNoGroup>
+  <UIRethemedColonistPortrait_Settings_View>View</UIRethemedColonistPortrait_Settings_View>
+  <UIRethemedColonistPortrait_Settings_ViewTip>How the bar sits on the screen.</UIRethemedColonistPortrait_Settings_ViewTip>
+  <UIRethemedColonistPortrait_Settings_View_Classic>Classic</UIRethemedColonistPortrait_Settings_View_Classic>
+  <UIRethemedColonistPortrait_Settings_View_ClassicNote>Rounded frames float just below the top of the screen.</UIRethemedColonistPortrait_Settings_View_ClassicNote>
+  <UIRethemedColonistPortrait_Settings_View_Sleek>Sleek</UIRethemedColonistPortrait_Settings_View_Sleek>
+  <UIRethemedColonistPortrait_Settings_View_SleekNote>Frames hang from the top of the screen.</UIRethemedColonistPortrait_Settings_View_SleekNote>
+  <UIRethemedColonistPortrait_Settings_ShowOnHover>Hide until hovered</UIRethemedColonistPortrait_Settings_ShowOnHover>
+  <UIRethemedColonistPortrait_Settings_ShowOnHoverTip>Hides the bar until the mouse is over it. An alert pointing at a colonist brings it up too.</UIRethemedColonistPortrait_Settings_ShowOnHoverTip>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders>Group headers</UIRethemedColonistPortrait_Settings_GroupHeaders>
+  <UIRethemedColonistPortrait_Settings_GroupHeadersTip>Where each group's name and count go in its frame.</UIRethemedColonistPortrait_Settings_GroupHeadersTip>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_Top>Top</UIRethemedColonistPortrait_Settings_GroupHeaders_Top>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_Bottom>Bottom</UIRethemedColonistPortrait_Settings_GroupHeaders_Bottom>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_None>None</UIRethemedColonistPortrait_Settings_GroupHeaders_None>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_TopNote>Above the portraits.</UIRethemedColonistPortrait_Settings_GroupHeaders_TopNote>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_BottomNote>Below the names.</UIRethemedColonistPortrait_Settings_GroupHeaders_BottomNote>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_NoneNote>No headers. Fold a group from its right click menu.</UIRethemedColonistPortrait_Settings_GroupHeaders_NoneNote>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_TopSummary>headers on top</UIRethemedColonistPortrait_Settings_GroupHeaders_TopSummary>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_BottomSummary>headers at the bottom</UIRethemedColonistPortrait_Settings_GroupHeaders_BottomSummary>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_NoneSummary>no headers</UIRethemedColonistPortrait_Settings_GroupHeaders_NoneSummary>
+  <UIRethemedColonistPortrait_Settings_ColonyHeader>Ungrouped heading</UIRethemedColonistPortrait_Settings_ColonyHeader>
+  <UIRethemedColonistPortrait_Settings_ColonyHeaderTip>Shows the map or caravan name over the colonists in no group.</UIRethemedColonistPortrait_Settings_ColonyHeaderTip>
+  <UIRethemedColonistPortrait_Settings_GroupSelect>Group squares</UIRethemedColonistPortrait_Settings_GroupSelect>
+  <UIRethemedColonistPortrait_Settings_GroupSelectTip>A square for each group in its icon and colour. Click one to select the group.</UIRethemedColonistPortrait_Settings_GroupSelectTip>
+  <UIRethemedColonistPortrait_Settings_GroupSelect_Left>Left</UIRethemedColonistPortrait_Settings_GroupSelect_Left>
+  <UIRethemedColonistPortrait_Settings_GroupSelect_Right>Right</UIRethemedColonistPortrait_Settings_GroupSelect_Right>
+  <UIRethemedColonistPortrait_Settings_GroupSelect_None>None</UIRethemedColonistPortrait_Settings_GroupSelect_None>
+  <UIRethemedColonistPortrait_Settings_GroupSelect_BesideLeft>Left of each group</UIRethemedColonistPortrait_Settings_GroupSelect_BesideLeft>
+  <UIRethemedColonistPortrait_Settings_GroupSelect_BesideRight>Right of each group</UIRethemedColonistPortrait_Settings_GroupSelect_BesideRight>
+  <UIRethemedColonistPortrait_Settings_Portraits>On portraits</UIRethemedColonistPortrait_Settings_Portraits>
+  <UIRethemedColonistPortrait_Settings_PortraitsSummary>{0} of {1} shown</UIRethemedColonistPortrait_Settings_PortraitsSummary>
+  <UIRethemedColonistPortrait_Settings_Names>Names</UIRethemedColonistPortrait_Settings_Names>
+  <UIRethemedColonistPortrait_Settings_NamesTip>Shows each colonist's name under their portrait.</UIRethemedColonistPortrait_Settings_NamesTip>
+  <UIRethemedColonistPortrait_Settings_NameBold>Bold names</UIRethemedColonistPortrait_Settings_NameBold>
+  <UIRethemedColonistPortrait_Settings_NameBoldTip>Shows every colonist's name in bold.</UIRethemedColonistPortrait_Settings_NameBoldTip>
+  <UIRethemedColonistPortrait_Settings_Titles>Titles</UIRethemedColonistPortrait_Settings_Titles>
+  <UIRethemedColonistPortrait_Settings_TitlesTip>Shows each colonist's title under their name. Right click a colonist to colour it.</UIRethemedColonistPortrait_Settings_TitlesTip>
+  <UIRethemedColonistPortrait_Settings_TitleBold>Bold titles</UIRethemedColonistPortrait_Settings_TitleBold>
+  <UIRethemedColonistPortrait_Settings_TitleBoldTip>Shows the title under each name in bold.</UIRethemedColonistPortrait_Settings_TitleBoldTip>
+  <UIRethemedColonistPortrait_Settings_RenameTitleColour>Title colour when renaming</UIRethemedColonistPortrait_Settings_RenameTitleColour>
+  <UIRethemedColonistPortrait_Settings_RenameTitleColourTip>Adds a colour wheel by the title in the game's rename window. With Useful Marks, it replaces Useful Marks' colours there. Changes take effect after a restart.</UIRethemedColonistPortrait_Settings_RenameTitleColourTip>
+  <UIRethemedColonistPortrait_Settings_NameBox>Name box</UIRethemedColonistPortrait_Settings_NameBox>
+  <UIRethemedColonistPortrait_Settings_NameBoxTip>Puts the name on a box. Off, it gets a shadow.</UIRethemedColonistPortrait_Settings_NameBoxTip>
+  <UIRethemedColonistPortrait_Settings_GroupNameIcons>Group icons</UIRethemedColonistPortrait_Settings_GroupNameIcons>
+  <UIRethemedColonistPortrait_Settings_GroupNameIconsTip>Shows the icon of a group with no frame over its colonists' portraits. Each group can hide its own from its right click menu.</UIRethemedColonistPortrait_Settings_GroupNameIconsTip>
+  <UIRethemedColonistPortrait_Settings_NameUp>Name height</UIRethemedColonistPortrait_Settings_NameUp>
+  <UIRethemedColonistPortrait_Settings_LabelAlign>Text alignment</UIRethemedColonistPortrait_Settings_LabelAlign>
+  <UIRethemedColonistPortrait_Settings_NameAlignTip>Where the name sits in its box.</UIRethemedColonistPortrait_Settings_NameAlignTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesAlignTip>Where each group's name sits in its box.</UIRethemedColonistPortrait_Settings_SquareNamesAlignTip>
+  <UIRethemedColonistPortrait_Settings_FoldedNameAlignTip>Where a folded group's name sits in its box.</UIRethemedColonistPortrait_Settings_FoldedNameAlignTip>
+  <UIRethemedColonistPortrait_Settings_LabelAlign_Center>Centre</UIRethemedColonistPortrait_Settings_LabelAlign_Center>
+  <UIRethemedColonistPortrait_Settings_LabelAlign_Left>Left</UIRethemedColonistPortrait_Settings_LabelAlign_Left>
+  <UIRethemedColonistPortrait_Settings_LabelAlign_Right>Right</UIRethemedColonistPortrait_Settings_LabelAlign_Right>
+  <UIRethemedColonistPortrait_Settings_DevModeRoom>Below dev buttons</UIRethemedColonistPortrait_Settings_DevModeRoom>
+  <UIRethemedColonistPortrait_Settings_DevModeRoomTip>Moves the bar below dev mode's buttons while dev mode is on.</UIRethemedColonistPortrait_Settings_DevModeRoomTip>
+  <UIRethemedColonistPortrait_Settings_NameUpTip>Moves the name and title up or down. It stops at the portrait's foot.</UIRethemedColonistPortrait_Settings_NameUpTip>
+  <UIRethemedColonistPortrait_Settings_Heading_Lines>Lines</UIRethemedColonistPortrait_Settings_Heading_Lines>
+  <UIRethemedColonistPortrait_Settings_FoodLine>Food line</UIRethemedColonistPortrait_Settings_FoodLine>
+  <UIRethemedColonistPortrait_Settings_FoodLineTip>Shows food as a line on the portrait.</UIRethemedColonistPortrait_Settings_FoodLineTip>
+  <UIRethemedColonistPortrait_Settings_RestLine>Rest line</UIRethemedColonistPortrait_Settings_RestLine>
+  <UIRethemedColonistPortrait_Settings_RestLineTip>Shows rest as a line on the portrait.</UIRethemedColonistPortrait_Settings_RestLineTip>
+  <UIRethemedColonistPortrait_Settings_JoyLine>Recreation line</UIRethemedColonistPortrait_Settings_JoyLine>
+  <UIRethemedColonistPortrait_Settings_JoyLineTip>Shows recreation as a line on the portrait.</UIRethemedColonistPortrait_Settings_JoyLineTip>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors>Need line colours</UIRethemedColonistPortrait_Settings_NeedLineColors>
+  <UIRethemedColonistPortrait_Settings_NeedLineColorsTip>What colour the rest, food and recreation lines are.</UIRethemedColonistPortrait_Settings_NeedLineColorsTip>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_Own>Each its own</UIRethemedColonistPortrait_Settings_NeedLineColors_Own>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_OwnNote>Rest violet, food orange and recreation teal. Pick them in Core's settings.</UIRethemedColonistPortrait_Settings_NeedLineColors_OwnNote>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevel>By level</UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevel>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevelNote>Green when fine, yellow at hungry or tired, red past that.</UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevelNote>
+  <UIRethemedColonistPortrait_Settings_LineDirection>Lines run</UIRethemedColonistPortrait_Settings_LineDirection>
+  <UIRethemedColonistPortrait_Settings_LineDirectionTip>Which way the lines on a portrait run.</UIRethemedColonistPortrait_Settings_LineDirectionTip>
+  <UIRethemedColonistPortrait_Settings_LineDirection_Across>Along the foot</UIRethemedColonistPortrait_Settings_LineDirection_Across>
+  <UIRethemedColonistPortrait_Settings_LineDirection_AcrossNote>Across the bottom of the portrait, one above another.</UIRethemedColonistPortrait_Settings_LineDirection_AcrossNote>
+  <UIRethemedColonistPortrait_Settings_LineDirection_Up>Up the right side</UIRethemedColonistPortrait_Settings_LineDirection_Up>
+  <UIRethemedColonistPortrait_Settings_LineDirection_UpNote>Up the right of the portrait, filling from the bottom.</UIRethemedColonistPortrait_Settings_LineDirection_UpNote>
+  <UIRethemedColonistPortrait_Settings_LineDirection_Beside>Beside the portrait</UIRethemedColonistPortrait_Settings_LineDirection_Beside>
+  <UIRethemedColonistPortrait_Settings_LineDirection_BesideNote>Just right of the portrait, so they never cover the pawn.</UIRethemedColonistPortrait_Settings_LineDirection_BesideNote>
+  <UIRethemedColonistPortrait_Settings_LineDirection_BothSides>Both sides</UIRethemedColonistPortrait_Settings_LineDirection_BothSides>
+  <UIRethemedColonistPortrait_Settings_LineDirection_BothSidesNote>Two left of the portrait, then two right, past the squares down its sides.</UIRethemedColonistPortrait_Settings_LineDirection_BothSidesNote>
+  <UIRethemedColonistPortrait_Settings_MoodBar>Mood line</UIRethemedColonistPortrait_Settings_MoodBar>
+  <UIRethemedColonistPortrait_Settings_MoodBarTip>Shows mood as a line along the foot of the portrait.</UIRethemedColonistPortrait_Settings_MoodBarTip>
+  <UIRethemedColonistPortrait_Settings_Mood>Mood</UIRethemedColonistPortrait_Settings_Mood>
+  <UIRethemedColonistPortrait_Settings_MoodColors>Colours</UIRethemedColonistPortrait_Settings_MoodColors>
+  <UIRethemedColonistPortrait_Settings_MoodColorsTip>Which moods colour a portrait's background and outline.</UIRethemedColonistPortrait_Settings_MoodColorsTip>
+  <UIRethemedColonistPortrait_Settings_MoodColors_All>Every mood</UIRethemedColonistPortrait_Settings_MoodColors_All>
+  <UIRethemedColonistPortrait_Settings_MoodColors_AllNote>Happy green, content blue, neutral gray, break risks yellow and red.</UIRethemedColonistPortrait_Settings_MoodColors_AllNote>
+  <UIRethemedColonistPortrait_Settings_MoodColors_Risks>Break risks only</UIRethemedColonistPortrait_Settings_MoodColors_Risks>
+  <UIRethemedColonistPortrait_Settings_MoodColors_RisksNote>Only break risks, in yellow and red.</UIRethemedColonistPortrait_Settings_MoodColors_RisksNote>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground>Background</UIRethemedColonistPortrait_Settings_PortraitBackground>
+  <UIRethemedColonistPortrait_Settings_PortraitBackgroundTip>What's behind each colonist. Its colours, pattern and strength are in Core's settings.</UIRethemedColonistPortrait_Settings_PortraitBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_Moving>Moving pattern</UIRethemedColonistPortrait_Settings_PortraitBackground_Moving>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_MovingNote>The pattern drifts.</UIRethemedColonistPortrait_Settings_PortraitBackground_MovingNote>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_Still>Still pattern</UIRethemedColonistPortrait_Settings_PortraitBackground_Still>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_StillNote>The same pattern, standing still.</UIRethemedColonistPortrait_Settings_PortraitBackground_StillNote>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_Solid>Solid colour</UIRethemedColonistPortrait_Settings_PortraitBackground_Solid>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_SolidNote>A plain fill with no pattern.</UIRethemedColonistPortrait_Settings_PortraitBackground_SolidNote>
+  <UIRethemedColonistPortrait_Settings_MoodBackground>Mood background</UIRethemedColonistPortrait_Settings_MoodBackground>
+  <UIRethemedColonistPortrait_Settings_MoodBackgroundTip>Colours the background by their mood.</UIRethemedColonistPortrait_Settings_MoodBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_MoodOutline>Mood outline</UIRethemedColonistPortrait_Settings_MoodOutline>
+  <UIRethemedColonistPortrait_Settings_MoodOutlineTip>Outlines the portrait in their mood's colour.</UIRethemedColonistPortrait_Settings_MoodOutlineTip>
+  <UIRethemedColonistPortrait_Settings_BreakOutline>Break risk outline</UIRethemedColonistPortrait_Settings_BreakOutline>
+  <UIRethemedColonistPortrait_Settings_BreakOutlineTip>Outlines the portrait in red at a major or extreme break risk.</UIRethemedColonistPortrait_Settings_BreakOutlineTip>
+  <UIRethemedColonistPortrait_Settings_BreakPulse>Pulse near breaking</UIRethemedColonistPortrait_Settings_BreakPulse>
+  <UIRethemedColonistPortrait_Settings_BreakPulseTip>The portrait pulses red at an extreme break risk.</UIRethemedColonistPortrait_Settings_BreakPulseTip>
+  <UIRethemedColonistPortrait_Settings_Health>Health</UIRethemedColonistPortrait_Settings_Health>
+  <UIRethemedColonistPortrait_Settings_HealthStyle>Hurt shown as</UIRethemedColonistPortrait_Settings_HealthStyle>
+  <UIRethemedColonistPortrait_Settings_HealthStyleTip>How health shows while they're hurt.</UIRethemedColonistPortrait_Settings_HealthStyleTip>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_Square>Side square</UIRethemedColonistPortrait_Settings_HealthStyle_Square>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_SquareNote>A heart in a side square that drains as they're hurt.</UIRethemedColonistPortrait_Settings_HealthStyle_SquareNote>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_Glow>Edge glow</UIRethemedColonistPortrait_Settings_HealthStyle_Glow>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_GlowNote>A red glow from the edges that grows as they're hurt.</UIRethemedColonistPortrait_Settings_HealthStyle_GlowNote>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_Line>Line</UIRethemedColonistPortrait_Settings_HealthStyle_Line>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_LineNote>A line above the mood line.</UIRethemedColonistPortrait_Settings_HealthStyle_LineNote>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_None>Not shown</UIRethemedColonistPortrait_Settings_HealthStyle_None>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_NoneNote>Nothing on the portrait. The danger strip still shows.</UIRethemedColonistPortrait_Settings_HealthStyle_NoneNote>
+  <UIRethemedColonistPortrait_Settings_HealthCard>Health card</UIRethemedColonistPortrait_Settings_HealthCard>
+  <UIRethemedColonistPortrait_Settings_HealthCardTip>Shows their health on a small card at the foot of the portrait.</UIRethemedColonistPortrait_Settings_HealthCardTip>
+  <UIRethemedColonistPortrait_Settings_HealthCardHurtOnly>Only when hurt</UIRethemedColonistPortrait_Settings_HealthCardHurtOnly>
+  <UIRethemedColonistPortrait_Settings_HealthCardHurtOnlyTip>Hides the card at full health.</UIRethemedColonistPortrait_Settings_HealthCardHurtOnlyTip>
+  <UIRethemedColonistPortrait_Settings_DangerStrip>Danger strip</UIRethemedColonistPortrait_Settings_DangerStrip>
+  <UIRethemedColonistPortrait_Settings_DangerStripTip>Shows what will kill a colonist soonest and how long they have.</UIRethemedColonistPortrait_Settings_DangerStripTip>
+  <UIRethemedColonistPortrait_Settings_DoingSquare>What they're doing</UIRethemedColonistPortrait_Settings_DoingSquare>
+  <UIRethemedColonistPortrait_Settings_DoingSquareTip>Shows what each colonist is doing in a side square. Hover it for the game's words.</UIRethemedColonistPortrait_Settings_DoingSquareTip>
+  <UIRethemedColonistPortrait_Settings_CaravanSquare>In a caravan</UIRethemedColonistPortrait_Settings_CaravanSquare>
+  <UIRethemedColonistPortrait_Settings_CaravanSquareTip>Shows a square on colonists in a caravan or forming one.</UIRethemedColonistPortrait_Settings_CaravanSquareTip>
+  <UIRethemedColonistPortrait_Settings_HoverSkills>Top skills</UIRethemedColonistPortrait_Settings_HoverSkills>
+  <UIRethemedColonistPortrait_Settings_HoverSkillsTip>Shows their four best skills beside the hover card.</UIRethemedColonistPortrait_Settings_HoverSkillsTip>
+  <UIRethemedColonistPortrait_Settings_ActivitySquares>Activity icons</UIRethemedColonistPortrait_Settings_ActivitySquares>
+  <UIRethemedColonistPortrait_Settings_ActivitySquaresTip>Moves the game's icons, like asleep or inspired, into side squares.</UIRethemedColonistPortrait_Settings_ActivitySquaresTip>
+  <UIRethemedColonistPortrait_Settings_HealthSquares>Illnesses and conditions</UIRethemedColonistPortrait_Settings_HealthSquares>
+  <UIRethemedColonistPortrait_Settings_HealthSquaresTip>Shows dangers to their health in side squares. Hover one for its details.</UIRethemedColonistPortrait_Settings_HealthSquaresTip>
+  <UIRethemedColonistPortrait_Settings_ModSquares>Other mods' marks</UIRethemedColonistPortrait_Settings_ModSquares>
+  <UIRethemedColonistPortrait_Settings_ModSquaresTip>Shows other mods' marks in side squares, not by the name.</UIRethemedColonistPortrait_Settings_ModSquaresTip>
+  <UIRethemedColonistPortrait_Settings_HoverDetails>Details on hover</UIRethemedColonistPortrait_Settings_HoverDetails>
+  <UIRethemedColonistPortrait_Settings_Weapons>Weapons</UIRethemedColonistPortrait_Settings_Weapons>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow>Show weapons</UIRethemedColonistPortrait_Settings_WeaponsShow>
+  <UIRethemedColonistPortrait_Settings_WeaponsShowTip>When weapons show. Until you pick, it follows the game's option.</UIRethemedColonistPortrait_Settings_WeaponsShowTip>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_Always>Always</UIRethemedColonistPortrait_Settings_WeaponsShow_Always>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_AlwaysNote>Weapons always show.</UIRethemedColonistPortrait_Settings_WeaponsShow_AlwaysNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDrafted>While drafted</UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDrafted>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDraftedNote>Weapons show while drafted.</UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDraftedNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_Never>Never</UIRethemedColonistPortrait_Settings_WeaponsShow_Never>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_NeverNote>No weapons show.</UIRethemedColonistPortrait_Settings_WeaponsShow_NeverNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace>Where</UIRethemedColonistPortrait_Settings_WeaponsPlace>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlaceTip>Where the weapons go.</UIRethemedColonistPortrait_Settings_WeaponsPlaceTip>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderName>Under the name</UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderName>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderNameNote>As the game's bar shows them.</UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderNameNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_Across>Across the foot</UIRethemedColonistPortrait_Settings_WeaponsPlace_Across>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_AcrossNote>In a box over the portrait's foot. Long weapons can be cut off.</UIRethemedColonistPortrait_Settings_WeaponsPlace_AcrossNote>
+  <UIRethemedColonistPortrait_Settings_WeaponScale>Size</UIRethemedColonistPortrait_Settings_WeaponScale>
+  <UIRethemedColonistPortrait_Settings_WeaponScaleTip>How big the weapons are. 100% is about the game's size.</UIRethemedColonistPortrait_Settings_WeaponScaleTip>
+  <UIRethemedColonistPortrait_Settings_WeaponSidearms>Sidearms too</UIRethemedColonistPortrait_Settings_WeaponSidearms>
+  <UIRethemedColonistPortrait_Settings_WeaponSidearmsTip>Shows sidearms as well as the weapon in hand.</UIRethemedColonistPortrait_Settings_WeaponSidearmsTip>
+  <UIRethemedColonistPortrait_Settings_WeaponUtility>Utility items too</UIRethemedColonistPortrait_Settings_WeaponUtility>
+  <UIRethemedColonistPortrait_Settings_WeaponUtilityTip>Shows utility items like shield belts after the weapons.</UIRethemedColonistPortrait_Settings_WeaponUtilityTip>
+  <UIRethemedColonistPortrait_Settings_ResetWeapons>Reset weapons</UIRethemedColonistPortrait_Settings_ResetWeapons>
+  <UIRethemedColonistPortrait_Settings_ResetWeaponsTip>Puts the weapons back as they come.</UIRethemedColonistPortrait_Settings_ResetWeaponsTip>
+  <UIRethemedColonistPortrait_Settings_WeaponsAtDefault>Nothing to reset.</UIRethemedColonistPortrait_Settings_WeaponsAtDefault>
+  <UIRethemedColonistPortrait_Settings_ResetWeaponsConfirm>Reset the weapons?</UIRethemedColonistPortrait_Settings_ResetWeaponsConfirm>
+  <UIRethemedColonistPortrait_Settings_CardThoughts>Thoughts on hover</UIRethemedColonistPortrait_Settings_CardThoughts>
+  <UIRethemedColonistPortrait_Settings_CardThoughtsTip>Which thoughts the hover card lists, worst first.</UIRethemedColonistPortrait_Settings_CardThoughtsTip>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_None>None</UIRethemedColonistPortrait_Settings_CardThoughts_None>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_NoneNote>The card shows no thoughts.</UIRethemedColonistPortrait_Settings_CardThoughts_NoneNote>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_Bad>Bad ones</UIRethemedColonistPortrait_Settings_CardThoughts_Bad>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_BadNote>Only the thoughts lowering their mood.</UIRethemedColonistPortrait_Settings_CardThoughts_BadNote>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_All>All</UIRethemedColonistPortrait_Settings_CardThoughts_All>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_AllNote>Every thought, worst first.</UIRethemedColonistPortrait_Settings_CardThoughts_AllNote>
+  <UIRethemedColonistPortrait_Settings_HoverDetailsTip>Hovering a portrait shows their needs, health and weapon.</UIRethemedColonistPortrait_Settings_HoverDetailsTip>
+  <UIRethemedColonistPortrait_Settings_Pawn>Pawn</UIRethemedColonistPortrait_Settings_Pawn>
+  <UIRethemedColonistPortrait_Settings_PawnInside>Inside</UIRethemedColonistPortrait_Settings_PawnInside>
+  <UIRethemedColonistPortrait_Settings_PawnStanding>Breaks out</UIRethemedColonistPortrait_Settings_PawnStanding>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOut>Past the top</UIRethemedColonistPortrait_Settings_PawnBreakOut>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutTip>Lets their head rise above the portrait, as on the game's bar.</UIRethemedColonistPortrait_Settings_PawnBreakOutTip>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutSides>Past the sides</UIRethemedColonistPortrait_Settings_PawnBreakOutSides>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutSidesTip>Lets them reach past the portrait's sides.</UIRethemedColonistPortrait_Settings_PawnBreakOutSidesTip>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutBottom>Past the bottom</UIRethemedColonistPortrait_Settings_PawnBreakOutBottom>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutBottomTip>Lets their legs show below the portrait.</UIRethemedColonistPortrait_Settings_PawnBreakOutBottomTip>
+  <UIRethemedColonistPortrait_Settings_PawnOverOutline>Over the outline</UIRethemedColonistPortrait_Settings_PawnOverOutline>
+  <UIRethemedColonistPortrait_Settings_PawnOverOutlineTip>Draws the colonist over the outline and its glow.</UIRethemedColonistPortrait_Settings_PawnOverOutlineTip>
+  <UIRethemedColonistPortrait_Settings_ModPortrait>Portraits from {0}</UIRethemedColonistPortrait_Settings_ModPortrait>
+  <UIRethemedColonistPortrait_Settings_ModPortraitTip>Uses {0}'s portraits in place of the game's.</UIRethemedColonistPortrait_Settings_ModPortraitTip>
+  <UIRethemedColonistPortrait_Settings_ModPortraitFollowsTip>Until you pick, this follows {0}'s own option for the colonist bar.</UIRethemedColonistPortrait_Settings_ModPortraitFollowsTip>
+  <UIRethemedColonistPortrait_Settings_SizeDifference>Size differences</UIRethemedColonistPortrait_Settings_SizeDifference>
+  <UIRethemedColonistPortrait_Settings_SizeDifferenceTip>How much of the size {0} gives each colonist shows in their portrait. At 0% everyone stands as tall.</UIRethemedColonistPortrait_Settings_SizeDifferenceTip>
+  <UIRethemedColonistPortrait_Settings_PawnSize>Pawn size</UIRethemedColonistPortrait_Settings_PawnSize>
+  <UIRethemedColonistPortrait_Settings_PawnSizeTip>How big each colonist is in their portrait.</UIRethemedColonistPortrait_Settings_PawnSizeTip>
+  <UIRethemedColonistPortrait_Settings_PawnUp>Move vertically</UIRethemedColonistPortrait_Settings_PawnUp>
+  <UIRethemedColonistPortrait_Settings_PawnUpTip>Moves colonists up or down. Sleeping and dead ones move on from here.</UIRethemedColonistPortrait_Settings_PawnUpTip>
+  <UIRethemedColonistPortrait_Settings_PawnRight>Move sideways</UIRethemedColonistPortrait_Settings_PawnRight>
+  <UIRethemedColonistPortrait_Settings_PawnRightTip>Moves colonists left or right. Sleeping and dead ones move on from here.</UIRethemedColonistPortrait_Settings_PawnRightTip>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnSleeping>Sleeping</UIRethemedColonistPortrait_Settings_Heading_PawnSleeping>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnDead>Dead</UIRethemedColonistPortrait_Settings_Heading_PawnDead>
+  <UIRethemedColonistPortrait_Settings_LyingUp>Move vertically</UIRethemedColonistPortrait_Settings_LyingUp>
+  <UIRethemedColonistPortrait_Settings_LyingUpTip>Moves sleeping and downed colonists up or down.</UIRethemedColonistPortrait_Settings_LyingUpTip>
+  <UIRethemedColonistPortrait_Settings_SleepRight>Move sideways</UIRethemedColonistPortrait_Settings_SleepRight>
+  <UIRethemedColonistPortrait_Settings_SleepRightTip>Moves sleeping and downed colonists left or right.</UIRethemedColonistPortrait_Settings_SleepRightTip>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOut>Past the top</UIRethemedColonistPortrait_Settings_SleepBreakOut>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutTip>Lets a sleeping colonist's head rise above the portrait. The downed always stay inside.</UIRethemedColonistPortrait_Settings_SleepBreakOutTip>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutSides>Past the sides</UIRethemedColonistPortrait_Settings_SleepBreakOutSides>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutSidesTip>Lets the asleep reach past the portrait's sides.</UIRethemedColonistPortrait_Settings_SleepBreakOutSidesTip>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutBottom>Past the bottom</UIRethemedColonistPortrait_Settings_SleepBreakOutBottom>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutBottomTip>Lets the asleep's legs show below the portrait.</UIRethemedColonistPortrait_Settings_SleepBreakOutBottomTip>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOut>Past the top</UIRethemedColonistPortrait_Settings_DeadBreakOut>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutTip>Lets a dead colonist's head rise above the portrait.</UIRethemedColonistPortrait_Settings_DeadBreakOutTip>
+  <UIRethemedColonistPortrait_Settings_DeadUp>Move vertically</UIRethemedColonistPortrait_Settings_DeadUp>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutSides>Past the sides</UIRethemedColonistPortrait_Settings_DeadBreakOutSides>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutSidesTip>Lets the dead reach past the portrait's sides.</UIRethemedColonistPortrait_Settings_DeadBreakOutSidesTip>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutBottom>Past the bottom</UIRethemedColonistPortrait_Settings_DeadBreakOutBottom>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutBottomTip>Lets the dead's legs show below the portrait.</UIRethemedColonistPortrait_Settings_DeadBreakOutBottomTip>
+  <UIRethemedColonistPortrait_Settings_DeadUpTip>Moves the dead up or down. 0% is where the living sit.</UIRethemedColonistPortrait_Settings_DeadUpTip>
+  <UIRethemedColonistPortrait_Settings_DeadRight>Move sideways</UIRethemedColonistPortrait_Settings_DeadRight>
+  <UIRethemedColonistPortrait_Settings_DeadRightTip>Moves the dead left or right. 0% is where the living sit.</UIRethemedColonistPortrait_Settings_DeadRightTip>
+  <UIRethemedColonistPortrait_Settings_ResetPawn>Reset pawn</UIRethemedColonistPortrait_Settings_ResetPawn>
+  <UIRethemedColonistPortrait_Settings_ResetPawnTip>Puts the pawn back as it comes.</UIRethemedColonistPortrait_Settings_ResetPawnTip>
+  <UIRethemedColonistPortrait_Settings_PawnAtDefault>Nothing to reset.</UIRethemedColonistPortrait_Settings_PawnAtDefault>
+  <UIRethemedColonistPortrait_Settings_ResetPawnConfirm>Reset the pawn?</UIRethemedColonistPortrait_Settings_ResetPawnConfirm>
+  <UIRethemedColonistPortrait_Settings_ResetLayout>Reset layout</UIRethemedColonistPortrait_Settings_ResetLayout>
+  <UIRethemedColonistPortrait_Settings_ResetLayoutTip>Puts the layout back as it comes.</UIRethemedColonistPortrait_Settings_ResetLayoutTip>
+  <UIRethemedColonistPortrait_Settings_LayoutAtDefault>Nothing to reset.</UIRethemedColonistPortrait_Settings_LayoutAtDefault>
+  <UIRethemedColonistPortrait_Settings_ResetLayoutConfirm>Reset the layout?</UIRethemedColonistPortrait_Settings_ResetLayoutConfirm>
+</LanguageData>

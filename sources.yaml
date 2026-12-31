@@ -3,7 +3,7 @@ base:
   branch: alpha
   commit: "3a73e22adc3ffbaecca16f6c7120daa58ad1beab"
   method: merge
-disabled: [zuoyao.simplemonumentquest, name.krypt.rimworld.unifiedxmlexport]
+disabled: [andromeda.niceplantsmenu, zuoyao.simplemonumentquest, name.krypt.rimworld.unifiedxmlexport]
 mods:
   - repository: linyaDev/HSKMoreBalanceQuests
     branch: master
@@ -292,3 +292,112 @@ mods:
     path: Mods/[custom] LFS UI Rethemed - Saves
     asset: 3853842975_lfsuirethemedsaves.zip
     sha256: 94b0104fcffbcb88e1eaeb2fb958ac243208d42a173246e3547fc726cf5ed04a
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.inspectortabs
+    path: Mods/[custom] LFS UI Rethemed - Inspector Tabs
+    asset: 3825029855_lfsuirethemedinspectortabs.zip
+    sha256: 7c108e4e6e64e5856a11fc9da9b95efaf0d15d4f2737460c98f07e2bc83280ad
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.colonistcard
+    path: Mods/[custom] LFS UI Rethemed - Colonist Card
+    asset: 3828206639_lfsuirethemedcolonistcard.zip
+    sha256: 95d854eb7ee51175f8edaf19e0d280d86fbfd6f3b428f55b0a9afcef6ea83a6f
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.colonistportrait
+    path: Mods/[custom] LFS UI Rethemed - Colonist Portrait
+    asset: 3847790828_lfsuirethemedcolonistportrait.zip
+    sha256: d7163db9ebcdfb85cc18f85260adaea667cb9483b8704c3f159daaef091b6439
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.relationships
+    path: Mods/[custom] LFS UI Rethemed - Relationships
+    asset: 3840876824_lfsuirethemedrelationships.zip
+    sha256: 650d423ed9b6913d4efd47fc9092834740cf51cfef8a3148700323e5e1e5221f
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.factions
+    path: Mods/[custom] LFS UI Rethemed - Factions
+    asset: 3832850311_lfsuirethemedfactions.zip
+    sha256: 62d14f6c24ba4b8f3a8355a49970baad58f85a0c3e645198144c06f919ce6509
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.ideology
+    path: Mods/[custom] LFS UI Rethemed - Ideology
+    asset: 3834172773_lfsuirethemedideology.zip
+    sha256: d70a486538a2615a97d55ca8c0237dcffc06176edff750fa75df6d467134a441
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.history
+    path: Mods/[custom] LFS UI Rethemed - History
+    asset: 3830774158_lfsuirethemedhistory.zip
+    sha256: 3e6227c95e597d4493f231696c204f0d236a993012fa028c05a6004bd6ecd4f5
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.quests
+    path: Mods/[custom] LFS UI Rethemed - Quests
+    asset: 3829391880_lfsuirethemedquests.zip
+    sha256: d85a77d888ecac673b842388cd5be88f44c77e5364c969ff719d3adf3ea807d6
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.animals
+    path: Mods/[custom] LFS UI Rethemed - Animals
+    asset: 3831602102_lfsuirethemedanimals.zip
+    sha256: c96e2e6270cc05d53545bb6ce1dda140f64c82b664d0893c188abd6a8d8012d1
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.wildlife
+    path: Mods/[custom] LFS UI Rethemed - Wildlife
+    asset: 3828731834_lfsuirethemedwildlife.zip
+    sha256: f72633ea6804cf2cfb9e6227a4c64fc5a061e9dc6c9ab9504205b83d416d4310
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.schedule
+    path: Mods/[custom] LFS UI Rethemed - Schedule
+    asset: 3844746798_lfsuirethemedschedule.zip
+    sha256: 5e23d046715828713ae007e8f9f8d08ceae733691621aa71fbad0c25f51ea862
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.assign
+    path: Mods/[custom] LFS UI Rethemed - Assign
+    asset: 3852278467_lfsuirethemedassign.zip
+    sha256: 1636226fdf385af2bcf35ebf64c75ef32ae84fd29d5f29f153429af2feccf784
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.infocard
+    path: Mods/[custom] LFS UI Rethemed - Info Card
+    asset: 3843294270_lfsuirethemedinfocard.zip
+    sha256: a85918f84f3533a27d3c59d31b9d9754616f865cdb1331fcb88ed75921157118
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.plants
+    path: Mods/[custom] LFS UI Rethemed - Plants
+    asset: 3854696459_lfsuirethemedplants.zip
+    sha256: 7a0db146307a6d6ef3f15776c6666ddebbc183b92979393799bbecb41214a7be
+    incompatibleWith: [andromeda.niceplantsmenu]
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.gizmos
+    path: Mods/[custom] LFS UI Rethemed - Gizmos
+    asset: 3864299640_lfsuirethemedgizmos.zip
+    sha256: 6c2ee983dbdb27589e23f421e392cde88b0b3efd555270c3af9daf2ae7ebf89d
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.loadingscreen
+    path: Mods/[custom] LFS UI Rethemed - Loading Screen
+    asset: 3850563963_lfsuirethemedloadingscreen.zip
+    sha256: 9d12f6a0cc2eb9c58c1c21880104ec74f6c00301d9c9d07337e575214220604f
+  - method: manual
+    activation: optional
+    packageId: lazyfridaystudio.uirethemed.psycasts
+    path: Mods/[custom] LFS UI Rethemed - Psycasts
+    asset: 3861624222_lfsuirethemedpsycasts.zip
+    sha256: 56c8f99f1f48cc799599f7ddb1f9451abf07cdb287f079d7c7cc121ae22e86f9
+    requires: [lazyfridaystudio.uirethemed.core, vanillaexpanded.vpsycastse]
+  - method: local
+    activation: required
+    packageId: hskreforged.uirethemed.patches
+    path: Mods/[custom] HSK Reforged - UI Rethemed Patches
+    requires: [lazyfridaystudio.uirethemed.core]

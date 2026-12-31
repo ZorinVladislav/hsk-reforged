@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        The jobs the Gear tab orders when an item is picked up and put somewhere: carried to a
+        blueprint, a stockpile or a tile, worn or wielded from the inventory, or put away into it.
+    -->
+    <JobDef>
+        <defName>UIRethemedInspectorTabs_CarryGear</defName>
+        <driverClass>UIRethemed.InspectorTabs.JobDriver_CarryGear</driverClass>
+        <reportString>carrying TargetA.</reportString>
+        <casualInterruptible>false</casualInterruptible>
+    </JobDef>
+
+    <JobDef>
+        <defName>UIRethemedInspectorTabs_WearFromInventory</defName>
+        <driverClass>UIRethemed.InspectorTabs.JobDriver_WearFromInventory</driverClass>
+        <reportString>putting on TargetA.</reportString>
+        <casualInterruptible>false</casualInterruptible>
+    </JobDef>
+
+    <JobDef>
+        <defName>UIRethemedInspectorTabs_WieldFromInventory</defName>
+        <driverClass>UIRethemed.InspectorTabs.JobDriver_WieldFromInventory</driverClass>
+        <reportString>equipping TargetA.</reportString>
+        <casualInterruptible>false</casualInterruptible>
+    </JobDef>
+
+    <JobDef>
+        <defName>UIRethemedInspectorTabs_PutInInventory</defName>
+        <driverClass>UIRethemed.InspectorTabs.JobDriver_PutInInventory</driverClass>
+        <reportString>putting TargetA away.</reportString>
+        <casualInterruptible>false</casualInterruptible>
+    </JobDef>
+</Defs>

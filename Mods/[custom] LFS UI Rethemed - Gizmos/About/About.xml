@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>[LFS] UI Rethemed - Gizmos</name>
+    <author>Lazy Friday Studio</author>
+    <description>The game's gizmos, the command buttons along the bottom of the screen for whatever is selected, in the style of the UI Rethemed series: each stands on a rounded face with an outline in the theme's colours, brighter as the mouse passes and darker as it's pressed. Abilities have colours of their own, as the game gives them a background of their own. A gizmo that can't be used is greyed out, as the game's is. Status gizmos, such as psyfocus and a shield's energy, get the same face with Core's bars, and a shield belt's name is written in its quality's colour. A shield's bar shows a hex field, purple psyfocus swirls like mana and heat glows as it rises.
+
+Gizmos can go in folders of your own, each a row that opens and shuts (and opens while the mouse is on it), or a cluster of small gizmos on one card that grows to hold them, at the start of the game's row or of a folder's. Ctrl and right click a gizmo to move it or hide it, its hotkey still working. With several colonists picked, what they carry shares one small card. The rows can stay one line that scrolls, and the cards can be taller or wider.
+
+The same ability on several colonists merges into one gizmo. Cooldowns fill round a card's edge with the time left short at its top, a psycast shows the caster's psyfocus and its cost the same way, and its heat and cost get icons. A gizmo's words are drawn over its outlines, never under them. Toggles get the theme's tick, a gizmo sends out a ring as it's used, and an ability glows while it's cast or aimed.
+
+Every colour is picked in Core's settings, on the Gizmos tab. Needs UI Rethemed - Core 1.43.0 or later, which holds what every UI Rethemed mod shares.</description>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modVersion>1.10.0</modVersion>
+    <packageId>LazyFridayStudio.UIRethemed.Gizmos</packageId>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+        <li>
+            <packageId>LazyFridayStudio.UIRethemed.Core</packageId>
+            <displayName>[LFS] UI Rethemed - Core</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/3832843406</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld</li>
+        <li>Ludeon.RimWorld.Royalty</li>
+        <li>Ludeon.RimWorld.Ideology</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Ludeon.RimWorld.Anomaly</li>
+        <li>Ludeon.RimWorld.Odyssey</li>
+        <li>LazyFridayStudio.UIRethemed.Core</li>
+        <!-- Other UI mods, so the theme is patched in after them and draws on top -->
+        <li>guezzy.modernui</li>
+        <li>assssssqwww.BetterInspectPane</li>
+    </loadAfter>
+    <incompatibleWith>
+        <!-- No longer updated, and it replaces the game's gizmo grid. Still supported if both are on (Compatibility/DragSorting). -->
+        <li>ferny.DragSorting</li>
+    </incompatibleWith>
+</ModMetaData>

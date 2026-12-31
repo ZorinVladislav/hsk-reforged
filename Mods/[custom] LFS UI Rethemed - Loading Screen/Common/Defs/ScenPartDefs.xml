@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The scenario part that sets a game's loading screen: every loading screen of a game started with it
+    plays its background. Add it in the scenario editor, or patch it into a scenario (see the README's
+    "Backgrounds for scenarios"). The defName is what scenarios and saves name, so it stays as it is.
+-->
+<Defs>
+    <ScenPartDef>
+        <defName>UIRethemedLoadingScreen_Background</defName>
+        <label>loading screen</label>
+        <description>Every loading screen of a game started with this scenario plays this background.</description>
+        <category>Misc</category>
+        <scenPartClass>UIRethemed.LoadingScreen.ScenPart_LoadingBackground</scenPartClass>
+        <maxUses>1</maxUses>
+        <canBeRandomlyAdded>false</canBeRandomlyAdded>
+    </ScenPartDef>
+</Defs>

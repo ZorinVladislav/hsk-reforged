@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Avatar draws a pixel-art avatar of the selected humanlike pawn above the inspect pane, from
+        one shared drawer (AvatarMod.mainManager): told the pawn (SetPawn), it hands back the avatar
+        as a picture (GetAvatar), with its headgear and background as the player has them set in
+        Avatar. The card puts that picture in its slot in place of the game's portrait, for
+        humanlike pawns as Avatar does (the dead's corpses included), and a right click on the slot
+        opens Avatar's own menu (headgear, saving it as an image, its AI tools). Its postfix on
+        DoTabs draws the same avatar above the card, so that's left out while the card shows it.
+    -->
+    <UIRethemed.ColonistCard.CardPortraitDef>
+        <defName>Avatar_Portrait</defName>
+        <mod>bolphen.avatar</mod>
+        <portrait>Avatar.AvatarMod.mainManager</portrait>
+        <when>
+            <li>Verse.Pawn.RaceProps.Humanlike</li>
+        </when>
+        <prepare>
+            <li>Avatar.AvatarManager.SetPawn</li>
+        </prepare>
+        <texture>Avatar.AvatarManager.GetAvatar</texture>
+        <menu>Avatar.AvatarManager.GetFloatMenu</menu>
+        <replaces>
+            <li>Avatar.UIPatch.Postfix</li>
+        </replaces>
+    </UIRethemed.ColonistCard.CardPortraitDef>
+</Defs>

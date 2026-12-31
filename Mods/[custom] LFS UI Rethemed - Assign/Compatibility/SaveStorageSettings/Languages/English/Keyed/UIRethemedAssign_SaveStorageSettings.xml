@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <UIRethemedAssign_SaveStorageSettings_LoadAsNewTip>Makes a new policy and loads saved settings into it.</UIRethemedAssign_SaveStorageSettings_LoadAsNewTip>
+  <UIRethemedAssign_SaveStorageSettings_LoadTip>Replaces this policy's settings and name with saved ones.</UIRethemedAssign_SaveStorageSettings_LoadTip>
+  <UIRethemedAssign_SaveStorageSettings_SaveTip>Saves this policy to a file. Load it in any game.</UIRethemedAssign_SaveStorageSettings_SaveTip>
+
+</LanguageData>

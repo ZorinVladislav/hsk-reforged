@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        CE limits what a pawn carries by weight and by bulk, in place of vanilla's mass, so the overview
+        shows a card for each instead of the mass card. Both add up as CE's inventory does: worn apparel
+        counts its worn bulk. The hover cards show CE's own summary of what the load does to the pawn.
+        A mod that switches either off sets the pawn's capacity out of reach (No Bulk for Combat
+        Extended sets bulk to 9,999,999), so from 99,999 up the card and items' shares are left out.
+    -->
+    <UIRethemed.InspectorTabs.CarryLimitDef>
+        <defName>CombatExtended_Weight</defName>
+        <labelKey>CE_Weight</labelKey>
+        <mod>CETeam.CombatExtended</mod>
+        <capacityStat>CarryWeight</capacityStat>
+        <itemStat>Mass</itemStat>
+        <effects>CombatExtended.Utility_Loadouts.GetWeightTip</effects>
+        <replacesMass>true</replacesMass>
+        <unlimitedAt>99999</unlimitedAt>
+    </UIRethemed.InspectorTabs.CarryLimitDef>
+    <UIRethemed.InspectorTabs.CarryLimitDef>
+        <defName>CombatExtended_Bulk</defName>
+        <labelKey>CE_Bulk</labelKey>
+        <mod>CETeam.CombatExtended</mod>
+        <capacityStat>CarryBulk</capacityStat>
+        <itemStat>Bulk</itemStat>
+        <wornStat>WornBulk</wornStat>
+        <effects>CombatExtended.Utility_Loadouts.GetBulkTip</effects>
+        <replacesMass>true</replacesMass>
+        <unlimitedAt>99999</unlimitedAt>
+    </UIRethemed.InspectorTabs.CarryLimitDef>
+</Defs>

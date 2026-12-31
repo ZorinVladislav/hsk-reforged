@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The colour of an untended wound's mark at a condition's end on the Health tab, by its kind, so
+       a burn or a bruise doesn't read as another bleeding wound: burns orange, blunt wounds a warm
+       gray. Everything else is marked in the tab's red, as bleeding is. The colours are the tab's
+       own (woundBurn, woundBlunt), picked on its tab in UI Rethemed - Core's settings. A mod adds
+       its wounds to a list with a patch, or gives them a look of their own. -->
+
+  <UIRethemed.InspectorTabs.WoundLookDef>
+    <defName>UIRethemedInspectorTabs_Wound_Burn</defName>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/woundBurn</color>
+    <hediffs>
+      <li>Burn</li>
+      <li>ElectricalBurn</li>
+      <li>ChemicalBurn</li>
+      <li>AcidBurn</li>
+      <li>VacuumBurn</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.WoundLookDef>
+
+  <UIRethemed.InspectorTabs.WoundLookDef>
+    <defName>UIRethemedInspectorTabs_Wound_Blunt</defName>
+    <color>LazyFridayStudio.UIRethemed.InspectorTabs/woundBlunt</color>
+    <hediffs>
+      <li>Bruise</li>
+      <li>Crush</li>
+      <li>Crack</li>
+    </hediffs>
+  </UIRethemed.InspectorTabs.WoundLookDef>
+
+</Defs>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ReGrowth: Boiling's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Food"]/plants</xpath>
+        <value>
+            <li>RG_Plant_Edaku</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Decoration"]/plants</xpath>
+        <value>
+            <li>RG_Plant_AmitisFlower</li>
+            <li>RG_Plant_LuzincFlower</li>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+        <value>
+            <li>RG_Plant_BoilingTreePine</li>
+            <li>RG_Plant_SpikedBoilingTreePine</li>
+            <li>RG_Plant_TreeBoilingBirch</li>
+        </value>
+    </Operation>
+</Patch>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Portraits of the Rim draws its portrait and buttons from a postfix on the vanilla Gear tab, at
+        a fixed place that lands on top of the themed tab, so they go in a column on the tab's right
+        instead. The postfix draws at fixed places, so it gets a canvas, cut to what it draws. Its
+        Combat Extended postfix draws the same thing on that mod's inventory tab, which the theme
+        draws as the Gear tab, so it's kept off the tab too. Nothing shows for a dead pawn.
+    -->
+    <UIRethemed.InspectorTabs.TabColumnDef>
+        <defName>PortraitsOfTheRim_Portrait</defName>
+        <mod>TwoPenny.PortraitsOfTheRim</mod>
+        <tab>RimWorld.ITab_Pawn_Gear</tab>
+        <labelKey>UIRethemedInspectorTabs_Gear_Portrait</labelKey>
+        <width>222</width>
+        <showFor>PortraitsOfTheRim.PortraitUtils.ShouldShowPortrait</showFor>
+        <hideFor>Verse.Pawn.get_Dead</hideFor>
+        <canvas>(460,215)</canvas>
+        <content>
+            <li>
+                <draw>PortraitsOfTheRim.ITab_Pawn_Gear_FillTab_Patch.Postfix</draw>
+            </li>
+        </content>
+        <replaces>
+            <li>PortraitsOfTheRim.ITab_Pawn_Gear_FillTab_Patch.Postfix</li>
+            <li>PortraitsOfTheRim.CombatExtended_FillTab_Patch.Postfix</li>
+        </replaces>
+    </UIRethemed.InspectorTabs.TabColumnDef>
+</Defs>

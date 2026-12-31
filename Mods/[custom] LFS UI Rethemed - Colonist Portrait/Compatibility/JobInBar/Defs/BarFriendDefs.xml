@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Job In Bar's postfix on each colonist's card draws its job and title lines under the card, and
+       still runs over the themed card. -->
+  <UIRethemed.ColonistPortrait.BarFriendDef>
+    <defName>UIRethemedColonistPortrait_JobInBar</defName>
+    <harmonyId>Dark.JobInBar</harmonyId>
+  </UIRethemed.ColonistPortrait.BarFriendDef>
+</Defs>

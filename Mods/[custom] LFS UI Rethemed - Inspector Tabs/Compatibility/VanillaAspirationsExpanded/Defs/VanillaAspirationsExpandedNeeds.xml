@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Fulfillment draws its aspirations' icons itself, under vanilla's bar, so the Needs tab draws
+        it as one of its own cards instead, with a button for each aspiration in a row under the bar:
+        lit once it's done, with the mod's own tip (what it is, and when it's done or was done).
+        completedTicks sits beside Aspirations, so each aspiration's tip gets its own.
+    -->
+    <UIRethemed.InspectorTabs.NeedCardDef>
+        <defName>VanillaAspirationsExpanded_Fulfillment</defName>
+        <mod>VanillaExpanded.VanillaAspirationsExpanded</mod>
+        <need>VAspirE_Fulfillment</need>
+        <buttons>
+            <li>
+                <each>Aspirations</each>
+                <count>completedTicks</count>
+                <iconFrom>Icon</iconFrom>
+                <lit>VAspirE.Need_Fulfillment.IsComplete</lit>
+                <tipFrom>VAspirE.AspirationDef.TooltipFor</tipFrom>
+            </li>
+        </buttons>
+    </UIRethemed.InspectorTabs.NeedCardDef>
+</Defs>

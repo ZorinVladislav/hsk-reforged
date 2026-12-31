@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Factions' tab on UI Rethemed - Core's settings page. On it, players can give the
+  Factions tab colours of their own for any of the theme's colours (no <coreColors>, so all of them),
+  pick the colours of how things stand with a faction below, and give the parts under <patterns> a
+  pattern of their own.
+
+  Where a faction stands with you (ally, neutral, hostile) is Core's own colour, shared by every mod
+  so a faction reads the same wherever it's named, and is picked on Core's Every mod tab under
+  Colours with a meaning, not here.
+
+  How things stand with a faction is read at a glance (a request ready to make or one it won't take,
+  a quest under way or on offer, goodwill rising or falling, colonists it holds), so these colours
+  are the mod's own, never the theme's: RRGGBB, so no palette turns falling goodwill green, until a
+  player picks one here (the style guide's §3). Each has the lighter colour its text takes, under its
+  own group. The mod reads them by <key> (FactionWidgets.Good, Waiting, Bad and their Text in its
+  code, the text's key being the colour's + "Text"), so another mod can patch a default.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedFactions_Theme</defName>
+    <label>factions</label>
+    <description>The Factions tab: its title bar, list, graph and details, and the colours of how things stand with a faction.</description>
+    <mod>LazyFridayStudio.UIRethemed.Factions</mod>
+    <icon>flag-banner</icon>
+    <order>65</order>
+    <colors>
+      <li>
+        <key>good</key>
+        <label>going well</label>
+        <description>What's going your way: a request ready to make, a quest under way, a trader restocked, a faction open to trade, goodwill rising.</description>
+        <group>How things stand</group>
+        <color>2CAC41</color>
+      </li>
+      <li>
+        <key>waiting</key>
+        <label>on its way</label>
+        <description>What's still to come: a request waiting out its cooldown, a quest on offer, a trader still to restock.</description>
+        <group>How things stand</group>
+        <color>AC972C</color>
+      </li>
+      <li>
+        <key>bad</key>
+        <label>against you</label>
+        <description>What's against you: a request the faction won't take now, colonists it holds, goodwill falling or held down by a cap.</description>
+        <group>How things stand</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>goodText</key>
+        <label>going well</label>
+        <description>The words and icons of what's going your way.</description>
+        <group>How things stand: text</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>waitingText</key>
+        <label>on its way</label>
+        <description>The words and icons of what's still to come.</description>
+        <group>How things stand: text</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>badText</key>
+        <label>against you</label>
+        <description>The words and icons of what's against you.</description>
+        <group>How things stand: text</group>
+        <color>EE7474</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. The mod reads them by <key>
+         (FactionWidgets.TitleBarPattern, GraphPattern, DetailsPattern and SlotsPattern in its code).
+         A faction a mod gives a pattern of its own (FactionsApi, FactionPattern) keeps it in the
+         details header and its slots, whatever is picked here. -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Factions tab's title bar and the counts on it.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>graph</key>
+        <label>graph</label>
+        <description>The background behind the graph of bubbles, on the Settlements and Overview tabs.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>detailsHeader</key>
+        <label>details header</label>
+        <description>The pattern on the details' header, the band in the faction's colour behind its icon, name and tags.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>slots</key>
+        <label>slots</label>
+        <description>The slots icons sit in: each faction's down the left, the sections, settlements and relations in the list view, the leader's portrait, and the head of every hover card.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

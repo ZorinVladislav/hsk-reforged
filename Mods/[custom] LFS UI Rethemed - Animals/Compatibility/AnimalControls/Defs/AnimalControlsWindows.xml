@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Animal Controls (avilmask.AnimalControls) adds the game's food policy column to the Animals table, which the tab
+       draws in its own look (ColumnKind.FoodPolicy). The column's heading opens the game's food policies window, where
+       Animal Controls adds its defaults for animals. The tab's headings sort, so that window is a button here instead,
+       beside Manage areas, as the area column's is. Loaded only while Animal Controls is active (LoadFolders.xml). -->
+  <UIRethemed.Animals.AnimalsWindowDef>
+    <defName>UIRethemedAnimals_AnimalControlsFoodPolicies</defName>
+    <label>food policies</label>
+    <description>Make and change the food policies animals eat by. The game's window, with Animal Controls' defaults for animals.</description>
+    <icon>UIRethemedCore/Phosphor/bowl-food</icon>
+    <windowClass>RimWorld.Dialog_ManageFoodPolicies</windowClass>
+    <arguments>
+      <li>null</li>
+    </arguments>
+    <order>20</order>
+  </UIRethemed.Animals.AnimalsWindowDef>
+</Defs>

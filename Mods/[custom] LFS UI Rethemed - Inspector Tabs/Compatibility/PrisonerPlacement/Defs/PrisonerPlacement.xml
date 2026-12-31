@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        Prisoner Placement adds a mode that introduces a prisoner to an allied faction, and draws
+        the faction it's aimed at as a row of its own in vanilla's prisoner tab, which the themed
+        tab stands in for. The faction sits on the mode's row instead, as the conversion target
+        sits on Convert's, and a click on it picks another from a themed menu of the mod's own
+        choices, set through the mod's own method.
+    -->
+    <UIRethemed.InspectorTabs.InteractionTargetDef>
+        <defName>PrisonerPlacement_Destination</defName>
+        <mod>HCFirst.prisonerplacement</mod>
+        <prisonerMode>PP_Recommend</prisonerMode>
+        <labelKey>PP_PlacementTargetLabel</labelKey>
+        <descriptionKey>PP_PlacementTargetDesc</descriptionKey>
+        <target>PrisonerPlacement.PP_GameComponent.TryGetPlacementTarget</target>
+        <choices>PrisonerPlacement.PP_FactionUtility.EligiblePlacementTargetFactions</choices>
+        <set>PrisonerPlacement.PP_GameComponent.SetPlacementTarget</set>
+        <noneKey>PP_NoEligiblePlacementTargets</noneKey>
+        <clearKey>PP_ClearPlacementTarget</clearKey>
+        <covers>
+            <li>PrisonerPlacement.PP_Patch_ITab_Pawn_Visitor_DoPrisonerTab</li>
+        </covers>
+    </UIRethemed.InspectorTabs.InteractionTargetDef>
+
+    <!-- Its modes: introducing is letting go, to a faction, so it's release's blue. -->
+    <UIRethemed.InspectorTabs.InteractionLookDef>
+        <defName>PrisonerPlacement_Look_Recommend</defName>
+        <prisonerMode>PP_Recommend</prisonerMode>
+        <color>HighlightBlue</color>
+        <icon>UIRethemedCore/Phosphor/handshake</icon>
+    </UIRethemed.InspectorTabs.InteractionLookDef>
+
+    <UIRethemed.InspectorTabs.InteractionLookDef>
+        <defName>PrisonerPlacement_Look_ReduceResistanceForRecommend</defName>
+        <prisonerMode>PP_ReduceResistanceForRecommend</prisonerMode>
+        <color>HighlightBlue</color>
+        <icon>UIRethemedCore/Phosphor/chats</icon>
+    </UIRethemed.InspectorTabs.InteractionLookDef>
+</Defs>

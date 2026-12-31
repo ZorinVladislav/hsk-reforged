@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    A kind of time the Work page's record needs that Core's own kinds don't have (Core's
+    ActivityLookDef, as Colonist Card and Colonist Portrait show what a pawn is doing): travelling,
+    for a colonist in a caravan on the move or in a transport pod or shuttle between places. A
+    caravan stopped for the night counts as Core's rest. It covers no job or state, so nothing else
+    shows it; the record picks it itself. A patch can change its colour or icon.
+  -->
+  <UIRethemed.Core.ActivityLookDef>
+    <defName>UIRethemedHistory_ActivityTravelling</defName>
+    <label>travelling</label>
+    <color>(156, 118, 82)</color>
+    <iconPath>UIRethemedCore/Phosphor/path</iconPath>
+  </UIRethemed.Core.ActivityLookDef>
+
+</Defs>

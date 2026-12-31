@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanilla Plants Expanded - Flowers's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Decoration"]/plants</xpath>
+        <value>
+            <li>VPEF_Plant_Amaryllis</li>
+            <li>VPEF_Plant_Aster</li>
+            <li>VPEF_Plant_BeardedIris</li>
+            <li>VPEF_Plant_Bloomaris</li>
+            <li>VPEF_Plant_Chrysanthemum</li>
+            <li>VPEF_Plant_Crocus</li>
+            <li>VPEF_Plant_Daffodil</li>
+            <li>VPEF_Plant_Daisy</li>
+            <li>VPEF_Plant_FlameAzalea</li>
+            <li>VPEF_Plant_Hiacynth</li>
+            <li>VPEF_Plant_Hibiscus</li>
+            <li>VPEF_Plant_Hydrangea</li>
+            <li>VPEF_Plant_Lavender</li>
+            <li>VPEF_Plant_Lilac</li>
+            <li>VPEF_Plant_Lily</li>
+            <li>VPEF_Plant_Marigold</li>
+            <li>VPEF_Plant_PampasGrass</li>
+            <li>VPEF_Plant_Pansy</li>
+            <li>VPEF_Plant_Peony</li>
+            <li>VPEF_Plant_PinkCyclamen</li>
+            <li>VPEF_Plant_Plumeria</li>
+            <li>VPEF_Plant_PraireFire</li>
+            <li>VPEF_Plant_RedRoseBush</li>
+            <li>VPEF_Plant_Saintpaulia</li>
+            <li>VPEF_Plant_Sedum</li>
+            <li>VPEF_Plant_Strelitzia</li>
+            <li>VPEF_Plant_Tulip</li>
+        </value>
+    </Operation>
+</Patch>

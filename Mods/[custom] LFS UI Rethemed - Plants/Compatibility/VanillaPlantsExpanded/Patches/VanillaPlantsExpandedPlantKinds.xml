@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanilla Plants Expanded's plants, each in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Food"]/plants</xpath>
+        <value>
+            <li>VCE_Agave</li>
+            <li>VCE_Beet</li>
+            <li>VCE_Cabbage</li>
+            <li>VCE_Eggplant</li>
+            <li>VCE_Onion</li>
+            <li>VCE_Peas</li>
+            <li>VCE_Pepper</li>
+            <li>VCE_Pumpkin</li>
+            <li>VCE_Tomato</li>
+        </value>
+    </Operation>
+    <!-- Grass is sown for animals to graze, as haygrass is, though it gives no harvest. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_AnimalFeed"]/plants</xpath>
+        <value>
+            <li>VCE_Grass</li>
+            <li>VCE_TallGrass</li>
+        </value>
+    </Operation>
+    <!-- Fruit trees and bushes are trees, whatever they give. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_Trees"]/plants</xpath>
+        <value>
+            <li>VCE_AppleTree</li>
+            <li>VCE_BananaTree</li>
+            <li>VCE_BearBerryBush</li>
+            <li>VCE_CherryTree</li>
+            <li>VCE_Opuntia</li>
+            <li>VCE_OrangeTree</li>
+            <li>VCE_PeachTree</li>
+            <li>VCE_PearTree</li>
+            <li>VCE_PlumTree</li>
+        </value>
+    </Operation>
+</Patch>

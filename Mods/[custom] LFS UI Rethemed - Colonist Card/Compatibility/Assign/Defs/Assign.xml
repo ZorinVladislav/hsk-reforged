@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--
+        UI Rethemed - Assign draws the game's apparel policy window in the theme, with its paper
+        doll. A right click on a colonist's portrait opens that window on the policy they have, as
+        the game's Assign tab opens it (Dialog_ManageApparelPolicies, made with the policy), so it's
+        Assign's window whenever Assign has its policy windows themed. Only for the player's own
+        living people with an apparel policy: colonists and slaves.
+    -->
+    <UIRethemed.ColonistCard.PortraitClickDef>
+        <defName>Assign_ApparelPolicy</defName>
+        <label>open their apparel policy</label>
+        <mod>LazyFridayStudio.UIRethemed.Assign</mod>
+        <when>
+            <li>Verse.Pawn.outfits</li>
+            <li>Verse.Pawn.Faction.IsPlayer</li>
+            <li>!Verse.Pawn.Dead</li>
+        </when>
+        <windowClass>RimWorld.Dialog_ManageApparelPolicies</windowClass>
+        <args>
+            <li>Verse.Pawn.outfits.CurrentApparelPolicy</li>
+        </args>
+    </UIRethemed.ColonistCard.PortraitClickDef>
+</Defs>

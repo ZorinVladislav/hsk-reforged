@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEB's Biopunk Livestock's plant in the kind it's grown for. A plant named here goes to that kind
+     whatever the picker would work out for it (Common/Defs/PlantKindDefs.xml). -->
+<Patch>
+    <!-- Wiltgrass is sown for animals to graze, as haygrass is, though it gives no harvest. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/UIRethemed.Plants.PlantKindDef[defName="UIRethemedPlants_AnimalFeed"]/plants</xpath>
+        <value>
+            <li>FEB_Plant_Wiltgrass</li>
+        </value>
+    </Operation>
+</Patch>
