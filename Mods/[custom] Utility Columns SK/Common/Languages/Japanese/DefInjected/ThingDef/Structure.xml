@@ -26,7 +26,7 @@
   <!-- EN: frozen column -->
   <IceColumnMod.label>冷凍機の柱</IceColumnMod.label>
   <!-- EN: A utility column, acts like a cooler, keeps the room at -15°C and emits blue light, perfect for fridges. -->
-  <IceColumnMod.description>クーラーのように動作し,部屋の温度を-15°Cに維持する,青い光を放つユーティリティ支柱です.冷蔵庫にうってつけです.</IceColumnMod.description>
+  <IceColumnMod.description>クーラーのように動作し,部屋を冷やす,青い光を放つユーティリティ支柱です.冷蔵庫にうってつけです.</IceColumnMod.description>
 
   <!-- EN: cluster column -->
   <DetColumnMod.label>榴弾支柱</DetColumnMod.label>

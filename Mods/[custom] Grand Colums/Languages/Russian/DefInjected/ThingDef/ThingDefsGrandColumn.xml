@@ -19,10 +19,10 @@
 	<GrandcolumnSorrow.description>На колонне высечены имена погибших.</GrandcolumnSorrow.description>
 	
 	<GrandcolumnLamp.label>Колонна (Лампа)</GrandcolumnLamp.label>
-	<GrandcolumnLamp.description>Колонна со встроенной световой схемой, для украшения и освещения ваших помещений. Радиус освещения 7 ячеек, потребляет 80 Вт.</GrandcolumnLamp.description>
+	<GrandcolumnLamp.description>Колонна со встроенной световой схемой, для украшения и освещения ваших помещений. Радиус освещения 7 ячеек, потребляет 50 Вт.</GrandcolumnLamp.description>
 	
 	<GrandcolumnBattery.label>Колонна (Батарея)</GrandcolumnBattery.label>
-	<GrandcolumnBattery.description>Колонна со встроенным аккумулятором на 2000 Вт. Красивая и эффективная конструкция для вашей колонки. Имеет защиту от влаги.</GrandcolumnBattery.description>
+	<GrandcolumnBattery.description>Колонна со встроенным аккумулятором на 2 000 Вт·д. Красивая и эффективная конструкция для вашей колонки. Имеет защиту от влаги.</GrandcolumnBattery.description>
 	
 	<GrandcolumnAquariumI.label>Колонна(Аквариум I)</GrandcolumnAquariumI.label>
 	<GrandcolumnAquariumI.description>Колонна со встроенным аквариумом: красивая и функциональная, излучает приятный свет вблизи себя.</GrandcolumnAquariumI.description>

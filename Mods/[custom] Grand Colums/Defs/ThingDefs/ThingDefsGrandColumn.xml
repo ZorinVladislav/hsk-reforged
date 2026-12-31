@@ -14,7 +14,7 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
+      <MaxHitPoints>350</MaxHitPoints>
       <WorkToBuild>750</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
@@ -25,7 +25,7 @@
 	  <li>Bricks</li>
       <li>Stony</li>
     </stuffCategories>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -70,7 +70,7 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
+      <MaxHitPoints>350</MaxHitPoints>
       <WorkToBuild>750</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
@@ -81,7 +81,7 @@
       <li>Bricks</li>
       <li>Stony</li>
     </stuffCategories>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -126,7 +126,7 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
+      <MaxHitPoints>350</MaxHitPoints>
       <WorkToBuild>750</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
@@ -137,7 +137,7 @@
 	  <li>Bricks</li>
       <li>Stony</li>
     </stuffCategories>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -174,7 +174,7 @@
 <ThingDef ParentName="BuildingBase"> 
     <defName>GrandcolumnLamp</defName>
     <label>Column(Lamp)</label>
-    <description>Column with built-in light circuit, for decoration and illumination of your premises.Lightning radius 7 cells, consumes 80W.</description>
+    <description>Column with built-in light circuit, for decoration and illumination of your premises.Light radius: 7 cells. Power draw: 50 W.</description>
     <designationCategory>Structure</designationCategory>
     <uiOrder>2040</uiOrder>
     <altitudeLayer>Pawn</altitudeLayer>
@@ -182,8 +182,8 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
-      <WorkToBuild>750</WorkToBuild>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>1050</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
       <Beauty>10</Beauty>
@@ -195,11 +195,11 @@
     </stuffCategories>
 	<costList>
 		<ElectronicComponents>2</ElectronicComponents>
-		<Glass>20</Glass>
+		<Glass>12</Glass>
 		<Glowstone>2</Glowstone>
-		<ComponentIndustrial>6</ComponentIndustrial>
+		<ComponentIndustrial>3</ComponentIndustrial>
 	</costList>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -229,7 +229,7 @@
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>80</basePowerConsumption>
+				<basePowerConsumption>50</basePowerConsumption>
 				<shortCircuitInRain>false</shortCircuitInRain>
 				<soundPowerOn>Power_OnSmall</soundPowerOn>
 				<soundPowerOff>Power_OffSmall</soundPowerOff>
@@ -262,8 +262,8 @@
 	<tickerType>Normal</tickerType>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
-      <WorkToBuild>6500</WorkToBuild>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>4200</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
       <Beauty>5</Beauty>
@@ -276,12 +276,12 @@
 	  <li>Metallic</li>
     </stuffCategories>
 	<costList>
-		<ComponentSpacer>3</ComponentSpacer>
-		<MagneticMaterial>3</MagneticMaterial>
+		<ComponentSpacer>2</ComponentSpacer>
+		<MagneticMaterial>2</MagneticMaterial>
 		<Microchips>1</Microchips>
-		<Plastic>20</Plastic>
+		<Plastic>15</Plastic>
 	</costList>
-    <costStuffCount>75</costStuffCount>
+    <costStuffCount>60</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -311,7 +311,7 @@
       <li Class="CompProperties_Styleable" />
 	  <li Class="CompProperties_Battery">
 				<storedEnergyMax>2000</storedEnergyMax>
-				<efficiency>0.7</efficiency>
+				<efficiency>0.65</efficiency>
 				<transmitsPower>true</transmitsPower>
 			</li>
 			<li Class="CompProperties_Glower">
@@ -344,8 +344,8 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
-      <WorkToBuild>750</WorkToBuild>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>1100</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
       <Beauty>10</Beauty>
@@ -356,7 +356,7 @@
 	  <li>Bricks</li>
       <li>Stony</li>
     </stuffCategories>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>55</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -395,9 +395,9 @@
 			<offsets>
 				<li Class="FocusStrengthOffset_BuildingDefs">
 					<defs>
-						<GrandcolumnSorrow>0.05</GrandcolumnSorrow>
+						<GrandcolumnSorrow>0.03</GrandcolumnSorrow>
 					</defs>
-					<radius>13.9</radius>
+					<radius>10</radius>
 					<maxBuildings>3</maxBuildings>
 					<explanationKey>MeditationFocusPerSorrowColumn</explanationKey>
 					<explanationKeyAbstract>MeditationFocusPerSorrowColumnAbstract</explanationKeyAbstract>
@@ -427,8 +427,8 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
-      <WorkToBuild>700</WorkToBuild>
+      <MaxHitPoints>350</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
       <Beauty>10</Beauty>
@@ -438,7 +438,7 @@
 	  <li>Bricks</li>
       <li>Stony</li>
     </stuffCategories>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -483,8 +483,8 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
-      <WorkToBuild>2000</WorkToBuild>
+      <MaxHitPoints>275</MaxHitPoints>
+      <WorkToBuild>1650</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
       <Beauty>20</Beauty>
@@ -496,10 +496,10 @@
     </stuffCategories>
 	<costList>
 		<ElectronicComponents>2</ElectronicComponents>
-		<Glass>50</Glass>
-		<ComponentIndustrial>6</ComponentIndustrial>
+		<Glass>30</Glass>
+		<ComponentIndustrial>4</ComponentIndustrial>
 	</costList>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -530,7 +530,7 @@
 	  <li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Power">
 			<compClass>CompPowerTrader</compClass>
-			<basePowerConsumption>50</basePowerConsumption>
+			<basePowerConsumption>35</basePowerConsumption>
 			<shortCircuitInRain>false</shortCircuitInRain>
 			<soundPowerOn>Power_OnSmall</soundPowerOn>
 			<soundPowerOff>Power_OffSmall</soundPowerOff>
@@ -559,8 +559,8 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
-      <WorkToBuild>2000</WorkToBuild>
+      <MaxHitPoints>275</MaxHitPoints>
+      <WorkToBuild>1650</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
       <Beauty>20</Beauty>
@@ -572,10 +572,10 @@
     </stuffCategories>
 	<costList>
 		<ElectronicComponents>2</ElectronicComponents>
-		<Glass>50</Glass>
-		<ComponentIndustrial>6</ComponentIndustrial>
+		<Glass>30</Glass>
+		<ComponentIndustrial>4</ComponentIndustrial>
 	</costList>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -606,7 +606,7 @@
 	  <li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Power">
 			<compClass>CompPowerTrader</compClass>
-			<basePowerConsumption>50</basePowerConsumption>
+			<basePowerConsumption>35</basePowerConsumption>
 			<shortCircuitInRain>false</shortCircuitInRain>
 			<soundPowerOn>Power_OnSmall</soundPowerOn>
 			<soundPowerOff>Power_OffSmall</soundPowerOff>
@@ -635,8 +635,8 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
-      <WorkToBuild>2000</WorkToBuild>
+      <MaxHitPoints>275</MaxHitPoints>
+      <WorkToBuild>1650</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
       <Beauty>20</Beauty>
@@ -648,10 +648,10 @@
     </stuffCategories>
 	<costList>
 		<ElectronicComponents>2</ElectronicComponents>
-		<Glass>50</Glass>
-		<ComponentIndustrial>6</ComponentIndustrial>
+		<Glass>30</Glass>
+		<ComponentIndustrial>4</ComponentIndustrial>
 	</costList>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
@@ -682,7 +682,7 @@
 	  <li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Power">
 			<compClass>CompPowerTrader</compClass>
-			<basePowerConsumption>50</basePowerConsumption>
+			<basePowerConsumption>35</basePowerConsumption>
 			<shortCircuitInRain>false</shortCircuitInRain>
 			<soundPowerOn>Power_OnSmall</soundPowerOn>
 			<soundPowerOff>Power_OffSmall</soundPowerOff>
@@ -711,7 +711,7 @@
     <fillPercent>1</fillPercent>
     <pathCost>0</pathCost>
     <statBases>
-      <MaxHitPoints>800</MaxHitPoints>
+      <MaxHitPoints>350</MaxHitPoints>
       <WorkToBuild>750</WorkToBuild>
       <Mass>200</Mass>
       <Flammability>0</Flammability>
@@ -722,7 +722,7 @@
 	  <li>Bricks</li>
       <li>Stony</li>
     </stuffCategories>
-    <costStuffCount>50</costStuffCount>
+    <costStuffCount>45</costStuffCount>
     <holdsRoof>true</holdsRoof>
     <canOverlapZones>false</canOverlapZones>
     <rotatable>false</rotatable>
