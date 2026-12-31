@@ -9,8 +9,8 @@ import yaml
 
 
 def check(source):
-    if source["method"] == "manual":
-        print(f"{source['path']}: manual")
+    if source["method"] in {"local", "manual"}:
+        print(f"{source['path']}: {source['method']}")
         return
     repo, branch = source["repository"], source["branch"]
     if not re.fullmatch(r"[\w.-]+/[\w.-]+", repo):

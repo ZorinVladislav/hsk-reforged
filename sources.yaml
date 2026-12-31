@@ -230,6 +230,10 @@ mods:
     path: Mods/[custom] Facial Animation Mita PSK + HSK Patch
     asset: Facial Animation Mita PSK + HSK Patch.zip
     sha256: 78592b4945ae0093973e05ca36a2f7aafbb4cc92760cfc202afa66d869f67c91
+  - method: local
+    activation: required
+    packageId: local.blocksmenucrafting
+    path: Mods/[custom] Craft Menu
   - method: manual
     activation: required
     packageId: hskreforged.patches
