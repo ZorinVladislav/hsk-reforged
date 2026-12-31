@@ -11,6 +11,7 @@ $gameExecutables = @('RimWorld.exe', 'Rimworld.exe', 'RimWorldWin64.exe')
 $compactProfiles = @{
     'Config/Mod_[custom] LFS UI Rethemed - Main Bar_UIRethemedMainBarMod.xml' = 'Main Bar'
     'Config/Mod_[custom] LFS UI Rethemed - Architect_UIRethemedArchitectMod.xml' = 'Architect'
+    'Config/Mod_[custom] LFS UI Rethemed - Notifications_UIRethemedNotificationsMod.xml' = 'Notifications'
 }
 
 function Read-Menu([string]$prompt, [string[]]$buttons, [string[]]$choices, [int]$selected) {

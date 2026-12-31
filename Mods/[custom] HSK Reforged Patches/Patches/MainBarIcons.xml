@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[LFS] UI Rethemed - Core</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="kNumbersOverviewTab" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="kNumbersOverviewTab"]</xpath>
+            <value>
+              <iconPath>UIRethemedCore/Phosphor/chart-bar</iconPath>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="MedicalTab" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="MedicalTab"]</xpath>
+            <value>
+              <iconPath>UIRethemedCore/Phosphor/first-aid-kit</iconPath>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="AIRobots" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="AIRobots"]</xpath>
+            <value>
+              <iconPath>UIRethemedCore/Phosphor/robot</iconPath>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="Guests" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="Guests"]</xpath>
+            <value>
+              <iconPath>UIRethemedCore/Phosphor/users-three</iconPath>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationConditional">
+            <xpath>Defs/MainButtonDef[defName="Guests"]/iconPath[text()="UI/Buttons/MainButtons/IconHospitality"]</xpath>
+            <match Class="PatchOperationReplace">
+              <xpath>Defs/MainButtonDef[defName="Guests"]/iconPath[text()="UI/Buttons/MainButtons/IconHospitality"]</xpath>
+              <value>
+                <iconPath>UIRethemedCore/Phosphor/users-three</iconPath>
+              </value>
+            </match>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
