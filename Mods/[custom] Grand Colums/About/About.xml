@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+<name>HSK Grand Colums</name>
+<author>ABAHrAPD</author>
+<supportedVersions>
+<li>1.7</li>
+</supportedVersions>
+<packageId>ABAHrAPD.HSK.GrandColums</packageId>
+<description>
+Adds 11 large columns, 9 of which are decorative and 2 functional. Don't ask why, I don't fully understand it myself, I just wanted to.
+
+Добавляет 11 больших колонн, 9 из которых декоративные и 2 функциональные. Зачем не спрашивайте, сам до конца не понимаю, захотелось.
+</description>
+    <modDependencies>
+        <li>
+            <packageId>skyarkhangel.hsk</packageId>
+            <displayName>Hardcore SK</displayName>
+        </li>
+    </modDependencies>
+<loadAfter>
+    <li>ludeon.rimworld</li>
+	<li>dubwise.rimefeller</li>
+	<li>skyarkhangel.hsk</li>
+	<li>skyarkhangel.hsk.core</li>
+	<li>skyarkhangel.hsk.dlc</li>
+	<li>Dubwise.DubsMintMenus</li>
+	<li>zacharyfoster.minerals</li>
+</loadAfter>
+<loadBefore>
+	<li>DimonSever000.Wiki.Specific</li>
+	<li>Dubwise.DubsPerformanceAnalyzer.steam</li>
+</loadBefore>
+  
+</ModMetaData>
+

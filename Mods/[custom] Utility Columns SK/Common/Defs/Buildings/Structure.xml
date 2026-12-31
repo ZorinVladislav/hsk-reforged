@@ -1,0 +1,803 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="SK_BuildingBase">
+        <defName>LightColumnMod</defName>
+        <label>Light column</label>
+        <description>A simple mobile column, just lights the area.</description>
+        <thingClass>Building</thingClass>
+        <graphicData>
+            <drawSize>(1.25,1.25)</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+            <texPath>Buildings/LLColumn_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shadowData>
+                <volume>(0.3, 0.5, 0.3)</volume>
+                <offset>(0,0,-0.23)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+        </graphicData>
+        <uiIconPath>Buildings/LLColumn</uiIconPath>
+        <altitudeLayer>Building</altitudeLayer>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>2000</WorkToBuild>
+            <Flammability>0.05</Flammability>
+            <Mass>25</Mass>
+            <Beauty>8</Beauty>
+        </statBases>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+        <fillPercent>0.25</fillPercent>
+        <stuffCategories>
+            <li>StrongMetallic</li>
+            <li>Stony</li>
+            <li>Bricks</li>
+        </stuffCategories>
+        <costStuffCount>50</costStuffCount>
+        <costList>
+            <Glass>12</Glass>
+            <Plastic>4</Plastic>
+            <ReinforcedConcrete>10</ReinforcedConcrete>
+            <ElectronicComponents>4</ElectronicComponents>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <comps>
+            <li Class="RimWorldColumns.CompProperties_Overlays">
+                <overlays>
+                    <li>
+                        <data>
+                            <drawSize>(1.25,1.25)</drawSize>
+                            <drawOffset>(0,0,0.2)</drawOffset>
+                            <texPath>Buildings/LLColumn_Overlay</texPath>
+                            <graphicClass>Graphic_Single</graphicClass>
+                            <shaderType>MoteGlow</shaderType>
+                        </data>
+                        <needsPower>true</needsPower>
+                    </li>
+                </overlays>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Glower">
+                <glowRadius>16</glowRadius>
+                <glowColor>(217,217,217,0)</glowColor>
+            </li>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <shortCircuitInRain>true</shortCircuitInRain>
+                <basePowerConsumption>100</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Breakdownable"/>
+            <li Class="SK.CompProperties_ColoredLight">
+                <compClass>SK.CompColoredLight</compClass>
+            </li>
+        </comps>
+        <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+        <killedLeavings>
+            <ChunkSlagSteel>1</ChunkSlagSteel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <ElectronicComponents>1</ElectronicComponents>
+        </killedLeavings>
+        <pathCost>25</pathCost>
+        <passability>PassThroughOnly</passability>
+        <designationCategory>Structure</designationCategory>
+        <rotatable>false</rotatable>
+        <stealable>false</stealable>
+        <building>
+            <expandHomeArea>false</expandHomeArea>
+            <ai_combatDangerous>false</ai_combatDangerous>
+        </building>
+        <researchPrerequisites>
+            <li>Light_C3</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <holdsRoof>true</holdsRoof>
+        <canOverlapZones>true</canOverlapZones>
+        <fertility>0</fertility>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    </ThingDef>
+
+    <ThingDef ParentName="SK_BuildingBase">
+        <defName>DarkColumnMod</defName>
+        <label>crystal column</label>
+        <description>A simple mobile column, more beautiful and luxurious than light column.</description>
+        <thingClass>Building</thingClass>
+        <graphicData>
+            <drawSize>(1.25,1.25)</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+            <texPath>Buildings/LLColumn2_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shadowData>
+                <volume>(0.3, 0.5, 0.3)</volume>
+                <offset>(0,0,-0.23)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+        </graphicData>
+        <uiIconPath>Buildings/LLColumn2</uiIconPath>
+        <altitudeLayer>Building</altitudeLayer>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>2500</WorkToBuild>
+            <Flammability>0.05</Flammability>
+            <Mass>10</Mass>
+            <Beauty>20</Beauty>
+        </statBases>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+        <fillPercent>0.25</fillPercent>
+        <stuffCategories>
+            <li>StrongMetallic</li>
+            <li>Stony</li>
+            <li>Bricks</li>
+        </stuffCategories>
+        <costStuffCount>50</costStuffCount>
+        <costList>
+            <Glass>12</Glass>
+            <Plastic>4</Plastic>
+            <ReinforcedConcrete>10</ReinforcedConcrete>
+            <ElectronicComponents>4</ElectronicComponents>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <comps>
+            <li Class="RimWorldColumns.CompProperties_Overlays">
+                <overlays>
+                    <li>
+                        <data>
+                            <drawSize>(1.25,1.25)</drawSize>
+                            <drawOffset>(0,0,0.2)</drawOffset>
+                            <texPath>Buildings/LLColumn2_Overlay</texPath>
+                            <graphicClass>Graphic_Single</graphicClass>
+                            <shaderType>MoteGlow</shaderType>
+                        </data>
+                        <needsPower>true</needsPower>
+                    </li>
+                </overlays>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Glower">
+                <glowRadius>12</glowRadius>
+                <glowColor>(200,140,160,0)</glowColor>
+                <colorPickerEnabled>true</colorPickerEnabled>
+                <darklightToggle>true</darklightToggle>
+            </li>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <shortCircuitInRain>false</shortCircuitInRain>
+                <basePowerConsumption>45</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Breakdownable"/>
+        </comps>
+        <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+        <killedLeavings>
+            <ChunkSlagSteel>1</ChunkSlagSteel>
+        </killedLeavings>
+        <pathCost>25</pathCost>
+        <passability>PassThroughOnly</passability>
+        <designationCategory>Structure</designationCategory>
+        <rotatable>false</rotatable>
+        <stealable>false</stealable>
+        <building>
+            <expandHomeArea>false</expandHomeArea>
+            <ai_combatDangerous>false</ai_combatDangerous>
+        </building>
+        <researchPrerequisites>
+            <li>Light_C3</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+        <holdsRoof>true</holdsRoof>
+        <canOverlapZones>true</canOverlapZones>
+        <fertility>0</fertility>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    </ThingDef>
+
+    <ThingDef ParentName="SK_BuildingBase">
+        <defName>OrbitalTradeColumnMod</defName>
+        <label>Orbital trade column</label>
+        <description>A utility column, acts like an orbital trade beacon, and lights the area, perfect for warehouses.</description>
+        <thingClass>Building_OrbitalTradeBeacon</thingClass>
+        <graphicData>
+            <drawSize>(1.25,1.25)</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+            <texPath>Buildings/OTColumn_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shadowData>
+                <volume>(0.3, 0.5, 0.3)</volume>
+                <offset>(0,0,-0.23)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+        </graphicData>
+        <uiIconPath>Buildings/OTColumn</uiIconPath>
+        <altitudeLayer>Building</altitudeLayer>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>3000</WorkToBuild>
+            <Flammability>0.05</Flammability>
+            <Mass>25</Mass>
+        </statBases>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+        <fillPercent>0.25</fillPercent>
+        <stuffCategories>
+            <li>StrongMetallic</li>
+            <li>Stony</li>
+            <li>Bricks</li>
+        </stuffCategories>
+        <costStuffCount>50</costStuffCount>
+        <costList>
+            <ReinforcedConcrete>10</ReinforcedConcrete>
+            <ElectronicComponents>3</ElectronicComponents>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <comps>
+            <li Class="RimWorldColumns.CompProperties_Overlays">
+                <overlays>
+                    <li>
+                        <data>
+                            <drawSize>(1.25,1.25)</drawSize>
+                            <drawOffset>(0,0,0.2)</drawOffset>
+                            <texPath>Buildings/OTColumn_Overlay</texPath>
+                            <graphicClass>Graphic_Single</graphicClass>
+                            <shaderType>MoteGlow</shaderType>
+                        </data>
+                        <needsPower>true</needsPower>
+                    </li>
+                </overlays>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <shortCircuitInRain>true</shortCircuitInRain>
+                <basePowerConsumption>120</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Glower">
+                <glowRadius>12</glowRadius>
+                <glowColor>(217,217,208,0)</glowColor>
+            </li>
+            <li Class="CompProperties_Breakdownable"/>
+        </comps>
+        <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+        <killedLeavings>
+            <ChunkSlagSteel>1</ChunkSlagSteel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+        </killedLeavings>
+        <pathCost>25</pathCost>
+        <passability>PassThroughOnly</passability>
+        <designationCategory>Structure</designationCategory>
+        <rotatable>false</rotatable>
+        <stealable>false</stealable>
+        <placeWorkers>
+            <li>PlaceWorker_ShowTradeBeaconRadius</li>
+        </placeWorkers>
+        <building>
+            <expandHomeArea>false</expandHomeArea>
+            <ai_combatDangerous>true</ai_combatDangerous>
+        </building>
+        <researchPrerequisites>
+            <li>Telecommunications_C1</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>11</constructionSkillPrerequisite>
+        <holdsRoof>true</holdsRoof>
+        <canOverlapZones>true</canOverlapZones>
+        <fertility>0</fertility>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    </ThingDef>
+
+    <ThingDef ParentName="SK_BuildingBase">
+        <defName>SunColumnMod</defName>
+        <label>Sun column</label>
+        <description>A utility column, acts like a sun lamp and keeps your room warm, perfect for greenhouses. Automatically turns itself off at night.</description>
+        <thingClass>Building_SunLamp</thingClass>
+        <graphicData>
+            <drawSize>(1.25,1.25)</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+            <texPath>Buildings/SunColumn_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shadowData>
+                <volume>(0.3, 0.5, 0.3)</volume>
+                <offset>(0,0,-0.23)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+        </graphicData>
+        <uiIconPath>Buildings/SunColumn</uiIconPath>
+        <tickerType>Rare</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>100</MaxHitPoints>
+            <WorkToBuild>2000</WorkToBuild>
+            <Flammability>0.3</Flammability>
+            <Bulk>25</Bulk>
+            <Mass>15</Mass>
+        </statBases>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+        <fillPercent>0.8</fillPercent>
+        <stuffCategories>
+            <li>StrongMetallic</li>
+        </stuffCategories>
+        <costStuffCount>50</costStuffCount>
+        <costList>
+            <ReinforcedConcrete>10</ReinforcedConcrete>
+            <Glass>10</Glass>
+            <ElectronicComponents>10</ElectronicComponents>
+            <ComponentIndustrial>10</ComponentIndustrial>
+            <Mechanism>3</Mechanism>
+        </costList>
+        <comps>
+            <li Class="RimWorldColumns.CompProperties_Overlays">
+                <overlays>
+                    <li>
+                        <data>
+                            <drawSize>(1.25,1.25)</drawSize>
+                            <drawOffset>(0,0,0.2)</drawOffset>
+                            <texPath>Buildings/SunColumn_Overlay</texPath>
+                            <graphicClass>Graphic_Single</graphicClass>
+                            <shaderType>CutoutComplex</shaderType>
+                        </data>
+                        <needsPower>true</needsPower>
+                    </li>
+                </overlays>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Glower">
+                <overlightRadius>12</overlightRadius>
+                <glowRadius>17</glowRadius>
+                <glowColor>(250,250,250,0)</glowColor>
+            </li>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <shortCircuitInRain>true</shortCircuitInRain>
+                <basePowerConsumption>4500</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Schedule">
+                <!-- Match plant growing times -->
+                <startTime>0.25</startTime>
+                <endTime>0.8</endTime>
+                <offMessage>Off for plant resting period</offMessage>
+            </li>
+            <li Class="CompProperties_HeatPusher">
+                <compClass>CompHeatPusherPowered</compClass>
+                <heatPerSecond>25</heatPerSecond>
+                <heatPushMaxTemperature>30</heatPushMaxTemperature>
+            </li>
+            <li Class="CompProperties_HeatPusher">
+                <compClass>CompHeatPusher</compClass>
+                <heatPerSecond>30</heatPerSecond>
+                <heatPushMaxTemperature>2</heatPushMaxTemperature>
+            </li>
+            <li Class="CompProperties_Breakdownable"/>
+        </comps>
+        <specialDisplayRadius>11.8</specialDisplayRadius>
+        <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+        <killedLeavings>
+            <ChunkSlagSteel>1</ChunkSlagSteel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+            <ElectronicComponents>2</ElectronicComponents>
+        </killedLeavings>
+        <pathCost>25</pathCost>
+        <passability>PassThroughOnly</passability>
+        <designationCategory>Structure</designationCategory>
+        <rotatable>false</rotatable>
+        <stealable>false</stealable>
+        <building>
+            <expandHomeArea>false</expandHomeArea>
+            <ai_combatDangerous>true</ai_combatDangerous>
+        </building>
+        <researchPrerequisites>
+            <li>Cultivation_C1</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>16</constructionSkillPrerequisite>
+        <holdsRoof>true</holdsRoof>
+        <canOverlapZones>true</canOverlapZones>
+        <fertility>0</fertility>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    </ThingDef>
+  
+
+    <ThingDef ParentName="SK_BuildingBase">
+        <defName>IceColumnMod</defName>
+        <label>Frozen column</label>
+        <description>A utility column, acts like a cooler, keeps the room at -15°C and emits blue light, perfect for fridges.</description>
+        <thingClass>SK.Building_ColdstoneBattery</thingClass>
+        <graphicData>
+            <drawSize>(1.25,1.25)</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+            <texPath>Buildings/IceColumn_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shadowData>
+                <volume>(0.3, 0.5, 0.3)</volume>
+                <offset>(0,0,-0.23)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+        </graphicData>
+        <uiIconPath>Buildings/IceColumn</uiIconPath>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>3000</WorkToBuild>
+            <Flammability>0.05</Flammability>
+            <Mass>15</Mass>
+            <Beauty>15</Beauty>
+        </statBases>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+        <fillPercent>0.25</fillPercent>
+        <stuffCategories>
+            <li>StrongMetallic</li>
+        </stuffCategories>
+        <costStuffCount>50</costStuffCount>
+        <costList>
+            <ReinforcedConcrete>10</ReinforcedConcrete>
+            <Coldstone>35</Coldstone>
+            <ElectronicComponents>3</ElectronicComponents>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <comps>
+            <li Class="RimWorldColumns.CompProperties_Overlays">
+                <overlays>
+                    <li>
+                        <data>
+                            <drawSize>(1.25,1.25)</drawSize>
+                            <drawOffset>(0,0,0.2)</drawOffset>
+                            <texPath>Buildings/IceColumn_Overlay</texPath>
+                            <graphicClass>Graphic_Single</graphicClass>
+                            <shaderType>MoteGlow</shaderType>
+                        </data>
+                        <needsPower>false</needsPower>
+                    </li>
+                </overlays>
+            </li>
+            <li Class="CompProperties_Refuelable">
+                <fuelConsumptionRate>0.5</fuelConsumptionRate>
+                <fuelCapacity>25.0</fuelCapacity>
+                <autoRefuelPercent>0.1</autoRefuelPercent>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>Coldstone</li>
+                    </thingDefs>
+                </fuelFilter>
+                <destroyOnNoFuel>false</destroyOnNoFuel>
+                <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Glower">
+                <glowRadius>15</glowRadius>
+                <glowColor>(125,125,225,0)</glowColor>
+            </li>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <shortCircuitInRain>true</shortCircuitInRain>
+                <basePowerConsumption>120</basePowerConsumption>
+            </li>
+            <li Class="SK.CompProperties_ColdPusher">
+                <ColdPerSecond>-40</ColdPerSecond>
+                <ColdPushMinTemperature>-10</ColdPushMinTemperature>
+            </li>
+            <li Class="CompProperties_Breakdownable"/>
+        </comps>
+        <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+        <killedLeavings>
+            <ChunkSlagSteel>1</ChunkSlagSteel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </killedLeavings>
+        <pathCost>25</pathCost>
+        <passability>PassThroughOnly</passability>
+        <designationCategory>Structure</designationCategory>
+        <rotatable>false</rotatable>
+        <stealable>false</stealable>
+        <building>
+            <expandHomeArea>false</expandHomeArea>
+            <ai_combatDangerous>true</ai_combatDangerous>
+        </building>
+        <researchPrerequisites>
+            <li>Temperature_control_C2</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <holdsRoof>true</holdsRoof>
+        <canOverlapZones>true</canOverlapZones>
+        <fertility>0</fertility>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    </ThingDef>
+
+    <ThingDef ParentName="SK_BuildingBase">
+        <defName>GraveColumnMod</defName>
+        <label>Sacred column</label>
+        <description>An ornamented burial column for the honored dead. Designed to keep a dead person for many years.\n\nAltman be praised.</description>
+        <thingClass>Building_Sarcophagus</thingClass>
+        <graphicData>
+            <drawSize>(2.5,2.5)</drawSize>
+            <texPath>Buildings/GraColumn_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shadowData>
+                <volume>(0.6, 1, 0.6)</volume>
+            </shadowData>
+            <damageData>
+                <rect>(0.4,0.4,1.2,1.2)</rect>
+            </damageData>
+        </graphicData>
+        <uiIconPath>Buildings/GraColumn</uiIconPath>
+        <size>(2,2)</size>
+        <fillPercent>0.5</fillPercent>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <building>
+            <expandHomeArea>false</expandHomeArea>
+            <ai_combatDangerous>true</ai_combatDangerous>
+            <ai_chillDestination>false</ai_chillDestination>
+            <preventDeteriorationInside>false</preventDeteriorationInside>
+            <haulToContainerDuration>750</haulToContainerDuration>
+            <fullGraveGraphicData>
+                <drawSize>(2.5,2.5)</drawSize>
+                <texPath>Buildings/GraColumn_Overlay</texPath>
+                <graphicClass>Graphic_Single</graphicClass>
+                <damageData>
+                    <rect>(0.4,0.4,1.2,1.2)</rect>
+                </damageData>
+            </fullGraveGraphicData>
+            <fixedStorageSettings>
+                <filter>
+                    <categories>
+                        <li>Corpses</li>
+                    </categories>
+                </filter>
+            </fixedStorageSettings>
+            <defaultStorageSettings>
+                <priority>Important</priority>
+                <filter>
+                    <categories>
+                        <li>CorpsesHumanlike</li>
+                    </categories>
+                    <specialFiltersToDisallow>
+                        <li>AllowCorpsesStranger</li>
+                    </specialFiltersToDisallow>
+                </filter>
+            </defaultStorageSettings>
+            <buildingTags>
+                <li>RitualFocus</li>
+            </buildingTags>
+        </building>
+        <statBases>
+            <WorkToBuild>3000</WorkToBuild>
+            <MaxHitPoints>300</MaxHitPoints>
+            <Flammability>0</Flammability>
+            <Beauty>10</Beauty>
+            <MeditationFocusStrength>0.15</MeditationFocusStrength>
+        </statBases>
+        <stuffCategories>
+            <li>Stony</li>
+            <li>Bricks</li>
+            <li>StrongMetallic</li>
+        </stuffCategories>
+        <inspectorTabs>
+            <li>ITab_Storage</li>
+            <li>ITab_Art</li>
+            <li>ITab_ContentsCasket</li>
+        </inspectorTabs>
+        <comps>
+            <li>
+                <compClass>CompQuality</compClass>
+            </li>
+            <li Class="CompProperties_Art">
+                <nameMaker>NamerArtSarcophagusPlate</nameMaker>
+                <descriptionMaker>ArtDescription_SarcophagusPlate</descriptionMaker>
+                <mustBeFullGrave>true</mustBeFullGrave>
+            </li>
+            <li Class="CompProperties_AssignableToPawn">
+                <drawAssignmentOverlay>true</drawAssignmentOverlay>
+                <compClass>CompAssignableToPawn_Grave</compClass>
+            </li>
+            <li Class="CompProperties_MeditationFocus">
+                <statDef>MeditationFocusStrength</statDef>
+                <focusTypes>
+                    <li>Morbid</li>
+                </focusTypes>
+                <offsets>
+                    <li Class="FocusStrengthOffset_GraveFull">
+                        <offset>0.10</offset>
+                    </li>
+                    <li Class="FocusStrengthOffset_GraveCorpseRelationship">
+                        <offset>0.10</offset>
+                    </li>
+                    <li Class="FocusStrengthOffset_NearbyGraves">
+                        <defs>
+                            <li>Grave</li>
+                            <li>Sarcophagus</li>
+                            <li>GraveColumnMod</li>
+                        </defs>
+                        <radius>9.9</radius>
+                        <maxBuildings>4</maxBuildings>
+                        <offsetPerBuilding>0.01</offsetPerBuilding>
+                        <focusPerFullGrave>0.01</focusPerFullGrave>
+                        <explanationKey>MeditationFocusPerGrave</explanationKey>
+                        <explanationKeyAbstract>MeditationFocusPerGraveAbstract</explanationKeyAbstract>
+                    </li>
+                </offsets>
+            </li>
+        </comps>
+        <placeWorkers>
+            <li>PlaceWorker_MeditationOffsetBuildingsNear</li>
+        </placeWorkers>
+        <costStuffCount>150</costStuffCount>
+        <pathCost>25</pathCost>
+        <passability>PassThroughOnly</passability>
+        <designationCategory>Structure</designationCategory>
+        <rotatable>false</rotatable>
+        <stealable>false</stealable>
+        <researchPrerequisites>
+            <li>Construction_B1</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>11</constructionSkillPrerequisite>
+        <holdsRoof>true</holdsRoof>
+        <canOverlapZones>true</canOverlapZones>
+        <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+        <ritualFocus>
+            <spectateDistance>1</spectateDistance>
+            <allowedSpectateSides>Vertical</allowedSpectateSides>
+        </ritualFocus>
+    </ThingDef>
+	
+    <ThingDef ParentName="SK_BuildingBase">
+        <defName>EMPColumnMod</defName>
+        <label>pulse column</label>
+        <description>An advanced column for base defense. Upon detecting an enemy in any direction, it will emits a strong pulse and flash into the same direction. Can be reloaded.</description>
+        <thingClass>RimWorldColumns.Building_ClaymoreColumn</thingClass>
+        <graphicData>
+            <drawSize>(1.25,1.25)</drawSize>
+            <drawOffset>(0,0,0.2)</drawOffset>
+            <texPath>Buildings/DetColumn_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shadowData>
+                <volume>(0.3, 0.5, 0.3)</volume>
+                <offset>(0,0,-0.23)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+        </graphicData>
+        <uiIconPath>Buildings/EColumn</uiIconPath>
+        <tickerType>Normal</tickerType>
+        <altitudeLayer>Building</altitudeLayer>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsSecurity</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>300</MaxHitPoints>
+            <WorkToBuild>5000</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Mass>25</Mass>
+            <Beauty>-25</Beauty>
+        </statBases>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+        <fillPercent>0.25</fillPercent>
+        <stuffCategories>
+            <li>StrongMetallic</li>
+        </stuffCategories>
+        <costStuffCount>70</costStuffCount>
+        <costList>
+            <ReinforcedConcrete>10</ReinforcedConcrete>
+            <ElectronicComponents>10</ElectronicComponents>
+            <ComponentIndustrial>5</ComponentIndustrial>
+            <Mechanism>2</Mechanism>
+        </costList>
+        <comps>
+            <li Class="CompProperties_Glower">
+                <glowRadius>4</glowRadius>
+                <glowColor>(90, 150, 226, 0)</glowColor>
+            </li>
+            <li Class="RimWorldColumns.CompProperties_Overlays">
+                <overlays>
+                    <li>
+                        <data>
+                            <drawSize>(1.25,1.25)</drawSize>
+                            <drawOffset>(0,0,0.2)</drawOffset>
+                            <texPath>Buildings/EColumn_Overlay</texPath>
+                            <graphicClass>Graphic_Single</graphicClass>
+                            <shaderType>CutoutComplex</shaderType>
+                        </data>
+                        <altitude>BuildingOnTop</altitude>
+                        <needsPower>false</needsPower>
+                    </li>
+                </overlays>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <shortCircuitInRain>false</shortCircuitInRain>
+                <basePowerConsumption>45</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Refuelable">
+                <fuelLabel>fuse</fuelLabel>
+                <fuelGizmoLabel>fuse</fuelGizmoLabel>
+                <fuelFilter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </fuelFilter>
+                <fuelCapacity>1</fuelCapacity>
+                <initialFuelPercent>1</initialFuelPercent>
+                <autoRefuelPercent>0.99</autoRefuelPercent>
+                <showFuelGizmo>true</showFuelGizmo>
+                <minimumFueledThreshold>0</minimumFueledThreshold>
+                <fuelMultiplier>1</fuelMultiplier>
+                <factorByDifficulty>false</factorByDifficulty>
+                <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+                <outOfFuelMessage>Cannot detonate: Needs fuse component</outOfFuelMessage>
+                <fuelIconPath>Misc/Blank</fuelIconPath>
+            </li>
+        </comps>
+        <specialDisplayRadius>7.9</specialDisplayRadius>
+        <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+        <killedLeavings>
+            <ChunkSlagSteel>1</ChunkSlagSteel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </killedLeavings>
+        <pathCost>25</pathCost>
+        <passability>PassThroughOnly</passability>
+        <designationCategory>Structure</designationCategory>
+        <rotatable>false</rotatable>
+        <stealable>false</stealable>
+        <building>
+            <expandHomeArea>false</expandHomeArea>
+            <ai_combatDangerous>true</ai_combatDangerous>
+        </building>
+        <placeWorkers>
+            <li>PlaceWorker_NeverAdjacentTrap</li>
+            <li>RimWorldColumns.PlaceWorker_MinimumDistance</li>
+        </placeWorkers>
+        <researchPrerequisites>
+            <li>MicroelectronicsBasics</li>
+        </researchPrerequisites>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <holdsRoof>true</holdsRoof>
+        <canOverlapZones>true</canOverlapZones>
+        <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+        <modExtensions>
+            <li Class="RimWorldColumns.ColumnExtension">
+                <radius>7.9</radius>
+                <consumptionPercent>1</consumptionPercent>
+                <explosionDamage>75</explosionDamage>
+                <detonationDelay>120</detonationDelay>
+                <damageType>Stun</damageType>
+                <preExplosionSpawnThingDef/>
+                <preSpawnChance>0</preSpawnChance>
+                <chanceToStartFire>0.1</chanceToStartFire>
+                <!--<screenShakeFactor>0.1</screenShakeFactor>-->
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+</Defs>

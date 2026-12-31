@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<MeditationFocusPerSorrowColumnAbstract>{1} за каждую Колонну скорби поблизости (до {0_numCase ? колонны : колонн : колонн})</MeditationFocusPerSorrowColumnAbstract>
+	<MeditationFocusPerSorrowColumn>{2} за каждую Колонну скорби поблизости ({0} / {1_numCase ? колонны : колонн : колонн})</MeditationFocusPerSorrowColumn>
+</LanguageData>

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<GrandcolumnI.label>Колонна I</GrandcolumnI.label>
+	<GrandcolumnI.description>Большая колонна для вашего поселения.</GrandcolumnI.description>
+	
+	<GrandcolumnII.label>Колонна II</GrandcolumnII.label>
+	<GrandcolumnII.description>Большая колонна для вашего поселения.</GrandcolumnII.description>
+	<GrandcolumnIII.label>Колонна III</GrandcolumnIII.label>
+	<GrandcolumnIII.description>Большая колонна для вашего поселения.</GrandcolumnIII.description>
+
+	<GrandcolumnIV.label>Колонна IV</GrandcolumnIV.label>
+	<GrandcolumnIV.description>Большая колонна для вашего поселения.</GrandcolumnIV.description>
+	
+	<GrandcolumnV.label>Колонна V</GrandcolumnV.label>
+	<GrandcolumnV.description>Большая колонна для вашего поселения.</GrandcolumnV.description>
+	
+	<GrandcolumnSorrow.label>Колонна скорби</GrandcolumnSorrow.label>
+	<GrandcolumnSorrow.description>На колонне высечены имена погибших.</GrandcolumnSorrow.description>
+	
+	<GrandcolumnLamp.label>Колонна (Лампа)</GrandcolumnLamp.label>
+	<GrandcolumnLamp.description>Колонна со встроенной световой схемой, для украшения и освещения ваших помещений. Радиус освещения 7 ячеек, потребляет 80 Вт.</GrandcolumnLamp.description>
+	
+	<GrandcolumnBattery.label>Колонна (Батарея)</GrandcolumnBattery.label>
+	<GrandcolumnBattery.description>Колонна со встроенным аккумулятором на 2000 Вт. Красивая и эффективная конструкция для вашей колонки. Имеет защиту от влаги.</GrandcolumnBattery.description>
+	
+	<GrandcolumnAquariumI.label>Колонна(Аквариум I)</GrandcolumnAquariumI.label>
+	<GrandcolumnAquariumI.description>Колонна со встроенным аквариумом: красивая и функциональная, излучает приятный свет вблизи себя.</GrandcolumnAquariumI.description>
+	
+	<GrandcolumnAquariumII.label>Колонна(Аквариум II)</GrandcolumnAquariumII.label>
+	<GrandcolumnAquariumII.description>Колонна со встроенным аквариумом: красивая и функциональная, излучает приятный свет вблизи себя.</GrandcolumnAquariumII.description>
+	
+	<GrandcolumnAquariumIII.label>Колонна(Аквариум III)</GrandcolumnAquariumIII.label>
+	<GrandcolumnAquariumIII.description>Колонна со встроенным аквариумом: красивая и функциональная, излучает приятный свет вблизи себя.</GrandcolumnAquariumIII.description>
+	
+	
+  
+</LanguageData>

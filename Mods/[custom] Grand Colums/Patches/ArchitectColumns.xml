@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Columns"]/defNames</xpath>
+        <value>
+            <li>GrandcolumnI</li>
+            <li>GrandcolumnII</li>
+            <li>GrandcolumnIII</li>
+            <li>GrandcolumnLamp</li>
+            <li>GrandcolumnBattery</li>
+            <li>GrandcolumnSorrow</li>
+            <li>GrandcolumnIV</li>
+            <li>GrandcolumnAquariumI</li>
+            <li>GrandcolumnAquariumII</li>
+            <li>GrandcolumnAquariumIII</li>
+            <li>GrandcolumnV</li>
+        </value>
+    </Operation>
+</Patch>

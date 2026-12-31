@@ -1,0 +1,757 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!--Сolumn I-->
+
+<ThingDef ParentName="BuildingBase">
+    <defName>GrandcolumnI</defName>
+    <label>Сolumn I</label>
+    <description>A large column for your settlement.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnI_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0.0)</drawOffset>
+      <texPath>GrandcolumnI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+	<researchPrerequisites>
+		<li>Construction_B3</li>
+	</researchPrerequisites>
+</ThingDef>
+ 
+<!--Сolumn II-->
+
+<ThingDef ParentName="BuildingBase">
+    <defName>GrandcolumnII</defName>
+    <label>Сolumn II</label>
+    <description>A large column for your settlement.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+      <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnII_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+      <texPath>GrandcolumnII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+	<researchPrerequisites>
+		<li>Construction_B3</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Сolumn III-->
+
+<ThingDef ParentName="BuildingBase">
+    <defName>GrandcolumnIII</defName>
+    <label>Сolumn III</label>
+    <description>A large column for your settlement.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnIII_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+      <texPath>GrandcolumnIII</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+	<researchPrerequisites>
+		<li>Construction_B3</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Column(Lamp)-->
+
+<ThingDef ParentName="BuildingBase"> 
+    <defName>GrandcolumnLamp</defName>
+    <label>Column(Lamp)</label>
+    <description>Column with built-in light circuit, for decoration and illumination of your premises.Lightning radius 7 cells, consumes 80W.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+      <li>Stony</li>
+	  <li>Bricks</li>
+    </stuffCategories>
+	<costList>
+		<ElectronicComponents>2</ElectronicComponents>
+		<Glass>20</Glass>
+		<Glowstone>2</Glowstone>
+		<ComponentIndustrial>6</ComponentIndustrial>
+	</costList>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnLamp_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+      <texPath>GrandcolumnLamp</texPath>
+	  <maskPath>GrandcolumnLamp_m</maskPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+			<li Class="CompProperties_Flickable"/>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>80</basePowerConsumption>
+				<shortCircuitInRain>false</shortCircuitInRain>
+				<soundPowerOn>Power_OnSmall</soundPowerOn>
+				<soundPowerOff>Power_OffSmall</soundPowerOff>
+			</li>
+			<li Class="CompProperties_Glower">
+				<overlightRadius>0.0</overlightRadius>
+				<glowRadius>7</glowRadius>
+				<glowColor>(217,217,208,0)</glowColor>
+			</li>
+	</comps>
+	<tickerType>Rare</tickerType>
+	<researchPrerequisites>
+		<li>Light_C2</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Column(Battery)-->
+ 
+<ThingDef ParentName="BuildingBase">
+    <defName>GrandcolumnBattery</defName>
+    <label>Column(Battery)</label>
+    <description>Column with built-in battery for 2000 Wd. Beautiful and effective construction for your column. Has protection from moisture.</description>
+    <designationCategory>Structure</designationCategory>
+	<thingClass>SK.Building_Battery</thingClass>
+	<drawerType>MapMeshAndRealTime</drawerType>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+	<tickerType>Normal</tickerType>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>6500</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>5</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+	  <li>HeavyMetallic</li>
+	  <li>Metallic</li>
+    </stuffCategories>
+	<costList>
+		<ComponentSpacer>3</ComponentSpacer>
+		<MagneticMaterial>3</MagneticMaterial>
+		<Microchips>1</Microchips>
+		<Plastic>20</Plastic>
+	</costList>
+    <costStuffCount>75</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnBattery_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+      <texPath>GrandcolumnBattery</texPath>
+	  <maskPath>GrandcolumnBattery_m</maskPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+	  <li Class="CompProperties_Battery">
+				<storedEnergyMax>2000</storedEnergyMax>
+				<efficiency>0.7</efficiency>
+				<transmitsPower>true</transmitsPower>
+			</li>
+			<li Class="CompProperties_Glower">
+				<glowRadius>3</glowRadius>
+				<glowColor>(0,162,255,0)</glowColor>
+			</li>
+			<li Class="CompProperties_Breakdownable"/>
+			<li Class="CompProperties_Stunnable">
+				<useLargeEMPEffecter>true</useLargeEMPEffecter>
+				<affectedDamageDefs>
+					<li>EMP</li>
+				</affectedDamageDefs>
+			</li>
+    </comps>
+	<researchPrerequisites>
+			<li>Electrical_engineering_C2</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Column of Sorrow-->
+
+<ThingDef ParentName="BuildingBase">
+    <defName>GrandcolumnSorrow</defName>
+    <label>Column of Sorrow</label>
+    <description>The names of the dead are carved on the column.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+	  <MeditationFocusStrength>0.20</MeditationFocusStrength>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+	  <buildingTags>
+        <li>RitualFocus</li>
+      </buildingTags>
+    </building>
+	<uiIconPath>GrandcolumnSorrow_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0.0)</drawOffset>
+      <texPath>GrandcolumnSorrow</texPath>
+	  <maskPath>GrandcolumnSorrow_m</maskPath>
+	  <shaderType>CutoutComplex</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+	<comps>
+		<li Class="CompProperties_Styleable" />
+		<li Class="CompProperties_MeditationFocus">
+			<statDef>MeditationFocusStrength</statDef>
+			<focusTypes>
+				<li>Morbid</li>
+			</focusTypes>
+			<offsets>
+				<li Class="FocusStrengthOffset_BuildingDefs">
+					<defs>
+						<GrandcolumnSorrow>0.05</GrandcolumnSorrow>
+					</defs>
+					<radius>13.9</radius>
+					<maxBuildings>3</maxBuildings>
+					<explanationKey>MeditationFocusPerSorrowColumn</explanationKey>
+					<explanationKeyAbstract>MeditationFocusPerSorrowColumnAbstract</explanationKeyAbstract>
+				</li>
+			</offsets>
+		</li>
+		<li Class="CompProperties_Glower">
+			<glowRadius>2</glowRadius>
+			<glowColor>(255, 255, 0, 255)</glowColor>
+		</li>
+	</comps>
+	<researchPrerequisites>
+		<li>Construction_B3</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Сolumn IV-->
+
+<ThingDef ParentName="BuildingBase">
+	<defName>GrandcolumnIV</defName>
+    <label>Сolumn IV</label>
+    <description>A large column for your settlement.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>700</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnIV_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+	  <texPath>GrandcolumnIV</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+	<researchPrerequisites>
+		<li>Construction_B3</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Column(Aquarium I)-->
+
+ <ThingDef ParentName="BuildingBase">
+	<defName>GrandcolumnAquariumI</defName>
+    <label>Column(Aquarium I)</label>
+    <description>Column with built-in aquarium: beautiful and functional, emits pleasant light close to it.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>20</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+	<costList>
+		<ElectronicComponents>2</ElectronicComponents>
+		<Glass>50</Glass>
+		<ComponentIndustrial>6</ComponentIndustrial>
+	</costList>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnAquariumI_ai</uiIconPath>
+	 <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+      <texPath>GrandcolumnAquariumI</texPath>
+	  <maskPath>GrandcolumnAquariumI_m</maskPath>
+	  <shaderType>CutoutComplex</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+	  <li Class="CompProperties_Flickable"/>
+			<li Class="CompProperties_Power">
+			<compClass>CompPowerTrader</compClass>
+			<basePowerConsumption>50</basePowerConsumption>
+			<shortCircuitInRain>false</shortCircuitInRain>
+			<soundPowerOn>Power_OnSmall</soundPowerOn>
+			<soundPowerOff>Power_OffSmall</soundPowerOff>
+		</li>
+		<li Class="CompProperties_Glower">
+				<overlightRadius>5</overlightRadius>
+				<glowRadius>5</glowRadius>
+				<glowColor>(255,210,120,0)</glowColor>
+		</li>
+    </comps>
+	<researchPrerequisites>
+		<li>Art_C1</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Column(Aquarium II)-->
+
+<ThingDef ParentName="BuildingBase">
+	<defName>GrandcolumnAquariumII</defName>
+    <label>Column(Aquarium II)</label>
+    <description>Column with built-in aquarium: beautiful and functional, emits pleasant light close to it.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>20</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+	<costList>
+		<ElectronicComponents>2</ElectronicComponents>
+		<Glass>50</Glass>
+		<ComponentIndustrial>6</ComponentIndustrial>
+	</costList>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnAquariumII_ai</uiIconPath>
+	 <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+      <texPath>GrandcolumnAquariumII</texPath>
+	  <maskPath>GrandcolumnAquariumII_m</maskPath>
+	  <shaderType>CutoutComplex</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+	  <li Class="CompProperties_Flickable"/>
+			<li Class="CompProperties_Power">
+			<compClass>CompPowerTrader</compClass>
+			<basePowerConsumption>50</basePowerConsumption>
+			<shortCircuitInRain>false</shortCircuitInRain>
+			<soundPowerOn>Power_OnSmall</soundPowerOn>
+			<soundPowerOff>Power_OffSmall</soundPowerOff>
+		</li>
+		<li Class="CompProperties_Glower">
+				<overlightRadius>5</overlightRadius>
+				<glowRadius>5</glowRadius>
+				<glowColor>(255,210,120,0)</glowColor>
+		</li>
+    </comps>
+	<researchPrerequisites>
+		<li>Art_C1</li>
+	</researchPrerequisites>
+</ThingDef>
+
+<!--Column(Aquarium III)-->
+
+<ThingDef ParentName="BuildingBase">
+	<defName>GrandcolumnAquariumIII</defName>
+    <label>Column(Aquarium III)</label>
+    <description>Column with built-in aquarium: beautiful and functional, emits pleasant light close to it.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>2000</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>20</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+	<costList>
+		<ElectronicComponents>2</ElectronicComponents>
+		<Glass>50</Glass>
+		<ComponentIndustrial>6</ComponentIndustrial>
+	</costList>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnAquariumIII_ai</uiIconPath>
+	 <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0)</drawOffset>
+      <texPath>GrandcolumnAquariumIII</texPath>
+	  <maskPath>GrandcolumnAquariumIII_m</maskPath>
+	  <shaderType>CutoutComplex</shaderType>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+	  <li Class="CompProperties_Flickable"/>
+			<li Class="CompProperties_Power">
+			<compClass>CompPowerTrader</compClass>
+			<basePowerConsumption>50</basePowerConsumption>
+			<shortCircuitInRain>false</shortCircuitInRain>
+			<soundPowerOn>Power_OnSmall</soundPowerOn>
+			<soundPowerOff>Power_OffSmall</soundPowerOff>
+		</li>
+		<li Class="CompProperties_Glower">
+				<overlightRadius>5</overlightRadius>
+				<glowRadius>5</glowRadius>
+				<glowColor>(255,210,120,0)</glowColor>
+		</li>
+    </comps>
+	<researchPrerequisites>
+		<li>Art_C1</li>
+	</researchPrerequisites>
+  </ThingDef>
+
+<!--Сolumn V-->
+
+<ThingDef ParentName="BuildingBase">
+    <defName>GrandcolumnV</defName>
+    <label>Сolumn V</label>
+    <description>A large column for your settlement.</description>
+    <designationCategory>Structure</designationCategory>
+    <uiOrder>2040</uiOrder>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <passability>Impassable</passability>
+    <fillPercent>1</fillPercent>
+    <pathCost>0</pathCost>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToBuild>750</WorkToBuild>
+      <Mass>200</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>10</Beauty>
+      <StyleDominance MayRequire="Ludeon.RimWorld.Ideology">10</StyleDominance>
+    </statBases>
+    <stuffCategories>
+	  <li>Bricks</li>
+      <li>Stony</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <holdsRoof>true</holdsRoof>
+    <canOverlapZones>false</canOverlapZones>
+    <rotatable>false</rotatable>
+    <specialDisplayRadius>6.9</specialDisplayRadius> 
+    <building>
+      <isInert>true</isInert>
+      <ai_chillDestination>false</ai_chillDestination>
+      <paintable>true</paintable>
+    </building>
+	<uiIconPath>GrandcolumnV_ai</uiIconPath>
+    <graphicData>
+      <drawSize>(5,5)</drawSize>
+      <drawOffset>(0,0,0.0)</drawOffset>
+      <texPath>GrandcolumnV</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.5, 0.3)</volume>
+        <offset>(0,0,-0.23)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+	<researchPrerequisites>
+		<li>Construction_B3</li>
+	</researchPrerequisites>
+</ThingDef>
+
+</Defs>

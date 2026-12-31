@@ -29,10 +29,12 @@
 | Craft Menu for HSK | Вкладка «Производство» с рецептами, папками и заказами станков. Отдельные каталоги одежды, спецодежды, брони и оружия. Поддерживается в HSK Reforged и обновляется вместе со сборкой. |
 | HSK Ponpeco Sci-Fi | Научно-фантастическая мебель, декор, освещение, контейнеры и металлические покрытия. |
 | Neolithic Fortifications HSK | Частоколы, ворота, рвы и колья, доступные после «Фортификации I». |
+| Utility Columns SK · Grand Colums | Функциональные и декоративные колонны в разделе «Архитектор → Конструкции → Колонны». |
 | Better Map Sizes | Выбор размера карты. |
 
 ## Авторы дополнений
 
+- NEPH, Maxim и Pacas — Utility Columns SK. ABAHrAPD — Grand Colums.
 - Ponpeco и Arjuna — HSK Ponpeco Sci-Fi. AobaKuma и Elldar112 — Neolithic Fortifications HSK.
 - Local — оригинальный Craft Menu. HSK Reforged — адаптация и сопровождение.
 

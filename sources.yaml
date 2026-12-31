@@ -240,6 +240,16 @@ mods:
     path: Mods/[custom] Neolithic Fortifications HSK
   - method: local
     activation: required
+    packageId: nephlite.orbitaltradecolumn
+    path: Mods/[custom] Utility Columns SK
+  - method: manual
+    activation: required
+    packageId: abahrapd.hsk.grandcolums
+    path: Mods/[custom] Grand Colums
+    asset: Grand_colum.rar
+    sha256: 956a37414cef199e1d71003aca65c2b7d7b687d649694d0e0c079974d49cbed7
+  - method: local
+    activation: required
     packageId: local.blocksmenucrafting
     path: Mods/[custom] Craft Menu
   - method: manual
