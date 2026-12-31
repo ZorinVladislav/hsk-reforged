@@ -7,4 +7,13 @@
     <li>1.7</li>
   </supportedVersions>
   <description>Unified production catalogue, recipe folders and workbench orders for HSK Reforged.</description>
+  <modDependencies>
+    <li>
+      <packageId>lazyfridaystudio.uirethemed.core</packageId>
+      <displayName>UI Rethemed - Core</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>lazyfridaystudio.uirethemed.core</li>
+  </loadAfter>
 </ModMetaData>

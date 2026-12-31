@@ -53,7 +53,6 @@
   <BM_ExecutionMode>Execution Mode</BM_ExecutionMode>
   <BM_Folder>+ Folder</BM_Folder>
   <BM_FolderWorkbenches>Folder workbenches: “</BM_FolderWorkbenches>
-  <BM_Folder_Alt>Folder “</BM_Folder_Alt>
   <BM_Folders>⚙ Folders</BM_Folders>
   <BM_Footwear>Footwear</BM_Footwear>
   <BM_Forever>Forever</BM_Forever>
@@ -101,7 +100,6 @@
   <BM_PlantPruningSpeed>Plant Pruning Speed</BM_PlantPruningSpeed>
   <BM_ProductMaterials>PRODUCT &amp; MATERIALS</BM_ProductMaterials>
   <BM_Production>Production</BM_Production>
-  <BM_ProductionCatalog>⚒  PRODUCTION CATALOG</BM_ProductionCatalog>
   <BM_ProductionFolderManagement>PRODUCTION FOLDER MANAGEMENT</BM_ProductionFolderManagement>
   <BM_ProductionSettings>PRODUCTION SETTINGS</BM_ProductionSettings>
   <BM_Profession>PROFESSION</BM_Profession>
@@ -164,4 +162,7 @@
   <BM_WorkbenchesSelected>Workbenches selected:</BM_WorkbenchesSelected>
   <BM_Workwear>Workwear</BM_Workwear>
   <BM_WorkwearTools>WORKWEAR &amp; TOOLS</BM_WorkwearTools>
+  <BM_DisplayError>Could not draw Production. Reload it in the UI Rethemed Core settings.</BM_DisplayError>
+  <BM_BenchNotBuilt>(not built on this map)</BM_BenchNotBuilt>
+  <BM_FolderSaved>Folder “{0}” saved.</BM_FolderSaved>
 </LanguageData>

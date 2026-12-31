@@ -53,7 +53,6 @@
   <BM_ExecutionMode>Режим выполнения</BM_ExecutionMode>
   <BM_Folder>+ Папка</BM_Folder>
   <BM_FolderWorkbenches>Станки папки «</BM_FolderWorkbenches>
-  <BM_Folder_Alt>Папка «</BM_Folder_Alt>
   <BM_Folders>⚙ Папки</BM_Folders>
   <BM_Footwear>Обувь</BM_Footwear>
   <BM_Forever>Постоянно</BM_Forever>
@@ -101,7 +100,6 @@
   <BM_PlantPruningSpeed>Скорость обрезки растений</BM_PlantPruningSpeed>
   <BM_ProductMaterials>ПРЕДМЕТ И МАТЕРИАЛЫ</BM_ProductMaterials>
   <BM_Production>Производство</BM_Production>
-  <BM_ProductionCatalog>⚒  КАТАЛОГ ПРОИЗВОДСТВА</BM_ProductionCatalog>
   <BM_ProductionFolderManagement>УПРАВЛЕНИЕ ПАПКАМИ</BM_ProductionFolderManagement>
   <BM_ProductionSettings>НАСТРОЙКИ ПРОИЗВОДСТВА</BM_ProductionSettings>
   <BM_Profession>ПРОФЕССИЯ</BM_Profession>
@@ -164,4 +162,7 @@
   <BM_WorkbenchesSelected>Выбрано станков:</BM_WorkbenchesSelected>
   <BM_Workwear>Спецодежда</BM_Workwear>
   <BM_WorkwearTools>СПЕЦОДЕЖДА И ИНСТРУМЕНТЫ</BM_WorkwearTools>
+  <BM_DisplayError>Не удалось открыть «Производство». Раздел можно перезагрузить в настройках UI Rethemed Core.</BM_DisplayError>
+  <BM_BenchNotBuilt>(на этой карте не построен)</BM_BenchNotBuilt>
+  <BM_FolderSaved>Папка «{0}» сохранена.</BM_FolderSaved>
 </LanguageData>

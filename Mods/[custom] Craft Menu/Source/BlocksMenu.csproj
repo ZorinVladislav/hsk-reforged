@@ -10,5 +10,9 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" PrivateAssets="all" ExcludeAssets="runtime" />
+    <Reference Include="UIRethemedCore">
+      <HintPath>../../[custom] LFS UI Rethemed - Core/Versions/1.7/Assemblies/UIRethemedCore.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 </Project>

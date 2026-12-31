@@ -3,7 +3,9 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Reflection;
 using RimWorld;
+using UIRethemed.Core;
 using UnityEngine;
+using static BlocksMenu.CraftMenuTheme;
 using Verse;
 
 namespace BlocksMenu
@@ -14,11 +16,6 @@ namespace BlocksMenu
     /// </summary>
     internal static class ArmorWeaponCatalog
     {
-        private static readonly Color Panel = new Color(0.105f, 0.095f, 0.080f, 0.99f);
-        private static readonly Color Raised = new Color(0.155f, 0.137f, 0.108f, 0.99f);
-        private static readonly Color Border = new Color(0.38f, 0.315f, 0.205f, 0.96f);
-        private static readonly Color Accent = new Color(0.88f, 0.66f, 0.30f, 1f);
-        private static readonly Color AccentSoft = new Color(0.43f, 0.29f, 0.12f, 0.62f);
 
         private static string armorGroup = "Все";
         private static ThingDef selectedArmor;
@@ -47,7 +44,9 @@ namespace BlocksMenu
             if (selectedArmor == null || !items.Contains(selectedArmor))
                 selectedArmor = items.Count > 0 ? items[0] : null;
             DrawThreeColumns(rect, out Rect left, out Rect center, out Rect details);
-            DrawPanel(left); DrawPanel(center); DrawPanel(details);
+            DrawPanel(left, PanelFill);
+            DrawPanel(center, PanelFill);
+            DrawPanel(details, PanelFill);
             DrawArmorGroups(left);
             DrawItemCards(center, items, ref armorScroll, selectedArmor, delegate(ThingDef item) { selectedArmor = item; }, "BM_ArmorCatalog".Translate().ToString());
             DrawArmorDetails(details, selectedArmor, produce);
@@ -59,7 +58,9 @@ namespace BlocksMenu
             if (selectedWeapon == null || !items.Contains(selectedWeapon))
                 selectedWeapon = items.Count > 0 ? items[0] : null;
             DrawThreeColumns(rect, out Rect left, out Rect center, out Rect details);
-            DrawPanel(left); DrawPanel(center); DrawPanel(details);
+            DrawPanel(left, PanelFill);
+            DrawPanel(center, PanelFill);
+            DrawPanel(details, PanelFill);
             DrawWeaponGroups(left);
             DrawItemCards(center, items, ref weaponScroll, selectedWeapon, delegate(ThingDef item) { selectedWeapon = item; }, "BM_WeaponCatalog".Translate().ToString());
             DrawWeaponDetails(details, selectedWeapon, produce);
@@ -78,7 +79,7 @@ namespace BlocksMenu
 
         private static void DrawArmorGroups(Rect rect)
         {
-            DrawHeading(new Rect(rect.x + 10f, rect.y + 8f, rect.width - 20f, 28f), "BM_BodyParts".Translate().ToString());
+            DrawSectionHeading(new Rect(rect.x + 10f, rect.y + 8f, rect.width - 20f, 28f), "BM_BodyParts".Translate().ToString());
             List<string> groups = GetArmorGroups();
             Rect list = new Rect(rect.x + 5f, rect.y + 42f, rect.width - 10f, rect.height - 46f);
             Rect view = new Rect(0f, 0f, list.width - 16f, Mathf.Max(list.height, groups.Count * 40f));
@@ -88,8 +89,7 @@ namespace BlocksMenu
             {
                 string group = groups[i];
                 Rect row = new Rect(2f, y, view.width - 4f, 36f);
-                if (armorGroup == group) Widgets.DrawBoxSolid(row, AccentSoft);
-                if (Widgets.ButtonText(row, GroupLabel(group)))
+                if (ActionButton(row, GroupLabel(group), selected: armorGroup == group))
                 {
                     armorGroup = group;
                     armorScroll = Vector2.zero;
@@ -120,15 +120,14 @@ namespace BlocksMenu
 
         private static void DrawWeaponGroups(Rect rect)
         {
-            DrawHeading(new Rect(rect.x + 10f, rect.y + 8f, rect.width - 20f, 28f), "BM_WeaponType".Translate().ToString());
+            DrawSectionHeading(new Rect(rect.x + 10f, rect.y + 8f, rect.width - 20f, 28f), "BM_WeaponType".Translate().ToString());
             string[] groups = { "Ближний бой", "Дальний бой", "Турели" };
             float y = rect.y + 42f;
             for (int i = 0; i < groups.Length; i++)
             {
                 string group = groups[i];
                 Rect row = new Rect(rect.x + 7f, y, rect.width - 14f, 40f);
-                if (weaponGroup == group) Widgets.DrawBoxSolid(row, AccentSoft);
-                if (Widgets.ButtonText(row, GroupLabel(group)))
+                if (ActionButton(row, GroupLabel(group), selected: weaponGroup == group))
                 {
                     weaponGroup = group;
                     weaponScroll = Vector2.zero;
@@ -146,7 +145,7 @@ namespace BlocksMenu
         private static void DrawItemCards(Rect rect, List<ThingDef> items, ref Vector2 scroll, ThingDef selected,
             Action<ThingDef> select, string heading)
         {
-            DrawHeading(new Rect(rect.x + 10f, rect.y + 7f, rect.width - 20f, 24f), heading + "  ·  " + items.Count);
+            DrawSectionHeading(new Rect(rect.x + 10f, rect.y + 7f, rect.width - 20f, 24f), heading + "  ·  " + items.Count);
             const float cardGap = 7f;
             int columns = rect.width < 410f ? 2 : rect.width < 650f ? 3 : 4;
             float cardWidth = (rect.width - 16f - cardGap * (columns - 1)) / columns;
@@ -170,11 +169,7 @@ namespace BlocksMenu
                     ThingDef item = items[index];
                     Rect card = new Rect(5f + col * (cardWidth + cardGap), 4f + row * (cardHeight + cardGap), cardWidth, cardHeight);
                     bool active = selected == item;
-                    Widgets.DrawBoxSolid(card, active ? new Color(0.20f, 0.15f, 0.08f, 0.98f) : Raised);
-                    Color old = GUI.color;
-                    GUI.color = active ? Accent : Border;
-                    Widgets.DrawBox(card, 1);
-                    GUI.color = old;
+                    DrawCard(card, active);
                     float iconSize = Mathf.Min(card.width * 0.55f, card.height * 0.36f);
                     Widgets.ThingIcon(new Rect(card.center.x - iconSize / 2f, card.y + 8f, iconSize, iconSize), item);
                     Text.Anchor = TextAnchor.MiddleCenter;
@@ -196,7 +191,7 @@ namespace BlocksMenu
                 return;
             }
             float y = DrawItemHeader(rect, item, item.apparel != null && IsShield(item) ? "BM_Shield".Translate().ToString() : "BM_ProtectiveGear".Translate().ToString());
-            DrawHeading(new Rect(rect.x + 12f, y, rect.width - 24f, 23f), "BM_CoveredBodyParts".Translate().ToString());
+            DrawSectionHeading(new Rect(rect.x + 12f, y, rect.width - 24f, 23f), "BM_CoveredBodyParts".Translate().ToString());
             y += 26f;
             List<string> covered = GetCoveredBodyGroups(item);
             if (covered.Count == 0)
@@ -205,7 +200,7 @@ namespace BlocksMenu
                 for (int i = 0; i < covered.Count && y + 22f < rect.yMax - 100f; i++, y += 22f)
                     Widgets.Label(new Rect(rect.x + 16f, y, rect.width - 32f, 21f), "• " + covered[i]);
             y += 6f;
-            DrawHeading(new Rect(rect.x + 12f, y, rect.width - 24f, 23f), "BM_ProtectionStats".Translate().ToString());
+            DrawSectionHeading(new Rect(rect.x + 12f, y, rect.width - 24f, 23f), "BM_ProtectionStats".Translate().ToString());
             y += 26f;
             DrawRelevantStats(rect, item, ref y, true);
             if (item.BaseMass > 0f)
@@ -221,7 +216,7 @@ namespace BlocksMenu
                 return;
             }
             float y = DrawItemHeader(rect, item, GroupLabel(weaponGroup));
-            DrawHeading(new Rect(rect.x + 12f, y, rect.width - 24f, 23f), weaponGroup == "Турели" ? "BM_TurretStats".Translate().ToString() : "BM_CombatStats".Translate().ToString());
+            DrawSectionHeading(new Rect(rect.x + 12f, y, rect.width - 24f, 23f), weaponGroup == "Турели" ? "BM_TurretStats".Translate().ToString() : "BM_CombatStats".Translate().ToString());
             y += 27f;
             DrawRelevantStats(rect, item, ref y, false);
             if (item.BaseMass > 0f)
@@ -268,7 +263,7 @@ namespace BlocksMenu
         private static void DrawProduceButton(Rect rect, ThingDef item, Action<ThingDef> produce)
         {
             Rect button = new Rect(rect.x + 12f, rect.yMax - 58f, rect.width - 24f, 42f);
-            if (Widgets.ButtonText(button, "BM_Craft".Translate().ToString()) && produce != null) produce(item);
+            if (ActionButton(button, "BM_Craft".Translate(), primary: true) && produce != null) produce(item);
         }
 
         private static void EnsureArmorCache()
@@ -527,21 +522,5 @@ namespace BlocksMenu
             items.Sort(delegate(ThingDef a, ThingDef b) { return string.Compare(a.LabelCap.ToString(), b.LabelCap.ToString(), StringComparison.CurrentCultureIgnoreCase); });
         }
 
-        private static void DrawPanel(Rect rect)
-        {
-            Widgets.DrawBoxSolid(rect, Panel);
-            Color old = GUI.color;
-            GUI.color = Border;
-            Widgets.DrawBox(rect, 1);
-            GUI.color = old;
-        }
-
-        private static void DrawHeading(Rect rect, string text)
-        {
-            Color old = GUI.color;
-            GUI.color = Accent;
-            Widgets.Label(rect, text);
-            GUI.color = old;
-        }
     }
 }

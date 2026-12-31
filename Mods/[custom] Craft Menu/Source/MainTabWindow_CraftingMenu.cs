@@ -4,8 +4,10 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using RimWorld;
+using UIRethemed.Core;
 using UnityEngine;
 using Verse;
+using static BlocksMenu.CraftMenuTheme;
 
 namespace BlocksMenu
 {
@@ -15,17 +17,6 @@ namespace BlocksMenu
         // intentionally not user-editable folder names and are never serialized.
         private const string SpecialWearFolderKey = "__BlocksMenu_SpecialWear";
         private const string ClothingFolderKey = "__BlocksMenu_Clothing";
-
-        // BlocksMenu visual theme: graphite, worn bronze and restrained amber.
-        // These values affect drawing only; production and Bill logic remain untouched.
-        private static readonly Color DashboardBackground = new Color(0.055f, 0.050f, 0.043f, 0.99f);
-        private static readonly Color DashboardPanel = new Color(0.105f, 0.095f, 0.080f, 0.99f);
-        private static readonly Color DashboardPanelRaised = new Color(0.155f, 0.137f, 0.108f, 0.99f);
-        private static readonly Color DashboardBorder = new Color(0.38f, 0.315f, 0.205f, 0.96f);
-        private static readonly Color DashboardAccent = new Color(0.88f, 0.66f, 0.30f, 1f);
-        private static readonly Color DashboardAccentSoft = new Color(0.43f, 0.29f, 0.12f, 0.62f);
-        private static readonly Color DashboardGreen = new Color(0.42f, 0.76f, 0.38f, 1f);
-        private static readonly Color DashboardPaused = new Color(0.62f, 0.16f, 0.12f, 0.42f);
 
         private string currentFolder = string.Empty; // пустая строка = «Все»
         private string activeMainCategory = "Production";
@@ -81,44 +72,43 @@ namespace BlocksMenu
         public override Vector2 RequestedTabSize =>
             new Vector2(Mathf.Min(1260f, UI.screenWidth), Mathf.Min(700f, UI.screenHeight - 80f));
 
+        private const string UiPart = "Craft Menu";
+        private static readonly string[] CategoryIds = { "Production", "Workwear", "Clothing", "Armor", "Weapons" };
+        private static readonly string[] CategoryGlyphs = { "factory", "wrench", "t-shirt", "shield", "sword" };
+
         public override void DoWindowContents(Rect inRect)
         {
-            const float gap = 8f;
-            const float headerHeight = 66f;
-            const float folderHeight = 64f;
-            DrawPanel(inRect, DashboardBackground);
-            Rect header = new Rect(inRect.x, inRect.y, inRect.width, headerHeight);
-            DrawPanel(header, DashboardPanelRaised);
-            Widgets.DrawBoxSolid(new Rect(header.x, header.y, 5f, header.height), DashboardAccent);
+            Failsafe.Label(UiPart, "BM_Production");
+            Failsafe.Run(UiPart, () => DrawTab(inRect));
+            if (Failsafe.Failed(UiPart))
+                CoreWidgets.Empty(inRect, "BM_DisplayError".Translate());
+        }
 
-            Color oldHeaderColor = GUI.color;
-            Text.Font = GameFont.Medium;
-            GUI.color = new Color(0.96f, 0.88f, 0.72f, 1f);
-            Widgets.Label(new Rect(header.x + 16f, header.y + 5f, 260f, 31f), "BM_ProductionCatalog".Translate().ToString());
-            Text.Font = GameFont.Small;
-            GUI.color = DashboardAccent;
-            Widgets.Label(new Rect(header.x + 18f, header.y + 34f, 250f, 23f), CraftMenuLabels.Get(activeMainCategory));
-            Text.Font = GameFont.Small;
-            GUI.color = oldHeaderColor;
+        private void DrawTab(Rect inRect)
+        {
+            Rect page = CoreWidgets.Tabs(inRect, "HSKReforged_CraftMenuTabs",
+                CategoryIds.Select(CraftMenuLabels.Get).ToArray(),
+                CategoryGlyphs.Select(CoreWidgets.Icon).ToArray(),
+                Array.IndexOf(CategoryIds, activeMainCategory), out int picked);
+            if (picked >= 0)
+                activeMainCategory = CategoryIds[picked];
 
-            DrawMainCategoryTabs(header);
-
-            if (activeMainCategory != "Production")
+            switch (activeMainCategory)
             {
-                Rect specialRect = new Rect(inRect.x, header.yMax + gap, inRect.width,
-                    Mathf.Max(220f, inRect.yMax - header.yMax - gap));
-                switch (activeMainCategory)
-                {
-                    case "Workwear": DrawSpecialWorkwearPage(specialRect); break;
-                    case "Clothing": DrawClothingPage(specialRect); break;
-                    case "Armor": ArmorWeaponCatalog.DrawArmor(specialRect, OpenProductionForItem); break;
-                    case "Weapons": ArmorWeaponCatalog.DrawWeapons(specialRect, OpenProductionForItem); break;
-                }
-                return;
+                case "Workwear": DrawSpecialWorkwearPage(page); break;
+                case "Clothing": DrawClothingPage(page); break;
+                case "Armor": ArmorWeaponCatalog.DrawArmor(page, OpenProductionForItem); break;
+                case "Weapons": ArmorWeaponCatalog.DrawWeapons(page, OpenProductionForItem); break;
+                default: DrawProductionPage(page); break;
             }
+        }
 
-            Rect foldersRect = new Rect(inRect.x, header.yMax + gap, inRect.width, folderHeight);
-            DrawPanel(foldersRect, DashboardPanel);
+        private void DrawProductionPage(Rect inRect)
+        {
+            const float gap = 8f;
+            const float folderHeight = 64f;
+            Rect foldersRect = new Rect(inRect.x, inRect.y, inRect.width, folderHeight);
+            DrawPanel(foldersRect, PanelFill);
             DrawFolderBar(foldersRect);
 
             float workspaceY = foldersRect.yMax + gap;
@@ -128,47 +118,8 @@ namespace BlocksMenu
             Rect queueRect = new Rect(inRect.x, workspaceY, columnWidth, workspaceHeight);
             Rect recipeRect = new Rect(queueRect.xMax + columnGap, workspaceY, columnWidth, workspaceHeight);
 
-            // Classic RimWorld-style split workspace: active bills on the left, recipe rows on the right.
-            DrawPanel(queueRect, DashboardPanel);
             DrawProductionQueue(queueRect);
-
-            DrawPanel(recipeRect, DashboardPanel);
-            Rect searchRect = new Rect(recipeRect.x + 7f, recipeRect.y + 27f, recipeRect.width - 14f, 27f);
-            Widgets.Label(new Rect(searchRect.x + 2f, searchRect.y, 48f, searchRect.height), "BM_Search".Translate().ToString());
-            searchText = Widgets.TextField(new Rect(searchRect.x + 51f, searchRect.y + 1f, searchRect.width - 53f, searchRect.height - 2f), searchText ?? string.Empty);
-            DrawRecipeList(new Rect(recipeRect.x, searchRect.yMax + 2f, recipeRect.width, recipeRect.height - (searchRect.yMax - recipeRect.y) - 2f));
-        }
-
-        private void DrawMainCategoryTabs(Rect rect)
-        {
-            string[] labels = { "Production", "Workwear", "Clothing", "Armor", "Weapons" };
-            float gap = 5f;
-            float left = rect.x + Mathf.Max(220f, rect.width * 0.23f);
-            float available = rect.xMax - left - 10f;
-            float width = (available - gap * (labels.Length - 1)) / labels.Length;
-            for (int i = 0; i < labels.Length; i++)
-            {
-                Rect button = new Rect(left + i * (width + gap), rect.y + 8f, width, rect.height - 16f);
-                bool active = activeMainCategory == labels[i];
-                Color old = GUI.color;
-                Widgets.DrawBoxSolid(button, active
-                    ? new Color(0.34f, 0.235f, 0.115f, 0.98f)
-                    : new Color(0.075f, 0.068f, 0.057f, 0.96f));
-                GUI.color = active ? DashboardAccent : new Color(0.30f, 0.27f, 0.22f, 1f);
-                Widgets.DrawBox(button, 1);
-                GUI.color = active ? new Color(1f, 0.86f, 0.62f, 1f) : new Color(0.82f, 0.78f, 0.70f, 1f);
-                Text.Anchor = TextAnchor.MiddleCenter;
-                Text.Font = GameFont.Small;
-                if (Widgets.ButtonText(button, CraftMenuLabels.Get(labels[i])))
-                {
-                    activeMainCategory = labels[i];
-                    if (activeMainCategory == "Workwear" && selectedWorkwearItem == null)
-                        selectedWorkwearItem = GetWorkwearItems().Count > 0 ? GetWorkwearItems()[0] : null;
-                }
-                Text.Font = GameFont.Small;
-                Text.Anchor = TextAnchor.UpperLeft;
-                GUI.color = old;
-            }
+            DrawRecipeList(recipeRect);
         }
 
         private void DrawSpecialWorkwearPage(Rect rect)
@@ -185,9 +136,9 @@ namespace BlocksMenu
             Rect left = new Rect(rect.x, rect.y, leftWidth, rect.height);
             Rect center = new Rect(left.xMax + gap, rect.y, centerWidth, rect.height);
             Rect details = new Rect(center.xMax + gap, rect.y, detailsWidth, rect.height);
-            DrawPanel(left, DashboardPanel);
-            DrawPanel(center, DashboardPanel);
-            DrawPanel(details, DashboardPanel);
+            DrawPanel(left, PanelFill);
+            DrawPanel(center, PanelFill);
+            DrawPanel(details, PanelFill);
             DrawProfessionList(left);
             DrawWorkwearCards(center);
             DrawWorkwearDetails(details);
@@ -214,9 +165,9 @@ namespace BlocksMenu
             Rect left = new Rect(rect.x, rect.y, leftWidth, rect.height);
             Rect center = new Rect(left.xMax + gap, rect.y, centerWidth, rect.height);
             Rect details = new Rect(center.xMax + gap, rect.y, detailsWidth, rect.height);
-            DrawPanel(left, DashboardPanel);
-            DrawPanel(center, DashboardPanel);
-            DrawPanel(details, DashboardPanel);
+            DrawPanel(left, PanelFill);
+            DrawPanel(center, PanelFill);
+            DrawPanel(details, PanelFill);
             DrawClothingGroupList(left);
             DrawClothingCatalog(center);
             DrawClothingDetails(details);
@@ -230,8 +181,7 @@ namespace BlocksMenu
             {
                 string group = ClothingGroups[i];
                 Rect row = new Rect(rect.x + 7f, y, rect.width - 14f, 38f);
-                if (selectedClothingGroup == group) Widgets.DrawBoxSolid(row, DashboardAccentSoft);
-                if (Widgets.ButtonText(row, CraftMenuLabels.Get(group)))
+                if (ActionButton(row, CraftMenuLabels.Get(group), selected: selectedClothingGroup == group))
                 {
                     selectedClothingGroup = group;
                     clothingScrollPosition = Vector2.zero;
@@ -257,12 +207,8 @@ namespace BlocksMenu
             {
                 Rect filter = new Rect(x + i * (buttonWidth + gap), y, buttonWidth, 42f);
                 bool active = selectedClothingFilter == ClothingFilterIds[i];
-                if (active) Widgets.DrawBoxSolid(filter, DashboardAccentSoft);
                 Color old = GUI.color;
-                GUI.color = active ? new Color(1f, 0.76f, 0.30f, 1f) : Color.white;
-                Widgets.DrawBox(filter, 1);
-                Text.Anchor = TextAnchor.MiddleCenter;
-                if (Widgets.ButtonText(filter, ClothingFilterLabels[i]))
+                if (ActionButton(filter, ClothingFilterLabels[i], selected: active))
                 {
                     selectedClothingFilter = ClothingFilterIds[i];
                     clothingScrollPosition = Vector2.zero;
@@ -297,11 +243,7 @@ namespace BlocksMenu
                     ThingDef item = items[index];
                     Rect card = new Rect(5f + col * (cardWidth + cardGap), 4f + row * (cardHeight + cardGap), cardWidth, cardHeight);
                     bool active = selectedClothingItem == item;
-                    Widgets.DrawBoxSolid(card, active ? new Color(0.20f, 0.15f, 0.08f, 0.98f) : DashboardPanelRaised);
-                    Color old = GUI.color;
-                    GUI.color = active ? new Color(1f, 0.72f, 0.22f, 1f) : DashboardBorder;
-                    Widgets.DrawBox(card, 1);
-                    GUI.color = old;
+                    DrawCard(card, active);
                     float iconSize = Mathf.Min(card.width * 0.52f, card.height * 0.32f);
                     Widgets.ThingIcon(new Rect(card.center.x - iconSize / 2f, card.y + 5f, iconSize, iconSize), item);
                     Text.Anchor = TextAnchor.MiddleCenter;
@@ -314,11 +256,11 @@ namespace BlocksMenu
                         string statLabel = statIndex == 0 ? "BM_Weight".Translate().ToString() : statIndex == 1 ? "BM_Bulk".Translate().ToString() : statIndex == 2 ? "BM_Movement".Translate().ToString() : "BM_Work".Translate().ToString();
                         Rect statRow = new Rect(card.x + 8f, statY + statIndex * 16f, card.width - 16f, 15f);
                         Color statColor = GUI.color;
-                        GUI.color = new Color(0.72f, 0.69f, 0.62f, 1f);
+                        GUI.color = Theme.TextDim;
                         Widgets.Label(new Rect(statRow.x, statRow.y, statRow.width * 0.55f, statRow.height), statLabel);
                         if (TryGetClothingStat(item, ClothingFilterIds[statIndex], out statValue))
                         {
-                            GUI.color = statValue > 0f ? DashboardGreen : statValue < 0f ? new Color(0.88f, 0.32f, 0.24f, 1f) : new Color(0.72f, 0.69f, 0.62f, 1f);
+                            GUI.color = statValue > 0f ? Theme.TextGreen : statValue < 0f ? Theme.TextRed : Theme.TextDim;
                             Text.Anchor = TextAnchor.MiddleRight;
                             Widgets.Label(new Rect(statRow.x + statRow.width * 0.48f, statRow.y, statRow.width * 0.52f, statRow.height), FormatEquipmentStatValue(ClothingFilterIds[statIndex], statValue));
                             Text.Anchor = TextAnchor.UpperLeft;
@@ -356,9 +298,9 @@ namespace BlocksMenu
                     Rect statRow = new Rect(rect.x + 14f, y, rect.width - 28f, 24f);
                     Widgets.Label(new Rect(statRow.x, statRow.y, statRow.width * 0.70f, statRow.height), ClothingFilterLabels[i]);
                     Color oldStatColor = GUI.color;
-                    GUI.color = value > 0f ? DashboardGreen : value < 0f
-                        ? new Color(0.90f, 0.34f, 0.25f, 1f)
-                        : new Color(0.78f, 0.75f, 0.68f, 1f);
+                    GUI.color = value > 0f ? Theme.TextGreen : value < 0f
+                        ? Theme.TextRed
+                        : Theme.TextDim;
                     Text.Anchor = TextAnchor.MiddleRight;
                     Widgets.Label(new Rect(statRow.x + statRow.width * 0.70f, statRow.y, statRow.width * 0.30f, statRow.height),
                         FormatEquipmentStatValue(ClothingFilterIds[i], value));
@@ -371,7 +313,7 @@ namespace BlocksMenu
             if (item.BaseMass > 0f)
                 Widgets.Label(new Rect(rect.x + 14f, y, rect.width - 28f, 22f), "BM_ItemWeight".Translate().ToString() + " " + item.BaseMass.ToString("0.##") + " " + "BM_Kg".Translate().ToString());
             float buttonY = rect.yMax - 58f;
-            if (Widgets.ButtonText(new Rect(rect.x + 12f, buttonY, rect.width - 24f, 42f), "BM_Craft".Translate().ToString()))
+            if (ActionButton(new Rect(rect.x + 12f, buttonY, rect.width - 24f, 42f), "BM_Craft".Translate().ToString()))
                 OpenProductionForItem(item);
         }
 
@@ -487,8 +429,7 @@ namespace BlocksMenu
                 string profession = ProfessionNames[i];
                 Rect row = new Rect(rect.x + 7f, y, rect.width - 14f, 38f);
                 bool active = selectedProfession == profession;
-                if (active) Widgets.DrawBoxSolid(row, DashboardAccentSoft);
-                if (Widgets.ButtonText(row, CraftMenuLabels.Get(profession)))
+                if (ActionButton(row, CraftMenuLabels.Get(profession), selected: active))
                 {
                     selectedProfession = profession;
                     workwearScrollPosition = Vector2.zero;
@@ -539,11 +480,7 @@ namespace BlocksMenu
                     ThingDef item = items[index];
                     Rect card = new Rect(5f + col * (cardWidth + gap), 4f + row * (cardHeight + gap), cardWidth, cardHeight);
                     bool active = selectedWorkwearItem == item;
-                    Widgets.DrawBoxSolid(card, active ? new Color(0.20f, 0.15f, 0.08f, 0.98f) : DashboardPanelRaised);
-                    Color old = GUI.color;
-                    GUI.color = active ? new Color(1f, 0.72f, 0.22f, 1f) : DashboardBorder;
-                    Widgets.DrawBox(card, 1);
-                    GUI.color = old;
+                    DrawCard(card, active);
                     float iconSize = Mathf.Min(card.width * 0.58f, card.height * 0.52f);
                     Widgets.ThingIcon(new Rect(card.center.x - iconSize / 2f, card.y + 7f, iconSize, iconSize), item);
                     Text.Anchor = TextAnchor.MiddleCenter;
@@ -623,7 +560,7 @@ namespace BlocksMenu
             if (item.apparel != null)
                 Widgets.Label(new Rect(rect.x + 14f, y, rect.width - 28f, 22f), "BM_ApparelLayerClothing".Translate().ToString());
             float buttonY = rect.yMax - 58f;
-            if (Widgets.ButtonText(new Rect(rect.x + 12f, buttonY, rect.width - 24f, 42f), "BM_Craft".Translate().ToString()))
+            if (ActionButton(new Rect(rect.x + 12f, buttonY, rect.width - 24f, 42f), "BM_Craft".Translate().ToString()))
                 OpenProductionForItem(item);
         }
 
@@ -915,23 +852,6 @@ namespace BlocksMenu
             return text.ToString();
         }
 
-        private static void DrawPanel(Rect rect, Color fill)
-        {
-            Widgets.DrawBoxSolid(rect, fill);
-            Color previous = GUI.color;
-            GUI.color = DashboardBorder;
-            Widgets.DrawBox(rect, 1);
-            GUI.color = previous;
-        }
-
-        private static void DrawSectionHeading(Rect rect, string label)
-        {
-            Color previous = GUI.color;
-            GUI.color = DashboardAccent;
-            Widgets.Label(rect, label);
-            GUI.color = previous;
-        }
-
         private void DrawFolderBar(Rect container)
         {
             GameComponent_BlocksMenuQueue component = Current.Game.GetComponent<GameComponent_BlocksMenuQueue>();
@@ -941,8 +861,7 @@ namespace BlocksMenu
             float y = container.y + 5f;
             float rightLimit = container.xMax - 226f;
             Rect allRect = new Rect(x, y, 104f, buttonHeight);
-            if (string.IsNullOrEmpty(currentFolder)) Widgets.DrawBoxSolid(allRect, DashboardAccentSoft);
-            if (Widgets.ButtonText(allRect, "BM_AllRecipes".Translate().ToString())) { currentFolder = string.Empty; showHiddenRecipes = false; cachedRecipesTick = -1; }
+            if (ActionButton(allRect, "BM_AllRecipes".Translate(), selected: string.IsNullOrEmpty(currentFolder))) { currentFolder = string.Empty; showHiddenRecipes = false; cachedRecipesTick = -1; }
             x = allRect.xMax + gap;
 
             // These two folders are live views of the existing top-level catalog tabs.
@@ -965,12 +884,11 @@ namespace BlocksMenu
                     if (y + buttonHeight > container.yMax - 3f) break;
                     Rect folderRect = new Rect(x, y, width, buttonHeight);
                     Rect editRect = new Rect(folderRect.xMax + 3f, y, editWidth, buttonHeight);
-                    if (currentFolder == folder) Widgets.DrawBoxSolid(folderRect, DashboardAccentSoft);
                     List<string> configuredBenches = component.GetFolderBenchDefs(folder);
                     string tabLabel = folder + (configuredBenches.Count > 0 ? " · " + configuredBenches.Count : string.Empty);
-                    if (Widgets.ButtonText(folderRect, tabLabel)) { currentFolder = folder; showHiddenRecipes = false; cachedRecipesTick = -1; }
+                    if (ActionButton(folderRect, tabLabel, selected: currentFolder == folder)) { currentFolder = folder; showHiddenRecipes = false; cachedRecipesTick = -1; }
                     TooltipHandler.TipRegion(folderRect, GetFolderBenchTooltip(folder, configuredBenches));
-                    if (Widgets.ButtonText(editRect, "✎"))
+                    if (ActionButton(editRect, "✎"))
                         Find.WindowStack.Add(new Dialog_BlocksMenuFolderEditor(component, folder));
                     TooltipHandler.TipRegion(editRect, "BM_EditFolderNameWorkbenchesAndRecipes".Translate().ToString());
                     if (Event.current.type == EventType.ContextClick && folderRect.Contains(Event.current.mousePosition))
@@ -982,11 +900,11 @@ namespace BlocksMenu
                 }
             }
             Rect manageRect = new Rect(container.xMax - 222f, container.y + 5f, 104f, buttonHeight);
-            if (Widgets.ButtonText(manageRect, "BM_Folders".Translate().ToString()) && component != null)
+            if (ActionButton(manageRect, "BM_Folders".Translate().ToString()) && component != null)
                 Find.WindowStack.Add(new Dialog_BlocksMenuFolderManager(component));
             TooltipHandler.TipRegion(manageRect, "BM_OpenTheFolderManager".Translate().ToString());
             Rect addRect = new Rect(container.xMax - 112f, container.y + 5f, 106f, buttonHeight);
-            if (Widgets.ButtonText(addRect, "BM_Folder".Translate().ToString()) && component != null)
+            if (ActionButton(addRect, "BM_Folder".Translate().ToString()) && component != null)
                 Find.WindowStack.Add(new Dialog_BlocksMenuFolderEditor(component, null));
             TooltipHandler.TipRegion(addRect, "BM_CreateAndConfigureACustomFolder".Translate().ToString());
         }
@@ -1000,8 +918,7 @@ namespace BlocksMenu
             if (x + width > rightLimit) { x = container.x + 6f; y += buttonHeight + gap; }
             if (y + buttonHeight > container.yMax - 3f) return;
             Rect button = new Rect(x, y, width, buttonHeight);
-            if (currentFolder == key) Widgets.DrawBoxSolid(button, DashboardAccentSoft);
-            if (Widgets.ButtonText(button, label))
+            if (ActionButton(button, label, selected: currentFolder == key))
             {
                 activeMainCategory = "Production";
                 currentFolder = key;
@@ -1112,21 +1029,26 @@ namespace BlocksMenu
 
         private void DrawRecipeList(Rect rect)
         {
-            DrawSectionHeading(new Rect(rect.x + 8f, rect.y + 2f, rect.width - 150f, 22f),
-                showHiddenRecipes ? "BM_HiddenRecipes".Translate().ToString() : "BM_Recipes".Translate().ToString());
-            Rect eyeRect = new Rect(rect.xMax - 34f, rect.y + 1f, 26f, 24f);
+            Rect content = CoreWidgets.Panel(rect,
+                (showHiddenRecipes ? "BM_HiddenRecipes" : "BM_Recipes").Translate(), CoreWidgets.Icon("clipboard-text"),
+                out Rect titleBar, tools: 44f);
+            Rect eyeRect = new Rect(titleBar.xMax - 38f, titleBar.y + 3f, 30f, 23f);
             bool canUseFolderVisibility = !string.IsNullOrEmpty(currentFolder);
-            GUI.color = canUseFolderVisibility ? Color.white : Color.gray;
-            if (Widgets.ButtonText(eyeRect, showHiddenRecipes ? "◉" : "◎") && canUseFolderVisibility)
+            string visibilityTip = (canUseFolderVisibility
+                ? showHiddenRecipes ? "BM_ShowVisibleRecipes" : "BM_ShowHiddenRecipesInThisFolder"
+                : "BM_HidingIsUnavailableInTheAllFolder").Translate();
+            if (CoreWidgets.Button(eyeRect, string.Empty, CoreWidgets.Icon(showHiddenRecipes ? "eye-slash" : "eye"),
+                Theme.HighlightBlue, enabled: canUseFolderVisibility, tip: visibilityTip, on: showHiddenRecipes))
             {
                 showHiddenRecipes = !showHiddenRecipes;
                 cachedRecipesTick = -1;
                 recipeScrollPosition = Vector2.zero;
             }
-            GUI.color = Color.white;
-            TooltipHandler.TipRegion(eyeRect, canUseFolderVisibility ? (showHiddenRecipes ? "BM_ShowVisibleRecipes".Translate().ToString() : "BM_ShowHiddenRecipesInThisFolder".Translate().ToString()) : "BM_HidingIsUnavailableInTheAllFolder".Translate().ToString());
 
-            Rect listRect = new Rect(rect.x, rect.y + 26f, rect.width, rect.height - 26f);
+            Rect searchRect = new Rect(content.x + 3f, content.y, content.width - 6f, 27f);
+            if (SearchField.Draw(searchRect, ref searchText, "HSKReforged_CraftMenuSearch", "BM_Search".Translate()))
+                recipeScrollPosition = Vector2.zero;
+            Rect listRect = new Rect(content.x, searchRect.yMax + 5f, content.width, content.yMax - searchRect.yMax - 5f);
             List<RecipeDef> recipes = GetRecipesForCurrentTab();
             const float rowHeight = 48f;
             const float rowGap = 2f;
@@ -1148,8 +1070,7 @@ namespace BlocksMenu
                     float y = 4f + i * (rowHeight + rowGap);
                     Rect row = new Rect(4f, y, contentWidth - 8f, rowHeight);
                     bool selected = selectedRecipe == recipe;
-                    Widgets.DrawBoxSolid(row, selected ? new Color(0.10f, 0.22f, 0.18f, 0.98f) : DashboardPanelRaised);
-                    if (selected) Widgets.DrawBox(row, 1);
+                    CoreWidgets.ListRow(row, selected, i % 2 == 1, Theme.HighlightGreen);
                     ThingDef product = GameComponent_BlocksMenuQueue.GetPrimaryProduct(recipe);
                     if (product != null) Widgets.ThingIcon(new Rect(row.x + 5f, row.y + 5f, 38f, 38f), product);
                     // Keep the recipe row close to the vanilla workbench recipe picker:
@@ -1167,7 +1088,7 @@ namespace BlocksMenu
                     Rect addRect = new Rect(row.xMax - actionWidth, row.y + 10f, 25f, 27f);
                     Rect selectRect = new Rect(row.x, row.y, row.width - actionWidth - ingredientWidth - 4f, row.height);
                     if (Widgets.ButtonInvisible(selectRect)) selectedRecipe = recipe;
-                    if (Widgets.ButtonText(addRect, "+"))
+                    if (ActionButton(addRect, "+"))
                     {
                         selectedRecipe = recipe;
                         OpenOrderBuilder();
@@ -1176,7 +1097,7 @@ namespace BlocksMenu
                     if (!string.IsNullOrEmpty(currentFolder))
                     {
                         Rect hide = new Rect(row.xMax - 27f, row.y + 10f, 22f, 27f);
-                        if (Widgets.ButtonText(hide, showHiddenRecipes ? "◉" : "⊘") && folderState != null)
+                        if (ActionButton(hide, showHiddenRecipes ? "◉" : "⊘") && folderState != null)
                         {
                             folderState.SetRecipeHidden(recipe, currentFolder, !showHiddenRecipes);
                             if (!showHiddenRecipes && selectedRecipe == recipe) selectedRecipe = null;
@@ -1253,14 +1174,12 @@ namespace BlocksMenu
                 }
             }
 
-            DrawSectionHeading(new Rect(rect.x + 8f, rect.y + 2f, rect.width - 16f, 22f),
-                (string.IsNullOrEmpty(currentFolder) ? "BM_ActiveOrders".Translate().ToString() : "BM_Orders".Translate().ToString() + " " + GetFolderDisplayName(currentFolder)) + " · " + activeOrders.Count);
-
-            Rect listRect = new Rect(rect.x + 5f, rect.y + 27f, rect.width - 10f, rect.height - 32f);
+            string title = string.IsNullOrEmpty(currentFolder) ? "BM_ActiveOrders".Translate().ToString()
+                : "BM_Orders".Translate() + " " + GetFolderDisplayName(currentFolder);
+            Rect listRect = CoreWidgets.Panel(rect, title + " · " + activeOrders.Count, CoreWidgets.Icon("gear-six"));
             if (activeOrders.Count == 0)
             {
-                Widgets.Label(new Rect(listRect.x + 10f, listRect.y + 10f, listRect.width - 20f, 40f),
-                    "BM_NoActiveOrdersInThisFolderYet".Translate().ToString());
+                CoreWidgets.Empty(listRect, "BM_NoActiveOrdersInThisFolderYet".Translate());
                 return;
             }
 
@@ -1285,9 +1204,9 @@ namespace BlocksMenu
                     float billWidth = Mathf.Max(120f, viewWidth - 44f);
                     Rect billRect = bill.DoInterface(0f, y, billWidth, index);
                     Rect jumpButton = new Rect(billWidth + 4f, y, 34f, 24f);
-                    if (Widgets.ButtonText(jumpButton, "→"))
+                    string jumpTip = "BM_GoToTheWorkbenchAssignedToThis".Translate();
+                    if (CoreWidgets.IconButton(jumpButton, CoreWidgets.Icon("arrow-right"), jumpTip, jumpTip))
                         JumpToBench(stack.billGiver as Building);
-                    TooltipHandler.TipRegion(jumpButton, "BM_GoToTheWorkbenchAssignedToThis".Translate().ToString());
                     y += Mathf.Max(24f, billRect.height);
                 }
             }
@@ -1819,7 +1738,7 @@ namespace BlocksMenu
         }
     }
 
-    public class Dialog_BlocksMenuOrderRename : Window
+    public class Dialog_BlocksMenuOrderRename : BlocksMenuDashboardDialog
     {
         private readonly BlocksMenuProductionOrder order;
         private string value;
@@ -1827,43 +1746,44 @@ namespace BlocksMenu
         {
             this.order = order;
             value = initial ?? string.Empty;
-            doCloseX = true; forcePause = true; absorbInputAroundWindow = true; closeOnClickedOutside = true;
+            closeOnClickedOutside = true;
         }
-        public override Vector2 InitialSize { get { return new Vector2(420f, 150f); } }
-        public override void DoWindowContents(Rect rect)
+        public override Vector2 InitialSize { get { return new Vector2(420f, 174f); } }
+        protected override string DialogTitle => "BM_RenameOrderCard".Translate();
+
+        protected override void DrawBody(Rect rect)
         {
-            Widgets.Label(new Rect(0f, 0f, rect.width, 28f), "BM_RenameOrderCard".Translate().ToString());
-            value = Widgets.TextField(new Rect(0f, 38f, rect.width, 32f), value ?? string.Empty);
-            if (Widgets.ButtonText(new Rect(rect.width - 190f, 82f, 90f, 30f), "BM_Reset".Translate().ToString())) value = string.Empty;
-            if (Widgets.ButtonText(new Rect(rect.width - 92f, 82f, 92f, 30f), "BM_Save".Translate().ToString()))
+            SearchField.TextBox(new Rect(0f, 6f, rect.width, 32f), ref value, "HSKReforged_CraftRename", string.Empty);
+            if (ActionButton(new Rect(rect.width - 190f, 50f, 90f, 30f), "BM_Reset".Translate().ToString())) value = string.Empty;
+            if (ActionButton(new Rect(rect.width - 92f, 50f, 92f, 30f), "BM_Save".Translate().ToString()))
             { if (order != null) order.CustomLabel = (value ?? string.Empty).Trim(); Close(); }
         }
     }
 
-    public abstract class BlocksMenuDashboardDialog : Window
+    public abstract class BlocksMenuDashboardDialog : ThemedPopup
     {
-        protected static readonly Color DashboardPanel = new Color(0.105f, 0.095f, 0.080f, 0.99f);
-        protected static readonly Color DashboardPanelRaised = new Color(0.155f, 0.137f, 0.108f, 0.99f);
-        protected static readonly Color DashboardBorder = new Color(0.38f, 0.315f, 0.205f, 0.96f);
-        protected static readonly Color DashboardAccent = new Color(0.88f, 0.66f, 0.30f, 1f);
-        protected static readonly Color DashboardGreen = new Color(0.42f, 0.76f, 0.38f, 1f);
-
-        protected static void DrawPanel(Rect rect, Color fill)
+        protected BlocksMenuDashboardDialog()
         {
-            Widgets.DrawBoxSolid(rect, fill);
-            Color previous = GUI.color;
-            GUI.color = DashboardBorder;
-            Widgets.DrawBox(rect, 1);
-            GUI.color = previous;
+            AsDialog();
         }
 
-        protected static void DrawSectionHeading(Rect rect, string label)
+        protected abstract string DialogTitle { get; }
+
+        protected sealed override void Contents(Rect inRect)
         {
-            Color previous = GUI.color;
-            GUI.color = DashboardAccent;
-            Widgets.Label(rect, label);
-            GUI.color = previous;
+            Rect body = TitleBar(inRect, CoreWidgets.Icon("factory"), DialogTitle, null, null);
+            GUI.BeginGroup(body);
+            try
+            {
+                DrawBody(new Rect(0f, 0f, body.width, body.height));
+            }
+            finally
+            {
+                GUI.EndGroup();
+            }
         }
+
+        protected abstract void DrawBody(Rect rect);
     }
 
     /// <summary>Full searchable DefDatabase recipe picker for adding one-off recipes to a folder.</summary>
@@ -1883,26 +1803,22 @@ namespace BlocksMenu
             this.component = component;
             this.folder = folder;
             search = initialSearch ?? string.Empty;
-            doCloseX = true;
-            forcePause = true;
-            absorbInputAroundWindow = true;
             closeOnClickedOutside = false;
         }
 
         public override Vector2 InitialSize { get { return new Vector2(560f, 620f); } }
 
-        public override void DoWindowContents(Rect rect)
+        protected override string DialogTitle => "BM_FullRecipeList".Translate() + "  " + folder;
+
+        protected override void DrawBody(Rect rect)
         {
-            Widgets.DrawBoxSolid(new Rect(rect.x, rect.y, rect.width, 32f), DashboardPanelRaised);
-            Widgets.DrawBoxSolid(new Rect(rect.x, rect.y, 4f, 32f), DashboardAccent);
-            DrawSectionHeading(new Rect(rect.x + 10f, rect.y + 2f, rect.width - 20f, 28f), "BM_FullRecipeList".Translate().ToString() + "  " + folder);
 
-            search = Widgets.TextField(new Rect(rect.x + 8f, rect.y + 38f, rect.width - 16f, 28f), search ?? string.Empty);
+            SearchField.Draw(new Rect(rect.x + 8f, rect.y + 6f, rect.width - 16f, 28f), ref search, "HSKReforged_CraftPicker", "BM_Search".Translate());
             if (!string.IsNullOrEmpty(status))
-                Widgets.Label(new Rect(rect.x + 8f, rect.y + 68f, rect.width - 16f, 22f), status);
+                Widgets.Label(new Rect(rect.x + 8f, rect.y + 36f, rect.width - 16f, 22f), status);
 
-            Rect body = new Rect(rect.x, rect.y + 94f, rect.width, rect.height - 130f);
-            DrawPanel(body, DashboardPanel);
+            Rect body = new Rect(rect.x, rect.y + 62f, rect.width, rect.height - 98f);
+            DrawPanel(body, PanelFill);
             string query = (search ?? string.Empty).Trim();
             Map currentMap = Find.CurrentMap;
             if (cachedSearch != query || cachedMap != currentMap)
@@ -1948,7 +1864,7 @@ namespace BlocksMenu
                 else
                 {
                     RecipeDef captured = recipe;
-                    if (Widgets.ButtonText(new Rect(view.width - 104f, y + 2f, 96f, 26f), "BM_Add".Translate().ToString()))
+                    if (ActionButton(new Rect(view.width - 104f, y + 2f, 96f, 26f), "BM_Add".Translate().ToString()))
                     {
                         component.AddManualRecipeToFolder(folder, captured);
                         status = "BM_RecipeAdded".Translate().ToString() + " " + captured.LabelCap;
@@ -1957,7 +1873,7 @@ namespace BlocksMenu
             }
             Widgets.EndScrollView();
 
-            if (Widgets.ButtonText(new Rect(rect.xMax - 108f, rect.yMax - 30f, 100f, 26f), "BM_Done".Translate().ToString()))
+            if (ActionButton(new Rect(rect.xMax - 108f, rect.yMax - 30f, 100f, 26f), "BM_Done".Translate().ToString()))
                 Close();
         }
     }
@@ -1986,33 +1902,29 @@ namespace BlocksMenu
             Map map = Find.CurrentMap;
             compatibleBenches = map == null || recipe == null ? new List<Building>() : RecipeBenchFinder.Find(map, recipe);
             for (int i = 0; i < compatibleBenches.Count; i++) selectedBenches.Add(compatibleBenches[i]);
-            doCloseX = true;
-            forcePause = true;
-            absorbInputAroundWindow = true;
             closeOnClickedOutside = false;
         }
 
         public override Vector2 InitialSize { get { return new Vector2(900f, 650f); } }
 
-        public override void DoWindowContents(Rect rect)
-        {
-            Widgets.DrawBoxSolid(new Rect(rect.x, rect.y, rect.width, 38f), DashboardPanelRaised);
-            Widgets.DrawBoxSolid(new Rect(rect.x, rect.y, 5f, 38f), DashboardAccent);
-            DrawSectionHeading(new Rect(rect.x + 14f, rect.y + 3f, rect.width - 28f, 30f), "BM_BlocksMenuCreateProductionOrder".Translate().ToString());
+        protected override string DialogTitle => "BM_BlocksMenuCreateProductionOrder".Translate();
 
-            float top = rect.y + 48f;
+        protected override void DrawBody(Rect rect)
+        {
+
+            float top = rect.y + 8f;
             float gap = 10f;
-            float leftWidth = 275f;
-            float rightWidth = 270f;
+            float leftWidth = rect.width * 0.30f;
+            float rightWidth = rect.width * 0.31f;
             float centerWidth = rect.width - leftWidth - rightWidth - gap * 2f;
-            float bodyHeight = rect.height - 100f;
+            float bodyHeight = rect.height - 60f;
 
             Rect productPanel = new Rect(rect.x, top, leftWidth, bodyHeight);
             Rect settingsPanel = new Rect(productPanel.xMax + gap, top, centerWidth, bodyHeight);
             Rect benchesPanel = new Rect(settingsPanel.xMax + gap, top, rightWidth, bodyHeight);
-            DrawPanel(productPanel, DashboardPanel);
-            DrawPanel(settingsPanel, DashboardPanel);
-            DrawPanel(benchesPanel, DashboardPanel);
+            DrawPanel(productPanel, PanelFill);
+            DrawPanel(settingsPanel, PanelFill);
+            DrawPanel(benchesPanel, PanelFill);
 
             DrawSectionHeading(new Rect(productPanel.x + 10f, productPanel.y + 8f, leftWidth - 20f, 24f), "BM_ProductMaterials".Translate().ToString());
             if (recipe != null)
@@ -2023,7 +1935,7 @@ namespace BlocksMenu
                 Widgets.Label(new Rect(productPanel.x + 96f, productPanel.y + 99f, leftWidth - 108f, 38f),
                     mode == ProductionOrderMode.MakeUntilTarget ? "BM_RepeatUntil".Translate().ToString() + " " + targetCount : mode == ProductionOrderMode.Forever ? "BM_InfiniteProduction".Translate().ToString() : "BM_Count".Translate().ToString() + " " + count);
             }
-            Widgets.DrawBoxSolid(new Rect(productPanel.x + 8f, productPanel.y + 144f, leftWidth - 16f, 1f), DashboardBorder);
+            Theme.Fill(new Rect(productPanel.x + 8f, productPanel.y + 144f, leftWidth - 16f, 1f), PanelBorder);
             DrawSectionHeading(new Rect(productPanel.x + 10f, productPanel.y + 154f, leftWidth - 20f, 24f), "BM_RequiredMaterials".Translate().ToString());
             float ingredientY = productPanel.y + 184f;
             if (recipe != null && recipe.ingredients != null)
@@ -2043,7 +1955,7 @@ namespace BlocksMenu
             DrawSectionHeading(new Rect(settingsPanel.x + 10f, settingsPanel.y + 8f, centerWidth - 20f, 24f), "BM_ProductionSettings".Translate().ToString());
             Widgets.Label(new Rect(settingsPanel.x + 12f, settingsPanel.y + 42f, centerWidth - 24f, 22f), "BM_ExecutionMode".Translate().ToString());
             string modeLabel = mode == ProductionOrderMode.MakeUntilTarget ? "BM_RepeatUntilX".Translate().ToString() : mode == ProductionOrderMode.Forever ? "BM_Forever".Translate().ToString() : "BM_MakeN".Translate().ToString();
-            if (Widgets.ButtonText(new Rect(settingsPanel.x + 10f, settingsPanel.y + 66f, centerWidth - 20f, 38f), modeLabel + " ▼"))
+            if (ActionButton(new Rect(settingsPanel.x + 10f, settingsPanel.y + 66f, centerWidth - 20f, 38f), modeLabel + " ▼"))
             {
                 Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption>
                 {
@@ -2069,16 +1981,16 @@ namespace BlocksMenu
                 Widgets.TextFieldNumeric(resume, ref resumeAtCount, ref resumeBuffer, 0, targetCount - 1);
                 TooltipHandler.TipRegion(resume, "BM_ResumeAtTip".Translate());
             }
-            Widgets.DrawBoxSolid(new Rect(settingsPanel.x + 10f, settingsPanel.y + 232f, centerWidth - 20f, 1f), DashboardBorder);
+            Theme.Fill(new Rect(settingsPanel.x + 10f, settingsPanel.y + 232f, centerWidth - 20f, 1f), PanelBorder);
             DrawSectionHeading(new Rect(settingsPanel.x + 10f, settingsPanel.y + 242f, centerWidth - 20f, 24f), "BM_HowTheOrderWillBeCreated".Translate().ToString());
             Widgets.Label(new Rect(settingsPanel.x + 12f, settingsPanel.y + 272f, centerWidth - 24f, 84f),
                 "BM_ASeparateNativeBillWillBeCreated".Translate().ToString());
 
             DrawSectionHeading(new Rect(benchesPanel.x + 10f, benchesPanel.y + 8f, rightWidth - 20f, 24f), "BM_CompatibleWorkbenches".Translate().ToString());
             Widgets.Label(new Rect(benchesPanel.x + 10f, benchesPanel.y + 34f, rightWidth - 20f, 38f), "BM_SelectTheWorkbenchesWhereSeparateBillsShould".Translate().ToString());
-            if (Widgets.ButtonText(new Rect(benchesPanel.x + 10f, benchesPanel.y + 76f, (rightWidth - 25f) / 2f, 26f), "BM_SelectAll".Translate().ToString()))
+            if (ActionButton(new Rect(benchesPanel.x + 10f, benchesPanel.y + 76f, (rightWidth - 25f) / 2f, 26f), "BM_SelectAll".Translate().ToString()))
                 for (int i = 0; i < compatibleBenches.Count; i++) selectedBenches.Add(compatibleBenches[i]);
-            if (Widgets.ButtonText(new Rect(benchesPanel.x + 15f + (rightWidth - 25f) / 2f, benchesPanel.y + 76f, (rightWidth - 25f) / 2f, 26f), "BM_DeselectAll".Translate().ToString())) selectedBenches.Clear();
+            if (ActionButton(new Rect(benchesPanel.x + 15f + (rightWidth - 25f) / 2f, benchesPanel.y + 76f, (rightWidth - 25f) / 2f, 26f), "BM_DeselectAll".Translate().ToString())) selectedBenches.Clear();
 
             Rect benchList = new Rect(benchesPanel.x + 8f, benchesPanel.y + 110f, rightWidth - 16f, bodyHeight - 120f);
             float rowHeight = 42f;
@@ -2090,16 +2002,19 @@ namespace BlocksMenu
             {
                 Building bench = compatibleBenches[i];
                 float y = 5f + i * rowHeight;
-                Widgets.DrawBoxSolid(new Rect(4f, y, benchView.width - 8f, rowHeight - 3f), DashboardPanelRaised);
+                Theme.Fill(new Rect(4f, y, benchView.width - 8f, rowHeight - 3f), CardFill);
                 bool chosen = selectedBenches.Contains(bench);
-                Widgets.CheckboxLabeled(new Rect(10f, y + 3f, benchView.width - 20f, 30f), bench.LabelCap + "  ·  " + bench.Position, ref chosen);
-                if (chosen) selectedBenches.Add(bench); else selectedBenches.Remove(bench);
+                if (CoreWidgets.Toggle(new Rect(10f, y + 3f, benchView.width - 20f, 30f),
+                    bench.LabelCap + "  ·  " + bench.Position, chosen, Theme.HighlightGreen))
+                {
+                    if (chosen) selectedBenches.Remove(bench); else selectedBenches.Add(bench);
+                }
             }
             Widgets.EndScrollView();
 
             float buttonY = rect.yMax - 40f;
-            if (Widgets.ButtonText(new Rect(rect.xMax - 238f, buttonY, 144f, 30f), "BM_CreateBills".Translate().ToString())) CreateOrder();
-            if (Widgets.ButtonText(new Rect(rect.xMax - 88f, buttonY, 80f, 30f), "BM_Cancel".Translate().ToString())) Close();
+            if (ActionButton(new Rect(rect.xMax - 238f, buttonY, 144f, 30f), "BM_CreateBills".Translate(), primary: true)) CreateOrder();
+            if (ActionButton(new Rect(rect.xMax - 88f, buttonY, 80f, 30f), "BM_Cancel".Translate().ToString())) Close();
             Widgets.Label(new Rect(rect.x + 8f, buttonY + 3f, rect.width - 350f, 26f), "BM_WorkbenchesSelected".Translate().ToString() + " " + selectedBenches.Count + " / " + compatibleBenches.Count);
         }
 
@@ -2144,23 +2059,19 @@ namespace BlocksMenu
             this.recipe = recipe;
             Map map = Find.CurrentMap;
             cachedBenches = map == null || recipe == null ? new List<Building>() : RecipeBenchFinder.Find(map, recipe);
-            doCloseX = true;
-            forcePause = true;
-            absorbInputAroundWindow = true;
             closeOnClickedOutside = true;
         }
 
         public override Vector2 InitialSize { get { return new Vector2(620f, 560f); } }
 
-        public override void DoWindowContents(Rect inRect)
+        protected override string DialogTitle => recipe == null ? "BM_RecipeUnavailable".Translate().ToString() : "BM_RecipeDetails_Alt".Translate() + "  " + recipe.LabelCap;
+
+        protected override void DrawBody(Rect inRect)
         {
             if (recipe == null) { Widgets.Label(inRect, "BM_RecipeUnavailable".Translate().ToString()); return; }
-            Widgets.DrawBoxSolid(new Rect(inRect.x, inRect.y, inRect.width, 32f), DashboardPanelRaised);
-            Widgets.DrawBoxSolid(new Rect(inRect.x, inRect.y, 4f, 32f), DashboardAccent);
-            DrawSectionHeading(new Rect(inRect.x + 10f, inRect.y + 2f, inRect.width - 20f, 28f), "BM_RecipeDetails_Alt".Translate().ToString() + "  " + recipe.LabelCap);
-            Rect body = new Rect(inRect.x, inRect.y + 36f, inRect.width, inRect.height - 72f);
-            DrawPanel(body, DashboardPanel);
-            float contentHeight = 50f + (recipe.ingredients == null ? 0 : recipe.ingredients.Count * 48f) + 100f;
+            Rect body = new Rect(inRect.x, inRect.y + 4f, inRect.width, inRect.height - 40f);
+            DrawPanel(body, PanelFill);
+            float contentHeight = 140f + (recipe.ingredients?.Count ?? 0) * 46f + cachedBenches.Count * 26f;
             Rect view = new Rect(0f, 0f, body.width - 18f, Math.Max(body.height, contentHeight));
             Widgets.BeginScrollView(body, ref scroll, view);
             float y = 0f;
@@ -2180,15 +2091,14 @@ namespace BlocksMenu
             }
             y += 8f;
             Widgets.Label(new Rect(8f, y, view.width - 16f, 24f), "BM_CompatibleWorkbenches_Alt".Translate().ToString()); y += 28f;
-            List<Building> benches = cachedBenches ?? new List<Building>();
-            for (int i = 0; i < benches.Count; i++)
+            for (int i = 0; i < cachedBenches.Count; i++)
             {
-                Building bench = benches[i];
+                Building bench = cachedBenches[i];
                 Widgets.Label(new Rect(8f, y, view.width - 16f, 24f), bench.LabelCap + " — " + bench.Position);
                 y += 26f;
             }
             Widgets.EndScrollView();
-            if (Widgets.ButtonText(new Rect(inRect.x + inRect.width - 150f, inRect.yMax - 30f, 140f, 26f), "BM_Close".Translate().ToString())) Close();
+            if (ActionButton(new Rect(inRect.x + inRect.width - 150f, inRect.yMax - 30f, 140f, 26f), "BM_Close".Translate().ToString())) Close();
         }
     }
 
@@ -2200,15 +2110,16 @@ namespace BlocksMenu
         public Dialog_BlocksMenuFolderManager(GameComponent_BlocksMenuQueue component)
         {
             this.component = component;
-            doCloseX = true; forcePause = true; absorbInputAroundWindow = true; closeOnClickedOutside = false;
+            closeOnClickedOutside = false;
         }
         public override Vector2 InitialSize { get { return new Vector2(500f, 520f); } }
-        public override void DoWindowContents(Rect rect)
+        protected override string DialogTitle => "BM_ProductionFolderManagement".Translate();
+
+        protected override void DrawBody(Rect rect)
         {
-            DrawSectionHeading(new Rect(8f, 4f, rect.width - 16f, 28f), "BM_ProductionFolderManagement".Translate().ToString());
-            Widgets.Label(new Rect(8f, 32f, rect.width - 16f, 24f), "BM_SelectAFolderToEditItsWorkbenches".Translate().ToString());
-            Rect listRect = new Rect(4f, 60f, rect.width - 8f, rect.height - 100f);
-            DrawPanel(listRect, DashboardPanel);
+            Widgets.Label(new Rect(8f, 4f, rect.width - 16f, 24f), "BM_SelectAFolderToEditItsWorkbenches".Translate().ToString());
+            Rect listRect = new Rect(4f, 32f, rect.width - 8f, rect.height - 72f);
+            DrawPanel(listRect, PanelFill);
             int count = component == null || component.CustomFolders == null ? 0 : component.CustomFolders.Count;
             float contentHeight = Mathf.Max(listRect.height - 8f, count * 42f + 8f);
             Rect view = new Rect(0f, 0f, listRect.width - 18f, contentHeight);
@@ -2219,20 +2130,20 @@ namespace BlocksMenu
             {
                 string folder = component.CustomFolders[i];
                 Rect row = new Rect(6f, y, view.width - 12f, 36f);
-                Widgets.DrawBoxSolid(row, DashboardPanelRaised);
+                Theme.Fill(row, CardFill);
                 Widgets.Label(new Rect(row.x + 10f, row.y + 2f, row.width - 118f, 32f), folder);
                 List<string> benches = component.GetFolderBenchDefs(folder);
                 Text.Anchor = TextAnchor.MiddleRight;
                 Widgets.Label(new Rect(row.xMax - 112f, row.y + 2f, 38f, 32f), benches.Count.ToString());
                 Text.Anchor = TextAnchor.UpperLeft;
-                if (Widgets.ButtonText(new Rect(row.xMax - 70f, row.y + 4f, 64f, 28f), "BM_Edit".Translate().ToString()))
+                if (ActionButton(new Rect(row.xMax - 70f, row.y + 4f, 64f, 28f), "BM_Edit".Translate().ToString()))
                     Find.WindowStack.Add(new Dialog_BlocksMenuFolderEditor(component, folder));
                 y += 42f;
             }
             Widgets.EndScrollView();
-            if (Widgets.ButtonText(new Rect(rect.width - 222f, rect.height - 32f, 104f, 28f), "BM_Folder".Translate().ToString()))
+            if (ActionButton(new Rect(rect.width - 222f, rect.height - 32f, 104f, 28f), "BM_Folder".Translate().ToString()))
                 Find.WindowStack.Add(new Dialog_BlocksMenuFolderEditor(component, null));
-            if (Widgets.ButtonText(new Rect(rect.width - 110f, rect.height - 32f, 102f, 28f), "BM_Close".Translate().ToString())) Close();
+            if (ActionButton(new Rect(rect.width - 110f, rect.height - 32f, 102f, 28f), "BM_Close".Translate().ToString())) Close();
         }
     }
 
@@ -2257,20 +2168,19 @@ namespace BlocksMenu
             folderName = folder ?? string.Empty;
             if (component != null && !string.IsNullOrEmpty(folder))
                 foreach (string id in component.GetFolderBenchDefs(folder)) selectedBenches.Add(id);
-            doCloseX = true; forcePause = true; absorbInputAroundWindow = true; closeOnClickedOutside = false;
+            closeOnClickedOutside = false;
         }
 
         public override Vector2 InitialSize { get { return new Vector2(620f, 650f); } }
 
-        public override void DoWindowContents(Rect rect)
+        protected override string DialogTitle => editingFolder == null ? "BM_CreateFolder".Translate() : "BM_ConfigureFolder".Translate();
+
+        protected override void DrawBody(Rect rect)
         {
-            Widgets.DrawBoxSolid(new Rect(rect.x, rect.y, rect.width, 30f), DashboardPanelRaised);
-            Widgets.DrawBoxSolid(new Rect(rect.x, rect.y, 4f, 30f), DashboardAccent);
-            DrawSectionHeading(new Rect(rect.x + 10f, rect.y + 2f, rect.width - 20f, 26f), editingFolder == null ? "BM_CreateFolder".Translate().ToString() : "BM_ConfigureFolder".Translate().ToString());
-            Widgets.Label(new Rect(rect.x, rect.y + 34f, 100f, 24f), "BM_Name".Translate().ToString());
-            folderName = Widgets.TextField(new Rect(rect.x + 104f, rect.y + 34f, rect.width - 108f, 24f), folderName ?? string.Empty);
-            Rect body = new Rect(rect.x, rect.y + 66f, rect.width, rect.height - 106f);
-            DrawPanel(body, DashboardPanel);
+            Widgets.Label(new Rect(rect.x, rect.y + 4f, 100f, 24f), "BM_Name".Translate().ToString());
+            SearchField.TextBox(new Rect(rect.x + 104f, rect.y + 4f, rect.width - 108f, 24f), ref folderName, "HSKReforged_CraftFolderName", string.Empty);
+            Rect body = new Rect(rect.x, rect.y + 36f, rect.width, rect.height - 76f);
+            DrawPanel(body, PanelFill);
             string query = (recipeSearch ?? string.Empty).Trim();
             string activeFolderName = editingFolder ?? (folderName ?? string.Empty).Trim();
             Map map = Find.CurrentMap;
@@ -2319,15 +2229,18 @@ namespace BlocksMenu
                 ThingDef def = benchDefs[i];
                 bool chosen = selectedBenches.Contains(def.defName);
                 bool builtNow = builtBenchIds.Contains(def.defName);
-                string benchLabel = def.LabelCap.ToString() + (builtNow ? string.Empty : " (not built on this map)");
-                Widgets.CheckboxLabeled(new Rect(8f, y, view.width - 16f, 26f), benchLabel, ref chosen);
-                if (chosen) selectedBenches.Add(def.defName); else selectedBenches.Remove(def.defName);
+                string benchLabel = def.LabelCap.ToString() + (builtNow ? string.Empty : " " + "BM_BenchNotBuilt".Translate());
+                if (CoreWidgets.Toggle(new Rect(8f, y, view.width - 16f, 26f), benchLabel, chosen, Theme.HighlightGreen))
+                {
+                    if (chosen) selectedBenches.Remove(def.defName); else selectedBenches.Add(def.defName);
+                }
                 y += 28f;
             }
             y += 12f;
             Widgets.Label(new Rect(6f, y, view.width - 12f, 26f), "BM_IndividualRecipes".Translate().ToString()); y += 30f;
-            recipeSearch = Widgets.TextField(new Rect(8f, y, view.width - 16f, 26f), recipeSearch ?? string.Empty); y += 32f;
-            if (Widgets.ButtonText(new Rect(8f, y, 150f, 26f), "BM_AddRecipe".Translate().ToString()))
+            SearchField.Draw(new Rect(8f, y, view.width - 16f, 26f), ref recipeSearch, "HSKReforged_CraftFolderSearch", "BM_Search".Translate());
+            y += 32f;
+            if (ActionButton(new Rect(8f, y, 150f, 26f), "BM_AddRecipe".Translate().ToString()))
             {
                 if (activeFolderName.Length == 0)
                     Messages.Message("BM_EnterAFolderNameFirst".Translate().ToString(), MessageTypeDefOf.RejectInput, false);
@@ -2342,7 +2255,7 @@ namespace BlocksMenu
             {
                 RecipeDef recipe = manual[i];
                 Widgets.Label(new Rect(8f, y, view.width - 120f, 24f), recipe.LabelCap.ToString());
-                if (Widgets.ButtonText(new Rect(view.width - 104f, y, 96f, 24f), "BM_Remove".Translate().ToString()))
+                if (ActionButton(new Rect(view.width - 104f, y, 96f, 24f), "BM_Remove".Translate().ToString()))
                     component.ExcludeRecipeFromFolder(activeFolderName, recipe);
                 y += 26f;
             }
@@ -2355,7 +2268,7 @@ namespace BlocksMenu
                     RecipeDef candidate = automaticRecipes[i];
                     Widgets.Label(new Rect(8f, y, view.width - 120f, 24f), candidate.LabelCap.ToString());
                     RecipeDef captured = candidate;
-                    if (Widgets.ButtonText(new Rect(view.width - 104f, y, 96f, 24f), "BM_Exclude".Translate().ToString()))
+                    if (ActionButton(new Rect(view.width - 104f, y, 96f, 24f), "BM_Exclude".Translate().ToString()))
                     {
                         component.ExcludeRecipeFromFolder(activeFolderName, captured);
                         cachedAutoRecipes.Remove(captured);
@@ -2364,7 +2277,7 @@ namespace BlocksMenu
                 }
             }
             Widgets.EndScrollView();
-            if (Widgets.ButtonText(new Rect(rect.x + rect.width - 260f, rect.yMax - 30f, 120f, 26f), "BM_Save".Translate().ToString()))
+            if (ActionButton(new Rect(rect.x + rect.width - 260f, rect.yMax - 30f, 120f, 26f), "BM_Save".Translate().ToString()))
             {
                 string name = (folderName ?? string.Empty).Trim();
                 if (name.Length == 0)
@@ -2380,17 +2293,17 @@ namespace BlocksMenu
                     if (editingFolder == null) component.CreateFolder(name);
                     else if (name != editingFolder) component.RenameFolder(editingFolder, name);
                     component.SetFolderBenchDefs(name, selectedBenches);
-                    Messages.Message("BM_Folder_Alt".Translate().ToString() + name + "” saved.", MessageTypeDefOf.PositiveEvent, false);
+                    Messages.Message("BM_FolderSaved".Translate(name), MessageTypeDefOf.PositiveEvent, false);
                     Close();
                 }
             }
-            if (editingFolder != null && Widgets.ButtonText(new Rect(rect.x + 8f, rect.yMax - 30f, 120f, 26f), "BM_DeleteFolder".Translate().ToString()))
+            if (editingFolder != null && ActionButton(new Rect(rect.x + 8f, rect.yMax - 30f, 120f, 26f), "BM_DeleteFolder".Translate().ToString()))
             {
-                Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
+                CoreWidgets.Confirm(
                     "BM_DeleteFolder_Alt".Translate().ToString() + editingFolder + "BM_RecipesAndBillsWillNotBeDeleted".Translate().ToString(),
-                    delegate { component.DeleteFolder(editingFolder); Close(); }));
+                    delegate { component.DeleteFolder(editingFolder); Close(); });
             }
-            if (Widgets.ButtonText(new Rect(rect.x + rect.width - 130f, rect.yMax - 30f, 120f, 26f), "BM_Close".Translate().ToString())) Close();
+            if (ActionButton(new Rect(rect.x + rect.width - 130f, rect.yMax - 30f, 120f, 26f), "BM_Close".Translate().ToString())) Close();
         }
 
         private List<RecipeDef> GetCachedAutomaticRecipes(Map map, string query)
