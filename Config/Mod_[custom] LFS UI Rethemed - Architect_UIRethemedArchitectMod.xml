@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+  <ModSettings Class="UIRethemed.Architect.UIRethemedArchitectSettings">
+    <version>2</version>
+    <widthScale>1.35</widthScale>
+    <heightScale>0.57</heightScale>
+    <itemSize>78</itemSize>
+  </ModSettings>
+</SettingsBlock>

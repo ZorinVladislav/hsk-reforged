@@ -1,4 +1,4 @@
-#requires -Version 5.1
+﻿#requires -Version 5.1
 . "$PSScriptRoot/../Installer/Install.ps1"
 $testDir = [IO.Path]::Combine([IO.Path]::GetTempPath(), 'HSK [test] ' + [guid]::NewGuid().ToString('N').Substring(0,8))
 $root = "$testDir/source"
@@ -9,12 +9,16 @@ $state = "$testDir/history"
 $plain = @{}
 $folder = 'Mods/[custom] Demo'
 $cfg = 'Config/Mod_[custom] Demo_Demo.xml'
+$mainBar = @($compactProfiles.Keys | Where-Object { $compactProfiles[$_] -eq 'Main Bar' })[0]
+$script:acceptCompact = $false
 function Put($name,$text) {
     $null = [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($name))
     [IO.File]::WriteAllText($name,$text,$utf8)
 }
 function Expect($condition,$name) { if (!$condition) { throw "FAILED: $name" } }
-function Confirm-Action($question) { return $false }
+function Confirm-Action($question) {
+    return $script:acceptCompact -and $question -like '*Main Bar*'
+}
 function Make-Version($number) {
     Put "$root/$folder/About/About.xml" '<ModMetaData><packageId>demo</packageId></ModMetaData>'
     Put "$root/$folder/file" "content-$number"
@@ -23,6 +27,10 @@ function Make-Version($number) {
     Put "$root/ModsConfig.xml" '<ModsConfigData><activeMods><li>ludeon.rimworld</li><li>demo</li></activeMods></ModsConfigData>'
     $entries = @("$folder/About/About.xml","$folder/file",$cfg,$keys,$profileKey)
     if ($number -eq 1) { Put "$root/$folder/old" 'obsolete'; $entries += "$folder/old" }
+    if ($number -eq 2) {
+        Put "$root/$mainBar" "<SettingsBlock><ModSettings Class='MainBar'><buttonStyle>Icons</buttonStyle><barHeight>34</barHeight></ModSettings></SettingsBlock>"
+        $entries += $mainBar
+    }
     $stream = [IO.File]::Create($inventory)
     $compressed = [IO.Compression.GZipStream]::new($stream,[IO.Compression.CompressionMode]::Compress)
     $writer = [IO.StreamWriter]::new($compressed,$utf8)
@@ -40,6 +48,9 @@ function Undo-Test {
     Undo-Pending
 }
 try {
+    Expect (!(Test-GameExecutable $game)) 'missing game executable'
+    Put "$game/Rimworld.exe" ''
+    Assert-Game $game
     Make-Version 1
     Put "$data/$keys" 'mine'
     Put "$data/Config/Prefs.xml" 'mine'
@@ -54,9 +65,18 @@ try {
     Expect (!$plan.Count -and !$result.Changed) 'repeat'
     Put "$data/$cfg" "<SettingsBlock><ModSettings Class='Demo'><user>99</user><shared>1</shared><both>42</both></ModSettings></SettingsBlock>"
     Put "$game/$folder/other" 'mine'
+    Put "$data/$mainBar" "<SettingsBlock><ModSettings Class='MainBar'><buttonStyle>Names</buttonStyle><alignment>Right</alignment></ModSettings></SettingsBlock>"
     Make-Version 2
+    Plan-Test '2'
+    Expect (!$plan.ContainsKey($mainBar)) 'preview of compact profile'
+    Plan-Test '1'
+    Expect (!$plan.ContainsKey($mainBar)) 'declining compact profile'
+    $script:acceptCompact = $true
     Plan-Test '1'
     Save-Update
+    $panel = (Read-XmlFile "$data/$mainBar").SettingsBlock.ModSettings
+    Expect ($panel.buttonStyle -eq 'Icons' -and $panel.barHeight -eq '34' -and $panel.alignment -eq 'Right') 'compact profile merge'
+    $script:acceptCompact = $false
     $v = (Read-XmlFile "$data/$cfg").SettingsBlock.ModSettings
     Expect ($v.user -eq '99' -and $v.shared -eq '2' -and $v.both -eq '42') 'merge'
     Expect (![IO.File]::Exists("$game/$folder/old")) 'stale file'

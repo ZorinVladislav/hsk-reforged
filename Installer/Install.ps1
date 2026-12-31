@@ -7,8 +7,62 @@ $hash = [Security.Cryptography.SHA256]::Create()
 $profileKey = 'Config/ModsConfig.xml'
 $keys = 'Config/KeyPrefs.xml'
 
+$gameExecutables = @('RimWorld.exe', 'Rimworld.exe', 'RimWorldWin64.exe')
+$compactProfiles = @{
+    'Config/Mod_[custom] LFS UI Rethemed - Main Bar_UIRethemedMainBarMod.xml' = 'Main Bar'
+    'Config/Mod_[custom] LFS UI Rethemed - Architect_UIRethemedArchitectMod.xml' = 'Architect'
+}
+
+function Read-Menu([string]$prompt, [string[]]$buttons, [string[]]$choices, [int]$selected) {
+    $width = ($buttons | Measure-Object -Property Length -Maximum).Maximum + 6
+    $interactive = $false
+    if ($Host.Name -eq 'ConsoleHost' -and ![Console]::IsInputRedirected -and ![Console]::IsOutputRedirected) {
+        try {
+            $interactive = [Console]::WindowWidth -gt $width -and [Console]::WindowHeight -gt ($buttons.Count + 2)
+        } catch { $interactive = $false }
+    }
+    Write-Host $prompt -ForegroundColor Cyan
+    if (!$interactive) {
+        foreach ($button in $buttons) { Write-Host "  $button" }
+        return Read-Host 'Введите номер'
+    }
+    Write-Host '  Стрелки или номер · Enter — выбрать · Esc — назад' -ForegroundColor DarkGray
+    $top = [Console]::CursorTop
+    while ($true) {
+        [Console]::SetCursorPosition(0, $top)
+        for ($index = 0; $index -lt $buttons.Count; $index++) {
+            $label = $buttons[$index].PadRight($width - 6)
+            if ($index -eq $selected) {
+                Write-Host "  > $label  " -ForegroundColor Black -BackgroundColor Cyan
+            } else {
+                Write-Host "    $label  " -ForegroundColor Gray
+            }
+        }
+        $top = [Console]::CursorTop - $buttons.Count
+        $press = [Console]::ReadKey($true)
+        switch ($press.Key) {
+            UpArrow { $selected = ($selected + $buttons.Count - 1) % $buttons.Count }
+            DownArrow { $selected = ($selected + 1) % $buttons.Count }
+            Enter { return $choices[$selected] }
+            Escape { return '' }
+            default {
+                $shortcut = [string]$press.KeyChar
+                if ($shortcut -in $choices) { return $shortcut }
+            }
+        }
+    }
+}
+
 function Confirm-Action($question) {
-    return (Read-Host "$question [1 — да, Enter — нет]") -eq '1'
+    return (Read-Menu $question @('1  Да', '0  Нет') @('1', '0') 1) -eq '1'
+}
+
+function Show-FileProgress([string]$activity, [int]$current, [int]$total) {
+    if ($current -eq 0 -or $current -eq $total -or $current % 128 -eq 0) {
+        if (![Console]::IsOutputRedirected -and $total -gt 0) {
+            Write-Progress -Activity $activity -Status "$current из $total файлов" -PercentComplete (100.0 * $current / $total)
+        }
+    }
 }
 
 function Get-Digest([string]$path) {
@@ -105,17 +159,21 @@ function Get-Active($path) {
 function Test-Source($files) {
     $ids = @{}
     $i = 0
-    foreach ($key in $files.Keys) {
-        $src = Get-Source $key
-        if ((Get-Digest $src) -ne $files[$key]) { throw "Архив повреждён или распакован не полностью. Проверьте $key" }
-        if ($key -match '^Mods/([^/]+)/About/About[.]xml$') {
-            $folder = $Matches[1]
-            $id = Get-Package $src
-            if (!$id -or $ids[$id]) { throw "Пустой или повторный packageId в $folder" }
-            $ids[$id] = $folder
+    $activity = 'Проверка архива'
+    try {
+        Show-FileProgress $activity 0 $files.Count
+        foreach ($key in $files.Keys) {
+            $src = Get-Source $key
+            if ((Get-Digest $src) -ne $files[$key]) { throw "Архив повреждён или распакован не полностью. Проверьте $key" }
+            if ($key -match '^Mods/([^/]+)/About/About[.]xml$') {
+                $folder = $Matches[1]
+                $id = Get-Package $src
+                if (!$id -or $ids[$id]) { throw "Пустой или повторный packageId в $folder" }
+                $ids[$id] = $folder
+            }
+            Show-FileProgress $activity (++$i) $files.Count
         }
-        if (++$i % 5000 -eq 0) { Write-Host "Проверено файлов архива: $i из $($files.Count)" }
-    }
+    } finally { Write-Progress -Activity $activity -Completed }
     $seen = @{}
     foreach ($id in (Get-Active "$root/ModsConfig.xml")) {
         if ($seen[$id] -or (!$ids[$id] -and $id -notmatch '^ludeon\.rimworld(\.|$)')) { throw "Проверьте список модов: $id" }
@@ -156,6 +214,29 @@ function Get-Combined($base,$local,$next,$key) {
     }
     if ($b.OuterXml -ceq (Read-XmlFile $local).OuterXml) { return $null }
     return ,$b
+}
+
+function Merge-CompactSettings($local, $preset) {
+    $doc = Read-XmlFile $local
+    $target = $doc.SelectSingleNode('/SettingsBlock/ModSettings')
+    $source = (Read-XmlFile $preset).SelectSingleNode('/SettingsBlock/ModSettings')
+    if (!$target -or !$source -or $target.GetAttribute('Class') -cne $source.GetAttribute('Class')) {
+        throw 'Класс настроек отличается от профиля сборки.'
+    }
+    $changed = $false
+    foreach ($field in $source.SelectNodes('*')) {
+        $existing = @($target.SelectNodes($field.Name))
+        if ($existing.Count -gt 1) { throw "Повторяющееся поле $($field.Name)" }
+        if ($existing.Count -eq 1) {
+            if ($existing[0].OuterXml -ceq $field.OuterXml) { continue }
+            $null = $target.ReplaceChild($doc.ImportNode($field, $true), $existing[0])
+        } else {
+            $null = $target.AppendChild($doc.ImportNode($field, $true))
+        }
+        $changed = $true
+    }
+    if ($changed) { return ,$doc }
+    return $null
 }
 
 function Get-History {
@@ -206,7 +287,11 @@ function New-Plan($mode) {
             }
         }
     }
+    $activity = 'Сравнение с установленными файлами'
+    $checked = 0
+    Show-FileProgress $activity 0 $files.Count
     foreach ($key in $files.Keys) {
+        Show-FileProgress $activity ($checked++) $files.Count
         $isMod = $key.StartsWith('Mods/')
         if ($reset -and ($isMod -or $key -eq $keys)) { continue }
         $dest = Get-Target $key
@@ -238,6 +323,18 @@ function New-Plan($mode) {
         } elseif ($actual -ne '-' -and !$reset) {
             if ($key -eq $keys -or $wanted -eq $old[$key]) { continue }
             if (!$old[$key]) {
+                $ui = $compactProfiles[$key]
+                if ($ui) {
+                    Write-Progress -Activity $activity -Completed
+                    try { $xml = Merge-CompactSettings $dest (Get-Source $key) }
+                    catch { Write-Warning "$ui. $($_.Exception.Message)"; continue }
+                    if (!$xml) { continue }
+                    if ($preview) { Write-Host "$ui — доступен компактный профиль."; continue }
+                    if (Confirm-Action "Применить компактный профиль $ui к текущим настройкам?") {
+                        Add-Change $key $actual 'merge' $xml
+                    }
+                    continue
+                }
                 if ($key -notlike '*Achtung_Achtung.xml') { $localChanges++; continue }
                 if ($preview) { Write-Host 'Есть личные настройки Achtung. При установке будет предложен выбор.'; continue }
                 if (!(Confirm-Action 'Заменить существующие настройки Achtung профилем сборки (ПКМ — меню)?')) { continue }
@@ -257,6 +354,7 @@ function New-Plan($mode) {
         }
         Add-Change $key $actual $wanted
     }
+    Write-Progress -Activity $activity -Completed
     if ($verify) {
         Write-Host "Отличий в модах, профиле и отсутствующих файлов: $count. Личных настроек: $localChanges."
         return
@@ -373,6 +471,8 @@ function Save-Update {
         if ($result.Keep -or !$last) { [IO.File]::WriteAllText("$staging/keep",'1') }
         $ordered = @($plan.Keys | Where-Object { $_ -ne $profileKey })
         if ($plan.ContainsKey($profileKey)) { $ordered += $profileKey }
+        $activity = 'Создание резервной копии'
+        Show-FileProgress $activity 0 $ordered.Count
         foreach ($key in $ordered) {
             $i++
             $item = $plan[$key]
@@ -384,10 +484,14 @@ function Save-Update {
                 $item.After = Get-Digest "$staging/merged/$i"
             }
             $rows.Add("$($item.Before)`t$($item.After)`t$key")
+            Show-FileProgress $activity $i $ordered.Count
         }
+        Write-Progress -Activity $activity -Completed
         [IO.File]::WriteAllLines("$staging/undo.tsv",$rows.ToArray(),$utf8)
         Assert-Closed
         [IO.Directory]::Move($staging,$pending)
+        $activity = 'Установка файлов'
+        Show-FileProgress $activity 0 $ordered.Count
         $i = 0
         foreach ($key in $ordered) {
             $i++
@@ -400,16 +504,18 @@ function Save-Update {
                 if ($item.Xml) { $src = "$pending/merged/$i" }
                 Set-File $src $dest $item.After
             }
-            if ($i % 3000 -eq 0) { Write-Host "Обработано $i из $($plan.Count)" }
+            Show-FileProgress $activity $i $ordered.Count
         }
         [IO.Directory]::Move($pending,$version)
     } catch {
         if ([IO.Directory]::Exists($pending)) { Undo-Pending }
         throw
     } finally {
+        if ($activity) { Write-Progress -Activity $activity -Completed }
         if ([IO.Directory]::Exists($staging)) { [IO.Directory]::Delete($staging,$true) }
     }
-    Write-Host "Готово. Изменено файлов: $i. Резервная копия: $version"
+    Write-Host "Готово. Изменено файлов: $i" -ForegroundColor Green
+    Write-Host "Резервная копия: $version"
     # Retain three undo logs and the fourth baseline. Preserve imports of untracked folders.
     $history = @(Get-History)
     for ($j=3; $j -lt $history.Count; $j++) {
@@ -430,8 +536,16 @@ function Save-Update {
     }
 }
 
+function Test-GameExecutable($path) {
+    if (!$path) { return $false }
+    foreach ($exe in $gameExecutables) {
+        if ([IO.File]::Exists([IO.Path]::Combine($path, $exe))) { return $true }
+    }
+    return $false
+}
+
 function Select-Game {
-    $value = (Read-Host 'Путь к папке игры, где лежит RimWorldWin64.exe').Trim().Trim('"')
+    $value = (Read-Host 'Путь к папке игры или файлу RimWorld.exe').Trim().Trim('"')
     if (!$value) { throw 'Путь не указан.' }
     if ([IO.File]::Exists($value)) { $value = [IO.Path]::GetDirectoryName($value) }
     $path = [IO.Path]::GetFullPath($value).TrimEnd([char[]]'\/')
@@ -441,7 +555,7 @@ function Select-Game {
 }
 
 function Assert-Game($path) {
-    if (![IO.File]::Exists("$path/RimWorldWin64.exe")) { throw 'В выбранной папке нет RimWorldWin64.exe.' }
+    if (!(Test-GameExecutable $path)) { throw 'В выбранной папке нет RimWorld.exe или RimWorldWin64.exe.' }
     $src = $root.Replace('\','/') + '/'
     $dst = $path.Replace('\','/') + '/'
     if ($src.StartsWith($dst,[StringComparison]::OrdinalIgnoreCase) -or $dst.StartsWith($src,[StringComparison]::OrdinalIgnoreCase)) {
@@ -458,7 +572,7 @@ function Start-Installer {
         $game = ''
         if ([IO.File]::Exists("$homeDir/game.txt")) { $game = [IO.File]::ReadAllText("$homeDir/game.txt",$utf8) }
         while ($true) {
-            if (!$game -or ![IO.File]::Exists("$game/RimWorldWin64.exe")) { $game = Select-Game }
+            if (!(Test-GameExecutable $game)) { $game = Select-Game }
             Assert-Game $game
             $plain = @{}
             $id = [BitConverter]::ToString($hash.ComputeHash($utf8.GetBytes($game.ToLowerInvariant()))).Replace('-','').Substring(0,16)
@@ -466,20 +580,26 @@ function Start-Installer {
             Assert-PlainPath $state
             Assert-PlainPath "$game/Mods"
             Assert-PlainPath "$data/Config"
-            Write-Host "`nHSK Reforged    $game`nНастройки    $data/Config"
+            Write-Host "`n  HSK Reforged / Установщик" -ForegroundColor Cyan
+            Write-Host '  ─────────────────────────────────────' -ForegroundColor DarkCyan
+            Write-Host "  Игра        $game"
+            Write-Host "  Настройки   $data/Config"
+            Write-Host ""
             if ([IO.Directory]::Exists("$state/pending")) {
                 if (!(Confirm-Action 'Установка была прервана. Восстановить прежние файлы?')) { return }
                 Undo-Pending
             }
             $last = @(Get-History)[0]
-            Write-Host '1  Установить или обновить сборку'
-            Write-Host '2  Показать изменения без установки'
-            Write-Host '3  Проверить файлы установленной версии'
-            Write-Host '4  Откатить последнюю установку или сброс'
-            Write-Host '5  Вернуть настройки сборки и порядок модов, сохранив клавиши'
-            Write-Host '6  Выбрать другую папку игры'
-            Write-Host '0  Выход'
-            $mode = Read-Host 'Выберите действие'
+            $buttons = @(
+                '1  Установить или обновить сборку'
+                '2  Показать изменения без установки'
+                '3  Проверить установленную версию'
+                '4  Откатить последнюю операцию'
+                '5  Вернуть настройки сборки, сохранив клавиши'
+                '6  Выбрать папку игры'
+                '0  Выход'
+            )
+            $mode = Read-Menu '  Действие' $buttons @('1','2','3','4','5','6','0') 0
             if (!$mode -or $mode -eq '0') { return }
             if ($mode -eq '6') { $game = Select-Game; continue }
             if ($mode -notin '1','2','3','4','5') { continue }
