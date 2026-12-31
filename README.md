@@ -32,6 +32,23 @@
 | Utility Columns SK · Grand Colums | Функциональные и декоративные колонны в разделе «Архитектор → Конструкции → Колонны». |
 | Better Map Sizes | Выбор размера карты. |
 
+## Дополнительные модули LFS UI Rethemed
+
+Для HSK Reforged 1.7 можно собрать дополнение из десяти исходных ZIP-архивов.
+Оно включает Ideology, Relationships, Info Card, Colonist Portrait, Schedule, Assign, Plants, Gizmos и Loading Screen.
+Psycasts включается только при активном Vanilla Psycasts Expanded. Plants заменяет Nice Plants Menu в активном профиле.
+Оригинальные ZIP и страницы модов перечислены в [каталоге дополнения](Reforged/ui-rethemed.json).
+
+Из корня распакованной сборки запустите Python 3.8 или новее, указав каталог исходных ZIP и путь для нового архива.
+
+```sh
+python Reforged/add_rethemed.py /path/to/archives HSK-Reforged-UI-Rethemed-1.7.zip
+```
+
+Распакуйте готовое дополнение поверх той же распакованной сборки и запустите обычный установщик.
+Дополнение содержит профиль и контрольные суммы для этой версии базы. После обновления сборки создайте его заново.
+В архивах есть английский интерфейс. Для русского языка нужны отдельные переводы.
+
 ## Авторы дополнений
 
 - NEPH, Maxim и Pacas — Utility Columns SK. ABAHrAPD — Grand Colums.

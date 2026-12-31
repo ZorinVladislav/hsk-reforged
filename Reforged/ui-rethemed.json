@@ -1,0 +1,72 @@
+[
+  {
+    "packageId": "lazyfridaystudio.uirethemed.ideology",
+    "path": "Mods/[custom] LFS UI Rethemed - Ideology",
+    "asset": "3834172773_lfsuirethemedideology.zip",
+    "sha256": "d70a486538a2615a97d55ca8c0237dcffc06176edff750fa75df6d467134a441",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834172773"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.relationships",
+    "path": "Mods/[custom] LFS UI Rethemed - Relationships",
+    "asset": "3840876824_lfsuirethemedrelationships.zip",
+    "sha256": "650d423ed9b6913d4efd47fc9092834740cf51cfef8a3148700323e5e1e5221f",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3840876824"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.infocard",
+    "path": "Mods/[custom] LFS UI Rethemed - Info Card",
+    "asset": "3843294270_lfsuirethemedinfocard.zip",
+    "sha256": "a85918f84f3533a27d3c59d31b9d9754616f865cdb1331fcb88ed75921157118",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3843294270"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.colonistportrait",
+    "path": "Mods/[custom] LFS UI Rethemed - Colonist Portrait",
+    "asset": "3847790828_lfsuirethemedcolonistportrait.zip",
+    "sha256": "d7163db9ebcdfb85cc18f85260adaea667cb9483b8704c3f159daaef091b6439",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847790828"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.schedule",
+    "path": "Mods/[custom] LFS UI Rethemed - Schedule",
+    "asset": "3844746798_lfsuirethemedschedule.zip",
+    "sha256": "5e23d046715828713ae007e8f9f8d08ceae733691621aa71fbad0c25f51ea862",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3844746798"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.assign",
+    "path": "Mods/[custom] LFS UI Rethemed - Assign",
+    "asset": "3852278467_lfsuirethemedassign.zip",
+    "sha256": "1636226fdf385af2bcf35ebf64c75ef32ae84fd29d5f29f153429af2feccf784",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852278467"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.plants",
+    "path": "Mods/[custom] LFS UI Rethemed - Plants",
+    "asset": "3854696459_lfsuirethemedplants.zip",
+    "sha256": "7a0db146307a6d6ef3f15776c6666ddebbc183b92979393799bbecb41214a7be",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854696459"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.gizmos",
+    "path": "Mods/[custom] LFS UI Rethemed - Gizmos",
+    "asset": "3864299640_lfsuirethemedgizmos.zip",
+    "sha256": "6c2ee983dbdb27589e23f421e392cde88b0b3efd555270c3af9daf2ae7ebf89d",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864299640"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.loadingscreen",
+    "path": "Mods/[custom] LFS UI Rethemed - Loading Screen",
+    "asset": "3850563963_lfsuirethemedloadingscreen.zip",
+    "sha256": "9d12f6a0cc2eb9c58c1c21880104ec74f6c00301d9c9d07337e575214220604f",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850563963"
+  },
+  {
+    "packageId": "lazyfridaystudio.uirethemed.psycasts",
+    "path": "Mods/[custom] LFS UI Rethemed - Psycasts",
+    "asset": "3861624222_lfsuirethemedpsycasts.zip",
+    "sha256": "56c8f99f1f48cc799599f7ddb1f9451abf07cdb287f079d7c7cc121ae22e86f9",
+    "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861624222"
+  }
+]
