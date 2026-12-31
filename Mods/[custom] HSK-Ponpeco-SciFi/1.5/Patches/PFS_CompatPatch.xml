@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[starts-with(defName, "PFS_")]//replaceTags</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[starts-with(defName, "PFS_")]//drawStyleCategory</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[starts-with(defName, "PFS_")]//canLandGravshipOn</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[starts-with(defName, "PFS_")]//isAirtight</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[starts-with(defName, "PFS_")]//isStuffableAirtight</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[@Name="PFSTableGatherSpotBase"]/replaceTags</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[@Name="PFSDoorBase"]/replaceTags</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[@Name="PFSDoorBase"]/forceMoveItemsBeforeConstruction</xpath>
+</Operation>
+
+<Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[@Name="PFSDoorBase"]//canExchangeVacuum</xpath>
+</Operation>
+
+
+
+
+
+
+
+</Patch>

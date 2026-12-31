@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+
+  <PFS_DecoTablewareA.label>Sci-Fi кувшин</PFS_DecoTablewareA.label>
+
+  <PFS_DecoTablewareA.description>Черный кувшин. Он призван добавить нотку повседневной жизни, но его холодная, минималистичная форма вряд ли достигает этого эффекта.\n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет.</PFS_DecoTablewareA.description>
+
+
+  <PFS_DecoTablewareB.label>Sci-Fi декор</PFS_DecoTablewareB.label>
+
+  <PFS_DecoTablewareB.description>Черный декор. Форма напоминает "фрукты", что в RimWorld может показаться странным. \nЭто результат того, как люди из будущего или цивилизаций с искусственным мозгом посмотрели на старые интерьерные журналы и решили, что тарелка будет выглядеть остроумно. \n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет.</PFS_DecoTablewareB.description>
+
+
+  <PFS_DecoTablewareC.label>Sci-Fi чашка</PFS_DecoTablewareC.label>
+  <PFS_DecoTablewareC.description>Черная, безжизненная чайная чашка. Ее дизайн настолько лишен тепла, что кажется, будто она способна охладить сам чай.\n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет.</PFS_DecoTablewareC.description>
+
+
+  <PFS_DecoTablewareD.label>Sci-Fi стакан</PFS_DecoTablewareD.label>
+  <PFS_DecoTablewareD.description>Стакан, наполненный слегка светящейся голубой жидкостью. Конечно, это всего лишь украшение — пить её было бы немыслимо! \nЕё неестественный цвет создаёт ощущение чего-то потустороннего. \n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет.</PFS_DecoTablewareD.description>
+
+
+  <PFS_DoorFrameA.label>Sci-Fi дверная рама A</PFS_DoorFrameA.label>
+
+  <PFS_DoorFrameA.description>Железная рама для двери. \nКрасновато-коричневая ржавчина напоминает атмосферу старого космического корабля. \n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет. Нельзя красить.</PFS_DoorFrameA.description>
+
+
+  <PFS_DoorFrameB.label>Sci-Fi дверная рама B</PFS_DoorFrameB.label>
+
+  <PFS_DoorFrameB.description>Железная рама для двери. \nЗолотистые и черные полосы с механизмом ввода кода напоминают атмосферу изоляционного помещения или лаборатории. \n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет. Большая часть можно красить по желанию.</PFS_DoorFrameB.description>
+
+
+  <PFS_DoorFrameC.label>Sci-Fi дверная рама C</PFS_DoorFrameC.label>
+
+  <PFS_DoorFrameC.description>Железная рама для двери. \nБелая, но с выделенными трубами и швами, создает механическую и безупречную атмосферу. \n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет. Нельзя красить.</PFS_DoorFrameC.description>
+
+
+  <PFS_DoorSlope.label>Sci-Fi дверной порог</PFS_DoorSlope.label>
+
+  <PFS_DoorSlope.description>Плавный порожек, который совершенно не мешает движению.\nЕстественно смотрится, если уложить его точно в дверном проеме.\n\nНемного повышает красоту комнаты, но не имеет других эффектов.</PFS_DoorSlope.description>
+
+
+  <PFS_HoloGlassPanel.label>Sci-Fi голо-экран</PFS_HoloGlassPanel.label>
+
+  <PFS_HoloGlassPanel.description>Светящийся голографический дисплей. Невозможно использовать в качестве защиты. \n\nПри подключении к электропитанию освещает ограниченную область.</PFS_HoloGlassPanel.description>
+
+
+  <PFS_MiniHoloGlass.label>Sci-Fi мини-панель</PFS_MiniHoloGlass.label>
+
+  <PFS_MiniHoloGlass.description>Небольшая голографическая панель.\nЕе можно разместить на столах или комодах в качестве простого украшения.\nИз-за своего компактного размера она не излучает достаточно света, чтобы служить лампой.</PFS_MiniHoloGlass.description>
+
+
+  <PFS_HoloGlassDesktop.label>Sci-Fi ПК</PFS_HoloGlassDesktop.label>
+
+  <PFS_HoloGlassDesktop.description>Персональный компьютер, сочетающий в себе голографический монитор и сенсорную панель.\nИдеально подходит для игры в «Сапёра» и имитации работы.\nТолько имейте в виду — голографический экран полностью виден сзади.\n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет.</PFS_HoloGlassDesktop.description>
+
+
+  <PFS_MetalTeddyBear.label>Sci-Fi медведь</PFS_MetalTeddyBear.label>
+
+  <PFS_MetalTeddyBear.description>Плюшевый мишка, выкованный из металла.\nЕго жесткое тело делает его ни приятным на ощупь, ни полезным, но, похоже, он полон решимости попытаться.\n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет.</PFS_MetalTeddyBear.description>
+
+
+  <PFS_TabletopPlant.label>Sci-Fi колба с растением</PFS_TabletopPlant.label>
+
+  <PFS_TabletopPlant.description>Небольшое растение, помещенное в прозрачную стеклянную капсулу. \nДаже в стерильном, механизированном пространстве оно создает едва уловимое ощущение жизни. \n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет.</PFS_TabletopPlant.description>
+
+
+  <PFS_ObsidianFigurine.label>Sci-Fi композиция</PFS_ObsidianFigurine.label>
+
+  <PFS_ObsidianFigurine.description>Стильная композиция из обсидианового сердечника, подвешенного в изящной металлической раме.\n Механизм, удерживающий обсидиан в воздухе, остается полной загадкой. \n\nУвеличивает немного красоту комнаты, но никаких других эффектов нет. Можно красить только рамку.</PFS_ObsidianFigurine.description>
+
+</LanguageData>

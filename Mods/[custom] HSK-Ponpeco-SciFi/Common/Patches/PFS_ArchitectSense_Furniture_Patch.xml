@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_AdvancedBeds"]/defNames</xpath>
+    <value>
+      <li>PFS_Bed</li>
+      <li>PFS_DoubleBed</li>
+      <li>PFS_BedB</li>
+      <li>PFS_DoubleBedB</li>
+      <li>PFS_RoyalBed</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_AnimalFurniture"]/defNames</xpath>
+    <value>
+      <li>PFS_AnimalBed</li>
+    </value>
+  </Operation>
+
+  <!-- Внедряем Sci-Fi детскую люльку в специальную категорию HSK с проверкой на DLC -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_SpecialBeds"]/defNames</xpath>
+    <value>
+      <li MayRequire="Ludeon.RimWorld.Biotech">PFS_Crib</li>
+    </value>
+  </Operation>
+
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_ClothLockers"]/defNames</xpath>
+    <value>
+      <li>PFS_EndTable</li>
+	  <li>PFS_DresserA</li>
+      <li>PFS_DresserB</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_TablesM"]/defNames</xpath>
+    <value>
+       <li>PFS_TableMini</li>
+       <li>PFS_TableMiniB</li>
+       <li>PFS_TableB</li>
+       <li>PFS_TableC</li>
+       <li>PFS_HexaTable</li>
+       <li>PFS_ZFrameTable</li>
+       <li>PFS_Table3x2a</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Seats"]/defNames</xpath>
+    <value>
+      <li>PFS_Stool</li>
+	  <li>PFS_StoolB</li>
+      <li>PFS_DiningChair</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_ComfortableSeats"]/defNames</xpath>
+    <value>
+      <li>PFS_Armchair</li>
+	  <li>PFS_ArmchairB</li>
+      <li>PFS_Couch</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Lamps"]/defNames</xpath>
+    <value>
+      <li>PFS_CubeLight</li>
+	  <li>PFS_TriLight</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_LEDLamps"]/defNames</xpath>
+    <value>
+      <li>PFS_FloorlineLight</li>
+    </value>
+  </Operation>
+
+   <!-- 1. РАЗВЛЕЧЕНИЯ: Покерный и Бильярдный Sci-Fi столы
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_JoyReal"]/defNames</xpath>
+    <value>
+      <li>PFS_PokerTable</li>
+      <li>PFS_BilliardsTable</li>
+    </value>
+  </Operation>
+  -->
+
+  <!-- 2. Контейнеры для хранения   -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Containers"]/defNames</xpath>
+    <value>
+      <li>PFS_ShelfSmall</li>
+	  <li>PFS_Shelf</li>
+      <li>PFS_DisplayPod</li>
+    </value>
+  </Operation>
+
+
+  <!-- 3. КЛИМАТ: Sci-Fi обогреватель -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Heaters"]/defNames</xpath>
+    <value>
+      <li>PFS_Heater</li>
+    </value>
+  </Operation>
+
+  <!-- 4. ОБОРОНА: Sci-Fi баррикада -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Fortifications"]/defNames</xpath>
+    <value>
+      <li>PFS_Barricade</li>
+    </value>
+  </Operation>
+
+
+
+</Patch>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ArchitectSense.DesignationSubCategoryDef>
+    <defName>SubCategory_PFS_PanelTile</defName>
+    <label>PFS Hull Plating</label>
+    <description>Advanced metal panels for spaceships and bunkers.</description>
+    <defNames>
+	  <li>PFS_CompositePanel_Black</li>
+	  <li>PFS_CompositePanel_Gray</li>
+	  <li>PFS_CompositePanel</li>
+	  <li>PFS_BlackPanel</li>
+      <li>PFS_GrayPanel</li>
+      <li>PFS_WhitePanel</li>
+	  <li>PFS_BlackPanelB</li>
+      <li>PFS_GrayPanelB</li>
+      <li>PFS_WhitePanelB</li>
+      <li>PFS_RustGrate</li>
+    </defNames>
+    <designationCategory>OutsideFloors</designationCategory>
+    <debug>false</debug>
+  </ArchitectSense.DesignationSubCategoryDef>
+
+
+  <ArchitectSense.DesignationSubCategoryDef>
+    <defName>SubCategory_PFS_Tile</defName>
+    <label>PFS Tiles</label>
+    <description>High-tech composite tiles for interior spaces.</description>
+    <defNames>
+      <li>PFS_HexaTile</li>
+      <li>PFS_HexaTileB</li>
+      <li>PFS_TRONTile</li>
+      <li>PFS_WhiteTile</li>
+      <li>PFS_GrayTile</li>
+      <li>PFS_BlackTile</li>
+      <li>PFS_ClearBlueTile</li>
+      <li>PFS_ClearGrayTile</li>
+    </defNames>
+    <designationCategory>OutsideFloors</designationCategory>
+    <debug>false</debug>
+  </ArchitectSense.DesignationSubCategoryDef>
+
+
+  <ArchitectSense.DesignationSubCategoryDef>
+    <defName>SubCategory_PFS_LFDropdown</defName>
+    <label>PFS LF Dropdown</label>
+    <description>Luxurious, high-end luminous and neon Sci-Fi floors.</description>
+    <defNames>
+      <li>PFS_LuminousFlooring</li>
+      <li>PFS_LF_CoolGray</li>
+      <li>PFS_LF_Black</li>
+      <li>PFS_LF_DustyAmethyst</li>
+      <li>PFS_LF_Mint</li>
+      <li>PFS_LF_Cyan</li>
+    </defNames>
+    <designationCategory>OutsideFloors</designationCategory>
+    <debug>false</debug>
+  </ArchitectSense.DesignationSubCategoryDef>
+
+  <ArchitectSense.DesignationSubCategoryDef>
+    <defName>SubCategory_PFS_Columns</defName>
+    <label>Sci-Fi Columns</label>
+    <description>Sci-fi style support columns.</description>
+    <defNames>
+      <li>PFS_ColumnA</li>
+      <li>PFS_ColumnB</li>
+      <li>PFS_ColumnC</li>
+    </defNames>
+    <designationCategory>Structure</designationCategory>
+    <debug>false</debug>
+	<order>2</order>
+  </ArchitectSense.DesignationSubCategoryDef>
+
+    <ArchitectSense.DesignationSubCategoryDef>
+    <defName>SubCategory_PFS_Doors</defName>
+    <label>PFS Doors</label>
+    <description>Sci-fi inspired steel doors and door frames.</description>
+    <defNames>
+	  <li>PFS_SteelDoor</li>
+	  <li>PFS_AutodoorB</li>
+	  <li>PFS_AutodoorC</li>
+	  <li>PFS_HoloGlassAutodoor</li>
+	  <li>PFS_DoorSlope</li>
+      <li>PFS_DoorFrameA</li>
+      <li>PFS_DoorFrameB</li>
+      <li>PFS_DoorFrameC</li>
+    </defNames>
+    <designationCategory>Structure</designationCategory>
+    <debug>false</debug>
+	<order>3</order>
+  </ArchitectSense.DesignationSubCategoryDef>
+
+
+  <ArchitectSense.DesignationSubCategoryDef>
+    <defName>SubCategory_PFS_TableDeco</defName>
+    <label>Sci-Fi Table Decoration</label>
+    <description>Small decorative elements that can be placed on tables and chests of drawers.</description>
+    <defNames>
+      <li>PFS_MetalTeddyBear</li>
+      <li>PFS_DecoTablewareA</li>
+      <li>PFS_DecoTablewareB</li>
+      <li>PFS_DecoTablewareC</li>
+      <li>PFS_DecoTablewareD</li>
+      <li>PFS_TabletopPlant</li>
+      <li>PFS_ObsidianFigurine</li>
+      <li>PFS_MiniHoloGlass</li>
+      <li>PFS_HoloGlassDesktop</li>
+    </defNames>
+    <designationCategory>Furniture</designationCategory>
+    <debug>false</debug>
+    <order>180</order>
+  </ArchitectSense.DesignationSubCategoryDef>
+
+</Defs>

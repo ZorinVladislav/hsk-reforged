@@ -232,6 +232,14 @@ mods:
     sha256: 78592b4945ae0093973e05ca36a2f7aafbb4cc92760cfc202afa66d869f67c91
   - method: local
     activation: required
+    packageId: arjuna.hsk.ponpeco.pfsf
+    path: Mods/[custom] HSK-Ponpeco-SciFi
+  - method: local
+    activation: required
+    packageId: aoba.fortress.neolithic
+    path: Mods/[custom] Neolithic Fortifications HSK
+  - method: local
+    activation: required
     packageId: local.blocksmenucrafting
     path: Mods/[custom] Craft Menu
   - method: manual

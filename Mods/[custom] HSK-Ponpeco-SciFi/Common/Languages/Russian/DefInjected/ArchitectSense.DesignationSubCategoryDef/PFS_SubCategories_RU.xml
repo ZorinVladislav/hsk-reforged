@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <SubCategory_PFS_PanelTile.label>Sci-Fi обшивка корпуса</SubCategory_PFS_PanelTile.label>
+  <SubCategory_PFS_PanelTile.description>Продвинутые металлические панели для космических кораблей и бункеров.</SubCategory_PFS_PanelTile.description>
+
+  <SubCategory_PFS_Tile.label>Sci-Fi плитка</SubCategory_PFS_Tile.label>
+  <SubCategory_PFS_Tile.description>Высокотехнологичная композитная плитка для внутренних помещений.</SubCategory_PFS_Tile.description>
+
+  <SubCategory_PFS_LFDropdown.label>Sci-Fi луминесцентные покрытия</SubCategory_PFS_LFDropdown.label>
+  <SubCategory_PFS_LFDropdown.description>Плиты с прозрачными материалами, в которых встроены источники света.</SubCategory_PFS_LFDropdown.description>
+
+
+  <SubCategory_PFS_Columns.label>Sci-Fi колонны</SubCategory_PFS_Columns.label>
+  <SubCategory_PFS_Columns.description>Продвинутые опорные колонны в стиле научной фантастики.</SubCategory_PFS_Columns.description>
+
+  <SubCategory_PFS_Doors.label>Sci-Fi двери</SubCategory_PFS_Doors.label>
+  <SubCategory_PFS_Doors.description>Стальные двери и дверные рамы в стиле научной фантастики.</SubCategory_PFS_Doors.description>
+
+   <SubCategory_PFS_TableDeco.label>Sci-Fi декор</SubCategory_PFS_TableDeco.label>
+  <SubCategory_PFS_TableDeco.description>Мелкие элементы декора, которые можно размещать на столах и комодах.</SubCategory_PFS_TableDeco.description>
+
+</LanguageData>

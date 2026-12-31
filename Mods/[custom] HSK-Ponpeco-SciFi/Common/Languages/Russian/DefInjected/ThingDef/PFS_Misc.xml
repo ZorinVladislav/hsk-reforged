@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <PFS_FirefoamPopper.label>Sci-Fi пенный огнетушитель</PFS_FirefoamPopper.label>
+  <PFS_FirefoamPopper.description>Когда устройство безопасности обнаруживает возгорание, оно срабатывает и распыляет пенное огнетушащее средство по кругу. Также возможна ручная активация.\nОбладает теми же характеристиками, что и обычный пенный огнетушитель.</PFS_FirefoamPopper.description>
+  <!-- EN: Trigger {0_label} -->
+<!--  <PFS_FirefoamPopper.comps.CompUsable.useLabel>TODO</PFS_FirefoamPopper.comps.CompUsable.useLabel>-->
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+
+
+
+
+
+<CommandAutoRebuild_Building>Автоматическое восстановление</CommandAutoRebuild_Building>
+
+
+<CommandAutoRebuild_BuildingDesc>Если включено, этот объект будет автоматически восстанавливаться при его уничтожении.</CommandAutoRebuild_BuildingDesc>
+
+
+
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+ <PFS_Shelf.label>Sci-Fi ящик</PFS_Shelf.label>
+  <PFS_Shelf.description>Контейнер для хранения с крышкой.\nПредотвращает порчу хранящихся вещей и помогает поддерживать порядок в комнате.\nВмещает до трех стаков предметов.\n\nПри активации функции Adaptive Storage Framework внешний вид ящика автоматически выравнивается, не влияя на его вместимость или другие характеристики.</PFS_Shelf.description>
+
+
+  <PFS_ShelfSmall.label>Sci-Fi маленький ящик</PFS_ShelfSmall.label>
+  <PFS_ShelfSmall.description>Компактный контейнерный стеллаж для хранения вещей.\nХранимые вещи не испортятся и не нарушат внешний вид помещения.\nИз-за ограниченного пространства хранение крупных предметов внутри невозможно.</PFS_ShelfSmall.description>
+
+   <PFS_DisplayPod.label>Sci-Fi витрина</PFS_DisplayPod.label>
+  <PFS_DisplayPod.description>Витрина для демонстрации особых предметов.\nХранимые предметы не портятся. Вмещает только один стак. Крупногабаритные предметы не помещаются.\nПри включении питания освещает небольшую площадь.</PFS_DisplayPod.description>
+
+
+</LanguageData>

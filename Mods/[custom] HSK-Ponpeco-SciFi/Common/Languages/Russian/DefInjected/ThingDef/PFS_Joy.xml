@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+
+  <PFS_PokerTable.label>Sci-Fi покерный стол</PFS_PokerTable.label>
+  <PFS_PokerTable.description>Стол, предназначенный для карточных игр.\nИдеально подходит для проверки стратегического мышления и немного удачи.\nДля использования необходимо разместить рядом стулья.\nПри подключении к электросети обеспечивает освещение, но в карточные игры можно играть и без электричества.</PFS_PokerTable.description>
+
+  <PFS_BilliardsTable.label>Sci-Fi бильярдный стол</PFS_BilliardsTable.label>
+  <PFS_BilliardsTable.description>Элегантный черный бильярдный стол.\nИгра на нем улучшает навыки стрельбы.\nОбеспечивает подсветку при подключении к электросети, но играть можно и без электричества.</PFS_BilliardsTable.description>
+
+</LanguageData>

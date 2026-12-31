@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+
+
+  <PFS_WhitePanel.label>Sci-Fi белый панельный пол</PFS_WhitePanel.label>
+  <PFS_WhitePanel.description>Панели, соединенные в одно целое.</PFS_WhitePanel.description>
+
+  <PFS_GrayPanel.label>Sci-Fi серый панельный пол</PFS_GrayPanel.label>
+  <PFS_GrayPanel.description>Панели, соединенные в одно целое.</PFS_GrayPanel.description>
+
+
+  <PFS_BlackPanel.label>Sci-Fi черный панельный пол</PFS_BlackPanel.label>
+  <PFS_BlackPanel.description>Панели, соединенные в одно целое.</PFS_BlackPanel.description>
+
+
+  <PFS_WhitePanelB.label>Sci-Fi белый панельный пол B</PFS_WhitePanelB.label>
+  <PFS_WhitePanelB.description>Панели, соединенные в одно целое.</PFS_WhitePanelB.description>
+
+<PFS_GrayPanelB.label>Sci-Fi серый панельный пол B</PFS_GrayPanelB.label>
+  <PFS_GrayPanelB.description>Панели, соединенные в одно целое.</PFS_GrayPanelB.description>
+
+
+  <PFS_BlackPanelB.label>Sci-Fi черный панельный пол B</PFS_BlackPanelB.label>
+  <PFS_BlackPanelB.description>Панели, соединенные в одно целое.</PFS_BlackPanelB.description>
+
+
+
+  <PFS_CompositePanel.label>Sci-Fi белый случайный панельный пол</PFS_CompositePanel.label>
+  <PFS_CompositePanel.description>Панели, соединенные случайным образом.</PFS_CompositePanel.description>
+
+  <PFS_CompositePanel_Gray.label>Sci-Fi серый случайный панельный пол</PFS_CompositePanel_Gray.label>
+  <PFS_CompositePanel_Gray.description>Панели, соединенные случайным образом.</PFS_CompositePanel_Gray.description>
+
+  <PFS_CompositePanel_Black.label>Sci-Fi черный случайный панельный пол</PFS_CompositePanel_Black.label>
+  <PFS_CompositePanel_Black.description>Панели, соединенные случайным образом.</PFS_CompositePanel_Black.description>
+
+
+  <PFS_RustGrate.label>Sci-Fi железобетонные плиты</PFS_RustGrate.label>
+  <PFS_RustGrate.description>Тяжелые и бездушные плиты с коррозией. Создают атмосферу силы и безделичества.</PFS_RustGrate.description>
+
+
+
+  <PFS_HexaTile.label>Sci-Fi шестиугольные плиты</PFS_HexaTile.label>
+  <PFS_HexaTile.description>Плиты в виде шестиугольников, соединенные вместе. Пустоты между плитами кажутся светящимися, хотя это иллюзия.</PFS_HexaTile.description>
+
+
+  <PFS_HexaTileB.label>Sci-Fi шестиугольные плиты B</PFS_HexaTileB.label>
+  <PFS_HexaTileB.description>Плиты в виде шестиугольников, соединенные вместе. Моноколорная расцветка создает спокойную атмосферу.</PFS_HexaTileB.description>
+
+
+
+  <PFS_TRONTile.label>Sci-Fi TRON плиты</PFS_TRONTile.label>
+  <PFS_TRONTile.description>Плиты с дизайном, напоминающим пространство компьютера. Черный фон с мерцающими линиями и паттернами, похожим на сетку проводов.</PFS_TRONTile.description>
+
+
+
+
+
+  <PFS_WhiteTile.label>Sci-Fi белые плиты</PFS_WhiteTile.label>
+  <PFS_WhiteTile.description>Простые и гладкие плиты с белым цветом. Приспосабливаются ко всем комнатам в зависимости от расцветки.</PFS_WhiteTile.description>
+
+   <PFS_GrayTile.label>Sci-Fi серые плиты</PFS_GrayTile.label>
+  <PFS_GrayTile.description>Гладкие плиты с серым цветом. Приспосабливаются ко всем комнатам в зависимости от расцветки.</PFS_GrayTile.description>
+
+
+  <PFS_BlackTile.label>Sci-Fi черные плиты</PFS_BlackTile.label>
+  <PFS_BlackTile.description>Мрачные плиты с темным цветом. Звук шагов в них звучит как "как-как".</PFS_BlackTile.description>
+
+
+  <PFS_ClearBlueTile.label>Sci-Fi прозрачные синие плиты</PFS_ClearBlueTile.label>
+  <PFS_ClearBlueTile.description>Половина прозрачных синих плит. Внутри слои света рассеивают свет мягко, создавая легкое ощущение плавания в пространстве.</PFS_ClearBlueTile.description>
+
+
+   <PFS_ClearGrayTile.label>Sci-Fi прозрачные серые плиты</PFS_ClearGrayTile.label>
+  <PFS_ClearGrayTile.description>Половина прозрачных серых плит. Внутри слои света рассеивают свет мягко, создавая легкое ощущение плавания в пространстве.</PFS_ClearGrayTile.description>
+
+
+
+
+  <PFS_LuminousFlooring.label>Sci-Fi луминесцентные плиты</PFS_LuminousFlooring.label>
+  <PFS_LuminousFlooring.description>Люминесцентные напольные плиты с возможностью покраски.</PFS_LuminousFlooring.description>
+
+
+  <PFSLuminousFlooringBase.description>Sci-Fi люминесцентные напольные плиты с возможностью покраски.</PFSLuminousFlooringBase.description>
+
+  <PFS_LF_CoolGray.label>Sci-Fi холодный серый</PFS_LF_CoolGray.label>
+  <PFS_LF_CoolGray.description>Люминесцентные напольные плиты с возможностью покраски.</PFS_LF_CoolGray.description>
+
+  <PFS_LF_Black.label>Sci-Fi холодный черный</PFS_LF_Black.label>
+  <PFS_LF_Black.description>Люминесцентные напольные плиты с возможностью покраски.</PFS_LF_Black.description>
+
+  <PFS_LF_DustyAmethyst.label>Sci-Fi аметист</PFS_LF_DustyAmethyst.label>
+  <PFS_LF_DustyAmethyst.description>Люминесцентные напольные плиты с возможностью покраски.</PFS_LF_DustyAmethyst.description>
+
+  <PFS_LF_Mint.label>Sci-Fi мята</PFS_LF_Mint.label>
+  <PFS_LF_Mint.description>Люминесцентные напольные плиты с возможностью покраски.</PFS_LF_Mint.description>
+
+  <PFS_LF_Cyan.label>Sci-Fi циан</PFS_LF_Cyan.label>
+  <PFS_LF_Cyan.description>Люминесцентные напольные плиты с возможностью покраски.</PFS_LF_Cyan.description>
+
+</LanguageData>

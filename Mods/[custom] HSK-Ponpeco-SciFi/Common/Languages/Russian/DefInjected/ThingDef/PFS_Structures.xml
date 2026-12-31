@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+
+
+  <PFS_SteelDoor.label>Sci-Fi стальная дверь</PFS_SteelDoor.label>
+  <PFS_SteelDoor.description>Тяжёлая дверь из стали.\nЦвет коррозии напоминает красный кофе, создавая атмосферу старого космического корабля, но не влияет на скорость открытия и закрытия.\n\nСтоимость и количество строительных работ больше обычной двери, но она имеет большую прочность.</PFS_SteelDoor.description>
+
+
+  <PFS_AutodoorB.label>Sci-Fi автодверь B</PFS_AutodoorB.label>
+  <PFS_AutodoorB.description>Автоматическая металлическая дверь.\nЗолотистые и чёрные полосы создают атмосферу изоляционного помещения или исследовательской лаборатории.\n\nМожно раскрашивать большую часть по своему выбору.</PFS_AutodoorB.description>
+
+
+  <PFS_AutodoorC.label>Sci-Fi автодверь C</PFS_AutodoorC.label>
+  <PFS_AutodoorC.description>Белая металлическая автоматическая дверь.\nВыполнена в стиле кибер-индастриал.\n\nНельзя красить.</PFS_AutodoorC.description>
+
+
+  <PFS_HoloGlassAutodoor.label>Sci-Fi голографическая автодверь</PFS_HoloGlassAutodoor.label>
+
+  <PFS_HoloGlassAutodoor.description>Прозрачная голографическая автоматическая дверь.\nИзготавливается из пластика, поэтому кажется более прочной, чем по внешнему виду. Умеренно яркие номера комнат и декоративные элементы всплывают.\nСветится только в узком диапазоне, что требует дополнительного энергопотребления.</PFS_HoloGlassAutodoor.description>
+
+
+  <PFS_ColumnA.label>Sci-Fi колонна A</PFS_ColumnA.label>
+  <PFS_ColumnA.description>Колонна, способная поддерживать крышу.\nМожно раскрашивать небольшую область по своему выбору.</PFS_ColumnA.description>
+
+
+  <PFS_ColumnB.label>Sci-Fi колонна B</PFS_ColumnB.label>
+  <PFS_ColumnB.description>Колонна, способная поддерживать крышу.\nПри подаче электроэнергии она обеспечивает освещение на небольшой площади.</PFS_ColumnB.description>
+
+
+  <PFS_ColumnC.label>Sci-Fi колонна C</PFS_ColumnC.label>
+  <PFS_ColumnC.description>Колонна, способная поддерживать крышу.\nПри подаче электроэнергии она обеспечивает освещение на небольшой площади.</PFS_ColumnC.description>
+
+
+
+</LanguageData>
