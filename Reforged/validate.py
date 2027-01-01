@@ -35,9 +35,13 @@ sources = yaml.safe_load((root / "sources.yaml").read_text(encoding="utf-8"))
 required = {item["packageId"].lower() for mod in sources["mods"]
             if mod.get("activation") == "required"
             for item in mod.get("packages", [mod])}
+optional = {item["packageId"].lower() for mod in sources["mods"]
+            if mod.get("activation") == "optional"
+            for item in mod.get("packages", [mod])}
+checked = required | optional
 disabled = {key.lower() for key in sources["disabled"]}
 for mod in sources["mods"]:
-    if mod.get("activation") not in ("required", "pending"):
+    if mod.get("activation") not in ("required", "optional", "pending"):
         continue
     for item in mod.get("packages", [mod]):
         folder = root / item["path"]
@@ -79,7 +83,7 @@ for key in order.keys() & metadata.keys():
         query = tag + "/li" + ("/packageId" if tag == "modDependencies" else "")
         for node in metadata[key].findall(query):
             other = (node.text or "").strip().lower()
-            if key not in required and other not in required and other not in disabled:
+            if key not in checked and other not in checked and other not in disabled:
                 continue
             if other not in order:
                 if tag == "modDependencies":

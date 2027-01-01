@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  UI Rethemed - Work's tab on UI Rethemed - Core's settings page. On it, players can give the Work
+  tab colours of its own for any of the theme's colours (no <coreColors>, so all of them), and pick
+  the colours below, which the theme has none of: what a priority box, a heading and a row say, and
+  each kind of colonist (colonists, slaves, guests, prisoners); and give the parts under <patterns>
+  a pattern of their own.
+
+  Each <color> names one of the theme's colours (Green, Red, Well...), so it follows the palette
+  picked in Core's settings, and Work's own pick of that colour, until a player picks one here;
+  RRGGBB is a fixed colour. The mod reads them by <key> (WorkColors in its code), so another mod can
+  patch a default or add a tab of its own.
+-->
+<Defs>
+  <UIRethemed.Core.ModThemeDef>
+    <defName>UIRethemedWork_Theme</defName>
+    <label>work</label>
+    <description>The Work tab: its priority boxes, headings, rows and kinds of colonist, and the patterns on its title bars and slots.</description>
+    <mod>LazyFridayStudio.UIRethemed.Work</mod>
+    <icon>hard-hat</icon>
+    <order>30</order>
+    <colors>
+      <li>
+        <key>boxOff</key>
+        <label>can't do (well)</label>
+        <description>The well behind a job the colonist can't do at all, under its hatching.</description>
+        <group>Priority boxes</group>
+        <color>Well</color>
+      </li>
+      <li>
+        <key>cantDo</key>
+        <label>can't do</label>
+        <description>The hatching on a job the colonist can't do at all (a trait, their background, their age).</description>
+        <group>Priority boxes</group>
+        <color>Panel</color>
+      </li>
+      <li>
+        <key>opposed</key>
+        <label>ideoligion won't</label>
+        <description>The mark in a box's corner when the colonist's ideoligion holds the job against them.</description>
+        <group>Priority boxes</group>
+        <color>Red</color>
+      </li>
+      <li>
+        <key>incapable</key>
+        <label>body can't</label>
+        <description>A box's outline when the colonist's body can't do the job just now (no sight, no hands).</description>
+        <group>Priority boxes</group>
+        <color>Red</color>
+      </li>
+      <li>
+        <key>lowSkill</key>
+        <label>very low skill</label>
+        <description>A box's outline when the job is on and the colonist's skill at it is 2 or less. Red, as the game's own warning on the box is.</description>
+        <group>Priority boxes</group>
+        <color>Red</color>
+      </li>
+      <li>
+        <key>skillAwful</key>
+        <label>skill 0</label>
+        <description>A box's shade for a colonist with no skill at the job. It's a near-black red, well apart from skill 4's lighter gray, so very low skill shows at a glance, as the gold edge shows high skill. It blends into skill 4's, and is the same whatever the theme. The priority's colour is only on its number.</description>
+        <group>Box shades</group>
+        <color>150707</color>
+      </li>
+      <li>
+        <key>skillBad</key>
+        <label>skill 4</label>
+        <description>A box's shade for a colonist with skill 4 at the job, between skill 0's and skill 14's. A job with no skills (hauling, cleaning) is shaded this gray too, so it never looks like low skill.</description>
+        <group>Box shades</group>
+        <color>484440</color>
+      </li>
+      <li>
+        <key>skillMid</key>
+        <label>skill 14</label>
+        <description>A box's shade for a colonist with skill 14 at the job, between skill 4's and skill 20's.</description>
+        <group>Box shades</group>
+        <color>76745D</color>
+      </li>
+      <li>
+        <key>skillExcellent</key>
+        <label>skill 20</label>
+        <description>A box's shade for a colonist with skill 20 at the job, warmed as the game's excellent box is, so its gold edge stands out.</description>
+        <group>Box shades</group>
+        <color>5E5C41</color>
+      </li>
+      <li>
+        <key>skillExcellentEdge</key>
+        <label>gold edge</label>
+        <description>The gold a box's edge turns as the colonist's skill rises. It starts at 8, shows clearly by 12 and is all gold from 16, whatever the passion.</description>
+        <group>Box shades</group>
+        <color>B6A33A</color>
+      </li>
+      <li>
+        <key>levelLow</key>
+        <label>skill 2 or less</label>
+        <description>A skill's number on a box (the Skill levels switch) at 2 or less, where the game warns the work is very badly done. It blends into the next colour by 5.</description>
+        <group>Skill levels</group>
+        <color>EE7474</color>
+      </li>
+      <li>
+        <key>levelMid</key>
+        <label>skill 5</label>
+        <description>A skill's number on a box at 5. It blends into the next colour by 8.</description>
+        <group>Skill levels</group>
+        <color>FFF693</color>
+      </li>
+      <li>
+        <key>levelHigh</key>
+        <label>skill 8 and up</label>
+        <description>A skill's number on a box from 8 up.</description>
+        <group>Skill levels</group>
+        <color>9BE59B</color>
+      </li>
+      <li>
+        <key>doingNow</key>
+        <label>doing now</label>
+        <description>The ring round the box of the job the colonist is doing right now, drawn a little lighter so it stands out from the box.</description>
+        <group>Priority boxes</group>
+        <color>Green</color>
+      </li>
+      <li>
+        <key>timer</key>
+        <label>timed hours</label>
+        <description>The clock on a box, and on a heading, whose job has hours of its own.</description>
+        <group>Priority boxes</group>
+        <color>Blue</color>
+      </li>
+      <li>
+        <key>covered</key>
+        <label>someone has it on</label>
+        <description>The line under a job's heading while someone who could do it has it on.</description>
+        <group>Headings</group>
+        <color>Green</color>
+      </li>
+      <li>
+        <key>uncovered</key>
+        <label>nobody has it on</label>
+        <description>The line under a job's heading while nobody who could do it has it on.</description>
+        <group>Headings</group>
+        <color>Red</color>
+      </li>
+      <li>
+        <key>picked</key>
+        <label>picked row</label>
+        <description>The tint and outline of a colonist's row selected for Batch changes under the list, and the checkbox that selects them.</description>
+        <group>Rows</group>
+        <color>Green</color>
+      </li>
+      <li>
+        <key>selected</key>
+        <label>selected on the map</label>
+        <description>What the row of a colonist selected on the map is lightened towards.</description>
+        <group>Rows</group>
+        <color>FFFFFF</color>
+      </li>
+      <li>
+        <key>kindColonist</key>
+        <label>colonists</label>
+        <description>Colonists' group in the list, their filter and the slots round their portraits.</description>
+        <group>Kinds</group>
+        <color>Green</color>
+      </li>
+      <li>
+        <key>kindSlave</key>
+        <label>slaves</label>
+        <description>Slaves' group in the list, their filter and the slots round their portraits.</description>
+        <group>Kinds</group>
+        <color>Yellow</color>
+      </li>
+      <li>
+        <key>kindGuest</key>
+        <label>guests</label>
+        <description>Guests' group in the list (refugees and others staying for a quest), their filter and the slots round their portraits.</description>
+        <group>Kinds</group>
+        <color>Blue</color>
+      </li>
+      <li>
+        <key>kindPrisoner</key>
+        <label>prisoners</label>
+        <description>Prisoners' group in the list, their filter and the slots round their portraits, where a mod puts prisoners to work. Orange, as the game names prisoners.</description>
+        <group>Kinds</group>
+        <color>AC662C</color>
+      </li>
+      <li>
+        <key>delete</key>
+        <label>delete</label>
+        <description>The Delete button on a template of your own: red whatever the theme, as it can't be undone.</description>
+        <group>Buttons</group>
+        <color>AC3A2C</color>
+      </li>
+      <li>
+        <key>reset</key>
+        <label>reset</label>
+        <description>The Reset button on a template that came with a mod: yellow whatever the theme, as it puts back what you changed.</description>
+        <group>Buttons</group>
+        <color>AC972C</color>
+      </li>
+    </colors>
+    <!-- Parts that can wear a pattern of their own, picked on this tab with the pattern picker; with
+         no <pattern>, they wear the theme's until the player picks one. The mod reads them by <key>
+         (WorkWidgets.TitleBarPattern, TemplatesPattern and SlotsPattern in its code). -->
+    <patterns>
+      <li>
+        <key>titleBar</key>
+        <label>title bar</label>
+        <description>The pattern on the Work tab's title bar.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>templates</key>
+        <label>windows</label>
+        <description>The pattern on the title bars of the Work tab's windows: the colonist card, the help, a template's window, the template editor and its icon picker.</description>
+        <group>Patterns</group>
+      </li>
+      <li>
+        <key>slots</key>
+        <label>slots</label>
+        <description>The pattern behind each colonist's portrait and each group's icon in the table and on the colonist card, and behind the clock on the timed hours strip.</description>
+        <group>Patterns</group>
+      </li>
+    </patterns>
+  </UIRethemed.Core.ModThemeDef>
+</Defs>

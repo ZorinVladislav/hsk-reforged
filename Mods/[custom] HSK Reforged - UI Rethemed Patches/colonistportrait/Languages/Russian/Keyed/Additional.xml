@@ -437,8 +437,8 @@
   <UIRethemedColonistPortrait_Settings_SquareSetsTip>Каждый квадрат имеет рамку в цвете своей группы.</UIRethemedColonistPortrait_Settings_SquareSetsTip>
   <UIRethemedColonistPortrait_Settings_SquaresOneRow>На одной линии</UIRethemedColonistPortrait_Settings_SquaresOneRow>
   <UIRethemedColonistPortrait_Settings_SquaresOneRowTip>Держите каждый квадрат на одной линии.</UIRethemedColonistPortrait_Settings_SquaresOneRowTip>
-  <UIRethemedColonistPortrait_Settings_ThemedBar>Тематический колонистский бар</UIRethemedColonistPortrait_Settings_ThemedBar>
-  <UIRethemedColonistPortrait_Settings_ThemedBarTip>Заменяет колонистский бар тематическим.</UIRethemedColonistPortrait_Settings_ThemedBarTip>
+  <UIRethemedColonistPortrait_Settings_ThemedBar>Оформление панели поселенцев</UIRethemedColonistPortrait_Settings_ThemedBar>
+  <UIRethemedColonistPortrait_Settings_ThemedBarTip>Применить тему к панели поселенцев. Снимите флажок, чтобы вернуть обычную панель.</UIRethemedColonistPortrait_Settings_ThemedBarTip>
   <UIRethemedColonistPortrait_Settings_TitleBold>Смелые титулы</UIRethemedColonistPortrait_Settings_TitleBold>
   <UIRethemedColonistPortrait_Settings_TitleBoldTip>На каждой из них название выделено жирным шрифтом.</UIRethemedColonistPortrait_Settings_TitleBoldTip>
   <UIRethemedColonistPortrait_Settings_Titles>Заголовки</UIRethemedColonistPortrait_Settings_Titles>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedWork_Theme.label>Работа</UIRethemedWork_Theme.label>
+  <UIRethemedWork_Theme.description>Вкладка «Работа»: ячейки приоритетов, заголовки, строки, категории поселенцев и узоры на заголовках и рамках.</UIRethemedWork_Theme.description>
+  <UIRethemedWork_Theme.colors.0.label>Фон недоступной работы</UIRethemedWork_Theme.colors.0.label>
+  <UIRethemedWork_Theme.colors.0.description>Фон под штриховкой ячейки работы, которую персонаж никогда не сможет выполнить.</UIRethemedWork_Theme.colors.0.description>
+  <UIRethemedWork_Theme.colors.0.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.0.group>
+  <UIRethemedWork_Theme.colors.1.label>Недоступная работа</UIRethemedWork_Theme.colors.1.label>
+  <UIRethemedWork_Theme.colors.1.description>Штриховка работы, недоступной из-за черты, предыстории или возраста.</UIRethemedWork_Theme.colors.1.description>
+  <UIRethemedWork_Theme.colors.1.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.1.group>
+  <UIRethemedWork_Theme.colors.2.label>Запрет идеолигии</UIRethemedWork_Theme.colors.2.label>
+  <UIRethemedWork_Theme.colors.2.description>Отметка в углу ячейки, если идеолигия осуждает работу.</UIRethemedWork_Theme.colors.2.description>
+  <UIRethemedWork_Theme.colors.2.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.2.group>
+  <UIRethemedWork_Theme.colors.3.label>Ограничение здоровья</UIRethemedWork_Theme.colors.3.label>
+  <UIRethemedWork_Theme.colors.3.description>Рамка ячейки, если персонаж временно не может работать, например из-за отсутствия зрения или рук.</UIRethemedWork_Theme.colors.3.description>
+  <UIRethemedWork_Theme.colors.3.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.3.group>
+  <UIRethemedWork_Theme.colors.4.label>Очень низкий навык</UIRethemedWork_Theme.colors.4.label>
+  <UIRethemedWork_Theme.colors.4.description>Красная рамка назначенной работы, если уровень навыка не выше 2.</UIRethemedWork_Theme.colors.4.description>
+  <UIRethemedWork_Theme.colors.4.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.4.group>
+  <UIRethemedWork_Theme.colors.5.label>Навык 0</UIRethemedWork_Theme.colors.5.label>
+  <UIRethemedWork_Theme.colors.5.description>Почти чёрный красный фон ячейки при нулевом навыке. Он переходит в серый оттенок уровня 4 и не зависит от темы. Цвет приоритета виден только на числе.</UIRethemedWork_Theme.colors.5.description>
+  <UIRethemedWork_Theme.colors.5.group>Оттенки ячеек</UIRethemedWork_Theme.colors.5.group>
+  <UIRethemedWork_Theme.colors.6.label>Навык 4</UIRethemedWork_Theme.colors.6.label>
+  <UIRethemedWork_Theme.colors.6.description>Серый фон ячейки при навыке 4, между оттенками уровней 0 и 14. Такой же фон у работ, не требующих навыка, например переноски и уборки.</UIRethemedWork_Theme.colors.6.description>
+  <UIRethemedWork_Theme.colors.6.group>Оттенки ячеек</UIRethemedWork_Theme.colors.6.group>
+  <UIRethemedWork_Theme.colors.7.label>Навык 14</UIRethemedWork_Theme.colors.7.label>
+  <UIRethemedWork_Theme.colors.7.description>Фон ячейки при навыке 14, между оттенками уровней 4 и 20.</UIRethemedWork_Theme.colors.7.description>
+  <UIRethemedWork_Theme.colors.7.group>Оттенки ячеек</UIRethemedWork_Theme.colors.7.group>
+  <UIRethemedWork_Theme.colors.8.label>Навык 20</UIRethemedWork_Theme.colors.8.label>
+  <UIRethemedWork_Theme.colors.8.description>Тёплый фон ячейки при навыке 20. На нём хорошо видна золотая рамка.</UIRethemedWork_Theme.colors.8.description>
+  <UIRethemedWork_Theme.colors.8.group>Оттенки ячеек</UIRethemedWork_Theme.colors.8.group>
+  <UIRethemedWork_Theme.colors.9.label>Золотая рамка</UIRethemedWork_Theme.colors.9.label>
+  <UIRethemedWork_Theme.colors.9.description>Золотой оттенок рамки ячейки. Появляется с навыка 8, хорошо заметен с 12 и заполняет всю рамку с 16 независимо от интереса.</UIRethemedWork_Theme.colors.9.description>
+  <UIRethemedWork_Theme.colors.9.group>Оттенки ячеек</UIRethemedWork_Theme.colors.9.group>
+  <UIRethemedWork_Theme.colors.10.label>Навык 2 и ниже</UIRethemedWork_Theme.colors.10.label>
+  <UIRethemedWork_Theme.colors.10.description>Цвет числа в ячейке при очень низком навыке. Переходит к следующему цвету к уровню 5.</UIRethemedWork_Theme.colors.10.description>
+  <UIRethemedWork_Theme.colors.10.group>Уровни навыков</UIRethemedWork_Theme.colors.10.group>
+  <UIRethemedWork_Theme.colors.11.label>Навык 5</UIRethemedWork_Theme.colors.11.label>
+  <UIRethemedWork_Theme.colors.11.description>Цвет числа в ячейке при навыке 5. Переходит к следующему цвету к уровню 8.</UIRethemedWork_Theme.colors.11.description>
+  <UIRethemedWork_Theme.colors.11.group>Уровни навыков</UIRethemedWork_Theme.colors.11.group>
+  <UIRethemedWork_Theme.colors.12.label>Навык 8 и выше</UIRethemedWork_Theme.colors.12.label>
+  <UIRethemedWork_Theme.colors.12.description>Цвет числа в ячейке при навыке 8 и выше.</UIRethemedWork_Theme.colors.12.description>
+  <UIRethemedWork_Theme.colors.12.group>Уровни навыков</UIRethemedWork_Theme.colors.12.group>
+  <UIRethemedWork_Theme.colors.13.label>Текущая работа</UIRethemedWork_Theme.colors.13.label>
+  <UIRethemedWork_Theme.colors.13.description>Светлая обводка ячейки работы, которую персонаж выполняет сейчас.</UIRethemedWork_Theme.colors.13.description>
+  <UIRethemedWork_Theme.colors.13.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.13.group>
+  <UIRethemedWork_Theme.colors.14.label>Почасовой приоритет</UIRethemedWork_Theme.colors.14.label>
+  <UIRethemedWork_Theme.colors.14.description>Цвет значка часов в ячейке и заголовке работы с почасовым приоритетом.</UIRethemedWork_Theme.colors.14.description>
+  <UIRethemedWork_Theme.colors.14.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.14.group>
+  <UIRethemedWork_Theme.colors.15.label>Работа назначена</UIRethemedWork_Theme.colors.15.label>
+  <UIRethemedWork_Theme.colors.15.description>Линия под заголовком работы, назначенной хотя бы одному подходящему персонажу.</UIRethemedWork_Theme.colors.15.description>
+  <UIRethemedWork_Theme.colors.15.group>Заголовки</UIRethemedWork_Theme.colors.15.group>
+  <UIRethemedWork_Theme.colors.16.label>Работа никому не назначена</UIRethemedWork_Theme.colors.16.label>
+  <UIRethemedWork_Theme.colors.16.description>Линия под заголовком работы, выключенной у всех, кто может её выполнять.</UIRethemedWork_Theme.colors.16.description>
+  <UIRethemedWork_Theme.colors.16.group>Заголовки</UIRethemedWork_Theme.colors.16.group>
+  <UIRethemedWork_Theme.colors.17.label>Выделенная строка</UIRethemedWork_Theme.colors.17.label>
+  <UIRethemedWork_Theme.colors.17.description>Оттенок и рамка строки выбранного для массовых изменений поселенца, а также цвет его флажка.</UIRethemedWork_Theme.colors.17.description>
+  <UIRethemedWork_Theme.colors.17.group>Строки</UIRethemedWork_Theme.colors.17.group>
+  <UIRethemedWork_Theme.colors.18.label>Выбран на карте</UIRethemedWork_Theme.colors.18.label>
+  <UIRethemedWork_Theme.colors.18.description>Оттенок подсветки строки персонажа, выбранного на карте.</UIRethemedWork_Theme.colors.18.description>
+  <UIRethemedWork_Theme.colors.18.group>Строки</UIRethemedWork_Theme.colors.18.group>
+  <UIRethemedWork_Theme.colors.19.label>Поселенцы</UIRethemedWork_Theme.colors.19.label>
+  <UIRethemedWork_Theme.colors.19.description>Цвет группы поселенцев, их фильтра и рамок портретов.</UIRethemedWork_Theme.colors.19.description>
+  <UIRethemedWork_Theme.colors.19.group>Категории</UIRethemedWork_Theme.colors.19.group>
+  <UIRethemedWork_Theme.colors.20.label>Рабы</UIRethemedWork_Theme.colors.20.label>
+  <UIRethemedWork_Theme.colors.20.description>Цвет группы рабов, их фильтра и рамок портретов.</UIRethemedWork_Theme.colors.20.description>
+  <UIRethemedWork_Theme.colors.20.group>Категории</UIRethemedWork_Theme.colors.20.group>
+  <UIRethemedWork_Theme.colors.21.label>Гости</UIRethemedWork_Theme.colors.21.label>
+  <UIRethemedWork_Theme.colors.21.description>Цвет группы гостей (в том числе беженцев и участников заданий), их фильтра и рамок портретов.</UIRethemedWork_Theme.colors.21.description>
+  <UIRethemedWork_Theme.colors.21.group>Категории</UIRethemedWork_Theme.colors.21.group>
+  <UIRethemedWork_Theme.colors.22.label>Заключённые</UIRethemedWork_Theme.colors.22.label>
+  <UIRethemedWork_Theme.colors.22.description>Цвет группы заключённых, их фильтра и рамок портретов, если мод позволяет привлекать их к работе. В игре заключённые отмечены оранжевым.</UIRethemedWork_Theme.colors.22.description>
+  <UIRethemedWork_Theme.colors.22.group>Категории</UIRethemedWork_Theme.colors.22.group>
+  <UIRethemedWork_Theme.colors.23.label>Удалить</UIRethemedWork_Theme.colors.23.label>
+  <UIRethemedWork_Theme.colors.23.description>Цвет кнопки удаления собственного шаблона. Она красная в любой теме, поскольку удаление нельзя отменить.</UIRethemedWork_Theme.colors.23.description>
+  <UIRethemedWork_Theme.colors.23.group>Кнопки</UIRethemedWork_Theme.colors.23.group>
+  <UIRethemedWork_Theme.colors.24.label>Сбросить</UIRethemedWork_Theme.colors.24.label>
+  <UIRethemedWork_Theme.colors.24.description>Цвет кнопки сброса встроенного шаблона. Она жёлтая в любой теме, поскольку сбрасывает внесённые изменения.</UIRethemedWork_Theme.colors.24.description>
+  <UIRethemedWork_Theme.colors.24.group>Кнопки</UIRethemedWork_Theme.colors.24.group>
+  <UIRethemedWork_Theme.patterns.0.label>Заголовок вкладки</UIRethemedWork_Theme.patterns.0.label>
+  <UIRethemedWork_Theme.patterns.0.description>Узор на заголовке вкладки «Работа».</UIRethemedWork_Theme.patterns.0.description>
+  <UIRethemedWork_Theme.patterns.0.group>Узоры</UIRethemedWork_Theme.patterns.0.group>
+  <UIRethemedWork_Theme.patterns.1.label>Окна</UIRethemedWork_Theme.patterns.1.label>
+  <UIRethemedWork_Theme.patterns.1.description>Узор на заголовках карточки поселенца, справки, окна шаблона, его редактора и окна выбора значка.</UIRethemedWork_Theme.patterns.1.description>
+  <UIRethemedWork_Theme.patterns.1.group>Узоры</UIRethemedWork_Theme.patterns.1.group>
+  <UIRethemedWork_Theme.patterns.2.label>Рамки</UIRethemedWork_Theme.patterns.2.label>
+  <UIRethemedWork_Theme.patterns.2.description>Узор под портретами и значками групп в таблице и карточке поселенца, а также под значком часов на шкале времени.</UIRethemedWork_Theme.patterns.2.description>
+  <UIRethemedWork_Theme.patterns.2.group>Узоры</UIRethemedWork_Theme.patterns.2.group>
+</LanguageData>

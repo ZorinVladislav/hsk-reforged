@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Pawn Control (VouLT.BetterPawnControl): its work policies, as a row under the table where it
+  puts its own under the game's Work table, loaded only while it's active (LoadFolders.xml). Its own row
+  is drawn by the game's table, which the themed tab doesn't draw, so the tab draws this one in its own
+  look, with the mod's own words, calling what the mod's row calls. As the menu opens, what everyone has
+  is saved to the policy in use. A policy picked is loaded on everyone. Copy, paste and its policies
+  window work as its buttons do. Its "disable on the Work tab" setting leaves the row out, as it leaves
+  its own out.
+-->
+<Defs>
+  <UIRethemed.Work.PresetSourceDef>
+    <defName>UIRethemedWork_BetterPawnControl</defName>
+    <label>Better Pawn Control</label>
+    <captionKey>BPC.CurrentWorkPolicy</captionKey>
+    <manageKey>BPC.Settings</manageKey>
+    <copyKey>BPC.Copy</copyKey>
+    <pasteKey>BPC.Paste</pasteKey>
+    <when>!BetterPawnControl.Widget_ModsAvailable.DisableBPCOnWorkTab</when>
+    <presets>BetterPawnControl.WorkManager.policies</presets>
+    <active>BetterPawnControl.WorkManager.GetActivePolicy()</active>
+    <name>BetterPawnControl.Policy.label</name>
+    <id>BetterPawnControl.Policy.id</id>
+    <pawns>BetterPawnControl.WorkManager.Colonists()</pawns>
+    <!-- A policy removed: the one in use goes on everyone again, as the mod's row does as it draws. -->
+    <dirty>BetterPawnControl.WorkManager.DirtyPolicy</dirty>
+    <refresh>
+      <li>BetterPawnControl.WorkManager.LoadState(BetterPawnControl.WorkManager.links, pawns, BetterPawnControl.WorkManager.GetActivePolicy())</li>
+      <li>BetterPawnControl.WorkManager.DirtyPolicy = false</li>
+    </refresh>
+    <beforePick>
+      <li>BetterPawnControl.WorkManager.SaveCurrentState(pawns)</li>
+    </beforePick>
+    <load>
+      <li>BetterPawnControl.WorkManager.LoadState(BetterPawnControl.WorkManager.links, pawns, preset)</li>
+    </load>
+    <copy>
+      <li>BetterPawnControl.WorkManager.CopyToClipboard()</li>
+      <li>BetterPawnControl.WorkManager.showPaste = true</li>
+    </copy>
+    <canPaste>BetterPawnControl.WorkManager.showPaste</canPaste>
+    <paste>
+      <li>BetterPawnControl.WorkManager.PasteToActivePolicy()</li>
+    </paste>
+    <manage>BetterPawnControl.Dialog_ManagePolicies</manage>
+  </UIRethemed.Work.PresetSourceDef>
+</Defs>

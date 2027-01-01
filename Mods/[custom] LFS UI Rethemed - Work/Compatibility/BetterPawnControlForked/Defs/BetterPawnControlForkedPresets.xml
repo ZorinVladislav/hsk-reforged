@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Pawn Control Forked (KyleMHB.BetterPawnControlForked): its work presets, as a row under the
+  table where it puts its own under the game's Work table, loaded only while it's active
+  (LoadFolders.xml). As Better Pawn Control's, calling what the mod's own row calls, for the pawns it
+  hands its row (everyone of the colony's on the map who has work), with its line to make the preset in
+  use follow the default again.
+
+  The mod also patches the themed tab's drawing, to put its row in a strip across the window's foot.
+  That is taken off (the UIModOverrideDef below), so the row shows once, in the tab's look.
+-->
+<Defs>
+  <UIRethemed.Work.PresetSourceDef>
+    <defName>UIRethemedWork_BetterPawnControlForked</defName>
+    <label>Better Pawn Control Forked</label>
+    <captionKey>BPC.CurrentWorkPolicy</captionKey>
+    <manageKey>BPC.Settings</manageKey>
+    <copyKey>BPC.Copy</copyKey>
+    <pasteKey>BPC.Paste</pasteKey>
+    <followDefaultKey>BPC.FollowDefaultPreset</followDefaultKey>
+    <when>!BetterPawnControlForked.Widget_ModsAvailable.DisableBPCOnWorkTab</when>
+    <presets>BetterPawnControlForked.WorkManager.policies</presets>
+    <active>BetterPawnControlForked.WorkManager.GetActivePolicy()</active>
+    <name>BetterPawnControlForked.Policy.label</name>
+    <id>BetterPawnControlForked.Policy.id</id>
+    <pawns>BetterPawnControlForked.PawnCompatibility.HumanlikePolicyPawns(this)</pawns>
+    <pawnWhen>BetterPawnControlForked.PawnCompatibility.SupportsWork(this)</pawnWhen>
+    <dirty>BetterPawnControlForked.WorkManager.DirtyPolicy</dirty>
+    <refresh>
+      <li>BetterPawnControlForked.WorkManager.LoadState(BetterPawnControlForked.WorkManager.links, pawns, BetterPawnControlForked.WorkManager.GetActivePolicy())</li>
+      <li>BetterPawnControlForked.WorkManager.DirtyPolicy = false</li>
+    </refresh>
+    <beforePick>
+      <li>BetterPawnControlForked.WorkManager.SaveCurrentState(pawns)</li>
+    </beforePick>
+    <load>
+      <li>BetterPawnControlForked.WorkManager.LoadState(BetterPawnControlForked.WorkManager.links, pawns, preset)</li>
+    </load>
+    <copy>
+      <li>BetterPawnControlForked.WorkManager.CopyToClipboard()</li>
+      <li>BetterPawnControlForked.WorkManager.showPaste = true</li>
+    </copy>
+    <canPaste>BetterPawnControlForked.WorkManager.showPaste</canPaste>
+    <paste>
+      <li>BetterPawnControlForked.WorkManager.PasteToActivePolicy()</li>
+    </paste>
+    <defaultPreset>BetterPawnControlForked.WorkManager.DefaultPreset</defaultPreset>
+    <followDefault>
+      <li>BetterPawnControlForked.WorkManager.ResetActivePresetToDefault(pawns)</li>
+    </followDefault>
+    <manage>BetterPawnControlForked.Dialog_ManagePolicies</manage>
+  </UIRethemed.Work.PresetSourceDef>
+
+  <!-- Its strip across the themed tab's foot, which would show the row a second time. -->
+  <UIRethemed.Core.UIModOverrideDef>
+    <defName>UIRethemedWork_BetterPawnControlForked_Strip</defName>
+    <harmonyId>KyleMHB.BetterPawnControlForked</harmonyId>
+    <owner>UI Rethemed - Work</owner>
+    <what>the Work tab's presets</what>
+    <methods>
+      <li>UIRethemed.Work.WorkTab:Draw</li>
+    </methods>
+    <setting>workTab</setting>
+  </UIRethemed.Core.UIModOverrideDef>
+</Defs>

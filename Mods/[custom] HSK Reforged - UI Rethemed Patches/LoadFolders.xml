@@ -26,6 +26,7 @@
     <li IfModActive="lazyfridaystudio.uirethemed.assign">assign</li>
     <li IfModActive="lazyfridaystudio.uirethemed.colonistcard">colonistcard</li>
     <li IfModActive="lazyfridaystudio.uirethemed.schedule">schedule</li>
+    <li IfModActive="lazyfridaystudio.uirethemed.work">work</li>
     <li IfModActive="lazyfridaystudio.uirethemed.wildlife">wildlife</li>
     <li IfModActive="lazyfridaystudio.uirethemed.colonistportrait">colonistportrait</li>
     <li IfModActive="lazyfridaystudio.uirethemed.ideology">ideology</li>
@@ -62,6 +63,9 @@
     <li IfModActive="LazyFridayStudio.UIRethemed.ColonistPortrait">schedule/Compatibility/ColonistPortrait</li>
     <li IfModActive="VouLT.BetterPawnControl">schedule/Compatibility/BetterPawnControl</li>
     <li IfModActive="KyleMHB.BetterPawnControlForked">schedule/Compatibility/BetterPawnControlForked</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.ColonistPortrait">work/Compatibility/ColonistPortrait</li>
+    <li IfModActive="VouLT.BetterPawnControl">work/Compatibility/BetterPawnControl</li>
+    <li IfModActive="KyleMHB.BetterPawnControlForked">work/Compatibility/BetterPawnControlForked</li>
     <li IfModActive="asunib.TheseAreOurPeople">ideology/Compatibility/TheseAreOurPeople</li>
     <li IfModActive="DimonSever000.IdeologyHeroes">ideology/Compatibility/IdeologyHeroes</li>
     <li IfModActive="DimonSever000.IdeologicalMilestones">ideology/Compatibility/IdeologyMilestones</li>
@@ -88,5 +92,6 @@
     <li IfModActive="KyleMHB.BetterPawnControlForked">assign/Compatibility/BetterPawnControlForked</li>
     <li IfModActive="seohyeon.onlyIfToleranceBelow">assign/Compatibility/OnlyIfToleranceBelow</li>
     <li IfModActive="Dubwise.DubsMintMenus">plants/Compatibility/DubsMintMenus</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.Notifications">plants/Compatibility/Notifications</li>
   </v1.7>
 </loadFolders>

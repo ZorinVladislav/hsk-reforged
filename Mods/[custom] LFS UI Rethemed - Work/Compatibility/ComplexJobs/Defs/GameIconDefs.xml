@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  [FSF] Complex Jobs (FrozenSnowFox.ComplexJobs): an icon for each job it adds, loaded only while it's
+  active (LoadFolders.xml). Without these its jobs still show, with their skill's icon or their bench's,
+  as any mod's do. Icons are UI Rethemed - Core's Phosphor icons (GameIconDef in Core). The jobs it
+  adds only when turned on in its XML Extensions settings are listed too: a job that isn't there is
+  skipped. Players can still pick another icon for any job in the settings' column layout.
+-->
+<Defs>
+
+  <!-- Always added -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFScan</defName><forDef>FSFScan</forDef><defType>WorkTypeDef</defType><icon>radio</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFHauling</defName><forDef>FSFHauling</forDef><defType>WorkTypeDef</defType><icon>package</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFDeliver</defName><forDef>FSFDeliver</forDef><defType>WorkTypeDef</defType><icon>buildings</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFCremating</defName><forDef>FSFCremating</forDef><defType>WorkTypeDef</defType><icon>skull</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFTransport</defName><forDef>FSFTransport</forDef><defType>WorkTypeDef</defType><icon>truck</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFStoneCut</defName><forDef>FSFStoneCut</forDef><defType>WorkTypeDef</defType><icon>cube</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFSmelt</defName><forDef>FSFSmelt</forDef><defType>WorkTypeDef</defType><icon>flame</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFProduction</defName><forDef>FSFProduction</forDef><defType>WorkTypeDef</defType><icon>factory</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFRefining</defName><forDef>FSFRefining</forDef><defType>WorkTypeDef</defType><icon>drop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFFabrication</defName><forDef>FSFFabrication</forDef><defType>WorkTypeDef</defType><icon>plug</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFMachining</defName><forDef>FSFMachining</forDef><defType>WorkTypeDef</defType><icon>target</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFDrugs</defName><forDef>FSFDrugs</forDef><defType>WorkTypeDef</defType><icon>pill</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFDrilling</defName><forDef>FSFDrilling</forDef><defType>WorkTypeDef</defType><icon>arrow-line-down</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFHarvesting</defName><forDef>FSFHarvesting</forDef><defType>WorkTypeDef</defType><icon>grains</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFDeconstruct</defName><forDef>FSFDeconstruct</forDef><defType>WorkTypeDef</defType><icon>wall</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFRepair</defName><forDef>FSFRepair</forDef><defType>WorkTypeDef</defType><icon>wrench</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFButcher</defName><forDef>FSFButcher</forDef><defType>WorkTypeDef</defType><icon>knife</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFTraining</defName><forDef>FSFTraining</forDef><defType>WorkTypeDef</defType><icon>dog</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFRearming</defName><forDef>FSFRearming</forDef><defType>WorkTypeDef</defType><icon>shield</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFSurgeon</defName><forDef>FSFSurgeon</forDef><defType>WorkTypeDef</defType><icon>syringe</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFNurse</defName><forDef>FSFNurse</forDef><defType>WorkTypeDef</defType><icon>hand-heart</icon></UIRethemed.Core.GameIconDef>
+
+  <!-- Added when turned on in Complex Jobs' XML Extensions settings -->
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFHack</defName><forDef>FSFHack</forDef><defType>WorkTypeDef</defType><icon>desktop</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFPollution</defName><forDef>FSFPollution</forDef><defType>WorkTypeDef</defType><icon>biohazard</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFSnow</defName><forDef>FSFSnow</forDef><defType>WorkTypeDef</defType><icon>snowflake</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFMerge</defName><forDef>FSFMerge</forDef><defType>WorkTypeDef</defType><icon>stack</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFPaint</defName><forDef>FSFPaint</forDef><defType>WorkTypeDef</defType><icon>paint-bucket</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFMechanoids</defName><forDef>FSFMechanoids</forDef><defType>WorkTypeDef</defType><icon>robot</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFPruning</defName><forDef>FSFPruning</forDef><defType>WorkTypeDef</defType><icon>tree</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFSmoothing</defName><forDef>FSFSmoothing</forDef><defType>WorkTypeDef</defType><icon>diamond</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFTaming</defName><forDef>FSFTaming</forDef><defType>WorkTypeDef</defType><icon>rabbit</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFSlaughter</defName><forDef>FSFSlaughter</forDef><defType>WorkTypeDef</defType><icon>cow</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFConvert</defName><forDef>FSFConvert</forDef><defType>WorkTypeDef</defType><icon>hands-praying</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFPrisonCare</defName><forDef>FSFPrisonCare</forDef><defType>WorkTypeDef</defType><icon>bowl-food</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFTeach</defName><forDef>FSFTeach</forDef><defType>WorkTypeDef</defType><icon>graduation-cap</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFSelfTend</defName><forDef>FSFSelfTend</forDef><defType>WorkTypeDef</defType><icon>bandaids</icon></UIRethemed.Core.GameIconDef>
+  <UIRethemed.Core.GameIconDef><defName>UIRethemedWork_ComplexJobs_FSFRescue</defName><forDef>FSFRescue</forDef><defType>WorkTypeDef</defType><icon>first-aid</icon></UIRethemed.Core.GameIconDef>
+
+</Defs>

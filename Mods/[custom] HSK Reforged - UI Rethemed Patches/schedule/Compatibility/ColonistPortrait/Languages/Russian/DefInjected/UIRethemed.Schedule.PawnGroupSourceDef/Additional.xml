@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <UIRethemedSchedule_ColonistPortrait.description>Группы, созданные на колонистском баре, по приказу бара, кто-то из нескольких находится под первым.</UIRethemedSchedule_ColonistPortrait.description>
-  <UIRethemedSchedule_ColonistPortrait.label>Барные группы</UIRethemedSchedule_ColonistPortrait.label>
+  <UIRethemedSchedule_ColonistPortrait.description>Группы с панели поселенцев в порядке их расположения. Если поселенец состоит в нескольких, используется первая группа.</UIRethemedSchedule_ColonistPortrait.description>
+  <UIRethemedSchedule_ColonistPortrait.label>Группы панели поселенцев</UIRethemedSchedule_ColonistPortrait.label>
 </LanguageData>

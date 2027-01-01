@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The templates that come with UI Rethemed - Work. Priorities are on vanilla's scale of 1 to 4
+  (<scale> changes it) and moved on to the player's own when used. Jobs are named by their
+  WorkTypeDef's defName; one from a DLC or mod that isn't loaded is kept and does nothing.
+  Jobs every colonist starts on (hauling, cleaning, basic work, childcare) and aren't listed get
+  <alwaysActive> (3 unless given); every other job not listed is off (<everythingElse>).
+  Each one puts firefighting, being a patient and bed rest first, as most players set them.
+  Other mods can add their own the same way: see the README.
+-->
+<Defs>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Farmer</defName>
+    <label>farmer</label>
+    <description>Sows and harvests first, then cuts plants, hauls and cleans.</description>
+    <icon>plant</icon>
+    <color>62AC2D</color>
+    <order>10</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Growing>2</Growing>
+      <PlantCutting>2</PlantCutting>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Miner</defName>
+    <label>miner</label>
+    <description>Mines first, builds when there's nothing to dig, and hauls what comes out.</description>
+    <icon>mountains</icon>
+    <color>8C6B4E</color>
+    <order>20</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Mining>2</Mining>
+      <Construction>3</Construction>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Builder</defName>
+    <label>builder</label>
+    <description>Builds and repairs first, mines in between, and hauls the materials.</description>
+    <icon>hammer</icon>
+    <color>AC972C</color>
+    <order>30</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Construction>2</Construction>
+      <Mining>3</Mining>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Cook</defName>
+    <label>cook</label>
+    <description>Cooks and butchers first, keeps the kitchen clean, and harvests when the cooking's done.</description>
+    <icon>cooking-pot</icon>
+    <color>AC5A2D</color>
+    <order>40</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Cooking>2</Cooking>
+      <Cleaning>3</Cleaning>
+      <PlantCutting>4</PlantCutting>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Doctor</defName>
+    <label>doctor</label>
+    <description>Tends the sick and wounded first, looks after prisoners, and researches when everyone's well.</description>
+    <icon>first-aid-kit</icon>
+    <color>AC3A2C</color>
+    <order>50</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Doctor>1</Doctor>
+      <Warden>3</Warden>
+      <Research>4</Research>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Hunter</defName>
+    <label>hunter</label>
+    <description>Hunts first, fishes and tames in between, and hauls the kills home.</description>
+    <icon>crosshair</icon>
+    <color>7A8C3A</color>
+    <order>60</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Hunting>2</Hunting>
+      <Fishing>3</Fishing>
+      <Handling>3</Handling>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Rancher</defName>
+    <label>rancher</label>
+    <description>Tames, trains, milks and shears first, and grows feed in between.</description>
+    <icon>paw-print</icon>
+    <color>AC7D2D</color>
+    <order>70</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Handling>2</Handling>
+      <Growing>3</Growing>
+      <PlantCutting>3</PlantCutting>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Crafter</defName>
+    <label>crafter</label>
+    <description>Makes weapons, tools, armor and goods at the benches, and clothes when that's done.</description>
+    <icon>wrench</icon>
+    <color>2C7AAC</color>
+    <order>80</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Smithing>2</Smithing>
+      <Crafting>2</Crafting>
+      <Tailoring>3</Tailoring>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Tailor</defName>
+    <label>tailor</label>
+    <description>Makes clothes and armor first, then other goods and art.</description>
+    <icon>t-shirt</icon>
+    <color>792DAC</color>
+    <order>90</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Tailoring>2</Tailoring>
+      <Crafting>3</Crafting>
+      <Art>3</Art>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Artist</defName>
+    <label>artist</label>
+    <description>Makes sculptures first, and clothes and goods in between.</description>
+    <icon>palette</icon>
+    <color>AC2D8C</color>
+    <order>100</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Art>2</Art>
+      <Tailoring>3</Tailoring>
+      <Crafting>3</Crafting>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Researcher</defName>
+    <label>researcher</label>
+    <description>Researches first, and studies what's unnatural when there's something to study.</description>
+    <icon>flask</icon>
+    <color>2D42AC</color>
+    <order>110</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Research>2</Research>
+      <DarkStudy>2</DarkStudy>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Warden</defName>
+    <label>warden</label>
+    <description>Feeds, recruits and converts prisoners first, minds the children, and tends the sick.</description>
+    <icon>lock</icon>
+    <color>2D97AC</color>
+    <order>120</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Warden>2</Warden>
+      <Childcare>2</Childcare>
+      <Doctor>3</Doctor>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>UIRethemedWork_Caregiver</defName>
+    <label>caregiver</label>
+    <description>Minds, feeds and teaches the children first, cooks for them, and keeps the place clean.</description>
+    <icon>baby</icon>
+    <color>AC2D57</color>
+    <order>130</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Childcare>2</Childcare>
+      <Cooking>3</Cooking>
+      <Cleaning>3</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef MayRequire="Ludeon.RimWorld.Odyssey">
+    <defName>UIRethemedWork_Fisher</defName>
+    <label>fisher</label>
+    <description>Fishes first, cooks the catch, and hunts in between.</description>
+    <icon>fish</icon>
+    <color>2DACA8</color>
+    <order>140</order>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Fishing>2</Fishing>
+      <Cooking>3</Cooking>
+      <Hunting>3</Hunting>
+      <Cleaning>4</Cleaning>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Hauler</defName>
+    <label>hauler</label>
+    <description>Hauls and cleans first and harvests in between: for someone with no skill worth using yet. Auto assign leaves it out, as it needs no skill to suit it.</description>
+    <icon>package</icon>
+    <color>8A8A8A</color>
+    <order>150</order>
+    <autoAssign>false</autoAssign>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+      <Hauling>2</Hauling>
+      <Cleaning>2</Cleaning>
+      <PlantCutting>3</PlantCutting>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+  <UIRethemed.Work.WorkTemplateDef>
+    <defName>UIRethemedWork_Generalist</defName>
+    <label>generalist</label>
+    <description>A bit of everything they can do, all at the same priority, as the game starts a colonist. Auto assign leaves it out, as everyone suits it equally.</description>
+    <icon>users</icon>
+    <color>2CAC41</color>
+    <order>160</order>
+    <everythingElse>3</everythingElse>
+    <autoAssign>false</autoAssign>
+    <work>
+      <Firefighter>1</Firefighter>
+      <Patient>1</Patient>
+      <PatientBedRest>1</PatientBedRest>
+    </work>
+  </UIRethemed.Work.WorkTemplateDef>
+
+</Defs>

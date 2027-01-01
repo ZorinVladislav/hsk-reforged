@@ -3,7 +3,7 @@ base:
   branch: alpha
   commit: "3a73e22adc3ffbaecca16f6c7120daa58ad1beab"
   method: merge
-disabled: [andromeda.niceplantsmenu, zuoyao.simplemonumentquest, name.krypt.rimworld.unifiedxmlexport]
+disabled: [andromeda.niceplantsmenu, fluffy.worktab, zuoyao.simplemonumentquest, name.krypt.rimworld.unifiedxmlexport]
 mods:
   - repository: Elldar112/Eccentric-Tech-Series-HSK
     branch: main
@@ -416,3 +416,11 @@ mods:
     packageId: hskreforged.uirethemed.patches
     path: Mods/[custom] HSK Reforged - UI Rethemed Patches
     requires: [lazyfridaystudio.uirethemed.core]
+  - method: manual
+    activation: required
+    packageId: lazyfridaystudio.uirethemed.work
+    path: Mods/[custom] LFS UI Rethemed - Work
+    asset: 3835296643_lfsuirethemedwork.zip
+    sha256: 3137a89ebdfcb846bd37ebd0d445544dc4f38c66ac1279a06af3c21beac5c488
+    requires: [lazyfridaystudio.uirethemed.core]
+    incompatibleWith: [fluffy.worktab]

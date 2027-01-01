@@ -81,7 +81,7 @@
   <UIRethemedSchedule_Help_BatchRow>Покрасить свой ряд</UIRethemedSchedule_Help_BatchRow>
   <UIRethemedSchedule_Help_BatchRowDoes>Установите эти часы для всех выбранных.</UIRethemedSchedule_Help_BatchRowDoes>
   <UIRethemedSchedule_Help_BatchSwitch>Переключитесь на панель Колонистов</UIRethemedSchedule_Help_BatchSwitch>
-  <UIRethemedSchedule_Help_BatchSwitchDoes>Выключает флажок и пакетные изменения включены или выключены.</UIRethemedSchedule_Help_BatchSwitchDoes>
+  <UIRethemedSchedule_Help_BatchSwitchDoes>Показывает или скрывает флажки выбора и панель массовых изменений.</UIRethemedSchedule_Help_BatchSwitchDoes>
   <UIRethemedSchedule_Help_BatchTick>Чекбокс в начале строки</UIRethemedSchedule_Help_BatchTick>
   <UIRethemedSchedule_Help_BatchTickDoes>Выберите их. Перейдите вниз, чтобы выбрать несколько, или используйте заголовки, чтобы выбрать всех.</UIRethemedSchedule_Help_BatchTickDoes>
   <UIRethemedSchedule_Help_Blocks>Блоки</UIRethemedSchedule_Help_Blocks>
@@ -115,7 +115,7 @@
   <UIRethemedSchedule_Help_NameColours>Назовите цвета</UIRethemedSchedule_Help_NameColours>
   <UIRethemedSchedule_Help_NameColoursDoes>Рабы и мехи в цветах игры. У раненого колониста есть бар здоровья за их именем.</UIRethemedSchedule_Help_NameColoursDoes>
   <UIRethemedSchedule_Help_Now>Вниз по рядам</UIRethemedSchedule_Help_Now>
-  <UIRethemedSchedule_Help_NowDoes>Время пришло.</UIRethemedSchedule_Help_NowDoes>
+  <UIRethemedSchedule_Help_NowDoes>Показывает текущее время.</UIRethemedSchedule_Help_NowDoes>
   <UIRethemedSchedule_Help_PageGeneral>Генерал</UIRethemedSchedule_Help_PageGeneral>
   <UIRethemedSchedule_Help_PagePainting>Живопись</UIRethemedSchedule_Help_PagePainting>
   <UIRethemedSchedule_Help_PageTemplates>Шаблоны</UIRethemedSchedule_Help_PageTemplates>

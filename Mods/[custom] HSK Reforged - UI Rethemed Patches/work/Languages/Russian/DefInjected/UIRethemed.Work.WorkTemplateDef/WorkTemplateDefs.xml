@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedWork_Farmer.label>Земледелец</UIRethemedWork_Farmer.label>
+  <UIRethemedWork_Farmer.description>В первую очередь сеет и собирает урожай, затем срезает растения, переносит вещи и убирает.</UIRethemedWork_Farmer.description>
+  <UIRethemedWork_Miner.label>Шахтёр</UIRethemedWork_Miner.label>
+  <UIRethemedWork_Miner.description>В первую очередь добывает ресурсы, строит при отсутствии заказов на добычу и переносит добытое.</UIRethemedWork_Miner.description>
+  <UIRethemedWork_Builder.label>Строитель</UIRethemedWork_Builder.label>
+  <UIRethemedWork_Builder.description>В первую очередь строит и ремонтирует, в перерывах добывает ресурсы и переносит материалы.</UIRethemedWork_Builder.description>
+  <UIRethemedWork_Cook.label>Повар</UIRethemedWork_Cook.label>
+  <UIRethemedWork_Cook.description>В первую очередь готовит и разделывает туши, прибирает на кухне и собирает урожай, когда готовить больше нечего.</UIRethemedWork_Cook.description>
+  <UIRethemedWork_Doctor.label>Врач</UIRethemedWork_Doctor.label>
+  <UIRethemedWork_Doctor.description>В первую очередь лечит больных и раненых, присматривает за заключёнными и занимается исследованиями, когда все здоровы.</UIRethemedWork_Doctor.description>
+  <UIRethemedWork_Hunter.label>Охотник</UIRethemedWork_Hunter.label>
+  <UIRethemedWork_Hunter.description>В первую очередь охотится, в перерывах ловит рыбу и приручает животных. Относит добычу в колонию.</UIRethemedWork_Hunter.description>
+  <UIRethemedWork_Rancher.label>Животновод</UIRethemedWork_Rancher.label>
+  <UIRethemedWork_Rancher.description>В первую очередь приручает, дрессирует, доит и стрижёт животных. В перерывах выращивает корм.</UIRethemedWork_Rancher.description>
+  <UIRethemedWork_Crafter.label>Ремесленник</UIRethemedWork_Crafter.label>
+  <UIRethemedWork_Crafter.description>Изготавливает оружие, инструменты, броню и другие изделия, а затем шьёт одежду.</UIRethemedWork_Crafter.description>
+  <UIRethemedWork_Tailor.label>Портной</UIRethemedWork_Tailor.label>
+  <UIRethemedWork_Tailor.description>В первую очередь шьёт одежду и изготавливает броню, затем занимается другими изделиями и искусством.</UIRethemedWork_Tailor.description>
+  <UIRethemedWork_Artist.label>Художник</UIRethemedWork_Artist.label>
+  <UIRethemedWork_Artist.description>В первую очередь создаёт скульптуры, в перерывах шьёт одежду и изготавливает другие изделия.</UIRethemedWork_Artist.description>
+  <UIRethemedWork_Researcher.label>Исследователь</UIRethemedWork_Researcher.label>
+  <UIRethemedWork_Researcher.description>В первую очередь занимается исследованиями, а при наличии подходящих объектов изучает аномалии.</UIRethemedWork_Researcher.description>
+  <UIRethemedWork_Warden.label>Надзиратель</UIRethemedWork_Warden.label>
+  <UIRethemedWork_Warden.description>В первую очередь кормит, вербует и обращает заключённых, присматривает за детьми и ухаживает за больными.</UIRethemedWork_Warden.description>
+  <UIRethemedWork_Caregiver.label>Воспитатель</UIRethemedWork_Caregiver.label>
+  <UIRethemedWork_Caregiver.description>В первую очередь присматривает за детьми, кормит и обучает их, готовит им еду и поддерживает чистоту.</UIRethemedWork_Caregiver.description>
+  <UIRethemedWork_Fisher.label>Рыбак</UIRethemedWork_Fisher.label>
+  <UIRethemedWork_Fisher.description>В первую очередь ловит рыбу, готовит улов и в перерывах охотится.</UIRethemedWork_Fisher.description>
+  <UIRethemedWork_Hauler.label>Грузчик</UIRethemedWork_Hauler.label>
+  <UIRethemedWork_Hauler.description>В первую очередь переносит вещи и убирает, в перерывах собирает урожай. Подходит поселенцам без развитых навыков. Автоназначение пропускает этот шаблон.</UIRethemedWork_Hauler.description>
+  <UIRethemedWork_Generalist.label>Универсал</UIRethemedWork_Generalist.label>
+  <UIRethemedWork_Generalist.description>Все доступные работы с одинаковым приоритетом, как при обычном старте. Автоназначение пропускает этот шаблон, поскольку он подходит всем одинаково.</UIRethemedWork_Generalist.description>
+</LanguageData>

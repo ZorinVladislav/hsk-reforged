@@ -148,7 +148,7 @@
   <UIRethemedAssign_HelpTitleTab>Помощь в назначении вкладки</UIRethemedAssign_HelpTitleTab>
   <UIRethemedAssign_HelpTitleWindow>Справка — {0}</UIRethemedAssign_HelpTitleWindow>
   <UIRethemedAssign_Help_BarGroups>Групповой переход</UIRethemedAssign_Help_BarGroups>
-  <UIRethemedAssign_Help_BarGroupsDoes>На титульном столе колонистов группа колонистов группы других модов, например, сделанные на колонистском баре Колонистского портрета. Только там, пока мод загружается.</UIRethemedAssign_Help_BarGroupsDoes>
+  <UIRethemedAssign_Help_BarGroupsDoes>В заголовке панели поселенцев. Группирует поселенцев по спискам другого мода, например по группам Colonist Portrait. Кнопка доступна, пока этот мод загружен.</UIRethemedAssign_Help_BarGroupsDoes>
   <UIRethemedAssign_Help_BatchAllTick>Над именами щекочут</UIRethemedAssign_Help_BatchAllTick>
   <UIRethemedAssign_Help_BatchAllTickDoes>Выберите всех или никого.</UIRethemedAssign_Help_BatchAllTickDoes>
   <UIRethemedAssign_Help_BatchAsk>Проясняется или проясняется на нескольких</UIRethemedAssign_Help_BatchAsk>
@@ -171,7 +171,7 @@
   <UIRethemedAssign_Help_BatchRow>Настроенный на всех</UIRethemedAssign_Help_BatchRow>
   <UIRethemedAssign_Help_BatchRowDoes>Подбор политики, заботы, ответа или переноса для всех выбранных.</UIRethemedAssign_Help_BatchRowDoes>
   <UIRethemedAssign_Help_BatchSwitch>Револьверная выключатель</UIRethemedAssign_Help_BatchSwitch>
-  <UIRethemedAssign_Help_BatchSwitchDoes>На титульном столе колонистов, тикает и пакет меняется включённо или выключено.</UIRethemedAssign_Help_BatchSwitchDoes>
+  <UIRethemedAssign_Help_BatchSwitchDoes>В заголовке панели поселенцев. Показывает или скрывает флажки выбора и панель массовых изменений.</UIRethemedAssign_Help_BatchSwitchDoes>
   <UIRethemedAssign_Help_BatchTick>Повесить на ряд</UIRethemedAssign_Help_BatchTick>
   <UIRethemedAssign_Help_BatchTickDoes>Shift + щелчок выбирает забег из последнего.</UIRethemedAssign_Help_BatchTickDoes>
   <UIRethemedAssign_Help_BatchTickDrag>Спустить клещей</UIRethemedAssign_Help_BatchTickDrag>
@@ -325,7 +325,7 @@
   <UIRethemedAssign_Help_Manage>Управление над колонной</UIRethemedAssign_Help_Manage>
   <UIRethemedAssign_Help_ManageDoes>Открывает окно политики, как это делает кнопка игры.</UIRethemedAssign_Help_ManageDoes>
   <UIRethemedAssign_Help_ModColumns>Другие столбцы модов</UIRethemedAssign_Help_ModColumns>
-  <UIRethemedAssign_Help_ModColumnsDoes>Копировать, вставлять, отменять и пакетные изменения не покрывают их.</UIRethemedAssign_Help_ModColumnsDoes>
+  <UIRethemedAssign_Help_ModColumnsDoes>Эти столбцы рисуют сами моды. Копирование, вставка, отмена и массовые изменения на них не действуют.</UIRethemedAssign_Help_ModColumnsDoes>
   <UIRethemedAssign_Help_PageAllowed>Допускается</UIRethemedAssign_Help_PageAllowed>
   <UIRethemedAssign_Help_PageDoll>Бумажная кукла</UIRethemedAssign_Help_PageDoll>
   <UIRethemedAssign_Help_PageDyes>Умирать</UIRethemedAssign_Help_PageDyes>
@@ -401,7 +401,7 @@
   <UIRethemedAssign_Help_TitleLine>Линия под именем</UIRethemedAssign_Help_TitleLine>
   <UIRethemedAssign_Help_TitleLineDoes>Их титул.</UIRethemedAssign_Help_TitleLineDoes>
   <UIRethemedAssign_Help_TitlesSwitch>Название переключается</UIRethemedAssign_Help_TitlesSwitch>
-  <UIRethemedAssign_Help_TitlesSwitchDoes>На титульном столе колонистов, показывает или скрывает титул каждого колониста.</UIRethemedAssign_Help_TitlesSwitchDoes>
+  <UIRethemedAssign_Help_TitlesSwitchDoes>В заголовке панели поселенцев. Показывает или скрывает звания поселенцев.</UIRethemedAssign_Help_TitlesSwitchDoes>
   <UIRethemedAssign_Help_TreeAllowAll>Разрешить всем</UIRethemedAssign_Help_TreeAllowAll>
   <UIRethemedAssign_Help_TreeAllowAllDoes>Позволяет все перечисленное.</UIRethemedAssign_Help_TreeAllowAllDoes>
   <UIRethemedAssign_Help_TreeCategory>Нажмите на категорию</UIRethemedAssign_Help_TreeCategory>

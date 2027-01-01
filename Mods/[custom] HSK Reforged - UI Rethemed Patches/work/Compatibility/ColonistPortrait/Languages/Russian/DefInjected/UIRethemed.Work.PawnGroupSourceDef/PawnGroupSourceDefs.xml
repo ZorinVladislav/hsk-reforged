@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedWork_ColonistPortrait.label>Группы панели поселенцев</UIRethemedWork_ColonistPortrait.label>
+  <UIRethemedWork_ColonistPortrait.description>Группы с панели поселенцев в порядке их расположения. Если поселенец состоит в нескольких, используется первая группа.</UIRethemedWork_ColonistPortrait.description>
+</LanguageData>

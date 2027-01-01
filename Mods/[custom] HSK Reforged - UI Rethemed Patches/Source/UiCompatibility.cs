@@ -18,18 +18,19 @@ internal static class UiCompatibility
         bool letters = ModsConfig.IsActive("lazyfridaystudio.uirethemed.notifications")
             && ModsConfig.IsActive("jaxe.rimhud");
         bool architect = ModsConfig.IsActive("lazyfridaystudio.uirethemed.architect");
-        if (!mainBar && !letters && !architect)
-            return;
-
+        bool fluffyWork = ModsConfig.IsActive("fluffy.worktab");
         LongEventHandler.ExecuteWhenFinished(() =>
         {
             var harmony = new Harmony(HarmonyId);
+            Install("Scenario stat multipliers", () => ScenarioMultiplierEditor.Apply(harmony));
             if (architect)
                 Install("Architect / ArchitectSense", () => ArchitectCategories.Apply(harmony));
             if (mainBar)
                 Install("Main Bar", () => SpeedMenu.Apply(harmony));
             if (letters)
                 Install("Notifications / RimHUD", () => LetterDrawing.Apply(harmony));
+            if (fluffyWork)
+                Install("Work Tab", () => WorkTabTheme.Apply(harmony));
         });
     }
 

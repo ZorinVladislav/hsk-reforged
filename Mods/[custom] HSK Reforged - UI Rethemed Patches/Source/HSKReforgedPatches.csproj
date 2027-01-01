@@ -18,5 +18,9 @@
       <HintPath>../../Harmony/Assemblies/0Harmony.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="UIRethemedCore">
+      <HintPath>../../[custom] LFS UI Rethemed - Core/Versions/1.7/Assemblies/UIRethemedCore.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 </Project>
