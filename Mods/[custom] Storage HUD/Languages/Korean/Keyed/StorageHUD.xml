@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHUD_Items>개</SHUD_Items>
+    <SHUD_Books>권</SHUD_Books>
+    <SHUD_BookCollection>도서</SHUD_BookCollection>
+    <SHUD_TotalItems>총 {0}개</SHUD_TotalItems>
+    <SHUD_Empty>비어 있음</SHUD_Empty>
+    <SHUD_Stacks>스택</SHUD_Stacks>
+    <SHUD_Slots>자리</SHUD_Slots>
+    <SHUD_Enabled>모드 기능 활성화</SHUD_Enabled>
+    <SHUD_SectionGeneral>기능</SHUD_SectionGeneral>
+    <SHUD_SectionContents>표시 내용</SHUD_SectionContents>
+    <SHUD_SectionPosition>위치와 대기</SHUD_SectionPosition>
+    <SHUD_SectionDesign>디자인</SHUD_SectionDesign>
+    <SHUD_SectionPreview>미리보기</SHUD_SectionPreview>
+    <SHUD_ShowContents>HUD 아래 내용물 정보 표시</SHUD_ShowContents>
+    <SHUD_BuildingsFollowCursor>HUD를 커서 옆에 표시</SHUD_BuildingsFollowCursor>
+    <SHUD_ShowStorageName>HUD 위에 저장고 이름 표시</SHUD_ShowStorageName>
+    <SHUD_ShowCategory>여러 품목의 공통 분류 표시</SHUD_ShowCategory>
+    <SHUD_HoverDelayEnabled>마우스를 올린 뒤 잠시 기다렸다 표시</SHUD_HoverDelayEnabled>
+    <SHUD_HoverDelaySeconds>표시 대기 시간: {0}초</SHUD_HoverDelaySeconds>
+    <SHUD_PreviewStorageName>주방 식재료</SHUD_PreviewStorageName>
+    <SHUD_AutomaticItems>지원되는 단일 품목 저장소는 개수로 표시</SHUD_AutomaticItems>
+    <SHUD_AutomaticItemsTip>실제로 들어 있는 품목으로 단일·혼합을 판단하며, 빈 저장소에서만 허용 필터를 참고합니다. 특수 스택·적재 규칙은 스택 단위로 표시합니다. 최대 개수는 현재 품목 기준의 용량이며 추가 운반 가능 여부를 보장하지 않습니다.</SHUD_AutomaticItemsTip>
+    <SHUD_Style_Compact>숫자와 가는 막대</SHUD_Style_Compact>
+    <SHUD_Style_Inline>한 줄에 담은 막대</SHUD_Style_Inline>
+    <SHUD_Style_Floating>플로팅</SHUD_Style_Floating>
+    <SHUD_Style_Capsule>캡슐</SHUD_Style_Capsule>
+    <SHUD_Style_Ring>링</SHUD_Style_Ring>
+    <SHUD_Style_Panel>통합 가로 패널</SHUD_Style_Panel>
+    <SHUD_Style_VerticalPanel>통합 세로 패널</SHUD_Style_VerticalPanel>
+    <SHUD_Scale>표시 크기: {0}</SHUD_Scale>
+    <SHUD_PreviewFill>미리보기 채움 정도: {0}</SHUD_PreviewFill>
+  <SHUD_AggregateLinkedStorage>연결 저장고 합산</SHUD_AggregateLinkedStorage>
+  <SHUD_AggregateLinkedStorageTip>연결된 선반과 ASF 저장고를 합산합니다. 개수 자동 표시가 켜져 있고 모두 같은 품목의 개수 용량을 지원하면 개수로, 그 외에는 스택 또는 자리로 표시합니다. 책장은 개별로 표시합니다.</SHUD_AggregateLinkedStorageTip>
+  <SHUD_LinkedStorages>연결 저장고({0}개)</SHUD_LinkedStorages>
+</LanguageData>

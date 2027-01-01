@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SHUD_Items>items</SHUD_Items>
+    <SHUD_Books>books</SHUD_Books>
+    <SHUD_BookCollection>Books</SHUD_BookCollection>
+    <SHUD_TotalItems>{0} total</SHUD_TotalItems>
+    <SHUD_Empty>Empty</SHUD_Empty>
+    <SHUD_Stacks>stacks</SHUD_Stacks>
+    <SHUD_Slots>slots</SHUD_Slots>
+    <SHUD_Enabled>Enable mod functionality</SHUD_Enabled>
+    <SHUD_SectionGeneral>General</SHUD_SectionGeneral>
+    <SHUD_SectionContents>Displayed information</SHUD_SectionContents>
+    <SHUD_SectionPosition>Position and delay</SHUD_SectionPosition>
+    <SHUD_SectionDesign>Design</SHUD_SectionDesign>
+    <SHUD_SectionPreview>Preview</SHUD_SectionPreview>
+    <SHUD_ShowContents>Show contents text below the HUD</SHUD_ShowContents>
+    <SHUD_BuildingsFollowCursor>Show HUD beside the cursor</SHUD_BuildingsFollowCursor>
+    <SHUD_ShowStorageName>Show storage name above the HUD</SHUD_ShowStorageName>
+    <SHUD_ShowCategory>Show a shared category for mixed items</SHUD_ShowCategory>
+    <SHUD_HoverDelayEnabled>Wait before showing the hover HUD</SHUD_HoverDelayEnabled>
+    <SHUD_HoverDelaySeconds>Hover delay: {0} seconds</SHUD_HoverDelaySeconds>
+    <SHUD_PreviewStorageName>Kitchen supplies</SHUD_PreviewStorageName>
+    <SHUD_AutomaticItems>Use item counts for supported single-item storage</SHUD_AutomaticItems>
+    <SHUD_AutomaticItemsTip>Uses the actual stored item types. Only empty storage falls back to allowed filters. Unsupported stacking or capacity rules retain stack units. Item capacity is the capacity for the currently stored type, not a guarantee of further hauling.</SHUD_AutomaticItemsTip>
+    <SHUD_Style_Compact>Numbers and thin bar</SHUD_Style_Compact>
+    <SHUD_Style_Inline>Single-line bar</SHUD_Style_Inline>
+    <SHUD_Style_Floating>Floating</SHUD_Style_Floating>
+    <SHUD_Style_Capsule>Capsule</SHUD_Style_Capsule>
+    <SHUD_Style_Ring>Ring</SHUD_Style_Ring>
+    <SHUD_Style_Panel>Integrated horizontal panel</SHUD_Style_Panel>
+    <SHUD_Style_VerticalPanel>Integrated vertical panel</SHUD_Style_VerticalPanel>
+    <SHUD_Scale>HUD size: {0}</SHUD_Scale>
+    <SHUD_PreviewFill>Preview fill: {0}</SHUD_PreviewFill>
+  <SHUD_AggregateLinkedStorage>Combine linked storage</SHUD_AggregateLinkedStorage>
+  <SHUD_AggregateLinkedStorageTip>Show totals for linked shelves and ASF storage. With automatic item counts enabled, compatible members storing the same item use item capacity; otherwise stacks or slots are shown. Bookcases remain individual.</SHUD_AggregateLinkedStorageTip>
+  <SHUD_LinkedStorages>Linked storage ({0})</SHUD_LinkedStorages>
+</LanguageData>
