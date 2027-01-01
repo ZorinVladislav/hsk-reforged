@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Eccentric_StandaloneShieldGenerator.label>развёрнутый генератор щита</Eccentric_StandaloneShieldGenerator.label>
+  <Eccentric_StandaloneShieldGenerator.description>Компактный генератор щита, перехватывающего снаряды и взрывные устройства. Запас энергии ограничен, поэтому через некоторое время генератор выходит из строя.</Eccentric_StandaloneShieldGenerator.description>
+  <Eccentric_ShieldProjector2x2Wide.label>проектор щита (2×2)</Eccentric_ShieldProjector2x2Wide.label>
+  <Eccentric_ShieldProjector2x2Wide.description>Объедините несколько проекторов, чтобы защитить большую территорию. Проектору не нужно прямое питание. Подключите его к оборонительной сети с работающим генератором щита и конденсаторами. Для отвода тепла при перехвате снарядов нужны теплоотводы.</Eccentric_ShieldProjector2x2Wide.description>
+  <EccentricDefenseGrid_Projectile_M36PGM.label>высокоточная управляемая ракета M36</EccentricDefenseGrid_Projectile_M36PGM.label>
+  <EccentricDefenseGrid_Projectile_M38PGM.label>высокоточная управляемая ракета M38</EccentricDefenseGrid_Projectile_M38PGM.label>
+  <EccentricDefenseGrid_Projectile_M39PGM.label>высокоточная управляемая ракета M39</EccentricDefenseGrid_Projectile_M39PGM.label>
+  <EccentricDefenseGrid_Projectile_M48PGM.label>высокоточная управляемая ракета M48</EccentricDefenseGrid_Projectile_M48PGM.label>
+  <EccentricDefenseGrid_Projectile_M56PGM.label>высокоточная управляемая ракета M56</EccentricDefenseGrid_Projectile_M56PGM.label>
+  <EccentricDefenseGrid_Projectile_M61PGM.label>высокоточная управляемая ракета M61</EccentricDefenseGrid_Projectile_M61PGM.label>
+  <Ammo_12mmRailgun_Sabot.label>патрон 12 мм для рельсотрона (подкалиберный)</Ammo_12mmRailgun_Sabot.label>
+  <Bullet_12mmRailgun_Sabot.label>снаряд 12 мм для рельсотрона (подкалиберный)</Bullet_12mmRailgun_Sabot.label>
+  <Bullet_Eccentric12mmRailgun_Sabot.label>снаряд 12 мм для рельсотрона (подкалиберный)</Bullet_Eccentric12mmRailgun_Sabot.label>
+  <Ammo_20x105mmCharged.label>патрон 20×105 мм (энергетический)</Ammo_20x105mmCharged.label>
+  <Bullet_20x105mmCharged.label>снаряд 20×105 мм (энергетический)</Bullet_20x105mmCharged.label>
+  <Bullet_Eccentric20x105mmCharged.label>снаряд 20×105 мм (энергетический)</Bullet_Eccentric20x105mmCharged.label>
+  <Ammo_20x105mmCharged_AP.label>патрон 20×105 мм (концентрированный)</Ammo_20x105mmCharged_AP.label>
+  <Bullet_20x105mmCharged_AP.label>снаряд 20×105 мм (концентрированный)</Bullet_20x105mmCharged_AP.label>
+  <Bullet_Eccentric20x105mmCharged_AP.label>снаряд 20×105 мм (концентрированный)</Bullet_Eccentric20x105mmCharged_AP.label>
+  <Ammo_20x105mmCharged_Ion.label>патрон 20×105 мм (ионный)</Ammo_20x105mmCharged_Ion.label>
+  <Bullet_20x105mmCharged_Ion.label>снаряд 20×105 мм (ионный)</Bullet_20x105mmCharged_Ion.label>
+  <Bullet_Eccentric20x105mmCharged_Ion.label>снаряд 20×105 мм (ионный)</Bullet_Eccentric20x105mmCharged_Ion.label>
+  <Ammo_12mmRailgun_Sabot.description>Подкалиберный снаряд с оперённым сердечником из карбида вольфрама и отделяемым поддоном для крупнокалиберного рельсотрона.</Ammo_12mmRailgun_Sabot.description>
+</LanguageData>

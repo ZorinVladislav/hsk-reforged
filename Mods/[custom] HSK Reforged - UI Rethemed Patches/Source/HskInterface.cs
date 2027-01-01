@@ -269,3 +269,51 @@ public static class HskCardActions
         Messages.Message("HSKUI_Unavailable".Translate(), MessageTypeDefOf.RejectInput, false);
     }
 }
+
+// Let add-ons render their own tabs (including custom controls and CE extensions)
+// instead of substituting a vanilla tab based on its base type.
+public static class HskExtraTabs
+{
+    private static bool Extra(InspectTabBase tab)
+    {
+        if (tab == null || tab.GetType().Assembly == typeof(InspectTabBase).Assembly) return false;
+        try { return !tab.Hidden && tab.IsVisible; }
+        catch (Exception ex)
+        {
+            Log.WarningOnce($"[HSK UI] {tab.GetType().FullName}: {ex}", tab.GetType().GetHashCode());
+            return false;
+        }
+    }
+
+    public static bool Show(object selected, IInspectPane pane)
+    {
+        if (selected == null || pane == null || !pane.AnythingSelected) return false;
+        var tabs = pane.CurTabs;
+        if (tabs == null) return false;
+        foreach (var tab in tabs)
+            if (Extra(tab)) return true;
+        return false;
+    }
+
+    public static void Open(object selected, IInspectPane pane)
+    {
+        if (!Show(selected, pane)) return;
+        var options = new List<FloatMenuOption>();
+        foreach (var tab in pane.CurTabs)
+        {
+            if (!Extra(tab)) continue;
+            var type = tab.GetType();
+            string title = tab.labelKey.NullOrEmpty() ? type.Name : tab.labelKey.Translate().ToString();
+            if (type.FullName == "EccentricDefenseGrid.ITab_OrdnanceStorage")
+                title = "HSKUI_Ordnance".Translate();
+            options.Add(new FloatMenuOption(title + "  ·  " + type.Assembly.GetName().Name, () =>
+            {
+                if (Find.MainTabsRoot.OpenTab?.TabWindow == pane && pane.AnythingSelected &&
+                    pane.CurTabs.Contains(tab) && Extra(tab))
+                    InspectPaneUtility.OpenTab(type);
+            }));
+        }
+        if (options.Count == 1) options[0].action();
+        else if (options.Count > 1) Find.WindowStack.Add(new FloatMenu(options));
+    }
+}

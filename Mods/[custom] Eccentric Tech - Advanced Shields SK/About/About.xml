@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Eccentric Tech - Advanced Shields HSK</name>
+  <author>Aelanna</author>
+  <packageId>Aelanna.EccentricTech.AdvancedShields</packageId>
+  <modVersion IgnoreIfNoMatchingField="True">1.5.0</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions><modDependencies>
+    <li>
+      <packageId>Aelanna.EccentricTech.Core</packageId>
+      <displayName>Eccentric Tech - Core</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2552623545</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Aelanna.EccentricTech.Core</li>
+    <li>CETeam.CombatExtended</li>
+  </loadAfter>
+  <description>Allows the creation of advanced shield belts. HSK Conversion by Elldar.
+HSK Reforged: local RimWorld 1.7 compatibility profile using the upstream 1.6 assemblies.</description>
+</ModMetaData>

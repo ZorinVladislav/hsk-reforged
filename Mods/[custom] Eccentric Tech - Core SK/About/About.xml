@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Eccentric Tech - Core HSK</name>
+  <author>Aelanna</author>
+  <packageId>Aelanna.EccentricTech.Core</packageId>
+  <modVersion IgnoreIfNoMatchingField="True">1.5.1</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions><description>Core mod for Eccentric Tech. Adds research, buildings, and materials required to produce advanced weapons, apparel, and gear.  HSK Conversion by Elldar.
+HSK Reforged: local RimWorld 1.7 compatibility profile using the upstream 1.6 assemblies.</description>
+</ModMetaData>

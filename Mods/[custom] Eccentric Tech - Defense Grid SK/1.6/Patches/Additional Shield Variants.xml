@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+
+<!-- Normal 2x2 -->
+
+	<!-- Rename -->
+  
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Eccentric_ShieldProjector"]/label</xpath>
+    <value>
+      <label>Shield Projector(1x1)</label>
+    </value>
+  </Operation>
+  
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Eccentric_ShieldProjectorWide"]/label</xpath>
+    <value>
+      <label>Large Shield Projector(2x2)</label>
+    </value>
+  </Operation>
+  
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Eccentric_ShieldProjector3x3Wide"]/label</xpath>
+    <value>
+      <label>Shield Projector(3x3)</label>
+    </value>
+  </Operation>
+  
+</Patch>

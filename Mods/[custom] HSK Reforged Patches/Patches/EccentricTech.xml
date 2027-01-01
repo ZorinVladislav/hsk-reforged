@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchTabDef[defName="Eccentric_Tech"][position()&gt;1]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ResearchTabDef[defName="Eccentric_Tech"][position()&gt;1]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingCategoryDef[defName="EccentricApparel"][position()&gt;1]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingCategoryDef[defName="EccentricApparel"][position()&gt;1]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingCategoryDef[defName="EccentricApparelUtility"][position()&gt;1]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingCategoryDef[defName="EccentricApparelUtility"][position()&gt;1]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EccentricAuroraCore" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="EccentricAuroraCore" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+      <value>
+        <paintable>true</paintable>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EccentricAuroraCore" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="EccentricAuroraCore" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EccentricNanofabricator" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="EccentricNanofabricator" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+      <value>
+        <paintable>true</paintable>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EccentricNanofabricator" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="EccentricNanofabricator" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EccentricNanoassembler" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="EccentricNanoassembler" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+      <value>
+        <paintable>true</paintable>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="EccentricNanoassembler" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="EccentricNanoassembler" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Eccentric_DefenseTurretController" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Eccentric_DefenseTurretController" and building[2]/paintable]/building[1][not(paintable)]</xpath>
+      <value>
+        <paintable>true</paintable>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Eccentric_DefenseTurretController" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Eccentric_DefenseTurretController" and building[2]/paintable]/building[2][count(*)=1 and paintable]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Eccentric_ArtilleryDesignator" and statBases[2]/MarketValue="350"]/statBases[1][not(MarketValue)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Eccentric_ArtilleryDesignator" and statBases[2]/MarketValue="350"]/statBases[1][not(MarketValue)]</xpath>
+      <value>
+        <MarketValue>350</MarketValue>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Eccentric_ArtilleryDesignator" and statBases[2]/MarketValue="350"]/statBases[2][count(*)=1 and MarketValue]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Eccentric_ArtilleryDesignator" and statBases[2]/MarketValue="350"]/statBases[2][count(*)=1 and MarketValue]</xpath>
+    </match>
+  </Operation>
+<Operation Class="PatchOperationConditional"><xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_DefenseGridArtillery"]/defNames/li[text()="Eccentric_Gun_M64RG"]</xpath><match Class="PatchOperationRemove"><xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_DefenseGridArtillery"]/defNames/li[text()="Eccentric_Gun_M64RG"]</xpath></match></Operation><Operation Class="PatchOperationConditional"><xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_DefenseGridArtillery"]/defNames/li[text()="Eccentric_DefenseGridConsole"][/Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_DefenseGrid"]/defNames/li="Eccentric_DefenseGridConsole"]</xpath><match Class="PatchOperationRemove"><xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_DefenseGridArtillery"]/defNames/li[text()="Eccentric_DefenseGridConsole"][/Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_DefenseGrid"]/defNames/li="Eccentric_DefenseGridConsole"]</xpath></match></Operation></Patch>

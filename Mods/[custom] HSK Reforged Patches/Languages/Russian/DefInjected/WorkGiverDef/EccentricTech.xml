@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <EccentricDefenseGrid_ReloadMissileLaunchers.label>загрузить TargetB в TargetA</EccentricDefenseGrid_ReloadMissileLaunchers.label>
+  <EccentricDefenseGrid_ReloadMissileLaunchers.verb>загрузить</EccentricDefenseGrid_ReloadMissileLaunchers.verb>
+  <EccentricDefenseGrid_ReloadMissileLaunchers.gerund>загрузка</EccentricDefenseGrid_ReloadMissileLaunchers.gerund>
+  <EccentricDefenseGrid_UnloadMissileLaunchers.label>выгрузить боеприпасы из TargetA</EccentricDefenseGrid_UnloadMissileLaunchers.label>
+  <EccentricDefenseGrid_UnloadMissileLaunchers.verb>выгрузить</EccentricDefenseGrid_UnloadMissileLaunchers.verb>
+  <EccentricDefenseGrid_UnloadMissileLaunchers.gerund>выгрузка</EccentricDefenseGrid_UnloadMissileLaunchers.gerund>
+</LanguageData>

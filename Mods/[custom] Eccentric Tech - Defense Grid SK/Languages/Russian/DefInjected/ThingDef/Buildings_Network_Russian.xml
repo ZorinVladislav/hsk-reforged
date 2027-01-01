@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+
+  <!-- Канал оборонительной сети -->
+  <Eccentric_DefenseConduit.label>канал оборонительной сети</Eccentric_DefenseConduit.label>
+  <Eccentric_DefenseConduit.description>Сложный канал, содержащий высокоэнергетические силовые линии и трубопроводы охлаждающей жидкости, используемые для соединения военных щитов и оружейных систем.\n\nМожет быть размещён под стенами и другими зданиями.</Eccentric_DefenseConduit.description>
+
+  <!-- Скрытый канал оборонительной сети -->
+  <Eccentric_DefenseConduitUnderground.label>скрытый канал оборонительной сети</Eccentric_DefenseConduitUnderground.label>
+  <Eccentric_DefenseConduitUnderground.description>Сложный канал, содержащий высокоэнергетические силовые линии и трубопроводы охлаждающей жидкости, используемые для соединения военных щитов и оружейных систем.\n\nЭтот канал проложен под землёй, что требует больше работы и материалов для строительства, но защищает канал от повреждений и создаёт меньше беспорядка на местности.</Eccentric_DefenseConduitUnderground.description>
+
+  <!-- Консоль оборонительной сети -->
+  <!-- Контроллер дистанционных турелей -->
+  </LanguageData>

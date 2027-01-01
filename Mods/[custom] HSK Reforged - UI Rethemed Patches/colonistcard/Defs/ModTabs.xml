@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <UIRethemed.ColonistCard.CardHeaderButtonDef>
+    <defName>HSKReforged_ExtraTabs</defName>
+    <label>mod tabs</label>
+    <description>Open a tab provided by another mod for this selection. A single tab opens directly.</description>
+    <icon>stack</icon>
+    <order>35</order>
+    <action>HSKReforgedPatches.HskExtraTabs.Open</action>
+    <showWhen>HSKReforgedPatches.HskExtraTabs.Show</showWhen>
+  </UIRethemed.ColonistCard.CardHeaderButtonDef>
+</Defs>

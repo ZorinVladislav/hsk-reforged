@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Eccentric_MakeHighEnergyShieldCore.label>изготовить высокоэнергетическое ядро щита</Eccentric_MakeHighEnergyShieldCore.label>
+  <Eccentric_MakeHighEnergyShieldCore.description>Изготовить ядро для высокоэнергетического щита.</Eccentric_MakeHighEnergyShieldCore.description>
+  <Eccentric_MakeHighEnergyShieldCore.jobString>изготавливает высокоэнергетическое ядро щита.</Eccentric_MakeHighEnergyShieldCore.jobString>
+  <MakeAmmo_12mmRailgun_Sabot.label>изготовить патроны — 12 мм для рельсотрона (подкалиберный) ×80</MakeAmmo_12mmRailgun_Sabot.label>
+  <MakeAmmo_12mmRailgun_Sabot.description>Изготовить партию патронов — 12 мм для рельсотрона (подкалиберный), 80 шт.</MakeAmmo_12mmRailgun_Sabot.description>
+  <MakeAmmo_12mmRailgun_Sabot.jobString>изготавливает патроны — 12 мм для рельсотрона (подкалиберный).</MakeAmmo_12mmRailgun_Sabot.jobString>
+  <MakeAmmo_20x105mmCharged.label>изготовить патроны — 20×105 мм (энергетический) ×60</MakeAmmo_20x105mmCharged.label>
+  <MakeAmmo_20x105mmCharged.description>Изготовить партию патронов — 20×105 мм (энергетический), 60 шт.</MakeAmmo_20x105mmCharged.description>
+  <MakeAmmo_20x105mmCharged.jobString>изготавливает патроны — 20×105 мм (энергетический).</MakeAmmo_20x105mmCharged.jobString>
+  <MakeAmmo_20x105mmCharged_AP.label>изготовить патроны — 20×105 мм (концентрированный) ×60</MakeAmmo_20x105mmCharged_AP.label>
+  <MakeAmmo_20x105mmCharged_AP.description>Изготовить партию патронов — 20×105 мм (концентрированный), 60 шт.</MakeAmmo_20x105mmCharged_AP.description>
+  <MakeAmmo_20x105mmCharged_AP.jobString>изготавливает патроны — 20×105 мм (концентрированный).</MakeAmmo_20x105mmCharged_AP.jobString>
+  <MakeAmmo_20x105mmCharged_Ion.label>изготовить патроны — 20×105 мм (ионный) ×60</MakeAmmo_20x105mmCharged_Ion.label>
+  <MakeAmmo_20x105mmCharged_Ion.description>Изготовить партию патронов — 20×105 мм (ионный), 60 шт.</MakeAmmo_20x105mmCharged_Ion.description>
+  <MakeAmmo_20x105mmCharged_Ion.jobString>изготавливает патроны — 20×105 мм (ионный).</MakeAmmo_20x105mmCharged_Ion.jobString>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+
+  <Operation Class="PatchOperationConditional"><xpath>Defs/DesignationCategoryDef[defName="Security"]/specialDesignatorClasses</xpath><match Class="PatchOperationAdd">
+    <xpath>Defs/DesignationCategoryDef[defName="Security"]/specialDesignatorClasses</xpath>
+    <value>
+      <li>EccentricDefenseGrid.Designator_DeconstructConduit</li>
+    </value>
+  </match>
+
+</Operation></Patch>

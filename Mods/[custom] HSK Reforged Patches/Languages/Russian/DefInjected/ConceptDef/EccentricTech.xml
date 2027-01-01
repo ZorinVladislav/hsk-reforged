@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <EccentricDefenseGrid_TrackingMissiles.label>Самонаводящиеся ракеты</EccentricDefenseGrid_TrackingMissiles.label>
+  <EccentricDefenseGrid_TrackingMissiles.helpText>Противотанковые ракеты с активным самонаведением, например M48, наносят большой урон. Перед пуском нужно захватить достаточно крупную цель. Минимальный размер тела для механоидов и транспорта — 1,5, для живых существ — 3,0.</EccentricDefenseGrid_TrackingMissiles.helpText>
+</LanguageData>

@@ -5,6 +5,21 @@ base:
   method: merge
 disabled: [andromeda.niceplantsmenu, zuoyao.simplemonumentquest, name.krypt.rimworld.unifiedxmlexport]
 mods:
+  - repository: Elldar112/Eccentric-Tech-Series-HSK
+    branch: main
+    method: snapshot
+    activation: required
+    commit: "f73f1daf5b0e722aa0b4b911ca143ff64d47a8fc"
+    packages:
+      - packageId: aelanna.eccentrictech.core
+        source: Eccentric Tech - Core SK
+        path: Mods/[custom] Eccentric Tech - Core SK
+      - packageId: aelanna.eccentrictech.advancedshields
+        source: Eccentric Tech - Advanced Shields SK
+        path: Mods/[custom] Eccentric Tech - Advanced Shields SK
+      - packageId: aelanna.eccentrictech.defensegrid
+        source: Eccentric Tech - Defense Grid SK
+        path: Mods/[custom] Eccentric Tech - Defense Grid SK
   - repository: linyaDev/HSKMoreBalanceQuests
     branch: master
     packageId: linya.hskmorebalance.quests

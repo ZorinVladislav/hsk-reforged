@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Keep the shield's own colors and alternating danger textures. -->
+  <UIRethemed.Gizmos.StatusBarDef MayRequire="Aelanna.EccentricTech.AdvancedShields">
+    <defName>HSKReforged_EccentricShield</defName>
+    <textures>
+      <li>EccentricShieldBelts.UIAssets:FullShieldBarTex</li>
+      <li>EccentricShieldBelts.UIAssets:ActiveShieldBar</li>
+      <li>EccentricShieldBelts.UIAssets:WarningShieldBar</li>
+      <li>EccentricShieldBelts.UIAssets:DangerShieldBarOn</li>
+      <li>EccentricShieldBelts.UIAssets:DangerShieldBarOff</li>
+    </textures>
+    <gizmos>
+      <li>EccentricShieldBelts.Gizmo_RangedShieldStatus</li>
+    </gizmos>
+    <look>UIRethemedCore_HexField</look>
+  </UIRethemed.Gizmos.StatusBarDef>
+</Defs>

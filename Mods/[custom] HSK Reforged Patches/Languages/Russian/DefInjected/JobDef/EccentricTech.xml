@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <EccentricDefenseGrid_ReloadMissileLauncher.reportString>загружает TargetB в TargetA.</EccentricDefenseGrid_ReloadMissileLauncher.reportString>
+  <EccentricDefenseGrid_UnloadMissileLauncher.reportString>разгружает TargetA.</EccentricDefenseGrid_UnloadMissileLauncher.reportString>
+  <EccentricDefenseGrid_DesignateArtilleryTarget.reportString>указывает цель артиллерии с помощью TargetB.</EccentricDefenseGrid_DesignateArtilleryTarget.reportString>
+  <EccentricDefenseGrid_Dismantle.reportString>разбирает TargetA.</EccentricDefenseGrid_Dismantle.reportString>
+</LanguageData>
