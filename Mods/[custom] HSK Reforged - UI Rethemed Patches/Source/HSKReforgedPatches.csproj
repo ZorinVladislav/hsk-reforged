@@ -22,5 +22,13 @@
       <HintPath>../../[custom] LFS UI Rethemed - Core/Versions/1.7/Assemblies/UIRethemedCore.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="ImprovedWorkbenches">
+      <HintPath>../../Better Workbench Management/1.6/Assemblies/ImprovedWorkbenches.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="HugsLib">
+      <HintPath>../../HugsLib/v1.7/Assemblies/HugsLib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 </Project>

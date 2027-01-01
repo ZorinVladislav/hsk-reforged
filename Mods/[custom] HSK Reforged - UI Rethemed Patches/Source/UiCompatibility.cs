@@ -19,10 +19,14 @@ internal static class UiCompatibility
             && ModsConfig.IsActive("jaxe.rimhud");
         bool architect = ModsConfig.IsActive("lazyfridaystudio.uirethemed.architect");
         bool fluffyWork = ModsConfig.IsActive("fluffy.worktab");
+        bool betterWorkbench = ModsConfig.IsActive("falconne.bwm");
         LongEventHandler.ExecuteWhenFinished(() =>
         {
             var harmony = new Harmony(HarmonyId);
             Install("Scenario stat multipliers", () => ScenarioMultiplierEditor.Apply(harmony));
+            Install("Map context menus", () => MapContextMenuTheme.Apply(harmony));
+            if (betterWorkbench)
+                Install("Better Workbench Management / target counts", () => WorkbenchBillCounting.Apply(harmony));
             if (architect)
                 Install("Architect / ArchitectSense", () => ArchitectCategories.Apply(harmony));
             if (mainBar)
