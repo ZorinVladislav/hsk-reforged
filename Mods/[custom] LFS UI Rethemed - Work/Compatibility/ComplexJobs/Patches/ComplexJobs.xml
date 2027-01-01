@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  [FSF] Complex Jobs (FrozenSnowFox.ComplexJobs), loaded only while it's active (LoadFolders.xml).
+
+  It turns the game's Hauling into Maintenance (refuelling, clearing blockages) and moves hauling
+  itself to a job of its own, so Hauling's icon becomes a gear, and its own hauling job gets the
+  package (Defs/GameIconDefs.xml).
+
+  It splits the game's jobs into smaller ones (doctoring into nursing and surgery, crafting into
+  machining, fabrication and more), so the templates that come with this mod would leave the new
+  ones off: a doctor that never operates. Each template here gets the jobs it was meant to cover,
+  at the priority of the job they came from. Jobs Complex Jobs only adds when turned on in its
+  XML Extensions settings are listed too; one that isn't there does nothing. A template the player
+  has changed keeps their changes.
+-->
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/UIRethemed.Core.GameIconDef[defName="UIRethemedCore_Work_Hauling"]/icon</xpath>
+    <value>
+      <icon>gear</icon>
+    </value>
+  </Operation>
+
+  <!-- Every template of this mod's puts being a patient first; tending yourself goes with it. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[starts-with(defName, "UIRethemedWork_")]/work</xpath>
+    <value>
+      <FSFSelfTend>1</FSFSelfTend>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Farmer"]/work</xpath>
+    <value>
+      <FSFHarvesting>2</FSFHarvesting>
+      <FSFPruning>3</FSFPruning>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Miner"]/work</xpath>
+    <value>
+      <FSFDrilling>2</FSFDrilling>
+      <FSFStoneCut>3</FSFStoneCut>
+      <FSFSmoothing>3</FSFSmoothing>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Builder"]/work</xpath>
+    <value>
+      <FSFRepair>2</FSFRepair>
+      <FSFDeconstruct>2</FSFDeconstruct>
+      <FSFSmoothing>3</FSFSmoothing>
+      <FSFPaint>3</FSFPaint>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Cook"]/work</xpath>
+    <value>
+      <FSFButcher>2</FSFButcher>
+      <FSFHarvesting>4</FSFHarvesting>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Doctor"]/work</xpath>
+    <value>
+      <FSFNurse>1</FSFNurse>
+      <FSFSurgeon>1</FSFSurgeon>
+      <FSFRescue>1</FSFRescue>
+      <FSFPrisonCare>3</FSFPrisonCare>
+      <FSFDrugs>4</FSFDrugs>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Hunter"]/work</xpath>
+    <value>
+      <FSFTaming>3</FSFTaming>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Rancher"]/work</xpath>
+    <value>
+      <FSFTraining>2</FSFTraining>
+      <FSFTaming>2</FSFTaming>
+      <FSFSlaughter>2</FSFSlaughter>
+      <FSFHarvesting>3</FSFHarvesting>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Crafter"]/work</xpath>
+    <value>
+      <FSFMachining>2</FSFMachining>
+      <FSFFabrication>2</FSFFabrication>
+      <FSFSmelt>3</FSFSmelt>
+      <FSFRefining>3</FSFRefining>
+      <FSFProduction>3</FSFProduction>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Tailor"]/work</xpath>
+    <value>
+      <FSFProduction>3</FSFProduction>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Artist"]/work</xpath>
+    <value>
+      <FSFPaint>3</FSFPaint>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Researcher"]/work</xpath>
+    <value>
+      <FSFScan>2</FSFScan>
+      <FSFDrugs>3</FSFDrugs>
+      <FSFHack>3</FSFHack>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Warden"]/work</xpath>
+    <value>
+      <FSFPrisonCare>2</FSFPrisonCare>
+      <FSFConvert>2</FSFConvert>
+      <FSFTeach>2</FSFTeach>
+      <FSFNurse>3</FSFNurse>
+      <FSFRescue>3</FSFRescue>
+    </value>
+  </Operation>
+
+  <!-- Templates for a DLC: there only while it's active. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Caregiver"]/work</xpath>
+    <value>
+      <FSFTeach>2</FSFTeach>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Fisher"]/work</xpath>
+    <value>
+      <FSFButcher>3</FSFButcher>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/UIRethemed.Work.WorkTemplateDef[defName="UIRethemedWork_Hauler"]/work</xpath>
+    <value>
+      <FSFHauling>2</FSFHauling>
+      <FSFDeliver>2</FSFDeliver>
+      <FSFMerge>2</FSFMerge>
+      <FSFSnow>2</FSFSnow>
+      <FSFTransport>3</FSFTransport>
+      <FSFCremating>3</FSFCremating>
+      <FSFPollution>3</FSFPollution>
+      <FSFHarvesting>3</FSFHarvesting>
+    </value>
+  </Operation>
+
+</Patch>

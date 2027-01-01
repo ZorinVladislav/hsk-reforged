@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
-  <UIRethemedSchedule_Theme.colors.0.description>Линия через бар дня и ночи и вниз каждый колонист часов в то время, которое это.</UIRethemedSchedule_Theme.colors.0.description>
+  <UIRethemedSchedule_Theme.colors.0.description>Линия текущего времени на шкале дня и ночи и в расписании каждого поселенца.</UIRethemedSchedule_Theme.colors.0.description>
   <UIRethemedSchedule_Theme.colors.0.group>Время суток</UIRethemedSchedule_Theme.colors.0.group>
-  <UIRethemedSchedule_Theme.colors.0.label>Время пришло</UIRethemedSchedule_Theme.colors.0.label>
+  <UIRethemedSchedule_Theme.colors.0.label>Текущее время</UIRethemedSchedule_Theme.colors.0.label>
   <UIRethemedSchedule_Theme.colors.1.description>Бар дня и ночи, в течение часов солнце садится.</UIRethemedSchedule_Theme.colors.1.description>
   <UIRethemedSchedule_Theme.colors.1.group>Время суток</UIRethemedSchedule_Theme.colors.1.group>
   <UIRethemedSchedule_Theme.colors.1.label>ночь</UIRethemedSchedule_Theme.colors.1.label>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <UIRethemed.ColonistCard.CardHeaderButtonDef MayRequire="dimonsever000.socialinterface.specific">
+    <defName>HSKReforged_SocialInterface</defName>
+    <label>relationship graph</label>
+    <description>Open the Social Interface relationship graph for this pawn.</description>
+    <icon>tree-structure</icon>
+    <order>40</order>
+    <selectionClass>Verse.Pawn</selectionClass>
+    <action>HSKReforgedPatches.HskSocialInterface.Open</action>
+    <showWhen>HSKReforgedPatches.HskSocialInterface.Show</showWhen>
+  </UIRethemed.ColonistCard.CardHeaderButtonDef>
+</Defs>

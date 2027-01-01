@@ -83,6 +83,7 @@ internal sealed class HskInterface : Window
         Add("ColonistPortrait", "themedBar");
         Add("Assign", "assignTab", "policyWindows");
         Add("Schedule", "scheduleTab");
+        Add("Work", "workTab");
         Add("Animals", "animalsTab", "themedWindows");
         Add("Wildlife", "wildlifeTab");
         Add("Architect", "architectTab", "themedMenus");

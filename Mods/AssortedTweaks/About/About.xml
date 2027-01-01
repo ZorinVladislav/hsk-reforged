@@ -27,12 +27,23 @@
       <displayName>Core SK</displayName>
       <downloadUrl>https://github.com/skyarkhangel/Hardcore-SK</downloadUrl>
     </li>
-    <li>
-      <packageId>Fluffy.WorkTab</packageId>
-      <displayName>Work Tab</displayName>
-      <downloadUrl>https://ludeon.com/forums/index.php?topic=15964.0</downloadUrl>
-    </li>
   </modDependencies>
+  <modDependenciesByVersion>
+    <v1.4>
+      <li>
+        <packageId>Fluffy.WorkTab</packageId>
+        <displayName>Work Tab</displayName>
+        <downloadUrl>https://ludeon.com/forums/index.php?topic=15964.0</downloadUrl>
+      </li>
+    </v1.4>
+    <v1.5>
+      <li>
+        <packageId>Fluffy.WorkTab</packageId>
+        <displayName>Work Tab</displayName>
+        <downloadUrl>https://ludeon.com/forums/index.php?topic=15964.0</downloadUrl>
+      </li>
+    </v1.5>
+  </modDependenciesByVersion>
   <loadAfter>
     <li>brrainz.harmony</li>
   </loadAfter>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HSKScenario_PickerTitle>Stat multiplier</HSKScenario_PickerTitle>
+  <HSKScenario_Search>Search by name, category or ID…</HSKScenario_Search>
+  <HSKScenario_NoResults>No stats match your search.</HSKScenario_NoResults>
+  <HSKScenario_SelectToPreview>Select a stat to see what it changes.</HSKScenario_SelectToPreview>
+  <HSKScenario_NoDescription>This stat has no description.</HSKScenario_NoDescription>
+  <HSKScenario_Unavailable>Unavailable</HSKScenario_Unavailable>
+  <HSKScenario_Select>Select stat</HSKScenario_Select>
+  <HSKScenario_MultiplierTip>The multiplier affects the selected stat throughout the scenario. ×1 leaves it unchanged, ×2 doubles it, and ×0.5 halves it. A higher time or work requirement can make a task take longer.</HSKScenario_MultiplierTip>
+  <!--Scenario-only captions for stats whose short labels can be ambiguous.-->
+  <HSKScenarioStat_WorkSpeedGlobal_Name>Global work speed (pawn)</HSKScenarioStat_WorkSpeedGlobal_Name>
+  <HSKScenarioStat_WorkSpeedGlobal_Detail>A pawn's overall work speed multiplier. Choose this to speed up multiple kinds of work.</HSKScenarioStat_WorkSpeedGlobal_Detail>
+  <HSKScenarioStat_GeneralLaborSpeed_Name>General labor speed (recipes)</HSKScenarioStat_GeneralLaborSpeed_Name>
+  <HSKScenarioStat_GeneralLaborSpeed_Detail>Affects stonecutting, tailoring, crafting and other recipes that use general labor speed.</HSKScenarioStat_GeneralLaborSpeed_Detail>
+  <HSKScenarioStat_WorkTableWorkSpeedFactor_Name>Work speed factor (workstation)</HSKScenarioStat_WorkTableWorkSpeedFactor_Name>
+  <HSKScenarioStat_WorkTableWorkSpeedFactor_Detail>A multiplier from the workstation. The pawn's own work speed is calculated separately.</HSKScenarioStat_WorkTableWorkSpeedFactor_Detail>
+  <HSKScenarioStat_AssemblySpeedFactor_Name>Gene assembly speed factor</HSKScenarioStat_AssemblySpeedFactor_Name>
+  <HSKScenarioStat_AssemblySpeedFactor_Detail>A workstation multiplier for assembling genes in Biotech.</HSKScenarioStat_AssemblySpeedFactor_Detail>
+  <HSKScenarioStat_WorkTableEfficiencyFactor_Name>Work efficiency factor (workstation)</HSKScenarioStat_WorkTableEfficiencyFactor_Name>
+  <HSKScenarioStat_WorkTableEfficiencyFactor_Detail>The work efficiency multiplier supplied by the workstation.</HSKScenarioStat_WorkTableEfficiencyFactor_Detail>
+  <HSKScenarioStat_ResearchSpeed_Name>Research speed (pawn)</HSKScenarioStat_ResearchSpeed_Name>
+  <HSKScenarioStat_ResearchSpeed_Detail>The pawn's speed when researching and using scanners.</HSKScenarioStat_ResearchSpeed_Detail>
+  <HSKScenarioStat_ResearchSpeedFactor_Name>Research speed factor (workstation)</HSKScenarioStat_ResearchSpeedFactor_Name>
+  <HSKScenarioStat_ResearchSpeedFactor_Detail>The multiplier the workstation applies to the researcher's speed.</HSKScenarioStat_ResearchSpeedFactor_Detail>
+  <HSKScenarioStat_ConstructionSpeed_Name>Construction speed (pawn)</HSKScenarioStat_ConstructionSpeed_Name>
+  <HSKScenarioStat_ConstructionSpeed_Detail>How fast the pawn builds. The labor required by the building is a separate stat.</HSKScenarioStat_ConstructionSpeed_Detail>
+  <HSKScenarioStat_WorkToBuild_Name>Work required to build</HSKScenarioStat_WorkToBuild_Name>
+  <HSKScenarioStat_WorkToBuild_Detail>The labor a building requires. Also affects deconstruction for some buildings.</HSKScenarioStat_WorkToBuild_Detail>
+  <HSKScenarioStat_WorkToMake_Name>Work required to craft</HSKScenarioStat_WorkToMake_Name>
+  <HSKScenarioStat_WorkToMake_Detail>The labor required to make an item. Increasing this stat makes crafting take longer.</HSKScenarioStat_WorkToMake_Detail>
+  <HSKScenarioStat_ImmunityGainSpeed_Name>Immunity gain speed (pawn)</HSKScenarioStat_ImmunityGainSpeed_Name>
+  <HSKScenarioStat_ImmunityGainSpeed_Detail>How fast the pawn builds immunity to disease.</HSKScenarioStat_ImmunityGainSpeed_Detail>
+  <HSKScenarioStat_ImmunityGainSpeedFactor_Name>Immunity gain speed factor (bed)</HSKScenarioStat_ImmunityGainSpeedFactor_Name>
+  <HSKScenarioStat_ImmunityGainSpeedFactor_Detail>The multiplier a treatment bed applies to the pawn's base immunity gain speed.</HSKScenarioStat_ImmunityGainSpeedFactor_Detail>
+  <HSKScenarioStat_MedicalSurgerySuccessChance_Name>Surgery success chance (surgeon)</HSKScenarioStat_MedicalSurgerySuccessChance_Name>
+  <HSKScenarioStat_MedicalSurgerySuccessChance_Detail>The surgeon's base chance. The treatment site, medicine and procedure also affect the outcome.</HSKScenarioStat_MedicalSurgerySuccessChance_Detail>
+  <HSKScenarioStat_SurgerySuccessChanceFactor_Name>Surgery success factor (treatment site)</HSKScenarioStat_SurgerySuccessChanceFactor_Name>
+  <HSKScenarioStat_SurgerySuccessChanceFactor_Detail>The multiplier to surgery success supplied by the treatment site.</HSKScenarioStat_SurgerySuccessChanceFactor_Detail>
+  <HSKScenarioStat_Beauty_Name>Beauty (object)</HSKScenarioStat_Beauty_Name>
+  <HSKScenarioStat_Beauty_Detail>The object's contribution to the beauty of its surroundings.</HSKScenarioStat_Beauty_Detail>
+  <HSKScenarioStat_PawnBeauty_Name>Beauty (pawn)</HSKScenarioStat_PawnBeauty_Name>
+  <HSKScenarioStat_PawnBeauty_Detail>The pawn's attractiveness, which affects social interactions.</HSKScenarioStat_PawnBeauty_Detail>
+  <HSKScenarioStat_TerrorSource_Name>Terror caused by an object</HSKScenarioStat_TerrorSource_Name>
+  <HSKScenarioStat_TerrorSource_Detail>How much terror the object inspires in those who see it.</HSKScenarioStat_TerrorSource_Detail>
+  <HSKScenarioStat_Terror_Name>Terror felt by a pawn</HSKScenarioStat_Terror_Name>
+  <HSKScenarioStat_Terror_Detail>How much terror the pawn is experiencing.</HSKScenarioStat_Terror_Detail>
+  <HSKScenarioStat_MeleeCooldownFactor_Name>Melee attack cooldown factor</HSKScenarioStat_MeleeCooldownFactor_Name>
+  <HSKScenarioStat_MeleeCooldownFactor_Detail>Scales the time between melee attacks. Increasing it makes the pause longer.</HSKScenarioStat_MeleeCooldownFactor_Detail>
+  <HSKScenarioStat_RangedCooldownFactor_Name>Ranged attack cooldown factor</HSKScenarioStat_RangedCooldownFactor_Name>
+  <HSKScenarioStat_RangedCooldownFactor_Detail>Scales the recovery time between ranged attacks, separate from magazine reload time.</HSKScenarioStat_RangedCooldownFactor_Detail>
+  <HSKScenarioStat_MeleeWeapon_DamageMultiplier_Name>Melee weapon damage multiplier</HSKScenarioStat_MeleeWeapon_DamageMultiplier_Name>
+  <HSKScenarioStat_MeleeWeapon_DamageMultiplier_Detail>Scales the damage dealt with a melee weapon.</HSKScenarioStat_MeleeWeapon_DamageMultiplier_Detail>
+  <HSKScenarioStat_MeleeDamage_Name>Melee weapon damage (Combat Extended)</HSKScenarioStat_MeleeDamage_Name>
+  <HSKScenarioStat_MeleeDamage_Detail>Combat Extended's melee damage stat. Damage depends on the part of the weapon used.</HSKScenarioStat_MeleeDamage_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Touch_Name>Shooter accuracy factor (touch)</HSKScenarioStat_ShootingAccuracyFactor_Touch_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Touch_Detail>The pawn's contribution to accuracy at around 3 cells or closer.</HSKScenarioStat_ShootingAccuracyFactor_Touch_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Short_Name>Shooter accuracy factor (short)</HSKScenarioStat_ShootingAccuracyFactor_Short_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Short_Detail>The pawn's contribution to accuracy at around 12 cells.</HSKScenarioStat_ShootingAccuracyFactor_Short_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Medium_Name>Shooter accuracy factor (medium)</HSKScenarioStat_ShootingAccuracyFactor_Medium_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Medium_Detail>The pawn's contribution to accuracy at around 25 cells.</HSKScenarioStat_ShootingAccuracyFactor_Medium_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Long_Name>Shooter accuracy factor (long)</HSKScenarioStat_ShootingAccuracyFactor_Long_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Long_Detail>The pawn's contribution to accuracy at around 40 cells or farther.</HSKScenarioStat_ShootingAccuracyFactor_Long_Detail>
+  <HSKScenarioStat_AccuracyTouch_Name>Weapon accuracy (touch)</HSKScenarioStat_AccuracyTouch_Name>
+  <HSKScenarioStat_AccuracyTouch_Detail>The weapon's contribution to accuracy at around 3 cells or closer.</HSKScenarioStat_AccuracyTouch_Detail>
+  <HSKScenarioStat_AccuracyShort_Name>Weapon accuracy (short)</HSKScenarioStat_AccuracyShort_Name>
+  <HSKScenarioStat_AccuracyShort_Detail>The weapon's contribution to accuracy at around 12 cells.</HSKScenarioStat_AccuracyShort_Detail>
+  <HSKScenarioStat_AccuracyMedium_Name>Weapon accuracy (medium)</HSKScenarioStat_AccuracyMedium_Name>
+  <HSKScenarioStat_AccuracyMedium_Detail>The weapon's contribution to accuracy at around 25 cells.</HSKScenarioStat_AccuracyMedium_Detail>
+  <HSKScenarioStat_AccuracyLong_Name>Weapon accuracy (long)</HSKScenarioStat_AccuracyLong_Name>
+  <HSKScenarioStat_AccuracyLong_Detail>The weapon's contribution to accuracy at around 40 cells or farther.</HSKScenarioStat_AccuracyLong_Detail>
+  <HSKScenarioStat_Caliber_Name>Weapon caliber</HSKScenarioStat_Caliber_Name>
+  <HSKScenarioStat_Caliber_Detail>The ammunition type the weapon accepts.</HSKScenarioStat_Caliber_Detail>
+  <HSKScenarioStat_AmmoCaliber_Name>Ammunition caliber</HSKScenarioStat_AmmoCaliber_Name>
+  <HSKScenarioStat_AmmoCaliber_Detail>The ammunition type that determines which weapons can use it.</HSKScenarioStat_AmmoCaliber_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Name>Night vision efficiency (pawn)</HSKScenarioStat_NightVisionEfficiency_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Detail>The pawn's ability to shoot in darkness, including equipment and implants.</HSKScenarioStat_NightVisionEfficiency_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Implant_Name>Night vision efficiency (implant)</HSKScenarioStat_NightVisionEfficiency_Implant_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Implant_Detail>The implant's contribution to the pawn's ability to shoot in darkness.</HSKScenarioStat_NightVisionEfficiency_Implant_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Weapon_Name>Night vision efficiency (weapon)</HSKScenarioStat_NightVisionEfficiency_Weapon_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Weapon_Detail>The weapon's contribution to the pawn's ability to shoot in darkness.</HSKScenarioStat_NightVisionEfficiency_Weapon_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Apparel_Name>Night vision efficiency (apparel)</HSKScenarioStat_NightVisionEfficiency_Apparel_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Apparel_Detail>The apparel's contribution to the pawn's ability to shoot in darkness.</HSKScenarioStat_NightVisionEfficiency_Apparel_Detail>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Name>Building energy shield radius</HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Name>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Detail>The protection radius of a building's energy shield.</HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Detail>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Name>Apparel energy shield radius</HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Name>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Detail>The protection radius of an active wearable shield.</HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Detail>
+</LanguageData>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HSKScenario_PickerTitle>Множитель характеристики</HSKScenario_PickerTitle>
+  <HSKScenario_Search>Поиск по названию, категории или коду…</HSKScenario_Search>
+  <HSKScenario_NoResults>Нет подходящих характеристик.</HSKScenario_NoResults>
+  <HSKScenario_SelectToPreview>Выберите характеристику, чтобы посмотреть описание.</HSKScenario_SelectToPreview>
+  <HSKScenario_NoDescription>У этой характеристики нет описания.</HSKScenario_NoDescription>
+  <HSKScenario_Unavailable>Недоступно</HSKScenario_Unavailable>
+  <HSKScenario_Select>Выбрать характеристику</HSKScenario_Select>
+  <HSKScenario_MultiplierTip>Множитель действует на выбранную характеристику во всём сценарии. ×1 — исходное значение, ×2 — вдвое больше, ×0,5 — вдвое меньше. Для времени и объёма работ большее число может замедлить результат.</HSKScenario_MultiplierTip>
+  <!--Scenario-only captions for stats whose short labels can be ambiguous.-->
+  <HSKScenarioStat_WorkSpeedGlobal_Name>Скорость работы персонажа — общая</HSKScenarioStat_WorkSpeedGlobal_Name>
+  <HSKScenarioStat_WorkSpeedGlobal_Detail>Общий множитель темпа работы персонажа. Для ускорения работ разных видов выбирайте этот параметр.</HSKScenarioStat_WorkSpeedGlobal_Detail>
+  <HSKScenarioStat_GeneralLaborSpeed_Name>Скорость общего труда — рецепты</HSKScenarioStat_GeneralLaborSpeed_Name>
+  <HSKScenarioStat_GeneralLaborSpeed_Detail>Влияет на обработку камня, шитьё, изготовление предметов и другие рецепты, которые используют скорость общего труда.</HSKScenarioStat_GeneralLaborSpeed_Detail>
+  <HSKScenarioStat_WorkTableWorkSpeedFactor_Name>Скорость работы за станком</HSKScenarioStat_WorkTableWorkSpeedFactor_Name>
+  <HSKScenarioStat_WorkTableWorkSpeedFactor_Detail>Множитель скорости выполнения работы на рабочем месте. Отдельно учитывается скорость самого персонажа.</HSKScenarioStat_WorkTableWorkSpeedFactor_Detail>
+  <HSKScenarioStat_AssemblySpeedFactor_Name>Скорость сбора генов</HSKScenarioStat_AssemblySpeedFactor_Name>
+  <HSKScenarioStat_AssemblySpeedFactor_Detail>Множитель скорости сборки генов на рабочем месте. Используется в Biotech.</HSKScenarioStat_AssemblySpeedFactor_Detail>
+  <HSKScenarioStat_WorkTableEfficiencyFactor_Name>Эффективность работы за станком</HSKScenarioStat_WorkTableEfficiencyFactor_Name>
+  <HSKScenarioStat_WorkTableEfficiencyFactor_Detail>Множитель эффективности работы, который задаёт рабочее место.</HSKScenarioStat_WorkTableEfficiencyFactor_Detail>
+  <HSKScenarioStat_ResearchSpeed_Name>Скорость исследований — исследователь</HSKScenarioStat_ResearchSpeed_Name>
+  <HSKScenarioStat_ResearchSpeed_Detail>Скорость самого персонажа при проведении исследований и работе со сканером.</HSKScenarioStat_ResearchSpeed_Detail>
+  <HSKScenarioStat_ResearchSpeedFactor_Name>Скорость исследований — рабочее место</HSKScenarioStat_ResearchSpeedFactor_Name>
+  <HSKScenarioStat_ResearchSpeedFactor_Detail>Множитель, который даёт рабочее место к скорости исследователя.</HSKScenarioStat_ResearchSpeedFactor_Detail>
+  <HSKScenarioStat_ConstructionSpeed_Name>Скорость строительства — строитель</HSKScenarioStat_ConstructionSpeed_Name>
+  <HSKScenarioStat_ConstructionSpeed_Detail>Как быстро персонаж строит. Объём работ у самой постройки задаётся отдельно.</HSKScenarioStat_ConstructionSpeed_Detail>
+  <HSKScenarioStat_WorkToBuild_Name>Объём работ для постройки</HSKScenarioStat_WorkToBuild_Name>
+  <HSKScenarioStat_WorkToBuild_Detail>Сколько работы требует сооружение. Для ряда сооружений это значение также влияет на время разборки.</HSKScenarioStat_WorkToBuild_Detail>
+  <HSKScenarioStat_WorkToMake_Name>Объём работ для изготовления</HSKScenarioStat_WorkToMake_Name>
+  <HSKScenarioStat_WorkToMake_Detail>Сколько работы требуется для изготовления предмета. Увеличение значения удлиняет работу.</HSKScenarioStat_WorkToMake_Detail>
+  <HSKScenarioStat_ImmunityGainSpeed_Name>Скорость выработки иммунитета — персонаж</HSKScenarioStat_ImmunityGainSpeed_Name>
+  <HSKScenarioStat_ImmunityGainSpeed_Detail>С какой скоростью организм персонажа вырабатывает иммунитет к болезни.</HSKScenarioStat_ImmunityGainSpeed_Detail>
+  <HSKScenarioStat_ImmunityGainSpeedFactor_Name>Скорость выработки иммунитета — кровать</HSKScenarioStat_ImmunityGainSpeedFactor_Name>
+  <HSKScenarioStat_ImmunityGainSpeedFactor_Detail>Множитель базовой скорости выработки иммунитета, который даёт место лечения.</HSKScenarioStat_ImmunityGainSpeedFactor_Detail>
+  <HSKScenarioStat_MedicalSurgerySuccessChance_Name>Шанс успеха операции — хирург</HSKScenarioStat_MedicalSurgerySuccessChance_Name>
+  <HSKScenarioStat_MedicalSurgerySuccessChance_Detail>Базовый шанс успеха, зависящий от хирурга. На итог также влияют место операции, медикаменты и сложность.</HSKScenarioStat_MedicalSurgerySuccessChance_Detail>
+  <HSKScenarioStat_SurgerySuccessChanceFactor_Name>Шанс успеха операции — место лечения</HSKScenarioStat_SurgerySuccessChanceFactor_Name>
+  <HSKScenarioStat_SurgerySuccessChanceFactor_Detail>Множитель вероятности успеха от места, где проводится операция.</HSKScenarioStat_SurgerySuccessChanceFactor_Detail>
+  <HSKScenarioStat_Beauty_Name>Красота предмета или сооружения</HSKScenarioStat_Beauty_Name>
+  <HSKScenarioStat_Beauty_Detail>Влияние объекта на красоту окружения.</HSKScenarioStat_Beauty_Detail>
+  <HSKScenarioStat_PawnBeauty_Name>Внешность персонажа</HSKScenarioStat_PawnBeauty_Name>
+  <HSKScenarioStat_PawnBeauty_Detail>Привлекательность персонажа, которая влияет на социальные взаимодействия.</HSKScenarioStat_PawnBeauty_Detail>
+  <HSKScenarioStat_TerrorSource_Name>Ужас от предмета</HSKScenarioStat_TerrorSource_Name>
+  <HSKScenarioStat_TerrorSource_Detail>Сколько ужаса внушает предмет персонажам, которые на него смотрят.</HSKScenarioStat_TerrorSource_Detail>
+  <HSKScenarioStat_Terror_Name>Ужас, испытываемый персонажем</HSKScenarioStat_Terror_Name>
+  <HSKScenarioStat_Terror_Detail>Уровень ужаса самого персонажа.</HSKScenarioStat_Terror_Detail>
+  <HSKScenarioStat_MeleeCooldownFactor_Name>Пауза между ударами — ближний бой</HSKScenarioStat_MeleeCooldownFactor_Name>
+  <HSKScenarioStat_MeleeCooldownFactor_Detail>Множитель времени между ударами в ближнем бою. Рост значения увеличивает паузу.</HSKScenarioStat_MeleeCooldownFactor_Detail>
+  <HSKScenarioStat_RangedCooldownFactor_Name>Пауза после выстрела — дальний бой</HSKScenarioStat_RangedCooldownFactor_Name>
+  <HSKScenarioStat_RangedCooldownFactor_Detail>Множитель паузы после выстрела или очереди. Относится к задержке между атаками, а не времени смены магазина.</HSKScenarioStat_RangedCooldownFactor_Detail>
+  <HSKScenarioStat_MeleeWeapon_DamageMultiplier_Name>Множитель урона оружия в ближнем бою</HSKScenarioStat_MeleeWeapon_DamageMultiplier_Name>
+  <HSKScenarioStat_MeleeWeapon_DamageMultiplier_Detail>Масштабирует урон, наносимый оружием в ближнем бою.</HSKScenarioStat_MeleeWeapon_DamageMultiplier_Detail>
+  <HSKScenarioStat_MeleeDamage_Name>Урон оружия в ближнем бою (Combat Extended)</HSKScenarioStat_MeleeDamage_Name>
+  <HSKScenarioStat_MeleeDamage_Detail>Характеристика ближнего урона Combat Extended. Значение зависит от используемой части оружия.</HSKScenarioStat_MeleeDamage_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Touch_Name>Точность стрелка — вплотную</HSKScenarioStat_ShootingAccuracyFactor_Touch_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Touch_Detail>Вклад персонажа в точность на дистанции примерно до 3 клеток.</HSKScenarioStat_ShootingAccuracyFactor_Touch_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Short_Name>Точность стрелка — вблизи</HSKScenarioStat_ShootingAccuracyFactor_Short_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Short_Detail>Вклад персонажа в точность на дистанции около 12 клеток.</HSKScenarioStat_ShootingAccuracyFactor_Short_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Medium_Name>Точность стрелка — средняя дистанция</HSKScenarioStat_ShootingAccuracyFactor_Medium_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Medium_Detail>Вклад персонажа в точность на дистанции около 25 клеток.</HSKScenarioStat_ShootingAccuracyFactor_Medium_Detail>
+  <HSKScenarioStat_ShootingAccuracyFactor_Long_Name>Точность стрелка — издалека</HSKScenarioStat_ShootingAccuracyFactor_Long_Name>
+  <HSKScenarioStat_ShootingAccuracyFactor_Long_Detail>Вклад персонажа в точность на дистанции около 40 клеток и дальше.</HSKScenarioStat_ShootingAccuracyFactor_Long_Detail>
+  <HSKScenarioStat_AccuracyTouch_Name>Точность оружия — вплотную</HSKScenarioStat_AccuracyTouch_Name>
+  <HSKScenarioStat_AccuracyTouch_Detail>Вклад оружия в точность на дистанции примерно до 3 клеток.</HSKScenarioStat_AccuracyTouch_Detail>
+  <HSKScenarioStat_AccuracyShort_Name>Точность оружия — вблизи</HSKScenarioStat_AccuracyShort_Name>
+  <HSKScenarioStat_AccuracyShort_Detail>Вклад оружия в точность на дистанции около 12 клеток.</HSKScenarioStat_AccuracyShort_Detail>
+  <HSKScenarioStat_AccuracyMedium_Name>Точность оружия — средняя дистанция</HSKScenarioStat_AccuracyMedium_Name>
+  <HSKScenarioStat_AccuracyMedium_Detail>Вклад оружия в точность на дистанции около 25 клеток.</HSKScenarioStat_AccuracyMedium_Detail>
+  <HSKScenarioStat_AccuracyLong_Name>Точность оружия — издалека</HSKScenarioStat_AccuracyLong_Name>
+  <HSKScenarioStat_AccuracyLong_Detail>Вклад оружия в точность на дистанции около 40 клеток и дальше.</HSKScenarioStat_AccuracyLong_Detail>
+  <HSKScenarioStat_Caliber_Name>Калибр оружия</HSKScenarioStat_Caliber_Name>
+  <HSKScenarioStat_Caliber_Detail>Тип боеприпасов, совместимых с оружием.</HSKScenarioStat_Caliber_Detail>
+  <HSKScenarioStat_AmmoCaliber_Name>Калибр боеприпаса</HSKScenarioStat_AmmoCaliber_Name>
+  <HSKScenarioStat_AmmoCaliber_Detail>Тип боеприпаса, по которому определяется совместимость с оружием.</HSKScenarioStat_AmmoCaliber_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Name>Ночное зрение персонажа — итоговое</HSKScenarioStat_NightVisionEfficiency_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Detail>Способность персонажа стрелять в темноте с учётом экипировки и имплантатов.</HSKScenarioStat_NightVisionEfficiency_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Implant_Name>Ночное зрение — вклад имплантата</HSKScenarioStat_NightVisionEfficiency_Implant_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Implant_Detail>Вклад имплантата в способность персонажа стрелять в темноте.</HSKScenarioStat_NightVisionEfficiency_Implant_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Weapon_Name>Ночное зрение — вклад оружия</HSKScenarioStat_NightVisionEfficiency_Weapon_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Weapon_Detail>Вклад оружия в способность персонажа стрелять в темноте.</HSKScenarioStat_NightVisionEfficiency_Weapon_Detail>
+  <HSKScenarioStat_NightVisionEfficiency_Apparel_Name>Ночное зрение — вклад экипировки</HSKScenarioStat_NightVisionEfficiency_Apparel_Name>
+  <HSKScenarioStat_NightVisionEfficiency_Apparel_Detail>Вклад одежды и носимого снаряжения в способность персонажа стрелять в темноте.</HSKScenarioStat_NightVisionEfficiency_Apparel_Detail>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Name>Радиус стационарного щита</HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Name>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Detail>Радиус защиты энергетического щита здания.</HSKScenarioStat_VEF_EnergyShieldRadiusBuilding_Detail>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Name>Радиус носимого щита</HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Name>
+  <HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Detail>Радиус защиты активного щита экипировки.</HSKScenarioStat_VEF_EnergyShieldRadiusApparel_Detail>
+</LanguageData>

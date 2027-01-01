@@ -144,7 +144,7 @@
   <UIRethemedWildlife_Help_BatchRow>Коробки его рядов</UIRethemedWildlife_Help_BatchRow>
   <UIRethemedWildlife_Help_BatchRowDoes>Отметьте или отметьте каждое выбранное животное, на которое можно охотиться или приручать.</UIRethemedWildlife_Help_BatchRowDoes>
   <UIRethemedWildlife_Help_BatchSwitch>Переключайтесь по имени списка</UIRethemedWildlife_Help_BatchSwitch>
-  <UIRethemedWildlife_Help_BatchSwitchDoes>Выключает флажок и пакетные изменения включены или выключены.</UIRethemedWildlife_Help_BatchSwitchDoes>
+  <UIRethemedWildlife_Help_BatchSwitchDoes>Показывает или скрывает флажки выбора и панель массовых изменений.</UIRethemedWildlife_Help_BatchSwitchDoes>
   <UIRethemedWildlife_Help_CardCorners>Углы карточек галереи</UIRethemedWildlife_Help_CardCorners>
   <UIRethemedWildlife_Help_CardCornersDoes>Секс в левом верхнем углу, угроза и беременность в правом верхнем углу.</UIRethemedWildlife_Help_CardCornersDoes>
   <UIRethemedWildlife_Help_Chances>Меч и рука от угрозы</UIRethemedWildlife_Help_Chances>
@@ -157,7 +157,7 @@
   <UIRethemedWildlife_Help_FiltersDoes>Покажите только животных, которые соответствуют. Любой чип в группе пропускает животное, и оно должно пройти через каждую группу.</UIRethemedWildlife_Help_FiltersDoes>
   <UIRethemedWildlife_Help_Fold>Стрела в титульном баре панели</UIRethemedWildlife_Help_Fold>
   <UIRethemedWildlife_Help_FoldDoes>Складывает фильтры или детали на полоску, придавая списку их ширину.</UIRethemedWildlife_Help_FoldDoes>
-  <UIRethemedWildlife_Help_GearDoes>Открывает настройки: размер, пакетные изменения, детали и столбцы.</UIRethemedWildlife_Help_GearDoes>
+  <UIRethemedWildlife_Help_GearDoes>Открывает настройки размера окна, массовых изменений, сведений и столбцов.</UIRethemedWildlife_Help_GearDoes>
   <UIRethemedWildlife_Help_Glow>Стекло в правом конце</UIRethemedWildlife_Help_Glow>
   <UIRethemedWildlife_Help_GlowDoes>Красный - для охоты, синий - для укрощения. С обоими на вид, он разделен на две части.</UIRethemedWildlife_Help_GlowDoes>
   <UIRethemedWildlife_Help_GroupSwitch>Кнопка «Строки» у названия списка</UIRethemedWildlife_Help_GroupSwitch>
