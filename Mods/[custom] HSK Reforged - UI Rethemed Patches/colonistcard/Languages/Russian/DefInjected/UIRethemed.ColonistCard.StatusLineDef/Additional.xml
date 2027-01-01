@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedColonistCard_AggroMentalState.label>агрессивный нервный срыв</UIRethemedColonistCard_AggroMentalState.label>
+  <UIRethemedColonistCard_BattleState.label>состояние в бою</UIRethemedColonistCard_BattleState.label>
+  <UIRethemedColonistCard_Bleeding.label>кровотечение</UIRethemedColonistCard_Bleeding.label>
+  <UIRethemedColonistCard_BrokenDown.label>поломка</UIRethemedColonistCard_BrokenDown.label>
+  <UIRethemedColonistCard_Burning.label>горящий</UIRethemedColonistCard_Burning.label>
+  <UIRethemedColonistCard_Deteriorating.label>износ</UIRethemedColonistCard_Deteriorating.label>
+  <UIRethemedColonistCard_Emerging.label>появление</UIRethemedColonistCard_Emerging.label>
+  <UIRethemedColonistCard_Guilty.label>виновный</UIRethemedColonistCard_Guilty.label>
+  <UIRethemedColonistCard_Inspired.label>вдохновенный</UIRethemedColonistCard_Inspired.label>
+  <UIRethemedColonistCard_MentalState.label>нервный срыв</UIRethemedColonistCard_MentalState.label>
+  <UIRethemedColonistCard_NoPower.label>нет питания</UIRethemedColonistCard_NoPower.label>
+  <UIRethemedColonistCard_OutOfFuel.label>нет топлива</UIRethemedColonistCard_OutOfFuel.label>
+  <UIRethemedColonistCard_Restraints.label>в удерживающих устройствах</UIRethemedColonistCard_Restraints.label>
+  <UIRethemedColonistCard_Roped.label>на привязи</UIRethemedColonistCard_Roped.label>
+  <UIRethemedColonistCard_Shutdown.label>отключено</UIRethemedColonistCard_Shutdown.label>
+  <UIRethemedColonistCard_Slowed.label>замедленный</UIRethemedColonistCard_Slowed.label>
+  <UIRethemedColonistCard_Stunned.label>ошеломленный</UIRethemedColonistCard_Stunned.label>
+  <UIRethemedColonistCard_StunnedByEMP.label>оглушение от ЭМИ</UIRethemedColonistCard_StunnedByEMP.label>
+  <UIRethemedColonistCard_Trance.label>в трансе</UIRethemedColonistCard_Trance.label>
+  <UIRethemedColonistCard_Unrecruitable.label>невозможно завербовать</UIRethemedColonistCard_Unrecruitable.label>
+</LanguageData>

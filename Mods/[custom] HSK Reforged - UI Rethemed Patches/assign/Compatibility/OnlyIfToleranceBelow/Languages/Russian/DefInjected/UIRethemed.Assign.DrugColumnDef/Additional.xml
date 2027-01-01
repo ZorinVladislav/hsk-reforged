@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedAssign_OnlyIfToleranceBelow.description>Колонист принимает препарат только тогда, когда его толерантность к химическому веществу ниже этой.</UIRethemedAssign_OnlyIfToleranceBelow.description>
+  <UIRethemedAssign_OnlyIfToleranceBelow.label>ниже допустимая терпимость</UIRethemedAssign_OnlyIfToleranceBelow.label>
+</LanguageData>

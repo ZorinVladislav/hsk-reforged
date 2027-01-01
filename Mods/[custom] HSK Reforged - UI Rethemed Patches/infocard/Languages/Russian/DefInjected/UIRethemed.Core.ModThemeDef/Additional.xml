@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInfoCard_Theme.colors.0.description>Категория Основы списка статистики: иконка заголовка и рельс, с которого свисают его статистика.</UIRethemedInfoCard_Theme.colors.0.description>
+  <UIRethemedInfoCard_Theme.colors.0.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.0.group>
+  <UIRethemedInfoCard_Theme.colors.0.label>основы</UIRethemedInfoCard_Theme.colors.0.label>
+  <UIRethemedInfoCard_Theme.colors.1.description>Оружие и боевые данные существа в списке статистики: иконки их заголовков и рельсы, которые их статистика свисает.</UIRethemedInfoCard_Theme.colors.1.description>
+  <UIRethemedInfoCard_Theme.colors.1.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.1.group>
+  <UIRethemedInfoCard_Theme.colors.1.label>бой</UIRethemedInfoCard_Theme.colors.1.label>
+  <UIRethemedInfoCard_Theme.colors.10.description>Здания, механоиды, механики и сдерживание в списке статистики: иконки их заголовков и рельсы, которые их статистика свисает.</UIRethemedInfoCard_Theme.colors.10.description>
+  <UIRethemedInfoCard_Theme.colors.10.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.10.group>
+  <UIRethemedInfoCard_Theme.colors.10.label>здания и машины</UIRethemedInfoCard_Theme.colors.10.label>
+  <UIRethemedInfoCard_Theme.colors.11.description>Что меняется материал или часть оборудования в списке статистики: значки заголовков и рельсы, которые свисают с их статистики.</UIRethemedInfoCard_Theme.colors.11.description>
+  <UIRethemedInfoCard_Theme.colors.11.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.11.group>
+  <UIRethemedInfoCard_Theme.colors.11.label>материалы и оборудование</UIRethemedInfoCard_Theme.colors.11.label>
+  <UIRethemedInfoCard_Theme.colors.12.description>Каждая другая категория списка статистики (откуда она исходит, мис, мод без собственного внешнего вида): иконки их заголовков и рельсы их статистики свисают.</UIRethemedInfoCard_Theme.colors.12.description>
+  <UIRethemedInfoCard_Theme.colors.12.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.12.group>
+  <UIRethemedInfoCard_Theme.colors.12.label>прочее</UIRethemedInfoCard_Theme.colors.12.label>
+  <UIRethemedInfoCard_Theme.colors.13.description>Сравнивая две вещи, стрелка по лучшим их значениям. Это значит лучше, поэтому она остается той же, какую бы палитру ни выбрали.</UIRethemedInfoCard_Theme.colors.13.description>
+  <UIRethemedInfoCard_Theme.colors.13.group>Сравнение</UIRethemedInfoCard_Theme.colors.13.group>
+  <UIRethemedInfoCard_Theme.colors.13.label>лучше</UIRethemedInfoCard_Theme.colors.13.label>
+  <UIRethemedInfoCard_Theme.colors.2.description>Одежда и сопротивление и чувствительность существа в списке статистики: иконки их заголовков и рельсы их статистики свисают.</UIRethemedInfoCard_Theme.colors.2.description>
+  <UIRethemedInfoCard_Theme.colors.2.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.2.group>
+  <UIRethemedInfoCard_Theme.colors.2.label>защита</UIRethemedInfoCard_Theme.colors.2.label>
+  <UIRethemedInfoCard_Theme.colors.3.description>Здоровье, хирургия, имплантаты и воздействие на организм в списке статистики: значки их заголовков и рельсы, которые они держат.</UIRethemedInfoCard_Theme.colors.3.description>
+  <UIRethemedInfoCard_Theme.colors.3.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.3.group>
+  <UIRethemedInfoCard_Theme.colors.3.label>здоровье</UIRethemedInfoCard_Theme.colors.3.label>
+  <UIRethemedInfoCard_Theme.colors.4.description>Статистика питания существа в списке статистики: иконка их заголовка и рельс, который они свисают.</UIRethemedInfoCard_Theme.colors.4.description>
+  <UIRethemedInfoCard_Theme.colors.4.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.4.group>
+  <UIRethemedInfoCard_Theme.colors.4.label>пища</UIRethemedInfoCard_Theme.colors.4.label>
+  <UIRethemedInfoCard_Theme.colors.5.description>Социальная статистика существа в списке статистики: иконка их заголовка и рельс, который они свисают.</UIRethemedInfoCard_Theme.colors.5.description>
+  <UIRethemedInfoCard_Theme.colors.5.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.5.group>
+  <UIRethemedInfoCard_Theme.colors.5.label>социальный</UIRethemedInfoCard_Theme.colors.5.label>
+  <UIRethemedInfoCard_Theme.colors.6.description>Статистика работы существа в списке статистики: иконка их заголовка и рельс, который они свисают.</UIRethemedInfoCard_Theme.colors.6.description>
+  <UIRethemedInfoCard_Theme.colors.6.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.6.group>
+  <UIRethemedInfoCard_Theme.colors.6.label>работа</UIRethemedInfoCard_Theme.colors.6.label>
+  <UIRethemedInfoCard_Theme.colors.7.description>Животные, что они производят, ландшафт и генетика в списке статистики: иконки их заголовков и рельсы их статистики свисают.</UIRethemedInfoCard_Theme.colors.7.description>
+  <UIRethemedInfoCard_Theme.colors.7.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.7.group>
+  <UIRethemedInfoCard_Theme.colors.7.label>природа</UIRethemedInfoCard_Theme.colors.7.label>
+  <UIRethemedInfoCard_Theme.colors.8.description>Псифокус, медитация, способности и психические ритуалы в списке статистики: иконки их заголовков и рельсы, которые их статистика свисает.</UIRethemedInfoCard_Theme.colors.8.description>
+  <UIRethemedInfoCard_Theme.colors.8.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.8.group>
+  <UIRethemedInfoCard_Theme.colors.8.label>экстрасенс</UIRethemedInfoCard_Theme.colors.8.label>
+  <UIRethemedInfoCard_Theme.colors.9.description>Наркотики, наркомания и сыворотки в списке статистики: иконки их заголовков и рельсы, которые их статистика свисает.</UIRethemedInfoCard_Theme.colors.9.description>
+  <UIRethemedInfoCard_Theme.colors.9.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.9.group>
+  <UIRethemedInfoCard_Theme.colors.9.label>наркотики</UIRethemedInfoCard_Theme.colors.9.label>
+  <UIRethemedInfoCard_Theme.description>Информационная карта открывает кнопки «i»: ее панель заголовка, головка, список статистики и детали.</UIRethemedInfoCard_Theme.description>
+  <UIRethemedInfoCard_Theme.label>Информационная карта</UIRethemedInfoCard_Theme.label>
+  <UIRethemedInfoCard_Theme.patterns.0.description>Рисунок на титульном столе инфокарты.</UIRethemedInfoCard_Theme.patterns.0.description>
+  <UIRethemedInfoCard_Theme.patterns.0.group>Узоры</UIRethemedInfoCard_Theme.patterns.0.group>
+  <UIRethemedInfoCard_Theme.patterns.0.label>Название бара</UIRethemedInfoCard_Theme.patterns.0.label>
+</LanguageData>

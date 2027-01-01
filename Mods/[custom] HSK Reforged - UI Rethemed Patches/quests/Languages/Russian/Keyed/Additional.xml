@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedQuests_AcceptTip>Если понадобится, чтобы кто-то из ваших колонистов взялся за дело, вы сами выберете кого.</UIRethemedQuests_AcceptTip>
+  <UIRethemedQuests_Accepted>Принятый</UIRethemedQuests_Accepted>
+  <UIRethemedQuests_AcceptedBy>Принято {0}</UIRethemedQuests_AcceptedBy>
+  <UIRethemedQuests_Ago>{0} год назад</UIRethemedQuests_Ago>
+  <UIRethemedQuests_Appeared>Появился</UIRethemedQuests_Appeared>
+  <UIRethemedQuests_CantDismissFinished>{0} закончилось, так что его нельзя отклонить.</UIRethemedQuests_CantDismissFinished>
+  <UIRethemedQuests_Card_Description>Описание</UIRethemedQuests_Card_Description>
+  <UIRethemedQuests_Card_Links>Связанный</UIRethemedQuests_Card_Links>
+  <UIRethemedQuests_Card_Reward>Награда</UIRethemedQuests_Card_Reward>
+  <UIRethemedQuests_Card_Where>Где?</UIRethemedQuests_Card_Where>
+  <UIRethemedQuests_Charity>Благотворительность</UIRethemedQuests_Charity>
+  <UIRethemedQuests_Col_FactionsTip>Фракции, в которых участвует квест.</UIRethemedQuests_Col_FactionsTip>
+  <UIRethemedQuests_Col_LeftTip>Как долго до его срока.</UIRethemedQuests_Col_LeftTip>
+  <UIRethemedQuests_Col_Quest>Поиск</UIRethemedQuests_Col_Quest>
+  <UIRethemedQuests_Col_QuestTip>Квест, в цвете того, где он стоит, с тем, что он стоит, кто взял его на себя или как он закончился под своим именем.\n\nНажмите правой кнопкой мыши на поиск его меню. Ctrl или Alt нажмите на него, чтобы отклонить его или вернуть его.</UIRethemedQuests_Col_QuestTip>
+  <UIRethemedQuests_Col_Rating>Рейтинг</UIRethemedQuests_Col_Rating>
+  <UIRethemedQuests_Col_RatingTip>Как сложно пройти квест от одной звезды до четырех.</UIRethemedQuests_Col_RatingTip>
+  <UIRethemedQuests_Col_Taken>Взятый</UIRethemedQuests_Col_Taken>
+  <UIRethemedQuests_Col_TakenTip>Как давно ты это принял.</UIRethemedQuests_Col_TakenTip>
+  <UIRethemedQuests_Col_Time>Время</UIRethemedQuests_Col_Time>
+  <UIRethemedQuests_Col_TimeTip_Active>Как долго до его срока, красным, или как давно он был принят.</UIRethemedQuests_Col_TimeTip_Active>
+  <UIRethemedQuests_Col_TimeTip_Available>Сколько времени осталось до того, как предложение закончится. Бар под ним спадает с оставшимся временем.</UIRethemedQuests_Col_TimeTip_Available>
+  <UIRethemedQuests_Col_TimeTip_Historical>Как давно закончился квест.</UIRethemedQuests_Col_TimeTip_Historical>
+  <UIRethemedQuests_DeleteFinished>Удалить {0} завершено</UIRethemedQuests_DeleteFinished>
+  <UIRethemedQuests_DeleteFinished_Confirm>Удалить из истории завершённые задания ({0}) без возможности восстановления?</UIRethemedQuests_DeleteFinished_Confirm>
+  <UIRethemedQuests_DeleteFinished_FoundTip>Удалите {0} законченные квесты, найденные поиском. Остальная часть истории и отклоненные квесты, которые все еще работают, остаются.\n\nShift + щелчок — без подтверждения.</UIRethemedQuests_DeleteFinished_FoundTip>
+  <UIRethemedQuests_DeleteFinished_NoneTip>Здесь нет готовых квестов для удаления. Отсутствующие квесты, которые все еще работают, могут быть возвращены только.</UIRethemedQuests_DeleteFinished_NoneTip>
+  <UIRethemedQuests_DeleteFinished_Tip>Удалить из истории все завершённые задания ({0}). Скрытые действующие задания сохранятся.\n\nShift + щелчок — без подтверждения.</UIRethemedQuests_DeleteFinished_Tip>
+  <UIRethemedQuests_DeleteFinished_Title>Удалить готовые квесты</UIRethemedQuests_DeleteFinished_Title>
+  <UIRethemedQuests_Jump>Прыгать</UIRethemedQuests_Jump>
+  <UIRethemedQuests_JumpToAccepterTip>Кликните, чтобы прыгнуть к ним.</UIRethemedQuests_JumpToAccepterTip>
+  <UIRethemedQuests_Menu_BringBack>Возвращайся.</UIRethemedQuests_Menu_BringBack>
+  <UIRethemedQuests_Menu_DeleteConfirm>Удалить «{0}» из истории без возможности восстановления?</UIRethemedQuests_Menu_DeleteConfirm>
+  <UIRethemedQuests_Menu_Dismiss>Увольнение</UIRethemedQuests_Menu_Dismiss>
+  <UIRethemedQuests_Menu_JumpTo>Прыгать</UIRethemedQuests_Menu_JumpTo>
+  <UIRethemedQuests_Menu_Nowhere>Некуда прыгать, чтобы</UIRethemedQuests_Menu_Nowhere>
+  <UIRethemedQuests_Menu_Quest>Поиск</UIRethemedQuests_Menu_Quest>
+  <UIRethemedQuests_ModName>UI Rethemed — Задания</UIRethemedQuests_ModName>
+  <UIRethemedQuests_NoneFound>Никакие квесты не соответствуют поиску.</UIRethemedQuests_NoneFound>
+  <UIRethemedQuests_None_Active>Никаких квестов.</UIRethemedQuests_None_Active>
+  <UIRethemedQuests_None_Available>Никаких квестов прямо сейчас.</UIRethemedQuests_None_Available>
+  <UIRethemedQuests_None_Historical>Пока не закончили квесты.</UIRethemedQuests_None_Historical>
+  <UIRethemedQuests_NotListed>{0} сейчас не входит ни в один список.</UIRethemedQuests_NotListed>
+  <UIRethemedQuests_NowhereToJump>{0} некуда прыгать.</UIRethemedQuests_NowhereToJump>
+  <UIRethemedQuests_OfferExpires>Предложение заканчивается в</UIRethemedQuests_OfferExpires>
+  <UIRethemedQuests_OpenQuestTip>Нажмите, чтобы открыть этот квест.</UIRethemedQuests_OpenQuestTip>
+  <UIRethemedQuests_OpenSettingsTip>Размер вкладки Задания и ее панелей, а также выбрать, какие части тематические.</UIRethemedQuests_OpenSettingsTip>
+  <UIRethemedQuests_Page_ActiveTip>Квесты, которые вы приняли, все еще продолжаются.</UIRethemedQuests_Page_ActiveTip>
+  <UIRethemedQuests_Page_AvailableTip>Квесты на предложение: принять один до того, как его предложение закончится, или отклонить его.</UIRethemedQuests_Page_AvailableTip>
+  <UIRethemedQuests_Page_HistoricalTip>Завершил квесты, а квесты вы отклонили.</UIRethemedQuests_Page_HistoricalTip>
+  <UIRethemedQuests_QuestCount>{0} квесты</UIRethemedQuests_QuestCount>
+  <UIRethemedQuests_RatingTip>Рейтинг вызова: {0} 4 звезды.</UIRethemedQuests_RatingTip>
+  <UIRethemedQuests_RatingTitle>Сложность</UIRethemedQuests_RatingTitle>
+  <UIRethemedQuests_Rating_1>Нормальный</UIRethemedQuests_Rating_1>
+  <UIRethemedQuests_Rating_2>Тяжело</UIRethemedQuests_Rating_2>
+  <UIRethemedQuests_Rating_3>Крайний край</UIRethemedQuests_Rating_3>
+  <UIRethemedQuests_Rating_4>Высшая способность</UIRethemedQuests_Rating_4>
+  <UIRethemedQuests_RewardJoins>Присоединится</UIRethemedQuests_RewardJoins>
+  <UIRethemedQuests_RewardLostRelic>Потерянная реликвия</UIRethemedQuests_RewardLostRelic>
+  <UIRethemedQuests_RewardLostRelicTip>Реликвия, к которой это привело, больше не в вашем идеолигионе.</UIRethemedQuests_RewardLostRelicTip>
+  <UIRethemedQuests_RewardOption>Вариант {0}</UIRethemedQuests_RewardOption>
+  <UIRethemedQuests_RewardPrefsPart>Окно предпочтений вознаграждения</UIRethemedQuests_RewardPrefsPart>
+  <UIRethemedQuests_RewardPrefsTip>Выберите, какие виды наград должны вам предложить.</UIRethemedQuests_RewardPrefsTip>
+  <UIRethemedQuests_RewardUnreadable>Неизвестная награда</UIRethemedQuests_RewardUnreadable>
+  <UIRethemedQuests_RewardUnreadableTip>Этого вознаграждения не прочесть. В журнале написано, почему.</UIRethemedQuests_RewardUnreadableTip>
+  <UIRethemedQuests_RewardUpTo>Награды, которые стоят до {0}</UIRethemedQuests_RewardUpTo>
+  <UIRethemedQuests_RewardValueTip>Что все в этой награде стоит, в серебре.</UIRethemedQuests_RewardValueTip>
+  <UIRethemedQuests_RewardWorth>Награды, стоящие {0}</UIRethemedQuests_RewardWorth>
+  <UIRethemedQuests_Rewards_AllTip>Кликните, чтобы получить это от каждой фракции.</UIRethemedQuests_Rewards_AllTip>
+  <UIRethemedQuests_Rewards_Col_Goodwill>Доброжелательность</UIRethemedQuests_Rewards_Col_Goodwill>
+  <UIRethemedQuests_Rewards_Col_GoodwillTip>И каждый из них может быть вознагражден за свои добрые дела.</UIRethemedQuests_Rewards_Col_GoodwillTip>
+  <UIRethemedQuests_Rewards_Col_Honor>Честь</UIRethemedQuests_Rewards_Col_Honor>
+  <UIRethemedQuests_Rewards_Col_HonorTip>Могут ли квесты от фракций с королевскими титулами предложить честь в качестве награды.</UIRethemedQuests_Rewards_Col_HonorTip>
+  <UIRethemedQuests_Rewards_Col_Standing>Стоя</UIRethemedQuests_Rewards_Col_Standing>
+  <UIRethemedQuests_Rewards_Count>Фракций: {0}</UIRethemedQuests_Rewards_Count>
+  <UIRethemedQuests_Rewards_NoneTip>Кликните, чтобы не получить это от фракции.</UIRethemedQuests_Rewards_NoneTip>
+  <UIRethemedQuests_Rewards_NotWanted>Не хотел</UIRethemedQuests_Rewards_NotWanted>
+  <UIRethemedQuests_Rewards_Wanted>Желанный</UIRethemedQuests_Rewards_Wanted>
+  <UIRethemedQuests_SearchHint>Поисковые квесты, фракции, колонисты...</UIRethemedQuests_SearchHint>
+  <UIRethemedQuests_SelectTip>Нажмите, чтобы выбрать их все на карте.</UIRethemedQuests_SelectTip>
+  <UIRethemedQuests_Settings_DoubleClick>Прыжки с двойным кликом</UIRethemedQuests_Settings_DoubleClick>
+  <UIRethemedQuests_Settings_DoubleClickTip>Двойное нажатие на квест в списке переходит туда, где он есть, и закрывает вкладку.</UIRethemedQuests_Settings_DoubleClickTip>
+  <UIRethemedQuests_Settings_ListJumps>Прыжки с двойным кликом</UIRethemedQuests_Settings_ListJumps>
+  <UIRethemedQuests_Settings_ListPicks>Двойной щелчок</UIRethemedQuests_Settings_ListPicks>
+  <UIRethemedQuests_Settings_Parts>Элементы с новым оформлением</UIRethemedQuests_Settings_Parts>
+  <UIRethemedQuests_Settings_PartsHint>Отцепите часть, чтобы использовать ванильную. Собственные варианты вкладки Квесты показывают только в тематическом режиме.</UIRethemedQuests_Settings_PartsHint>
+  <UIRethemedQuests_Settings_PartsSummary>{0} из {1} тема</UIRethemedQuests_Settings_PartsSummary>
+  <UIRethemedQuests_Settings_QuestsTabTip>Заменяет вкладку Задания большим тематическим окном: каждый квест с его сценой, фракциями, вызовом и временем с первого взгляда, сортировкой и поиском, а также деталями квеста, подобранными в аккуратных картах.</UIRethemedQuests_Settings_QuestsTabTip>
+  <UIRethemedQuests_Settings_ResetSizeConfirm>Верните вкладку Квестов к его обычному размеру? Ширина и высота, которые вы установили, будут потеряны.</UIRethemedQuests_Settings_ResetSizeConfirm>
+  <UIRethemedQuests_Settings_ResetSizeNothing>Счетчик Задания уже имеет свой обычный размер.</UIRethemedQuests_Settings_ResetSizeNothing>
+  <UIRethemedQuests_Settings_ResetSizeTip>Помещает вкладку Задания обратно на обычную ширину и высоту, не подходящую для экрана.</UIRethemedQuests_Settings_ResetSizeTip>
+  <UIRethemedQuests_Settings_RewardPrefsTip>Перестраивает окно предпочтений вознаграждения в соответствии: один ряд на фракцию с доброй волей и честью, как переключатели бок о бок, и щелчок по заголовку колонки, чтобы переключить его для каждой фракции.</UIRethemedQuests_Settings_RewardPrefsTip>
+  <UIRethemedQuests_ShowAllTip>Дев Ваниллы «Покажи все»: списки скрытых квестов тоже.</UIRethemedQuests_ShowAllTip>
+  <UIRethemedQuests_ShownOf>Показать {0} из {1}</UIRethemedQuests_ShownOf>
+  <UIRethemedQuests_SortTip>Нажмите, чтобы отсортировать это, снова обратить вспять, и снова для обычного порядка.</UIRethemedQuests_SortTip>
+  <UIRethemedQuests_Stage_Dismissed>Уволенный</UIRethemedQuests_Stage_Dismissed>
+  <UIRethemedQuests_Stage_DismissedTip>Отброшенный в историю, он все еще работает как обычно, и возвращает его с помощью кнопки "глаз".</UIRethemedQuests_Stage_DismissedTip>
+  <UIRethemedQuests_Stage_Ended>Конец</UIRethemedQuests_Stage_Ended>
+  <UIRethemedQuests_Stage_EndedTip>Сверху, без явного успеха или неудачи.</UIRethemedQuests_Stage_EndedTip>
+  <UIRethemedQuests_Stage_Expired>Предложение истекло</UIRethemedQuests_Stage_Expired>
+  <UIRethemedQuests_Stage_ExpiredTip>Предложение закончилось до того, как кто-то принял его.</UIRethemedQuests_Stage_ExpiredTip>
+  <UIRethemedQuests_Stage_Failed>Неудачник</UIRethemedQuests_Stage_Failed>
+  <UIRethemedQuests_Stage_FailedTip>Покончил с неудачей.</UIRethemedQuests_Stage_FailedTip>
+  <UIRethemedQuests_Stage_Invalid>Отменено</UIRethemedQuests_Stage_Invalid>
+  <UIRethemedQuests_Stage_InvalidTip>Закончилось, потому что больше не могло продолжаться.</UIRethemedQuests_Stage_InvalidTip>
+  <UIRethemedQuests_Stage_Offered>В предложении</UIRethemedQuests_Stage_Offered>
+  <UIRethemedQuests_Stage_OfferedTip>Предлагаю и жду, когда ты примешь его.</UIRethemedQuests_Stage_OfferedTip>
+  <UIRethemedQuests_Stage_Succeeded>Преуспел</UIRethemedQuests_Stage_Succeeded>
+  <UIRethemedQuests_Stage_SucceededTip>Закончилось успехом.</UIRethemedQuests_Stage_SucceededTip>
+  <UIRethemedQuests_Stage_UnderWay>В пути</UIRethemedQuests_Stage_UnderWay>
+  <UIRethemedQuests_Stage_UnderWayTip>Принят и по-прежнему идет.</UIRethemedQuests_Stage_UnderWayTip>
+  <UIRethemedQuests_Sum_ExpiredTip>Предложения, которые закончились до того, как кто-то их принял.</UIRethemedQuests_Sum_ExpiredTip>
+  <UIRethemedQuests_Sum_FailedTip>Квесты, которые закончились неудачей.</UIRethemedQuests_Sum_FailedTip>
+  <UIRethemedQuests_Sum_Soon>Нужно смотреть, чтобы</UIRethemedQuests_Sum_Soon>
+  <UIRethemedQuests_Sum_SoonTip>Предложения, которые заканчиваются, или сроки на квесты, которые появляются, в течение дня.</UIRethemedQuests_Sum_SoonTip>
+  <UIRethemedQuests_Sum_SucceededTip>Поиски, которые закончились успехом.</UIRethemedQuests_Sum_SucceededTip>
+</LanguageData>

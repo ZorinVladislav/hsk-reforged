@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedPlants_Theme.colors.0.description>Очертания растения, которое не будет расти там, где его собирают, или не может быть посеяно вообще: никаких клеток, в которых оно растет, холод, который убивает его, никто с навыком.</UIRethemedPlants_Theme.colors.0.description>
+  <UIRethemedPlants_Theme.colors.0.group>Условия роста</UIRethemedPlants_Theme.colors.0.group>
+  <UIRethemedPlants_Theme.colors.0.label>не будет расти</UIRethemedPlants_Theme.colors.0.label>
+  <UIRethemedPlants_Theme.colors.1.description>Очертания растения, которое рискованно выбирать: некоторые клетки, в которых оно не будет расти, холод, который может убить некоторых, крыша на пути дерева. Также факт в его деталях, который сдерживает его, например, плохая почва.</UIRethemedPlants_Theme.colors.1.description>
+  <UIRethemedPlants_Theme.colors.1.group>Условия роста</UIRethemedPlants_Theme.colors.1.group>
+  <UIRethemedPlants_Theme.colors.1.label>осторожность</UIRethemedPlants_Theme.colors.1.label>
+  <UIRethemedPlants_Theme.colors.10.description>Растения для чего-то другого.</UIRethemedPlants_Theme.colors.10.description>
+  <UIRethemedPlants_Theme.colors.10.group>Типы</UIRethemedPlants_Theme.colors.10.group>
+  <UIRethemedPlants_Theme.colors.10.label>прочее</UIRethemedPlants_Theme.colors.10.label>
+  <UIRethemedPlants_Theme.colors.11.description>На вкладке «Урожаи» изображены дикие растения: кнопка, которая показывает их, зажженная во время их показа, и значок на их картах.</UIRethemedPlants_Theme.colors.11.description>
+  <UIRethemedPlants_Theme.colors.11.group>Типы</UIRethemedPlants_Theme.colors.11.group>
+  <UIRethemedPlants_Theme.colors.11.label>дикие растения</UIRethemedPlants_Theme.colors.11.label>
+  <UIRethemedPlants_Theme.colors.2.description>Факт в деталях растения, который здесь хорошая новость: кто-то ест его, он кормит каждого колониста, почва или погода подходит ему. Также корзина на карточке урожая, которую можно собрать сейчас, и его слова и бар.</UIRethemedPlants_Theme.colors.2.description>
+  <UIRethemedPlants_Theme.colors.2.group>Условия роста</UIRethemedPlants_Theme.colors.2.group>
+  <UIRethemedPlants_Theme.colors.2.label>хорошо</UIRethemedPlants_Theme.colors.2.label>
+  <UIRethemedPlants_Theme.colors.3.description>Растения, выращенные для еды, люди едят: их заголовок, значок на карточках и контур, когда мышь проходит.</UIRethemedPlants_Theme.colors.3.description>
+  <UIRethemedPlants_Theme.colors.3.group>Типы</UIRethemedPlants_Theme.colors.3.group>
+  <UIRethemedPlants_Theme.colors.3.label>пища</UIRethemedPlants_Theme.colors.3.label>
+  <UIRethemedPlants_Theme.colors.4.description>Растения, выращенные для кормления животных.</UIRethemedPlants_Theme.colors.4.description>
+  <UIRethemedPlants_Theme.colors.4.group>Типы</UIRethemedPlants_Theme.colors.4.group>
+  <UIRethemedPlants_Theme.colors.4.label>корм для животных</UIRethemedPlants_Theme.colors.4.label>
+  <UIRethemedPlants_Theme.colors.5.description>Растения, выращенные для медицины.</UIRethemedPlants_Theme.colors.5.description>
+  <UIRethemedPlants_Theme.colors.5.group>Типы</UIRethemedPlants_Theme.colors.5.group>
+  <UIRethemedPlants_Theme.colors.5.label>медицина</UIRethemedPlants_Theme.colors.5.label>
+  <UIRethemedPlants_Theme.colors.6.description>Растения, выращенные для наркотиков и из чего делают наркотики и напитки.</UIRethemedPlants_Theme.colors.6.description>
+  <UIRethemedPlants_Theme.colors.6.group>Типы</UIRethemedPlants_Theme.colors.6.group>
+  <UIRethemedPlants_Theme.colors.6.label>наркотики</UIRethemedPlants_Theme.colors.6.label>
+  <UIRethemedPlants_Theme.colors.7.description>Растения, выращенные для материала, например, ткани.</UIRethemedPlants_Theme.colors.7.description>
+  <UIRethemedPlants_Theme.colors.7.group>Типы</UIRethemedPlants_Theme.colors.7.group>
+  <UIRethemedPlants_Theme.colors.7.label>материалы</UIRethemedPlants_Theme.colors.7.label>
+  <UIRethemedPlants_Theme.colors.8.description>Растения выращивают так, как они выглядят.</UIRethemedPlants_Theme.colors.8.description>
+  <UIRethemedPlants_Theme.colors.8.group>Типы</UIRethemedPlants_Theme.colors.8.group>
+  <UIRethemedPlants_Theme.colors.8.label>украшение</UIRethemedPlants_Theme.colors.8.label>
+  <UIRethemedPlants_Theme.colors.9.description>Деревья.</UIRethemedPlants_Theme.colors.9.description>
+  <UIRethemedPlants_Theme.colors.9.group>Типы</UIRethemedPlants_Theme.colors.9.group>
+  <UIRethemedPlants_Theme.colors.9.label>деревья</UIRethemedPlants_Theme.colors.9.label>
+  <UIRethemedPlants_Theme.description>Сборщик растений и вкладка «Урожаи»: их титульные планки, карты растений и культур и их детали.</UIRethemedPlants_Theme.description>
+  <UIRethemedPlants_Theme.label>растения</UIRethemedPlants_Theme.label>
+  <UIRethemedPlants_Theme.patterns.0.description>Узор на титульном столе сборщика растений.</UIRethemedPlants_Theme.patterns.0.description>
+  <UIRethemedPlants_Theme.patterns.0.group>Узоры</UIRethemedPlants_Theme.patterns.0.group>
+  <UIRethemedPlants_Theme.patterns.0.label>Название бара</UIRethemedPlants_Theme.patterns.0.label>
+  <UIRethemedPlants_Theme.patterns.1.description>Образец, играющий за растением, которое растет сейчас.</UIRethemedPlants_Theme.patterns.1.description>
+  <UIRethemedPlants_Theme.patterns.1.group>Узоры</UIRethemedPlants_Theme.patterns.1.group>
+  <UIRethemedPlants_Theme.patterns.1.label>Растущий сейчас</UIRethemedPlants_Theme.patterns.1.label>
+  <UIRethemedPlants_Theme.patterns.2.description>Рисунок на титульном столе вкладки "Урожаи".</UIRethemedPlants_Theme.patterns.2.description>
+  <UIRethemedPlants_Theme.patterns.2.group>Узоры</UIRethemedPlants_Theme.patterns.2.group>
+  <UIRethemedPlants_Theme.patterns.2.label>Заголовок вкладки «Урожай»</UIRethemedPlants_Theme.patterns.2.label>
+</LanguageData>

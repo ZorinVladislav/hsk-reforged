@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedLoadingScreen_Background.description>Каждый экран загрузки игры, начатой с этого сценария, воспроизводит этот фон.</UIRethemedLoadingScreen_Background.description>
+  <UIRethemedLoadingScreen_Background.label>экран загрузки</UIRethemedLoadingScreen_Background.label>
+</LanguageData>

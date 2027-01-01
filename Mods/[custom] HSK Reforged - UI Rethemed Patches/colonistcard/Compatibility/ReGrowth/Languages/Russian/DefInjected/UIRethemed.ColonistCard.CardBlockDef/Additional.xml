@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ReGrowth_EarliestHarvest.description>В первый день можно собирать урожай зоны, из прогноза погоды и сезонов модуля Smart Farming ReGrowth 2. В красном цвете, когда прогнозируют гибель растений, сначала показывает, пока урожай не будет готов.</ReGrowth_EarliestHarvest.description>
+  <ReGrowth_EarliestHarvest.label>Самый ранний урожай</ReGrowth_EarliestHarvest.label>
+  <ReGrowth_EarliestHarvest.noText>Умирает первым</ReGrowth_EarliestHarvest.noText>
+  <ReGrowth_PotentialNutrition.description>Питание, которое будет давать урожай в зоне, будет получено из модуля Smart Farming ReGrowth 2.</ReGrowth_PotentialNutrition.description>
+  <ReGrowth_PotentialNutrition.label>Потенциальное питание</ReGrowth_PotentialNutrition.label>
+  <ReGrowth_WeakestFertility.description>Наименее плодородная почва в зоне, из модуля "Умное земледелие" ReGrowth 2.</ReGrowth_WeakestFertility.description>
+  <ReGrowth_WeakestFertility.label>Самая слабая фертильность</ReGrowth_WeakestFertility.label>
+</LanguageData>

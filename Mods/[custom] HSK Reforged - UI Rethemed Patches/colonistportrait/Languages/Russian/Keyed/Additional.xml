@@ -1,0 +1,509 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedColonistPortrait_BarSettings>Колонистические бары</UIRethemedColonistPortrait_BarSettings>
+  <UIRethemedColonistPortrait_CaravanArriving>На пути, прибывая в {0}.</UIRethemedColonistPortrait_CaravanArriving>
+  <UIRethemedColonistPortrait_CaravanCantHere>На этой карте не может быть сформирован караван.</UIRethemedColonistPortrait_CaravanCantHere>
+  <UIRethemedColonistPortrait_CaravanMoving>Уже в пути.</UIRethemedColonistPortrait_CaravanMoving>
+  <UIRethemedColonistPortrait_CaravanNoGroup>Колонисты без группы</UIRethemedColonistPortrait_CaravanNoGroup>
+  <UIRethemedColonistPortrait_CaravanNoMap>Ни один из них не находится на карте.</UIRethemedColonistPortrait_CaravanNoMap>
+  <UIRethemedColonistPortrait_CaravanNobodyHere>Никто из них не может путешествовать прямо сейчас.</UIRethemedColonistPortrait_CaravanNobodyHere>
+  <UIRethemedColonistPortrait_CaravanResting>Отдыхать на ночь.</UIRethemedColonistPortrait_CaravanResting>
+  <UIRethemedColonistPortrait_CaravanStopped>Остановился.</UIRethemedColonistPortrait_CaravanStopped>
+  <UIRethemedColonistPortrait_CaravanWho>На этой карте: {0}</UIRethemedColonistPortrait_CaravanWho>
+  <UIRethemedColonistPortrait_Card_BadThoughts>Плохие мысли</UIRethemedColonistPortrait_Card_BadThoughts>
+  <UIRethemedColonistPortrait_Card_BleedSources>Кровотечение от</UIRethemedColonistPortrait_Card_BleedSources>
+  <UIRethemedColonistPortrait_Card_BleedingStops>Кровотечение останавливается в</UIRethemedColonistPortrait_Card_BleedingStops>
+  <UIRethemedColonistPortrait_Card_BloodLoss>Потеря крови</UIRethemedColonistPortrait_Card_BloodLoss>
+  <UIRethemedColonistPortrait_Card_DeathIn>Смерть в</UIRethemedColonistPortrait_Card_DeathIn>
+  <UIRethemedColonistPortrait_Card_GearAndGroup>Оружие и группа</UIRethemedColonistPortrait_Card_GearAndGroup>
+  <UIRethemedColonistPortrait_Card_GoneIn>Ушла в</UIRethemedColonistPortrait_Card_GoneIn>
+  <UIRethemedColonistPortrait_Card_ImmuneIn>Иммунный в</UIRethemedColonistPortrait_Card_ImmuneIn>
+  <UIRethemedColonistPortrait_Card_Outcome_Stable>Стабильный</UIRethemedColonistPortrait_Card_Outcome_Stable>
+  <UIRethemedColonistPortrait_Card_Severity>Тяжелая</UIRethemedColonistPortrait_Card_Severity>
+  <UIRethemedColonistPortrait_Card_Tended>Задержанный ({0})</UIRethemedColonistPortrait_Card_Tended>
+  <UIRethemedColonistPortrait_Card_Tending>Лечение</UIRethemedColonistPortrait_Card_Tending>
+  <UIRethemedColonistPortrait_Card_TopSkills>Лучшие навыки</UIRethemedColonistPortrait_Card_TopSkills>
+  <UIRethemedColonistPortrait_Card_Untended>Потребности в уходе</UIRethemedColonistPortrait_Card_Untended>
+  <UIRethemedColonistPortrait_Card_WeaponCarried>Вещь, как десант</UIRethemedColonistPortrait_Card_WeaponCarried>
+  <UIRethemedColonistPortrait_Card_WeaponInHands>В их руках</UIRethemedColonistPortrait_Card_WeaponInHands>
+  <UIRethemedColonistPortrait_Card_WeaponUtility>Выплакивать как полезность</UIRethemedColonistPortrait_Card_WeaponUtility>
+  <UIRethemedColonistPortrait_ClearGroups>Ясные группы</UIRethemedColonistPortrait_ClearGroups>
+  <UIRethemedColonistPortrait_ClearGroupsConfirm>Удалите все группы и покажите каждого скрытого колониста?</UIRethemedColonistPortrait_ClearGroupsConfirm>
+  <UIRethemedColonistPortrait_ClearGroupsNothing>Нечего расчищать.</UIRethemedColonistPortrait_ClearGroupsNothing>
+  <UIRethemedColonistPortrait_ClearGroupsTip>Удалите каждую группу в этом спасении и покажите каждого скрытого колониста.</UIRethemedColonistPortrait_ClearGroupsTip>
+  <UIRethemedColonistPortrait_DeleteGroup>Исключить группу</UIRethemedColonistPortrait_DeleteGroup>
+  <UIRethemedColonistPortrait_DeleteGroupConfirm>Удалите группу "{0}"? Ее колонисты остаются на баре.</UIRethemedColonistPortrait_DeleteGroupConfirm>
+  <UIRethemedColonistPortrait_DeleteGroupTip>Удалите группу, ее колонисты останутся в баре.</UIRethemedColonistPortrait_DeleteGroupTip>
+  <UIRethemedColonistPortrait_DiesOf>Причина гибели: {0}. Осталось: {1}</UIRethemedColonistPortrait_DiesOf>
+  <UIRethemedColonistPortrait_DownedCantMove>Спуститься и не двигаться</UIRethemedColonistPortrait_DownedCantMove>
+  <UIRethemedColonistPortrait_DownedPain>Вниз от болевого шока</UIRethemedColonistPortrait_DownedPain>
+  <UIRethemedColonistPortrait_DownedUnconscious>Вниз и без сознания</UIRethemedColonistPortrait_DownedUnconscious>
+  <UIRethemedColonistPortrait_DraftAll>Проект всех</UIRethemedColonistPortrait_DraftAll>
+  <UIRethemedColonistPortrait_Drag>Драка</UIRethemedColonistPortrait_Drag>
+  <UIRethemedColonistPortrait_DragTip>Перетащите ряд.</UIRethemedColonistPortrait_DragTip>
+  <UIRethemedColonistPortrait_Fold>Сгибать</UIRethemedColonistPortrait_Fold>
+  <UIRethemedColonistPortrait_FormCaravanWith>Форма караван...</UIRethemedColonistPortrait_FormCaravanWith>
+  <UIRethemedColonistPortrait_FormCaravanWithTip>Открывает окно каравана игры с тиканьем.</UIRethemedColonistPortrait_FormCaravanWithTip>
+  <UIRethemedColonistPortrait_FormingCaravan>Формирование каравана</UIRethemedColonistPortrait_FormingCaravan>
+  <UIRethemedColonistPortrait_FormingCaravanText>Собираюсь отправиться в караван.</UIRethemedColonistPortrait_FormingCaravanText>
+  <UIRethemedColonistPortrait_GoThere>Иди туда.</UIRethemedColonistPortrait_GoThere>
+  <UIRethemedColonistPortrait_GroupColour>Цвет группы</UIRethemedColonistPortrait_GroupColour>
+  <UIRethemedColonistPortrait_GroupEmpty>Пустая, притащи сюда колониста.</UIRethemedColonistPortrait_GroupEmpty>
+  <UIRethemedColonistPortrait_Groups>Группы</UIRethemedColonistPortrait_Groups>
+  <UIRethemedColonistPortrait_GroupsHint>Затащите колониста в группу или на новое место, удерживайте Ctrl, когда вы падаете, чтобы добавить их, не перемещая их.</UIRethemedColonistPortrait_GroupsHint>
+  <UIRethemedColonistPortrait_GroupsNeedGame>Группы принадлежат каждой сейв. Загрузите игру, чтобы организовать их здесь.</UIRethemedColonistPortrait_GroupsNeedGame>
+  <UIRethemedColonistPortrait_HealedIn>Заживёт через {0}</UIRethemedColonistPortrait_HealedIn>
+  <UIRethemedColonistPortrait_HiddenColonists>Скрытые колонисты</UIRethemedColonistPortrait_HiddenColonists>
+  <UIRethemedColonistPortrait_HiddenGroups>Скрытые группы</UIRethemedColonistPortrait_HiddenGroups>
+  <UIRethemedColonistPortrait_HideFromBar>Спрятаться от бара</UIRethemedColonistPortrait_HideFromBar>
+  <UIRethemedColonistPortrait_HideFromBarTip>Снимает колониста с бара, перечеркнутый глаз с его стороны возвращает их.</UIRethemedColonistPortrait_HideFromBarTip>
+  <UIRethemedColonistPortrait_HideGroup>Спрятавшаяся группа</UIRethemedColonistPortrait_HideGroup>
+  <UIRethemedColonistPortrait_HideGroupTip>Снимает эту группу с бара, зачеркнутый глаз с его стороны возвращает ее.</UIRethemedColonistPortrait_HideGroupTip>
+  <UIRethemedColonistPortrait_IconAndColour>Икона и цвет</UIRethemedColonistPortrait_IconAndColour>
+  <UIRethemedColonistPortrait_IconAndColourTip>Выберите, как эта группа показывается на баре.</UIRethemedColonistPortrait_IconAndColourTip>
+  <UIRethemedColonistPortrait_KeepOpen>Держись подальше.</UIRethemedColonistPortrait_KeepOpen>
+  <UIRethemedColonistPortrait_Menu_Group>Группа</UIRethemedColonistPortrait_Menu_Group>
+  <UIRethemedColonistPortrait_ModName>UI Rethemed — Портреты поселенцев</UIRethemedColonistPortrait_ModName>
+  <UIRethemedColonistPortrait_MoveDownTip>Нажмите клавишу Ctrl, чтобы переместить ее вниз.</UIRethemedColonistPortrait_MoveDownTip>
+  <UIRethemedColonistPortrait_MoveToGroup>Выберите группы</UIRethemedColonistPortrait_MoveToGroup>
+  <UIRethemedColonistPortrait_MoveToGroupTip>Пометьте группы, в которых находится этот колонист.</UIRethemedColonistPortrait_MoveToGroupTip>
+  <UIRethemedColonistPortrait_MoveUpTip>Нажмите клавишу Ctrl, чтобы переместить ее наверх.</UIRethemedColonistPortrait_MoveUpTip>
+  <UIRethemedColonistPortrait_NameIcon>Икона на портретах</UIRethemedColonistPortrait_NameIcon>
+  <UIRethemedColonistPortrait_NameIconNeedsSetting>Нужны групповые значки в настройках бара.</UIRethemedColonistPortrait_NameIconNeedsSetting>
+  <UIRethemedColonistPortrait_NameIconOff>Икона на портретах: выключено</UIRethemedColonistPortrait_NameIconOff>
+  <UIRethemedColonistPortrait_NameIconTip>На портретах колонистов изображена икона этой группы, но она не имеет ничего общего с площадью.</UIRethemedColonistPortrait_NameIconTip>
+  <UIRethemedColonistPortrait_NeedsTending>Потребности в уходе</UIRethemedColonistPortrait_NeedsTending>
+  <UIRethemedColonistPortrait_NewGroupEllipsis>Новая группа...</UIRethemedColonistPortrait_NewGroupEllipsis>
+  <UIRethemedColonistPortrait_NewGroupOfThem>Новая группа из них...</UIRethemedColonistPortrait_NewGroupOfThem>
+  <UIRethemedColonistPortrait_NewGroupOfThemTip>Составляет группу из всех в этом кадре.</UIRethemedColonistPortrait_NewGroupOfThemTip>
+  <UIRethemedColonistPortrait_NewGroupTip>Составляет группу в конце списка.</UIRethemedColonistPortrait_NewGroupTip>
+  <UIRethemedColonistPortrait_NoGroup>Нет группы</UIRethemedColonistPortrait_NoGroup>
+  <UIRethemedColonistPortrait_NoGroupEmpty>Все находятся в группе.</UIRethemedColonistPortrait_NoGroupEmpty>
+  <UIRethemedColonistPortrait_NoGroupMenuTip>Выводит их из каждой группы.</UIRethemedColonistPortrait_NoGroupMenuTip>
+  <UIRethemedColonistPortrait_NoGroupMoveTip>Переместите их в одно место. Ctrl-клики передвигают их до конца.</UIRethemedColonistPortrait_NoGroupMoveTip>
+  <UIRethemedColonistPortrait_NoGroupTip>Колонисты без группы, переместите это, чтобы разместить их на баре.</UIRethemedColonistPortrait_NoGroupTip>
+  <UIRethemedColonistPortrait_NobodyToDraft>Никто из этой группы не может быть составлен прямо сейчас.</UIRethemedColonistPortrait_NobodyToDraft>
+  <UIRethemedColonistPortrait_NobodyToDraftHere>Никто здесь не может быть составлен прямо сейчас.</UIRethemedColonistPortrait_NobodyToDraftHere>
+  <UIRethemedColonistPortrait_NothingHidden>Ничего не скрыто.</UIRethemedColonistPortrait_NothingHidden>
+  <UIRethemedColonistPortrait_OwnColour>Ваш собственный цвет</UIRethemedColonistPortrait_OwnColour>
+  <UIRethemedColonistPortrait_OwnColourTip>Выберите любой цвет из колеса или введите его код.</UIRethemedColonistPortrait_OwnColourTip>
+  <UIRethemedColonistPortrait_OwnFrame>Собственный каркас</UIRethemedColonistPortrait_OwnFrame>
+  <UIRethemedColonistPortrait_OwnFrameTip>Собирает группу в свою собственную раму. Вместо этого икона отмечает их портреты.</UIRethemedColonistPortrait_OwnFrameTip>
+  <UIRethemedColonistPortrait_ReformCaravanWith>Реформы караван...</UIRethemedColonistPortrait_ReformCaravanWith>
+  <UIRethemedColonistPortrait_RenameTitleColourTip>Раскрашивает этот титул под своим именем в колониальной барной стойке, и остается, что там написано.</UIRethemedColonistPortrait_RenameTitleColourTip>
+  <UIRethemedColonistPortrait_RenameTitleColourTipMap>Раскрашивает этот титул на колонистской плите и на карте, он остается тем, что написано в названии.</UIRethemedColonistPortrait_RenameTitleColourTipMap>
+  <UIRethemedColonistPortrait_Settings_ActivitySquares>Иконы деятельности</UIRethemedColonistPortrait_Settings_ActivitySquares>
+  <UIRethemedColonistPortrait_Settings_ActivitySquaresTip>Переносит иконки игры, как спящие или вдохновенные, в боковые квадраты.</UIRethemedColonistPortrait_Settings_ActivitySquaresTip>
+  <UIRethemedColonistPortrait_Settings_Alignment>Выравнивание</UIRethemedColonistPortrait_Settings_Alignment>
+  <UIRethemedColonistPortrait_Settings_AlignmentTip>На какой стороне экрана держится бар.</UIRethemedColonistPortrait_Settings_AlignmentTip>
+  <UIRethemedColonistPortrait_Settings_Alignment_Center>Центр</UIRethemedColonistPortrait_Settings_Alignment_Center>
+  <UIRethemedColonistPortrait_Settings_BarOff>Собственная игра</UIRethemedColonistPortrait_Settings_BarOff>
+  <UIRethemedColonistPortrait_Settings_BarOn>С оформлением темы</UIRethemedColonistPortrait_Settings_BarOn>
+  <UIRethemedColonistPortrait_Settings_BreakOutline>Наброски рисков</UIRethemedColonistPortrait_Settings_BreakOutline>
+  <UIRethemedColonistPortrait_Settings_BreakOutlineTip>Очерчивает портрет красным при большом или экстремальном риске разрыва.</UIRethemedColonistPortrait_Settings_BreakOutlineTip>
+  <UIRethemedColonistPortrait_Settings_BreakPulse>Пульс близок к разрыву</UIRethemedColonistPortrait_Settings_BreakPulse>
+  <UIRethemedColonistPortrait_Settings_BreakPulseTip>Портрет пульсирует красным при экстремальном риске разрыва.</UIRethemedColonistPortrait_Settings_BreakPulseTip>
+  <UIRethemedColonistPortrait_Settings_CaravanGroups>Списки караванов группы</UIRethemedColonistPortrait_Settings_CaravanGroups>
+  <UIRethemedColonistPortrait_Settings_CaravanGroupsTip>Сортирует колонистов по группам при формировании каравана или погрузке стручков и шаттлов.</UIRethemedColonistPortrait_Settings_CaravanGroupsTip>
+  <UIRethemedColonistPortrait_Settings_CaravanSquare>В караване</UIRethemedColonistPortrait_Settings_CaravanSquare>
+  <UIRethemedColonistPortrait_Settings_CaravanSquareTip>На караване изображен квадрат на колонистах или образующий его.</UIRethemedColonistPortrait_Settings_CaravanSquareTip>
+  <UIRethemedColonistPortrait_Settings_CardThoughts>Мысли на ветру</UIRethemedColonistPortrait_Settings_CardThoughts>
+  <UIRethemedColonistPortrait_Settings_CardThoughtsTip>Какие мысли навешивает карта, худшее первое.</UIRethemedColonistPortrait_Settings_CardThoughtsTip>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_AllNote>Все мысли, худшие в первую очередь.</UIRethemedColonistPortrait_Settings_CardThoughts_AllNote>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_Bad>Плохие</UIRethemedColonistPortrait_Settings_CardThoughts_Bad>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_BadNote>Только мысли, понижающие их настроение.</UIRethemedColonistPortrait_Settings_CardThoughts_BadNote>
+  <UIRethemedColonistPortrait_Settings_CardThoughts_NoneNote>Карта не показывает никаких мыслей.</UIRethemedColonistPortrait_Settings_CardThoughts_NoneNote>
+  <UIRethemedColonistPortrait_Settings_ColonyHeader>Негруппированный заголовок</UIRethemedColonistPortrait_Settings_ColonyHeader>
+  <UIRethemedColonistPortrait_Settings_ColonyHeaderTip>Карта или название каравана над колонистами не показаны ни в одной группе.</UIRethemedColonistPortrait_Settings_ColonyHeaderTip>
+  <UIRethemedColonistPortrait_Settings_CurrentMapOnly>Только текущая карта</UIRethemedColonistPortrait_Settings_CurrentMapOnly>
+  <UIRethemedColonistPortrait_Settings_CurrentMapOnlyTip>Показаны только колонисты на карте, которую вы просматриваете.</UIRethemedColonistPortrait_Settings_CurrentMapOnlyTip>
+  <UIRethemedColonistPortrait_Settings_DangerStrip>Опасная полоса</UIRethemedColonistPortrait_Settings_DangerStrip>
+  <UIRethemedColonistPortrait_Settings_DangerStripTip>Показывает, что убьет колониста в ближайшее время и как долго они будут жить.</UIRethemedColonistPortrait_Settings_DangerStripTip>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOut>За верхом</UIRethemedColonistPortrait_Settings_DeadBreakOut>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutBottom>Пройдя дно</UIRethemedColonistPortrait_Settings_DeadBreakOutBottom>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutBottomTip>Пусть ноги мертвых покажут ниже портрета.</UIRethemedColonistPortrait_Settings_DeadBreakOutBottomTip>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutSides>В стороне от сторон</UIRethemedColonistPortrait_Settings_DeadBreakOutSides>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutSidesTip>Пусть мертвые пролетают мимо портрета.</UIRethemedColonistPortrait_Settings_DeadBreakOutSidesTip>
+  <UIRethemedColonistPortrait_Settings_DeadBreakOutTip>Пусть над портретом поднимется голова мертвого колониста.</UIRethemedColonistPortrait_Settings_DeadBreakOutTip>
+  <UIRethemedColonistPortrait_Settings_DeadRight>Двигайся вбок</UIRethemedColonistPortrait_Settings_DeadRight>
+  <UIRethemedColonistPortrait_Settings_DeadRightTip>Передвигает мертвых влево или вправо. 0% - это место, где сидят живые.</UIRethemedColonistPortrait_Settings_DeadRightTip>
+  <UIRethemedColonistPortrait_Settings_DeadUp>Двигаться вертикально</UIRethemedColonistPortrait_Settings_DeadUp>
+  <UIRethemedColonistPortrait_Settings_DeadUpTip>Перемещает мертвых вверх или вниз. 0% - это место, где сидят живые.</UIRethemedColonistPortrait_Settings_DeadUpTip>
+  <UIRethemedColonistPortrait_Settings_DevModeRoom>Под кнопками разработчика</UIRethemedColonistPortrait_Settings_DevModeRoom>
+  <UIRethemedColonistPortrait_Settings_DevModeRoomTip>Перемещает панель ниже кнопок режима dev, пока режим dev включен.</UIRethemedColonistPortrait_Settings_DevModeRoomTip>
+  <UIRethemedColonistPortrait_Settings_DoingSquare>Что они делают</UIRethemedColonistPortrait_Settings_DoingSquare>
+  <UIRethemedColonistPortrait_Settings_DoingSquareTip>Показывает, что каждый колонист делает на боковой площади.</UIRethemedColonistPortrait_Settings_DoingSquareTip>
+  <UIRethemedColonistPortrait_Settings_DraftBackground>Портретный фон</UIRethemedColonistPortrait_Settings_DraftBackground>
+  <UIRethemedColonistPortrait_Settings_DraftBackgroundTip>Наполняет фон подготовленного колониста оранжевым цветом вместо цвета их настроения.</UIRethemedColonistPortrait_Settings_DraftBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_DraftBadge>Площадь Меча</UIRethemedColonistPortrait_Settings_DraftBadge>
+  <UIRethemedColonistPortrait_Settings_DraftBadgeTip>На ней изображен меч на площади рядом с набросанным колонистом, он покрывает верхнее левое оружие.</UIRethemedColonistPortrait_Settings_DraftBadgeTip>
+  <UIRethemedColonistPortrait_Settings_DraftBold>Смелый</UIRethemedColonistPortrait_Settings_DraftBold>
+  <UIRethemedColonistPortrait_Settings_DraftBoldTip>На рисунке изображено имя колониста жирным шрифтом.</UIRethemedColonistPortrait_Settings_DraftBoldTip>
+  <UIRethemedColonistPortrait_Settings_DraftCombatPulse>Красный пульс</UIRethemedColonistPortrait_Settings_DraftCombatPulse>
+  <UIRethemedColonistPortrait_Settings_DraftCombatPulseTip>Пульсирует оружие и носит название "красный", пока они в бою. Красные в настройках Кора.</UIRethemedColonistPortrait_Settings_DraftCombatPulseTip>
+  <UIRethemedColonistPortrait_Settings_DraftItalic>Итальянский</UIRethemedColonistPortrait_Settings_DraftItalic>
+  <UIRethemedColonistPortrait_Settings_DraftItalicTip>На итальянском языке изображено имя колониста.</UIRethemedColonistPortrait_Settings_DraftItalicTip>
+  <UIRethemedColonistPortrait_Settings_DraftNameBack>Название:</UIRethemedColonistPortrait_Settings_DraftNameBack>
+  <UIRethemedColonistPortrait_Settings_DraftNameBackTip>Начертал имя колониста на темно-оранжевой коробке.</UIRethemedColonistPortrait_Settings_DraftNameBackTip>
+  <UIRethemedColonistPortrait_Settings_DraftNameColor>Цвет имени</UIRethemedColonistPortrait_Settings_DraftNameColor>
+  <UIRethemedColonistPortrait_Settings_DraftNameColorTip>На рисунке изображено имя колониста в оранжевом цвете, в настройках Core.</UIRethemedColonistPortrait_Settings_DraftNameColorTip>
+  <UIRethemedColonistPortrait_Settings_DraftOutline>Наброски проекта</UIRethemedColonistPortrait_Settings_DraftOutline>
+  <UIRethemedColonistPortrait_Settings_DraftOutlineTip>Нарисован портрет колониста в оранжевом цвете.</UIRethemedColonistPortrait_Settings_DraftOutlineTip>
+  <UIRethemedColonistPortrait_Settings_DraftUnderline>Подчеркнуть</UIRethemedColonistPortrait_Settings_DraftUnderline>
+  <UIRethemedColonistPortrait_Settings_DraftUnderlineTip>Подчеркивает имя колониста.</UIRethemedColonistPortrait_Settings_DraftUnderlineTip>
+  <UIRethemedColonistPortrait_Settings_DraftWeapons>Перекрестное оружие</UIRethemedColonistPortrait_Settings_DraftWeapons>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKind>Оружие</UIRethemedColonistPortrait_Settings_DraftWeaponsKind>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKindTip>Какое оружие получит каждый.</UIRethemedColonistPortrait_Settings_DraftWeaponsKindTip>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Guns>Оружие</UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Guns>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Swords>Мечи</UIRethemedColonistPortrait_Settings_DraftWeaponsKind_Swords>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsMatch>Совместите их оружие</UIRethemedColonistPortrait_Settings_DraftWeaponsMatch>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsMatchTip>Показывает оружие для оружия с диапазоном и мечи для чего-либо еще.</UIRethemedColonistPortrait_Settings_DraftWeaponsMatchTip>
+  <UIRethemedColonistPortrait_Settings_DraftWeaponsTip>Скрестил два оружия за портретом колониста, цвет которого в настройках Кора.</UIRethemedColonistPortrait_Settings_DraftWeaponsTip>
+  <UIRethemedColonistPortrait_Settings_DraftedNamesOff>Имена вычеркнуты на карточке портретов.</UIRethemedColonistPortrait_Settings_DraftedNamesOff>
+  <UIRethemedColonistPortrait_Settings_EdgeFolded>Сложенные группы</UIRethemedColonistPortrait_Settings_EdgeFolded>
+  <UIRethemedColonistPortrait_Settings_EdgeFoldedTip>Дает сложенным группам контур.</UIRethemedColonistPortrait_Settings_EdgeFoldedTip>
+  <UIRethemedColonistPortrait_Settings_EdgeGroups>Группы</UIRethemedColonistPortrait_Settings_EdgeGroups>
+  <UIRethemedColonistPortrait_Settings_EdgeGroupsTip>Дает вашим группам контур.</UIRethemedColonistPortrait_Settings_EdgeGroupsTip>
+  <UIRethemedColonistPortrait_Settings_EdgeLoose>Негруппированные и караваны</UIRethemedColonistPortrait_Settings_EdgeLoose>
+  <UIRethemedColonistPortrait_Settings_EdgeLooseTip>Дает колонистам ни в одной группе и караванов наброски.</UIRethemedColonistPortrait_Settings_EdgeLooseTip>
+  <UIRethemedColonistPortrait_Settings_EdgeSquares>Групповые площади</UIRethemedColonistPortrait_Settings_EdgeSquares>
+  <UIRethemedColonistPortrait_Settings_EdgeSquaresTip>Дает группе квадраты контуров.</UIRethemedColonistPortrait_Settings_EdgeSquaresTip>
+  <UIRethemedColonistPortrait_Settings_FillFolded>Сложенные группы</UIRethemedColonistPortrait_Settings_FillFolded>
+  <UIRethemedColonistPortrait_Settings_FillFoldedTip>Отдает сложенным группам фон.</UIRethemedColonistPortrait_Settings_FillFoldedTip>
+  <UIRethemedColonistPortrait_Settings_FillGroups>Группы</UIRethemedColonistPortrait_Settings_FillGroups>
+  <UIRethemedColonistPortrait_Settings_FillGroupsTip>Дает вашим группам фон.</UIRethemedColonistPortrait_Settings_FillGroupsTip>
+  <UIRethemedColonistPortrait_Settings_FillLoose>Негруппированные и караваны</UIRethemedColonistPortrait_Settings_FillLoose>
+  <UIRethemedColonistPortrait_Settings_FillLooseTip>Дает колонистам ни в одной группе и караванов фон.</UIRethemedColonistPortrait_Settings_FillLooseTip>
+  <UIRethemedColonistPortrait_Settings_FillSquares>Групповые площади</UIRethemedColonistPortrait_Settings_FillSquares>
+  <UIRethemedColonistPortrait_Settings_FillSquaresTip>Дает группе квадраты фона.</UIRethemedColonistPortrait_Settings_FillSquaresTip>
+  <UIRethemedColonistPortrait_Settings_FoldClicks>Складка по раме</UIRethemedColonistPortrait_Settings_FoldClicks>
+  <UIRethemedColonistPortrait_Settings_FoldClicksTip>Сколько быстрых кликов на кадре сворачивает его группа Два клика заменяют двойной клик на выбор.</UIRethemedColonistPortrait_Settings_FoldClicksTip>
+  <UIRethemedColonistPortrait_Settings_FoldClicks_0>Никогда</UIRethemedColonistPortrait_Settings_FoldClicks_0>
+  <UIRethemedColonistPortrait_Settings_FoldClicks_2>Два клика</UIRethemedColonistPortrait_Settings_FoldClicks_2>
+  <UIRethemedColonistPortrait_Settings_FoldClicks_3>Три клика</UIRethemedColonistPortrait_Settings_FoldClicks_3>
+  <UIRethemedColonistPortrait_Settings_FoldIntoSquare>Сложить в квадрат</UIRethemedColonistPortrait_Settings_FoldIntoSquare>
+  <UIRethemedColonistPortrait_Settings_FoldIntoSquareTip>Сложенная группа покидает бар, пока вы не нажмете на его квадрат.</UIRethemedColonistPortrait_Settings_FoldIntoSquareTip>
+  <UIRethemedColonistPortrait_Settings_FoldedName>Имя в карточке</UIRethemedColonistPortrait_Settings_FoldedName>
+  <UIRethemedColonistPortrait_Settings_FoldedNameAlignTip>Где в коробке лежит имя сложенной группы.</UIRethemedColonistPortrait_Settings_FoldedNameAlignTip>
+  <UIRethemedColonistPortrait_Settings_FoldedNameBox>Имя по имени</UIRethemedColonistPortrait_Settings_FoldedNameBox>
+  <UIRethemedColonistPortrait_Settings_FoldedNameBoxTip>На коробке написано имя, а там тень.</UIRethemedColonistPortrait_Settings_FoldedNameBoxTip>
+  <UIRethemedColonistPortrait_Settings_FoldedNameCompact>Компактный</UIRethemedColonistPortrait_Settings_FoldedNameCompact>
+  <UIRethemedColonistPortrait_Settings_FoldedNameCompactTip>Карта имеет широкий портрет и короткие длинные имена.</UIRethemedColonistPortrait_Settings_FoldedNameCompactTip>
+  <UIRethemedColonistPortrait_Settings_FoldedNameTip>Подписывает название группы под карточкой, где имя колониста.</UIRethemedColonistPortrait_Settings_FoldedNameTip>
+  <UIRethemedColonistPortrait_Settings_FoldedStatus>Статус сложенной карты</UIRethemedColonistPortrait_Settings_FoldedStatus>
+  <UIRethemedColonistPortrait_Settings_FoldedStatusTip>Показывает квадрат на сложенной карточке, когда кто-то в ней нуждается во внимании.</UIRethemedColonistPortrait_Settings_FoldedStatusTip>
+  <UIRethemedColonistPortrait_Settings_FoodLine>Пищевая линия</UIRethemedColonistPortrait_Settings_FoodLine>
+  <UIRethemedColonistPortrait_Settings_FoodLineTip>На портрете изображена еда как линия.</UIRethemedColonistPortrait_Settings_FoodLineTip>
+  <UIRethemedColonistPortrait_Settings_FrameBackgroundSummary>{0} фон</UIRethemedColonistPortrait_Settings_FrameBackgroundSummary>
+  <UIRethemedColonistPortrait_Settings_FrameBackgroundTip>Что заполняет рамки каждой группы.</UIRethemedColonistPortrait_Settings_FrameBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_Gradient>Градиент</UIRethemedColonistPortrait_Settings_FrameBackground_Gradient>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_GradientNote>Цвет группы, угасающий до самого дна.</UIRethemedColonistPortrait_Settings_FrameBackground_GradientNote>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_NoneNote>Только контур и заголовок.</UIRethemedColonistPortrait_Settings_FrameBackground_NoneNote>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_Solid>Твердый</UIRethemedColonistPortrait_Settings_FrameBackground_Solid>
+  <UIRethemedColonistPortrait_Settings_FrameBackground_SolidNote>Темный оттенок цвета группы.</UIRethemedColonistPortrait_Settings_FrameBackground_SolidNote>
+  <UIRethemedColonistPortrait_Settings_FrameClick>Выбор по кадру</UIRethemedColonistPortrait_Settings_FrameClick>
+  <UIRethemedColonistPortrait_Settings_FrameClickTip>Как щелчок кадра выбирает его группу. Перетаскивание кадра всегда его перемещает.</UIRethemedColonistPortrait_Settings_FrameClickTip>
+  <UIRethemedColonistPortrait_Settings_FrameClick_Click>Щелкнуть</UIRethemedColonistPortrait_Settings_FrameClick_Click>
+  <UIRethemedColonistPortrait_Settings_FrameClick_ClickNote>Нажатие на кадр выбирает группу.</UIRethemedColonistPortrait_Settings_FrameClick_ClickNote>
+  <UIRethemedColonistPortrait_Settings_FrameClick_DoubleClick>Двойной клик</UIRethemedColonistPortrait_Settings_FrameClick_DoubleClick>
+  <UIRethemedColonistPortrait_Settings_FrameClick_DoubleClickNote>Пропущенный клик по портрету не выберет всю группу.</UIRethemedColonistPortrait_Settings_FrameClick_DoubleClickNote>
+  <UIRethemedColonistPortrait_Settings_FrameClick_Header>Нажмите на заголовок</UIRethemedColonistPortrait_Settings_FrameClick_Header>
+  <UIRethemedColonistPortrait_Settings_FrameClick_HeaderNote>Нажатие на имя выбирает группу. Остальная часть кадра принимает двойной клик.</UIRethemedColonistPortrait_Settings_FrameClick_HeaderNote>
+  <UIRethemedColonistPortrait_Settings_FrameClick_Never>Никогда</UIRethemedColonistPortrait_Settings_FrameClick_Never>
+  <UIRethemedColonistPortrait_Settings_FrameClick_NeverNote>Рамки никогда не выбираются. Групповые квадраты все еще делают.</UIRethemedColonistPortrait_Settings_FrameClick_NeverNote>
+  <UIRethemedColonistPortrait_Settings_FrameGapAcross>Между рамками</UIRethemedColonistPortrait_Settings_FrameGapAcross>
+  <UIRethemedColonistPortrait_Settings_FrameGapAcrossTip>Комната между рамами бок о бок.</UIRethemedColonistPortrait_Settings_FrameGapAcrossTip>
+  <UIRethemedColonistPortrait_Settings_FrameGapDown>Между рядами</UIRethemedColonistPortrait_Settings_FrameGapDown>
+  <UIRethemedColonistPortrait_Settings_FrameGapDownTip>Комната между рядами рам.</UIRethemedColonistPortrait_Settings_FrameGapDownTip>
+  <UIRethemedColonistPortrait_Settings_FrameGradientSummary>{0} градиент</UIRethemedColonistPortrait_Settings_FrameGradientSummary>
+  <UIRethemedColonistPortrait_Settings_FrameOpacity>Справочная непрозрачность</UIRethemedColonistPortrait_Settings_FrameOpacity>
+  <UIRethemedColonistPortrait_Settings_FrameOpacityTip>Насколько прочны фоны кадра. Градиент - это твердый на его вершине.</UIRethemedColonistPortrait_Settings_FrameOpacityTip>
+  <UIRethemedColonistPortrait_Settings_FrameOutline>Контур</UIRethemedColonistPortrait_Settings_FrameOutline>
+  <UIRethemedColonistPortrait_Settings_FrameOutlineOpacity>Непрозрачность</UIRethemedColonistPortrait_Settings_FrameOutlineOpacity>
+  <UIRethemedColonistPortrait_Settings_FrameOutlineOpacityTip>Насколько прочны очертания рамок.</UIRethemedColonistPortrait_Settings_FrameOutlineOpacityTip>
+  <UIRethemedColonistPortrait_Settings_FrameOutlineTip>Очерчивает каждый кадр в цвете своей группы.</UIRethemedColonistPortrait_Settings_FrameOutlineTip>
+  <UIRethemedColonistPortrait_Settings_Frames>Групповые рамки</UIRethemedColonistPortrait_Settings_Frames>
+  <UIRethemedColonistPortrait_Settings_FramesSummary>{0} · {1}</UIRethemedColonistPortrait_Settings_FramesSummary>
+  <UIRethemedColonistPortrait_Settings_GroupCount>Подсчет заголовков</UIRethemedColonistPortrait_Settings_GroupCount>
+  <UIRethemedColonistPortrait_Settings_GroupCountTip>Показывает, сколько колонистов в каждом кадре.</UIRethemedColonistPortrait_Settings_GroupCountTip>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders>Заголовки групп</UIRethemedColonistPortrait_Settings_GroupHeaders>
+  <UIRethemedColonistPortrait_Settings_GroupHeadersTip>Где имя и счет каждой группы идут в ее кадре.</UIRethemedColonistPortrait_Settings_GroupHeadersTip>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_Bottom>Нижняя часть</UIRethemedColonistPortrait_Settings_GroupHeaders_Bottom>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_BottomNote>Ниже имена.</UIRethemedColonistPortrait_Settings_GroupHeaders_BottomNote>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_BottomSummary>торцевые колонны внизу</UIRethemedColonistPortrait_Settings_GroupHeaders_BottomSummary>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_NoneNote>Не заголовки, сложите группу из меню правого клика.</UIRethemedColonistPortrait_Settings_GroupHeaders_NoneNote>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_NoneSummary>без заголовков</UIRethemedColonistPortrait_Settings_GroupHeaders_NoneSummary>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_Top>Топ</UIRethemedColonistPortrait_Settings_GroupHeaders_Top>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_TopNote>Над портретами.</UIRethemedColonistPortrait_Settings_GroupHeaders_TopNote>
+  <UIRethemedColonistPortrait_Settings_GroupHeaders_TopSummary>верхняя часть</UIRethemedColonistPortrait_Settings_GroupHeaders_TopSummary>
+  <UIRethemedColonistPortrait_Settings_GroupNameIcons>Группа икон</UIRethemedColonistPortrait_Settings_GroupNameIcons>
+  <UIRethemedColonistPortrait_Settings_GroupNameIconsTip>На картинках колонистов изображена икона группы без рамки, каждая группа может скрыть свою из меню правого клика.</UIRethemedColonistPortrait_Settings_GroupNameIconsTip>
+  <UIRethemedColonistPortrait_Settings_GroupSelect>Групповые площади</UIRethemedColonistPortrait_Settings_GroupSelect>
+  <UIRethemedColonistPortrait_Settings_GroupSelectTip>Квадрат для каждой группы в ее значке и цвете. Нажмите один, чтобы выбрать группу.</UIRethemedColonistPortrait_Settings_GroupSelectTip>
+  <UIRethemedColonistPortrait_Settings_GroupSelect_BesideLeft>Левые от каждой группы</UIRethemedColonistPortrait_Settings_GroupSelect_BesideLeft>
+  <UIRethemedColonistPortrait_Settings_GroupSelect_BesideRight>Право каждой группы</UIRethemedColonistPortrait_Settings_GroupSelect_BesideRight>
+  <UIRethemedColonistPortrait_Settings_Heading_BreakRisk>Рисковать</UIRethemedColonistPortrait_Settings_Heading_BreakRisk>
+  <UIRethemedColonistPortrait_Settings_Heading_DraftedCombat>В бою</UIRethemedColonistPortrait_Settings_Heading_DraftedCombat>
+  <UIRethemedColonistPortrait_Settings_Heading_FrameClicks>Кликнуть</UIRethemedColonistPortrait_Settings_Heading_FrameClicks>
+  <UIRethemedColonistPortrait_Settings_Heading_FrameSpacing>Прозрачный</UIRethemedColonistPortrait_Settings_Heading_FrameSpacing>
+  <UIRethemedColonistPortrait_Settings_Heading_FramesLook>Смотри.</UIRethemedColonistPortrait_Settings_Heading_FramesLook>
+  <UIRethemedColonistPortrait_Settings_Heading_GroupSquares>Групповые площади</UIRethemedColonistPortrait_Settings_Heading_GroupSquares>
+  <UIRethemedColonistPortrait_Settings_Heading_Hover>Навесить</UIRethemedColonistPortrait_Settings_Heading_Hover>
+  <UIRethemedColonistPortrait_Settings_Heading_Lines>Линии</UIRethemedColonistPortrait_Settings_Heading_Lines>
+  <UIRethemedColonistPortrait_Settings_Heading_Padding>Буддизм</UIRethemedColonistPortrait_Settings_Heading_Padding>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnAll>Все персонажи</UIRethemedColonistPortrait_Settings_Heading_PawnAll>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnDead>Мертвый</UIRethemedColonistPortrait_Settings_Heading_PawnDead>
+  <UIRethemedColonistPortrait_Settings_Heading_PawnSleeping>Спящий</UIRethemedColonistPortrait_Settings_Heading_PawnSleeping>
+  <UIRethemedColonistPortrait_Settings_Heading_Position>Позиция</UIRethemedColonistPortrait_Settings_Heading_Position>
+  <UIRethemedColonistPortrait_Settings_Heading_Selected>Выбранный</UIRethemedColonistPortrait_Settings_Heading_Selected>
+  <UIRethemedColonistPortrait_Settings_Heading_Spacing>Прозрачный</UIRethemedColonistPortrait_Settings_Heading_Spacing>
+  <UIRethemedColonistPortrait_Settings_Heading_Squares>Квадраты</UIRethemedColonistPortrait_Settings_Heading_Squares>
+  <UIRethemedColonistPortrait_Settings_HealthCard>Карта здоровья</UIRethemedColonistPortrait_Settings_HealthCard>
+  <UIRethemedColonistPortrait_Settings_HealthCardHurtOnly>Только когда больно</UIRethemedColonistPortrait_Settings_HealthCardHurtOnly>
+  <UIRethemedColonistPortrait_Settings_HealthCardHurtOnlyTip>Скрывает карту при полном здравии.</UIRethemedColonistPortrait_Settings_HealthCardHurtOnlyTip>
+  <UIRethemedColonistPortrait_Settings_HealthCardTip>Показывает их здоровье на небольшой карточке у подножия портрета.</UIRethemedColonistPortrait_Settings_HealthCardTip>
+  <UIRethemedColonistPortrait_Settings_HealthSquares>Болезни и условия</UIRethemedColonistPortrait_Settings_HealthSquares>
+  <UIRethemedColonistPortrait_Settings_HealthSquaresTip>На боковых площадях видны опасности для их здоровья.</UIRethemedColonistPortrait_Settings_HealthSquaresTip>
+  <UIRethemedColonistPortrait_Settings_HealthStyle>Боль, показанная как</UIRethemedColonistPortrait_Settings_HealthStyle>
+  <UIRethemedColonistPortrait_Settings_HealthStyleTip>Как здоровье проявляется, когда они страдают</UIRethemedColonistPortrait_Settings_HealthStyleTip>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_Glow>Сияние края</UIRethemedColonistPortrait_Settings_HealthStyle_Glow>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_GlowNote>Красное свечение от краев, которое растет, когда они повреждены.</UIRethemedColonistPortrait_Settings_HealthStyle_GlowNote>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_Line>Линия</UIRethemedColonistPortrait_Settings_HealthStyle_Line>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_LineNote>Линия выше линии настроения.</UIRethemedColonistPortrait_Settings_HealthStyle_LineNote>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_None>Не показан</UIRethemedColonistPortrait_Settings_HealthStyle_None>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_NoneNote>На портрете ничего нет, полоса опасности все еще показывает.</UIRethemedColonistPortrait_Settings_HealthStyle_NoneNote>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_Square>Боковая площадь</UIRethemedColonistPortrait_Settings_HealthStyle_Square>
+  <UIRethemedColonistPortrait_Settings_HealthStyle_SquareNote>Сердце в боковом квадрате, которое стекает, когда они ранены.</UIRethemedColonistPortrait_Settings_HealthStyle_SquareNote>
+  <UIRethemedColonistPortrait_Settings_HoverDetails>Подробности при наведении</UIRethemedColonistPortrait_Settings_HoverDetails>
+  <UIRethemedColonistPortrait_Settings_HoverDetailsTip>На портрете изображены их потребности, здоровье и оружие.</UIRethemedColonistPortrait_Settings_HoverDetailsTip>
+  <UIRethemedColonistPortrait_Settings_HoverSkills>Лучшие навыки</UIRethemedColonistPortrait_Settings_HoverSkills>
+  <UIRethemedColonistPortrait_Settings_HoverSkillsTip>Показывает свои четыре лучших навыка рядом с картой наведения.</UIRethemedColonistPortrait_Settings_HoverSkillsTip>
+  <UIRethemedColonistPortrait_Settings_HoverUnfold>Открыто на виселице</UIRethemedColonistPortrait_Settings_HoverUnfold>
+  <UIRethemedColonistPortrait_Settings_HoverUnfoldStay>Отложить задержку</UIRethemedColonistPortrait_Settings_HoverUnfoldStay>
+  <UIRethemedColonistPortrait_Settings_HoverUnfoldStayTip>Как долго группа, открытая на паровозе, остается открытой после того, как мышь покидает свой каркас.</UIRethemedColonistPortrait_Settings_HoverUnfoldStayTip>
+  <UIRethemedColonistPortrait_Settings_HoverUnfoldTip>Открывает сложенную группу, пока мышь на ней. Она снова складывается вскоре после того, как мышь покидает свою рамку.</UIRethemedColonistPortrait_Settings_HoverUnfoldTip>
+  <UIRethemedColonistPortrait_Settings_JoyLine>Линия отдыха</UIRethemedColonistPortrait_Settings_JoyLine>
+  <UIRethemedColonistPortrait_Settings_JoyLineTip>Показывает отдых как линию на портрете.</UIRethemedColonistPortrait_Settings_JoyLineTip>
+  <UIRethemedColonistPortrait_Settings_LabelAlign>Текстовая регулировка</UIRethemedColonistPortrait_Settings_LabelAlign>
+  <UIRethemedColonistPortrait_Settings_LabelAlign_Center>Центр</UIRethemedColonistPortrait_Settings_LabelAlign_Center>
+  <UIRethemedColonistPortrait_Settings_Layout>Планировка</UIRethemedColonistPortrait_Settings_Layout>
+  <UIRethemedColonistPortrait_Settings_LayoutSummary>{0} · {1} строки · {2}</UIRethemedColonistPortrait_Settings_LayoutSummary>
+  <UIRethemedColonistPortrait_Settings_LineDirection>Линии пробегают</UIRethemedColonistPortrait_Settings_LineDirection>
+  <UIRethemedColonistPortrait_Settings_LineDirectionTip>В какую сторону проходят линии на портрете.</UIRethemedColonistPortrait_Settings_LineDirectionTip>
+  <UIRethemedColonistPortrait_Settings_LineDirection_Across>Вдоль стопы</UIRethemedColonistPortrait_Settings_LineDirection_Across>
+  <UIRethemedColonistPortrait_Settings_LineDirection_AcrossNote>В нижней части портрета, один над другим.</UIRethemedColonistPortrait_Settings_LineDirection_AcrossNote>
+  <UIRethemedColonistPortrait_Settings_LineDirection_Beside>Рядом с портретом</UIRethemedColonistPortrait_Settings_LineDirection_Beside>
+  <UIRethemedColonistPortrait_Settings_LineDirection_BesideNote>Прямо с портрета, так что персонажу они никогда не покрывают.</UIRethemedColonistPortrait_Settings_LineDirection_BesideNote>
+  <UIRethemedColonistPortrait_Settings_LineDirection_BothSides>Обе стороны</UIRethemedColonistPortrait_Settings_LineDirection_BothSides>
+  <UIRethemedColonistPortrait_Settings_LineDirection_BothSidesNote>Две слева от портрета, затем две справа, мимо квадратов по бокам.</UIRethemedColonistPortrait_Settings_LineDirection_BothSidesNote>
+  <UIRethemedColonistPortrait_Settings_LineDirection_Up>Вверх по правой стороне</UIRethemedColonistPortrait_Settings_LineDirection_Up>
+  <UIRethemedColonistPortrait_Settings_LineDirection_UpNote>Вверху справа портрет, заполняющий снизу.</UIRethemedColonistPortrait_Settings_LineDirection_UpNote>
+  <UIRethemedColonistPortrait_Settings_LyingUp>Двигаться вертикально</UIRethemedColonistPortrait_Settings_LyingUp>
+  <UIRethemedColonistPortrait_Settings_LyingUpTip>Спите и сдавливаете колонистов вверх или вниз.</UIRethemedColonistPortrait_Settings_LyingUpTip>
+  <UIRethemedColonistPortrait_Settings_MaxRows>Большинство строк</UIRethemedColonistPortrait_Settings_MaxRows>
+  <UIRethemedColonistPortrait_Settings_MaxRowsTip>Сколько рядов портретов может использовать бар.</UIRethemedColonistPortrait_Settings_MaxRowsTip>
+  <UIRethemedColonistPortrait_Settings_ModPortrait>Портреты из {0}</UIRethemedColonistPortrait_Settings_ModPortrait>
+  <UIRethemedColonistPortrait_Settings_ModPortraitFollowsTip>Пока вы не сделали выбор, используется настройка панели поселенцев из мода {0}.</UIRethemedColonistPortrait_Settings_ModPortraitFollowsTip>
+  <UIRethemedColonistPortrait_Settings_ModPortraitTip>Использует портреты {0} вместо игрового.</UIRethemedColonistPortrait_Settings_ModPortraitTip>
+  <UIRethemedColonistPortrait_Settings_ModSquares>Отметины других модов</UIRethemedColonistPortrait_Settings_ModSquares>
+  <UIRethemedColonistPortrait_Settings_ModSquaresTip>Показывает следы других модов на боковых квадратах, а не по имени.</UIRethemedColonistPortrait_Settings_ModSquaresTip>
+  <UIRethemedColonistPortrait_Settings_MoodBackground>Настроение фон</UIRethemedColonistPortrait_Settings_MoodBackground>
+  <UIRethemedColonistPortrait_Settings_MoodBackgroundTip>Окрашивает фон своим настроением.</UIRethemedColonistPortrait_Settings_MoodBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_MoodBar>Линия настроения</UIRethemedColonistPortrait_Settings_MoodBar>
+  <UIRethemedColonistPortrait_Settings_MoodBarTip>Настроение изображается как линия вдоль подножия портрета.</UIRethemedColonistPortrait_Settings_MoodBarTip>
+  <UIRethemedColonistPortrait_Settings_MoodColors>Цвета</UIRethemedColonistPortrait_Settings_MoodColors>
+  <UIRethemedColonistPortrait_Settings_MoodColorsTip>Какие настроения окрашивают фон портрета и очертания.</UIRethemedColonistPortrait_Settings_MoodColorsTip>
+  <UIRethemedColonistPortrait_Settings_MoodColors_All>Каждое настроение</UIRethemedColonistPortrait_Settings_MoodColors_All>
+  <UIRethemedColonistPortrait_Settings_MoodColors_AllNote>Счастливый зеленый, контент синий, нейтральный серый, ломать риски желтый и красный.</UIRethemedColonistPortrait_Settings_MoodColors_AllNote>
+  <UIRethemedColonistPortrait_Settings_MoodColors_Risks>Лишь рисковать</UIRethemedColonistPortrait_Settings_MoodColors_Risks>
+  <UIRethemedColonistPortrait_Settings_MoodColors_RisksNote>Только сломать риски, в желтом и красном.</UIRethemedColonistPortrait_Settings_MoodColors_RisksNote>
+  <UIRethemedColonistPortrait_Settings_MoodOutline>Настроение очертания</UIRethemedColonistPortrait_Settings_MoodOutline>
+  <UIRethemedColonistPortrait_Settings_MoodOutlineTip>Очерчивает портрет в цвете своего настроения.</UIRethemedColonistPortrait_Settings_MoodOutlineTip>
+  <UIRethemedColonistPortrait_Settings_NameAlignTip>Где имя находится в коробке.</UIRethemedColonistPortrait_Settings_NameAlignTip>
+  <UIRethemedColonistPortrait_Settings_NameBold>Смелые имена</UIRethemedColonistPortrait_Settings_NameBold>
+  <UIRethemedColonistPortrait_Settings_NameBoldTip>На каждой колонистке имя написано жирным шрифтом.</UIRethemedColonistPortrait_Settings_NameBoldTip>
+  <UIRethemedColonistPortrait_Settings_NameBox>Имя по имени</UIRethemedColonistPortrait_Settings_NameBox>
+  <UIRethemedColonistPortrait_Settings_NameBoxTip>На коробке написано имя, а там тень.</UIRethemedColonistPortrait_Settings_NameBoxTip>
+  <UIRethemedColonistPortrait_Settings_NameUp>Имя наименование высота</UIRethemedColonistPortrait_Settings_NameUp>
+  <UIRethemedColonistPortrait_Settings_NameUpTip>Передвигает имя и заголовок вверх или вниз. Оно останавливается у подножия портрета.</UIRethemedColonistPortrait_Settings_NameUpTip>
+  <UIRethemedColonistPortrait_Settings_NamesTip>Имя каждого колониста под портретом.</UIRethemedColonistPortrait_Settings_NamesTip>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors>Нужны цвета линий</UIRethemedColonistPortrait_Settings_NeedLineColors>
+  <UIRethemedColonistPortrait_Settings_NeedLineColorsTip>Какого цвета линии отдыха, питания и отдыха?</UIRethemedColonistPortrait_Settings_NeedLineColorsTip>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevel>По уровню</UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevel>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevelNote>Зеленый, когда хорошо, желтый при голоде или усталости, красный мимо этого.</UIRethemedColonistPortrait_Settings_NeedLineColors_ByLevelNote>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_Own>Каждый из них свой</UIRethemedColonistPortrait_Settings_NeedLineColors_Own>
+  <UIRethemedColonistPortrait_Settings_NeedLineColors_OwnNote>Отдохни фиолетовым, оранжевым и целебным, выбери их в настройках Core.</UIRethemedColonistPortrait_Settings_NeedLineColors_OwnNote>
+  <UIRethemedColonistPortrait_Settings_NoFrameBackground>Нет никаких фонов</UIRethemedColonistPortrait_Settings_NoFrameBackground>
+  <UIRethemedColonistPortrait_Settings_OffsetX>Двигайся вбок</UIRethemedColonistPortrait_Settings_OffsetX>
+  <UIRethemedColonistPortrait_Settings_OffsetXTip>Передвигает бар влево или вправо.</UIRethemedColonistPortrait_Settings_OffsetXTip>
+  <UIRethemedColonistPortrait_Settings_OffsetY>Двигаться вертикально</UIRethemedColonistPortrait_Settings_OffsetY>
+  <UIRethemedColonistPortrait_Settings_OffsetYTip>Передвигает планку вверх или вниз. Ниже нуля перемещает ее вверх.</UIRethemedColonistPortrait_Settings_OffsetYTip>
+  <UIRethemedColonistPortrait_Settings_OtherMods>Мод {0} меняет панель поселенцев. Его дополнения могут здесь не отображаться.</UIRethemedColonistPortrait_Settings_OtherMods>
+  <UIRethemedColonistPortrait_Settings_PadBottom>Нижняя часть</UIRethemedColonistPortrait_Settings_PadBottom>
+  <UIRethemedColonistPortrait_Settings_PadBottomTip>Комната внутри каждого кадра под именами.</UIRethemedColonistPortrait_Settings_PadBottomTip>
+  <UIRethemedColonistPortrait_Settings_PadLeftTip>Комната внутри каждой рамы слева.</UIRethemedColonistPortrait_Settings_PadLeftTip>
+  <UIRethemedColonistPortrait_Settings_PadRightTip>Комната внутри каждой рамы справа.</UIRethemedColonistPortrait_Settings_PadRightTip>
+  <UIRethemedColonistPortrait_Settings_PadTop>Топ</UIRethemedColonistPortrait_Settings_PadTop>
+  <UIRethemedColonistPortrait_Settings_PadTopTip>Комната внутри каждой рамы над портретами, для голов, которые вспыхивают.</UIRethemedColonistPortrait_Settings_PadTopTip>
+  <UIRethemedColonistPortrait_Settings_PartFailed>Он столкнулся с проблемой и вернулся в бар игры. Перезагрузить его в настройках Core.</UIRethemedColonistPortrait_Settings_PartFailed>
+  <UIRethemedColonistPortrait_Settings_Pawn>Персонаж</UIRethemedColonistPortrait_Settings_Pawn>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOut>За верхом</UIRethemedColonistPortrait_Settings_PawnBreakOut>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutBottom>Пройдя дно</UIRethemedColonistPortrait_Settings_PawnBreakOutBottom>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutBottomTip>Пусть ноги показывают ниже портрета.</UIRethemedColonistPortrait_Settings_PawnBreakOutBottomTip>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutSides>В стороне от сторон</UIRethemedColonistPortrait_Settings_PawnBreakOutSides>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutSidesTip>Они пролетают мимо портретных граней.</UIRethemedColonistPortrait_Settings_PawnBreakOutSidesTip>
+  <UIRethemedColonistPortrait_Settings_PawnBreakOutTip>Пусть их голова поднимается над портретом, как на игровом баре.</UIRethemedColonistPortrait_Settings_PawnBreakOutTip>
+  <UIRethemedColonistPortrait_Settings_PawnInside>Внутри</UIRethemedColonistPortrait_Settings_PawnInside>
+  <UIRethemedColonistPortrait_Settings_PawnOverOutline>Над контуром</UIRethemedColonistPortrait_Settings_PawnOverOutline>
+  <UIRethemedColonistPortrait_Settings_PawnOverOutlineTip>Нарисует колониста над контуром и его свечением.</UIRethemedColonistPortrait_Settings_PawnOverOutlineTip>
+  <UIRethemedColonistPortrait_Settings_PawnRight>Двигайся вбок</UIRethemedColonistPortrait_Settings_PawnRight>
+  <UIRethemedColonistPortrait_Settings_PawnRightTip>Сдвинут колонистов налево или направо, спящие и мертвые уйдут отсюда.</UIRethemedColonistPortrait_Settings_PawnRightTip>
+  <UIRethemedColonistPortrait_Settings_PawnSize>Размер персонажи</UIRethemedColonistPortrait_Settings_PawnSize>
+  <UIRethemedColonistPortrait_Settings_PawnSizeTip>Сколько в портрете каждого колониста.</UIRethemedColonistPortrait_Settings_PawnSizeTip>
+  <UIRethemedColonistPortrait_Settings_PawnStanding>Вырываться</UIRethemedColonistPortrait_Settings_PawnStanding>
+  <UIRethemedColonistPortrait_Settings_PawnUp>Двигаться вертикально</UIRethemedColonistPortrait_Settings_PawnUp>
+  <UIRethemedColonistPortrait_Settings_PawnUpTip>Сдвинут колонистов вверх или вниз, спящие и мертвые будут двигаться отсюда.</UIRethemedColonistPortrait_Settings_PawnUpTip>
+  <UIRethemedColonistPortrait_Settings_Pixels>{0} пкс</UIRethemedColonistPortrait_Settings_Pixels>
+  <UIRethemedColonistPortrait_Settings_PortraitBackgroundTip>Что стоит за каждым колонистом, его цвета, узор и сила в настройках Core.</UIRethemedColonistPortrait_Settings_PortraitBackgroundTip>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_Moving>Движущаяся картина</UIRethemedColonistPortrait_Settings_PortraitBackground_Moving>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_MovingNote>Схема дрейфует.</UIRethemedColonistPortrait_Settings_PortraitBackground_MovingNote>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_Solid>Твердый цвет</UIRethemedColonistPortrait_Settings_PortraitBackground_Solid>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_SolidNote>Простое наполнение без шаблона.</UIRethemedColonistPortrait_Settings_PortraitBackground_SolidNote>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_Still>По-прежнему шаблон</UIRethemedColonistPortrait_Settings_PortraitBackground_Still>
+  <UIRethemedColonistPortrait_Settings_PortraitBackground_StillNote>Тот же самый рисунок, стоящий на месте.</UIRethemedColonistPortrait_Settings_PortraitBackground_StillNote>
+  <UIRethemedColonistPortrait_Settings_PortraitHeight>Портретная высота</UIRethemedColonistPortrait_Settings_PortraitHeight>
+  <UIRethemedColonistPortrait_Settings_PortraitHeightTip>Как высок каждый портрет, персонажа и квадраты растут вместе с ним.</UIRethemedColonistPortrait_Settings_PortraitHeightTip>
+  <UIRethemedColonistPortrait_Settings_PortraitSize>Портретный размер</UIRethemedColonistPortrait_Settings_PortraitSize>
+  <UIRethemedColonistPortrait_Settings_PortraitSizeTip>Какими большими могут быть портреты, когда все не вписываются.</UIRethemedColonistPortrait_Settings_PortraitSizeTip>
+  <UIRethemedColonistPortrait_Settings_PortraitWidth>Ширина портрета</UIRethemedColonistPortrait_Settings_PortraitWidth>
+  <UIRethemedColonistPortrait_Settings_PortraitWidthTip>Насколько широк каждый портрет. Под 100% узче квадрата игры.</UIRethemedColonistPortrait_Settings_PortraitWidthTip>
+  <UIRethemedColonistPortrait_Settings_Portraits>На портретах</UIRethemedColonistPortrait_Settings_Portraits>
+  <UIRethemedColonistPortrait_Settings_PortraitsSummary>{0} {1} показанный</UIRethemedColonistPortrait_Settings_PortraitsSummary>
+  <UIRethemedColonistPortrait_Settings_RenameTitleColour>Цвет заголовка при переименовании</UIRethemedColonistPortrait_Settings_RenameTitleColour>
+  <UIRethemedColonistPortrait_Settings_RenameTitleColourTip>Добавляет цветовое колесо в заголовок в окне переименования игры. С помощью полезных знаков он заменяет там цвета полезных знаков. Изменения вступают в силу после перезапуска.</UIRethemedColonistPortrait_Settings_RenameTitleColourTip>
+  <UIRethemedColonistPortrait_Settings_ResetFrames>Сброс кадров</UIRethemedColonistPortrait_Settings_ResetFrames>
+  <UIRethemedColonistPortrait_Settings_ResetFramesConfirm>Сбросьте рамки?</UIRethemedColonistPortrait_Settings_ResetFramesConfirm>
+  <UIRethemedColonistPortrait_Settings_ResetFramesTip>Положите фреймы обратно, когда они придут.</UIRethemedColonistPortrait_Settings_ResetFramesTip>
+  <UIRethemedColonistPortrait_Settings_ResetLayout>Сброс макета</UIRethemedColonistPortrait_Settings_ResetLayout>
+  <UIRethemedColonistPortrait_Settings_ResetLayoutConfirm>Сбросили планировку?</UIRethemedColonistPortrait_Settings_ResetLayoutConfirm>
+  <UIRethemedColonistPortrait_Settings_ResetLayoutTip>Верните макет обратно, как только он появится.</UIRethemedColonistPortrait_Settings_ResetLayoutTip>
+  <UIRethemedColonistPortrait_Settings_ResetPawn>Сброс персонажи</UIRethemedColonistPortrait_Settings_ResetPawn>
+  <UIRethemedColonistPortrait_Settings_ResetPawnConfirm>Сбросить персонажу?</UIRethemedColonistPortrait_Settings_ResetPawnConfirm>
+  <UIRethemedColonistPortrait_Settings_ResetPawnTip>Верните персонажу, когда она придет.</UIRethemedColonistPortrait_Settings_ResetPawnTip>
+  <UIRethemedColonistPortrait_Settings_ResetWeapons>Сброс оружия</UIRethemedColonistPortrait_Settings_ResetWeapons>
+  <UIRethemedColonistPortrait_Settings_ResetWeaponsConfirm>Сброс оружия?</UIRethemedColonistPortrait_Settings_ResetWeaponsConfirm>
+  <UIRethemedColonistPortrait_Settings_ResetWeaponsTip>Верните оружие, когда оно придет.</UIRethemedColonistPortrait_Settings_ResetWeaponsTip>
+  <UIRethemedColonistPortrait_Settings_RestLine>Линия отдыха</UIRethemedColonistPortrait_Settings_RestLine>
+  <UIRethemedColonistPortrait_Settings_RestLineTip>Покоится как линия на портрете.</UIRethemedColonistPortrait_Settings_RestLineTip>
+  <UIRethemedColonistPortrait_Settings_RowAlign>Выравнивание рядов</UIRethemedColonistPortrait_Settings_RowAlign>
+  <UIRethemedColonistPortrait_Settings_RowAlignTip>Где портреты сидят в ряд, который не полон.</UIRethemedColonistPortrait_Settings_RowAlignTip>
+  <UIRethemedColonistPortrait_Settings_Seconds>{0} с</UIRethemedColonistPortrait_Settings_Seconds>
+  <UIRethemedColonistPortrait_Settings_SelectionWidth>Ширина линии</UIRethemedColonistPortrait_Settings_SelectionWidth>
+  <UIRethemedColonistPortrait_Settings_SelectionWidthTip>Как толсты контуры выбранного колониста, его цвет в настройках Core.</UIRethemedColonistPortrait_Settings_SelectionWidthTip>
+  <UIRethemedColonistPortrait_Settings_ShowOnHover>Спрятаться, пока не зависнет</UIRethemedColonistPortrait_Settings_ShowOnHover>
+  <UIRethemedColonistPortrait_Settings_ShowOnHoverTip>Скрывает бар, пока мышь не переступит через него. Предупреждение, указывающее на колониста, тоже поднимает его.</UIRethemedColonistPortrait_Settings_ShowOnHoverTip>
+  <UIRethemedColonistPortrait_Settings_SizeDifference>Разница в размерах</UIRethemedColonistPortrait_Settings_SizeDifference>
+  <UIRethemedColonistPortrait_Settings_SizeDifferenceTip>Влияние размера тела из мода {0} на рост поселенцев на портретах. При 0 % рост одинаковый.</UIRethemedColonistPortrait_Settings_SizeDifferenceTip>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOut>За верхом</UIRethemedColonistPortrait_Settings_SleepBreakOut>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutBottom>Пройдя дно</UIRethemedColonistPortrait_Settings_SleepBreakOutBottom>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutBottomTip>Пусть ноги спящего показывают ниже портрета.</UIRethemedColonistPortrait_Settings_SleepBreakOutBottomTip>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutSides>В стороне от сторон</UIRethemedColonistPortrait_Settings_SleepBreakOutSides>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutSidesTip>Пусть спящий пролетает мимо портретных сторон.</UIRethemedColonistPortrait_Settings_SleepBreakOutSidesTip>
+  <UIRethemedColonistPortrait_Settings_SleepBreakOutTip>Пусть над портретом возвышается голова спящего колониста, а сбитые всегда остаются внутри.</UIRethemedColonistPortrait_Settings_SleepBreakOutTip>
+  <UIRethemedColonistPortrait_Settings_SleepRight>Двигайся вбок</UIRethemedColonistPortrait_Settings_SleepRight>
+  <UIRethemedColonistPortrait_Settings_SleepRightTip>Спите и сбитые колонисты налево или направо.</UIRethemedColonistPortrait_Settings_SleepRightTip>
+  <UIRethemedColonistPortrait_Settings_SortByTip>Как колонисты упорядочены в каждой группе. Перетаскивание только переупорядочено на Ручной.</UIRethemedColonistPortrait_Settings_SortByTip>
+  <UIRethemedColonistPortrait_Settings_SortBy_Manual>Вручную</UIRethemedColonistPortrait_Settings_SortBy_Manual>
+  <UIRethemedColonistPortrait_Settings_Spacing>Пространство через</UIRethemedColonistPortrait_Settings_Spacing>
+  <UIRethemedColonistPortrait_Settings_SpacingDown>Уходить</UIRethemedColonistPortrait_Settings_SpacingDown>
+  <UIRethemedColonistPortrait_Settings_SpacingDownTip>Комната под каждым рядом для имен. Имя всегда подходит.</UIRethemedColonistPortrait_Settings_SpacingDownTip>
+  <UIRethemedColonistPortrait_Settings_SpacingTip>Комната между портретами рядом, боковые квадраты не трогают.</UIRethemedColonistPortrait_Settings_SpacingTip>
+  <UIRethemedColonistPortrait_Settings_SquareAlign>Выравнивание группы</UIRethemedColonistPortrait_Settings_SquareAlign>
+  <UIRethemedColonistPortrait_Settings_SquareAlignTip>Где каждый квадрат и его название сидят на своем месте.</UIRethemedColonistPortrait_Settings_SquareAlignTip>
+  <UIRethemedColonistPortrait_Settings_SquareGap>Комната между квадратами</UIRethemedColonistPortrait_Settings_SquareGap>
+  <UIRethemedColonistPortrait_Settings_SquareGapTip>Комната между групповыми площадями, так что имена не толпятся.</UIRethemedColonistPortrait_Settings_SquareGapTip>
+  <UIRethemedColonistPortrait_Settings_SquareNames>Квадратные имена</UIRethemedColonistPortrait_Settings_SquareNames>
+  <UIRethemedColonistPortrait_Settings_SquareNamesAlignTip>Где имя каждой группы находится в коробке.</UIRethemedColonistPortrait_Settings_SquareNamesAlignTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesBox>Названия ящиков</UIRethemedColonistPortrait_Settings_SquareNamesBox>
+  <UIRethemedColonistPortrait_Settings_SquareNamesBoxTip>На коробке каждое имя, а имена получают тень.</UIRethemedColonistPortrait_Settings_SquareNamesBoxTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesCompact>Компактный</UIRethemedColonistPortrait_Settings_SquareNamesCompact>
+  <UIRethemedColonistPortrait_Settings_SquareNamesCompactTip>Держите квадраты близко и сокращайте длинные имена.</UIRethemedColonistPortrait_Settings_SquareNamesCompactTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesOutside>Под рамочкой</UIRethemedColonistPortrait_Settings_SquareNamesOutside>
+  <UIRethemedColonistPortrait_Settings_SquareNamesOutsideTip>Имена ставят под кадр, так как имя колониста находится под их портретом.</UIRethemedColonistPortrait_Settings_SquareNamesOutsideTip>
+  <UIRethemedColonistPortrait_Settings_SquareNamesTip>На ней изображены названия каждой группы и подсчитаны ее квадраты.</UIRethemedColonistPortrait_Settings_SquareNamesTip>
+  <UIRethemedColonistPortrait_Settings_SquareSets>Собственные рамки</UIRethemedColonistPortrait_Settings_SquareSets>
+  <UIRethemedColonistPortrait_Settings_SquareSetsPanel>В одном кадре</UIRethemedColonistPortrait_Settings_SquareSetsPanel>
+  <UIRethemedColonistPortrait_Settings_SquareSetsPanelTip>Содержит рамы квадратов в одной панели.</UIRethemedColonistPortrait_Settings_SquareSetsPanelTip>
+  <UIRethemedColonistPortrait_Settings_SquareSetsTip>Каждый квадрат имеет рамку в цвете своей группы.</UIRethemedColonistPortrait_Settings_SquareSetsTip>
+  <UIRethemedColonistPortrait_Settings_SquaresOneRow>На одной линии</UIRethemedColonistPortrait_Settings_SquaresOneRow>
+  <UIRethemedColonistPortrait_Settings_SquaresOneRowTip>Держите каждый квадрат на одной линии.</UIRethemedColonistPortrait_Settings_SquaresOneRowTip>
+  <UIRethemedColonistPortrait_Settings_ThemedBar>Тематический колонистский бар</UIRethemedColonistPortrait_Settings_ThemedBar>
+  <UIRethemedColonistPortrait_Settings_ThemedBarTip>Заменяет колонистский бар тематическим.</UIRethemedColonistPortrait_Settings_ThemedBarTip>
+  <UIRethemedColonistPortrait_Settings_TitleBold>Смелые титулы</UIRethemedColonistPortrait_Settings_TitleBold>
+  <UIRethemedColonistPortrait_Settings_TitleBoldTip>На каждой из них название выделено жирным шрифтом.</UIRethemedColonistPortrait_Settings_TitleBoldTip>
+  <UIRethemedColonistPortrait_Settings_Titles>Заголовки</UIRethemedColonistPortrait_Settings_Titles>
+  <UIRethemedColonistPortrait_Settings_TitlesTip>Нажмите на колониста, чтобы раскрасить его.</UIRethemedColonistPortrait_Settings_TitlesTip>
+  <UIRethemedColonistPortrait_Settings_View>Видишь?</UIRethemedColonistPortrait_Settings_View>
+  <UIRethemedColonistPortrait_Settings_ViewTip>Как бар сидит на экране</UIRethemedColonistPortrait_Settings_ViewTip>
+  <UIRethemedColonistPortrait_Settings_View_Classic>Классика</UIRethemedColonistPortrait_Settings_View_Classic>
+  <UIRethemedColonistPortrait_Settings_View_ClassicNote>Округлые кадры плавают чуть ниже верхней части экрана.</UIRethemedColonistPortrait_Settings_View_ClassicNote>
+  <UIRethemedColonistPortrait_Settings_View_Sleek>Бледный</UIRethemedColonistPortrait_Settings_View_Sleek>
+  <UIRethemedColonistPortrait_Settings_View_SleekNote>Рамки висят с верхней части экрана.</UIRethemedColonistPortrait_Settings_View_SleekNote>
+  <UIRethemedColonistPortrait_Settings_WeaponScaleTip>Какое оружие. 100% - это размер игры.</UIRethemedColonistPortrait_Settings_WeaponScaleTip>
+  <UIRethemedColonistPortrait_Settings_WeaponSidearms>И оружие тоже</UIRethemedColonistPortrait_Settings_WeaponSidearms>
+  <UIRethemedColonistPortrait_Settings_WeaponSidearmsTip>Показывает оружие, а также оружие в руке.</UIRethemedColonistPortrait_Settings_WeaponSidearmsTip>
+  <UIRethemedColonistPortrait_Settings_WeaponUtility>Полезные предметы тоже</UIRethemedColonistPortrait_Settings_WeaponUtility>
+  <UIRethemedColonistPortrait_Settings_WeaponUtilityTip>Показывает полезные предметы, такие как щитовые пояса после оружия.</UIRethemedColonistPortrait_Settings_WeaponUtilityTip>
+  <UIRethemedColonistPortrait_Settings_Weapons>Оружие</UIRethemedColonistPortrait_Settings_Weapons>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace>Где?</UIRethemedColonistPortrait_Settings_WeaponsPlace>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlaceTip>Куда идет оружие.</UIRethemedColonistPortrait_Settings_WeaponsPlaceTip>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_Across>Через ногу</UIRethemedColonistPortrait_Settings_WeaponsPlace_Across>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_AcrossNote>В коробке над ногой портрета можно отрезать длинное оружие.</UIRethemedColonistPortrait_Settings_WeaponsPlace_AcrossNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderName>Под именем</UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderName>
+  <UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderNameNote>Как показывает игровой бар.</UIRethemedColonistPortrait_Settings_WeaponsPlace_UnderNameNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow>Показать оружие</UIRethemedColonistPortrait_Settings_WeaponsShow>
+  <UIRethemedColonistPortrait_Settings_WeaponsShowTip>Пока вы не выберете, он будет следовать варианту игры.</UIRethemedColonistPortrait_Settings_WeaponsShowTip>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_Always>Всегда</UIRethemedColonistPortrait_Settings_WeaponsShow_Always>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_AlwaysNote>Оружие всегда показывает.</UIRethemedColonistPortrait_Settings_WeaponsShow_AlwaysNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_Never>Никогда</UIRethemedColonistPortrait_Settings_WeaponsShow_Never>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_NeverNote>Никакого шоу оружия.</UIRethemedColonistPortrait_Settings_WeaponsShow_NeverNote>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDrafted>Пока проект</UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDrafted>
+  <UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDraftedNote>Оружие показывается во время подготовки.</UIRethemedColonistPortrait_Settings_WeaponsShow_WhileDraftedNote>
+  <UIRethemedColonistPortrait_Settings_WrapFirst>Строки перед сокращением</UIRethemedColonistPortrait_Settings_WrapFirst>
+  <UIRethemedColonistPortrait_Settings_WrapFirstTip>Начинается новый ряд, прежде чем портреты сжимаются.</UIRethemedColonistPortrait_Settings_WrapFirstTip>
+  <UIRethemedColonistPortrait_ShowColonistTip>Посадил колониста обратно в бар.</UIRethemedColonistPortrait_ShowColonistTip>
+  <UIRethemedColonistPortrait_ShowEverything>Показать все</UIRethemedColonistPortrait_ShowEverything>
+  <UIRethemedColonistPortrait_ShowGroupTip>Вернет эту группу обратно в бар.</UIRethemedColonistPortrait_ShowGroupTip>
+  <UIRethemedColonistPortrait_TagOnly>Отметины портретов</UIRethemedColonistPortrait_TagOnly>
+  <UIRethemedColonistPortrait_ThemeColour>Тематический цвет</UIRethemedColonistPortrait_ThemeColour>
+  <UIRethemedColonistPortrait_ThemeColourTip>Вернемся к цвету темы в этом ряду, он следует за тем, как выглядит ядро.</UIRethemedColonistPortrait_ThemeColourTip>
+  <UIRethemedColonistPortrait_Tip_Actions>Нажмите правой кнопкой мыши для групп и т. д. Держите правый клик и перетащите, чтобы двигаться.</UIRethemedColonistPortrait_Tip_Actions>
+  <UIRethemedColonistPortrait_Tip_Caravan_Click>Все в этом караване, нажмите, чтобы перейти к нему.</UIRethemedColonistPortrait_Tip_Caravan_Click>
+  <UIRethemedColonistPortrait_Tip_Caravan_DoubleClick>Все в этом караване, нажмите дважды, чтобы перейти к нему.</UIRethemedColonistPortrait_Tip_Caravan_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_Caravan_Never>Все в этом караване, нажмите правее.</UIRethemedColonistPortrait_Tip_Caravan_Never>
+  <UIRethemedColonistPortrait_Tip_EmptyMap_Click>Никто на баре не здесь. Нажмите, чтобы пойти туда. Нажмите правой кнопкой мыши.</UIRethemedColonistPortrait_Tip_EmptyMap_Click>
+  <UIRethemedColonistPortrait_Tip_EmptyMap_Here>Никто на баре не здесь.</UIRethemedColonistPortrait_Tip_EmptyMap_Here>
+  <UIRethemedColonistPortrait_Tip_FoldClicks>Нажмите {0} раз быстро, чтобы сложить или открыть его.</UIRethemedColonistPortrait_Tip_FoldClicks>
+  <UIRethemedColonistPortrait_Tip_FoldedAway>Группа свёрнута в значок. Поселенцев: {0}. Нажмите, чтобы развернуть. ПКМ — приказы и другие действия.</UIRethemedColonistPortrait_Tip_FoldedAway>
+  <UIRethemedColonistPortrait_Tip_GoThere_Click>Всем без группы, нажмите, чтобы пойти туда, нажмите, чтобы переместить их, нажмите правой кнопкой мыши для заказов и многого другого.</UIRethemedColonistPortrait_Tip_GoThere_Click>
+  <UIRethemedColonistPortrait_Tip_GoThere_DoubleClick>Всем без группы, дважды кликните, чтобы пойти туда, перетащите их, нажмите правой кнопкой мыши для заказов и многого другого.</UIRethemedColonistPortrait_Tip_GoThere_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_GoThere_Never>Всем без группы, перетаскивать их, правильно нажимать на заказы и многое другое.</UIRethemedColonistPortrait_Tip_GoThere_Never>
+  <UIRethemedColonistPortrait_Tip_Group_Click>Нажмите, чтобы выбрать их. Перетащите группу. Нажмите правой кнопкой мыши для заказов и многого другого.</UIRethemedColonistPortrait_Tip_Group_Click>
+  <UIRethemedColonistPortrait_Tip_Group_DoubleClick>Дважды щелкните, чтобы выбрать их. Перетащите группу. Правильно щелкните для заказов и многого другого.</UIRethemedColonistPortrait_Tip_Group_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_Group_Never>Перетащите группу, нажмите правой кнопкой мыши, чтобы получить заказы и многое другое.</UIRethemedColonistPortrait_Tip_Group_Never>
+  <UIRethemedColonistPortrait_Tip_HiddenText>Группы и колонисты покинули бар. Нажмите, чтобы вернуть один.</UIRethemedColonistPortrait_Tip_HiddenText>
+  <UIRethemedColonistPortrait_Tip_SelectGroup>Выбрать всех в группе «{0}»</UIRethemedColonistPortrait_Tip_SelectGroup>
+  <UIRethemedColonistPortrait_Tip_SelectGroupText>Нажмите, чтобы выбрать всех в группе на этой карте. Никто не идет к ним. Сдвиг клика добавляет их к выбору. Правильный клик для заказов и многое другое.</UIRethemedColonistPortrait_Tip_SelectGroupText>
+  <UIRethemedColonistPortrait_Tip_SelectHere_Click>Все здесь без группы. Нажмите, чтобы выбрать их. Перетащите, чтобы переместить их. Нажмите правой кнопкой мыши для заказов и многого другого.</UIRethemedColonistPortrait_Tip_SelectHere_Click>
+  <UIRethemedColonistPortrait_Tip_SelectHere_DoubleClick>Все здесь без группы. Двойной клик, чтобы выбрать их. Перетащите, чтобы переместить их. Правильный клик для заказов и многое другое.</UIRethemedColonistPortrait_Tip_SelectHere_DoubleClick>
+  <UIRethemedColonistPortrait_Tip_SelectHere_Never>Всем здесь без группы, перетащите их, нажмите на кнопку для заказа и еще раз.</UIRethemedColonistPortrait_Tip_SelectHere_Never>
+  <UIRethemedColonistPortrait_Tip_Tag>В этой группе. Нажмите на его квадрат в стороне бара, чтобы выбрать их.</UIRethemedColonistPortrait_Tip_Tag>
+  <UIRethemedColonistPortrait_TitleColour>Цвет заголовка</UIRethemedColonistPortrait_TitleColour>
+  <UIRethemedColonistPortrait_TitleColourDefaultTip>Вернемся к обычному цвету названия.</UIRethemedColonistPortrait_TitleColourDefaultTip>
+  <UIRethemedColonistPortrait_TitleColourNeedsTitles>Нужны заголовки в настройках бара.</UIRethemedColonistPortrait_TitleColourNeedsTitles>
+  <UIRethemedColonistPortrait_TitleColourTip>Окрашивает название под своим именем, и остается все, что написано в названии.</UIRethemedColonistPortrait_TitleColourTip>
+  <UIRethemedColonistPortrait_UndraftAll>Всем снять</UIRethemedColonistPortrait_UndraftAll>
+  <UIRethemedColonistPortrait_Unfold>Свернуть</UIRethemedColonistPortrait_Unfold>
+  <UIRethemedColonistPortrait_UsefulMarks_TitleOverMap>Заголовок над картой</UIRethemedColonistPortrait_UsefulMarks_TitleOverMap>
+  <UIRethemedColonistPortrait_UsefulMarks_TitleOverMapTip>На карте изображено название Полезных знаков над колонистом в цвете названия.</UIRethemedColonistPortrait_UsefulMarks_TitleOverMapTip>
+</LanguageData>

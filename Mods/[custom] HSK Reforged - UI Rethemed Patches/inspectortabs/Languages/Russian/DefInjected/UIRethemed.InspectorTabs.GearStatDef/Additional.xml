@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Stat_Melee.description>Повреждение в секунду в ближнем бою, считая, как часто этот колонист бьет.</UIRethemedInspectorTabs_Stat_Melee.description>
+  <UIRethemedInspectorTabs_Stat_Melee.label>ближний бой</UIRethemedInspectorTabs_Stat_Melee.label>
+  <UIRethemedInspectorTabs_Stat_Range.description>Сколько плиток может выпустить оснащённое оружие.</UIRethemedInspectorTabs_Stat_Range.description>
+  <UIRethemedInspectorTabs_Stat_Range.label>дальность</UIRethemedInspectorTabs_Stat_Range.label>
+  <UIRethemedInspectorTabs_Stat_Ranged.description>Повреждение в секунду, если каждый выстрел попадает, от повреждения оружия, лопается, прицеливается и охлаждается. Точность и расстояние не учитываются.</UIRethemedInspectorTabs_Stat_Ranged.description>
+  <UIRethemedInspectorTabs_Stat_Ranged.label>дальний бой</UIRethemedInspectorTabs_Stat_Ranged.label>
+</LanguageData>

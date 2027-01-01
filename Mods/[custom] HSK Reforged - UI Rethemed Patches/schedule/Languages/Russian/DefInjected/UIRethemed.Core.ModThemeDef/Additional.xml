@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedSchedule_Theme.colors.0.description>Линия через бар дня и ночи и вниз каждый колонист часов в то время, которое это.</UIRethemedSchedule_Theme.colors.0.description>
+  <UIRethemedSchedule_Theme.colors.0.group>Время суток</UIRethemedSchedule_Theme.colors.0.group>
+  <UIRethemedSchedule_Theme.colors.0.label>Время пришло</UIRethemedSchedule_Theme.colors.0.label>
+  <UIRethemedSchedule_Theme.colors.1.description>Бар дня и ночи, в течение часов солнце садится.</UIRethemedSchedule_Theme.colors.1.description>
+  <UIRethemedSchedule_Theme.colors.1.group>Время суток</UIRethemedSchedule_Theme.colors.1.group>
+  <UIRethemedSchedule_Theme.colors.1.label>ночь</UIRethemedSchedule_Theme.colors.1.label>
+  <UIRethemedSchedule_Theme.colors.10.description>Часы, которые продлится полярное сияние, в баре дня и ночи.</UIRethemedSchedule_Theme.colors.10.description>
+  <UIRethemedSchedule_Theme.colors.10.group>На карте</UIRethemedSchedule_Theme.colors.10.group>
+  <UIRethemedSchedule_Theme.colors.10.label>сияние</UIRethemedSchedule_Theme.colors.10.label>
+  <UIRethemedSchedule_Theme.colors.2.description>Бар дня и ночи, когда солнце встает и садится.</UIRethemedSchedule_Theme.colors.2.description>
+  <UIRethemedSchedule_Theme.colors.2.group>Время суток</UIRethemedSchedule_Theme.colors.2.group>
+  <UIRethemedSchedule_Theme.colors.2.label>сумерки</UIRethemedSchedule_Theme.colors.2.label>
+  <UIRethemedSchedule_Theme.colors.3.description>Бар дня и ночи, в течение часов полного дневного света.</UIRethemedSchedule_Theme.colors.3.description>
+  <UIRethemedSchedule_Theme.colors.3.group>Время суток</UIRethemedSchedule_Theme.colors.3.group>
+  <UIRethemedSchedule_Theme.colors.3.label>день</UIRethemedSchedule_Theme.colors.3.label>
+  <UIRethemedSchedule_Theme.colors.4.description>Часы, в которые будет длиться солнечная вспышка, в баре дня и ночи.</UIRethemedSchedule_Theme.colors.4.description>
+  <UIRethemedSchedule_Theme.colors.4.group>На карте</UIRethemedSchedule_Theme.colors.4.group>
+  <UIRethemedSchedule_Theme.colors.4.label>Солнечная вспышка</UIRethemedSchedule_Theme.colors.4.label>
+  <UIRethemedSchedule_Theme.colors.5.description>Часы затмения или неестественной темноты будут длиться в течение дня и ночи.</UIRethemedSchedule_Theme.colors.5.description>
+  <UIRethemedSchedule_Theme.colors.5.group>На карте</UIRethemedSchedule_Theme.colors.5.group>
+  <UIRethemedSchedule_Theme.colors.5.label>затмение</UIRethemedSchedule_Theme.colors.5.label>
+  <UIRethemedSchedule_Theme.colors.6.description>Часы токсичных осадков или вредной дымки будут длиться в течение дня и ночи.</UIRethemedSchedule_Theme.colors.6.description>
+  <UIRethemedSchedule_Theme.colors.6.group>На карте</UIRethemedSchedule_Theme.colors.6.group>
+  <UIRethemedSchedule_Theme.colors.6.label>токсичные осадки</UIRethemedSchedule_Theme.colors.6.label>
+  <UIRethemedSchedule_Theme.colors.7.description>Часы вулканической зимы будут длиться в баре дня и ночи.</UIRethemedSchedule_Theme.colors.7.description>
+  <UIRethemedSchedule_Theme.colors.7.group>На карте</UIRethemedSchedule_Theme.colors.7.group>
+  <UIRethemedSchedule_Theme.colors.7.label>Вулканическая зима</UIRethemedSchedule_Theme.colors.7.label>
+  <UIRethemedSchedule_Theme.colors.8.description>Кнопка Удалить на шаблоне: красный, независимо от темы, так как он не может быть отменен.</UIRethemedSchedule_Theme.colors.8.description>
+  <UIRethemedSchedule_Theme.colors.8.group>Кнопки</UIRethemedSchedule_Theme.colors.8.group>
+  <UIRethemedSchedule_Theme.colors.8.label>удалять</UIRethemedSchedule_Theme.colors.8.label>
+  <UIRethemedSchedule_Theme.colors.9.description>Кнопка сброса на шаблоне, который поставляется с модом: желтый, независимо от темы, поскольку он возвращает то, что вы изменили.</UIRethemedSchedule_Theme.colors.9.description>
+  <UIRethemedSchedule_Theme.colors.9.group>Кнопки</UIRethemedSchedule_Theme.colors.9.group>
+  <UIRethemedSchedule_Theme.colors.9.label>сброс</UIRethemedSchedule_Theme.colors.9.label>
+  <UIRethemedSchedule_Theme.description>Таблица Расписание: ее титульная планка, ее деятельность и часы и районы колонистов, а также цвета времени суток.</UIRethemedSchedule_Theme.description>
+  <UIRethemedSchedule_Theme.label>распорядок</UIRethemedSchedule_Theme.label>
+  <UIRethemedSchedule_Theme.patterns.0.description>Рисунок на таблице таблицы заголовков.</UIRethemedSchedule_Theme.patterns.0.description>
+  <UIRethemedSchedule_Theme.patterns.0.group>Узоры</UIRethemedSchedule_Theme.patterns.0.group>
+  <UIRethemedSchedule_Theme.patterns.0.label>Название бара</UIRethemedSchedule_Theme.patterns.0.label>
+  <UIRethemedSchedule_Theme.patterns.1.description>Узор на решетке заголовка окна шаблона и редактора шаблона. Иконка шаблона сидит в простом колодце, без единого.</UIRethemedSchedule_Theme.patterns.1.description>
+  <UIRethemedSchedule_Theme.patterns.1.group>Узоры</UIRethemedSchedule_Theme.patterns.1.group>
+  <UIRethemedSchedule_Theme.patterns.1.label>шаблоны</UIRethemedSchedule_Theme.patterns.1.label>
+  <UIRethemedSchedule_Theme.patterns.2.description>Рисунок за портретом каждого колониста в таблице.</UIRethemedSchedule_Theme.patterns.2.description>
+  <UIRethemedSchedule_Theme.patterns.2.group>Узоры</UIRethemedSchedule_Theme.patterns.2.group>
+  <UIRethemedSchedule_Theme.patterns.2.label>портреты</UIRethemedSchedule_Theme.patterns.2.label>
+</LanguageData>

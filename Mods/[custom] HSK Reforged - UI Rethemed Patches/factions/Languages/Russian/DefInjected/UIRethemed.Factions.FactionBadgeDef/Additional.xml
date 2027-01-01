@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedFactions_FactionStability_Fracturing.description>Стабильность этой фракции разрывается: она может развалиться.</UIRethemedFactions_FactionStability_Fracturing.description>
+  <UIRethemedFactions_FactionStability_Fracturing.label>раскол</UIRethemedFactions_FactionStability_Fracturing.label>
+  <UIRethemedFactions_Hegemony_AtWar.description>Гегемония воюет с вами.</UIRethemedFactions_Hegemony_AtWar.description>
+  <UIRethemedFactions_Hegemony_AtWar.label>на войне</UIRethemedFactions_Hegemony_AtWar.label>
+  <UIRethemedFactions_SimpleWarrants_Open.description>У этой фракции есть ордера, которые вы можете принять.</UIRethemedFactions_SimpleWarrants_Open.description>
+  <UIRethemedFactions_SimpleWarrants_Open.label>активные ордера</UIRethemedFactions_SimpleWarrants_Open.label>
+</LanguageData>

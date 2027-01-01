@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VehicleCargo.description>Что автомобиль перевозит против своей грузоподъемности.</VehicleCargo.description>
+  <VehicleCargo.label>груз</VehicleCargo.label>
+  <VehicleCrew.description>Кто на борту, на его сиденьях, в красном, пока у него нет команды, которую он должен переместить.</VehicleCrew.description>
+  <VehicleCrew.label>экипаж</VehicleCrew.label>
+  <VehicleCrew.warnText>У него нет команды, которую он должен переместить.</VehicleCrew.warnText>
+  <VehicleFuel.description>Топливо автомобиля или его заряд для электрического, против его бака.</VehicleFuel.description>
+  <VehicleFuel.label>топливо</VehicleFuel.label>
+  <VehicleHealth.description>Здоровье автомобиля по всем его компонентам.</VehicleHealth.description>
+  <VehicleHealth.label>здоровье</VehicleHealth.label>
+  <VehicleMass.description>Собственная масса автомобиля.</VehicleMass.description>
+  <VehicleMass.label>масса</VehicleMass.label>
+  <VehicleSpeed.description>Скорость движения автомобиля, в камерах секунда.</VehicleSpeed.description>
+  <VehicleSpeed.label>скорость</VehicleSpeed.label>
+  <VehicleStatus.description>Если двигатель автомобиля работает, красным, когда он не может двигаться.</VehicleStatus.description>
+  <VehicleStatus.label>статус</VehicleStatus.label>
+  <VehicleStatus.noText>Двигатель выключен</VehicleStatus.noText>
+  <VehicleStatus.warnText>Не могу двигаться</VehicleStatus.warnText>
+  <VehicleStatus.yesText>Двигатель на ходу</VehicleStatus.yesText>
+</LanguageData>

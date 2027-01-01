@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedIdeology_Theme.colors.0.description>Что стоит хорошо: построенное здание, удержанная реликвия, заполненная роль, ритуал, который проводится, взгляд, который носят там, где это разрешено, предписание, поднимающее настроение.</UIRethemedIdeology_Theme.colors.0.description>
+  <UIRethemedIdeology_Theme.colors.0.group>Состояние</UIRethemedIdeology_Theme.colors.0.group>
+  <UIRethemedIdeology_Theme.colors.0.label>как должно быть</UIRethemedIdeology_Theme.colors.0.label>
+  <UIRethemedIdeology_Theme.colors.1.description>Что нужно посмотреть: комната, которая не дотягивает до своего здания, реликвия где-то еще, роль, которую никто не держит, ритуал, который должен быть нигде, чтобы держать его, взгляд, который носят там, где это не разрешено.</UIRethemedIdeology_Theme.colors.1.description>
+  <UIRethemedIdeology_Theme.colors.1.group>Состояние</UIRethemedIdeology_Theme.colors.1.group>
+  <UIRethemedIdeology_Theme.colors.1.label>непродолжительный</UIRethemedIdeology_Theme.colors.1.label>
+  <UIRethemedIdeology_Theme.colors.2.description>Что пошло не так: ожидаемое и пропавшее здание, разрушенная реликвия, стильная вещь, которой нет ни у одной колонии, заповедь, снижающая настроение, что не может сделать роль.</UIRethemedIdeology_Theme.colors.2.description>
+  <UIRethemedIdeology_Theme.colors.2.group>Состояние</UIRethemedIdeology_Theme.colors.2.group>
+  <UIRethemedIdeology_Theme.colors.2.label>неправильно или отсутствует</UIRethemedIdeology_Theme.colors.2.label>
+  <UIRethemedIdeology_Theme.colors.3.description>Что тут использовать: ритуал, который можно провести, стилизованная вещь, которой обладает колония.</UIRethemedIdeology_Theme.colors.3.description>
+  <UIRethemedIdeology_Theme.colors.3.group>Состояние</UIRethemedIdeology_Theme.colors.3.group>
+  <UIRethemedIdeology_Theme.colors.3.label>готовый</UIRethemedIdeology_Theme.colors.3.label>
+  <UIRethemedIdeology_Theme.colors.4.description>Слова и иконы того, что стоит хорошо.</UIRethemedIdeology_Theme.colors.4.description>
+  <UIRethemedIdeology_Theme.colors.4.group>Состояние — текст</UIRethemedIdeology_Theme.colors.4.group>
+  <UIRethemedIdeology_Theme.colors.4.label>как должно быть</UIRethemedIdeology_Theme.colors.4.label>
+  <UIRethemedIdeology_Theme.colors.5.description>Слова и иконы того, что нужно смотреть.</UIRethemedIdeology_Theme.colors.5.description>
+  <UIRethemedIdeology_Theme.colors.5.group>Состояние — текст</UIRethemedIdeology_Theme.colors.5.group>
+  <UIRethemedIdeology_Theme.colors.5.label>непродолжительный</UIRethemedIdeology_Theme.colors.5.label>
+  <UIRethemedIdeology_Theme.colors.6.description>Слова и иконы того, что пошло не так.</UIRethemedIdeology_Theme.colors.6.description>
+  <UIRethemedIdeology_Theme.colors.6.group>Состояние — текст</UIRethemedIdeology_Theme.colors.6.group>
+  <UIRethemedIdeology_Theme.colors.6.label>неправильно или отсутствует</UIRethemedIdeology_Theme.colors.6.label>
+  <UIRethemedIdeology_Theme.colors.7.description>Слова и иконки того, что там используется.</UIRethemedIdeology_Theme.colors.7.description>
+  <UIRethemedIdeology_Theme.colors.7.group>Состояние — текст</UIRethemedIdeology_Theme.colors.7.group>
+  <UIRethemedIdeology_Theme.colors.7.label>готовый</UIRethemedIdeology_Theme.colors.7.label>
+  <UIRethemedIdeology_Theme.description>Закладка «Идеология» и окна «Идеолиджон» посвящены темам: их заголовки, панели, графики и карты, а также цвета того, как все обстоит.</UIRethemedIdeology_Theme.description>
+  <UIRethemedIdeology_Theme.label>идеология</UIRethemedIdeology_Theme.label>
+  <UIRethemedIdeology_Theme.patterns.0.description>На вкладке «Идеология» есть заголовок, на который рассчитывается, и заголовок окон, сборщиков и подтверждений.</UIRethemedIdeology_Theme.patterns.0.description>
+  <UIRethemedIdeology_Theme.patterns.0.group>Узоры</UIRethemedIdeology_Theme.patterns.0.group>
+  <UIRethemedIdeology_Theme.patterns.0.label>титульные батончики</UIRethemedIdeology_Theme.patterns.0.label>
+  <UIRethemedIdeology_Theme.patterns.1.description>Фон за графиком пузырьков каждой страницы.</UIRethemedIdeology_Theme.patterns.1.description>
+  <UIRethemedIdeology_Theme.patterns.1.group>Узоры</UIRethemedIdeology_Theme.patterns.1.group>
+  <UIRethemedIdeology_Theme.patterns.1.label>графики</UIRethemedIdeology_Theme.patterns.1.label>
+  <UIRethemedIdeology_Theme.patterns.2.description>В слотах сидят портреты колонистов: верующих, заключенных, носителя ролей, которые носят взгляд и которые принесли мем.</UIRethemedIdeology_Theme.patterns.2.description>
+  <UIRethemedIdeology_Theme.patterns.2.group>Узоры</UIRethemedIdeology_Theme.patterns.2.group>
+  <UIRethemedIdeology_Theme.patterns.2.label>портреты</UIRethemedIdeology_Theme.patterns.2.label>
+</LanguageData>

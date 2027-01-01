@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedPsycasts_Psycasts2ApplyTip>Узнает поставленные перки и тратит их очки.</UIRethemedPsycasts_Psycasts2ApplyTip>
+  <UIRethemedPsycasts_Psycasts2ButtonsHelp>Специализации открывают свои и светятся, пока точки ждут. Тип путешествия выбирает дорогу к следующему ярусу. По умолчанию фокус - это тот, который они используют, когда здание не устанавливает. Навыки сброса возвращают свои психкасты, а путь сброса отдает свой самый высокий ярус. Оба спрашивают сначала.</UIRethemedPsycasts_Psycasts2ButtonsHelp>
+  <UIRethemedPsycasts_Psycasts2ClearTip>Отключите все привилегии, ничего не будет потрачено.</UIRethemedPsycasts_Psycasts2ClearTip>
+  <UIRethemedPsycasts_Psycasts2DevEdit>Двигайся звездами</UIRethemedPsycasts_Psycasts2DevEdit>
+  <UIRethemedPsycasts_Psycasts2DevEditTip>Перетаскивайте звезды в новые места на созвездии.</UIRethemedPsycasts_Psycasts2DevEditTip>
+  <UIRethemedPsycasts_Psycasts2DevLog>Места для регистрации</UIRethemedPsycasts_Psycasts2DevLog>
+  <UIRethemedPsycasts_Psycasts2DevLogTip>Пишет, где каждая звезда сидит к бревну.</UIRethemedPsycasts_Psycasts2DevLogTip>
+  <UIRethemedPsycasts_Psycasts2DevPoints>Добавить 20 баллов</UIRethemedPsycasts_Psycasts2DevPoints>
+  <UIRethemedPsycasts_Psycasts2DevReset>Сброс перков</UIRethemedPsycasts_Psycasts2DevReset>
+  <UIRethemedPsycasts_Psycasts2DevResetTip>Возвращает все бонусы сразу, не спрашивая.</UIRethemedPsycasts_Psycasts2DevResetTip>
+  <UIRethemedPsycasts_Psycasts2MeditationHelp>Psycasts2 подсчитывает их медитацию здесь. Следующий уровень заполняется к следующему уровню психокастера. Паломничество и Трансцендентность заполняется к следующему уровню. Прошлое сегодня безопасное время, медитация рискует комой. Заведите бар для большего.</UIRethemedPsycasts_Psycasts2MeditationHelp>
+  <UIRethemedPsycasts_Psycasts2ResetTip>Возвращает все свои заслуги.</UIRethemedPsycasts_Psycasts2ResetTip>
+  <UIRethemedPsycasts_Psycasts2ResetView>Перезагрузить вид</UIRethemedPsycasts_Psycasts2ResetView>
+  <UIRethemedPsycasts_Psycasts2ResetViewTip>Вернемся к тому, где он открывается, к зуму, в котором он открывается.</UIRethemedPsycasts_Psycasts2ResetViewTip>
+  <UIRethemedPsycasts_Psycasts2SpecPoints>{0} баллы</UIRethemedPsycasts_Psycasts2SpecPoints>
+  <UIRethemedPsycasts_Psycasts2SpecPointsTip>Специализированные точки тратятся на созвездие. Постановочные звезды тратят их один раз.</UIRethemedPsycasts_Psycasts2SpecPointsTip>
+  <UIRethemedPsycasts_Psycasts2SpecTitle>Специализация {0}</UIRethemedPsycasts_Psycasts2SpecTitle>
+  <UIRethemedPsycasts_Psycasts2StatusApotheosis>Выбран еще один путь апофеоза</UIRethemedPsycasts_Psycasts2StatusApotheosis>
+  <UIRethemedPsycasts_Psycasts2StatusExclusive>Еще один из его наборов выбран</UIRethemedPsycasts_Psycasts2StatusExclusive>
+  <UIRethemedPsycasts_Psycasts2StatusOwned>Изучено</UIRethemedPsycasts_Psycasts2StatusOwned>
+  <UIRethemedPsycasts_Psycasts2StatusPoints>Недостаточно точек</UIRethemedPsycasts_Psycasts2StatusPoints>
+  <UIRethemedPsycasts_Psycasts2StatusPrereqs>Недоступно</UIRethemedPsycasts_Psycasts2StatusPrereqs>
+  <UIRethemedPsycasts_Psycasts2StatusStaged>Запланировано</UIRethemedPsycasts_Psycasts2StatusStaged>
+  <UIRethemedPsycasts_Psycasts2ZoomIn>Приблизить</UIRethemedPsycasts_Psycasts2ZoomIn>
+  <UIRethemedPsycasts_Psycasts2ZoomOut>Отдалить</UIRethemedPsycasts_Psycasts2ZoomOut>
+</LanguageData>

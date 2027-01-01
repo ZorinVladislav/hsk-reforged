@@ -1,0 +1,342 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedIdeology_Abilities>Способности</UIRethemedIdeology_Abilities>
+  <UIRethemedIdeology_AbilityNobody>Никто не выполняет роль</UIRethemedIdeology_AbilityNobody>
+  <UIRethemedIdeology_AbilityReady>Готов.</UIRethemedIdeology_AbilityReady>
+  <UIRethemedIdeology_AbilityWaiting>Готовы к {0}.</UIRethemedIdeology_AbilityWaiting>
+  <UIRethemedIdeology_Add_ColonyCount>В колонии: {0}</UIRethemedIdeology_Add_ColonyCount>
+  <UIRethemedIdeology_Add_InColony>В колонии</UIRethemedIdeology_Add_InColony>
+  <UIRethemedIdeology_Add_OtherAnimals>Другие животные</UIRethemedIdeology_Add_OtherAnimals>
+  <UIRethemedIdeology_Add_OtherApparel>Прочая одежда</UIRethemedIdeology_Add_OtherApparel>
+  <UIRethemedIdeology_Alike>{0} из {1} одинаково</UIRethemedIdeology_Alike>
+  <UIRethemedIdeology_AllowedCount>{0} разрешенный</UIRethemedIdeology_AllowedCount>
+  <UIRethemedIdeology_AllowedHeading>Допускается</UIRethemedIdeology_AllowedHeading>
+  <UIRethemedIdeology_Anytime>В любое время</UIRethemedIdeology_Anytime>
+  <UIRethemedIdeology_AnytimeTip>Его можно проводить всякий раз, когда вы выбираете.</UIRethemedIdeology_AnytimeTip>
+  <UIRethemedIdeology_AppearanceHint>Выберите волосы, татуировки или стиль, чтобы увидеть все, что он позволяет, что носится и что построено.</UIRethemedIdeology_AppearanceHint>
+  <UIRethemedIdeology_AppearanceHubTip>Как выглядят его последователи и как они строят. Выберите волосы, татуировки или стиль, чтобы увидеть все, что он позволяет.</UIRethemedIdeology_AppearanceHubTip>
+  <UIRethemedIdeology_Assign>Назначить...</UIRethemedIdeology_Assign>
+  <UIRethemedIdeology_AssignTip>Посмотрите, кто может взять на себя эту роль, и начните ритуал смены роли для них.</UIRethemedIdeology_AssignTip>
+  <UIRethemedIdeology_AtRisk>Рисковать</UIRethemedIdeology_AtRisk>
+  <UIRethemedIdeology_AtRiskTip>{0} может вскоре сменить идеолигию, когда убеждённость упадёт до нуля.</UIRethemedIdeology_AtRiskTip>
+  <UIRethemedIdeology_BackTo>Вернуться к {0}</UIRethemedIdeology_BackTo>
+  <UIRethemedIdeology_BelieverCount>Верующих: {0}</UIRethemedIdeology_BelieverCount>
+  <UIRethemedIdeology_BelieversHubTip>Нажмите, чтобы увидеть, чьи черты подходят ему, кто преобразуется и его следующий день.</UIRethemedIdeology_BelieversHubTip>
+  <UIRethemedIdeology_BuildingsTip>Здания его верующие ожидают в колонии, как только их хватит. Зеленый построен, желтый построен в комнате, которая не хватает, красный ожидается и отсутствует.</UIRethemedIdeology_BuildingsTip>
+  <UIRethemedIdeology_Built>Построенный</UIRethemedIdeology_Built>
+  <UIRethemedIdeology_BuiltOf>{0} {1} построенный</UIRethemedIdeology_BuiltOf>
+  <UIRethemedIdeology_BuiltOn>Построенный на</UIRethemedIdeology_BuiltOn>
+  <UIRethemedIdeology_BuiltTip>Он построен в комнате, которая соответствует тому, что здесь указано.</UIRethemedIdeology_BuiltTip>
+  <UIRethemedIdeology_CanHold>Может держать</UIRethemedIdeology_CanHold>
+  <UIRethemedIdeology_CanTake>Можете взять</UIRethemedIdeology_CanTake>
+  <UIRethemedIdeology_CannotTake>Не могу принять это</UIRethemedIdeology_CannotTake>
+  <UIRethemedIdeology_CardClick>Нажмите, чтобы увидеть их сбоку.</UIRethemedIdeology_CardClick>
+  <UIRethemedIdeology_Card_Ability>Способность</UIRethemedIdeology_Card_Ability>
+  <UIRethemedIdeology_Card_Meme>Мем</UIRethemedIdeology_Card_Meme>
+  <UIRethemedIdeology_CarriedBy>Перевозится {0}</UIRethemedIdeology_CarriedBy>
+  <UIRethemedIdeology_CertaintyTip>Определенность: {0}\nВосстанавливается {1} в день, с настроением.</UIRethemedIdeology_CertaintyTip>
+  <UIRethemedIdeology_ChosenFreely>Свободно избранный</UIRethemedIdeology_ChosenFreely>
+  <UIRethemedIdeology_ChosenFreelyTip>Ни один из мемов не требует и не исключает.</UIRethemedIdeology_ChosenFreelyTip>
+  <UIRethemedIdeology_Clashes>Черты, которые сталкиваются</UIRethemedIdeology_Clashes>
+  <UIRethemedIdeology_Comings>Присоединился и ушел</UIRethemedIdeology_Comings>
+  <UIRethemedIdeology_CompareShown>На шоу</UIRethemedIdeology_CompareShown>
+  <UIRethemedIdeology_CompareWith>Сравнить с</UIRethemedIdeology_CompareWith>
+  <UIRethemedIdeology_CompareWithTip>Нажмите, чтобы выбрать другой идеологию.</UIRethemedIdeology_CompareWithTip>
+  <UIRethemedIdeology_Converting>Быть преобразованным в него</UIRethemedIdeology_Converting>
+  <UIRethemedIdeology_ConvertingTip>{0} превращается из {1} в {2}. Бар — их определенность в {1}.</UIRethemedIdeology_ConvertingTip>
+  <UIRethemedIdeology_Dated>Датированный</UIRethemedIdeology_Dated>
+  <UIRethemedIdeology_DatedTip>Каждый год он выпадает на одну и ту же дату.</UIRethemedIdeology_DatedTip>
+  <UIRethemedIdeology_DevShowAllTip>Также показаны скрытые фракции и заповеди.</UIRethemedIdeology_DevShowAllTip>
+  <UIRethemedIdeology_DevTip>Редактор игры для того, что показывает эта страница. Изменения относятся к идеологии сразу.</UIRethemedIdeology_DevTip>
+  <UIRethemedIdeology_Dev_AddBuilding>Добавить здание...</UIRethemedIdeology_Dev_AddBuilding>
+  <UIRethemedIdeology_Dev_AddBuildingTip>Добавляет любое здание, которое он просит, как это делает редактор игры.</UIRethemedIdeology_Dev_AddBuildingTip>
+  <UIRethemedIdeology_Dev_AddOther>Добавьте оружие, животное...</UIRethemedIdeology_Dev_AddOther>
+  <UIRethemedIdeology_Dev_AddOtherTip>Добавляет благородное или презираемое оружие, почитаемое животное, предпочтительный ксенотип или желанную одежду.</UIRethemedIdeology_Dev_AddOtherTip>
+  <UIRethemedIdeology_Dev_AddPrecept>Добавить предписание...</UIRethemedIdeology_Dev_AddPrecept>
+  <UIRethemedIdeology_Dev_AddPreceptTip>Добавляет любые правила, как это делает редактор игры.</UIRethemedIdeology_Dev_AddPreceptTip>
+  <UIRethemedIdeology_Dev_AddRelic>Добавить реликвию...</UIRethemedIdeology_Dev_AddRelic>
+  <UIRethemedIdeology_Dev_AddRelicTip>Добавляет реликвию, как это делает редактор игры.</UIRethemedIdeology_Dev_AddRelicTip>
+  <UIRethemedIdeology_Dev_AddRitual>Добавить ритуал...</UIRethemedIdeology_Dev_AddRitual>
+  <UIRethemedIdeology_Dev_AddRitualTip>Добавляет любой ритуал, как это делает редактор игры.</UIRethemedIdeology_Dev_AddRitualTip>
+  <UIRethemedIdeology_Dev_AddRole>Добавить роль...</UIRethemedIdeology_Dev_AddRole>
+  <UIRethemedIdeology_Dev_AddRoleTip>Добавляет любую роль, как это делает редактор игры.</UIRethemedIdeology_Dev_AddRoleTip>
+  <UIRethemedIdeology_Dev_AddStyle>Добавить стиль...</UIRethemedIdeology_Dev_AddStyle>
+  <UIRethemedIdeology_Dev_AddStyleTip>Добавляет стиль к тому, что он строит, до трех фиксированных.</UIRethemedIdeology_Dev_AddStyleTip>
+  <UIRethemedIdeology_Dev_ChangeMeme>Измените мем...</UIRethemedIdeology_Dev_ChangeMeme>
+  <UIRethemedIdeology_Dev_ChangeMemeTip>Открывает игру Meme picker, чтобы поменяться {0} или другими подобными.</UIRethemedIdeology_Dev_ChangeMemeTip>
+  <UIRethemedIdeology_Dev_ChangeTo>Перемены в</UIRethemedIdeology_Dev_ChangeTo>
+  <UIRethemedIdeology_Dev_Culture>Культура...</UIRethemedIdeology_Dev_Culture>
+  <UIRethemedIdeology_Dev_CultureTip>Меняет свою культуру, которая переворачивает свои стили, своих богов и свое описание.</UIRethemedIdeology_Dev_CultureTip>
+  <UIRethemedIdeology_Dev_Description>Описание...</UIRethemedIdeology_Dev_Description>
+  <UIRethemedIdeology_Dev_DescriptionTip>Открывает окно, чтобы написать свое повествование.</UIRethemedIdeology_Dev_DescriptionTip>
+  <UIRethemedIdeology_Dev_EditPicked>Редакция выбрала...</UIRethemedIdeology_Dev_EditPicked>
+  <UIRethemedIdeology_Dev_EditPickedTip>Что предлагает редактор игры для {0}: собственные правки, регенерация или то, что может занять его место, и удаление его.</UIRethemedIdeology_Dev_EditPickedTip>
+  <UIRethemedIdeology_Dev_EditSection>Редактировать</UIRethemedIdeology_Dev_EditSection>
+  <UIRethemedIdeology_Dev_EditStyleTip>Удалите {0} или поменяйте его на другой стиль.</UIRethemedIdeology_Dev_EditStyleTip>
+  <UIRethemedIdeology_Dev_FillPoints>Заполнить развитие</UIRethemedIdeology_Dev_FillPoints>
+  <UIRethemedIdeology_Dev_FillPointsTip>Это дает ему те точки развития, которые ему нужно реформировать сейчас.</UIRethemedIdeology_Dev_FillPointsTip>
+  <UIRethemedIdeology_Dev_Memes>Мемы...</UIRethemedIdeology_Dev_Memes>
+  <UIRethemedIdeology_Dev_MemesTip>Открывает набор мемов игры, чтобы добавить или удалить мемы.</UIRethemedIdeology_Dev_MemesTip>
+  <UIRethemedIdeology_Dev_Randomize>Рандомизировать предписания</UIRethemedIdeology_Dev_Randomize>
+  <UIRethemedIdeology_Dev_RandomizeTip>Пересчитывает все предписания из своих мемов.</UIRethemedIdeology_Dev_RandomizeTip>
+  <UIRethemedIdeology_Dev_Reform>Реформа сейчас</UIRethemedIdeology_Dev_Reform>
+  <UIRethemedIdeology_Dev_ReformTip>Открывает окно реформ игры, независимо от того, что в ней происходит. Завершение реформы снова начинает их с нуля.</UIRethemedIdeology_Dev_ReformTip>
+  <UIRethemedIdeology_Dev_SinglePrecept>Одно предписание...</UIRethemedIdeology_Dev_SinglePrecept>
+  <UIRethemedIdeology_Dev_SinglePreceptTip>Убирает все предписания и оставляет только одно выбранное.</UIRethemedIdeology_Dev_SinglePreceptTip>
+  <UIRethemedIdeology_Dev_Structure>Структура...</UIRethemedIdeology_Dev_Structure>
+  <UIRethemedIdeology_Dev_StructureTip>Открывает игру-пикер для своей структуры мема.</UIRethemedIdeology_Dev_StructureTip>
+  <UIRethemedIdeology_Dev_StyleItemsTip>Открывает окно стиля игры с возможностью редактирования каждого стиля, как это делает его редактор.</UIRethemedIdeology_Dev_StyleItemsTip>
+  <UIRethemedIdeology_Dev_Symbols>Имя и символ...</UIRethemedIdeology_Dev_Symbols>
+  <UIRethemedIdeology_Dev_SymbolsTip>Открывает окно для своих имен, символов и цветов.</UIRethemedIdeology_Dev_SymbolsTip>
+  <UIRethemedIdeology_Dev_TestDescriptions>Описание испытаний</UIRethemedIdeology_Dev_TestDescriptions>
+  <UIRethemedIdeology_Dev_TestDescriptionsTip>Записывает в журнал сто сгенерированных описаний, оставляя последнее на месте.</UIRethemedIdeology_Dev_TestDescriptionsTip>
+  <UIRethemedIdeology_Dev_TestNames>Тестовые названия...</UIRethemedIdeology_Dev_TestNames>
+  <UIRethemedIdeology_Dev_TestNamesTip>В журнале записано двести генерируемых имен, идеолигиона или одного из его предписаний.</UIRethemedIdeology_Dev_TestNamesTip>
+  <UIRethemedIdeology_DoesntFitTip>{0} запрещает такой облик. Персонажи могут захотеть изменить внешность.</UIRethemedIdeology_DoesntFitTip>
+  <UIRethemedIdeology_Dominance>Стиль вокруг них</UIRethemedIdeology_Dominance>
+  <UIRethemedIdeology_Dressed>Одетый</UIRethemedIdeology_Dressed>
+  <UIRethemedIdeology_Edit>Редактировать</UIRethemedIdeology_Edit>
+  <UIRethemedIdeology_EditTip>Что предлагает редактор игры для того, что показывает эта страница. Выберите что-нибудь на странице, чтобы изменить это.</UIRethemedIdeology_EditTip>
+  <UIRethemedIdeology_Edit_AddGodTip>Добавляет нового бога, до тех пор, пока он не станет таким, как может быть.</UIRethemedIdeology_Edit_AddGodTip>
+  <UIRethemedIdeology_Edit_AddStyle>Добавить стиль</UIRethemedIdeology_Edit_AddStyle>
+  <UIRethemedIdeology_Edit_AddTip>Открыть список доступных для добавления объектов «{0}».</UIRethemedIdeology_Edit_AddTip>
+  <UIRethemedIdeology_Edit_CantRemove>Это нельзя удалить.</UIRethemedIdeology_Edit_CantRemove>
+  <UIRethemedIdeology_Edit_Change>Перемены...</UIRethemedIdeology_Edit_Change>
+  <UIRethemedIdeology_Edit_ChangeMemes>Меняйте мемы</UIRethemedIdeology_Edit_ChangeMemes>
+  <UIRethemedIdeology_Edit_ChangeTip>Что предлагает редактор игры для {0}: собственные правки, регенерация или то, что может занять его место, и удаление.</UIRethemedIdeology_Edit_ChangeTip>
+  <UIRethemedIdeology_Edit_Fold>Нажмите, чтобы удалить этот раздел.</UIRethemedIdeology_Edit_Fold>
+  <UIRethemedIdeology_Edit_GodTip>Удалить божество {0}, создать заново, изменить имя или сферу покровительства.</UIRethemedIdeology_Edit_GodTip>
+  <UIRethemedIdeology_Edit_LockStory>Описание замка</UIRethemedIdeology_Edit_LockStory>
+  <UIRethemedIdeology_Edit_NameTip>Нажмите, чтобы изменить его имя, прилагательное, имя участников, ритуальную комнату, символ и цвет.</UIRethemedIdeology_Edit_NameTip>
+  <UIRethemedIdeology_Edit_Others>Оружие, животные и одежда</UIRethemedIdeology_Edit_Others>
+  <UIRethemedIdeology_Edit_RandomizeGodsTip>Создает новый набор богов, переименовывает заповеди и переписывает описание, чтобы соответствовать.</UIRethemedIdeology_Edit_RandomizeGodsTip>
+  <UIRethemedIdeology_Edit_RandomizePreceptsTip>Пересмотрев все предписания из своих мемов, он сначала спрашивает, как только что-то изменилось вручную.</UIRethemedIdeology_Edit_RandomizePreceptsTip>
+  <UIRethemedIdeology_Edit_RemoveTip>Убирает {0}.</UIRethemedIdeology_Edit_RemoveTip>
+  <UIRethemedIdeology_Edit_Unfold>Нажмите, чтобы открыть этот раздел.</UIRethemedIdeology_Edit_Unfold>
+  <UIRethemedIdeology_Event>Событие</UIRethemedIdeology_Event>
+  <UIRethemedIdeology_EventTip>Что-то происходит, что-то приводит к этому.</UIRethemedIdeology_EventTip>
+  <UIRethemedIdeology_ExpiresIn>{0} левый</UIRethemedIdeology_ExpiresIn>
+  <UIRethemedIdeology_FactionClick>Нажмите, чтобы открыть вкладку «Фракции».</UIRethemedIdeology_FactionClick>
+  <UIRethemedIdeology_FactionMainShort>Главная Идеолигион</UIRethemedIdeology_FactionMainShort>
+  <UIRethemedIdeology_FactionMinor>Некоторые из этих групп следуют этой идеологии.</UIRethemedIdeology_FactionMinor>
+  <UIRethemedIdeology_FactionMinorShort>Некоторые следуют за</UIRethemedIdeology_FactionMinorShort>
+  <UIRethemedIdeology_FactionPrimary>Это главный идеолог фракции.</UIRethemedIdeology_FactionPrimary>
+  <UIRethemedIdeology_Falling>Падает</UIRethemedIdeology_Falling>
+  <UIRethemedIdeology_FallingTip>У {0} убеждённость ниже, чем вчера.</UIRethemedIdeology_FallingTip>
+  <UIRethemedIdeology_Filter_Colony>Колония</UIRethemedIdeology_Filter_Colony>
+  <UIRethemedIdeology_Filter_ColonyTip>Идеологию преследует кто-то из вашей колонии.</UIRethemedIdeology_Filter_ColonyTip>
+  <UIRethemedIdeology_Filter_FactionTip>Главные и второстепенные идеологии вашей фракции.</UIRethemedIdeology_Filter_FactionTip>
+  <UIRethemedIdeology_Filter_Others>Другие</UIRethemedIdeology_Filter_Others>
+  <UIRethemedIdeology_Filter_OthersTip>Идеолигионы, не имеющие никакого отношения к вашей колонии.</UIRethemedIdeology_Filter_OthersTip>
+  <UIRethemedIdeology_FitsTip>{0} позволяет это сделать.</UIRethemedIdeology_FitsTip>
+  <UIRethemedIdeology_Fluid>Развитие</UIRethemedIdeology_Fluid>
+  <UIRethemedIdeology_FluidConversionTip>Каждый человек, обращенный в эту идеологию, получает точку развития.</UIRethemedIdeology_FluidConversionTip>
+  <UIRethemedIdeology_FluidPoints>Точки развития: {0}</UIRethemedIdeology_FluidPoints>
+  <UIRethemedIdeology_FluidQuestTip>Завершение этого квеста приносит очки развития.</UIRethemedIdeology_FluidQuestTip>
+  <UIRethemedIdeology_FluidRitualTip>Проведение этого ритуала приносит очки развития: чем больше, тем лучше.</UIRethemedIdeology_FluidRitualTip>
+  <UIRethemedIdeology_Has>Есть.</UIRethemedIdeology_Has>
+  <UIRethemedIdeology_HasNot>-</UIRethemedIdeology_HasNot>
+  <UIRethemedIdeology_HeldOf>{0} {1} удерживается</UIRethemedIdeology_HeldOf>
+  <UIRethemedIdeology_History>Верующие в День Победы</UIRethemedIdeology_History>
+  <UIRethemedIdeology_HistoryEmpty>Счет начинается со следующего часа игры и заполняется за один день.</UIRethemedIdeology_HistoryEmpty>
+  <UIRethemedIdeology_Holders>Подготовлено</UIRethemedIdeology_Holders>
+  <UIRethemedIdeology_HubTip>Нажмите, чтобы увидеть идеолигию в стороне.</UIRethemedIdeology_HubTip>
+  <UIRethemedIdeology_InColony>Предметов этого стиля в колонии, включая снаряжение поселенцев: {0}.</UIRethemedIdeology_InColony>
+  <UIRethemedIdeology_Joined>{0} присоединилась</UIRethemedIdeology_Joined>
+  <UIRethemedIdeology_JumpHint>Нажмите, чтобы перейти к одному.</UIRethemedIdeology_JumpHint>
+  <UIRethemedIdeology_KindTip>{0} следуйте за ним, {1} в среднем.</UIRethemedIdeology_KindTip>
+  <UIRethemedIdeology_Kind_Colonist>Колонист</UIRethemedIdeology_Kind_Colonist>
+  <UIRethemedIdeology_Kind_Prisoner>Заключенный</UIRethemedIdeology_Kind_Prisoner>
+  <UIRethemedIdeology_Kind_Slave>Раб</UIRethemedIdeology_Kind_Slave>
+  <UIRethemedIdeology_LastHeld>Последний раз {0} назад</UIRethemedIdeology_LastHeld>
+  <UIRethemedIdeology_LeaderPrimary>Только ваш главный идеолог может иметь вашего лидера.</UIRethemedIdeology_LeaderPrimary>
+  <UIRethemedIdeology_Left>{0} левый</UIRethemedIdeology_Left>
+  <UIRethemedIdeology_LookChange>Хочу новый взгляд</UIRethemedIdeology_LookChange>
+  <UIRethemedIdeology_LookNow>Как это выглядит сейчас</UIRethemedIdeology_LookNow>
+  <UIRethemedIdeology_Looks_GenderTip>Нажмите, чтобы изменить, кто его носит: мужчины и женщины, мужчины или женщины.</UIRethemedIdeology_Looks_GenderTip>
+  <UIRethemedIdeology_Looks_ResetConfirm>Положите все прически, бороду и татуировку назад, как они были, когда это окно открылось?</UIRethemedIdeology_Looks_ResetConfirm>
+  <UIRethemedIdeology_Looks_Tip>Как часто верующие носят его. Установите его под ним, от никогда (крест) и редкого (1) до частого (5). Перетащите, чтобы установить несколько.</UIRethemedIdeology_Looks_Tip>
+  <UIRethemedIdeology_Memes_Picked>Выбрано: {0}</UIRethemedIdeology_Memes_Picked>
+  <UIRethemedIdeology_ModName>UI Rethemed — Идеология</UIRethemedIdeology_ModName>
+  <UIRethemedIdeology_MoodRow>Настроение: {0}. Затронуто: {1}</UIRethemedIdeology_MoodRow>
+  <UIRethemedIdeology_Moods>Влияние на настроение</UIRethemedIdeology_Moods>
+  <UIRethemedIdeology_MoreLooksTip>Нажмите, чтобы увидеть все, что надето здесь сбоку.</UIRethemedIdeology_MoreLooksTip>
+  <UIRethemedIdeology_MoreThingsTip>Выберите стиль, чтобы увидеть их все.</UIRethemedIdeology_MoreThingsTip>
+  <UIRethemedIdeology_NeverHeld>Не продержалось</UIRethemedIdeology_NeverHeld>
+  <UIRethemedIdeology_NewGame_ClassicShort>Классический RimWorld без идеолигий.</UIRethemedIdeology_NewGame_ClassicShort>
+  <UIRethemedIdeology_NewGame_DeleteConfirm>Удалить «{0}»? Все связанные настройки будут потеряны. Фракция вернётся к другой идеолигии.</UIRethemedIdeology_NewGame_DeleteConfirm>
+  <UIRethemedIdeology_NewGame_FixedShort>Сделайте один и установите каждую деталь.</UIRethemedIdeology_NewGame_FixedShort>
+  <UIRethemedIdeology_NewGame_FluidShort>Начните с простого и развивайте его с течением времени.</UIRethemedIdeology_NewGame_FluidShort>
+  <UIRethemedIdeology_NewGame_LoadOverTip>Загрузите вместо {0} сохраненный идеолидж для каждой фракции, которая следует за ним.</UIRethemedIdeology_NewGame_LoadOverTip>
+  <UIRethemedIdeology_NewGame_LoadShort>Используйте один сохраненный в другой игре.</UIRethemedIdeology_NewGame_LoadShort>
+  <UIRethemedIdeology_NewGame_LoadTip>Начните с идеолигиона, который вы сохранили в другой игре.</UIRethemedIdeology_NewGame_LoadTip>
+  <UIRethemedIdeology_NewGame_Presets>Предустановленные идеолигионы</UIRethemedIdeology_NewGame_Presets>
+  <UIRethemedIdeology_NewGame_RandomizeConfirm>Создать «{0}» заново со случайными мемами? Все изменения будут потеряны.</UIRethemedIdeology_NewGame_RandomizeConfirm>
+  <UIRethemedIdeology_NewGame_RandomizeTip>Пересмотрев все об идеологии на шоу, его мемы включены.</UIRethemedIdeology_NewGame_RandomizeTip>
+  <UIRethemedIdeology_NewGame_Start>Как начать</UIRethemedIdeology_NewGame_Start>
+  <UIRethemedIdeology_NewLook>Новый взгляд</UIRethemedIdeology_NewLook>
+  <UIRethemedIdeology_NewLookTip>{0} хочет изменить внешность согласно своей идеолигии и воспользуется стилистическим столиком.</UIRethemedIdeology_NewLookTip>
+  <UIRethemedIdeology_NextDate>Далее в {0}, в {1}</UIRethemedIdeology_NextDate>
+  <UIRethemedIdeology_NoBelievers>В колонии никто не исповедует «{0}».</UIRethemedIdeology_NoBelievers>
+  <UIRethemedIdeology_NoDifferences>Эти двое во всем согласны.</UIRethemedIdeology_NoDifferences>
+  <UIRethemedIdeology_NoIdeo>Идеологий не существует.</UIRethemedIdeology_NoIdeo>
+  <UIRethemedIdeology_NoMoods>Ни одно предписание не меняет сейчас ничьего настроения.</UIRethemedIdeology_NoMoods>
+  <UIRethemedIdeology_NoPlaces>В этом идеолигионе нет ни зданий, ни реликвий.</UIRethemedIdeology_NoPlaces>
+  <UIRethemedIdeology_NoRituals>У этого идеолигиона нет ритуалов.</UIRethemedIdeology_NoRituals>
+  <UIRethemedIdeology_NoRoleRitual>Этот идеолидж не имеет ритуала смены ролей.</UIRethemedIdeology_NoRoleRitual>
+  <UIRethemedIdeology_NoRoles>У этой идеологии нет ролей.</UIRethemedIdeology_NoRoles>
+  <UIRethemedIdeology_NoTarget>Нет места для этого</UIRethemedIdeology_NoTarget>
+  <UIRethemedIdeology_NobodyMinds>Никто не думает о том, как все выглядит сейчас.</UIRethemedIdeology_NobodyMinds>
+  <UIRethemedIdeology_NobodyWears>Это позволяет, хотя никто здесь не носит его.</UIRethemedIdeology_NobodyWears>
+  <UIRethemedIdeology_NoneAllowed>Это не позволяет.</UIRethemedIdeology_NoneAllowed>
+  <UIRethemedIdeology_NoneInColonyTip>Ни один в колонии в таком стиле, на ее картах или в ее народе.</UIRethemedIdeology_NoneInColonyTip>
+  <UIRethemedIdeology_NotBuilt>Не построено</UIRethemedIdeology_NotBuilt>
+  <UIRethemedIdeology_NotBuiltDue>Ваши колонисты ожидают этого здесь.</UIRethemedIdeology_NotBuiltDue>
+  <UIRethemedIdeology_NotBuiltYet>Ваши колонисты этого пока не ожидают.</UIRethemedIdeology_NotBuiltYet>
+  <UIRethemedIdeology_NotDressedFor>Не одет для этого</UIRethemedIdeology_NotDressedFor>
+  <UIRethemedIdeology_NothingDue>Сейчас ничего не работает и не должно быть.</UIRethemedIdeology_NothingDue>
+  <UIRethemedIdeology_NothingToCompare>Нет другого идеолигиона, с которым можно было бы сравниться.</UIRethemedIdeology_NothingToCompare>
+  <UIRethemedIdeology_Now>Теперь</UIRethemedIdeology_Now>
+  <UIRethemedIdeology_NowHolds>Теперь {0}</UIRethemedIdeology_NowHolds>
+  <UIRethemedIdeology_OnYourMaps>На ваших картах</UIRethemedIdeology_OnYourMaps>
+  <UIRethemedIdeology_OnlyDifferences>Только различия</UIRethemedIdeology_OnlyDifferences>
+  <UIRethemedIdeology_OnlyDifferencesTip>Оставьте в стороне то, о чем оба согласны.</UIRethemedIdeology_OnlyDifferencesTip>
+  <UIRethemedIdeology_OpenSettingsTip>Открывает эти настройки на карте окна, где установлена ширина вкладки.</UIRethemedIdeology_OpenSettingsTip>
+  <UIRethemedIdeology_OpenStyles>Откройте полный список</UIRethemedIdeology_OpenStyles>
+  <UIRethemedIdeology_OpenStylesTip>Открывается окно игры каждого стиля, и как часто его последователи выбирают каждый из них.</UIRethemedIdeology_OpenStylesTip>
+  <UIRethemedIdeology_OutThere>Где-то в мире</UIRethemedIdeology_OutThere>
+  <UIRethemedIdeology_Page_Appearance>Внешний вид</UIRethemedIdeology_Page_Appearance>
+  <UIRethemedIdeology_Page_Believers>Верующие</UIRethemedIdeology_Page_Believers>
+  <UIRethemedIdeology_Page_Compare>Сравнивать</UIRethemedIdeology_Page_Compare>
+  <UIRethemedIdeology_Page_Places>Здания и реликвии</UIRethemedIdeology_Page_Places>
+  <UIRethemedIdeology_Page_Precepts>Предписания</UIRethemedIdeology_Page_Precepts>
+  <UIRethemedIdeology_Page_Rituals>Ритуалы</UIRethemedIdeology_Page_Rituals>
+  <UIRethemedIdeology_Page_Roles>Роли</UIRethemedIdeology_Page_Roles>
+  <UIRethemedIdeology_Penalty>Повторить штрафной штраф</UIRethemedIdeology_Penalty>
+  <UIRethemedIdeology_PenaltyTip>Продолжение снова, его качество {0}. Это исчезает в течение следующего {1}.</UIRethemedIdeology_PenaltyTip>
+  <UIRethemedIdeology_PerDay>Восстанавливается {0} в день</UIRethemedIdeology_PerDay>
+  <UIRethemedIdeology_PickHint>Нажмите на пузырь, чтобы увидеть его здесь.</UIRethemedIdeology_PickHint>
+  <UIRethemedIdeology_Picker_CantPick>Не может быть выбран</UIRethemedIdeology_Picker_CantPick>
+  <UIRethemedIdeology_Picker_FoldAllTip>Каждый раздел складывается в его заголовке.</UIRethemedIdeology_Picker_FoldAllTip>
+  <UIRethemedIdeology_Picker_HideCantPick>Только выбор</UIRethemedIdeology_Picker_HideCantPick>
+  <UIRethemedIdeology_Picker_HideCantPickTip>Скрывает выбор, который не может быть выбран, в каждом пикаре.</UIRethemedIdeology_Picker_HideCantPickTip>
+  <UIRethemedIdeology_Picker_OpenAllTip>Открывает каждый раздел.</UIRethemedIdeology_Picker_OpenAllTip>
+  <UIRethemedIdeology_Picker_ShowCantPickTip>Показывает выбор, который нельзя выбрать снова.</UIRethemedIdeology_Picker_ShowCantPickTip>
+  <UIRethemedIdeology_PlaceCount>Мест: {0}</UIRethemedIdeology_PlaceCount>
+  <UIRethemedIdeology_PlacesAttention>Нужно смотреть, чтобы</UIRethemedIdeology_PlacesAttention>
+  <UIRethemedIdeology_PlacesHint>Выберите здание или реликвию, чтобы увидеть, где оно стоит на каждой из ваших карт, что нужно его комнате, и отправиться к нему.</UIRethemedIdeology_PlacesHint>
+  <UIRethemedIdeology_PlacesHubTip>Здания, которые он просит, и реликвии, которые он держит священными, выберите одно, чтобы увидеть, где оно стоит.</UIRethemedIdeology_PlacesHubTip>
+  <UIRethemedIdeology_PlacesInOrder>Все построено, и каждая реликвия хранится.</UIRethemedIdeology_PlacesInOrder>
+  <UIRethemedIdeology_PreceptCount>{0} предписания</UIRethemedIdeology_PreceptCount>
+  <UIRethemedIdeology_PreceptsHubTip>Нажмите, чтобы увидеть, как заповеди меняют настроение.</UIRethemedIdeology_PreceptsHubTip>
+  <UIRethemedIdeology_Ready>Теперь можно провести</UIRethemedIdeology_Ready>
+  <UIRethemedIdeology_Record>Как это прошло</UIRethemedIdeology_Record>
+  <UIRethemedIdeology_RecordTip>Качество {0}, {1} назад.</UIRethemedIdeology_RecordTip>
+  <UIRethemedIdeology_Reform>Реформа</UIRethemedIdeology_Reform>
+  <UIRethemedIdeology_ReformReady>Есть достаточно точек развития, чтобы реформировать эту идеологию.</UIRethemedIdeology_ReformReady>
+  <UIRethemedIdeology_ReformWaiting>{0} Необходимо больше точек развития.</UIRethemedIdeology_ReformWaiting>
+  <UIRethemedIdeology_Reform_AddMeme>Добавить или удалить</UIRethemedIdeology_Reform_AddMeme>
+  <UIRethemedIdeology_Reform_ChangeStructure>Структура изменений</UIRethemedIdeology_Reform_ChangeStructure>
+  <UIRethemedIdeology_Reform_Changed>Изменился</UIRethemedIdeology_Reform_Changed>
+  <UIRethemedIdeology_Reform_OneChange>Одно изменение за реформу</UIRethemedIdeology_Reform_OneChange>
+  <UIRethemedIdeology_Reform_RandomizeConfirm>Перечислите имя, символ, культуру, богов, заповеди и описание? Все изменения, сделанные на этих страницах, будут потеряны.</UIRethemedIdeology_Reform_RandomizeConfirm>
+  <UIRethemedIdeology_Reform_RandomizeTip>Пересмотр названия, символа, культуры, богов, заповедей и описания реформированного идеолигиона.</UIRethemedIdeology_Reform_RandomizeTip>
+  <UIRethemedIdeology_Reform_ResetConfirm>Положите структуру, мемы и стили обратно такими, какими они были? Изменения, которые вы здесь сделали, будут потеряны.</UIRethemedIdeology_Reform_ResetConfirm>
+  <UIRethemedIdeology_Reformed>Реформированные {0} раз</UIRethemedIdeology_Reformed>
+  <UIRethemedIdeology_RelatedPrecepts>Связанные предписания</UIRethemedIdeology_RelatedPrecepts>
+  <UIRethemedIdeology_RelicDestroyed>Уничтоженный</UIRethemedIdeology_RelicDestroyed>
+  <UIRethemedIdeology_RelicDestroyedTip>Эта реликвия была уничтожена.</UIRethemedIdeology_RelicDestroyedTip>
+  <UIRethemedIdeology_RelicHeld>КРАТКИЙ</UIRethemedIdeology_RelicHeld>
+  <UIRethemedIdeology_RelicHeldTip>У вашей колонии есть эта реликвия.</UIRethemedIdeology_RelicHeldTip>
+  <UIRethemedIdeology_RelicLost>В другом месте</UIRethemedIdeology_RelicLost>
+  <UIRethemedIdeology_RelicLostTip>Эта реликвия существует, но в вашей колонии ее нет.</UIRethemedIdeology_RelicLostTip>
+  <UIRethemedIdeology_RelicUnfound>Не найдено</UIRethemedIdeology_RelicUnfound>
+  <UIRethemedIdeology_RelicUnfoundTip>Эта реликвия еще не найдена.</UIRethemedIdeology_RelicUnfoundTip>
+  <UIRethemedIdeology_RelicsTip>Зеленый находится в вашей колонии, желтый где-то еще, красный разрушен, а серый еще не появился.</UIRethemedIdeology_RelicsTip>
+  <UIRethemedIdeology_RemoveFrom>Держит эту роль: нажмите, чтобы удалить их из него</UIRethemedIdeology_RemoveFrom>
+  <UIRethemedIdeology_RitualCount>Ритуалов: {0}</UIRethemedIdeology_RitualCount>
+  <UIRethemedIdeology_Ritual_Chances>Шансы</UIRethemedIdeology_Ritual_Chances>
+  <UIRethemedIdeology_Ritual_Development>Пункты развития</UIRethemedIdeology_Ritual_Development>
+  <UIRethemedIdeology_Ritual_Outcome>Итоги</UIRethemedIdeology_Ritual_Outcome>
+  <UIRethemedIdeology_Ritual_Participants>Участники</UIRethemedIdeology_Ritual_Participants>
+  <UIRethemedIdeology_RitualsHint>Нажмите на ритуал, чтобы увидеть его здесь.</UIRethemedIdeology_RitualsHint>
+  <UIRethemedIdeology_RitualsRootTip>Нажмите, чтобы увидеть, что работает и что можно провести сейчас.</UIRethemedIdeology_RitualsRootTip>
+  <UIRethemedIdeology_RoleCount>Ролей: {0}</UIRethemedIdeology_RoleCount>
+  <UIRethemedIdeology_RoleEmpty>Пустой</UIRethemedIdeology_RoleEmpty>
+  <UIRethemedIdeology_RoleEmptyTip>Никто не выполняет эту роль, и она активна.</UIRethemedIdeology_RoleEmptyTip>
+  <UIRethemedIdeology_RoleFilled>{0} назначенный</UIRethemedIdeology_RoleFilled>
+  <UIRethemedIdeology_RoleInactive>Потребности {0} больше</UIRethemedIdeology_RoleInactive>
+  <UIRethemedIdeology_RoomLacking>Комната не хватает</UIRethemedIdeology_RoomLacking>
+  <UIRethemedIdeology_RoomLackingTip>Он построен, но его комната не соответствует тому, что здесь указано.</UIRethemedIdeology_RoomLackingTip>
+  <UIRethemedIdeology_RoomNeeds>Что нужно вашей комнате</UIRethemedIdeology_RoomNeeds>
+  <UIRethemedIdeology_Running>Бежать сейчас</UIRethemedIdeology_Running>
+  <UIRethemedIdeology_SaveTip>Сохранить {0} в файл, использовать в другой игре.</UIRethemedIdeology_SaveTip>
+  <UIRethemedIdeology_Settings_IdeoWindows>Тематические окна идеолигиона</UIRethemedIdeology_Settings_IdeoWindows>
+  <UIRethemedIdeology_Settings_IdeoWindowsTip>Покажите окно реформ, мем и сборщики структуры, имена и символы, повествование, начало или отмена ритуала, вкладку, открытую через другое окно, загрузку и сохранение и страницы идеологии новой игры в теме.</UIRethemedIdeology_Settings_IdeoWindowsTip>
+  <UIRethemedIdeology_Settings_IdeologyTab>Тематическая вкладка Идеология</UIRethemedIdeology_Settings_IdeologyTab>
+  <UIRethemedIdeology_Settings_IdeologyTabTip>Покажите вкладку "Идеология" в теме. Выключите ее для игры.</UIRethemedIdeology_Settings_IdeologyTabTip>
+  <UIRethemedIdeology_Settings_ListColumn>Список идеолигий</UIRethemedIdeology_Settings_ListColumn>
+  <UIRethemedIdeology_Settings_ListView>Список вместо пузырей</UIRethemedIdeology_Settings_ListView>
+  <UIRethemedIdeology_Settings_ListViewTip>График каждой страницы показывается как список, а не пузырьки: идеолидж в верхней части, затем карта для каждого пузыря вокруг него с тем, что свисает с него в строках внизу. Нажмите на карту или ряд, чтобы выбрать его, как вы бы пузырь; стрелка на конце карты складывается.</UIRethemedIdeology_Settings_ListViewTip>
+  <UIRethemedIdeology_Settings_NewGameWindows>Тематика при запуске игры</UIRethemedIdeology_Settings_NewGameWindows>
+  <UIRethemedIdeology_Settings_NewGameWindowsTip>Также покажите выбор и создание своего идеала для новой игры в теме. Выключите его, чтобы сохранить собственные окна игры при создании колонии; как только игра запущена, они тематические.</UIRethemedIdeology_Settings_NewGameWindowsTip>
+  <UIRethemedIdeology_Settings_OtherMods>Также исправлено: {0}.Тематическая вкладка остается включенной, поэтому все, что они добавляют в окно игры, может не отображаться в нем.</UIRethemedIdeology_Settings_OtherMods>
+  <UIRethemedIdeology_Settings_PageColumn>страница</UIRethemedIdeology_Settings_PageColumn>
+  <UIRethemedIdeology_Settings_PagesCard>Страницы</UIRethemedIdeology_Settings_PagesCard>
+  <UIRethemedIdeology_Settings_Parts>Элементы с новым оформлением</UIRethemedIdeology_Settings_Parts>
+  <UIRethemedIdeology_Settings_PartsHint>Какие части в теме. Любые выключенные - это собственные игры.</UIRethemedIdeology_Settings_PartsHint>
+  <UIRethemedIdeology_Settings_ResetSize>Ширина сброса</UIRethemedIdeology_Settings_ResetSize>
+  <UIRethemedIdeology_Settings_ResetSizeConfirm>Верните вкладку "Идеология" в обычную ширину? Ширина, которую вы установили, будет потеряна.</UIRethemedIdeology_Settings_ResetSizeConfirm>
+  <UIRethemedIdeology_Settings_ResetSizeNothing>Закладка уже на своей обычной ширине.</UIRethemedIdeology_Settings_ResetSizeNothing>
+  <UIRethemedIdeology_Settings_ResetSizeTip>Вернем вкладку к обычной ширине.</UIRethemedIdeology_Settings_ResetSizeTip>
+  <UIRethemedIdeology_Settings_Risk>Рисковать в</UIRethemedIdeology_Settings_Risk>
+  <UIRethemedIdeology_Settings_RiskTip>Верующий в этой уверенности или под ней отмечен как находящийся в опасности.</UIRethemedIdeology_Settings_RiskTip>
+  <UIRethemedIdeology_Settings_RitualEffect>Ритуальный эффект за графами</UIRethemedIdeology_Settings_RitualEffect>
+  <UIRethemedIdeology_Settings_RitualEffectTip>Играйте ритуальный эффект идеолигиона слабо за графиком каждой страницы, в его цвете: дым, показывающий через его символ, вырезанный из внутреннего круга; лучи света, тотемы, трубы шипов или линии Techist, поскольку его ритуал имеет вокруг алтаря; и искры, вытекающие из центра, если его ритуал бросает искры, листья или другие частицы. Он стоит на месте, пока анимации выключены в настройках UI Rethemed - Core.</UIRethemedIdeology_Settings_RitualEffectTip>
+  <UIRethemedIdeology_Settings_TabName>Закладка идеология</UIRethemedIdeology_Settings_TabName>
+  <UIRethemedIdeology_Side>Последующий</UIRethemedIdeology_Side>
+  <UIRethemedIdeology_SortAscending>Восхождение</UIRethemedIdeology_SortAscending>
+  <UIRethemedIdeology_SortCertainty>Уверенность</UIRethemedIdeology_SortCertainty>
+  <UIRethemedIdeology_SortDescending>Спускаться</UIRethemedIdeology_SortDescending>
+  <UIRethemedIdeology_SortMenu>Сортировка</UIRethemedIdeology_SortMenu>
+  <UIRethemedIdeology_SortTip>Сортирован по {0}, {1}. Нажмите, чтобы изменить его.</UIRethemedIdeology_SortTip>
+  <UIRethemedIdeology_Starting>Начало идеолигиона</UIRethemedIdeology_Starting>
+  <UIRethemedIdeology_Stat_AtRisk>Рисковать</UIRethemedIdeology_Stat_AtRisk>
+  <UIRethemedIdeology_Stat_AtRiskTip>Верующие с убеждённостью не выше {0} или ниже вчерашней.</UIRethemedIdeology_Stat_AtRiskTip>
+  <UIRethemedIdeology_Stat_Believers>Верующие</UIRethemedIdeology_Stat_Believers>
+  <UIRethemedIdeology_Stat_BelieversTip>Колонисты: {0}\nРабы: {1}\nЗаключенные: {2}</UIRethemedIdeology_Stat_BelieversTip>
+  <UIRethemedIdeology_Stat_Certainty>Средняя достоверность</UIRethemedIdeology_Stat_Certainty>
+  <UIRethemedIdeology_Stat_CertaintyTip>Насколько в среднем уверены его верующие в вашей колонии.</UIRethemedIdeology_Stat_CertaintyTip>
+  <UIRethemedIdeology_Stat_EmptyRoles>Пустые роли</UIRethemedIdeology_Stat_EmptyRoles>
+  <UIRethemedIdeology_Stat_EmptyRolesTip>Активные роли никто не выполняет.</UIRethemedIdeology_Stat_EmptyRolesTip>
+  <UIRethemedIdeology_Stat_Owed>Ритуалы должны</UIRethemedIdeology_Stat_Owed>
+  <UIRethemedIdeology_Stat_OwedTip>Ритуалы и события, которые можно проводить уже сейчас.</UIRethemedIdeology_Stat_OwedTip>
+  <UIRethemedIdeology_Structure>Структура</UIRethemedIdeology_Structure>
+  <UIRethemedIdeology_StyleAffects>Меняет взгляд на</UIRethemedIdeology_StyleAffects>
+  <UIRethemedIdeology_StyleCount>Стилей: {0}</UIRethemedIdeology_StyleCount>
+  <UIRethemedIdeology_StyleDispleased>Недовольный</UIRethemedIdeology_StyleDispleased>
+  <UIRethemedIdeology_StyleDispleasedTip>Окружение этого верующего показывает слишком много стиля другого идеолога.</UIRethemedIdeology_StyleDispleasedTip>
+  <UIRethemedIdeology_StyleInColony>В колонии: {0}</UIRethemedIdeology_StyleInColony>
+  <UIRethemedIdeology_StylePleased>Удовольствие</UIRethemedIdeology_StylePleased>
+  <UIRethemedIdeology_StylePleasedTip>Окружающая среда этого верующего достаточно хорошо отражает стиль идеолигиона.</UIRethemedIdeology_StylePleasedTip>
+  <UIRethemedIdeology_StyleThings>Что меняет внешний вид</UIRethemedIdeology_StyleThings>
+  <UIRethemedIdeology_Suits>Черты, которые его устраивают</UIRethemedIdeology_Suits>
+  <UIRethemedIdeology_Symbols_Colours>Цвета</UIRethemedIdeology_Symbols_Colours>
+  <UIRethemedIdeology_Symbols_ResetRoomTip>Обычная фамилия, {0}.</UIRethemedIdeology_Symbols_ResetRoomTip>
+  <UIRethemedIdeology_Symbols_Suits>Подходит для {0}.</UIRethemedIdeology_Symbols_Suits>
+  <UIRethemedIdeology_Symbols_Symbols>Символы</UIRethemedIdeology_Symbols_Symbols>
+  <UIRethemedIdeology_Tab_Places>Места</UIRethemedIdeology_Tab_Places>
+  <UIRethemedIdeology_ThingCount>Предметов: {0}</UIRethemedIdeology_ThingCount>
+  <UIRethemedIdeology_ThingsInColony>Предметов в этом стиле: {0}, в колонии: {1}</UIRethemedIdeology_ThingsInColony>
+  <UIRethemedIdeology_Undressed>Не одетый</UIRethemedIdeology_Undressed>
+  <UIRethemedIdeology_Unlock_Buildings>Незакрытые здания</UIRethemedIdeology_Unlock_Buildings>
+  <UIRethemedIdeology_Unlock_Items>Незаблокированные предметы</UIRethemedIdeology_Unlock_Items>
+  <UIRethemedIdeology_Unlock_Research>Начало исследований</UIRethemedIdeology_Unlock_Research>
+  <UIRethemedIdeology_Unlock_Rituals>Незаблокированные ритуалы</UIRethemedIdeology_Unlock_Rituals>
+  <UIRethemedIdeology_Unlock_Roles>Незакрытые роли</UIRethemedIdeology_Unlock_Roles>
+  <UIRethemedIdeology_Unmade>Сначала выберите его структуру и мемы.</UIRethemedIdeology_Unmade>
+  <UIRethemedIdeology_WhereItIs>Где это находится</UIRethemedIdeology_WhereItIs>
+  <UIRethemedIdeology_WindowsPart>Идеотипные окна</UIRethemedIdeology_WindowsPart>
+  <UIRethemedIdeology_WornBy>Выплескивается {0}.</UIRethemedIdeology_WornBy>
+  <UIRethemedIdeology_WornNotAllowed>Здесь не разрешается</UIRethemedIdeology_WornNotAllowed>
+</LanguageData>

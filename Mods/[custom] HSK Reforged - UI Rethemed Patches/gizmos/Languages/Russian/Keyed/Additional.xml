@@ -1,0 +1,256 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedGizmos_AllFolders>Все папки</UIRethemedGizmos_AllFolders>
+  <UIRethemedGizmos_AlsoIn>Также в</UIRethemedGizmos_AlsoIn>
+  <UIRethemedGizmos_AlsoInTip>В этой папке тоже есть копия, она все еще живет там, где есть.</UIRethemedGizmos_AlsoInTip>
+  <UIRethemedGizmos_AsCluster>Показать как кластер</UIRethemedGizmos_AsCluster>
+  <UIRethemedGizmos_AsClusterNote>Его командасы маленькие на одной карточке</UIRethemedGizmos_AsClusterNote>
+  <UIRethemedGizmos_AutoCastAllPart>Автоматический кастинг для всех</UIRethemedGizmos_AutoCastAllPart>
+  <UIRethemedGizmos_BarTitle>Панель</UIRethemedGizmos_BarTitle>
+  <UIRethemedGizmos_Carrying>Нести</UIRethemedGizmos_Carrying>
+  <UIRethemedGizmos_CarryingNote>С несколькими выбранными</UIRethemedGizmos_CarryingNote>
+  <UIRethemedGizmos_CastAllPart>кастинг со всеми</UIRethemedGizmos_CastAllPart>
+  <UIRethemedGizmos_CastWith>Свернуть с собой</UIRethemedGizmos_CastWith>
+  <UIRethemedGizmos_ClearHotkey>Чистый горячий ключ</UIRethemedGizmos_ClearHotkey>
+  <UIRethemedGizmos_ClearHotkeyNote>Вернуться к {0}</UIRethemedGizmos_ClearHotkeyNote>
+  <UIRethemedGizmos_ClearHotkeyNothing>У него есть ключ от игры.</UIRethemedGizmos_ClearHotkeyNothing>
+  <UIRethemedGizmos_ClearHotkeyTip>Снимите ключ, и он снова будет ключом от игры.</UIRethemedGizmos_ClearHotkeyTip>
+  <UIRethemedGizmos_ClusterNote>Маленький, на одной карточке</UIRethemedGizmos_ClusterNote>
+  <UIRethemedGizmos_ClustersColour>Сброс цвета</UIRethemedGizmos_ClustersColour>
+  <UIRethemedGizmos_ClustersColourTip>Вернемся к цвету, который носит каждый кластер, выбранный в настройках Core.</UIRethemedGizmos_ClustersColourTip>
+  <UIRethemedGizmos_ColourCancelTip>Положите обратно цвет, который у него был, где он был.</UIRethemedGizmos_ColourCancelTip>
+  <UIRethemedGizmos_ColourCard>Цветная карточка</UIRethemedGizmos_ColourCard>
+  <UIRethemedGizmos_ColourIcon>Цветная икона</UIRethemedGizmos_ColourIcon>
+  <UIRethemedGizmos_ColourIconNeedsColour>Сначала выберите цвет.</UIRethemedGizmos_ColourIconNeedsColour>
+  <UIRethemedGizmos_ColourIconNote>Цвет его иконы</UIRethemedGizmos_ColourIconNote>
+  <UIRethemedGizmos_ColourIconTip>Нанесет цвет на иконку, и карта сохранит цвет папок.</UIRethemedGizmos_ColourIconTip>
+  <UIRethemedGizmos_ColourOn>Что это за цвет</UIRethemedGizmos_ColourOn>
+  <UIRethemedGizmos_ColourOnTip>Сама икона или карта за ней. Цветная иконка больше выделяется из других карт.</UIRethemedGizmos_ColourOnTip>
+  <UIRethemedGizmos_CopyDefault>Копировать по умолчанию</UIRethemedGizmos_CopyDefault>
+  <UIRethemedGizmos_CopyDefaultConfirm>Заменить панель «{0}» копией стандартной?</UIRethemedGizmos_CopyDefaultConfirm>
+  <UIRethemedGizmos_CopyDefaultNothing>Это бар по умолчанию.</UIRethemedGizmos_CopyDefaultNothing>
+  <UIRethemedGizmos_CopyDefaultTip>Запуск этого бара как копии дефолтной планки.</UIRethemedGizmos_CopyDefaultTip>
+  <UIRethemedGizmos_CopyOf>{0} (копия)</UIRethemedGizmos_CopyOf>
+  <UIRethemedGizmos_CostRange>{0} - {1}</UIRethemedGizmos_CostRange>
+  <UIRethemedGizmos_CustomBar>Бар на заказ</UIRethemedGizmos_CustomBar>
+  <UIRethemedGizmos_CustomBarFor>Только для {0}</UIRethemedGizmos_CustomBarFor>
+  <UIRethemedGizmos_CustomBarOf>Бар {0}</UIRethemedGizmos_CustomBarOf>
+  <UIRethemedGizmos_CustomBarOffTip>Для {0} снова используется стандартная панель. Собственная панель сохранена.</UIRethemedGizmos_CustomBarOffTip>
+  <UIRethemedGizmos_CustomBarOnTip>У {0} появится собственная панель. При первом создании копируется стандартная.</UIRethemedGizmos_CustomBarOnTip>
+  <UIRethemedGizmos_CustomBarOnePawn>Выберите одну персонажу, чтобы дать им собственный бар.</UIRethemedGizmos_CustomBarOnePawn>
+  <UIRethemedGizmos_CustomBarTip>Показано, пока {0} выбрано в одиночку. Левый клик возвращается к по умолчанию и сохраняет эту строку на потом.</UIRethemedGizmos_CustomBarTip>
+  <UIRethemedGizmos_CustomBars>Обычные бары</UIRethemedGizmos_CustomBars>
+  <UIRethemedGizmos_DefaultBar>Бар по умолчанию</UIRethemedGizmos_DefaultBar>
+  <UIRethemedGizmos_DefaultBarNote>Все, что выбирается в одиночку</UIRethemedGizmos_DefaultBarNote>
+  <UIRethemedGizmos_DefaultBarPawnTip>Каждая персонажа или здание, выбранное в одиночку, показывает это. Левый клик дает {0} пользовательский бар. Правый клик для большего.</UIRethemedGizmos_DefaultBarPawnTip>
+  <UIRethemedGizmos_DefaultBarTip>Каждая персонажа или здание, выбранное в одиночку, показывает это.</UIRethemedGizmos_DefaultBarTip>
+  <UIRethemedGizmos_DeleteFolderConfirm>Удалить «{0}»? Команды вернутся на стандартную панель.</UIRethemedGizmos_DeleteFolderConfirm>
+  <UIRethemedGizmos_Done>Сделано</UIRethemedGizmos_Done>
+  <UIRethemedGizmos_EditModeOnTip>Режим редактирования заканчивается, и клик от командаса.</UIRethemedGizmos_EditModeOnTip>
+  <UIRethemedGizmos_EditModeTip>Перетаскивайте команда, папки и кластеры, чтобы переместить их. Держа команда на секунду, он тоже начинает.</UIRethemedGizmos_EditModeTip>
+  <UIRethemedGizmos_Editor_BarTip>Выберите планку, которую редактирует этот список. Она начинается на панели, показывая сейчас.</UIRethemedGizmos_Editor_BarTip>
+  <UIRethemedGizmos_Editor_BarTitle>Редактировать бар</UIRethemedGizmos_Editor_BarTitle>
+  <UIRethemedGizmos_Editor_ChooseFolder>Папка</UIRethemedGizmos_Editor_ChooseFolder>
+  <UIRethemedGizmos_Editor_ChooseFolderTip>Переместите его в другую папку или в строку игры.</UIRethemedGizmos_Editor_ChooseFolderTip>
+  <UIRethemedGizmos_Editor_ClearHotkeys>Все чисто.</UIRethemedGizmos_Editor_ClearHotkeys>
+  <UIRethemedGizmos_Editor_ClearHotkeysConfirm>Очистить все горячие клавиши, которые ты установил?</UIRethemedGizmos_Editor_ClearHotkeysConfirm>
+  <UIRethemedGizmos_Editor_ClearHotkeysNothing>Ключи не установлены.</UIRethemedGizmos_Editor_ClearHotkeysNothing>
+  <UIRethemedGizmos_Editor_ClearHotkeysTip>Забирает каждый ключ, который ты отдал, и у каждого команда снова есть ключ от игры.</UIRethemedGizmos_Editor_ClearHotkeysTip>
+  <UIRethemedGizmos_Editor_ClusterTip>Его командасы сидят на одной карте, без ряда, чтобы открыть. Карта становится шире, когда она заполняется.</UIRethemedGizmos_Editor_ClusterTip>
+  <UIRethemedGizmos_Editor_ColourTip>Выберите его цвет, на иконке или карточке.</UIRethemedGizmos_Editor_ColourTip>
+  <UIRethemedGizmos_Editor_CopyTip>Копия команда, которая живет где-то в другом месте. Ctrl и щелкните правой кнопкой мыши команда, чтобы поместить копии в папки.</UIRethemedGizmos_Editor_CopyTip>
+  <UIRethemedGizmos_Editor_DeleteTip>Удалите папку, и ее командасы вернутся в ряд игры.</UIRethemedGizmos_Editor_DeleteTip>
+  <UIRethemedGizmos_Editor_Drag>Драка</UIRethemedGizmos_Editor_Drag>
+  <UIRethemedGizmos_Editor_DragFolderTip>Перетащите его, уроните в папку, и он будет сидеть в этом ряду.</UIRethemedGizmos_Editor_DragFolderTip>
+  <UIRethemedGizmos_Editor_DragGizmoTip>Перетащите на место или в другую папку.</UIRethemedGizmos_Editor_DragGizmoTip>
+  <UIRethemedGizmos_Editor_FolderEmpty>Вытащи команда сюда, или Ctrl и щелкни правой кнопкой мыши.</UIRethemedGizmos_Editor_FolderEmpty>
+  <UIRethemedGizmos_Editor_HiddenEmpty>Ничего не спрятано, засунь сюда команда, или Ctrl и щелкни правой кнопкой мыши.</UIRethemedGizmos_Editor_HiddenEmpty>
+  <UIRethemedGizmos_Editor_HiddenTip>Командас спрятаны от ряда игры, их горячие ключи все еще работают, перетащите их в папку, чтобы показать это там.</UIRethemedGizmos_Editor_HiddenTip>
+  <UIRethemedGizmos_Editor_HideFolderTip>Скрывает папку и ее командас. Их горячие ключи все еще работают.</UIRethemedGizmos_Editor_HideFolderTip>
+  <UIRethemedGizmos_Editor_HideGizmoTip>Спрятала его из бара, и его горячий ключ все еще работает.</UIRethemedGizmos_Editor_HideGizmoTip>
+  <UIRethemedGizmos_Editor_Hint>Каждая папка - это карта в строке игры, в таком порядке, пока она не будет перемещена в режиме редактирования. Командас кластера сидит маленький на одной карте. Перетащите кластер или папку на папку, чтобы поместить ее в эту строку. Папки идут только одна глубина.</UIRethemedGizmos_Editor_Hint>
+  <UIRethemedGizmos_Editor_Hotkeys>Хотки</UIRethemedGizmos_Editor_Hotkeys>
+  <UIRethemedGizmos_Editor_HotkeysEmpty>Нет набора ключей. Ctrl и щелкните правой кнопкой мыши, чтобы дать ему один.</UIRethemedGizmos_Editor_HotkeysEmpty>
+  <UIRethemedGizmos_Editor_HotkeysTip>Ключи, которые ты дал командас, вместо гиммы, каждый бар делится ими.</UIRethemedGizmos_Editor_HotkeysTip>
+  <UIRethemedGizmos_Editor_IconTip>Выберите значок папки.</UIRethemedGizmos_Editor_IconTip>
+  <UIRethemedGizmos_Editor_IntoNewFolder>Новая папка...</UIRethemedGizmos_Editor_IntoNewFolder>
+  <UIRethemedGizmos_Editor_MoveDownTip>Переместите его вниз по списку, так что его карта будет расположена дальше справа.</UIRethemedGizmos_Editor_MoveDownTip>
+  <UIRethemedGizmos_Editor_MoveUpTip>Переместите его вверх по списку, так что его карта находится дальше влево. Ctrl-клик перемещает ее наверх.</UIRethemedGizmos_Editor_MoveUpTip>
+  <UIRethemedGizmos_Editor_NewFolderTip>Добавляет папку первым в список.</UIRethemedGizmos_Editor_NewFolderTip>
+  <UIRethemedGizmos_Editor_NoFolders>Папки пока нет, сделайте одну здесь, или Ctrl и нажмите правой кнопкой мыши.</UIRethemedGizmos_Editor_NoFolders>
+  <UIRethemedGizmos_Editor_RecentEmpty>Наполняет себя командасами, которые вы используете.</UIRethemedGizmos_Editor_RecentEmpty>
+  <UIRethemedGizmos_Editor_RemoveCopy>Вытаскивать</UIRethemedGizmos_Editor_RemoveCopy>
+  <UIRethemedGizmos_Editor_RemoveCopyTip>Вынимает копию из папки, а команда остается там, где живет.</UIRethemedGizmos_Editor_RemoveCopyTip>
+  <UIRethemedGizmos_Editor_ResetConfirm>Удалите папки этого бара, покажите его скрытые команда и поместите их обратно в порядок игры?</UIRethemedGizmos_Editor_ResetConfirm>
+  <UIRethemedGizmos_Editor_ResetTip>Удалите папки этого бара и покажите его скрытые командасы. Все возвращается в ряд игры, в порядке игры.</UIRethemedGizmos_Editor_ResetTip>
+  <UIRethemedGizmos_Editor_ShowAllNothing>Ничего не скрыто.</UIRethemedGizmos_Editor_ShowAllNothing>
+  <UIRethemedGizmos_Editor_ShowAllTip>Здесь показаны все спрятанные команда.</UIRethemedGizmos_Editor_ShowAllTip>
+  <UIRethemedGizmos_Editor_ShowsTip>Всегда, или только во время драфта, или только в то время, когда нет, его горячие клавиши работают, когда он не показывается.</UIRethemedGizmos_Editor_ShowsTip>
+  <UIRethemedGizmos_Editor_SitsInTip>Выберите ряд, в котором он находится. Вдоль этого ряда открывается папка в другом.</UIRethemedGizmos_Editor_SitsInTip>
+  <UIRethemedGizmos_Editor_Title>Пальцы</UIRethemedGizmos_Editor_Title>
+  <UIRethemedGizmos_FolderLook>Смотри.</UIRethemedGizmos_FolderLook>
+  <UIRethemedGizmos_FolderPlace>Место</UIRethemedGizmos_FolderPlace>
+  <UIRethemedGizmos_FoldersColour>Сброс цвета</UIRethemedGizmos_FoldersColour>
+  <UIRethemedGizmos_FoldersColourTip>Вернемся к цвету, который носит каждая папка, выбранная в настройках Core.</UIRethemedGizmos_FoldersColourTip>
+  <UIRethemedGizmos_GizmosPart>командас</UIRethemedGizmos_GizmosPart>
+  <UIRethemedGizmos_Guns>Оружие</UIRethemedGizmos_Guns>
+  <UIRethemedGizmos_Hide>Прятаться</UIRethemedGizmos_Hide>
+  <UIRethemedGizmos_HideFolderTip>Скрывает папку и ее командас. Она снова показана из настроек мода.</UIRethemedGizmos_HideFolderTip>
+  <UIRethemedGizmos_HideNote>Горячий ключ продолжает работать</UIRethemedGizmos_HideNote>
+  <UIRethemedGizmos_HideRoom>Спрятаться в этой комнате</UIRethemedGizmos_HideRoom>
+  <UIRethemedGizmos_HideRoomTip>Скрывает статистику в каждой комнате такого типа. Они снова показаны из настроек мода.</UIRethemedGizmos_HideRoomTip>
+  <UIRethemedGizmos_HideTip>Скрывается из бара, снова показывается из настроек мода.</UIRethemedGizmos_HideTip>
+  <UIRethemedGizmos_HoldsFolders>В этой папке есть другие папки, папки только одна.</UIRethemedGizmos_HoldsFolders>
+  <UIRethemedGizmos_Hotkey>Хот-ки</UIRethemedGizmos_Hotkey>
+  <UIRethemedGizmos_HotkeyCancelTip>Хранит ключ, который у него есть.</UIRethemedGizmos_HotkeyCancelTip>
+  <UIRethemedGizmos_HotkeyGame>Сейчас назначена игровая клавиша {0}. Esc — отмена.</UIRethemedGizmos_HotkeyGame>
+  <UIRethemedGizmos_HotkeyGameNote>Ключ от игры</UIRethemedGizmos_HotkeyGameNote>
+  <UIRethemedGizmos_HotkeyMoved>Клавиша {0} переназначена с «{1}» на это действие.</UIRethemedGizmos_HotkeyMoved>
+  <UIRethemedGizmos_HotkeyNone>Ключей нет, Эск отменяет.</UIRethemedGizmos_HotkeyNone>
+  <UIRethemedGizmos_HotkeyNow>Теперь {0} Эск отменяет.</UIRethemedGizmos_HotkeyNow>
+  <UIRethemedGizmos_InFolderNote>В {0}</UIRethemedGizmos_InFolderNote>
+  <UIRethemedGizmos_LayoutPart>макет командаса</UIRethemedGizmos_LayoutPart>
+  <UIRethemedGizmos_Linkables>Связные средства</UIRethemedGizmos_Linkables>
+  <UIRethemedGizmos_LivesHere>Здесь живет</UIRethemedGizmos_LivesHere>
+  <UIRethemedGizmos_LivesHereTip>Он живет в этой папке, двигай под ней.</UIRethemedGizmos_LivesHereTip>
+  <UIRethemedGizmos_MarksPart>Отметины командаса</UIRethemedGizmos_MarksPart>
+  <UIRethemedGizmos_ModName>UI Rethemed — Команды</UIRethemedGizmos_ModName>
+  <UIRethemedGizmos_MoveTo>Переместить в</UIRethemedGizmos_MoveTo>
+  <UIRethemedGizmos_MultiBar>Многопользовательский бар</UIRethemedGizmos_MultiBar>
+  <UIRethemedGizmos_MultiBarNote>Две или более пешек, выбранных</UIRethemedGizmos_MultiBarNote>
+  <UIRethemedGizmos_MultiBarTip>Показаны, пока две или более пешек выбраны.</UIRethemedGizmos_MultiBarTip>
+  <UIRethemedGizmos_NameFolder>Назовите папку</UIRethemedGizmos_NameFolder>
+  <UIRethemedGizmos_NeedsPart>Группа потребностей</UIRethemedGizmos_NeedsPart>
+  <UIRethemedGizmos_NewCluster>Новый кластер</UIRethemedGizmos_NewCluster>
+  <UIRethemedGizmos_NewTitle>Новый</UIRethemedGizmos_NewTitle>
+  <UIRethemedGizmos_NoCustomBars>Пока еще никто</UIRethemedGizmos_NoCustomBars>
+  <UIRethemedGizmos_NoCustomBarsTip>Выберите персонажу и включите их собственную панель из быстрых кнопок.</UIRethemedGizmos_NoCustomBarsTip>
+  <UIRethemedGizmos_NoFolder>Нет папок</UIRethemedGizmos_NoFolder>
+  <UIRethemedGizmos_NoFolderNote>Строка игры</UIRethemedGizmos_NoFolderNote>
+  <UIRethemedGizmos_OnlyCommands>Кластер держит только кнопки с картинкой, а эта остается в ряду.</UIRethemedGizmos_OnlyCommands>
+  <UIRethemedGizmos_PickCasterPart>кто выбирает кто бросает</UIRethemedGizmos_PickCasterPart>
+  <UIRethemedGizmos_PickColour>Выберите цвет</UIRethemedGizmos_PickColour>
+  <UIRethemedGizmos_PickIcon>Выберите икону</UIRethemedGizmos_PickIcon>
+  <UIRethemedGizmos_PressKey>Нажмите клавишу для него</UIRethemedGizmos_PressKey>
+  <UIRethemedGizmos_PsyfocusPart>шкала пси-концентрации</UIRethemedGizmos_PsyfocusPart>
+  <UIRethemedGizmos_QuickNewFolderTip>Добавляет пустую папку, перетаскивает командас на свою карту.</UIRethemedGizmos_QuickNewFolderTip>
+  <UIRethemedGizmos_QuickSettingsTip>Открывает настройки мода.</UIRethemedGizmos_QuickSettingsTip>
+  <UIRethemedGizmos_Recent>Недавно использованный</UIRethemedGizmos_Recent>
+  <UIRethemedGizmos_RecentFills>Недавно использованная папка заполняет сама себя.</UIRethemedGizmos_RecentFills>
+  <UIRethemedGizmos_RecentNote>Наполняет себя</UIRethemedGizmos_RecentNote>
+  <UIRethemedGizmos_RecentTip>Последние использованные команды ({0}), начиная с самой недавней.</UIRethemedGizmos_RecentTip>
+  <UIRethemedGizmos_RoomPart>панель характеристик комнаты</UIRethemedGizmos_RoomPart>
+  <UIRethemedGizmos_RowNote>Открывается ряд выше</UIRethemedGizmos_RowNote>
+  <UIRethemedGizmos_SetHotkey>Настройте горячую клавишу</UIRethemedGizmos_SetHotkey>
+  <UIRethemedGizmos_SetHotkeyTip>Дает ему любой ключ вместо ключа игры, он работает в закрытой папке и при этом скрыт.</UIRethemedGizmos_SetHotkeyTip>
+  <UIRethemedGizmos_Settings_Arrange>Плечи и размеры</UIRethemedGizmos_Settings_Arrange>
+  <UIRethemedGizmos_Settings_ArrangeHint>Держите команда секунду, чтобы переместить вещи, перетаскивая. Ctrl и щелкните правой кнопкой мыши команда, чтобы положить его в папку или спрятать.</UIRethemedGizmos_Settings_ArrangeHint>
+  <UIRethemedGizmos_Settings_ArrangeTip>Выкладывайте командасы в папки, по размеру, который вы выбираете.</UIRethemedGizmos_Settings_ArrangeTip>
+  <UIRethemedGizmos_Settings_BarLooksTip>Бары переезжают, чтобы показать, что в них, здесь и в других модах.</UIRethemedGizmos_Settings_BarLooksTip>
+  <UIRethemedGizmos_Settings_CardHeight>Высота карт</UIRethemedGizmos_Settings_CardHeight>
+  <UIRethemedGizmos_Settings_CardHeightTip>Как велики командасы, все на них растет вместе с ними.</UIRethemedGizmos_Settings_CardHeightTip>
+  <UIRethemedGizmos_Settings_CardWidth>Ширина карточки</UIRethemedGizmos_Settings_CardWidth>
+  <UIRethemedGizmos_Settings_CardWidthTip>Насколько широка командная карточка.</UIRethemedGizmos_Settings_CardWidthTip>
+  <UIRethemedGizmos_Settings_CarryCluster>Кластерный перенос</UIRethemedGizmos_Settings_CarryCluster>
+  <UIRethemedGizmos_Settings_CarryClusterTip>С несколькими колонистами подобрано то, что они несут с собой, по одной маленькой карточке.</UIRethemedGizmos_Settings_CarryClusterTip>
+  <UIRethemedGizmos_Settings_CasterCounts>Кастер считает</UIRethemedGizmos_Settings_CasterCounts>
+  <UIRethemedGizmos_Settings_CasterCountsTip>Способность нескольких колонистов показывает, сколько из них могут использовать его сейчас, в его верхнем левом углу.</UIRethemedGizmos_Settings_CasterCountsTip>
+  <UIRethemedGizmos_Settings_ClickMotion>Кликните кольцами</UIRethemedGizmos_Settings_ClickMotion>
+  <UIRethemedGizmos_Settings_ClickMotionTip>Кольцо выходит из команда, как оно используется.</UIRethemedGizmos_Settings_ClickMotionTip>
+  <UIRethemedGizmos_Settings_ColoursHint>Их цвета подобраны в настройках Core.</UIRethemedGizmos_Settings_ColoursHint>
+  <UIRethemedGizmos_Settings_Cooldowns>Контуры перезарядки</UIRethemedGizmos_Settings_Cooldowns>
+  <UIRethemedGizmos_Settings_CooldownsTip>Охлаждение заполняется по краям карты, а оставшееся время показывается на ее вершине.</UIRethemedGizmos_Settings_CooldownsTip>
+  <UIRethemedGizmos_Settings_DoingGlow>Сияние литья</UIRethemedGizmos_Settings_DoingGlow>
+  <UIRethemedGizmos_Settings_DoingGlowTip>Карта способности светится, когда ее бросают или направляют.</UIRethemedGizmos_Settings_DoingGlowTip>
+  <UIRethemedGizmos_Settings_FolderAnimation>Анимация папок</UIRethemedGizmos_Settings_FolderAnimation>
+  <UIRethemedGizmos_Settings_FolderAnimationTip>Открывают и закрывают папки, они делают это сразу.</UIRethemedGizmos_Settings_FolderAnimationTip>
+  <UIRethemedGizmos_Settings_FolderOpening>Откройте папки</UIRethemedGizmos_Settings_FolderOpening>
+  <UIRethemedGizmos_Settings_FolderOpeningTip>Куда уходят командасы открытой папки.</UIRethemedGizmos_Settings_FolderOpeningTip>
+  <UIRethemedGizmos_Settings_GameLayout>Игра</UIRethemedGizmos_Settings_GameLayout>
+  <UIRethemedGizmos_Settings_Gizmos>Тематические командасы</UIRethemedGizmos_Settings_Gizmos>
+  <UIRethemedGizmos_Settings_GizmosTip>Выключает или включает весь мод. Выключает, командасы - это игра и ваши папки хранятся.</UIRethemedGizmos_Settings_GizmosTip>
+  <UIRethemedGizmos_Settings_GunCluster>Слить оружие в кластер</UIRethemedGizmos_Settings_GunCluster>
+  <UIRethemedGizmos_Settings_GunClusterTip>С несколькими подобранными, такими как рейдеры, их различные виды оружия имеют одну маленькую карту.</UIRethemedGizmos_Settings_GunClusterTip>
+  <UIRethemedGizmos_Settings_HoverOpen>Открыто на виселице</UIRethemedGizmos_Settings_HoverOpen>
+  <UIRethemedGizmos_Settings_HoverOpenTip>Открывается закрытая папка, пока мышь на ней.</UIRethemedGizmos_Settings_HoverOpenTip>
+  <UIRethemedGizmos_Settings_Labels>Тематические этикетки</UIRethemedGizmos_Settings_Labels>
+  <UIRethemedGizmos_Settings_LabelsTip>Слова команда сидят над его контурами, на серой полосе игры. Жара и стоимость псикаста получают иконки.</UIRethemedGizmos_Settings_LabelsTip>
+  <UIRethemedGizmos_Settings_Layout>Планировка</UIRethemedGizmos_Settings_Layout>
+  <UIRethemedGizmos_Settings_LinkableCluster>Кластерные линкерные</UIRethemedGizmos_Settings_LinkableCluster>
+  <UIRethemedGizmos_Settings_LinkableClusterTip>На что могут ссылаться выбранные здания, например, на столик и комод кровати, делится одна маленькая карточка. Одна остается полной.</UIRethemedGizmos_Settings_LinkableClusterTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Ammo>Патроны</UIRethemedGizmos_Settings_Look_UIRethemedCore_Ammo>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_AmmoTip>Боеприпасы башни показывают ряд патронов.</UIRethemedGizmos_Settings_Look_UIRethemedCore_AmmoTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Barrel>Стволы для оружия</UIRethemedGizmos_Settings_Look_UIRethemedCore_Barrel>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_BarrelTip>Износ башенки в виде стального ствола.</UIRethemedGizmos_Settings_Look_UIRethemedCore_BarrelTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Fuel>Жидкое топливо</UIRethemedGizmos_Settings_Look_UIRethemedCore_Fuel>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_FuelTip>Топливо здания течет и пузырится вдоль его бара.</UIRethemedGizmos_Settings_Look_UIRethemedCore_FuelTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Heat>Тепловое свечение</UIRethemedGizmos_Settings_Look_UIRethemedCore_Heat>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_HeatTip>Нейронное тепло мерцает вдоль бара.</UIRethemedGizmos_Settings_Look_UIRethemedCore_HeatTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_HexField>Шестиугольники щита</UIRethemedGizmos_Settings_Look_UIRethemedCore_HexField>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_HexFieldTip>Энергия щита мерцает шестиугольниками.</UIRethemedGizmos_Settings_Look_UIRethemedCore_HexFieldTip>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_Mana>Туманность психофокуса</UIRethemedGizmos_Settings_Look_UIRethemedCore_Mana>
+  <UIRethemedGizmos_Settings_Look_UIRethemedCore_ManaTip>Псифокус закручивается вдоль бара.</UIRethemedGizmos_Settings_Look_UIRethemedCore_ManaTip>
+  <UIRethemedGizmos_Settings_Marks>Знаки</UIRethemedGizmos_Settings_Marks>
+  <UIRethemedGizmos_Settings_Merge>Слияние способностей</UIRethemedGizmos_Settings_Merge>
+  <UIRethemedGizmos_Settings_MergeTip>Один команда для способности нескольких колонистов. Ctrl щелчок бросает его со всеми, кто может. Сдвиг щелчок цели после этого, чтобы разделить их, по одному колонисту на каждого.</UIRethemedGizmos_Settings_MergeTip>
+  <UIRethemedGizmos_Settings_Motion>Движение</UIRethemedGizmos_Settings_Motion>
+  <UIRethemedGizmos_Settings_MotionHint>Анимации включаются или выключаются в настройках Core.</UIRethemedGizmos_Settings_MotionHint>
+  <UIRethemedGizmos_Settings_NeedsPanel>Нужна панель</UIRethemedGizmos_Settings_NeedsPanel>
+  <UIRethemedGizmos_Settings_NeedsPanelTip>Другая панель потребностей мода на экране в теме. Off сохраняет собственный вид мода.</UIRethemedGizmos_Settings_NeedsPanelTip>
+  <UIRethemedGizmos_Settings_OffHint>Ваши папки и настройки сохраняются, когда вы включите их.</UIRethemedGizmos_Settings_OffHint>
+  <UIRethemedGizmos_Settings_OnOf>{0} из {1} на</UIRethemedGizmos_Settings_OnOf>
+  <UIRethemedGizmos_Settings_OneFolder>Показать одну папку</UIRethemedGizmos_Settings_OneFolder>
+  <UIRethemedGizmos_Settings_OneFolderTip>Открывая папку, скрывает тот, который был открыт, сразу.</UIRethemedGizmos_Settings_OneFolderTip>
+  <UIRethemedGizmos_Settings_OpenAbove>Выше</UIRethemedGizmos_Settings_OpenAbove>
+  <UIRethemedGizmos_Settings_OpenAboveTip>В ряд по карточке папки. Открытые папки разделяют строки.</UIRethemedGizmos_Settings_OpenAboveTip>
+  <UIRethemedGizmos_Settings_OpenHorizontal>Горизонтальный</UIRethemedGizmos_Settings_OpenHorizontal>
+  <UIRethemedGizmos_Settings_OpenHorizontalTip>Вдоль ряда игры, после карточки папки.</UIRethemedGizmos_Settings_OpenHorizontalTip>
+  <UIRethemedGizmos_Settings_OpenVertical>Вертикальный</UIRethemedGizmos_Settings_OpenVertical>
+  <UIRethemedGizmos_Settings_OpenVerticalTip>В колонке, поднимающейся с карточки папки, на боку стоит команда шире карточки.</UIRethemedGizmos_Settings_OpenVerticalTip>
+  <UIRethemedGizmos_Settings_OtherMods>Как рисуются командасы, изменяется на {0}.То, что они рисуют, может не показать.</UIRethemedGizmos_Settings_OtherMods>
+  <UIRethemedGizmos_Settings_Psyfocus>Контуры пси-концентрации</UIRethemedGizmos_Settings_Psyfocus>
+  <UIRethemedGizmos_Settings_PsyfocusTip>На карточке психкаста показана фиокуска заклинателя внутри края, его стоимость освещена или красна, когда коротка.</UIRethemedGizmos_Settings_PsyfocusTip>
+  <UIRethemedGizmos_Settings_QuickButtons>Быстрые кнопки</UIRethemedGizmos_Settings_QuickButtons>
+  <UIRethemedGizmos_Settings_QuickButtonsTip>Маленькая карта сначала на баре с показом бара, режимом редактирования и настройками.</UIRethemedGizmos_Settings_QuickButtonsTip>
+  <UIRethemedGizmos_Settings_ReadyMarks>Готовые знаки</UIRethemedGizmos_Settings_ReadyMarks>
+  <UIRethemedGizmos_Settings_ReadyMarksTip>Карта закрытой папки светится в своем собственном цвете, а способность в ней готова после охлаждения.</UIRethemedGizmos_Settings_ReadyMarksTip>
+  <UIRethemedGizmos_Settings_RoomIcons>Иконы комнат</UIRethemedGizmos_Settings_RoomIcons>
+  <UIRethemedGizmos_Settings_RoomIconsTip>Статистика комнаты показывает, что вместо слов значки и бары.</UIRethemedGizmos_Settings_RoomIconsTip>
+  <UIRethemedGizmos_Settings_Rooms>Статистика комнат</UIRethemedGizmos_Settings_Rooms>
+  <UIRethemedGizmos_Settings_RoomsAll>В каждой комнате</UIRethemedGizmos_Settings_RoomsAll>
+  <UIRethemedGizmos_Settings_RoomsHidden>{0} скрытый</UIRethemedGizmos_Settings_RoomsHidden>
+  <UIRethemedGizmos_Settings_RoomsTip>Выберите тип комнаты, который показывает их статистику. Нажмите на статистику комнаты, чтобы скрыть их в этом типе.</UIRethemedGizmos_Settings_RoomsTip>
+  <UIRethemedGizmos_Settings_RowWidth>Ширина рядов</UIRethemedGizmos_Settings_RowWidth>
+  <UIRethemedGizmos_Settings_RowWidthGuide>{0} командас</UIRethemedGizmos_Settings_RowWidthGuide>
+  <UIRethemedGizmos_Settings_RowWidthTip>Сколько командасов помещается поперек ряда. Широкие занимают комнату из двух и более.</UIRethemedGizmos_Settings_RowWidthTip>
+  <UIRethemedGizmos_Settings_SetRowWidth>Ширина рядов</UIRethemedGizmos_Settings_SetRowWidth>
+  <UIRethemedGizmos_Settings_SetRowWidthTip>Ряды останавливаются на выбранной ширине. Они бегают так далеко, как позволяет экран.</UIRethemedGizmos_Settings_SetRowWidthTip>
+  <UIRethemedGizmos_Settings_SingleRow>Одиночный ряд</UIRethemedGizmos_Settings_SingleRow>
+  <UIRethemedGizmos_Settings_SingleRowTip>Каждый ряд остается на одной линии, колесо мыши прокручивает его.</UIRethemedGizmos_Settings_SingleRowTip>
+  <UIRethemedGizmos_Settings_Status>Индикаторы состояния</UIRethemedGizmos_Settings_Status>
+  <UIRethemedGizmos_Settings_StatusTip>Командас с брусьями, как псифокус и энергия щита, получают лицо темы и бруски. Имя щитового пояса показывает его качество по цвету.</UIRethemedGizmos_Settings_StatusTip>
+  <UIRethemedGizmos_Settings_Toggles>Тематические переключатели</UIRethemedGizmos_Settings_Toggles>
+  <UIRethemedGizmos_Settings_TogglesTip>Клещами переключателя являются темы. Его карта звонит, пока она включена.</UIRethemedGizmos_Settings_TogglesTip>
+  <UIRethemedGizmos_Settings_TrayColour>Цветная дорожка</UIRethemedGizmos_Settings_TrayColour>
+  <UIRethemedGizmos_Settings_TrayColourTip>Цвет за командасом открытой папки.</UIRethemedGizmos_Settings_TrayColourTip>
+  <UIRethemedGizmos_Settings_TrayFolders>Цвет папки</UIRethemedGizmos_Settings_TrayFolders>
+  <UIRethemedGizmos_Settings_TrayFoldersTip>Каждый лоток папки имеет свой цвет.</UIRethemedGizmos_Settings_TrayFoldersTip>
+  <UIRethemedGizmos_Settings_TrayOne>Один цвет</UIRethemedGizmos_Settings_TrayOne>
+  <UIRethemedGizmos_Settings_TrayOneTip>Каждый поднос - цвет подноса, выберите его в настройках Core.</UIRethemedGizmos_Settings_TrayOneTip>
+  <UIRethemedGizmos_Settings_TrayOpacity>Непрозрачность</UIRethemedGizmos_Settings_TrayOpacity>
+  <UIRethemedGizmos_Settings_TrayOpacityTip>Как прочен цвет за открытой папкой.</UIRethemedGizmos_Settings_TrayOpacityTip>
+  <UIRethemedGizmos_Settings_WeaponCluster>Кластерное оружие</UIRethemedGizmos_Settings_WeaponCluster>
+  <UIRethemedGizmos_Settings_WeaponClusterTip>Оружейная панель другого мода становится одной картой маленьких командасов.</UIRethemedGizmos_Settings_WeaponClusterTip>
+  <UIRethemedGizmos_Shows>Показы</UIRethemedGizmos_Shows>
+  <UIRethemedGizmos_ShowsAlways>Всегда</UIRethemedGizmos_ShowsAlways>
+  <UIRethemedGizmos_ShowsDrafted>Когда составлен</UIRethemedGizmos_ShowsDrafted>
+  <UIRethemedGizmos_ShowsDraftedTip>Только когда колонист подбирается, его горячие клавиши работают до конца.</UIRethemedGizmos_ShowsDraftedTip>
+  <UIRethemedGizmos_ShowsNotDrafted>Если не составлен</UIRethemedGizmos_ShowsNotDrafted>
+  <UIRethemedGizmos_ShowsNotDraftedTip>Только пока колонист не будет выбран, его горячие клавиши будут работать до конца.</UIRethemedGizmos_ShowsNotDraftedTip>
+  <UIRethemedGizmos_SitsIn>Садитесь.</UIRethemedGizmos_SitsIn>
+  <UIRethemedGizmos_StatusPart>статус командас</UIRethemedGizmos_StatusPart>
+  <UIRethemedGizmos_Unarmed>Безоружный</UIRethemedGizmos_Unarmed>
+  <UIRethemedGizmos_UnarmedTip>Левый клик убирает оружие.</UIRethemedGizmos_UnarmedTip>
+  <UIRethemedGizmos_WeaponTip>Левый клик его оснащает, правый клик его роняет.</UIRethemedGizmos_WeaponTip>
+  <UIRethemedGizmos_Weapons>Оружие</UIRethemedGizmos_Weapons>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedFactions_Hegemony_ManageAgreements.description>Откройте дипломатию этой фракции и договоритесь.</UIRethemedFactions_Hegemony_ManageAgreements.description>
+  <UIRethemedFactions_Hegemony_ManageAgreements.disabledTip>Вы не можете вести переговоры о дипломатических соглашениях с вашей фракцией.</UIRethemedFactions_Hegemony_ManageAgreements.disabledTip>
+  <UIRethemedFactions_Hegemony_ManageAgreements.label>Управлять соглашениями</UIRethemedFactions_Hegemony_ManageAgreements.label>
+  <UIRethemedFactions_Hegemony_Vassalage.description>Откройте вкладку "Вассалаж" по поводу поселения этой фракции, которая является вашим вассалом.</UIRethemedFactions_Hegemony_Vassalage.description>
+  <UIRethemedFactions_Hegemony_Vassalage.label>вассалитет</UIRethemedFactions_Hegemony_Vassalage.label>
+</LanguageData>

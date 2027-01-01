@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedLoadingScreen_Theme.colors.0.description>Темнота за каждым фоном.</UIRethemedLoadingScreen_Theme.colors.0.description>
+  <UIRethemedLoadingScreen_Theme.colors.0.group>Справочная информация</UIRethemedLoadingScreen_Theme.colors.0.group>
+  <UIRethemedLoadingScreen_Theme.colors.0.label>пространство</UIRethemedLoadingScreen_Theme.colors.0.label>
+  <UIRethemedLoadingScreen_Theme.colors.1.description>Главное свечение в космосе и капельница, остальные два следуют за ним, пока не выберешь их.</UIRethemedLoadingScreen_Theme.colors.1.description>
+  <UIRethemedLoadingScreen_Theme.colors.1.group>Справочная информация</UIRethemedLoadingScreen_Theme.colors.1.group>
+  <UIRethemedLoadingScreen_Theme.colors.1.label>первичный</UIRethemedLoadingScreen_Theme.colors.1.label>
+  <UIRethemedLoadingScreen_Theme.colors.2.description>Небо и большинство звезд.</UIRethemedLoadingScreen_Theme.colors.2.description>
+  <UIRethemedLoadingScreen_Theme.colors.2.group>Справочная информация</UIRethemedLoadingScreen_Theme.colors.2.group>
+  <UIRethemedLoadingScreen_Theme.colors.2.label>вторичный</UIRethemedLoadingScreen_Theme.colors.2.label>
+  <UIRethemedLoadingScreen_Theme.colors.3.description>Облачные тени, охлаждающие угли и несколько звезд.</UIRethemedLoadingScreen_Theme.colors.3.description>
+  <UIRethemedLoadingScreen_Theme.colors.3.group>Справочная информация</UIRethemedLoadingScreen_Theme.colors.3.group>
+  <UIRethemedLoadingScreen_Theme.colors.3.label>третичный</UIRethemedLoadingScreen_Theme.colors.3.label>
+  <UIRethemedLoadingScreen_Theme.colors.4.description>Отметьте мод, не сделанный для этой версии.</UIRethemedLoadingScreen_Theme.colors.4.description>
+  <UIRethemedLoadingScreen_Theme.colors.4.group>Окно загрузки</UIRethemedLoadingScreen_Theme.colors.4.group>
+  <UIRethemedLoadingScreen_Theme.colors.4.label>Не создан для этой версии</UIRethemedLoadingScreen_Theme.colors.4.label>
+  <UIRethemedLoadingScreen_Theme.description>Загрузочный фон и окно загрузки.</UIRethemedLoadingScreen_Theme.description>
+  <UIRethemedLoadingScreen_Theme.label>экран загрузки</UIRethemedLoadingScreen_Theme.label>
+</LanguageData>

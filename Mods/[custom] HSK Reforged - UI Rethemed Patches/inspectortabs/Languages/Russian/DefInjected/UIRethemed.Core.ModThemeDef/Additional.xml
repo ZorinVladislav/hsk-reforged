@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Theme.colors.0.description>Повреждение Мели и статистика ближнего боя на вкладке Гир.</UIRethemedInspectorTabs_Theme.colors.0.description>
+  <UIRethemedInspectorTabs_Theme.colors.0.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.0.group>
+  <UIRethemedInspectorTabs_Theme.colors.0.label>ближний бой</UIRethemedInspectorTabs_Theme.colors.0.label>
+  <UIRethemedInspectorTabs_Theme.colors.1.description>Диапазон повреждений и статистика на вкладке Снаряжение.</UIRethemedInspectorTabs_Theme.colors.1.description>
+  <UIRethemedInspectorTabs_Theme.colors.1.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.1.group>
+  <UIRethemedInspectorTabs_Theme.colors.1.label>дальний бой</UIRethemedInspectorTabs_Theme.colors.1.label>
+  <UIRethemedInspectorTabs_Theme.colors.10.description>Переговорная способность.</UIRethemedInspectorTabs_Theme.colors.10.description>
+  <UIRethemedInspectorTabs_Theme.colors.10.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.10.group>
+  <UIRethemedInspectorTabs_Theme.colors.10.label>переговоры</UIRethemedInspectorTabs_Theme.colors.10.label>
+  <UIRethemedInspectorTabs_Theme.colors.11.description>Сила преобразования.</UIRethemedInspectorTabs_Theme.colors.11.description>
+  <UIRethemedInspectorTabs_Theme.colors.11.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.11.group>
+  <UIRethemedInspectorTabs_Theme.colors.11.label>преобразование</UIRethemedInspectorTabs_Theme.colors.11.label>
+  <UIRethemedInspectorTabs_Theme.colors.12.description>Наилучшие точки элемента, на его значке в картах наведения Снаряжение.</UIRethemedInspectorTabs_Theme.colors.12.description>
+  <UIRethemedInspectorTabs_Theme.colors.12.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.12.group>
+  <UIRethemedInspectorTabs_Theme.colors.12.label>прочность</UIRethemedInspectorTabs_Theme.colors.12.label>
+  <UIRethemedInspectorTabs_Theme.colors.13.description>Самая холодная персонажа удобна в и изоляция от холода.</UIRethemedInspectorTabs_Theme.colors.13.description>
+  <UIRethemedInspectorTabs_Theme.colors.13.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.13.group>
+  <UIRethemedInspectorTabs_Theme.colors.13.label>холодный</UIRethemedInspectorTabs_Theme.colors.13.label>
+  <UIRethemedInspectorTabs_Theme.colors.14.description>Самая горячая персонажа удобна и изоляция от жары.</UIRethemedInspectorTabs_Theme.colors.14.description>
+  <UIRethemedInspectorTabs_Theme.colors.14.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.14.group>
+  <UIRethemedInspectorTabs_Theme.colors.14.label>жарко</UIRethemedInspectorTabs_Theme.colors.14.label>
+  <UIRethemedInspectorTabs_Theme.colors.15.description>Уровень, который хорош и что хорошо: способность или часть тела при полном здоровье, потребность, которая удовлетворена, хорошее настроение и мысли, поднимающие его, опыт предыстории получает.</UIRethemedInspectorTabs_Theme.colors.15.description>
+  <UIRethemedInspectorTabs_Theme.colors.15.group>Уровни</UIRethemedInspectorTabs_Theme.colors.15.group>
+  <UIRethemedInspectorTabs_Theme.colors.15.label>хорошо</UIRethemedInspectorTabs_Theme.colors.15.label>
+  <UIRethemedInspectorTabs_Theme.colors.16.description>Уровень становится низким и то, что нужно смотреть: ослабленная способность, больная часть тела, потребность ниже половины, незначительный риск разрыва, боль.</UIRethemedInspectorTabs_Theme.colors.16.description>
+  <UIRethemedInspectorTabs_Theme.colors.16.group>Уровни</UIRethemedInspectorTabs_Theme.colors.16.group>
+  <UIRethemedInspectorTabs_Theme.colors.16.label>низкий</UIRethemedInspectorTabs_Theme.colors.16.label>
+  <UIRethemedInspectorTabs_Theme.colors.17.description>Уровень опасности и то, что происходит неправильно: способность, которая плоха или ушла, сильно повреждена или отсутствует, потребность почти пуста, экстремальный риск разрыва и мысли, затягивающие настроение, работа, которую колонист не может сделать.</UIRethemedInspectorTabs_Theme.colors.17.description>
+  <UIRethemedInspectorTabs_Theme.colors.17.group>Уровни</UIRethemedInspectorTabs_Theme.colors.17.group>
+  <UIRethemedInspectorTabs_Theme.colors.17.label>плохо</UIRethemedInspectorTabs_Theme.colors.17.label>
+  <UIRethemedInspectorTabs_Theme.colors.18.description>Способность выше обычной, из бионической части или лекарства.</UIRethemedInspectorTabs_Theme.colors.18.description>
+  <UIRethemedInspectorTabs_Theme.colors.18.group>Уровни</UIRethemedInspectorTabs_Theme.colors.18.group>
+  <UIRethemedInspectorTabs_Theme.colors.18.label>выше нормы</UIRethemedInspectorTabs_Theme.colors.18.label>
+  <UIRethemedInspectorTabs_Theme.colors.19.description>Нейтральное настроение, между незначительным перерывом и содержанием, и мысль, которая немного поднимает настроение, с цветными настроениями.</UIRethemedInspectorTabs_Theme.colors.19.description>
+  <UIRethemedInspectorTabs_Theme.colors.19.group>Настроение</UIRethemedInspectorTabs_Theme.colors.19.group>
+  <UIRethemedInspectorTabs_Theme.colors.19.label>нейтральный</UIRethemedInspectorTabs_Theme.colors.19.label>
+  <UIRethemedInspectorTabs_Theme.colors.2.description>Дальность стрельбы.</UIRethemedInspectorTabs_Theme.colors.2.description>
+  <UIRethemedInspectorTabs_Theme.colors.2.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.2.group>
+  <UIRethemedInspectorTabs_Theme.colors.2.label>дальность</UIRethemedInspectorTabs_Theme.colors.2.label>
+  <UIRethemedInspectorTabs_Theme.colors.20.description>Бар настроения и его линия, когда-то колонист, находятся в крайнем риске разрыва, с цветными настроениями.</UIRethemedInspectorTabs_Theme.colors.20.description>
+  <UIRethemedInspectorTabs_Theme.colors.20.group>Настроение</UIRethemedInspectorTabs_Theme.colors.20.group>
+  <UIRethemedInspectorTabs_Theme.colors.20.label>умственный разрыв</UIRethemedInspectorTabs_Theme.colors.20.label>
+  <UIRethemedInspectorTabs_Theme.colors.21.description>Бар настроения в его самом счастливом, с цветными настроениями.</UIRethemedInspectorTabs_Theme.colors.21.description>
+  <UIRethemedInspectorTabs_Theme.colors.21.group>Настроение</UIRethemedInspectorTabs_Theme.colors.21.group>
+  <UIRethemedInspectorTabs_Theme.colors.21.label>очень счастлив</UIRethemedInspectorTabs_Theme.colors.21.label>
+  <UIRethemedInspectorTabs_Theme.colors.22.description>Повязка на вкладке «Здоровье» для некачественной обработки; лучшая обработка идет в сторону другого цвета.</UIRethemedInspectorTabs_Theme.colors.22.description>
+  <UIRethemedInspectorTabs_Theme.colors.22.group>Лечение</UIRethemedInspectorTabs_Theme.colors.22.group>
+  <UIRethemedInspectorTabs_Theme.colors.22.label>плохо склонен</UIRethemedInspectorTabs_Theme.colors.22.label>
+  <UIRethemedInspectorTabs_Theme.colors.23.description>Повязка на вкладке «Здоровье» для лучшего ухода; более бедное обращение идет к другому цвету.</UIRethemedInspectorTabs_Theme.colors.23.description>
+  <UIRethemedInspectorTabs_Theme.colors.23.group>Лечение</UIRethemedInspectorTabs_Theme.colors.23.group>
+  <UIRethemedInspectorTabs_Theme.colors.23.label>хорошо увязывается</UIRethemedInspectorTabs_Theme.colors.23.label>
+  <UIRethemedInspectorTabs_Theme.colors.24.description>Непреднамеренный ожог в конце строки на вкладке «Здоровье»: от огня, электричества, химических веществ, кислоты или вакуума.</UIRethemedInspectorTabs_Theme.colors.24.description>
+  <UIRethemedInspectorTabs_Theme.colors.24.group>Раны</UIRethemedInspectorTabs_Theme.colors.24.group>
+  <UIRethemedInspectorTabs_Theme.colors.24.label>ожог</UIRethemedInspectorTabs_Theme.colors.24.label>
+  <UIRethemedInspectorTabs_Theme.colors.25.description>Неожиданные синяки, сдавливания или трещины в конце строки на вкладке «Здоровье».</UIRethemedInspectorTabs_Theme.colors.25.description>
+  <UIRethemedInspectorTabs_Theme.colors.25.group>Раны</UIRethemedInspectorTabs_Theme.colors.25.group>
+  <UIRethemedInspectorTabs_Theme.colors.25.label>тупая рана</UIRethemedInspectorTabs_Theme.colors.25.label>
+  <UIRethemedInspectorTabs_Theme.colors.26.description>Предупреждение об инфекции на вкладке "Здоровье", и споры, которые от него отрываются.</UIRethemedInspectorTabs_Theme.colors.26.description>
+  <UIRethemedInspectorTabs_Theme.colors.26.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.26.group>
+  <UIRethemedInspectorTabs_Theme.colors.26.label>инфекция</UIRethemedInspectorTabs_Theme.colors.26.label>
+  <UIRethemedInspectorTabs_Theme.colors.27.description>Иконка предупреждения о гриппе на вкладке "Здоровье", и споры, которые от него отрываются.</UIRethemedInspectorTabs_Theme.colors.27.description>
+  <UIRethemedInspectorTabs_Theme.colors.27.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.27.group>
+  <UIRethemedInspectorTabs_Theme.colors.27.label>грипп</UIRethemedInspectorTabs_Theme.colors.27.label>
+  <UIRethemedInspectorTabs_Theme.colors.28.description>Иконка предупреждения о чуме на вкладке "Здоровье", и споры, сходящие с нее.</UIRethemedInspectorTabs_Theme.colors.28.description>
+  <UIRethemedInspectorTabs_Theme.colors.28.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.28.group>
+  <UIRethemedInspectorTabs_Theme.colors.28.label>чума</UIRethemedInspectorTabs_Theme.colors.28.label>
+  <UIRethemedInspectorTabs_Theme.colors.29.description>Иконка предупреждения о малярии на вкладке "Здоровье", и споры, сходящие с нее.</UIRethemedInspectorTabs_Theme.colors.29.description>
+  <UIRethemedInspectorTabs_Theme.colors.29.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.29.group>
+  <UIRethemedInspectorTabs_Theme.colors.29.label>малярия</UIRethemedInspectorTabs_Theme.colors.29.label>
+  <UIRethemedInspectorTabs_Theme.colors.3.description>Защита от острых повреждений.</UIRethemedInspectorTabs_Theme.colors.3.description>
+  <UIRethemedInspectorTabs_Theme.colors.3.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.3.group>
+  <UIRethemedInspectorTabs_Theme.colors.3.label>острая броня</UIRethemedInspectorTabs_Theme.colors.3.label>
+  <UIRethemedInspectorTabs_Theme.colors.30.description>Иконка предупреждения о спящем заболевании на вкладке «Здоровье», и «z» поднимается с нее.</UIRethemedInspectorTabs_Theme.colors.30.description>
+  <UIRethemedInspectorTabs_Theme.colors.30.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.30.group>
+  <UIRethemedInspectorTabs_Theme.colors.30.label>сонная болезнь</UIRethemedInspectorTabs_Theme.colors.30.label>
+  <UIRethemedInspectorTabs_Theme.colors.31.description>На вкладке "Здоровье" значок предупреждения о гниении легких, и от него поднимаются вонючие облака.</UIRethemedInspectorTabs_Theme.colors.31.description>
+  <UIRethemedInspectorTabs_Theme.colors.31.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.31.group>
+  <UIRethemedInspectorTabs_Theme.colors.31.label>легочная гниль</UIRethemedInspectorTabs_Theme.colors.31.label>
+  <UIRethemedInspectorTabs_Theme.colors.32.description>Предупреждение о гниении крови на вкладке "Здоровье", и капли, падающие с нее.</UIRethemedInspectorTabs_Theme.colors.32.description>
+  <UIRethemedInspectorTabs_Theme.colors.32.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.32.group>
+  <UIRethemedInspectorTabs_Theme.colors.32.label>кровь гниет</UIRethemedInspectorTabs_Theme.colors.32.label>
+  <UIRethemedInspectorTabs_Theme.colors.33.description>Предупреждение о болезни у младенцев на вкладке «Здоровье», и споры, сходящие с него.</UIRethemedInspectorTabs_Theme.colors.33.description>
+  <UIRethemedInspectorTabs_Theme.colors.33.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.33.group>
+  <UIRethemedInspectorTabs_Theme.colors.33.label>детская болезнь</UIRethemedInspectorTabs_Theme.colors.33.label>
+  <UIRethemedInspectorTabs_Theme.colors.34.description>На вкладке "Здоровье" значок предупреждения о токсичном накоплении, и облака токсикологических газов, поднимающиеся с него.</UIRethemedInspectorTabs_Theme.colors.34.description>
+  <UIRethemedInspectorTabs_Theme.colors.34.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.34.group>
+  <UIRethemedInspectorTabs_Theme.colors.34.label>токсичное накопление</UIRethemedInspectorTabs_Theme.colors.34.label>
+  <UIRethemedInspectorTabs_Theme.colors.35.description>На вкладке "Здоровье" значок предупреждения о недоедании, и крохи, падающие с него.</UIRethemedInspectorTabs_Theme.colors.35.description>
+  <UIRethemedInspectorTabs_Theme.colors.35.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.35.group>
+  <UIRethemedInspectorTabs_Theme.colors.35.label>недоедание</UIRethemedInspectorTabs_Theme.colors.35.label>
+  <UIRethemedInspectorTabs_Theme.colors.36.description>Предупреждение о переохлаждении на вкладке «Здоровье», и мороз, дрейфующий вокруг него.</UIRethemedInspectorTabs_Theme.colors.36.description>
+  <UIRethemedInspectorTabs_Theme.colors.36.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.36.group>
+  <UIRethemedInspectorTabs_Theme.colors.36.label>переохлаждение</UIRethemedInspectorTabs_Theme.colors.36.label>
+  <UIRethemedInspectorTabs_Theme.colors.37.description>Предупреждение об тепловом ударе на вкладке "Здоровье", и угли, поднимающиеся с него.</UIRethemedInspectorTabs_Theme.colors.37.description>
+  <UIRethemedInspectorTabs_Theme.colors.37.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.37.group>
+  <UIRethemedInspectorTabs_Theme.colors.37.label>тепловой удар</UIRethemedInspectorTabs_Theme.colors.37.label>
+  <UIRethemedInspectorTabs_Theme.colors.38.description>Иконка предупреждения о вакуумном воздействии на вкладке «Здоровье», и воздух, вытекающий из нее.</UIRethemedInspectorTabs_Theme.colors.38.description>
+  <UIRethemedInspectorTabs_Theme.colors.38.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.38.group>
+  <UIRethemedInspectorTabs_Theme.colors.38.label>вакуумное воздействие</UIRethemedInspectorTabs_Theme.colors.38.label>
+  <UIRethemedInspectorTabs_Theme.colors.39.description>Предупреждение о сердечном приступе на вкладке "Здоровье", удар.</UIRethemedInspectorTabs_Theme.colors.39.description>
+  <UIRethemedInspectorTabs_Theme.colors.39.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.39.group>
+  <UIRethemedInspectorTabs_Theme.colors.39.label>сердечный приступ</UIRethemedInspectorTabs_Theme.colors.39.label>
+  <UIRethemedInspectorTabs_Theme.colors.4.description>Защита от тупого повреждения.</UIRethemedInspectorTabs_Theme.colors.4.description>
+  <UIRethemedInspectorTabs_Theme.colors.4.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.4.group>
+  <UIRethemedInspectorTabs_Theme.colors.4.label>тупая броня</UIRethemedInspectorTabs_Theme.colors.4.label>
+  <UIRethemedInspectorTabs_Theme.colors.40.description>Предупреждение о закупорке артерий на вкладке "Здоровье", удар.</UIRethemedInspectorTabs_Theme.colors.40.description>
+  <UIRethemedInspectorTabs_Theme.colors.40.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.40.group>
+  <UIRethemedInspectorTabs_Theme.colors.40.label>блокировка артерий</UIRethemedInspectorTabs_Theme.colors.40.label>
+  <UIRethemedInspectorTabs_Theme.colors.41.description>Предупреждение о передозировке наркотиков на вкладке "Здоровье", и с него сходят пятнышки.</UIRethemedInspectorTabs_Theme.colors.41.description>
+  <UIRethemedInspectorTabs_Theme.colors.41.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.41.group>
+  <UIRethemedInspectorTabs_Theme.colors.41.label>передозировка наркотиков</UIRethemedInspectorTabs_Theme.colors.41.label>
+  <UIRethemedInspectorTabs_Theme.colors.42.description>Предупреждение о распаде органа на вкладке "Здоровье", и крохи, падающие с него.</UIRethemedInspectorTabs_Theme.colors.42.description>
+  <UIRethemedInspectorTabs_Theme.colors.42.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.42.group>
+  <UIRethemedInspectorTabs_Theme.colors.42.label>органный распад</UIRethemedInspectorTabs_Theme.colors.42.label>
+  <UIRethemedInspectorTabs_Theme.colors.43.description>Значок предупреждения о химической зависимости на вкладке «Здоровье» и кольца, распространяющиеся от него.</UIRethemedInspectorTabs_Theme.colors.43.description>
+  <UIRethemedInspectorTabs_Theme.colors.43.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.43.group>
+  <UIRethemedInspectorTabs_Theme.colors.43.label>Химическая зависимость</UIRethemedInspectorTabs_Theme.colors.43.label>
+  <UIRethemedInspectorTabs_Theme.colors.44.description>Предупреждение о психозе воскресения на вкладке «Здоровье» и кольца, распространяющиеся от него.</UIRethemedInspectorTabs_Theme.colors.44.description>
+  <UIRethemedInspectorTabs_Theme.colors.44.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.44.group>
+  <UIRethemedInspectorTabs_Theme.colors.44.label>психоз воскресения</UIRethemedInspectorTabs_Theme.colors.44.label>
+  <UIRethemedInspectorTabs_Theme.colors.45.description>Боль, которая прошла серьезно, на вкладке "Здоровье".</UIRethemedInspectorTabs_Theme.colors.45.description>
+  <UIRethemedInspectorTabs_Theme.colors.45.group>Таблички</UIRethemedInspectorTabs_Theme.colors.45.group>
+  <UIRethemedInspectorTabs_Theme.colors.45.label>сильная боль</UIRethemedInspectorTabs_Theme.colors.45.label>
+  <UIRethemedInspectorTabs_Theme.colors.46.description>Голова Заключенного и бирки заключенного, как их называет игра.</UIRethemedInspectorTabs_Theme.colors.46.description>
+  <UIRethemedInspectorTabs_Theme.colors.46.group>Таблички</UIRethemedInspectorTabs_Theme.colors.46.group>
+  <UIRethemedInspectorTabs_Theme.colors.46.label>заключенный</UIRethemedInspectorTabs_Theme.colors.46.label>
+  <UIRethemedInspectorTabs_Theme.colors.47.description>Голова раба и бирки раба, как их называет игра.</UIRethemedInspectorTabs_Theme.colors.47.description>
+  <UIRethemedInspectorTabs_Theme.colors.47.group>Таблички</UIRethemedInspectorTabs_Theme.colors.47.group>
+  <UIRethemedInspectorTabs_Theme.colors.47.label>раб</UIRethemedInspectorTabs_Theme.colors.47.label>
+  <UIRethemedInspectorTabs_Theme.colors.48.description>Работа с королевским титулом исключается на вкладке «Био», как показывает игра.</UIRethemedInspectorTabs_Theme.colors.48.description>
+  <UIRethemedInspectorTabs_Theme.colors.48.group>Таблички</UIRethemedInspectorTabs_Theme.colors.48.group>
+  <UIRethemedInspectorTabs_Theme.colors.48.label>Работать, чтобы заголовок исключал</UIRethemedInspectorTabs_Theme.colors.48.label>
+  <UIRethemedInspectorTabs_Theme.colors.49.description>Половая метка на табличке с именем Био.</UIRethemedInspectorTabs_Theme.colors.49.description>
+  <UIRethemedInspectorTabs_Theme.colors.49.group>Таблички</UIRethemedInspectorTabs_Theme.colors.49.group>
+  <UIRethemedInspectorTabs_Theme.colors.49.label>мужчина</UIRethemedInspectorTabs_Theme.colors.49.label>
+  <UIRethemedInspectorTabs_Theme.colors.5.description>Защита от жары.</UIRethemedInspectorTabs_Theme.colors.5.description>
+  <UIRethemedInspectorTabs_Theme.colors.5.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.5.group>
+  <UIRethemedInspectorTabs_Theme.colors.5.label>броня с теплом</UIRethemedInspectorTabs_Theme.colors.5.label>
+  <UIRethemedInspectorTabs_Theme.colors.50.description>Половая метка на табличке с именем Био.</UIRethemedInspectorTabs_Theme.colors.50.description>
+  <UIRethemedInspectorTabs_Theme.colors.50.group>Таблички</UIRethemedInspectorTabs_Theme.colors.50.group>
+  <UIRethemedInspectorTabs_Theme.colors.50.label>женщина</UIRethemedInspectorTabs_Theme.colors.50.label>
+  <UIRethemedInspectorTabs_Theme.colors.51.description>Кнопка романтики на вкладке «Социал».</UIRethemedInspectorTabs_Theme.colors.51.description>
+  <UIRethemedInspectorTabs_Theme.colors.51.group>Таблички</UIRethemedInspectorTabs_Theme.colors.51.group>
+  <UIRethemedInspectorTabs_Theme.colors.51.label>любовник</UIRethemedInspectorTabs_Theme.colors.51.label>
+  <UIRethemedInspectorTabs_Theme.colors.6.description>Защита от вакуума.</UIRethemedInspectorTabs_Theme.colors.6.description>
+  <UIRethemedInspectorTabs_Theme.colors.6.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.6.group>
+  <UIRethemedInspectorTabs_Theme.colors.6.label>вакуумное сопротивление</UIRethemedInspectorTabs_Theme.colors.6.label>
+  <UIRethemedInspectorTabs_Theme.colors.7.description>Защита от токсинов.</UIRethemedInspectorTabs_Theme.colors.7.description>
+  <UIRethemedInspectorTabs_Theme.colors.7.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.7.group>
+  <UIRethemedInspectorTabs_Theme.colors.7.label>токсическая устойчивость</UIRethemedInspectorTabs_Theme.colors.7.label>
+  <UIRethemedInspectorTabs_Theme.colors.8.description>Психическая чувствительность и психическая статистика.</UIRethemedInspectorTabs_Theme.colors.8.description>
+  <UIRethemedInspectorTabs_Theme.colors.8.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.8.group>
+  <UIRethemedInspectorTabs_Theme.colors.8.label>экстрасенс</UIRethemedInspectorTabs_Theme.colors.8.label>
+  <UIRethemedInspectorTabs_Theme.colors.9.description>Социальное воздействие.</UIRethemedInspectorTabs_Theme.colors.9.description>
+  <UIRethemedInspectorTabs_Theme.colors.9.group>Характеристики снаряжения</UIRethemedInspectorTabs_Theme.colors.9.group>
+  <UIRethemedInspectorTabs_Theme.colors.9.label>Социальные последствия</UIRethemedInspectorTabs_Theme.colors.9.label>
+  <UIRethemedInspectorTabs_Theme.description>Био, Гир, социальные потребности, здоровье, обучение и журнал вкладки, а также Земля и планета мира.</UIRethemedInspectorTabs_Theme.description>
+  <UIRethemedInspectorTabs_Theme.label>инспекторские вкладки</UIRethemedInspectorTabs_Theme.label>
+  <UIRethemedInspectorTabs_Theme.patterns.0.description>Узор на каждой вкладке, выцветающий слева, в акценте титульной панели.</UIRethemedInspectorTabs_Theme.patterns.0.description>
+  <UIRethemedInspectorTabs_Theme.patterns.0.group>Узоры</UIRethemedInspectorTabs_Theme.patterns.0.group>
+  <UIRethemedInspectorTabs_Theme.patterns.0.label>Название бара</UIRethemedInspectorTabs_Theme.patterns.0.label>
+  <UIRethemedInspectorTabs_Theme.patterns.1.description>Рисунок за портретом персонажи на вкладках «Био и заключенный» и бумажной кукле вкладки «Гир».</UIRethemedInspectorTabs_Theme.patterns.1.description>
+  <UIRethemedInspectorTabs_Theme.patterns.1.group>Узоры</UIRethemedInspectorTabs_Theme.patterns.1.group>
+  <UIRethemedInspectorTabs_Theme.patterns.1.label>портретный слот</UIRethemedInspectorTabs_Theme.patterns.1.label>
+  <UIRethemedInspectorTabs_Theme.patterns.2.description>Рисунок того, что находится в цветном слоте: оборудование вкладки Снаряжение по его качеству, сравниваемые предметы и операции вкладки Health.</UIRethemedInspectorTabs_Theme.patterns.2.description>
+  <UIRethemedInspectorTabs_Theme.patterns.2.group>Узоры</UIRethemedInspectorTabs_Theme.patterns.2.group>
+  <UIRethemedInspectorTabs_Theme.patterns.2.label>слоты для предметов</UIRethemedInspectorTabs_Theme.patterns.2.label>
+</LanguageData>

@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedRelationships_AgeAndStanding>Возраст: {0}. {1}.</UIRethemedRelationships_AgeAndStanding>
+  <UIRethemedRelationships_AlsoShow>Также шоу</UIRethemedRelationships_AlsoShow>
+  <UIRethemedRelationships_Capped>Интернет останавливается у ближайших {0} людей. Предел находится в настройках мода.</UIRethemedRelationships_Capped>
+  <UIRethemedRelationships_Chip_BondsTip>Связанные животные.</UIRethemedRelationships_Chip_BondsTip>
+  <UIRethemedRelationships_Chip_Dead>Мертвый</UIRethemedRelationships_Chip_Dead>
+  <UIRethemedRelationships_Chip_DeadTip>Мертвые, и те, кого игра помнит только. Неизвестный, тот, кто присоединяется к живым родственникам, остается маленьким узлом. Счет - сколько он принесет.</UIRethemedRelationships_Chip_DeadTip>
+  <UIRethemedRelationships_Chip_Exes>Экстерьеры</UIRethemedRelationships_Chip_Exes>
+  <UIRethemedRelationships_Chip_ExesTip>Бывшие мужья, жены и любовники.</UIRethemedRelationships_Chip_ExesTip>
+  <UIRethemedRelationships_Chip_Family>Семья</UIRethemedRelationships_Chip_Family>
+  <UIRethemedRelationships_Chip_FamilyTip>Родители, дети, братья и сестры, и более широкая семья от них.</UIRethemedRelationships_Chip_FamilyTip>
+  <UIRethemedRelationships_Chip_Friends>Друзья</UIRethemedRelationships_Chip_Friends>
+  <UIRethemedRelationships_Chip_FriendsTip>Те, кто в центре, хорошо думают: мнение о +20 или более.</UIRethemedRelationships_Chip_FriendsTip>
+  <UIRethemedRelationships_Chip_Partners>Партнеры</UIRethemedRelationships_Chip_Partners>
+  <UIRethemedRelationships_Chip_PartnersTip>Мужья, жены, женихи и любовники, а также члены семьи.</UIRethemedRelationships_Chip_PartnersTip>
+  <UIRethemedRelationships_Chip_Rivals>Соперники</UIRethemedRelationships_Chip_Rivals>
+  <UIRethemedRelationships_Chip_RivalsTip>Те, что посередине не выдерживают: мнение -20 или меньше. Враги - соперники в -50 или меньше.</UIRethemedRelationships_Chip_RivalsTip>
+  <UIRethemedRelationships_Chip_Unmet>Никогда не встречался</UIRethemedRelationships_Chip_Unmet>
+  <UIRethemedRelationships_Chip_UnmetTip>Родственники колонии никогда не встречались, чего не показывает собственная вкладка игры Social.</UIRethemedRelationships_Chip_UnmetTip>
+  <UIRethemedRelationships_ClickTip>Нажмите, чтобы поместить их в середину.</UIRethemedRelationships_ClickTip>
+  <UIRethemedRelationships_CloseFriend>Близкий друг</UIRethemedRelationships_CloseFriend>
+  <UIRethemedRelationships_Colonist>Колонист</UIRethemedRelationships_Colonist>
+  <UIRethemedRelationships_Dead>Мертвый</UIRethemedRelationships_Dead>
+  <UIRethemedRelationships_Enemy>Враг</UIRethemedRelationships_Enemy>
+  <UIRethemedRelationships_FiltersFoldedTip>Некоторые виды галстуков не доступны в Интернете.</UIRethemedRelationships_FiltersFoldedTip>
+  <UIRethemedRelationships_Friend>Друг друга</UIRethemedRelationships_Friend>
+  <UIRethemedRelationships_GraphHint>Перетащите, прокрутите, чтобы увеличить семью, нажмите на кого-нибудь, чтобы поместить их в середину.</UIRethemedRelationships_GraphHint>
+  <UIRethemedRelationships_InView>{0} из {1} с учетом</UIRethemedRelationships_InView>
+  <UIRethemedRelationships_Kin_AnimalsTip>Животные привязываются к тому, что находится посередине.</UIRethemedRelationships_Kin_AnimalsTip>
+  <UIRethemedRelationships_Kin_AuntsAndUncles>Тети и дяди</UIRethemedRelationships_Kin_AuntsAndUncles>
+  <UIRethemedRelationships_Kin_AuntsAndUnclesTip>Братья и сестры их родителей, а также их бабушки и дедушки.</UIRethemedRelationships_Kin_AuntsAndUnclesTip>
+  <UIRethemedRelationships_Kin_Children>Дети</UIRethemedRelationships_Kin_Children>
+  <UIRethemedRelationships_Kin_ChildrenTip>Сыновья и дочери.</UIRethemedRelationships_Kin_ChildrenTip>
+  <UIRethemedRelationships_Kin_Cousins>Кузены</UIRethemedRelationships_Kin_Cousins>
+  <UIRethemedRelationships_Kin_CousinsTip>Дети тётей и дядей, а также двоюродных братьев.</UIRethemedRelationships_Kin_CousinsTip>
+  <UIRethemedRelationships_Kin_Exes>Экстерьеры</UIRethemedRelationships_Kin_Exes>
+  <UIRethemedRelationships_Kin_ExesTip>Бывшие мужья, жены и любовники.</UIRethemedRelationships_Kin_ExesTip>
+  <UIRethemedRelationships_Kin_Friends>Друзья</UIRethemedRelationships_Kin_Friends>
+  <UIRethemedRelationships_Kin_FriendsTip>Те, кто в центре, хорошо думают: мнение о +20 или более.</UIRethemedRelationships_Kin_FriendsTip>
+  <UIRethemedRelationships_Kin_Grandchildren>Внуки</UIRethemedRelationships_Kin_Grandchildren>
+  <UIRethemedRelationships_Kin_GrandchildrenTip>Внуки и те, кто после них.</UIRethemedRelationships_Kin_GrandchildrenTip>
+  <UIRethemedRelationships_Kin_Grandparents>Бабушки и дедушки</UIRethemedRelationships_Kin_Grandparents>
+  <UIRethemedRelationships_Kin_GrandparentsTip>Дедушки и те, кто был до них.</UIRethemedRelationships_Kin_GrandparentsTip>
+  <UIRethemedRelationships_Kin_InLaws>Семья в браке</UIRethemedRelationships_Kin_InLaws>
+  <UIRethemedRelationships_Kin_InLawsTip>Семья достигается через партнера: родственников, приемную семью и партнеров их семей.</UIRethemedRelationships_Kin_InLawsTip>
+  <UIRethemedRelationships_Kin_NiecesAndNephews>Детеныши и племянники</UIRethemedRelationships_Kin_NiecesAndNephews>
+  <UIRethemedRelationships_Kin_NiecesAndNephewsTip>Дети их братьев и сестер, и их дети.</UIRethemedRelationships_Kin_NiecesAndNephewsTip>
+  <UIRethemedRelationships_Kin_Others>Другие родственники</UIRethemedRelationships_Kin_Others>
+  <UIRethemedRelationships_Kin_OthersTip>Все остальные в сети: дальние родственники и родственные животные.</UIRethemedRelationships_Kin_OthersTip>
+  <UIRethemedRelationships_Kin_Parents>Родители</UIRethemedRelationships_Kin_Parents>
+  <UIRethemedRelationships_Kin_ParentsTip>Матери и отцы, включая родившихся родителей.</UIRethemedRelationships_Kin_ParentsTip>
+  <UIRethemedRelationships_Kin_Partners>Партнеры</UIRethemedRelationships_Kin_Partners>
+  <UIRethemedRelationships_Kin_PartnersTip>Мужья, жены, женихи и любовники.</UIRethemedRelationships_Kin_PartnersTip>
+  <UIRethemedRelationships_Kin_Rivals>Соперники</UIRethemedRelationships_Kin_Rivals>
+  <UIRethemedRelationships_Kin_RivalsTip>Те, что посередине не выдерживают: мнение -20 или меньше. Враги - соперники в -50 или меньше.</UIRethemedRelationships_Kin_RivalsTip>
+  <UIRethemedRelationships_Kin_Siblings>Братья и сестры</UIRethemedRelationships_Kin_Siblings>
+  <UIRethemedRelationships_Kin_SiblingsTip>Братья и сестры, сводные братья и сестры в том числе.</UIRethemedRelationships_Kin_SiblingsTip>
+  <UIRethemedRelationships_KnotTip>Присоединяйтесь к родственникам, которые показывают. Спрятанные фильтрами: {0}</UIRethemedRelationships_KnotTip>
+  <UIRethemedRelationships_LinesNote>Каждая линия и кольцо в цвете того, как этот человек привязан к тому, с которого они свисают, и слова под ними говорят, что они к тому, кто посередине.</UIRethemedRelationships_LinesNote>
+  <UIRethemedRelationships_List_Fold>Сгибать</UIRethemedRelationships_List_Fold>
+  <UIRethemedRelationships_List_Unfold>Свернуть</UIRethemedRelationships_List_Unfold>
+  <UIRethemedRelationships_ModName>UI Rethemed — Отношения</UIRethemedRelationships_ModName>
+  <UIRethemedRelationships_NoFaction>Нет фракции</UIRethemedRelationships_NoFaction>
+  <UIRethemedRelationships_NoOne>Некому показать, выберите колониста слева.</UIRethemedRelationships_NoOne>
+  <UIRethemedRelationships_NotOnMap>Они не на карте или в караване.</UIRethemedRelationships_NotOnMap>
+  <UIRethemedRelationships_Opinions>Мнение {0} о персонаже: {1}. Мнение персонажа о {0}: {2}.</UIRethemedRelationships_Opinions>
+  <UIRethemedRelationships_PartnerLine>С {0}</UIRethemedRelationships_PartnerLine>
+  <UIRethemedRelationships_Prisoner>Заключенный</UIRethemedRelationships_Prisoner>
+  <UIRethemedRelationships_PutInMiddle>Поставьте в середину</UIRethemedRelationships_PutInMiddle>
+  <UIRethemedRelationships_RailFoldedTip>В колонии: {0}. Нажмите, чтобы открыть.</UIRethemedRelationships_RailFoldedTip>
+  <UIRethemedRelationships_Remembered>В мире больше нет: игра помнит только их имя.</UIRethemedRelationships_Remembered>
+  <UIRethemedRelationships_Rival>Соперник</UIRethemedRelationships_Rival>
+  <UIRethemedRelationships_RowTip>Нажмите, чтобы поместить их в середину. Двойной клик, чтобы найти их на карте.</UIRethemedRelationships_RowTip>
+  <UIRethemedRelationships_Settings_FiltersColumn>Колонка фильтров</UIRethemedRelationships_Settings_FiltersColumn>
+  <UIRethemedRelationships_Settings_FiltersColumnTip>Колонка фильтрующих чипов справа от вкладки. Выключено, она полностью исключена, и сеть занимает свое место, а фильтры, которые вы в последний раз установили, все еще применяются.</UIRethemedRelationships_Settings_FiltersColumnTip>
+  <UIRethemedRelationships_Settings_MostRelatives>Большинство людей</UIRethemedRelationships_Settings_MostRelatives>
+  <UIRethemedRelationships_Settings_MostRelativesTip>Интернет останавливается, как только он нашел это много, ближайший первый.</UIRethemedRelationships_Settings_MostRelativesTip>
+  <UIRethemedRelationships_Settings_MostSteps>Шаги наружу</UIRethemedRelationships_Settings_MostSteps>
+  <UIRethemedRelationships_Settings_MostStepsTip>Как далеко уходит семья: 1 родители, партнеры и дети; 2 добавляются бабушки и дедушки, внуки, тети и племянники; и так далее.</UIRethemedRelationships_Settings_MostStepsTip>
+  <UIRethemedRelationships_Settings_OthersBonds>Одни животные других людей</UIRethemedRelationships_Settings_OthersBonds>
+  <UIRethemedRelationships_Settings_OthersBondsTip>Животные связаны с кем-то в сети, например, с партнером или родителем. Только животные связаны с кем-то в середине шоу. Фишка фильтра животных скрывает их всех.</UIRethemedRelationships_Settings_OthersBondsTip>
+  <UIRethemedRelationships_Settings_Portraits>Новые портреты в раме</UIRethemedRelationships_Settings_Portraits>
+  <UIRethemedRelationships_Settings_PortraitsTip>Сколько портретов рисуется в первый раз каждый кадр, когда вы перемещаетесь по сети. Меньше держит его плавным на медленном компьютере; остальные показывают силуэт на мгновение.</UIRethemedRelationships_Settings_PortraitsTip>
+  <UIRethemedRelationships_Settings_ReachCard>Большие семьи</UIRethemedRelationships_Settings_ReachCard>
+  <UIRethemedRelationships_Settings_Tab>Ссылка на отношения</UIRethemedRelationships_Settings_Tab>
+  <UIRethemedRelationships_Settings_TabName>Ссылка на отношения</UIRethemedRelationships_Settings_TabName>
+  <UIRethemedRelationships_Settings_TabTip>На вкладке внизу, на которой изображена семья колониста, его партнеры, друзья и соперники, как паутина вокруг них.</UIRethemedRelationships_Settings_TabTip>
+  <UIRethemedRelationships_Settings_WebCard>Интернет</UIRethemedRelationships_Settings_WebCard>
+  <UIRethemedRelationships_Settings_WebHint>Только то, что на виду, рисуется, так что большая семья стоит мало, пока вы не увеличите все это.</UIRethemedRelationships_Settings_WebHint>
+  <UIRethemedRelationships_Settings_WebSummary>{0} человек, {1} шаг</UIRethemedRelationships_Settings_WebSummary>
+  <UIRethemedRelationships_ShowOnMap>Показать на карте</UIRethemedRelationships_ShowOnMap>
+  <UIRethemedRelationships_Slave>Раб</UIRethemedRelationships_Slave>
+  <UIRethemedRelationships_Stat_ColonyTip>Колонисты, рабы и заключенные, где бы они ни находились.</UIRethemedRelationships_Stat_ColonyTip>
+  <UIRethemedRelationships_Stat_CouplesTip>Мужья и жены, женихи и любовники в колонии.</UIRethemedRelationships_Stat_CouplesTip>
+  <UIRethemedRelationships_Stat_FriendshipsTip>Пары в колонии, где хотя бы один считает другого другом.</UIRethemedRelationships_Stat_FriendshipsTip>
+  <UIRethemedRelationships_Stat_RivalriesTip>Пары в колонии, где хотя бы один считает другого соперником.</UIRethemedRelationships_Stat_RivalriesTip>
+  <UIRethemedRelationships_TieTo>{0} - {1}.</UIRethemedRelationships_TieTo>
+  <UIRethemedRelationships_TrayFamilyTip>Известно живых родственников: {0}.</UIRethemedRelationships_TrayFamilyTip>
+  <UIRethemedRelationships_TrayFriendsTip>Друзей в колонии: {0}.</UIRethemedRelationships_TrayFriendsTip>
+  <UIRethemedRelationships_TrayRivalsTip>Соперников в колонии: {0}.</UIRethemedRelationships_TrayRivalsTip>
+  <UIRethemedRelationships_UnmetTip>Колония никогда не встречала их.</UIRethemedRelationships_UnmetTip>
+  <UIRethemedRelationships_ViewButton>Вид: {0}</UIRethemedRelationships_ViewButton>
+  <UIRethemedRelationships_ViewButtonTip>Выберите, как будет показана сеть.</UIRethemedRelationships_ViewButtonTip>
+  <UIRethemedRelationships_ViewMenu>Показать Интернет как</UIRethemedRelationships_ViewMenu>
+  <UIRethemedRelationships_View_Families>Семейные группы</UIRethemedRelationships_View_Families>
+  <UIRethemedRelationships_View_FamiliesTip>Партнёры бок о бок, дети, разветвляющиеся от пары.</UIRethemedRelationships_View_FamiliesTip>
+  <UIRethemedRelationships_View_Kinds>Сгруппированный по видам</UIRethemedRelationships_View_Kinds>
+  <UIRethemedRelationships_View_KindsTip>Пузырь для каждого вида вокруг одного в середине, те из него в дуге за ее пределами.</UIRethemedRelationships_View_KindsTip>
+  <UIRethemedRelationships_View_ListTip>Каждый вид в качестве карты, те из них, перечисленные под ним.</UIRethemedRelationships_View_ListTip>
+  <UIRethemedRelationships_WebOf>Семья и друзья {0}</UIRethemedRelationships_WebOf>
+</LanguageData>

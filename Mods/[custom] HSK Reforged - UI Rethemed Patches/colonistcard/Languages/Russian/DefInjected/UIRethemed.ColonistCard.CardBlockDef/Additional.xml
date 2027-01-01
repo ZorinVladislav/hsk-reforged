@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Addiction.description>Является ли наркотик вызывающим привыкание, сколько и к чему.</Addiction.description>
+  <Addiction.label>зависимость</Addiction.label>
+  <ApparelCondition.description>Как он был изношен и был ли он снят с мертвых.</ApparelCondition.description>
+  <ApparelCondition.label>состояние</ApparelCondition.label>
+  <ApparelCoverage.description>Что это покрывает на человеке.</ApparelCoverage.description>
+  <ApparelCoverage.label>защищаемые части тела</ApparelCoverage.label>
+  <ApparelLayers.description>На каких слоях она надевается.</ApparelLayers.description>
+  <ApparelLayers.label>слои</ApparelLayers.label>
+  <ArmorBlunt.description>Его броня против тупого повреждения, бар заполнен на 200%.</ArmorBlunt.description>
+  <ArmorBlunt.label>защита от дробящего урона</ArmorBlunt.label>
+  <ArmorHeat.description>Его броня против жары, бар заполнен на 200%.</ArmorHeat.description>
+  <ArmorHeat.label>защита от жара</ArmorHeat.label>
+  <ArmorSharp.description>Его броня против резких повреждений, бар заполнен на 200%.</ArmorSharp.description>
+  <ArmorSharp.label>защита от острого урона</ArmorSharp.label>
+  <Battery.description>Сколько энергии удерживает батарея.</Battery.description>
+  <Battery.label>запас энергии</Battery.label>
+  <BedFor.description>Для кого кровать: колонистов, оранжевых заключенных или рабов, или гостей мода.</BedFor.description>
+  <BedFor.label>назначение кровати</BedFor.label>
+  <BedOwners.description>Кого эта кровать? Имя заключенного оранжевое, и медицинская кровать говорит об этом.</BedOwners.description>
+  <BedOwners.label>владельцы</BedOwners.label>
+  <Bills.description>Счета скамейки в порядке, каждый с тем, что он делает и сколько. Приостановленные и приостановленные счета слабые. Нажмите на него для вкладки Биллс.</Bills.description>
+  <Bills.label>задания</Bills.label>
+  <Biome.description>Биом плитки.</Biome.description>
+  <Biome.label>биом</Biome.label>
+  <Deteriorating.description>Что она ухудшается там, где лежит, и почему: без крыши, на улице, под дождем или на полу, с тем, сколько она теряет в день. Желтый, красный, как только она развалится в течение трех дней. Показаны только пока она ухудшается. Зависите от нее, как долго она длится с такой скоростью.</Deteriorating.description>
+  <Deteriorating.label>износ</Deteriorating.label>
+  <Distance.description>Как далеко от ближайшей колонии, в плитках.</Distance.description>
+  <Distance.label>расстояние</Distance.label>
+  <DrillProgress.description>Как далеко бурение находится от следующей части, которую оно поднимает, как бар. Серый, в то время как его нельзя бурить из-за недостатка энергии. Зависите от того, бурится ли он и какая часть поднимает.</DrillProgress.description>
+  <DrillProgress.label>следующая порция</DrillProgress.label>
+  <DrillResource.description>Что бур поднимает дальше, с его картиной. Зеленый с ресурсом в пределах досягаемости, желтый, когда только куски скалы остались, красный с ничем ниже вообще. Зависите от него, сколько осталось в пределах досягаемости.</DrillResource.description>
+  <DrillResource.label>ресурс под землёй</DrillResource.label>
+  <Elevation.description>Высота плитки над морем.</Elevation.description>
+  <Elevation.label>высота</Elevation.label>
+  <Faction.description>Фракция, к которой он принадлежит, и его доброжелательность с вами от -100 до 100, его естественная доброжелательность отмечены.</Faction.description>
+  <Faction.label>фракция</Faction.label>
+  <FactionType.description>Что это за фракция и ее технический уровень.</FactionType.description>
+  <FactionType.label>тип фракции</FactionType.label>
+  <FishPopulation.description>Насколько насыщена рыба вода зоны, в среднем, с населением она останавливается на отметке. Зависит от того, сколько рыбы там.</FishPopulation.description>
+  <FishPopulation.label>рыба</FishPopulation.label>
+  <FishStock.description>Сколько рыбы имеет колония, против подсчета зона останавливается на.</FishStock.description>
+  <FishStock.label>запас рыбы</FishStock.label>
+  <FishingState.description>Промысел ведется в зоне, или почему нет.</FishingState.description>
+  <FishingState.label>рыбалка</FishingState.label>
+  <FoodKind.description>Какая это еда, от сырой до расточительной.</FoodKind.description>
+  <FoodKind.label>пища</FoodKind.label>
+  <FoodPoison.description>Шанс, что это может привести к пищевому отравлению, проявляется только тогда, когда есть.</FoodPoison.description>
+  <FoodPoison.label>пищевое отравление</FoodPoison.label>
+  <Freshness.description>Как свежо и как долго оно гниет там, где есть.</Freshness.description>
+  <Freshness.label>свежесть</Freshness.label>
+  <Fuel.description>Насколько он полон топлива, снарядов или зарядов.</Fuel.description>
+  <Fuel.label>топливо</Fuel.label>
+  <GridExcess.description>Что делает его электросеть сверх того, что он использует, и что держат батареи сети. Зеленый с энергией, чтобы сэкономить, желтый, в то время как батареи покрывают дефицит, красный, когда они пусты. Зависите от того, что сеть делает, использует и хранит.</GridExcess.description>
+  <GridExcess.label>избыток энергии в сети</GridExcess.label>
+  <GrowingSeason.description>Когда урожай растет на этой карте в течение года.</GrowingSeason.description>
+  <GrowingSeason.label>период роста</GrowingSeason.label>
+  <HitPoints.description>Насколько он поврежден.</HitPoints.description>
+  <HitPoints.label>прочность</HitPoints.label>
+  <InfoText.description>Инфотекст игры о том, что выбрано, как список карт, с линиями, которые добавляют моды. Это дает место первым, когда карта заполнена.</InfoText.description>
+  <InfoText.label>информационный текст</InfoText.label>
+  <Insulation.description>Как далеко он позволяет своему владельцу идти в холод и в жару.</Insulation.description>
+  <Insulation.label>изоляция</Insulation.label>
+  <Material.description>Из чего он сделан. Выброшен, пока на карточке есть тег, как он говорит.</Material.description>
+  <Material.label>материал</Material.label>
+  <MeleeArmorPen.description>Насколько хорошо атаки оружия проходят сквозь броню, в среднем.</MeleeArmorPen.description>
+  <MeleeArmorPen.label>бронепробитие</MeleeArmorPen.label>
+  <MeleeCooldown.description>Сколько времени занимает оружие между атаками, против обычного. Показано только, где оно отличается.</MeleeCooldown.description>
+  <MeleeCooldown.label>перезарядка</MeleeCooldown.label>
+  <MeleeDps.description>Среднее количество повреждений ближнего боя за секунду, в ходе атак.</MeleeDps.description>
+  <MeleeDps.label>урон в секунду</MeleeDps.label>
+  <MovementDifficulty.description>Как трудно пересечь караван, дороги и все такое.</MovementDifficulty.description>
+  <MovementDifficulty.label>сложность передвижения</MovementDifficulty.label>
+  <Needs.description>Потребности персонажи, как и карта потребностей взгляда, в столько колонок, сколько нужно. В ней перечислены те, которые тикают в настройках «Показаны потребности», что оставляет незначительные, такие как красота и комфорт, для начала. Настроение и энергия меха являются собственными считываниями.</Needs.description>
+  <Needs.label>потребности</Needs.label>
+  <Nutrition.description>Питание: одно, а стек в скобках.</Nutrition.description>
+  <Nutrition.label>питательность</Nutrition.label>
+  <PawnActivity.description>Что человек делает, иконка его задачи в цвете, с тем, что они несут и что стоит в очереди.</PawnActivity.description>
+  <PawnActivity.label>деятельность</PawnActivity.label>
+  <PawnAge.description>Возраст человека, его биологический возраст первый и возраст в годах в скобках, окрашенный тем, насколько далеко они находятся в течение своей жизни.</PawnAge.description>
+  <PawnAge.label>возраст</PawnAge.label>
+  <PawnApparelPolicy.description>Что человек может носить, как накладывает вкладка "Назначение". Нажмите, чтобы выбрать другой.</PawnApparelPolicy.description>
+  <PawnApparelPolicy.label>правила одежды</PawnApparelPolicy.label>
+  <PawnArea.description>Куда человеку разрешено идти, в цвете местности, показанном на карте на паровозе. Нажмите на него, чтобы выбрать другой.</PawnArea.description>
+  <PawnArea.label>разрешённая зона</PawnArea.label>
+  <PawnDrugPolicy.description>Какие наркотики человек может принимать, как задает вкладка "Назначение". Нажмите, чтобы выбрать другой.</PawnDrugPolicy.description>
+  <PawnDrugPolicy.label>правила приёма веществ</PawnDrugPolicy.label>
+  <PawnFaction.description>Фракция человека, его иконка и тег в его цвете, со словами игры для них («гость», «заключенный») на паровозе.</PawnFaction.description>
+  <PawnFaction.label>фракция</PawnFaction.label>
+  <PawnFoodPolicy.description>Что человек может съесть, как задает вкладка "Назначение". Нажмите, чтобы выбрать другой.</PawnFoodPolicy.description>
+  <PawnFoodPolicy.label>рацион</PawnFoodPolicy.label>
+  <PawnGender.description>Пол человека, его тег в синем или розовом. Нажмите на него для вкладки Био.</PawnGender.description>
+  <PawnGender.label>гендерный</PawnGender.label>
+  <PawnHealth.description>Насколько здоров человек, называя болезнь, когда она у него есть, светящийся красный, когда это важно. Зависите от него для своего здоровья; нажмите на него для вкладки «Здоровье».</PawnHealth.description>
+  <PawnHealth.label>здоровье</PawnHealth.label>
+  <PawnHunger.description>Как голоден человек, для упыря, у которого вместо настроения есть голод. Нажмите его на вкладку «Нужды».</PawnHunger.description>
+  <PawnHunger.label>голод</PawnHunger.label>
+  <PawnIdeoligion.description>Идеолидж человека, с Идеологией, его иконкой и биркой в цвете, их уверенностью и ролью на паре.</PawnIdeoligion.description>
+  <PawnIdeoligion.label>идеолигия</PawnIdeoligion.label>
+  <PawnInjuries.description>Сколько у него травм, шрамов и на паровозе сколько ран ждут, чтобы их повредили. Зеленый без ран, красный, пока один ждет, чтобы повредить, желтый, пока они заживут. Игра не учитывает каждую травму, которую она получила; ее записи сохраняют повреждения.</PawnInjuries.description>
+  <PawnInjuries.label>травмы</PawnInjuries.label>
+  <PawnKind.description>Какого они человека, как игра называет кого-то не из вашей колонии ("пиратные наводчики", "гуль"), подкрашенные тем, что они для вас.</PawnKind.description>
+  <PawnKind.label>вид</PawnKind.label>
+  <PawnModReadouts.description>Бары других модов добавляются рядом с игрой на панели проверки, рядом. Показаны только пока есть.</PawnModReadouts.description>
+  <PawnModReadouts.label>данные модов</PawnModReadouts.label>
+  <PawnMood.description>Настроение человека, желтый мимо небольшого перерыва и красный мимо экстремального.</PawnMood.description>
+  <PawnMood.label>настроение</PawnMood.label>
+  <PawnSchedule.description>Что в расписании человека, они делают в этот час, в его цвете. Нажмите на него для вкладки Расписание.</PawnSchedule.description>
+  <PawnSchedule.label>распорядок</PawnSchedule.label>
+  <PawnStatusEffects.description>Что влияет на человека (горение, ошеломление, психическое состояние, вдохновение, кровотечение) на одном баре в их цветах, говоря, когда ничего нет.</PawnStatusEffects.description>
+  <PawnStatusEffects.label>эффекты состояний</PawnStatusEffects.label>
+  <PawnXenotype.description>Ксенотип человека, с Биотех. Нажмите на него для их генов.</PawnXenotype.description>
+  <PawnXenotype.label>ксенотип</PawnXenotype.label>
+  <PlantFertility.description>Плодородие почвы, и насколько она ускоряет или замедляет растение.</PlantFertility.description>
+  <PlantFertility.label>плодородие</PlantFertility.label>
+  <PlantGrowth.description>Как далеко выросло растение.</PlantGrowth.description>
+  <PlantGrowth.label>рост</PlantGrowth.label>
+  <PlantGrowthRate.description>Как быстро он растет против обычного курса.</PlantGrowthRate.description>
+  <PlantGrowthRate.label>скорость роста</PlantGrowthRate.label>
+  <PlantHarvest.description>Сколько времени до полного роста, считая ночи, когда он отдыхает, и сезоны, которые впереди.</PlantHarvest.description>
+  <PlantHarvest.label>сбор урожая</PlantHarvest.label>
+  <PlantLifespan.description>Сколько осталось жить, чтобы растение умерло от старости.</PlantLifespan.description>
+  <PlantLifespan.label>продолжительность жизни</PlantLifespan.label>
+  <PlantLight.description>Свет там, где он растет, и насколько он ускоряет или замедляет растение.</PlantLight.description>
+  <PlantLight.label>свет</PlantLight.label>
+  <PlantState.description>Что с ней не так: смерть, увечье или безлистность. Показаны только тогда. Зависите от причины.</PlantState.description>
+  <PlantState.label>состояние</PlantState.label>
+  <PlantTemperature.description>Температура, в которой он растет, и насколько он ускоряет или замедляет растение.</PlantTemperature.description>
+  <PlantTemperature.label>температура</PlantTemperature.label>
+  <PlantYield.description>Что он дает, если его собирают сейчас, из того, что он дает полностью выращенным.</PlantYield.description>
+  <PlantYield.label>доходность</PlantYield.label>
+  <Pollution.description>Как загрязнена плитка. Показана только после того, как она загрязнена вообще.</Pollution.description>
+  <Pollution.label>загрязнение</Pollution.label>
+  <Power.description>Что он получает из сети питания, или дает, и включен ли он.</Power.description>
+  <Power.label>мощность</Power.label>
+  <Quality.description>Его качество, от ужасного до легендарного, не учитывается, пока на карточке есть бирка качества, как говорится.</Quality.description>
+  <Quality.label>качество</Quality.label>
+  <Rainfall.description>Сколько дождей в год бывает у плитки.</Rainfall.description>
+  <Rainfall.label>дожди</Rainfall.label>
+  <ResearchProject.description>Проект исследуется и как далеко он находится. Нажмите его для вкладки Исследования.</ResearchProject.description>
+  <ResearchProject.label>исследовательский проект</ResearchProject.label>
+  <ResearchSpeed.description>Как быстро идут исследования на скамейке, ее планка полна на полной скорости. Зеленый на полной скорости, желтый немного под ним, как на простой скамейке, и красный хорошо под ним. Зависите от него для всего поломки игры.</ResearchSpeed.description>
+  <ResearchSpeed.label>Скорость исследования</ResearchSpeed.label>
+  <ResearchSpeedModifiers.description>Что меняет скорость исследования скамейки сейчас. Связанные объекты, такие как мультианализатор, показывают их изображение, и щелчок выбирает их. Работа на открытом воздухе или в грязной комнате показывают в красном, очень чистой комнате в зеленом. Показаны только пока что-то меняет его.</ResearchSpeedModifiers.description>
+  <ResearchSpeedModifiers.label>изменения скорости исследований</ResearchSpeedModifiers.label>
+  <Room.description>Комната, в которой он находится, и насколько она впечатляет.</Room.description>
+  <Room.label>комната</Room.label>
+  <Skills.description>Навыки персонажи, как и карта навыков взгляда, в столько колонок, сколько положено.</Skills.description>
+  <Skills.label>навыки</Skills.label>
+  <StackCount.description>Сколько их в стеке, против большинства, что стек вместе.</StackCount.description>
+  <StackCount.label>стопка</StackCount.label>
+  <StackValue.description>Что это стоит: весь стек вместе, или один.</StackValue.description>
+  <StackValue.label>стоимость</StackValue.label>
+  <StorageContents.description>Все, что у него есть, самое первое, с количеством.</StorageContents.description>
+  <StorageContents.label>содержание</StorageContents.label>
+  <StoragePriority.description>Приоритет хранения.</StoragePriority.description>
+  <StoragePriority.label>приоритет</StoragePriority.label>
+  <StorageSpace.description>Сколько его ячеек или слотов на полке используется.</StorageSpace.description>
+  <StorageSpace.label>пространство</StorageSpace.label>
+  <Terrain.description>Какая холмистая плитка.</Terrain.description>
+  <Terrain.label>местность</Terrain.label>
+  <ThingCategory.description>Что это за вещь («Оружие в стрельбе», «Мебель»), как тег.</ThingCategory.description>
+  <ThingCategory.label>метка категории</ThingCategory.label>
+  <ThingQuality.description>Его качество, как тег, показывает только для вещи с качеством.</ThingQuality.description>
+  <ThingQuality.label>метка качества</ThingQuality.label>
+  <ThingStuff.description>Из чего он сделан, как тег с иконой этого материала, показывает только вещь, сделанную из чего-то.</ThingStuff.description>
+  <ThingStuff.label>метка материала</ThingStuff.label>
+  <TileFeatures.description>Что особенного в плитке, с Одиссеей: одинокая гора, гейзеры, меньше животной жизни. Показана только на плитке с любым.</TileFeatures.description>
+  <TileFeatures.label>особенности</TileFeatures.label>
+  <TileGrowingSeason.description>Когда вещи растут на плитке в течение года.</TileGrowingSeason.description>
+  <TileGrowingSeason.label>период роста</TileGrowingSeason.label>
+  <TileTemperature.description>Средняя температура плитки, с самым низким и самым высоким в году на паровозе.</TileTemperature.description>
+  <TileTemperature.label>температура</TileTemperature.label>
+  <WeaponAccuracy.description>Точность орудия на ощупь, на короткой, средней и большой дальности, бок о бок, название каждого из его диапазонов и процент. Дальность, превышающая собственную пушку, серая.</WeaponAccuracy.description>
+  <WeaponAccuracy.label>точность</WeaponAccuracy.label>
+  <WeaponArmorPen.description>Как хорошо выстрел из пистолета проходит через броню.</WeaponArmorPen.description>
+  <WeaponArmorPen.label>бронепробитие</WeaponArmorPen.label>
+  <WeaponBurst.description>Сколько выстрелов выстрелил в него, показывая только один.</WeaponBurst.description>
+  <WeaponBurst.label>очередь</WeaponBurst.label>
+  <WeaponDamage.description>Пистолет повреждает выстрел, и что за тип.</WeaponDamage.description>
+  <WeaponDamage.label>повреждение</WeaponDamage.label>
+  <WeaponDps.description>Оружие повреждается в секунду, если каждый выстрел попадает, от его повреждения лопается и сколько времени занимает полный цикл.</WeaponDps.description>
+  <WeaponDps.label>урон в секунду</WeaponDps.label>
+  <WeaponRange.description>Как далеко стреляет пистолет, в камерах.</WeaponRange.description>
+  <WeaponRange.label>дальность</WeaponRange.label>
+  <WeaponTiming.description>Как долго пистолет целится, прежде чем выстрелит, а затем остывает.</WeaponTiming.description>
+  <WeaponTiming.label>прицеливание / перезарядка</WeaponTiming.label>
+  <WearableBy.description>Кто может его носить: взрослые, дети или дети, с картинкой игры для той, где только один может. Показаны только с Биотех.</WearableBy.description>
+  <WearableBy.label>кто может носить</WearableBy.label>
+  <WorkSpeed.description>Как быстро работает скамейка, ее планка полна на полной скорости. Зеленый на полной скорости, желтый немного под ним и красный хорошо под ним, как на крафтовом месте. Зависите от него для всего поломки игры.</WorkSpeed.description>
+  <WorkSpeed.label>Скорость работы</WorkSpeed.label>
+  <WorkSpeedModifiers.description>Что меняет скорость работы скамейки. Связанные объекты, такие как шкаф для инструментов, показывают их изображение, и щелчок выбирает их. Никакая мощность, плохая температура или неправильная комната показывают красным. Показаны только в то время, когда что-то меняет его.</WorkSpeedModifiers.description>
+  <WorkSpeedModifiers.label>изменения скорости работы</WorkSpeedModifiers.label>
+  <ZoneCrop.description>Урожай в зоне растет, и будет ли он посеян.</ZoneCrop.description>
+  <ZoneCrop.label>урожай</ZoneCrop.label>
+  <ZoneFertility.description>Плодородие почвы в среднем.</ZoneFertility.description>
+  <ZoneFertility.label>плодородие</ZoneFertility.label>
+  <ZoneGrowth.description>Как далеко в среднем вырос урожай в зоне, зависи от среднего и самого старшего возраста растений.</ZoneGrowth.description>
+  <ZoneGrowth.label>рост</ZoneGrowth.label>
+  <ZoneMature.description>Сколько растений в зоне готовы к сбору урожая.</ZoneMature.description>
+  <ZoneMature.label>готовый</ZoneMature.label>
+  <ZonePlanted.description>Сколько клеток зоны имеют свой урожай в них.</ZonePlanted.description>
+  <ZonePlanted.label>посаженный</ZonePlanted.label>
+  <ZoneSize.description>Сколько клеток в зоне.</ZoneSize.description>
+  <ZoneSize.label>размер</ZoneSize.label>
+</LanguageData>

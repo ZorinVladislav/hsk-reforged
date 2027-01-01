@@ -1,0 +1,501 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Bio_Ability>Способность</UIRethemedInspectorTabs_Bio_Ability>
+  <UIRethemedInspectorTabs_Bio_AndMore>и {0} больше</UIRethemedInspectorTabs_Bio_AndMore>
+  <UIRethemedInspectorTabs_Bio_Banish>Изгонять</UIRethemedInspectorTabs_Bio_Banish>
+  <UIRethemedInspectorTabs_Bio_BiologicalAge>Биологический возраст</UIRethemedInspectorTabs_Bio_BiologicalAge>
+  <UIRethemedInspectorTabs_Bio_Birthday>День рождения</UIRethemedInspectorTabs_Bio_Birthday>
+  <UIRethemedInspectorTabs_Bio_BirthdayIn>День рождения через {0}</UIRethemedInspectorTabs_Bio_BirthdayIn>
+  <UIRethemedInspectorTabs_Bio_Born>Рожденный</UIRethemedInspectorTabs_Bio_Born>
+  <UIRethemedInspectorTabs_Bio_BornOn>{0} {1}, {2}</UIRethemedInspectorTabs_Bio_BornOn>
+  <UIRethemedInspectorTabs_Bio_ChronologicalAge>Хронологический возраст</UIRethemedInspectorTabs_Bio_ChronologicalAge>
+  <UIRethemedInspectorTabs_Bio_ClickToChangeTitle>Кликните, чтобы изменить его</UIRethemedInspectorTabs_Bio_ClickToChangeTitle>
+  <UIRethemedInspectorTabs_Bio_ClickToViewGenes>Нажмите, чтобы посмотреть гены</UIRethemedInspectorTabs_Bio_ClickToViewGenes>
+  <UIRethemedInspectorTabs_Bio_FavoriteColor>Любимый цвет</UIRethemedInspectorTabs_Bio_FavoriteColor>
+  <UIRethemedInspectorTabs_Bio_FoldSkills>Сложите все поднавыки</UIRethemedInspectorTabs_Bio_FoldSkills>
+  <UIRethemedInspectorTabs_Bio_Genes>Активные гены</UIRethemedInspectorTabs_Bio_Genes>
+  <UIRethemedInspectorTabs_Bio_Guilty>Виновен</UIRethemedInspectorTabs_Bio_Guilty>
+  <UIRethemedInspectorTabs_Bio_Kill>Убийств: {0}</UIRethemedInspectorTabs_Bio_Kill>
+  <UIRethemedInspectorTabs_Bio_Kills>Убийств: {0}</UIRethemedInspectorTabs_Bio_Kills>
+  <UIRethemedInspectorTabs_Bio_MaxLevel>Уровень {0} · макс.</UIRethemedInspectorTabs_Bio_MaxLevel>
+  <UIRethemedInspectorTabs_Bio_Memes>Мемы</UIRethemedInspectorTabs_Bio_Memes>
+  <UIRethemedInspectorTabs_Bio_NextLevel>Уровень {0} › {1}</UIRethemedInspectorTabs_Bio_NextLevel>
+  <UIRethemedInspectorTabs_Bio_OpenSkills>Откройте все поднавыки</UIRethemedInspectorTabs_Bio_OpenSkills>
+  <UIRethemedInspectorTabs_Bio_Quest>Поиск</UIRethemedInspectorTabs_Bio_Quest>
+  <UIRethemedInspectorTabs_Bio_Relation>Связь</UIRethemedInspectorTabs_Bio_Relation>
+  <UIRethemedInspectorTabs_Bio_RenameDesc>Новое имя для {PAWN_nameDef}.</UIRethemedInspectorTabs_Bio_RenameDesc>
+  <UIRethemedInspectorTabs_Bio_RenounceDesc>Отказаться от одного из дворянских титулов персонажа {PAWN_nameDef}.</UIRethemedInspectorTabs_Bio_RenounceDesc>
+  <UIRethemedInspectorTabs_Bio_RowLevel>Уровень {0}</UIRethemedInspectorTabs_Bio_RowLevel>
+  <UIRethemedInspectorTabs_Bio_SkillLevel>Уровень {0} · {1}</UIRethemedInspectorTabs_Bio_SkillLevel>
+  <UIRethemedInspectorTabs_Bio_Trait>Травма</UIRethemedInspectorTabs_Bio_Trait>
+  <UIRethemedInspectorTabs_Bio_TraitFromGene>Ссылка на ген: {0}</UIRethemedInspectorTabs_Bio_TraitFromGene>
+  <UIRethemedInspectorTabs_Bio_TraitSuppressed>Травма (подавленная)</UIRethemedInspectorTabs_Bio_TraitSuppressed>
+  <UIRethemedInspectorTabs_Bio_TurningAge>{0}, поворачивая {1}</UIRethemedInspectorTabs_Bio_TurningAge>
+  <UIRethemedInspectorTabs_Column_Goal>Цель</UIRethemedInspectorTabs_Column_Goal>
+  <UIRethemedInspectorTabs_Gear_ActionsFor>Гир для {0}</UIRethemedInspectorTabs_Gear_ActionsFor>
+  <UIRethemedInspectorTabs_Gear_Biocoded>Биокод: использовать его может только владелец.</UIRethemedInspectorTabs_Gear_Biocoded>
+  <UIRethemedInspectorTabs_Gear_CannotManipulate>{0} не может ничего держать.</UIRethemedInspectorTabs_Gear_CannotManipulate>
+  <UIRethemedInspectorTabs_Gear_Card_AlsoCovers>Также покрывает {0} слот</UIRethemedInspectorTabs_Gear_Card_AlsoCovers>
+  <UIRethemedInspectorTabs_Gear_Card_ArmorPenetration>Проникновение брони</UIRethemedInspectorTabs_Gear_Card_ArmorPenetration>
+  <UIRethemedInspectorTabs_Gear_Card_Breakdown>Распад</UIRethemedInspectorTabs_Gear_Card_Breakdown>
+  <UIRethemedInspectorTabs_Gear_Card_Burst>Буревестник</UIRethemedInspectorTabs_Gear_Card_Burst>
+  <UIRethemedInspectorTabs_Gear_Card_ByBodyPart>Части тела</UIRethemedInspectorTabs_Gear_Card_ByBodyPart>
+  <UIRethemedInspectorTabs_Gear_Card_ByItem>{0} по пункту</UIRethemedInspectorTabs_Gear_Card_ByItem>
+  <UIRethemedInspectorTabs_Gear_Card_Capacity>Вместимость</UIRethemedInspectorTabs_Gear_Card_Capacity>
+  <UIRethemedInspectorTabs_Gear_Card_Carried>Нести</UIRethemedInspectorTabs_Gear_Card_Carried>
+  <UIRethemedInspectorTabs_Gear_Card_DamagePerHit>Повреждение за удар</UIRethemedInspectorTabs_Gear_Card_DamagePerHit>
+  <UIRethemedInspectorTabs_Gear_Card_DamagePerShot>Повреждение за выстрел</UIRethemedInspectorTabs_Gear_Card_DamagePerShot>
+  <UIRethemedInspectorTabs_Gear_Card_Effects>Когда носил</UIRethemedInspectorTabs_Gear_Card_Effects>
+  <UIRethemedInspectorTabs_Gear_Card_FreeSpace>Свободное пространство</UIRethemedInspectorTabs_Gear_Card_FreeSpace>
+  <UIRethemedInspectorTabs_Gear_Card_FullCycle>Время между всплесками</UIRethemedInspectorTabs_Gear_Card_FullCycle>
+  <UIRethemedInspectorTabs_Gear_Card_GearMass>Изношенный и оборудованный</UIRethemedInspectorTabs_Gear_Card_GearMass>
+  <UIRethemedInspectorTabs_Gear_Card_Heaviest>Самые тяжелые предметы</UIRethemedInspectorTabs_Gear_Card_Heaviest>
+  <UIRethemedInspectorTabs_Gear_Card_Load>Груз</UIRethemedInspectorTabs_Gear_Card_Load>
+  <UIRethemedInspectorTabs_Gear_Card_LoadEffects>Последствия нагрузки</UIRethemedInspectorTabs_Gear_Card_LoadEffects>
+  <UIRethemedInspectorTabs_Gear_Card_LoadedAmmo>Загруженный</UIRethemedInspectorTabs_Gear_Card_LoadedAmmo>
+  <UIRethemedInspectorTabs_Gear_Card_Magazine>Журналист</UIRethemedInspectorTabs_Gear_Card_Magazine>
+  <UIRethemedInspectorTabs_Gear_Card_Natural>Естественная броня</UIRethemedInspectorTabs_Gear_Card_Natural>
+  <UIRethemedInspectorTabs_Gear_Card_NoArmor>Ничто изношенное не защищает от этого.</UIRethemedInspectorTabs_Gear_Card_NoArmor>
+  <UIRethemedInspectorTabs_Gear_Card_OtherSources>Черты, гены и здоровье</UIRethemedInspectorTabs_Gear_Card_OtherSources>
+  <UIRethemedInspectorTabs_Gear_Card_Overall>В целом {0}</UIRethemedInspectorTabs_Gear_Card_Overall>
+  <UIRethemedInspectorTabs_Gear_Card_PerSecond>{0} повреждения в секунду</UIRethemedInspectorTabs_Gear_Card_PerSecond>
+  <UIRethemedInspectorTabs_Gear_Card_Protection>Защита</UIRethemedInspectorTabs_Gear_Card_Protection>
+  <UIRethemedInspectorTabs_Gear_Card_Range>Дистанция</UIRethemedInspectorTabs_Gear_Card_Range>
+  <UIRethemedInspectorTabs_Gear_Card_RangedDps>Повреждение в секунду</UIRethemedInspectorTabs_Gear_Card_RangedDps>
+  <UIRethemedInspectorTabs_Gear_Card_Resistances>Сопротивление</UIRethemedInspectorTabs_Gear_Card_Resistances>
+  <UIRethemedInspectorTabs_Gear_Card_Seconds>{0} с</UIRethemedInspectorTabs_Gear_Card_Seconds>
+  <UIRethemedInspectorTabs_Gear_Card_Sources>Источники</UIRethemedInspectorTabs_Gear_Card_Sources>
+  <UIRethemedInspectorTabs_Gear_Card_SpareAmmo>Запасные патроны</UIRethemedInspectorTabs_Gear_Card_SpareAmmo>
+  <UIRethemedInspectorTabs_Gear_Card_Tiles>Клеток: {0}</UIRethemedInspectorTabs_Gear_Card_Tiles>
+  <UIRethemedInspectorTabs_Gear_Card_TimeBetweenHits>Время между ударами</UIRethemedInspectorTabs_Gear_Card_TimeBetweenHits>
+  <UIRethemedInspectorTabs_Gear_Card_Warmup>Время цели</UIRethemedInspectorTabs_Gear_Card_Warmup>
+  <UIRethemedInspectorTabs_Gear_Card_WornOn>Взрыв</UIRethemedInspectorTabs_Gear_Card_WornOn>
+  <UIRethemedInspectorTabs_Gear_ClickForOptions>Нажмите для опций</UIRethemedInspectorTabs_Gear_ClickForOptions>
+  <UIRethemedInspectorTabs_Gear_Compare>Сравните с оборудованным</UIRethemedInspectorTabs_Gear_Compare>
+  <UIRethemedInspectorTabs_Gear_CompareHeld>Оборудованный</UIRethemedInspectorTabs_Gear_CompareHeld>
+  <UIRethemedInspectorTabs_Gear_CompareOther>Сравнение</UIRethemedInspectorTabs_Gear_CompareOther>
+  <UIRethemedInspectorTabs_Gear_CompareTitle>Сравнение передач</UIRethemedInspectorTabs_Gear_CompareTitle>
+  <UIRethemedInspectorTabs_Gear_CompareWith>Сравните с {0}</UIRethemedInspectorTabs_Gear_CompareWith>
+  <UIRethemedInspectorTabs_Gear_CompareWorn>Надето</UIRethemedInspectorTabs_Gear_CompareWorn>
+  <UIRethemedInspectorTabs_Gear_DragOrRightClick>Нажмите или перетащите, чтобы переместить его · щелкните правой кнопкой мыши для опций</UIRethemedInspectorTabs_Gear_DragOrRightClick>
+  <UIRethemedInspectorTabs_Gear_Drag_AsksFirst>{0}, так что сначала вас спросят</UIRethemedInspectorTabs_Gear_Drag_AsksFirst>
+  <UIRethemedInspectorTabs_Gear_Drag_Cant>Не могу поставить его там</UIRethemedInspectorTabs_Gear_Drag_Cant>
+  <UIRethemedInspectorTabs_Gear_Drag_CantHere>Не могу поставить его здесь</UIRethemedInspectorTabs_Gear_Drag_CantHere>
+  <UIRethemedInspectorTabs_Gear_Drag_CantHold>{0} не может держать {1}</UIRethemedInspectorTabs_Gear_Drag_CantHold>
+  <UIRethemedInspectorTabs_Gear_Drag_CantPutThere>Не могу поставить его там</UIRethemedInspectorTabs_Gear_Drag_CantPutThere>
+  <UIRethemedInspectorTabs_Gear_Drag_CantSwap>Нельзя убрать {0}</UIRethemedInspectorTabs_Gear_Drag_CantSwap>
+  <UIRethemedInspectorTabs_Gear_Drag_CantWear>{0} не может носить {1}</UIRethemedInspectorTabs_Gear_Drag_CantWear>
+  <UIRethemedInspectorTabs_Gear_Drag_ClickHint>Нажмите, куда он идет · щелкните правой кнопкой мыши, чтобы вернуть его</UIRethemedInspectorTabs_Gear_Drag_ClickHint>
+  <UIRethemedInspectorTabs_Gear_Drag_Deliver>Доставка до {0}</UIRethemedInspectorTabs_Gear_Drag_Deliver>
+  <UIRethemedInspectorTabs_Gear_Drag_HitPointsRange>{0} только берет предметы в {1} до {2} точек попадания</UIRethemedInspectorTabs_Gear_Drag_HitPointsRange>
+  <UIRethemedInspectorTabs_Gear_Drag_LetGoHint>Let Go Where It Goes - кликните правой кнопкой мыши, чтобы вернуть</UIRethemedInspectorTabs_Gear_Drag_LetGoHint>
+  <UIRethemedInspectorTabs_Gear_Drag_NoPack>{0} не имеет инвентаря</UIRethemedInspectorTabs_Gear_Drag_NoPack>
+  <UIRethemedInspectorTabs_Gear_Drag_NoRoom>Нет места для {1} в {0}</UIRethemedInspectorTabs_Gear_Drag_NoRoom>
+  <UIRethemedInspectorTabs_Gear_Drag_NotAllowed>{0} не принимает {1}</UIRethemedInspectorTabs_Gear_Drag_NotAllowed>
+  <UIRethemedInspectorTabs_Gear_Drag_NotGear>{0} не может быть использован или оборудован</UIRethemedInspectorTabs_Gear_Drag_NotGear>
+  <UIRethemedInspectorTabs_Gear_Drag_NotNeeded>{0} не нуждается в {1}</UIRethemedInspectorTabs_Gear_Drag_NotNeeded>
+  <UIRethemedInspectorTabs_Gear_Drag_NotSetFor>{0} не собирается принимать {1}</UIRethemedInspectorTabs_Gear_Drag_NotSetFor>
+  <UIRethemedInspectorTabs_Gear_Drag_OtherMap>{0} нет на этой карте</UIRethemedInspectorTabs_Gear_Drag_OtherMap>
+  <UIRethemedInspectorTabs_Gear_Drag_PutDown>Положите сюда</UIRethemedInspectorTabs_Gear_Drag_PutDown>
+  <UIRethemedInspectorTabs_Gear_Drag_QualityRange>{0} только {1} - качество {2}</UIRethemedInspectorTabs_Gear_Drag_QualityRange>
+  <UIRethemedInspectorTabs_Gear_Drag_SpecialOff>{0} имеет {1} выключено</UIRethemedInspectorTabs_Gear_Drag_SpecialOff>
+  <UIRethemedInspectorTabs_Gear_Drag_Store>Хранить в {0}</UIRethemedInspectorTabs_Gear_Drag_Store>
+  <UIRethemedInspectorTabs_Gear_Drag_Stow>Занесено в инвентарь</UIRethemedInspectorTabs_Gear_Drag_Stow>
+  <UIRethemedInspectorTabs_Gear_Drag_Wear>Надеть</UIRethemedInspectorTabs_Gear_Drag_Wear>
+  <UIRethemedInspectorTabs_Gear_Drag_Wield>Экипировать</UIRethemedInspectorTabs_Gear_Drag_Wield>
+  <UIRethemedInspectorTabs_Gear_Drag_WouldRemoveLocked>Придётся снять {0}, но это невозможно</UIRethemedInspectorTabs_Gear_Drag_WouldRemoveLocked>
+  <UIRethemedInspectorTabs_Gear_DropTip>{0} бросит этот предмет.</UIRethemedInspectorTabs_Gear_DropTip>
+  <UIRethemedInspectorTabs_Gear_EmptySlot>{0}: пусто</UIRethemedInspectorTabs_Gear_EmptySlot>
+  <UIRethemedInspectorTabs_Gear_Force>Надевать силу</UIRethemedInspectorTabs_Gear_Force>
+  <UIRethemedInspectorTabs_Gear_ForceAll>Сила, все поношенное</UIRethemedInspectorTabs_Gear_ForceAll>
+  <UIRethemedInspectorTabs_Gear_ForceNothing>Ничего не менять.</UIRethemedInspectorTabs_Gear_ForceNothing>
+  <UIRethemedInspectorTabs_Gear_Info>Инфо</UIRethemedInspectorTabs_Gear_Info>
+  <UIRethemedInspectorTabs_Gear_ListTip>Покажите экипировку в виде списка, а не вокруг портрета.</UIRethemedInspectorTabs_Gear_ListTip>
+  <UIRethemedInspectorTabs_Gear_LodgerKeepsGear>Гости отеля держат снаряжение, с которым они пришли.</UIRethemedInspectorTabs_Gear_LodgerKeepsGear>
+  <UIRethemedInspectorTabs_Gear_Mass>{0}/{1} кг</UIRethemedInspectorTabs_Gear_Mass>
+  <UIRethemedInspectorTabs_Gear_MoreSidearms>{0} больше нес</UIRethemedInspectorTabs_Gear_MoreSidearms>
+  <UIRethemedInspectorTabs_Gear_OutOf>{0} / {1}</UIRethemedInspectorTabs_Gear_OutOf>
+  <UIRethemedInspectorTabs_Gear_RightClickForActions>Правое нажатие на передачу действий</UIRethemedInspectorTabs_Gear_RightClickForActions>
+  <UIRethemedInspectorTabs_Gear_RightClickForOptions>ПКМ — параметры</UIRethemedInspectorTabs_Gear_RightClickForOptions>
+  <UIRethemedInspectorTabs_Gear_Rotate>Поворотный портрет</UIRethemedInspectorTabs_Gear_Rotate>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>У {0} есть все счета, которые он может взять.</UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>Добавлен счет для совершения {0} при {1}</UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Bills>{0} счета</UIRethemedInspectorTabs_Gear_SlotMenu_Bills>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToEquip>Кликните, чтобы оборудовать</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToEquip>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToMake>Нажмите, чтобы добавить счет, чтобы сделать один</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToMake>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToWear>Кликните, чтобы носить</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToWear>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Equip>Экипировать</UIRethemedInspectorTabs_Gear_SlotMenu_Equip>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Full>Полный с {0} счетами</UIRethemedInspectorTabs_Gear_SlotMenu_Full>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Gone>{0} больше не существует</UIRethemedInspectorTabs_Gear_SlotMenu_Gone>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Hint>Правое клика для снаряжения, чтобы носить или сделать для него</UIRethemedInspectorTabs_Gear_SlotMenu_Hint>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_MadeAt>Сделано в {0}</UIRethemedInspectorTabs_Gear_SlotMenu_MadeAt>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Make>Делать</UIRethemedInspectorTabs_Gear_SlotMenu_Make>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoApparel>{0} не может носить одежду ({1})</UIRethemedInspectorTabs_Gear_SlotMenu_NoApparel>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoApparelHere>На карте нет подходящих объектов для «{0}»</UIRethemedInspectorTabs_Gear_SlotMenu_NoApparelHere>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoBench>Ни одна скамейка здесь ничего не делает для этого слота</UIRethemedInspectorTabs_Gear_SlotMenu_NoBench>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoBills>Никаких счетов</UIRethemedInspectorTabs_Gear_SlotMenu_NoBills>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>Ни один колонист не имеет навыков, чтобы сделать это.</UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoWeaponsHere>Оружия на карте нет</UIRethemedInspectorTabs_Gear_SlotMenu_NoWeaponsHere>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NotResearched>Ничего для этого слота пока не исследовано</UIRethemedInspectorTabs_Gear_SlotMenu_NotResearched>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NotUsable>Не может быть использован только сейчас</UIRethemedInspectorTabs_Gear_SlotMenu_NotUsable>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_OneBill>1 задание</UIRethemedInspectorTabs_Gear_SlotMenu_OneBill>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Open>Прочие приспособления для {0} слота</UIRethemedInspectorTabs_Gear_SlotMenu_Open>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Times>x{0}</UIRethemedInspectorTabs_Gear_SlotMenu_Times>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_WeaponHint>Право нажатия на оружие, чтобы оборудовать или сделать</UIRethemedInspectorTabs_Gear_SlotMenu_WeaponHint>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Wear>Надеть</UIRethemedInspectorTabs_Gear_SlotMenu_Wear>
+  <UIRethemedInspectorTabs_Gear_Slot_Belt>Пояс</UIRethemedInspectorTabs_Gear_Slot_Belt>
+  <UIRethemedInspectorTabs_Gear_Slot_Extra>Дополнительно</UIRethemedInspectorTabs_Gear_Slot_Extra>
+  <UIRethemedInspectorTabs_Gear_Slot_Face>Лицо</UIRethemedInspectorTabs_Gear_Slot_Face>
+  <UIRethemedInspectorTabs_Gear_Slot_Feet>Ноги</UIRethemedInspectorTabs_Gear_Slot_Feet>
+  <UIRethemedInspectorTabs_Gear_Slot_Hands>Руки</UIRethemedInspectorTabs_Gear_Slot_Hands>
+  <UIRethemedInspectorTabs_Gear_Slot_Head>Голова</UIRethemedInspectorTabs_Gear_Slot_Head>
+  <UIRethemedInspectorTabs_Gear_Slot_Legs>Ноги</UIRethemedInspectorTabs_Gear_Slot_Legs>
+  <UIRethemedInspectorTabs_Gear_Slot_Middle>Средний</UIRethemedInspectorTabs_Gear_Slot_Middle>
+  <UIRethemedInspectorTabs_Gear_Slot_Outer>Внешнее</UIRethemedInspectorTabs_Gear_Slot_Outer>
+  <UIRethemedInspectorTabs_Gear_Slot_Primary>Оружие</UIRethemedInspectorTabs_Gear_Slot_Primary>
+  <UIRethemedInspectorTabs_Gear_Slot_Shirt>Рубашка</UIRethemedInspectorTabs_Gear_Slot_Shirt>
+  <UIRethemedInspectorTabs_Gear_Slot_Sidearm>Запасное оружие</UIRethemedInspectorTabs_Gear_Slot_Sidearm>
+  <UIRethemedInspectorTabs_Gear_Status_Biocoded>Биокодированный</UIRethemedInspectorTabs_Gear_Status_Biocoded>
+  <UIRethemedInspectorTabs_Gear_Status_Brawler>Любитель ближнего боя</UIRethemedInspectorTabs_Gear_Status_Brawler>
+  <UIRethemedInspectorTabs_Gear_Status_Forced>Принудительно</UIRethemedInspectorTabs_Gear_Status_Forced>
+  <UIRethemedInspectorTabs_Gear_Status_Locked>Недоступно</UIRethemedInspectorTabs_Gear_Status_Locked>
+  <UIRethemedInspectorTabs_Gear_Status_Lodger>Квест-шестерня</UIRethemedInspectorTabs_Gear_Status_Lodger>
+  <UIRethemedInspectorTabs_Gear_Status_Tainted>С трупа</UIRethemedInspectorTabs_Gear_Status_Tainted>
+  <UIRethemedInspectorTabs_Gear_Status_Torn>Порванный</UIRethemedInspectorTabs_Gear_Status_Torn>
+  <UIRethemedInspectorTabs_Gear_StripByColonist>Колонист приходит, чтобы взять:</UIRethemedInspectorTabs_Gear_StripByColonist>
+  <UIRethemedInspectorTabs_Gear_StripBySelf>{0} снимает их и бросает:</UIRethemedInspectorTabs_Gear_StripBySelf>
+  <UIRethemedInspectorTabs_Gear_StripDamaged>Поврежденная полоса</UIRethemedInspectorTabs_Gear_StripDamaged>
+  <UIRethemedInspectorTabs_Gear_StripEverything>Раздеть</UIRethemedInspectorTabs_Gear_StripEverything>
+  <UIRethemedInspectorTabs_Gear_StripInventory>Полоса инвентаризации</UIRethemedInspectorTabs_Gear_StripInventory>
+  <UIRethemedInspectorTabs_Gear_StripItem>Раздевайся.</UIRethemedInspectorTabs_Gear_StripItem>
+  <UIRethemedInspectorTabs_Gear_StripItemCancel>Хватит это снимать.</UIRethemedInspectorTabs_Gear_StripItemCancel>
+  <UIRethemedInspectorTabs_Gear_StripNotAllowed>Только ваших колонистов, сбитых пешек, безопасных пленных и трупы можно раздеть.</UIRethemedInspectorTabs_Gear_StripNotAllowed>
+  <UIRethemedInspectorTabs_Gear_StripNotOnMap>Только персонажу или труп на карте можно раздеть.</UIRethemedInspectorTabs_Gear_StripNotOnMap>
+  <UIRethemedInspectorTabs_Gear_StripNothing>Нечего раздевать.</UIRethemedInspectorTabs_Gear_StripNothing>
+  <UIRethemedInspectorTabs_Gear_StripOrdered>Жду колониста, нажмите, чтобы отменить.</UIRethemedInspectorTabs_Gear_StripOrdered>
+  <UIRethemedInspectorTabs_Gear_StripTainted>Запятнанная полоса</UIRethemedInspectorTabs_Gear_StripTainted>
+  <UIRethemedInspectorTabs_Gear_StripUntainted>Полоса запятнана</UIRethemedInspectorTabs_Gear_StripUntainted>
+  <UIRethemedInspectorTabs_Gear_StripWeapons>Стрип-оружие</UIRethemedInspectorTabs_Gear_StripWeapons>
+  <UIRethemedInspectorTabs_Gear_TakeOff>Снимай с себя</UIRethemedInspectorTabs_Gear_TakeOff>
+  <UIRethemedInspectorTabs_Gear_TakeOffByColonist>Приходит колонист и снимает этот предмет.</UIRethemedInspectorTabs_Gear_TakeOffByColonist>
+  <UIRethemedInspectorTabs_Gear_TakeOffStuck>Это нельзя раздеть.</UIRethemedInspectorTabs_Gear_TakeOffStuck>
+  <UIRethemedInspectorTabs_Gear_TakeOffTip>{0} снимет и бросит этот предмет.</UIRethemedInspectorTabs_Gear_TakeOffTip>
+  <UIRethemedInspectorTabs_Gear_ToggleHeadgear>Покажите или спрячьте головные уборы на портрете.</UIRethemedInspectorTabs_Gear_ToggleHeadgear>
+  <UIRethemedInspectorTabs_Gear_Torn>Снесенная за половину своей долговечности: ношение ее расстраивает колонистов.</UIRethemedInspectorTabs_Gear_Torn>
+  <UIRethemedInspectorTabs_Gear_Unarmed>Безоружный</UIRethemedInspectorTabs_Gear_Unarmed>
+  <UIRethemedInspectorTabs_Gear_Unforce>Прекратить принуждение</UIRethemedInspectorTabs_Gear_Unforce>
+  <UIRethemedInspectorTabs_Gear_UnforceAll>Перестаньте принуждать всех</UIRethemedInspectorTabs_Gear_UnforceAll>
+  <UIRethemedInspectorTabs_Health_AddOperation>Добавить операцию</UIRethemedInspectorTabs_Health_AddOperation>
+  <UIRethemedInspectorTabs_Health_AllMods>Все моды</UIRethemedInspectorTabs_Health_AllMods>
+  <UIRethemedInspectorTabs_Health_AllParts>Все части тела</UIRethemedInspectorTabs_Health_AllParts>
+  <UIRethemedInspectorTabs_Health_Assumption>Прогнозируется от текущего усиления иммунитета и изменения тяжести, при условии, что текущая тенденция сохраняется.</UIRethemedInspectorTabs_Health_Assumption>
+  <UIRethemedInspectorTabs_Health_BackToQueue>Вернемся к очерченным операциям.</UIRethemedInspectorTabs_Health_BackToQueue>
+  <UIRethemedInspectorTabs_Health_BleedSources>Кровотечение от</UIRethemedInspectorTabs_Health_BleedSources>
+  <UIRethemedInspectorTabs_Health_BleedingStops>Прекратить кровотечение самостоятельно в</UIRethemedInspectorTabs_Health_BleedingStops>
+  <UIRethemedInspectorTabs_Health_BloodLoss>Потеря крови</UIRethemedInspectorTabs_Health_BloodLoss>
+  <UIRethemedInspectorTabs_Health_Body>Тело</UIRethemedInspectorTabs_Health_Body>
+  <UIRethemedInspectorTabs_Health_CannotDoctor>Неспособный к врачеванию</UIRethemedInspectorTabs_Health_CannotDoctor>
+  <UIRethemedInspectorTabs_Health_ClashBillTip>Перетащите эту операцию выше той, с которой она сталкивается, или удалите одну из них.</UIRethemedInspectorTabs_Health_ClashBillTip>
+  <UIRethemedInspectorTabs_Health_ClashGone>"{0}" сначала принимает эту часть тела</UIRethemedInspectorTabs_Health_ClashGone>
+  <UIRethemedInspectorTabs_Health_ClashOptionTip>Его еще можно поставить в очередь, но уже к его обороту более ранняя операция изменит эту часть тела.</UIRethemedInspectorTabs_Health_ClashOptionTip>
+  <UIRethemedInspectorTabs_Health_ClashSame>"{0}" уже ставит здесь часть</UIRethemedInspectorTabs_Health_ClashSame>
+  <UIRethemedInspectorTabs_Health_ClickToChange>Нажмите, чтобы изменить.</UIRethemedInspectorTabs_Health_ClickToChange>
+  <UIRethemedInspectorTabs_Health_ClickToQueue>Нажмите, чтобы поставить в очередь эту операцию.</UIRethemedInspectorTabs_Health_ClickToQueue>
+  <UIRethemedInspectorTabs_Health_ClickToToggle>Нажмите, чтобы включить или выключить.</UIRethemedInspectorTabs_Health_ClickToToggle>
+  <UIRethemedInspectorTabs_Health_Compact>Компактные условия</UIRethemedInspectorTabs_Health_Compact>
+  <UIRethemedInspectorTabs_Health_CompactTip>Имя каждой части тела находится в колонке рядом с его условиями, без заголовка над ними, поэтому более подходит для свитков списка.</UIRethemedInspectorTabs_Health_CompactTip>
+  <UIRethemedInspectorTabs_Health_ConditionIcons>Иконы состояния</UIRethemedInspectorTabs_Health_ConditionIcons>
+  <UIRethemedInspectorTabs_Health_ConditionIconsTip>Каждое условие начинается с значка на квадрате в цвете его стенда. Отметьте более тихий список, который начинается с имен.</UIRethemedInspectorTabs_Health_ConditionIconsTip>
+  <UIRethemedInspectorTabs_Health_Conditions>Условия</UIRethemedInspectorTabs_Health_Conditions>
+  <UIRethemedInspectorTabs_Health_Coverage>Охват</UIRethemedInspectorTabs_Health_Coverage>
+  <UIRethemedInspectorTabs_Health_Current>Текущий</UIRethemedInspectorTabs_Health_Current>
+  <UIRethemedInspectorTabs_Health_DeathIn>Смерть в</UIRethemedInspectorTabs_Health_DeathIn>
+  <UIRethemedInspectorTabs_Health_DeathOnFail>Смерть, если она не срабатывает</UIRethemedInspectorTabs_Health_DeathOnFail>
+  <UIRethemedInspectorTabs_Health_DeathOverall>Шанс смерти</UIRethemedInspectorTabs_Health_DeathOverall>
+  <UIRethemedInspectorTabs_Health_DeathWarnings>Предупреждения о смерти</UIRethemedInspectorTabs_Health_DeathWarnings>
+  <UIRethemedInspectorTabs_Health_DeathWarningsHint>Красная полоса показывает для каждого, пока это убьет их, если ничего не изменится.</UIRethemedInspectorTabs_Health_DeathWarningsHint>
+  <UIRethemedInspectorTabs_Health_DiesHere>Умирает здесь: операции ниже не будут выполнены</UIRethemedInspectorTabs_Health_DiesHere>
+  <UIRethemedInspectorTabs_Health_DiesHereTip>Операция выше убивает пациента, поэтому ничего не будет происходить после нее.</UIRethemedInspectorTabs_Health_DiesHereTip>
+  <UIRethemedInspectorTabs_Health_DiesIn>Умер в {0}</UIRethemedInspectorTabs_Health_DiesIn>
+  <UIRethemedInspectorTabs_Health_DoctorOff>Докторство отменяется</UIRethemedInspectorTabs_Health_DoctorOff>
+  <UIRethemedInspectorTabs_Health_DoctorOffDetail>Включить докторантуру в рабочую вкладку, или самостоятельного занятия не произойдет.</UIRethemedInspectorTabs_Health_DoctorOffDetail>
+  <UIRethemedInspectorTabs_Health_DragToReorder>Перетащите эту операцию.</UIRethemedInspectorTabs_Health_DragToReorder>
+  <UIRethemedInspectorTabs_Health_Dying>Умирать</UIRethemedInspectorTabs_Health_Dying>
+  <UIRethemedInspectorTabs_Health_DyingFrom>Умирает, если не лечиться</UIRethemedInspectorTabs_Health_DyingFrom>
+  <UIRethemedInspectorTabs_Health_Effects>Эффекты</UIRethemedInspectorTabs_Health_Effects>
+  <UIRethemedInspectorTabs_Health_FilterMod>Мод</UIRethemedInspectorTabs_Health_FilterMod>
+  <UIRethemedInspectorTabs_Health_FilterModTip>Показать только операции из одного мода или DLC.</UIRethemedInspectorTabs_Health_FilterModTip>
+  <UIRethemedInspectorTabs_Health_FilterPart>Часть тела</UIRethemedInspectorTabs_Health_FilterPart>
+  <UIRethemedInspectorTabs_Health_FilterPartTip>Покажи только операции на частях тела, которые тикают здесь, сколько угодно.</UIRethemedInspectorTabs_Health_FilterPartTip>
+  <UIRethemedInspectorTabs_Health_FoldAll>Сложить каждую часть</UIRethemedInspectorTabs_Health_FoldAll>
+  <UIRethemedInspectorTabs_Health_GoneIn>Ушла в</UIRethemedInspectorTabs_Health_GoneIn>
+  <UIRethemedInspectorTabs_Health_GroupScars>Групповые шрамы</UIRethemedInspectorTabs_Health_GroupScars>
+  <UIRethemedInspectorTabs_Health_GroupScarsTip>Старые шрамы на теле имеют одну линию, каждая из которых указана на карточке. Новые раны сохраняют свои собственные линии.</UIRethemedInspectorTabs_Health_GroupScarsTip>
+  <UIRethemedInspectorTabs_Health_HealBase>База</UIRethemedInspectorTabs_Health_HealBase>
+  <UIRethemedInspectorTabs_Health_HealBed>Кровать</UIRethemedInspectorTabs_Health_HealBed>
+  <UIRethemedInspectorTabs_Health_HealBodySize>Размер тела</UIRethemedInspectorTabs_Health_HealBodySize>
+  <UIRethemedInspectorTabs_Health_HealConditions>Условия</UIRethemedInspectorTabs_Health_HealConditions>
+  <UIRethemedInspectorTabs_Health_HealLying>Лежать</UIRethemedInspectorTabs_Health_HealLying>
+  <UIRethemedInspectorTabs_Health_HealNatural>Естественная реабилитация</UIRethemedInspectorTabs_Health_HealNatural>
+  <UIRethemedInspectorTabs_Health_HealRegeneration>Регенерация</UIRethemedInspectorTabs_Health_HealRegeneration>
+  <UIRethemedInspectorTabs_Health_HealedIn>Заживёт через {0}</UIRethemedInspectorTabs_Health_HealedIn>
+  <UIRethemedInspectorTabs_Health_HealedOtherwise>Без лечения раны заживут через {0}</UIRethemedInspectorTabs_Health_HealedOtherwise>
+  <UIRethemedInspectorTabs_Health_HealingSpeed>Исцеление одного дня</UIRethemedInspectorTabs_Health_HealingSpeed>
+  <UIRethemedInspectorTabs_Health_HealsIn>Заживёт в</UIRethemedInspectorTabs_Health_HealsIn>
+  <UIRethemedInspectorTabs_Health_HoverUnfold>Открыто на виселице</UIRethemedInspectorTabs_Health_HoverUnfold>
+  <UIRethemedInspectorTabs_Health_HoverUnfoldTip>Сложенная часть тела открывается, когда мышь на нем, и снова складывается, когда мышь уходит. Нажмите на ее имя, чтобы держать ее открытой.</UIRethemedInspectorTabs_Health_HoverUnfoldTip>
+  <UIRethemedInspectorTabs_Health_ImmuneIn>Иммунный в</UIRethemedInspectorTabs_Health_ImmuneIn>
+  <UIRethemedInspectorTabs_Health_ImmunityGain>Иммунитет набирает обороты</UIRethemedInspectorTabs_Health_ImmunityGain>
+  <UIRethemedInspectorTabs_Health_Instances>Случаи</UIRethemedInspectorTabs_Health_Instances>
+  <UIRethemedInspectorTabs_Health_KeepTended>Держите его в тренде</UIRethemedInspectorTabs_Health_KeepTended>
+  <UIRethemedInspectorTabs_Health_KeepTendedDetail>Без этого он станет смертельным до того, как будет достигнут иммунитет.</UIRethemedInspectorTabs_Health_KeepTendedDetail>
+  <UIRethemedInspectorTabs_Health_Kills>Это убивает {0}</UIRethemedInspectorTabs_Health_Kills>
+  <UIRethemedInspectorTabs_Health_MedicineDefaultsTip>Установите лекарство, которое каждый тип персонажи получает по умолчанию.</UIRethemedInspectorTabs_Health_MedicineDefaultsTip>
+  <UIRethemedInspectorTabs_Health_MedicineOrWorse>{0} или хуже</UIRethemedInspectorTabs_Health_MedicineOrWorse>
+  <UIRethemedInspectorTabs_Health_NeedsTending>Потребности в уходе</UIRethemedInspectorTabs_Health_NeedsTending>
+  <UIRethemedInspectorTabs_Health_NeedsTendingDetail>Хорошее поведение замедляет или обращает вспять тяжесть.</UIRethemedInspectorTabs_Health_NeedsTendingDetail>
+  <UIRethemedInspectorTabs_Health_NoOperations>Операции не очерчены.</UIRethemedInspectorTabs_Health_NoOperations>
+  <UIRethemedInspectorTabs_Health_NoOperationsFound>Операции не совпадают.</UIRethemedInspectorTabs_Health_NoOperationsFound>
+  <UIRethemedInspectorTabs_Health_NoSurgeon>Никто в колонии не может сделать эту операцию.</UIRethemedInspectorTabs_Health_NoSurgeon>
+  <UIRethemedInspectorTabs_Health_NotLying>стоящий</UIRethemedInspectorTabs_Health_NotLying>
+  <UIRethemedInspectorTabs_Health_NothingTended>ничего не стремится</UIRethemedInspectorTabs_Health_NothingTended>
+  <UIRethemedInspectorTabs_Health_OddsBed>Кровать и комната: {0}</UIRethemedInspectorTabs_Health_OddsBed>
+  <UIRethemedInspectorTabs_Health_OddsLimit>Не более</UIRethemedInspectorTabs_Health_OddsLimit>
+  <UIRethemedInspectorTabs_Health_OddsNoBedNote>Не в постели: кровать, чистота и свет в комнате будут учитываться, как только операция начнется, и лекарство будет использоваться.</UIRethemedInspectorTabs_Health_OddsNoBedNote>
+  <UIRethemedInspectorTabs_Health_OddsRecipe>Сложность</UIRethemedInspectorTabs_Health_OddsRecipe>
+  <UIRethemedInspectorTabs_Health_OddsSurgeon>Хирург: {0}</UIRethemedInspectorTabs_Health_OddsSurgeon>
+  <UIRethemedInspectorTabs_Health_OpenAll>Откройте все части</UIRethemedInspectorTabs_Health_OpenAll>
+  <UIRethemedInspectorTabs_Health_OperationsFull>Не более чем {0} операции могут быть поставлены в очередь.</UIRethemedInspectorTabs_Health_OperationsFull>
+  <UIRethemedInspectorTabs_Health_OtherSurgeons>Другие хирурги</UIRethemedInspectorTabs_Health_OtherSurgeons>
+  <UIRethemedInspectorTabs_Health_Outcome_Stable>Стабильный</UIRethemedInspectorTabs_Health_Outcome_Stable>
+  <UIRethemedInspectorTabs_Health_Outcome_Survive>Выживет ли</UIRethemedInspectorTabs_Health_Outcome_Survive>
+  <UIRethemedInspectorTabs_Health_PainShockNote>Боль, превышающая порог болевого шока, приводит к коллапсу персонажи.</UIRethemedInspectorTabs_Health_PainShockNote>
+  <UIRethemedInspectorTabs_Health_PainSources>Источники</UIRethemedInspectorTabs_Health_PainSources>
+  <UIRethemedInspectorTabs_Health_Part>Часть тела</UIRethemedInspectorTabs_Health_Part>
+  <UIRethemedInspectorTabs_Health_PartHealthBars>Тело части бары здоровья</UIRethemedInspectorTabs_Health_PartHealthBars>
+  <UIRethemedInspectorTabs_Health_PartHealthBarsTip>Каждая часть тела в этих условиях показывает свое здоровье как бар. Не тикайте, чтобы выйти из бара; иконка детали и ее карта все еще показывают, как она стоит.</UIRethemedInspectorTabs_Health_PartHealthBarsTip>
+  <UIRethemedInspectorTabs_Health_PartHealthNumbers>Часть тела здоровье цифры</UIRethemedInspectorTabs_Health_PartHealthNumbers>
+  <UIRethemedInspectorTabs_Health_PartHealthNumbersTip>Заголовок каждой части тела в условиях показывает ее здоровье как цифры, такие как 14 / 27. Не тикайте, чтобы оставить их; карта детали все еще имеет их.</UIRethemedInspectorTabs_Health_PartHealthNumbersTip>
+  <UIRethemedInspectorTabs_Health_PartIcons>Иконы частей тела</UIRethemedInspectorTabs_Health_PartIcons>
+  <UIRethemedInspectorTabs_Health_PartIconsTip>Каждая часть тела начинается с иконки на квадрате в цвете его здоровья. Отличается от частей, которые начинаются с их имен.</UIRethemedInspectorTabs_Health_PartIconsTip>
+  <UIRethemedInspectorTabs_Health_PartValue>От части</UIRethemedInspectorTabs_Health_PartValue>
+  <UIRethemedInspectorTabs_Health_PawnValue>{0} рыночная стоимость</UIRethemedInspectorTabs_Health_PawnValue>
+  <UIRethemedInspectorTabs_Health_PawnValueNote>Как операция меняет здоровье и возможности, так и цена движется.</UIRethemedInspectorTabs_Health_PawnValueNote>
+  <UIRethemedInspectorTabs_Health_PeakSeverity>Пик тяжести</UIRethemedInspectorTabs_Health_PeakSeverity>
+  <UIRethemedInspectorTabs_Health_PerDay>{0}/сут.</UIRethemedInspectorTabs_Health_PerDay>
+  <UIRethemedInspectorTabs_Health_Permanent>постоянный</UIRethemedInspectorTabs_Health_Permanent>
+  <UIRethemedInspectorTabs_Health_Queued>Очередь</UIRethemedInspectorTabs_Health_Queued>
+  <UIRethemedInspectorTabs_Health_Recovery>Восстановление</UIRethemedInspectorTabs_Health_Recovery>
+  <UIRethemedInspectorTabs_Health_RecoveryNote>Игра заживает одну рану за раз, выбранную наугад, поэтому эти времена являются скорее ожидаемыми, чем точными.</UIRethemedInspectorTabs_Health_RecoveryNote>
+  <UIRethemedInspectorTabs_Health_Replaces>Заменить {0}</UIRethemedInspectorTabs_Health_Replaces>
+  <UIRethemedInspectorTabs_Health_Requires>Требование</UIRethemedInspectorTabs_Health_Requires>
+  <UIRethemedInspectorTabs_Health_RightClickForCare>Правильно щелкните, чтобы установить его уход.</UIRethemedInspectorTabs_Health_RightClickForCare>
+  <UIRethemedInspectorTabs_Health_RisingAssumption>Если он будет расти так же быстро, как и в последнее время.</UIRethemedInspectorTabs_Health_RisingAssumption>
+  <UIRethemedInspectorTabs_Health_Row_DeathIn>Смерть в {0}</UIRethemedInspectorTabs_Health_Row_DeathIn>
+  <UIRethemedInspectorTabs_Health_Row_GoneIn>Ушли в {0}</UIRethemedInspectorTabs_Health_Row_GoneIn>
+  <UIRethemedInspectorTabs_Health_Row_ImmuneIn>Иммунный в {0}</UIRethemedInspectorTabs_Health_Row_ImmuneIn>
+  <UIRethemedInspectorTabs_Health_Row_KeepTended>держать в тренде</UIRethemedInspectorTabs_Health_Row_KeepTended>
+  <UIRethemedInspectorTabs_Health_Row_NeedsTending>нуждающиеся в уходе</UIRethemedInspectorTabs_Health_Row_NeedsTending>
+  <UIRethemedInspectorTabs_Health_Scars>Шрамы</UIRethemedInspectorTabs_Health_Scars>
+  <UIRethemedInspectorTabs_Health_SearchOperations>Поисковые операции</UIRethemedInspectorTabs_Health_SearchOperations>
+  <UIRethemedInspectorTabs_Health_SelfTendQuality>Качество самозанятых</UIRethemedInspectorTabs_Health_SelfTendQuality>
+  <UIRethemedInspectorTabs_Health_Severity>Тяжелая</UIRethemedInspectorTabs_Health_Severity>
+  <UIRethemedInspectorTabs_Health_SeverityChange>Изменение тяжестей</UIRethemedInspectorTabs_Health_SeverityChange>
+  <UIRethemedInspectorTabs_Health_StarvingNoHealing>Голод: раны не заживают</UIRethemedInspectorTabs_Health_StarvingNoHealing>
+  <UIRethemedInspectorTabs_Health_SuccessChance>Шанс на успех</UIRethemedInspectorTabs_Health_SuccessChance>
+  <UIRethemedInspectorTabs_Health_Suspended>Приостановлено</UIRethemedInspectorTabs_Health_Suspended>
+  <UIRethemedInspectorTabs_Health_TendNeeded>Требуется качество</UIRethemedInspectorTabs_Health_TendNeeded>
+  <UIRethemedInspectorTabs_Health_TendNotEnough>Не тягаться достаточно</UIRethemedInspectorTabs_Health_TendNotEnough>
+  <UIRethemedInspectorTabs_Health_TendWearsOff>Тендинг стирается в</UIRethemedInspectorTabs_Health_TendWearsOff>
+  <UIRethemedInspectorTabs_Health_TendedQuality>Задержанный ({0})</UIRethemedInspectorTabs_Health_TendedQuality>
+  <UIRethemedInspectorTabs_Health_Tending>Лечение</UIRethemedInspectorTabs_Health_Tending>
+  <UIRethemedInspectorTabs_Health_ToHeal>Повреждение для исцеления</UIRethemedInspectorTabs_Health_ToHeal>
+  <UIRethemedInspectorTabs_Health_Unavailable>Недоступный</UIRethemedInspectorTabs_Health_Unavailable>
+  <UIRethemedInspectorTabs_Health_Untended>Непреднамеренный</UIRethemedInspectorTabs_Health_Untended>
+  <UIRethemedInspectorTabs_Health_ViewInLog>Нажмите, чтобы увидеть, что вызвало это в боевом журнале.</UIRethemedInspectorTabs_Health_ViewInLog>
+  <UIRethemedInspectorTabs_Health_WarningsOnTop>Предупреждения сверху</UIRethemedInspectorTabs_Health_WarningsOnTop>
+  <UIRethemedInspectorTabs_Health_WarningsOnTopTip>Красные полоски для кровотечений и других смертельных условий сидят над условиями.</UIRethemedInspectorTabs_Health_WarningsOnTopTip>
+  <UIRethemedInspectorTabs_Log_ClickToJump>Нажмите, чтобы перейти к другому на карте.</UIRethemedInspectorTabs_Log_ClickToJump>
+  <UIRethemedInspectorTabs_Log_Entries>{0} записи</UIRethemedInspectorTabs_Log_Entries>
+  <UIRethemedInspectorTabs_Log_Entry>{0} вход</UIRethemedInspectorTabs_Log_Entry>
+  <UIRethemedInspectorTabs_Log_Event>Событие</UIRethemedInspectorTabs_Log_Event>
+  <UIRethemedInspectorTabs_Log_Initiator>Начало с</UIRethemedInspectorTabs_Log_Initiator>
+  <UIRethemedInspectorTabs_Log_Recipient>С</UIRethemedInspectorTabs_Log_Recipient>
+  <UIRethemedInspectorTabs_Log_ShowAllTip>Покажите все боевые действия, а не только основные.</UIRethemedInspectorTabs_Log_ShowAllTip>
+  <UIRethemedInspectorTabs_Log_ShowCombatTip>Показать бои, карточку для каждого боя.</UIRethemedInspectorTabs_Log_ShowCombatTip>
+  <UIRethemedInspectorTabs_Log_ShowSocialTip>Показать социальные взаимодействия, открытку на каждый день.</UIRethemedInspectorTabs_Log_ShowSocialTip>
+  <UIRethemedInspectorTabs_Log_When>Когда</UIRethemedInspectorTabs_Log_When>
+  <UIRethemedInspectorTabs_Log_With>Вовлечение</UIRethemedInspectorTabs_Log_With>
+  <UIRethemedInspectorTabs_ModName>UI Rethemed — Вкладки осмотра</UIRethemedInspectorTabs_ModName>
+  <UIRethemedInspectorTabs_Nameplate_Birthday>Следующий день рождения</UIRethemedInspectorTabs_Nameplate_Birthday>
+  <UIRethemedInspectorTabs_Nameplate_Colony>Время с колонией</UIRethemedInspectorTabs_Nameplate_Colony>
+  <UIRethemedInspectorTabs_Nameplate_Kills>Убийства</UIRethemedInspectorTabs_Nameplate_Kills>
+  <UIRethemedInspectorTabs_Nameplate_ModTags>Другие модные теги</UIRethemedInspectorTabs_Nameplate_ModTags>
+  <UIRethemedInspectorTabs_Nameplate_Role>Роль идеолога</UIRethemedInspectorTabs_Nameplate_Role>
+  <UIRethemedInspectorTabs_Nameplate_Title>Название</UIRethemedInspectorTabs_Nameplate_Title>
+  <UIRethemedInspectorTabs_Nameplate_Titles>Королевские титулы</UIRethemedInspectorTabs_Nameplate_Titles>
+  <UIRethemedInspectorTabs_Nameplate_Xenotype>Ксенотип</UIRethemedInspectorTabs_Nameplate_Xenotype>
+  <UIRethemedInspectorTabs_Needs_BreakThresholds>Пороги психического разрыва</UIRethemedInspectorTabs_Needs_BreakThresholds>
+  <UIRethemedInspectorTabs_Needs_Current>Текущий</UIRethemedInspectorTabs_Needs_Current>
+  <UIRethemedInspectorTabs_Needs_Duration>Продолжительность</UIRethemedInspectorTabs_Needs_Duration>
+  <UIRethemedInspectorTabs_Needs_ExpiresIn>Продолжение</UIRethemedInspectorTabs_Needs_ExpiresIn>
+  <UIRethemedInspectorTabs_Needs_Falling>Падает</UIRethemedInspectorTabs_Needs_Falling>
+  <UIRethemedInspectorTabs_Needs_FirstExpires>Первый истекает в</UIRethemedInspectorTabs_Needs_FirstExpires>
+  <UIRethemedInspectorTabs_Needs_FromPrecept>Из предписания</UIRethemedInspectorTabs_Needs_FromPrecept>
+  <UIRethemedInspectorTabs_Needs_LastExpires>Последний истекает в</UIRethemedInspectorTabs_Needs_LastExpires>
+  <UIRethemedInspectorTabs_Needs_LearningDesire>Учиться желанию</UIRethemedInspectorTabs_Needs_LearningDesire>
+  <UIRethemedInspectorTabs_Needs_Major>Необходимые потребности</UIRethemedInspectorTabs_Needs_Major>
+  <UIRethemedInspectorTabs_Needs_Minor>Небольшие потребности</UIRethemedInspectorTabs_Needs_Minor>
+  <UIRethemedInspectorTabs_Needs_MoodEffect>Настроение {0}</UIRethemedInspectorTabs_Needs_MoodEffect>
+  <UIRethemedInspectorTabs_Needs_Negative>Отрицательный</UIRethemedInspectorTabs_Needs_Negative>
+  <UIRethemedInspectorTabs_Needs_Positive>Положительный</UIRethemedInspectorTabs_Needs_Positive>
+  <UIRethemedInspectorTabs_Needs_Rising>Растёт</UIRethemedInspectorTabs_Needs_Rising>
+  <UIRethemedInspectorTabs_Needs_Stacked>Сложенный</UIRethemedInspectorTabs_Needs_Stacked>
+  <UIRethemedInspectorTabs_Needs_Target>Направляемся к</UIRethemedInspectorTabs_Needs_Target>
+  <UIRethemedInspectorTabs_Needs_TotalMoodEffectTip>Сумма влияния каждой мысли на настроение, настроение дрейфует к базовому уровню плюс эта сумма.</UIRethemedInspectorTabs_Needs_TotalMoodEffectTip>
+  <UIRethemedInspectorTabs_Needs_Trend>Тенденция</UIRethemedInspectorTabs_Needs_Trend>
+  <UIRethemedInspectorTabs_OpenSettingsTip>Измените размер этой вкладки и выберите, что показывают вкладки.</UIRethemedInspectorTabs_OpenSettingsTip>
+  <UIRethemedInspectorTabs_Planet_World>Мир</UIRethemedInspectorTabs_Planet_World>
+  <UIRethemedInspectorTabs_Prisoner_Chosen>Избранный</UIRethemedInspectorTabs_Prisoner_Chosen>
+  <UIRethemedInspectorTabs_Prisoner_ClickToChoose>Нажмите, чтобы выбрать.</UIRethemedInspectorTabs_Prisoner_ClickToChoose>
+  <UIRethemedInspectorTabs_Prisoner_Guilty>Виновен</UIRethemedInspectorTabs_Prisoner_Guilty>
+  <UIRethemedInspectorTabs_Prisoner_Interaction>Взаимодействие</UIRethemedInspectorTabs_Prisoner_Interaction>
+  <UIRethemedInspectorTabs_Prisoner_Medicine>Медицинская помощь</UIRethemedInspectorTabs_Prisoner_Medicine>
+  <UIRethemedInspectorTabs_Prisoner_NoTarget>Не выбрано</UIRethemedInspectorTabs_Prisoner_NoTarget>
+  <UIRethemedInspectorTabs_Prisoner_NotChosen>Не выбрано</UIRethemedInspectorTabs_Prisoner_NotChosen>
+  <UIRethemedInspectorTabs_Prisoner_Now>Теперь</UIRethemedInspectorTabs_Prisoner_Now>
+  <UIRethemedInspectorTabs_Prisoner_Ongoing>Вперед</UIRethemedInspectorTabs_Prisoner_Ongoing>
+  <UIRethemedInspectorTabs_Prisoner_OtherInteractions>Другие взаимодействия</UIRethemedInspectorTabs_Prisoner_OtherInteractions>
+  <UIRethemedInspectorTabs_Prisoner_ReadyToRecruit>Готовы к вербовке</UIRethemedInspectorTabs_Prisoner_ReadyToRecruit>
+  <UIRethemedInspectorTabs_Prisoner_Rebelling>Бунт</UIRethemedInspectorTabs_Prisoner_Rebelling>
+  <UIRethemedInspectorTabs_Prisoner_Study>Исследование</UIRethemedInspectorTabs_Prisoner_Study>
+  <UIRethemedInspectorTabs_Prisoner_TargetUnavailable>{0} (сейчас недоступно)</UIRethemedInspectorTabs_Prisoner_TargetUnavailable>
+  <UIRethemedInspectorTabs_Settings_BioColors>Цвета на чертах и предыстории</UIRethemedInspectorTabs_Settings_BioColors>
+  <UIRethemedInspectorTabs_Settings_BioColorsTip>Каждая черта в своем цвете (зеленый для того, что помогает, красный для того, что больно, желтый для того, что режет оба пути), или мод, где он дает один, и иконка каждой предыстории, очерченная в зеленом или красном, приносит ли она больше прибыли или потерь.</UIRethemedInspectorTabs_Settings_BioColorsTip>
+  <UIRethemedInspectorTabs_Settings_CardBars>Бары на карточках с висящими колесами</UIRethemedInspectorTabs_Settings_CardBars>
+  <UIRethemedInspectorTabs_Settings_CardBarsTip>Наклейки на вкладке Снаряжение показывают бары под их номерами, чтобы сравнить их с первого взгляда.</UIRethemedInspectorTabs_Settings_CardBarsTip>
+  <UIRethemedInspectorTabs_Settings_ColouredMoods>Цветные настроения</UIRethemedInspectorTabs_Settings_ColouredMoods>
+  <UIRethemedInspectorTabs_Settings_ColouredMoodsTip>На вкладке «Нужды» дайте каждому настроению свой цвет вместо красного, желтого и зеленого: фиолетовый для умственного перерыва, затем красный, оранжевый и желтый, когда он приближается к перерыву, и синий для нейтрального, зеленый для содержания и розовый для счастья. Мысли окрашены одинаково по тому, насколько они сильны.</UIRethemedInspectorTabs_Settings_ColouredMoodsTip>
+  <UIRethemedInspectorTabs_Settings_ColumnBeside>Рядом с вкладкой</UIRethemedInspectorTabs_Settings_ColumnBeside>
+  <UIRethemedInspectorTabs_Settings_ColumnPlace>Размещенный</UIRethemedInspectorTabs_Settings_ColumnPlace>
+  <UIRethemedInspectorTabs_Settings_ColumnPlaceTip>Расположение «{0}» — столбец с вертикальными шкалами сбоку или полоса с горизонтальными шкалами внизу вкладки.</UIRethemedInspectorTabs_Settings_ColumnPlaceTip>
+  <UIRethemedInspectorTabs_Settings_ColumnTip>В колонку добавляется другой мод для вкладки {0}. Не тикайте, чтобы оставить его, и вкладка возвращается к своему обычному размеру.</UIRethemedInspectorTabs_Settings_ColumnTip>
+  <UIRethemedInspectorTabs_Settings_ColumnUnder>Под вкладкой</UIRethemedInspectorTabs_Settings_ColumnUnder>
+  <UIRethemedInspectorTabs_Settings_ColumnWidthTip>Как широка {0} рядом с вкладкой, от ее обычной ширины до вдвое больше, вкладка расширяется вместе с ней, никогда не проходит мимо края экрана. Картинка, которую рисует другой мод, например, диаграмма тела, растет вместе с ней.</UIRethemedInspectorTabs_Settings_ColumnWidthTip>
+  <UIRethemedInspectorTabs_Settings_Columns>Другие столбцы модов</UIRethemedInspectorTabs_Settings_Columns>
+  <UIRethemedInspectorTabs_Settings_ColumnsHint>Колонны других модов добавляют рядом с вкладкой или под ней.</UIRethemedInspectorTabs_Settings_ColumnsHint>
+  <UIRethemedInspectorTabs_Settings_ColumnsSummary>{0} {1} показанный</UIRethemedInspectorTabs_Settings_ColumnsSummary>
+  <UIRethemedInspectorTabs_Settings_CompareWeapons>Сравнение передач</UIRethemedInspectorTabs_Settings_CompareWeapons>
+  <UIRethemedInspectorTabs_Settings_CompareWeaponsTip>Нажатие правой кнопкой мыши на другое оружие или предмет одежды, на вкладке Снаряжение или на карте, предлагает сравнить его с оружием, которое находится в руках или что оно заменит, в окне баров для обоих.</UIRethemedInspectorTabs_Settings_CompareWeaponsTip>
+  <UIRethemedInspectorTabs_Settings_DollSizeName>Размер бумажной куклы</UIRethemedInspectorTabs_Settings_DollSizeName>
+  <UIRethemedInspectorTabs_Settings_DollSizeTip>Как велик портрет, его слоты и обзор рядом с ними, как доля их обычного размера. Они сохраняют свою форму, и вкладка расширяется, чтобы соответствовать им; слоты инвентаря сохраняют свой размер, поэтому более широкая вкладка подходит большему количеству из них. На экране, слишком маленьком для них, они растут только до тех пор, пока есть место.</UIRethemedInspectorTabs_Settings_DollSizeTip>
+  <UIRethemedInspectorTabs_Settings_HeightTip>Какова высота вкладки, как доля ее обычной высоты. Она никогда не прорастает мимо комнаты над проверочной панелью; короче, ее списки прокручиваются.</UIRethemedInspectorTabs_Settings_HeightTip>
+  <UIRethemedInspectorTabs_Settings_InstantInteraction>Мгновенное взаимодействие</UIRethemedInspectorTabs_Settings_InstantInteraction>
+  <UIRethemedInspectorTabs_Settings_InstantInteractionTip>Гир передвигается с интерактивным инвентарем, продолжается, отключается и убирается сразу, ни разу не забирая собственные заказы игры. Поставьте на карту, она сразу в руках колониста, и они все равно идут туда, куда идет. В мультиплеере собственная настройка каждого игрока решает, что они перемещают. Вне игры каждый занимает столько времени, сколько делают заказы игры.</UIRethemedInspectorTabs_Settings_InstantInteractionTip>
+  <UIRethemedInspectorTabs_Settings_InstantPickup>Мгновенный пикап</UIRethemedInspectorTabs_Settings_InstantPickup>
+  <UIRethemedInspectorTabs_Settings_InstantPickupTip>По вашему приказу поселенец мгновенно подберёт или наденет предмет с карты или стойки, как только подойдёт к нему. Оружие и так экипируется сразу. Самостоятельная смена одежды занимает обычное время. В сетевой игре для каждого приказа действует настройка отдавшего его игрока. При отключении используется стандартное время.</UIRethemedInspectorTabs_Settings_InstantPickupTip>
+  <UIRethemedInspectorTabs_Settings_InteractiveInventory>Интерактивный инвентарь</UIRethemedInspectorTabs_Settings_InteractiveInventory>
+  <UIRethemedInspectorTabs_Settings_InteractiveInventoryTip>На вкладке «Снаряжение» щёлкните по предмету или перетащите его. На силуэте персонаж наденет предмет или возьмёт его в руки, а заменённый предмет уберёт в инвентарь. Перенос в инвентарь снимает снаряжение. На карте можно доставить предмет на стройку, отнести на склад или полку либо положить на землю. Поселенец выполнит это как задание. Esc или ПКМ отменяет перенос. ПКМ по предмету открывает меню. Если функция отключена, меню открывается обычным щелчком.</UIRethemedInspectorTabs_Settings_InteractiveInventoryTip>
+  <UIRethemedInspectorTabs_Settings_InventoryRows>Запасные ряды</UIRethemedInspectorTabs_Settings_InventoryRows>
+  <UIRethemedInspectorTabs_Settings_InventoryRowsTip>Сколько рядов слотов инвентаря показывает вкладка Снаряжение под портретом. Складка такая высокая, какая им нужна; инвентарь с большим количеством предметов, чем подгоняемых свитков.</UIRethemedInspectorTabs_Settings_InventoryRowsTip>
+  <UIRethemedInspectorTabs_Settings_LayerSlotTip>Слот рядом с бумажной куклой для слоя одежды добавляет другой мод. Не тикай, чтобы скрыть его: все, что надето на этот слой, перемещается в слот, который он будет иметь без мода, или рядом с куклой, если это принято. Слоты вкладки всегда показывают.</UIRethemedInspectorTabs_Settings_LayerSlotTip>
+  <UIRethemedInspectorTabs_Settings_LayerSlots>Слоты для моддифицированных слоев одежды</UIRethemedInspectorTabs_Settings_LayerSlots>
+  <UIRethemedInspectorTabs_Settings_LayerSlotsHint>Слоты рядом с бумажной куклой для слоев добавляют другие моды.</UIRethemedInspectorTabs_Settings_LayerSlotsHint>
+  <UIRethemedInspectorTabs_Settings_LayerSlotsSummary>{0} из {1} дополнительных слотов</UIRethemedInspectorTabs_Settings_LayerSlotsSummary>
+  <UIRethemedInspectorTabs_Settings_MedicineButtons>Медицина как ряд кнопок</UIRethemedInspectorTabs_Settings_MedicineButtons>
+  <UIRethemedInspectorTabs_Settings_MedicineButtonsTip>На вкладке «Здоровье» каждый уровень ухода отображается как кнопка с механизмом для дефолтов колонии. Отклейте один слот, который открывает меню. С более чем шестью уровнями ухода (лекарства других модов) это меню в любом случае.</UIRethemedInspectorTabs_Settings_MedicineButtonsTip>
+  <UIRethemedInspectorTabs_Settings_ModBadges>Значки модов</UIRethemedInspectorTabs_Settings_ModBadges>
+  <UIRethemedInspectorTabs_Settings_ModBadgesTip>Покажите значок мода, из которого исходит черта или предыстория, где мод дает одну (иконки портрета и предыстории).</UIRethemedInspectorTabs_Settings_ModBadgesTip>
+  <UIRethemedInspectorTabs_Settings_ModdedMedicine>Модифицированные варианты лекарств</UIRethemedInspectorTabs_Settings_ModdedMedicine>
+  <UIRethemedInspectorTabs_Settings_ModdedMedicineTip>Меню лекарств также предлагает каждое лекарство, которое другие модифицируют, как «(лекарство) или хуже», в порядке потенции между выборами ванили. Отличается только от выбора ванили: пациенты, настроенные на модифицированное лекарство, возвращаются к промышленно-технической медицине или хуже, или фитотерапии или хуже для слабой медицины.</UIRethemedInspectorTabs_Settings_ModdedMedicineTip>
+  <UIRethemedInspectorTabs_Settings_NameplateTags>Метки с табличками</UIRethemedInspectorTabs_Settings_NameplateTags>
+  <UIRethemedInspectorTabs_Settings_NameplateTagsHint>На табличке с названием Био написано имя и фракция всегда показывают.</UIRethemedInspectorTabs_Settings_NameplateTagsHint>
+  <UIRethemedInspectorTabs_Settings_NoLayerSlots>Ни один из ваших модов не добавляет слоев одежды, поэтому нет дополнительных слотов.</UIRethemedInspectorTabs_Settings_NoLayerSlots>
+  <UIRethemedInspectorTabs_Settings_OperationsMenu>Добавить операции из меню</UIRethemedInspectorTabs_Settings_OperationsMenu>
+  <UIRethemedInspectorTabs_Settings_OperationsMenuTip>На вкладке «Здоровье» кнопка «Добавить операцию» открывает меню на мышке. Отключите выбор операций из списка на панели, с поиском и фильтрами по части тела и модулю.</UIRethemedInspectorTabs_Settings_OperationsMenuTip>
+  <UIRethemedInspectorTabs_Settings_Performance>Выступление</UIRethemedInspectorTabs_Settings_Performance>
+  <UIRethemedInspectorTabs_Settings_ResetSize>Размер сброса</UIRethemedInspectorTabs_Settings_ResetSize>
+  <UIRethemedInspectorTabs_Settings_ResetSizeConfirm>Вернуть стандартный размер вкладки «{0}»? Ширина, высота и размер силуэта будут сброшены.</UIRethemedInspectorTabs_Settings_ResetSizeConfirm>
+  <UIRethemedInspectorTabs_Settings_ResetSizeNothing>Табличка уже в обычном размере.</UIRethemedInspectorTabs_Settings_ResetSizeNothing>
+  <UIRethemedInspectorTabs_Settings_ResetSizeTip>Вернем вкладку {0} к ее обычному размеру.</UIRethemedInspectorTabs_Settings_ResetSizeTip>
+  <UIRethemedInspectorTabs_Settings_Resistances>Карта Сопротивления</UIRethemedInspectorTabs_Settings_Resistances>
+  <UIRethemedInspectorTabs_Settings_ResistancesTip>Обзор показывает токсическую устойчивость, токсическую устойчивость к окружающей среде и психическую чувствительность как бары, разделенные на то, что добавляет каждый элемент, для персонажи, чьи гены, черты или снаряжение изменяют их.</UIRethemedInspectorTabs_Settings_ResistancesTip>
+  <UIRethemedInspectorTabs_Settings_RowSummary>1 строка</UIRethemedInspectorTabs_Settings_RowSummary>
+  <UIRethemedInspectorTabs_Settings_RowsSummary>Строк: {0}</UIRethemedInspectorTabs_Settings_RowsSummary>
+  <UIRethemedInspectorTabs_Settings_SizeOf>Взять</UIRethemedInspectorTabs_Settings_SizeOf>
+  <UIRethemedInspectorTabs_Settings_SizeOfTip>Каждая вкладка сохраняет свой размер; шестерня на вкладке открывает эти настройки с выбранной вкладкой.</UIRethemedInspectorTabs_Settings_SizeOfTip>
+  <UIRethemedInspectorTabs_Settings_SizeSummary>{0}: {1} × {2}</UIRethemedInspectorTabs_Settings_SizeSummary>
+  <UIRethemedInspectorTabs_Settings_SkillLevels>Карта уровня квалификации</UIRethemedInspectorTabs_Settings_SkillLevels>
+  <UIRethemedInspectorTabs_Settings_SkillLevelsTip>Наведение на навык или строку навыков добавляет другой мод (например, экспертиза), также показывает карту рядом с ее картой наведения: уровень как трек, и для каждой вещи навык влияет на его ценность сейчас, на следующем уровне и насколько далеко он находится.</UIRethemedInspectorTabs_Settings_SkillLevelsTip>
+  <UIRethemedInspectorTabs_Settings_SocialStats>Социальная карта статистики</UIRethemedInspectorTabs_Settings_SocialStats>
+  <UIRethemedInspectorTabs_Settings_TabRefresh>Обновление вкладки</UIRethemedInspectorTabs_Settings_TabRefresh>
+  <UIRethemedInspectorTabs_Settings_TabRefreshTip>Как часто открытая вкладка перестраивает то, что она показывает: ее списки, значения и карты наведения. Реже стоит меньше каждого кадра; все, что вы нажимаете на вкладку, все еще показывает сразу, а бары и анимации остаются плавными в любом случае. Каждый кадр является самым современным и стоит больше всего.</UIRethemedInspectorTabs_Settings_TabRefreshTip>
+  <UIRethemedInspectorTabs_Settings_TabSize>Размер вкладки</UIRethemedInspectorTabs_Settings_TabSize>
+  <UIRethemedInspectorTabs_Settings_Tabs>Рестайлинговые вкладки</UIRethemedInspectorTabs_Settings_Tabs>
+  <UIRethemedInspectorTabs_Settings_TabsHint>Откройте вкладку, чтобы использовать ванильную. Собственные варианты вкладки показывают только в то время, когда она рестайлинговая.</UIRethemedInspectorTabs_Settings_TabsHint>
+  <UIRethemedInspectorTabs_Settings_TabsSummary>{0} {1} рестайлинг</UIRethemedInspectorTabs_Settings_TabsSummary>
+  <UIRethemedInspectorTabs_Settings_TakeOffButton>Снимай и спускай кнопки на слотах</UIRethemedInspectorTabs_Settings_TakeOffButton>
+  <UIRethemedInspectorTabs_Settings_TakeOffButtonTip>Покажите маленькую кнопку в углу каждого слота с чем-то в ней. На оборудованном слоте колонист снимает и бросает его; на трупе или заключенном приходит колонист и полоскает этот предмет. На инвентарном слоте предмет сбрасывается одним щелчком.</UIRethemedInspectorTabs_Settings_TakeOffButtonTip>
+  <UIRethemedInspectorTabs_Settings_TraitDisplay>Черты и неспособное шоу</UIRethemedInspectorTabs_Settings_TraitDisplay>
+  <UIRethemedInspectorTabs_Settings_TraitDisplayTip>Как каждая черта и каждый вид работы персонажи неспособны показать на вкладке Био: ее иконку и имя, только ее иконку (ее имя на виселице), или только ее имя.</UIRethemedInspectorTabs_Settings_TraitDisplayTip>
+  <UIRethemedInspectorTabs_Settings_WidthTip>Насколько широка вкладка, как доля ее обычной ширины, никогда не шире экрана.Дополнительная комната переходит к той части вкладки, которая имеет больше всего показать, например, навыки, список или правая колонка.</UIRethemedInspectorTabs_Settings_WidthTip>
+  <UIRethemedInspectorTabs_Social_Agrees>Согласен</UIRethemedInspectorTabs_Social_Agrees>
+  <UIRethemedInspectorTabs_Social_Certainty>Уверенность</UIRethemedInspectorTabs_Social_Certainty>
+  <UIRethemedInspectorTabs_Social_Chance>Шанс</UIRethemedInspectorTabs_Social_Chance>
+  <UIRethemedInspectorTabs_Social_ChooseRoleDisabled>Никакую роль нельзя выбрать: у идеолигиона нет ролей, которые он мог бы дать, или нет ритуала смены ролей.</UIRethemedInspectorTabs_Social_ChooseRoleDisabled>
+  <UIRethemedInspectorTabs_Social_Clashes>Столкновения</UIRethemedInspectorTabs_Social_Clashes>
+  <UIRethemedInspectorTabs_Social_ClickToSelect>Нажмите, чтобы выбрать</UIRethemedInspectorTabs_Social_ClickToSelect>
+  <UIRethemedInspectorTabs_Social_ClickToViewIdeo>Нажмите, чтобы посмотреть Идеолигия</UIRethemedInspectorTabs_Social_ClickToViewIdeo>
+  <UIRethemedInspectorTabs_Social_ConversionFactors>Преобразование</UIRethemedInspectorTabs_Social_ConversionFactors>
+  <UIRethemedInspectorTabs_Social_Current>Текущий</UIRethemedInspectorTabs_Social_Current>
+  <UIRethemedInspectorTabs_Social_Interactions>Последние взаимодействия</UIRethemedInspectorTabs_Social_Interactions>
+  <UIRethemedInspectorTabs_Social_NoRelations>Неизвестные отношения</UIRethemedInspectorTabs_Social_NoRelations>
+  <UIRethemedInspectorTabs_Social_NoStats>Никаких социальных данных для этой персонажи.</UIRethemedInspectorTabs_Social_NoStats>
+  <UIRethemedInspectorTabs_Social_Opinion>Мнение {0}</UIRethemedInspectorTabs_Social_Opinion>
+  <UIRethemedInspectorTabs_Social_RoleActivation>Активация</UIRethemedInspectorTabs_Social_RoleActivation>
+  <UIRethemedInspectorTabs_Social_RoleHeldBy>Проводится {0}</UIRethemedInspectorTabs_Social_RoleHeldBy>
+  <UIRethemedInspectorTabs_Social_RoleTaken>Взятый</UIRethemedInspectorTabs_Social_RoleTaken>
+  <UIRethemedInspectorTabs_Social_RoleYours>Назначенный</UIRethemedInspectorTabs_Social_RoleYours>
+  <UIRethemedInspectorTabs_Social_SortTip>Выберите порядок, в котором перечислены отношения.</UIRethemedInspectorTabs_Social_SortTip>
+  <UIRethemedInspectorTabs_Social_Sort_Opinion>Мнение</UIRethemedInspectorTabs_Social_Sort_Opinion>
+  <UIRethemedInspectorTabs_Social_Sort_Relation>Связь</UIRethemedInspectorTabs_Social_Sort_Relation>
+  <UIRethemedInspectorTabs_Social_Sort_TheirOpinion>Их мнение</UIRethemedInspectorTabs_Social_Sort_TheirOpinion>
+  <UIRethemedInspectorTabs_Social_StatIncapable>Неспособный</UIRethemedInspectorTabs_Social_StatIncapable>
+  <UIRethemedInspectorTabs_Social_StatIncapableTip>{0} не может выполнять работу, для которой требуется «{1}». Для {PAWN_objective} эта характеристика не учитывается.</UIRethemedInspectorTabs_Social_StatIncapableTip>
+  <UIRethemedInspectorTabs_Social_Stats>Социальные статистики</UIRethemedInspectorTabs_Social_Stats>
+  <UIRethemedInspectorTabs_Social_StatsCard>Статистика</UIRethemedInspectorTabs_Social_StatsCard>
+  <UIRethemedInspectorTabs_Social_StatsToggleTip>Покажите карту социальной статистики на стороне, в отношении последних взаимодействий: социальное воздействие, переговоры, торговая цена, арест, подавление, конверсия, психическая чувствительность и рыночная стоимость.</UIRethemedInspectorTabs_Social_StatsToggleTip>
+  <UIRethemedInspectorTabs_Social_TraitsAndMemes>Черты и мемы</UIRethemedInspectorTabs_Social_TraitsAndMemes>
+  <UIRethemedInspectorTabs_Social_TraitsAndMemesNote>Согласованные черты делают попытки преобразования слабее, а противоречивые черты делают их сильнее.</UIRethemedInspectorTabs_Social_TraitsAndMemesNote>
+  <UIRethemedInspectorTabs_Social_Unavailable>Недоступный</UIRethemedInspectorTabs_Social_Unavailable>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Character>Оформление вкладки «Биография»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Character>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Gear>Оформление вкладки «Снаряжение»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Gear>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Health>Тематическая вкладка «Здоровье»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Health>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Log>Оформление вкладки «Журнал»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Log>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Needs>Тема: Нужна табл.</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Needs>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Prisoner>Тематические вкладки «Заключенный и раб»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Prisoner>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Social>Тематическая социальная вкладка</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Social>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Training>Тематическая обучающая вкладка</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Training>
+  <UIRethemedInspectorTabs_TabPart_WITab_Planet>Тематическая вкладка Планета</UIRethemedInspectorTabs_TabPart_WITab_Planet>
+  <UIRethemedInspectorTabs_TabPart_WITab_Terrain>Оформление вкладки «Местность»</UIRethemedInspectorTabs_TabPart_WITab_Terrain>
+  <UIRethemedInspectorTabs_TabRefresh_Fast>4 раза в секунду</UIRethemedInspectorTabs_TabRefresh_Fast>
+  <UIRethemedInspectorTabs_TabRefresh_Live>Каждый кадр</UIRethemedInspectorTabs_TabRefresh_Live>
+  <UIRethemedInspectorTabs_TabRefresh_Normal>Дважды в секунду</UIRethemedInspectorTabs_TabRefresh_Normal>
+  <UIRethemedInspectorTabs_TabRefresh_Slow>Один раз в секунду</UIRethemedInspectorTabs_TabRefresh_Slow>
+  <UIRethemedInspectorTabs_Terrain_Pollution>Загрязнение</UIRethemedInspectorTabs_Terrain_Pollution>
+  <UIRethemedInspectorTabs_Training_BodySize>Размер тела</UIRethemedInspectorTabs_Training_BodySize>
+  <UIRethemedInspectorTabs_Training_ClickToChange>Нажмите, чтобы изменить.</UIRethemedInspectorTabs_Training_ClickToChange>
+  <UIRethemedInspectorTabs_Training_ClickToToggle>Нажмите, чтобы включить или выключить.</UIRethemedInspectorTabs_Training_ClickToToggle>
+  <UIRethemedInspectorTabs_Training_ClickToTrain>Нажмите, чтобы включить или выключить тренировку, перетащите ряды, чтобы установить несколько.</UIRethemedInspectorTabs_Training_ClickToTrain>
+  <UIRethemedInspectorTabs_Training_Learned>Выученный</UIRethemedInspectorTabs_Training_Learned>
+  <UIRethemedInspectorTabs_Training_Needs>Требуется больше обучаемости</UIRethemedInspectorTabs_Training_Needs>
+  <UIRethemedInspectorTabs_Training_NotLearned>Не научился</UIRethemedInspectorTabs_Training_NotLearned>
+  <UIRethemedInspectorTabs_Training_NotTraining>Не обучены</UIRethemedInspectorTabs_Training_NotTraining>
+  <UIRethemedInspectorTabs_Training_Progress>Прогресс</UIRethemedInspectorTabs_Training_Progress>
+  <UIRethemedInspectorTabs_Training_Requires>Требование</UIRethemedInspectorTabs_Training_Requires>
+  <UIRethemedInspectorTabs_Training_Steps>Шаги</UIRethemedInspectorTabs_Training_Steps>
+  <UIRethemedInspectorTabs_Training_Training>Тренироваться</UIRethemedInspectorTabs_Training_Training>
+  <UIRethemedInspectorTabs_TraitDisplay_IconsAndNames>Иконы и имена</UIRethemedInspectorTabs_TraitDisplay_IconsAndNames>
+  <UIRethemedInspectorTabs_TraitDisplay_IconsOnly>Только иконы</UIRethemedInspectorTabs_TraitDisplay_IconsOnly>
+  <UIRethemedInspectorTabs_TraitDisplay_NamesOnly>Только имена</UIRethemedInspectorTabs_TraitDisplay_NamesOnly>
+</LanguageData>

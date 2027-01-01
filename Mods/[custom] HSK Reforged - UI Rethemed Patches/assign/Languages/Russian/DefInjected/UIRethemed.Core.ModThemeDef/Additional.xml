@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedAssign_Theme.colors.0.description>Медицинская помощь с помощью медицины, в ее меню.</UIRethemedAssign_Theme.colors.0.description>
+  <UIRethemedAssign_Theme.colors.0.group>Медицинская помощь</UIRethemedAssign_Theme.colors.0.group>
+  <UIRethemedAssign_Theme.colors.0.label>медицина</UIRethemedAssign_Theme.colors.0.label>
+  <UIRethemedAssign_Theme.colors.1.description>Медицинская помощь без лекарств, в меню.</UIRethemedAssign_Theme.colors.1.description>
+  <UIRethemedAssign_Theme.colors.1.group>Медицинская помощь</UIRethemedAssign_Theme.colors.1.group>
+  <UIRethemedAssign_Theme.colors.1.label>Нет лекарств</UIRethemedAssign_Theme.colors.1.label>
+  <UIRethemedAssign_Theme.colors.10.description>Группа курильщиков в столе наркополитики: икона ее заголовка и рельс, с которого свисают ее наркотики.</UIRethemedAssign_Theme.colors.10.description>
+  <UIRethemedAssign_Theme.colors.10.group>Группы веществ</UIRethemedAssign_Theme.colors.10.group>
+  <UIRethemedAssign_Theme.colors.10.label>курительные смеси</UIRethemedAssign_Theme.colors.10.label>
+  <UIRethemedAssign_Theme.colors.11.description>Группа социальных наркотиков в столе наркополитики: икона ее заголовка и рельс, с которого свисают ее наркотики.</UIRethemedAssign_Theme.colors.11.description>
+  <UIRethemedAssign_Theme.colors.11.group>Группы веществ</UIRethemedAssign_Theme.colors.11.group>
+  <UIRethemedAssign_Theme.colors.11.label>лёгкие наркотики</UIRethemedAssign_Theme.colors.11.label>
+  <UIRethemedAssign_Theme.colors.12.description>Стимуляторы входят в таблицу наркополитики: икона заголовка и рельс, с которого свисают наркотики.</UIRethemedAssign_Theme.colors.12.description>
+  <UIRethemedAssign_Theme.colors.12.group>Группы веществ</UIRethemedAssign_Theme.colors.12.group>
+  <UIRethemedAssign_Theme.colors.12.label>стимуляторы</UIRethemedAssign_Theme.colors.12.label>
+  <UIRethemedAssign_Theme.colors.13.description>Группа твердых наркотиков в столе наркополитики: икона ее заголовка и рельс, с которого свисают ее наркотики.</UIRethemedAssign_Theme.colors.13.description>
+  <UIRethemedAssign_Theme.colors.13.group>Группы веществ</UIRethemedAssign_Theme.colors.13.group>
+  <UIRethemedAssign_Theme.colors.13.label>тяжелые наркотики</UIRethemedAssign_Theme.colors.13.label>
+  <UIRethemedAssign_Theme.colors.14.description>Группа медицинских препаратов в таблице наркополитики: икона ее заголовка и рельс, с которого свисают ее наркотики.</UIRethemedAssign_Theme.colors.14.description>
+  <UIRethemedAssign_Theme.colors.14.group>Группы веществ</UIRethemedAssign_Theme.colors.14.group>
+  <UIRethemedAssign_Theme.colors.14.label>лекарства</UIRethemedAssign_Theme.colors.14.label>
+  <UIRethemedAssign_Theme.colors.15.description>Группа сывороток в таблице наркополитики: икона ее заголовка и рельс, с которого свисают ее наркотики.</UIRethemedAssign_Theme.colors.15.description>
+  <UIRethemedAssign_Theme.colors.15.group>Группы веществ</UIRethemedAssign_Theme.colors.15.group>
+  <UIRethemedAssign_Theme.colors.15.label>сыворотки</UIRethemedAssign_Theme.colors.15.label>
+  <UIRethemedAssign_Theme.colors.16.description>Другие наркотики в таблице наркополитики, и любая группа мод добавляет без собственного цвета: иконка его заголовка и рельс, с которого свисают его наркотики.</UIRethemedAssign_Theme.colors.16.description>
+  <UIRethemedAssign_Theme.colors.16.group>Группы веществ</UIRethemedAssign_Theme.colors.16.group>
+  <UIRethemedAssign_Theme.colors.16.label>Другие наркотики</UIRethemedAssign_Theme.colors.16.label>
+  <UIRethemedAssign_Theme.colors.17.description>На карточке королевского титула бумажной куклой, часть тела, необходимого для титула, покрыта, что политика позволяет что-то.</UIRethemedAssign_Theme.colors.17.description>
+  <UIRethemedAssign_Theme.colors.17.group>Королевские титулы</UIRethemedAssign_Theme.colors.17.group>
+  <UIRethemedAssign_Theme.colors.17.label>титульная одежда разрешена</UIRethemedAssign_Theme.colors.17.label>
+  <UIRethemedAssign_Theme.colors.18.description>Предупреждение о королевском титуле бумажной куклы, а на ее карточке часть тела, название которой нужно покрыть, что политика ничего не позволяет.</UIRethemedAssign_Theme.colors.18.description>
+  <UIRethemedAssign_Theme.colors.18.group>Королевские титулы</UIRethemedAssign_Theme.colors.18.group>
+  <UIRethemedAssign_Theme.colors.18.label>титульная одежда не допускается</UIRethemedAssign_Theme.colors.18.label>
+  <UIRethemedAssign_Theme.colors.2.description>Никакой медицинской помощи в меню.</UIRethemedAssign_Theme.colors.2.description>
+  <UIRethemedAssign_Theme.colors.2.group>Медицинская помощь</UIRethemedAssign_Theme.colors.2.group>
+  <UIRethemedAssign_Theme.colors.2.label>без заботы</UIRethemedAssign_Theme.colors.2.label>
+  <UIRethemedAssign_Theme.colors.3.description>Игнорирование опасности в меню ответов.</UIRethemedAssign_Theme.colors.3.description>
+  <UIRethemedAssign_Theme.colors.3.group>Реакция на угрозу</UIRethemedAssign_Theme.colors.3.group>
+  <UIRethemedAssign_Theme.colors.3.label>игнорировать</UIRethemedAssign_Theme.colors.3.label>
+  <UIRethemedAssign_Theme.colors.4.description>Атака, в меню ответов.</UIRethemedAssign_Theme.colors.4.description>
+  <UIRethemedAssign_Theme.colors.4.group>Реакция на угрозу</UIRethemedAssign_Theme.colors.4.group>
+  <UIRethemedAssign_Theme.colors.4.label>нападение</UIRethemedAssign_Theme.colors.4.label>
+  <UIRethemedAssign_Theme.colors.5.description>Бегство в меню ответов.</UIRethemedAssign_Theme.colors.5.description>
+  <UIRethemedAssign_Theme.colors.5.group>Реакция на угрозу</UIRethemedAssign_Theme.colors.5.group>
+  <UIRethemedAssign_Theme.colors.5.label>бежать</UIRethemedAssign_Theme.colors.5.label>
+  <UIRethemedAssign_Theme.colors.6.description>Замок на камере политика одежды, когда колонисту было сказано что-то носить, и чистая принудительная одежда.</UIRethemedAssign_Theme.colors.6.description>
+  <UIRethemedAssign_Theme.colors.6.group>Знаки</UIRethemedAssign_Theme.colors.6.group>
+  <UIRethemedAssign_Theme.colors.6.label>принудительная одежда</UIRethemedAssign_Theme.colors.6.label>
+  <UIRethemedAssign_Theme.colors.7.description>Звезда на политике дефолта, один новый колонист дан.</UIRethemedAssign_Theme.colors.7.description>
+  <UIRethemedAssign_Theme.colors.7.group>Знаки</UIRethemedAssign_Theme.colors.7.group>
+  <UIRethemedAssign_Theme.colors.7.label>Политика дефолта</UIRethemedAssign_Theme.colors.7.label>
+  <UIRethemedAssign_Theme.colors.8.description>Кнопка Удалить на политике: красный, независимо от темы, так как он не может быть отменен.</UIRethemedAssign_Theme.colors.8.description>
+  <UIRethemedAssign_Theme.colors.8.group>Кнопки</UIRethemedAssign_Theme.colors.8.group>
+  <UIRethemedAssign_Theme.colors.8.label>удалять</UIRethemedAssign_Theme.colors.8.label>
+  <UIRethemedAssign_Theme.colors.9.description>Алкогольная группа в таблице наркополитики: икона ее заголовка и рельс, с которого свисают ее наркотики.</UIRethemedAssign_Theme.colors.9.description>
+  <UIRethemedAssign_Theme.colors.9.group>Группы веществ</UIRethemedAssign_Theme.colors.9.group>
+  <UIRethemedAssign_Theme.colors.9.label>алкоголь</UIRethemedAssign_Theme.colors.9.label>
+  <UIRethemedAssign_Theme.description>Закладка «Назначение» и окна политики: их титульные планки, политика колонистов, медицинская помощь, ответы и то, что они несут, а также цвета того, что они означают.</UIRethemedAssign_Theme.description>
+  <UIRethemedAssign_Theme.label>назначать</UIRethemedAssign_Theme.label>
+  <UIRethemedAssign_Theme.patterns.0.description>Рисунок на титульном столбе вкладки "Ассигн".</UIRethemedAssign_Theme.patterns.0.description>
+  <UIRethemedAssign_Theme.patterns.0.group>Узоры</UIRethemedAssign_Theme.patterns.0.group>
+  <UIRethemedAssign_Theme.patterns.0.label>Название бара</UIRethemedAssign_Theme.patterns.0.label>
+  <UIRethemedAssign_Theme.patterns.1.description>Узор на титульных решетках одежд, продуктов питания, наркотиков и окон политики чтения.</UIRethemedAssign_Theme.patterns.1.description>
+  <UIRethemedAssign_Theme.patterns.1.group>Узоры</UIRethemedAssign_Theme.patterns.1.group>
+  <UIRethemedAssign_Theme.patterns.1.label>окна</UIRethemedAssign_Theme.patterns.1.label>
+  <UIRethemedAssign_Theme.patterns.2.description>Рисунок за портретом каждого колониста в таблице.</UIRethemedAssign_Theme.patterns.2.description>
+  <UIRethemedAssign_Theme.patterns.2.group>Узоры</UIRethemedAssign_Theme.patterns.2.group>
+  <UIRethemedAssign_Theme.patterns.2.label>портреты</UIRethemedAssign_Theme.patterns.2.label>
+</LanguageData>

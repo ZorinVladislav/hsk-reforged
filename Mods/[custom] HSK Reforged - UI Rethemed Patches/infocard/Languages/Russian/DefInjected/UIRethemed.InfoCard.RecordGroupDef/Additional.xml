@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInfoCard_Records_Care.label>уход</UIRethemedInfoCard_Records_Care.label>
+  <UIRethemedInfoCard_Records_Combat.label>бой</UIRethemedInfoCard_Records_Combat.label>
+  <UIRethemedInfoCard_Records_DraftedTime.label>в боевом режиме</UIRethemedInfoCard_Records_DraftedTime.label>
+  <UIRethemedInfoCard_Records_Lifetime.label>затраченное время</UIRethemedInfoCard_Records_Lifetime.label>
+  <UIRethemedInfoCard_Records_Nature.label>Еда и природа</UIRethemedInfoCard_Records_Nature.label>
+  <UIRethemedInfoCard_Records_Other.label>прочее</UIRethemedInfoCard_Records_Other.label>
+  <UIRethemedInfoCard_Records_OtherTime.label>прочее</UIRethemedInfoCard_Records_OtherTime.label>
+  <UIRethemedInfoCard_Records_People.label>люди</UIRethemedInfoCard_Records_People.label>
+  <UIRethemedInfoCard_Records_RestTime.label>Отдых и потребности</UIRethemedInfoCard_Records_RestTime.label>
+  <UIRethemedInfoCard_Records_TroubleTime.label>неприятности</UIRethemedInfoCard_Records_TroubleTime.label>
+  <UIRethemedInfoCard_Records_Work.label>работа</UIRethemedInfoCard_Records_Work.label>
+  <UIRethemedInfoCard_Records_WorkTime.label>работа</UIRethemedInfoCard_Records_WorkTime.label>
+</LanguageData>

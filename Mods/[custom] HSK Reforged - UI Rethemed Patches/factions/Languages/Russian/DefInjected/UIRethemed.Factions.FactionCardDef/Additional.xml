@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedFactions_AirTerritories.label>воздушное пространство</UIRethemedFactions_AirTerritories.label>
+  <UIRethemedFactions_AirTerritories.rows.0.description>Вы можете пролететь через воздушное пространство этой фракции.</UIRethemedFactions_AirTerritories.rows.0.description>
+  <UIRethemedFactions_AirTerritories.rows.0.format>Активный</UIRethemedFactions_AirTerritories.rows.0.format>
+  <UIRethemedFactions_AirTerritories.rows.0.label>транзитное разрешение</UIRethemedFactions_AirTerritories.rows.0.label>
+  <UIRethemedFactions_AirTerritories.rows.1.description>Сколько рейсов покрывает ваше разрешение?</UIRethemedFactions_AirTerritories.rows.1.description>
+  <UIRethemedFactions_AirTerritories.rows.1.label>осталось пропусков</UIRethemedFactions_AirTerritories.rows.1.label>
+  <UIRethemedFactions_FactionStability.label>стабильность</UIRethemedFactions_FactionStability.label>
+  <UIRethemedFactions_FactionStability.rows.0.description>Как крепко держится эта фракция, убивая, похищая, вербуя или обращая в свою веру тех, кто держит ее власть, она потрясает ее.</UIRethemedFactions_FactionStability.rows.0.description>
+  <UIRethemedFactions_FactionStability.rows.0.format>{0}, стабильно</UIRethemedFactions_FactionStability.rows.0.format>
+  <UIRethemedFactions_FactionStability.rows.0.label>стабильность</UIRethemedFactions_FactionStability.rows.0.label>
+  <UIRethemedFactions_FactionStability.rows.1.description>Как крепко держится эта фракция, убивая, похищая, вербуя или обращая в свою веру тех, кто держит ее власть, она потрясает ее.</UIRethemedFactions_FactionStability.rows.1.description>
+  <UIRethemedFactions_FactionStability.rows.1.format>{0}, тревожно</UIRethemedFactions_FactionStability.rows.1.format>
+  <UIRethemedFactions_FactionStability.rows.1.label>стабильность</UIRethemedFactions_FactionStability.rows.1.label>
+  <UIRethemedFactions_FactionStability.rows.2.description>Как крепко держится эта фракция, убивая, похищая, вербуя или обращая в свою веру тех, кто держит ее власть, она потрясает ее.</UIRethemedFactions_FactionStability.rows.2.description>
+  <UIRethemedFactions_FactionStability.rows.2.format>{0}, волнения</UIRethemedFactions_FactionStability.rows.2.format>
+  <UIRethemedFactions_FactionStability.rows.2.label>стабильность</UIRethemedFactions_FactionStability.rows.2.label>
+  <UIRethemedFactions_FactionStability.rows.3.description>Как крепко держится эта фракция, убивая, похищая, вербуя или обращая в свою веру тех, кто держит ее власть, она потрясает ее.</UIRethemedFactions_FactionStability.rows.3.description>
+  <UIRethemedFactions_FactionStability.rows.3.format>{0}, распад</UIRethemedFactions_FactionStability.rows.3.format>
+  <UIRethemedFactions_FactionStability.rows.3.label>стабильность</UIRethemedFactions_FactionStability.rows.3.label>
+  <UIRethemedFactions_FactionStability.rows.4.description>Где его стабильность оседает, если ничто не сотрясает его.</UIRethemedFactions_FactionStability.rows.4.description>
+  <UIRethemedFactions_FactionStability.rows.4.label>базовый уровень</UIRethemedFactions_FactionStability.rows.4.label>
+  <UIRethemedFactions_FactionStability.rows.5.description>От фракции эта откололась.</UIRethemedFactions_FactionStability.rows.5.description>
+  <UIRethemedFactions_FactionStability.rows.5.label>отделились от</UIRethemedFactions_FactionStability.rows.5.label>
+  <UIRethemedFactions_FactionTerritories.label>территория</UIRethemedFactions_FactionTerritories.label>
+  <UIRethemedFactions_FactionTerritories.rows.0.description>Мир обосновывает претензии этой фракции, от территорий фракции и Вассаледжа. Оспоренная плитка учитывает для каждой фракции, претендующей на нее.</UIRethemedFactions_FactionTerritories.rows.0.description>
+  <UIRethemedFactions_FactionTerritories.rows.0.format>Клеток: {0}</UIRethemedFactions_FactionTerritories.rows.0.format>
+  <UIRethemedFactions_FactionTerritories.rows.0.label>занятые клетки</UIRethemedFactions_FactionTerritories.rows.0.label>
+  <UIRethemedFactions_FactionTerritories.rows.1.description>Его бывшие поселения, которые теперь являются вашими вассальными форпостами.</UIRethemedFactions_FactionTerritories.rows.1.description>
+  <UIRethemedFactions_FactionTerritories.rows.1.label>вассальные форпосты</UIRethemedFactions_FactionTerritories.rows.1.label>
+  <UIRethemedFactions_FactionTerritories.rows.2.description>Точки, которые ваши вассалы этой фракции набрали, чтобы потратить.</UIRethemedFactions_FactionTerritories.rows.2.description>
+  <UIRethemedFactions_FactionTerritories.rows.2.label>вассальные пункты</UIRethemedFactions_FactionTerritories.rows.2.label>
+  <UIRethemedFactions_Hegemony.label>гегемония</UIRethemedFactions_Hegemony.label>
+  <UIRethemedFactions_Hegemony.rows.0.description>Мир опровергает эти утверждения фракции, исходя из гегемонии.</UIRethemedFactions_Hegemony.rows.0.description>
+  <UIRethemedFactions_Hegemony.rows.0.format>Клеток: {0}</UIRethemedFactions_Hegemony.rows.0.format>
+  <UIRethemedFactions_Hegemony.rows.0.label>территория</UIRethemedFactions_Hegemony.rows.0.label>
+  <UIRethemedFactions_Hegemony.rows.1.description>Гегемония воюет с вами.</UIRethemedFactions_Hegemony.rows.1.description>
+  <UIRethemedFactions_Hegemony.rows.1.format>С тобой</UIRethemedFactions_Hegemony.rows.1.format>
+  <UIRethemedFactions_Hegemony.rows.1.label>на войне</UIRethemedFactions_Hegemony.rows.1.label>
+  <UIRethemedFactions_Hegemony.rows.2.description>Его поселения, которые являются вашими вассалами, в Гегемонии, отмечены в разделе "Поселения", а кнопка "Вассалаж" - в разделе "Действия".</UIRethemedFactions_Hegemony.rows.2.description>
+  <UIRethemedFactions_Hegemony.rows.2.label>Ваши вассалы</UIRethemedFactions_Hegemony.rows.2.label>
+  <UIRethemedFactions_Hegemony.rows.3.description>О чем заботятся его лидеры и мемы в "Гегемонии" см. Обзор поселка для фракционных эффектов и приоритетов.</UIRethemedFactions_Hegemony.rows.3.description>
+  <UIRethemedFactions_Hegemony.rows.3.label>значения</UIRethemedFactions_Hegemony.rows.3.label>
+  <UIRethemedFactions_Hegemony.strips.0.chips.0.description>Перемирие с вами в силе.</UIRethemedFactions_Hegemony.strips.0.chips.0.description>
+  <UIRethemedFactions_Hegemony.strips.0.chips.0.label>перемирие</UIRethemedFactions_Hegemony.strips.0.chips.0.label>
+  <UIRethemedFactions_Hegemony.strips.0.chips.1.description>Они придут на вашу защиту, а вы на их.</UIRethemedFactions_Hegemony.strips.0.chips.1.description>
+  <UIRethemedFactions_Hegemony.strips.0.chips.1.label>оборонительный пакт</UIRethemedFactions_Hegemony.strips.0.chips.1.label>
+  <UIRethemedFactions_Hegemony.strips.0.chips.2.description>Ваш народ может пересекать их территорию.</UIRethemedFactions_Hegemony.strips.0.chips.2.description>
+  <UIRethemedFactions_Hegemony.strips.0.chips.2.label>Открытые границы</UIRethemedFactions_Hegemony.strips.0.chips.2.label>
+  <UIRethemedFactions_Hegemony.strips.0.chips.3.description>Их люди могут пересекать вашу территорию.</UIRethemedFactions_Hegemony.strips.0.chips.3.description>
+  <UIRethemedFactions_Hegemony.strips.0.chips.3.label>Ваши границы открыты</UIRethemedFactions_Hegemony.strips.0.chips.3.label>
+  <UIRethemedFactions_Hegemony.strips.0.chips.4.description>Торговое соглашение с вами вступило в силу.</UIRethemedFactions_Hegemony.strips.0.chips.4.description>
+  <UIRethemedFactions_Hegemony.strips.0.chips.4.label>Торговое соглашение</UIRethemedFactions_Hegemony.strips.0.chips.4.label>
+  <UIRethemedFactions_Hegemony.strips.0.description>Действующие соглашения между этой фракцией и вами.</UIRethemedFactions_Hegemony.strips.0.description>
+  <UIRethemedFactions_Hegemony.strips.0.label>соглашения</UIRethemedFactions_Hegemony.strips.0.label>
+  <UIRethemedFactions_Hegemony.strips.1.description>Другие фракции, с которыми гегемония воюет.</UIRethemedFactions_Hegemony.strips.1.description>
+  <UIRethemedFactions_Hegemony.strips.1.factionTip>{0} ведёт войну с фракцией {1}.</UIRethemedFactions_Hegemony.strips.1.factionTip>
+  <UIRethemedFactions_Hegemony.strips.1.label>в войне с</UIRethemedFactions_Hegemony.strips.1.label>
+  <UIRethemedFactions_Hegemony_Power.label>мощность</UIRethemedFactions_Hegemony_Power.label>
+  <UIRethemedFactions_Hegemony_Power.rows.0.description>Записанное процветание, материалы, еда и богатство путешествий; колонии игроков используют богатство карты.</UIRethemedFactions_Hegemony_Power.rows.0.description>
+  <UIRethemedFactions_Hegemony_Power.rows.0.label>экономика</UIRethemedFactions_Hegemony_Power.rows.0.label>
+  <UIRethemedFactions_Hegemony_Power.rows.1.description>Предполагаемые здоровые войска, активные мехи, вооруженные рабы, техника и техника. Это не прогноз победы.</UIRethemedFactions_Hegemony_Power.rows.1.description>
+  <UIRethemedFactions_Hegemony_Power.rows.1.label>военный</UIRethemedFactions_Hegemony_Power.rows.1.label>
+  <UIRethemedFactions_Hegemony_Power.rows.2.description>Поселения, включенные в зарегистрированную область этой фракции.</UIRethemedFactions_Hegemony_Power.rows.2.description>
+  <UIRethemedFactions_Hegemony_Power.rows.2.label>поселения</UIRethemedFactions_Hegemony_Power.rows.2.label>
+  <UIRethemedFactions_Hegemony_Power.rows.3.description>Записанное население включено в оценку силы этой фракции.</UIRethemedFactions_Hegemony_Power.rows.3.description>
+  <UIRethemedFactions_Hegemony_Power.rows.3.label>люди</UIRethemedFactions_Hegemony_Power.rows.3.label>
+  <UIRethemedFactions_Hegemony_Power.rows.4.description>Технология, используемая в оценке силы этой фракции.</UIRethemedFactions_Hegemony_Power.rows.4.description>
+  <UIRethemedFactions_Hegemony_Power.rows.4.label>технология</UIRethemedFactions_Hegemony_Power.rows.4.label>
+  <UIRethemedFactions_IdeologyLeadership.label>государственное управление</UIRethemedFactions_IdeologyLeadership.label>
+  <UIRethemedFactions_IdeologyLeadership.rows.0.description>Действующие договоры с этой фракцией.</UIRethemedFactions_IdeologyLeadership.rows.0.description>
+  <UIRethemedFactions_IdeologyLeadership.rows.0.label>пакты</UIRethemedFactions_IdeologyLeadership.rows.0.label>
+  <UIRethemedFactions_IdeologyLeadership.rows.1.description>Ваши агенты были в этой фракции.</UIRethemedFactions_IdeologyLeadership.rows.1.description>
+  <UIRethemedFactions_IdeologyLeadership.rows.1.label>агенты, помещенные</UIRethemedFactions_IdeologyLeadership.rows.1.label>
+  <UIRethemedFactions_RoadsOfTheRim.label>строительство дорог</UIRethemedFactions_RoadsOfTheRim.label>
+  <UIRethemedFactions_RoadsOfTheRim.rows.0.description>Эта фракция помогает построить одну из ваших дорог. Их помощь стоит отношений, когда работа заканчивается.</UIRethemedFactions_RoadsOfTheRim.rows.0.description>
+  <UIRethemedFactions_RoadsOfTheRim.rows.0.format>Помогите сейчас</UIRethemedFactions_RoadsOfTheRim.rows.0.format>
+  <UIRethemedFactions_RoadsOfTheRim.rows.0.label>дорожные бригады</UIRethemedFactions_RoadsOfTheRim.rows.0.label>
+  <UIRethemedFactions_RoadsOfTheRim.rows.1.description>Эта фракция недавно помогла с дорогой, и не может снова некоторое время.</UIRethemedFactions_RoadsOfTheRim.rows.1.description>
+  <UIRethemedFactions_RoadsOfTheRim.rows.1.format>Через {0} дн.</UIRethemedFactions_RoadsOfTheRim.rows.1.format>
+  <UIRethemedFactions_RoadsOfTheRim.rows.1.label>дорожные бригады</UIRethemedFactions_RoadsOfTheRim.rows.1.label>
+  <UIRethemedFactions_SimpleLeadership.label>руководство</UIRethemedFactions_SimpleLeadership.label>
+  <UIRethemedFactions_SimpleLeadership.rows.0.description>Те, кто возглавляет поселения этой фракции под ее руководством.</UIRethemedFactions_SimpleLeadership.rows.0.description>
+  <UIRethemedFactions_SimpleLeadership.rows.0.label>Базовые лидеры</UIRethemedFactions_SimpleLeadership.rows.0.label>
+  <UIRethemedFactions_SimpleWarrants.label>ордера</UIRethemedFactions_SimpleWarrants.label>
+  <UIRethemedFactions_SimpleWarrants.rows.0.description>Предписания этой фракции выданы, что вы можете взять на себя.</UIRethemedFactions_SimpleWarrants.rows.0.description>
+  <UIRethemedFactions_SimpleWarrants.rows.0.label>активные ордера</UIRethemedFactions_SimpleWarrants.rows.0.label>
+  <UIRethemedFactions_SimpleWarrants.rows.1.description>Предписания от этой фракции, которые вы приняли, еще не закончили.</UIRethemedFactions_SimpleWarrants.rows.1.description>
+  <UIRethemedFactions_SimpleWarrants.rows.1.label>Вы приняли</UIRethemedFactions_SimpleWarrants.rows.1.label>
+  <UIRethemedFactions_VFEClassical_Senate.label>сенат</UIRethemedFactions_VFEClassical_Senate.label>
+  <UIRethemedFactions_VFEClassical_Senate.rows.0.description>Сенаторы этой фракции, которые поддерживают вас.</UIRethemedFactions_VFEClassical_Senate.rows.0.description>
+  <UIRethemedFactions_VFEClassical_Senate.rows.0.label>Сенаторы победили</UIRethemedFactions_VFEClassical_Senate.rows.0.label>
+  <UIRethemedFactions_VFEClassical_Senate.rows.1.description>Сколько сенаторов у этой фракции.</UIRethemedFactions_VFEClassical_Senate.rows.1.description>
+  <UIRethemedFactions_VFEClassical_Senate.rows.1.label>сенаторы</UIRethemedFactions_VFEClassical_Senate.rows.1.label>
+  <UIRethemedFactions_VFEClassical_Senate.rows.2.description>Ты победила весь сенат.</UIRethemedFactions_VFEClassical_Senate.rows.2.description>
+  <UIRethemedFactions_VFEClassical_Senate.rows.2.format>Объединённые за спиной</UIRethemedFactions_VFEClassical_Senate.rows.2.format>
+  <UIRethemedFactions_VFEClassical_Senate.rows.2.label>сенат</UIRethemedFactions_VFEClassical_Senate.rows.2.label>
+</LanguageData>

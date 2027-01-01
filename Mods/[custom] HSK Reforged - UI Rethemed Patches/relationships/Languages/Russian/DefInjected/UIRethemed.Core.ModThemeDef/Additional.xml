@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedRelationships_Theme.colors.0.description>Кольцо того, кто находится в середине паутины.</UIRethemedRelationships_Theme.colors.0.description>
+  <UIRethemedRelationships_Theme.colors.0.group>Сеть отношений</UIRethemedRelationships_Theme.colors.0.group>
+  <UIRethemedRelationships_Theme.colors.0.label>Тот, что посередине</UIRethemedRelationships_Theme.colors.0.label>
+  <UIRethemedRelationships_Theme.colors.1.description>Родители, дети, братья и сестры, и каждый родственник вне их, и их линии.</UIRethemedRelationships_Theme.colors.1.description>
+  <UIRethemedRelationships_Theme.colors.1.group>Связи</UIRethemedRelationships_Theme.colors.1.group>
+  <UIRethemedRelationships_Theme.colors.1.label>семья</UIRethemedRelationships_Theme.colors.1.label>
+  <UIRethemedRelationships_Theme.colors.2.description>Мужья, жены, женихи и любовники, и их линии.</UIRethemedRelationships_Theme.colors.2.description>
+  <UIRethemedRelationships_Theme.colors.2.group>Связи</UIRethemedRelationships_Theme.colors.2.group>
+  <UIRethemedRelationships_Theme.colors.2.label>партнеры</UIRethemedRelationships_Theme.colors.2.label>
+  <UIRethemedRelationships_Theme.colors.3.description>Бывшие мужья, жены и любовники, их линии.</UIRethemedRelationships_Theme.colors.3.description>
+  <UIRethemedRelationships_Theme.colors.3.group>Связи</UIRethemedRelationships_Theme.colors.3.group>
+  <UIRethemedRelationships_Theme.colors.3.label>экс</UIRethemedRelationships_Theme.colors.3.label>
+  <UIRethemedRelationships_Theme.colors.4.description>Те, кто в центре, хорошо думают и их линии.</UIRethemedRelationships_Theme.colors.4.description>
+  <UIRethemedRelationships_Theme.colors.4.group>Связи</UIRethemedRelationships_Theme.colors.4.group>
+  <UIRethemedRelationships_Theme.colors.4.label>друзья</UIRethemedRelationships_Theme.colors.4.label>
+  <UIRethemedRelationships_Theme.colors.5.description>Те, что посередине, не выдерживают, и их линии.</UIRethemedRelationships_Theme.colors.5.description>
+  <UIRethemedRelationships_Theme.colors.5.group>Связи</UIRethemedRelationships_Theme.colors.5.group>
+  <UIRethemedRelationships_Theme.colors.5.label>соперники</UIRethemedRelationships_Theme.colors.5.label>
+  <UIRethemedRelationships_Theme.colors.6.description>Животные привязаны к тому, что находится посередине, и к их линиям.</UIRethemedRelationships_Theme.colors.6.description>
+  <UIRethemedRelationships_Theme.colors.6.group>Связи</UIRethemedRelationships_Theme.colors.6.group>
+  <UIRethemedRelationships_Theme.colors.6.label>склеенные животные</UIRethemedRelationships_Theme.colors.6.label>
+  <UIRethemedRelationships_Theme.label>отношения</UIRethemedRelationships_Theme.label>
+  <UIRethemedRelationships_Theme.patterns.0.description>Рисунок на таблице заголовков вкладки «Отношения».</UIRethemedRelationships_Theme.patterns.0.description>
+  <UIRethemedRelationships_Theme.patterns.0.group>Узоры</UIRethemedRelationships_Theme.patterns.0.group>
+  <UIRethemedRelationships_Theme.patterns.0.label>Название бара</UIRethemedRelationships_Theme.patterns.0.label>
+  <UIRethemedRelationships_Theme.patterns.1.description>Образец за паутиной, вокруг всех в ней.</UIRethemedRelationships_Theme.patterns.1.description>
+  <UIRethemedRelationships_Theme.patterns.1.group>Узоры</UIRethemedRelationships_Theme.patterns.1.group>
+  <UIRethemedRelationships_Theme.patterns.1.label>веб-сайт</UIRethemedRelationships_Theme.patterns.1.label>
+</LanguageData>

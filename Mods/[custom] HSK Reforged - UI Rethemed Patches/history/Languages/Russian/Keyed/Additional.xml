@@ -1,0 +1,290 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedHistory_Age_Day>День</UIRethemedHistory_Age_Day>
+  <UIRethemedHistory_Age_Quadrum>Квадрат</UIRethemedHistory_Age_Quadrum>
+  <UIRethemedHistory_Age_Week>Неделя</UIRethemedHistory_Age_Week>
+  <UIRethemedHistory_Age_Year>Год</UIRethemedHistory_Age_Year>
+  <UIRethemedHistory_AllThreats>Любая угроза</UIRethemedHistory_AllThreats>
+  <UIRethemedHistory_ArchiveFoldedTip>Записей в архиве после фильтрации: {0}. Нажмите, чтобы открыть.</UIRethemedHistory_ArchiveFoldedTip>
+  <UIRethemedHistory_ArchiveSearchHint>Поиск заголовков и текста...</UIRethemedHistory_ArchiveSearchHint>
+  <UIRethemedHistory_Arrival>Прибытие</UIRethemedHistory_Arrival>
+  <UIRethemedHistory_Arrived>Прибывший</UIRethemedHistory_Arrived>
+  <UIRethemedHistory_ArrivedAgo>{0}, {1} назад</UIRethemedHistory_ArrivedAgo>
+  <UIRethemedHistory_AttackerByTip>{0} ({1}): {2}, автор — {3}.</UIRethemedHistory_AttackerByTip>
+  <UIRethemedHistory_AttackerTip>{0} ({1}): {2}.</UIRethemedHistory_AttackerTip>
+  <UIRethemedHistory_Attackers>Нападающие ({0})</UIRethemedHistory_Attackers>
+  <UIRethemedHistory_AttackersCame>{0} Нападающие</UIRethemedHistory_AttackersCame>
+  <UIRethemedHistory_BackToThemed>Вернуться в Тематический взгляд</UIRethemedHistory_BackToThemed>
+  <UIRethemedHistory_Breakdown>Распад</UIRethemedHistory_Breakdown>
+  <UIRethemedHistory_BuildingDamage>Повреждение зданий</UIRethemedHistory_BuildingDamage>
+  <UIRethemedHistory_BuildingDamageTip>Удар указывает на то, что ваши здания и вещи на этой карте потеряны, пока она длилась.</UIRethemedHistory_BuildingDamageTip>
+  <UIRethemedHistory_ByWhom>от {0}</UIRethemedHistory_ByWhom>
+  <UIRethemedHistory_CantJumpTip>То, о чем идет речь, больше не стоит смотреть.</UIRethemedHistory_CantJumpTip>
+  <UIRethemedHistory_Card_Colony>Колония</UIRethemedHistory_Card_Colony>
+  <UIRethemedHistory_Card_Threats>Угрозы</UIRethemedHistory_Card_Threats>
+  <UIRethemedHistory_Card_Wealth>Богатство на этой карте</UIRethemedHistory_Card_Wealth>
+  <UIRethemedHistory_Col_Best>Лучший</UIRethemedHistory_Col_Best>
+  <UIRethemedHistory_Col_BestTip>Номер лидера.</UIRethemedHistory_Col_BestTip>
+  <UIRethemedHistory_Col_Change>Изменение</UIRethemedHistory_Col_Change>
+  <UIRethemedHistory_Col_End>Конец</UIRethemedHistory_Col_End>
+  <UIRethemedHistory_Col_High>Самый высокий</UIRethemedHistory_Col_High>
+  <UIRethemedHistory_Col_Leader>Лидер</UIRethemedHistory_Col_Leader>
+  <UIRethemedHistory_Col_LeaderTip>Колонист с наибольшим количеством. Нажмите на ряд, чтобы посмотреть на них.</UIRethemedHistory_Col_LeaderTip>
+  <UIRethemedHistory_Col_Line>Дни {0} - {1}</UIRethemedHistory_Col_Line>
+  <UIRethemedHistory_Col_Low>Самый низкий</UIRethemedHistory_Col_Low>
+  <UIRethemedHistory_Col_Record>Рекорд</UIRethemedHistory_Col_Record>
+  <UIRethemedHistory_Col_RecordTip>Каждая запись, которую ведут ваши колонисты, тоже мод.</UIRethemedHistory_Col_RecordTip>
+  <UIRethemedHistory_Col_Share>Поделиться</UIRethemedHistory_Col_Share>
+  <UIRethemedHistory_Col_Start>Начинать</UIRethemedHistory_Col_Start>
+  <UIRethemedHistory_Col_TotalTip>Все колонисты вместе.</UIRethemedHistory_Col_TotalTip>
+  <UIRethemedHistory_ColonistsThen>Поселенцев на карте: {0}</UIRethemedHistory_ColonistsThen>
+  <UIRethemedHistory_ColonyTotal>Полная колония</UIRethemedHistory_ColonyTotal>
+  <UIRethemedHistory_CountedAgo>Считалось {0} назад</UIRethemedHistory_CountedAgo>
+  <UIRethemedHistory_DamageDealt>Нанесенный ущерб</UIRethemedHistory_DamageDealt>
+  <UIRethemedHistory_DamageToPeople>Ущерб для вашего народа</UIRethemedHistory_DamageToPeople>
+  <UIRethemedHistory_DamageToPeopleTip>Повреждения нападавшие нанесли вашим колонистам, рабам, животным и мехам.</UIRethemedHistory_DamageToPeopleTip>
+  <UIRethemedHistory_DateLasted>{0}, продолжалось {1}</UIRethemedHistory_DateLasted>
+  <UIRethemedHistory_DayN>День {0}</UIRethemedHistory_DayN>
+  <UIRethemedHistory_DayRowTip>{1}. Записей за день: {0}. Нажмите, чтобы свернуть или развернуть.</UIRethemedHistory_DayRowTip>
+  <UIRethemedHistory_DaysAgo>{0} дн. назад</UIRethemedHistory_DaysAgo>
+  <UIRethemedHistory_Downs>Сбитый</UIRethemedHistory_Downs>
+  <UIRethemedHistory_EntryRowTip>Нажмите, чтобы выбрать его. Перекресток справа находит {0} на карте.</UIRethemedHistory_EntryRowTip>
+  <UIRethemedHistory_EntryValueTip>{0} из них, стоит {1} вместе ({2} каждый в среднем).</UIRethemedHistory_EntryValueTip>
+  <UIRethemedHistory_Events>Вехи</UIRethemedHistory_Events>
+  <UIRethemedHistory_EventsTip>Отметьте вехи колонии как флаги вдоль подножия графа. Наведите флаг, чтобы увидеть, что произошло.</UIRethemedHistory_EventsTip>
+  <UIRethemedHistory_Fallen>Ваши погибшие ({0})</UIRethemedHistory_Fallen>
+  <UIRethemedHistory_Fate_Calmed>Больше не враждебная</UIRethemedHistory_Fate_Calmed>
+  <UIRethemedHistory_Fate_Captured>Захваченный</UIRethemedHistory_Fate_Captured>
+  <UIRethemedHistory_Fate_Downed>Слева вниз</UIRethemedHistory_Fate_Downed>
+  <UIRethemedHistory_Fate_Fighting>Все еще сражается</UIRethemedHistory_Fate_Fighting>
+  <UIRethemedHistory_Fate_Fled>Летать</UIRethemedHistory_Fate_Fled>
+  <UIRethemedHistory_Fate_Killed>Убитый</UIRethemedHistory_Fate_Killed>
+  <UIRethemedHistory_Find>Найти на карте</UIRethemedHistory_Find>
+  <UIRethemedHistory_FindColumnTip>Кроссхейр в ряд находит эти вещи на карте.</UIRethemedHistory_FindColumnTip>
+  <UIRethemedHistory_FindGone>Ни одного из {0} учтённых объектов больше нет. Повторите подсчёт.</UIRethemedHistory_FindGone>
+  <UIRethemedHistory_FindTip>Перейдите к следующему из них ({0} во всех) и выберите его. Shift + щелчок, чтобы сохранить эту вкладку открытой и нажмите снова для следующего.</UIRethemedHistory_FindTip>
+  <UIRethemedHistory_FoldedOpen>{0} Нажмите, чтобы открыть.</UIRethemedHistory_FoldedOpen>
+  <UIRethemedHistory_GameCount>Игра считается {0}</UIRethemedHistory_GameCount>
+  <UIRethemedHistory_GameCountTip>По расчётам игры богатство карты составляет {0}. Расхождения возможны, если другой мод меняет способ подсчёта.</UIRethemedHistory_GameCountTip>
+  <UIRethemedHistory_GameCountTitle>Собственный счет игры</UIRethemedHistory_GameCountTitle>
+  <UIRethemedHistory_GraphRowTip>Нажмите, чтобы показать этот график.</UIRethemedHistory_GraphRowTip>
+  <UIRethemedHistory_GroupRowTip>{0}: {1} виды вещей. Нажмите, чтобы сложить или развернуть.</UIRethemedHistory_GroupRowTip>
+  <UIRethemedHistory_Group_Floors>Этажи</UIRethemedHistory_Group_Floors>
+  <UIRethemedHistory_Group_Mechs>Механоиды</UIRethemedHistory_Group_Mechs>
+  <UIRethemedHistory_Group_OtherBuildings>Другие здания</UIRethemedHistory_Group_OtherBuildings>
+  <UIRethemedHistory_Group_OtherCreatures>Другие существа</UIRethemedHistory_Group_OtherCreatures>
+  <UIRethemedHistory_Group_OtherItems>Другие пункты</UIRethemedHistory_Group_OtherItems>
+  <UIRethemedHistory_H2H_DamageTip>Повреждение, нанесенное вашим людям, нанесённое нападавшим, ущерб, нанесенный вашим людям, ущерб зданиям, нанесенный по карте Богатства.</UIRethemedHistory_H2H_DamageTip>
+  <UIRethemedHistory_H2H_Downs>Сбитый</UIRethemedHistory_H2H_Downs>
+  <UIRethemedHistory_H2H_DownsTip>Нападавшие на ваш народ, на ваших людей, животных и мехов, сбитых, пока это продолжалось.</UIRethemedHistory_H2H_DownsTip>
+  <UIRethemedHistory_H2H_Fighters>Бойцы</UIRethemedHistory_H2H_Fighters>
+  <UIRethemedHistory_H2H_FightersTip>Ваши колонисты на карте, как она появилась, против нападавших, которых она принесла.</UIRethemedHistory_H2H_FightersTip>
+  <UIRethemedHistory_H2H_Kills>Убийства</UIRethemedHistory_H2H_Kills>
+  <UIRethemedHistory_H2H_KillsTip>Нападавшие на ваш народ убивали, на ваших людей, животных и мехов убивали, пока это продолжалось.</UIRethemedHistory_H2H_KillsTip>
+  <UIRethemedHistory_H2H_Taken>Взятый</UIRethemedHistory_H2H_Taken>
+  <UIRethemedHistory_H2H_TakenTip>Нападавшие, которых вы захватили, против ваших людей, которых они унесли.</UIRethemedHistory_H2H_TakenTip>
+  <UIRethemedHistory_HallOfFame>Зал славы</UIRethemedHistory_HallOfFame>
+  <UIRethemedHistory_HeadToHead>Голова к голове</UIRethemedHistory_HeadToHead>
+  <UIRethemedHistory_IdeoSplit>Поселенцы: {0}, заключённые: {1}, рабы: {2}</UIRethemedHistory_IdeoSplit>
+  <UIRethemedHistory_IdeoligionsGraphDesc>Сколько ваших колонистов, пленных и рабов следует за каждым идеолигионом, где бы они ни находились, по одной линии в цвете. Наведите курсор на день, чтобы увидеть, как каждый расколот. Считано с момента добавления мода; линия идеолигиона начинается, как только она была подсчитана.</UIRethemedHistory_IdeoligionsGraphDesc>
+  <UIRethemedHistory_Incident>Что это было</UIRethemedHistory_Incident>
+  <UIRethemedHistory_IncludeDead>Падший тоже</UIRethemedHistory_IncludeDead>
+  <UIRethemedHistory_IncludeDeadTip>Граф колонистов, которые умерли, а также живые.</UIRethemedHistory_IncludeDeadTip>
+  <UIRethemedHistory_InjuriesTip>Новые раны, которые ваши люди несли, когда это закончилось, заживляли или нет.</UIRethemedHistory_InjuriesTip>
+  <UIRethemedHistory_JumpTo>Показать</UIRethemedHistory_JumpTo>
+  <UIRethemedHistory_JumpToTip>Перейдите к тому, что это такое, и выберите его. Правильно щелкнув его в списке, вы сделаете то же самое.</UIRethemedHistory_JumpToTip>
+  <UIRethemedHistory_Kills>Убийства</UIRethemedHistory_Kills>
+  <UIRethemedHistory_KillsDowns>Убито: {0}, выведено из строя: {1}</UIRethemedHistory_KillsDowns>
+  <UIRethemedHistory_KindHideTip>Нажмите, чтобы оставить их на этой странице.</UIRethemedHistory_KindHideTip>
+  <UIRethemedHistory_KindShowTip>Нажмите, чтобы показать это снова.</UIRethemedHistory_KindShowTip>
+  <UIRethemedHistory_Kind_Buildings>Здания</UIRethemedHistory_Kind_Buildings>
+  <UIRethemedHistory_Kind_BuildingsTip>Ваши здания, оцененные по состоянию здоровья, рейды считают их в половину.</UIRethemedHistory_Kind_BuildingsTip>
+  <UIRethemedHistory_Kind_Creatures>Существа</UIRethemedHistory_Kind_Creatures>
+  <UIRethemedHistory_Kind_CreaturesTip>Ваши колонисты, рабы (в три четверти), животные и мехи.</UIRethemedHistory_Kind_CreaturesTip>
+  <UIRethemedHistory_Kind_Floors>Этажи</UIRethemedHistory_Kind_Floors>
+  <UIRethemedHistory_Kind_FloorsTip>Построенные этажи и фундаменты. Игра их сосчитывает со зданиями, а набеги - пополам.</UIRethemedHistory_Kind_FloorsTip>
+  <UIRethemedHistory_Kind_Items>Пункты</UIRethemedHistory_Kind_Items>
+  <UIRethemedHistory_Kind_ItemsTip>Все, что можно перевозить: в складах и полках, в контейнерах, и носить или носить вашим людям.</UIRethemedHistory_Kind_ItemsTip>
+  <UIRethemedHistory_Lasted>Длительность</UIRethemedHistory_Lasted>
+  <UIRethemedHistory_LastingInjuries>Длительные травмы</UIRethemedHistory_LastingInjuries>
+  <UIRethemedHistory_LastingInjuriesTip>Шрамы и другие травмы, которые не заживают самостоятельно, и длительные состояния, такие как повреждение головного мозга.</UIRethemedHistory_LastingInjuriesTip>
+  <UIRethemedHistory_LetterKindTip>Типы тиканья, чтобы показать только эти буквы; без тиканья, все виды показывают.</UIRethemedHistory_LetterKindTip>
+  <UIRethemedHistory_LetterKinds>Типы букв</UIRethemedHistory_LetterKinds>
+  <UIRethemedHistory_Letters>Письма</UIRethemedHistory_Letters>
+  <UIRethemedHistory_LettersTip>Письма, которые попали справа от экрана: рейды, посетители, квесты, смерти и тому подобное.</UIRethemedHistory_LettersTip>
+  <UIRethemedHistory_LimbsLost>Потерянные лимбы</UIRethemedHistory_LimbsLost>
+  <UIRethemedHistory_LimbsLostTip>Части тела, которые потеряли ваши люди: отстрелены или отрезаны, или сняты в течение дня после этого.</UIRethemedHistory_LimbsLostTip>
+  <UIRethemedHistory_LineHideTip>Нажмите, чтобы скрыть эту строку.</UIRethemedHistory_LineHideTip>
+  <UIRethemedHistory_LineShowTip>Спрячьтесь, нажмите, чтобы показать эту линию снова.</UIRethemedHistory_LineShowTip>
+  <UIRethemedHistory_LossTip>{0} было {1} по {2}, {3}.</UIRethemedHistory_LossTip>
+  <UIRethemedHistory_Loss_Downed>Сбитый</UIRethemedHistory_Loss_Downed>
+  <UIRethemedHistory_Loss_Kidnapped>Унесенный</UIRethemedHistory_Loss_Kidnapped>
+  <UIRethemedHistory_Loss_Killed>Убитый</UIRethemedHistory_Loss_Killed>
+  <UIRethemedHistory_MatchesGame>Игра в игре {0}</UIRethemedHistory_MatchesGame>
+  <UIRethemedHistory_MatchesGameTip>Этот разбивка происходит так же, как и собственный подсчет игры на этой карте ({0}), так что это рейды богатства и график богатства см.</UIRethemedHistory_MatchesGameTip>
+  <UIRethemedHistory_Message>Послание</UIRethemedHistory_Message>
+  <UIRethemedHistory_Messages>Сообщения</UIRethemedHistory_Messages>
+  <UIRethemedHistory_MessagesTip>Короткие сообщения, которые отображаются в левом верхнем углу экрана.</UIRethemedHistory_MessagesTip>
+  <UIRethemedHistory_Milestones>Вехи</UIRethemedHistory_Milestones>
+  <UIRethemedHistory_MissingPart>Пропавший {0}</UIRethemedHistory_MissingPart>
+  <UIRethemedHistory_ModName>UI Rethemed — История</UIRethemedHistory_ModName>
+  <UIRethemedHistory_ModPageTip>Страница с другим модом добавляется на вкладку «История». Она открывается в окне ванили; нажмите «Назад к тематическому виду» в правом верхнем углу, чтобы вернуться.</UIRethemedHistory_ModPageTip>
+  <UIRethemedHistory_MoreTilesOthers>…и ещё {0}.</UIRethemedHistory_MoreTilesOthers>
+  <UIRethemedHistory_MoreTilesTip>Самые маленькие, вместе взятые, все они в списке ниже.</UIRethemedHistory_MoreTilesTip>
+  <UIRethemedHistory_Mvp>Лучший боец</UIRethemedHistory_Mvp>
+  <UIRethemedHistory_MvpTip>Кто из вас сделал больше всего: убийство считается самым большим, затем падение, а затем ущерб, который они нанесли.</UIRethemedHistory_MvpTip>
+  <UIRethemedHistory_MvpTitle>Самый ценный</UIRethemedHistory_MvpTitle>
+  <UIRethemedHistory_NoGraphs>Игра еще не записала никаких графиков.</UIRethemedHistory_NoGraphs>
+  <UIRethemedHistory_NoHomeMap>Нет карты дома, чтобы подсчитать богатство.</UIRethemedHistory_NoHomeMap>
+  <UIRethemedHistory_NoMilestones>Пока никаких вех.</UIRethemedHistory_NoMilestones>
+  <UIRethemedHistory_NoMvp>Никто из ваших людей не напал на нападавшего.</UIRethemedHistory_NoMvp>
+  <UIRethemedHistory_NoOne>Никто в частности</UIRethemedHistory_NoOne>
+  <UIRethemedHistory_NoRecords>Ни один колонист еще не установил рекорд.</UIRethemedHistory_NoRecords>
+  <UIRethemedHistory_NoThreats>Каждый рейд, стая охотников, мех-кластер, заражение и другие угрозы, которые несут нападающие, сохраняются здесь отныне, с отчетом о том, сколько это стоит обеим сторонам.</UIRethemedHistory_NoThreats>
+  <UIRethemedHistory_NoWounds>Не причиняйте вреда своему народу.</UIRethemedHistory_NoWounds>
+  <UIRethemedHistory_NoneFell>Никто из ваших не был убит, сбит или унесен.</UIRethemedHistory_NoneFell>
+  <UIRethemedHistory_NotYet>Как только все закончится</UIRethemedHistory_NotYet>
+  <UIRethemedHistory_NothingFound>Ничего не совпадает.</UIRethemedHistory_NothingFound>
+  <UIRethemedHistory_Open>Открыть</UIRethemedHistory_Open>
+  <UIRethemedHistory_OpenTip>Откройте его, как он появился, с его выбором, если он все еще есть. Двойное щелчок по списку делает то же самое.</UIRethemedHistory_OpenTip>
+  <UIRethemedHistory_OtherRecords>Другие записи</UIRethemedHistory_OtherRecords>
+  <UIRethemedHistory_OtherRecordsTip>Все остальное игра хранит в архиве, например, разговоры, и все, что мод архивы.</UIRethemedHistory_OtherRecordsTip>
+  <UIRethemedHistory_Outcome_Costly>Дорогостоящая победа</UIRethemedHistory_Outcome_Costly>
+  <UIRethemedHistory_Outcome_CostlyTip>Несмотря на то, что некоторые из ваших были убиты или унесены, хотя многие из них были убиты или захвачены.</UIRethemedHistory_Outcome_CostlyTip>
+  <UIRethemedHistory_Outcome_Defeat>Поражение</UIRethemedHistory_Outcome_Defeat>
+  <UIRethemedHistory_Outcome_DefeatTip>Колония потеряла столько же людей (убитых или унесенных), сколько убила или захватила их, или больше.</UIRethemedHistory_Outcome_DefeatTip>
+  <UIRethemedHistory_Outcome_UnderWay>В пути</UIRethemedHistory_Outcome_UnderWay>
+  <UIRethemedHistory_Outcome_UnderWayTip>Некоторые из нападавших все еще на нем или все еще на пути.</UIRethemedHistory_Outcome_UnderWayTip>
+  <UIRethemedHistory_Outcome_Victory>Победа</UIRethemedHistory_Outcome_Victory>
+  <UIRethemedHistory_Outcome_VictoryTip>Не теряя никого, никто из ваших не был убит или унесен.</UIRethemedHistory_Outcome_VictoryTip>
+  <UIRethemedHistory_Packed>{0} (упаковано)</UIRethemedHistory_Packed>
+  <UIRethemedHistory_Page_ArchiveTip>Каждое письмо и сообщение колонии было, чтобы искать, фильтровать, пинать и читать снова.</UIRethemedHistory_Page_ArchiveTip>
+  <UIRethemedHistory_Page_CombatTip>Каждая угроза, с которой столкнулась колония, ваша колония против их, каждая с отчетом: кто победил, MVP, убивает, наносит ущерб, получает травмы и теряет богатство.</UIRethemedHistory_Page_CombatTip>
+  <UIRethemedHistory_Page_GraphsTip>Как изменились богатство колонии, население и настроение с течением времени, и любой график мод добавляет.</UIRethemedHistory_Page_GraphsTip>
+  <UIRethemedHistory_Page_StatisticsTip>Колония в количестве, колонисты, ведущие все записи, и вехи колонии.</UIRethemedHistory_Page_StatisticsTip>
+  <UIRethemedHistory_Page_WealthTip>Где богатство этой карты, вещь за вещью, и сколько из него рассказчик рассчитывает на рейды.</UIRethemedHistory_Page_WealthTip>
+  <UIRethemedHistory_Page_WorkTip>Как каждый колонист проводит свое время, час за часом: работу, которую он выполняет, сон, отдых, приемы пищи и простои, день, неделю, квадрум или год.</UIRethemedHistory_Page_WorkTip>
+  <UIRethemedHistory_PickMapTip>Покажите богатство этой карты.</UIRethemedHistory_PickMapTip>
+  <UIRethemedHistory_PickRecord>Выберите что-нибудь в архиве, чтобы прочитать это здесь.</UIRethemedHistory_PickRecord>
+  <UIRethemedHistory_PickThreat>Выберите угрозу, чтобы увидеть его отчет.</UIRethemedHistory_PickThreat>
+  <UIRethemedHistory_Pin>Пин</UIRethemedHistory_Pin>
+  <UIRethemedHistory_PinnedOnly>Только пинны</UIRethemedHistory_PinnedOnly>
+  <UIRethemedHistory_PinnedOnlyTip>Покажи только то, что ты приколол. Сосновые хранятся навсегда; игра отбрасывает старейшую из остальных.</UIRethemedHistory_PinnedOnlyTip>
+  <UIRethemedHistory_PlayTime>{0} ч {1} мин</UIRethemedHistory_PlayTime>
+  <UIRethemedHistory_Points>Рейд-пойнтс</UIRethemedHistory_Points>
+  <UIRethemedHistory_PointsOf>{0} рейдовые точки</UIRethemedHistory_PointsOf>
+  <UIRethemedHistory_PointsTip>Насколько сильным был рассказчик, тем больше и больше нападавших он посылает.</UIRethemedHistory_PointsTip>
+  <UIRethemedHistory_RaidView>Вес как у рейдов</UIRethemedHistory_RaidView>
+  <UIRethemedHistory_RaidViewTip>Показаны богатства, как их взвешивает рассказчик при выборе, насколько большой рейд отправить: здания и этажи считать наполовину, все остальное в полном объеме. Посмотрите, что на самом деле привлекает рейды.</UIRethemedHistory_RaidViewTip>
+  <UIRethemedHistory_RaidWealth>Богатство как рейды взвешивают его</UIRethemedHistory_RaidWealth>
+  <UIRethemedHistory_Range>Дни, показанные</UIRethemedHistory_Range>
+  <UIRethemedHistory_Range100>100 дней</UIRethemedHistory_Range100>
+  <UIRethemedHistory_Range30>30 дней</UIRethemedHistory_Range30>
+  <UIRethemedHistory_Range300>300 дней</UIRethemedHistory_Range300>
+  <UIRethemedHistory_RangeTip>Вы также можете перетащить граф, чтобы увеличить в те дни, и щелкнуть правой кнопкой мыши, чтобы увеличить обратно.</UIRethemedHistory_RangeTip>
+  <UIRethemedHistory_Record>Рекорд</UIRethemedHistory_Record>
+  <UIRethemedHistory_RecordDead>Они умерли.</UIRethemedHistory_RecordDead>
+  <UIRethemedHistory_RecordLook>Нажмите, чтобы посмотреть на них.</UIRethemedHistory_RecordLook>
+  <UIRethemedHistory_RecordSearchHint>Поисковые записи или колонисты...</UIRethemedHistory_RecordSearchHint>
+  <UIRethemedHistory_RecordTip>{0} ведет с {1}.Все колонисты вместе: {2}.\n\n{3}</UIRethemedHistory_RecordTip>
+  <UIRethemedHistory_Recount>Снова считать</UIRethemedHistory_Recount>
+  <UIRethemedHistory_RecountTip>Богатство считается, когда открывается вкладка.</UIRethemedHistory_RecountTip>
+  <UIRethemedHistory_RelationsGraphDesc>Доброжелательность каждой фракции к вашей колонии, от -100 до 100, линия каждого в ее цвете. Наведите курсор в день, чтобы увидеть, были ли они враждебными, нейтральными или союзными. Скрытые фракции не показаны, и не являются постоянными врагами, такими как механоиды, чья отношение никогда не движется.</UIRethemedHistory_RelationsGraphDesc>
+  <UIRethemedHistory_Report>Доклад</UIRethemedHistory_Report>
+  <UIRethemedHistory_ReportOf>{0}, {1}</UIRethemedHistory_ReportOf>
+  <UIRethemedHistory_ResetTip>Очистите поиск и каждый фильтр.</UIRethemedHistory_ResetTip>
+  <UIRethemedHistory_ResetZoom>Дни {0} до {1}: увеличение</UIRethemedHistory_ResetZoom>
+  <UIRethemedHistory_ResetZoomTip>Покажите каждый день снова. Правильно щелкнув график делает то же самое.</UIRethemedHistory_ResetZoomTip>
+  <UIRethemedHistory_Settings_GraphEvents>Вехи на графиках</UIRethemedHistory_Settings_GraphEvents>
+  <UIRethemedHistory_Settings_GraphEventsTip>Отмечает вехи колонии (первый рейд, смерть колониста, корабль, запущенный,...) как маленькие флаги вдоль подножия графиков.</UIRethemedHistory_Settings_GraphEventsTip>
+  <UIRethemedHistory_Settings_HistoryTabTip>Заменяет вкладку «История» большим тематическим окном: графики, на которые можно увеличить масштаб, разбивка места вашего богатства, архив с фильтрами и предварительным просмотром, а также статистика с залом славы и вехами колонии.</UIRethemedHistory_Settings_HistoryTabTip>
+  <UIRethemedHistory_Settings_MilestonesHidden>Скрытые вехи</UIRethemedHistory_Settings_MilestonesHidden>
+  <UIRethemedHistory_Settings_MilestonesShown>Показаны милитоны</UIRethemedHistory_Settings_MilestonesShown>
+  <UIRethemedHistory_Silver>{0} Серебряный</UIRethemedHistory_Silver>
+  <UIRethemedHistory_SortTip>Как упорядочены вещи в каждой категории.</UIRethemedHistory_SortTip>
+  <UIRethemedHistory_Sort_Count>Граф</UIRethemedHistory_Sort_Count>
+  <UIRethemedHistory_StorytellerWealth>Богатство, которое видит рассказчик</UIRethemedHistory_StorytellerWealth>
+  <UIRethemedHistory_StorytellerWealthFixedTip>Вы играете в режиме фиксированного богатства, поэтому рассказчик игнорирует ваше богатство и вместо этого идет по возрасту колонии.</UIRethemedHistory_StorytellerWealthFixedTip>
+  <UIRethemedHistory_StorytellerWealthTip>Богатство, которое рассказчик использует для рейдов этой карты: предметы и существа в полном объеме, здания и этажи в два раза.</UIRethemedHistory_StorytellerWealthTip>
+  <UIRethemedHistory_Strategy>Стратегия</UIRethemedHistory_Strategy>
+  <UIRethemedHistory_Sum_ColonistsLost>Колонисты проиграли</UIRethemedHistory_Sum_ColonistsLost>
+  <UIRethemedHistory_Sum_ColonistsLostTip>Колонисты и рабы были убиты, когда угроза была на исходе.</UIRethemedHistory_Sum_ColonistsLostTip>
+  <UIRethemedHistory_Sum_ColonistsTip>Свободные колонисты живы, на каждой карте и путешествуют.</UIRethemedHistory_Sum_ColonistsTip>
+  <UIRethemedHistory_Sum_Days>Дни выжили</UIRethemedHistory_Sum_Days>
+  <UIRethemedHistory_Sum_DaysTip>Дни, когда колония прибыла.</UIRethemedHistory_Sum_DaysTip>
+  <UIRethemedHistory_Sum_EnemiesKilled>Нападавшие убиты</UIRethemedHistory_Sum_EnemiesKilled>
+  <UIRethemedHistory_Sum_EnemiesKilledTip>Нападавшие, убитые во всех этих угрозах, вашими людьми или чем-то еще.</UIRethemedHistory_Sum_EnemiesKilledTip>
+  <UIRethemedHistory_Sum_RaidPoints>Рейд-пойнтс</UIRethemedHistory_Sum_RaidPoints>
+  <UIRethemedHistory_Sum_RaidPointsTip>Насколько сильный рейд сказочник пошлет на эту карту прямо сейчас, из своего богатства, колонистов и животных, масштабируемых сложностью. Чем больше, тем жестче рейд. Игра останавливает эту цифру на 10 000, но рейд все еще может пройти мимо нее: рассказчик, который катит каждую угрозу, может снова добавить вдвое меньше, а квесты и другие события могут умножить ее.</UIRethemedHistory_Sum_RaidPointsTip>
+  <UIRethemedHistory_Sum_Threats>Угрозы</UIRethemedHistory_Sum_Threats>
+  <UIRethemedHistory_Sum_ThreatsTip>Угрозы, которые приносили злоумышленникам с момента начала записи: рейды, стаи охотников, мех-кластеры, заражения и тому подобное.</UIRethemedHistory_Sum_ThreatsTip>
+  <UIRethemedHistory_Sum_Victories>Победы</UIRethemedHistory_Sum_Victories>
+  <UIRethemedHistory_Sum_VictoriesTip>Угрозы, которые колония устранила, вывели больше, чем она потеряла, включая дорогостоящие победы.</UIRethemedHistory_Sum_VictoriesTip>
+  <UIRethemedHistory_Sum_Wealth>Богатство колонии</UIRethemedHistory_Sum_Wealth>
+  <UIRethemedHistory_Sum_WealthTip>Общее богатство всех поселений: {0}.\n\nИзменение за 30 дней: {1}.</UIRethemedHistory_Sum_WealthTip>
+  <UIRethemedHistory_TheThreat>Угроза</UIRethemedHistory_TheThreat>
+  <UIRethemedHistory_ThreatRowTip>{0} в {1}.\n\nНажмите, чтобы открыть отчёт.</UIRethemedHistory_ThreatRowTip>
+  <UIRethemedHistory_Threats>Угрозы</UIRethemedHistory_Threats>
+  <UIRethemedHistory_ThreatsFoldedTip>Угроз по запросу: {0}. Нажмите, чтобы открыть.</UIRethemedHistory_ThreatsFoldedTip>
+  <UIRethemedHistory_TileOpenTip>Нажмите, чтобы открыть его и посмотреть, что в нем.</UIRethemedHistory_TileOpenTip>
+  <UIRethemedHistory_TilePickTip>Нажмите, чтобы выбрать его в списке ниже.</UIRethemedHistory_TilePickTip>
+  <UIRethemedHistory_TileTip>{0}, {1} того, что показано.\n\n{2}</UIRethemedHistory_TileTip>
+  <UIRethemedHistory_TotalWealth>Богатство на этой карте</UIRethemedHistory_TotalWealth>
+  <UIRethemedHistory_Unpin>Раскрутить</UIRethemedHistory_Unpin>
+  <UIRethemedHistory_Vs>против</UIRethemedHistory_Vs>
+  <UIRethemedHistory_WealthAfter>После</UIRethemedHistory_WealthAfter>
+  <UIRethemedHistory_WealthAfterTip>Богатство карты, когда последний нападавший был мертв, сбит, захвачен или исчез.</UIRethemedHistory_WealthAfterTip>
+  <UIRethemedHistory_WealthBefore>Перед</UIRethemedHistory_WealthBefore>
+  <UIRethemedHistory_WealthBeforeTip>Богатство карты по мере появления угрозы учитывалось, как и сама игра.</UIRethemedHistory_WealthBeforeTip>
+  <UIRethemedHistory_WealthChange>Изменение богатства</UIRethemedHistory_WealthChange>
+  <UIRethemedHistory_WealthChangeTip>От прошлого к будущему: что было уничтожено, украдено или потеряно вместе с мертвыми, а не то, что осталось после нападавших (их оружие и снаряжение считаются, когда они лежат на вашей карте).</UIRethemedHistory_WealthChangeTip>
+  <UIRethemedHistory_WealthFoldedKinds>Показано категорий богатства: {0} из {1}.</UIRethemedHistory_WealthFoldedKinds>
+  <UIRethemedHistory_WealthFoldedRaid>Взвешивается, как взвешивают рейды.</UIRethemedHistory_WealthFoldedRaid>
+  <UIRethemedHistory_WealthLost>Богатство потеряно</UIRethemedHistory_WealthLost>
+  <UIRethemedHistory_WealthSearchHint>Поиск вещей, материалов, категорий...</UIRethemedHistory_WealthSearchHint>
+  <UIRethemedHistory_When>Когда</UIRethemedHistory_When>
+  <UIRethemedHistory_WhenTip>Как далеко назад смотреть.</UIRethemedHistory_WhenTip>
+  <UIRethemedHistory_Where>Где?</UIRethemedHistory_Where>
+  <UIRethemedHistory_WhereItIs>Богатство по категориям</UIRethemedHistory_WhereItIs>
+  <UIRethemedHistory_WhereItIsIn>Богатство ({0})</UIRethemedHistory_WhereItIsIn>
+  <UIRethemedHistory_Work_ActivityTip>{0}, {1} времени на {2}.</UIRethemedHistory_Work_ActivityTip>
+  <UIRethemedHistory_Work_BackToNow>Назад к настоящему времени</UIRethemedHistory_Work_BackToNow>
+  <UIRethemedHistory_Work_ClickToOpen>Нажмите, чтобы открыть этот день.</UIRethemedHistory_Work_ClickToOpen>
+  <UIRethemedHistory_Work_DayLabel>{0} {1}</UIRethemedHistory_Work_DayLabel>
+  <UIRethemedHistory_Work_Earlier>Ранее</UIRethemedHistory_Work_Earlier>
+  <UIRethemedHistory_Work_HourTip>Большую часть часа — {0}.</UIRethemedHistory_Work_HourTip>
+  <UIRethemedHistory_Work_Later>Позже</UIRethemedHistory_Work_Later>
+  <UIRethemedHistory_Work_LevelGained>Получил уровень.</UIRethemedHistory_Work_LevelGained>
+  <UIRethemedHistory_Work_LevelsGained>Получил {0} уровни.</UIRethemedHistory_Work_LevelsGained>
+  <UIRethemedHistory_Work_NoColonists>Никаких колонистов.</UIRethemedHistory_Work_NoColonists>
+  <UIRethemedHistory_Work_NoSkills>Никакого опыта не было получено.</UIRethemedHistory_Work_NoSkills>
+  <UIRethemedHistory_Work_Note>{0}, {1} записано</UIRethemedHistory_Work_Note>
+  <UIRethemedHistory_Work_NothingEarlier>До этого ничего не записывалось.</UIRethemedHistory_Work_NothingEarlier>
+  <UIRethemedHistory_Work_NothingHere>На этот раз ничего не было записано.</UIRethemedHistory_Work_NothingHere>
+  <UIRethemedHistory_Work_NothingKept>Ничего не записано.</UIRethemedHistory_Work_NothingKept>
+  <UIRethemedHistory_Work_NothingYet>Пока ничего не записано. Отныне то, что они делают, отмечается десять раз в час.</UIRethemedHistory_Work_NothingYet>
+  <UIRethemedHistory_Work_PartTip>{0}, {1} записанного времени.</UIRethemedHistory_Work_PartTip>
+  <UIRethemedHistory_Work_PerDay>Примерно {0} в день.</UIRethemedHistory_Work_PerDay>
+  <UIRethemedHistory_Work_QuadrumOf>{0} {1}</UIRethemedHistory_Work_QuadrumOf>
+  <UIRethemedHistory_Work_Range_AllTime>Все время</UIRethemedHistory_Work_Range_AllTime>
+  <UIRethemedHistory_Work_Range_AllTimeTip>Каждый час, записанный с тех пор, как мод впервые увидел их, складывается. Каждый день часов хранится в течение года.</UIRethemedHistory_Work_Range_AllTimeTip>
+  <UIRethemedHistory_Work_Range_Quadrum>Квадрат</UIRethemedHistory_Work_Range_Quadrum>
+  <UIRethemedHistory_Work_Range_QuadrumTip>Пятнадцать дней квадрума, полоска на каждый.</UIRethemedHistory_Work_Range_QuadrumTip>
+  <UIRethemedHistory_Work_Range_TodayTip>Один день, час за часом.</UIRethemedHistory_Work_Range_TodayTip>
+  <UIRethemedHistory_Work_Range_Week>Неделя</UIRethemedHistory_Work_Range_Week>
+  <UIRethemedHistory_Work_Range_WeekTip>Пять дней, треть квадрума, как календарь делит их.</UIRethemedHistory_Work_Range_WeekTip>
+  <UIRethemedHistory_Work_Range_Year>Год</UIRethemedHistory_Work_Range_Year>
+  <UIRethemedHistory_Work_Range_YearTip>Шестьдесят дней в году, полоса на каждый.</UIRethemedHistory_Work_Range_YearTip>
+  <UIRethemedHistory_Work_Recorded>записанный</UIRethemedHistory_Work_Recorded>
+  <UIRethemedHistory_Work_Since>С {0}</UIRethemedHistory_Work_Since>
+  <UIRethemedHistory_Work_SkillTip>Получено опыта: {0}. Текущий уровень: {1}.</UIRethemedHistory_Work_SkillTip>
+  <UIRethemedHistory_Work_Skills>Навыки, практикуемые</UIRethemedHistory_Work_Skills>
+  <UIRethemedHistory_Work_Sleeping>Спящий</UIRethemedHistory_Work_Sleeping>
+  <UIRethemedHistory_Work_SleepingRough>Спать на земле</UIRethemedHistory_Work_SleepingRough>
+  <UIRethemedHistory_Work_TimeSpent>Время, потраченное</UIRethemedHistory_Work_TimeSpent>
+  <UIRethemedHistory_Work_ToCome>Еще не поздно.</UIRethemedHistory_Work_ToCome>
+  <UIRethemedHistory_Work_TotalTip>Записано: {0}. Путь к месту работы включён во время работы.</UIRethemedHistory_Work_TotalTip>
+  <UIRethemedHistory_Work_WeekOf>Неделя {0} {1} {2}</UIRethemedHistory_Work_WeekOf>
+  <UIRethemedHistory_Work_Xp>+{0} опыта</UIRethemedHistory_Work_Xp>
+  <UIRethemedHistory_WoundsLater>Проверяли, когда все закончилось.</UIRethemedHistory_WoundsLater>
+</LanguageData>

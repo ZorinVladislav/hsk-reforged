@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedFactions_Capital>Столица</UIRethemedFactions_Capital>
+  <UIRethemedFactions_Card_Colonists>Люди</UIRethemedFactions_Card_Colonists>
+  <UIRethemedFactions_Card_Comms>Консоль связи</UIRethemedFactions_Card_Comms>
+  <UIRethemedFactions_Card_FromCapital>Из столицы</UIRethemedFactions_Card_FromCapital>
+  <UIRethemedFactions_Card_FromYou>Из ближайшей колонии</UIRethemedFactions_Card_FromYou>
+  <UIRethemedFactions_Card_HintJump>Нажмите, чтобы перейти к нему на карте мира.</UIRethemedFactions_Card_HintJump>
+  <UIRethemedFactions_Card_Nearest>Ближайший к вам</UIRethemedFactions_Card_Nearest>
+  <UIRethemedFactions_Card_Trade>Торговец</UIRethemedFactions_Card_Trade>
+  <UIRethemedFactions_Card_TradeNew>Не посещаемые пока</UIRethemedFactions_Card_TradeNew>
+  <UIRethemedFactions_Card_TradeRestocked>Перезаполненный</UIRethemedFactions_Card_TradeRestocked>
+  <UIRethemedFactions_Card_TradeRestocks>Запасы в {0}</UIRethemedFactions_Card_TradeRestocks>
+  <UIRethemedFactions_Card_With>С {0}</UIRethemedFactions_Card_With>
+  <UIRethemedFactions_Col_Settlements>Поселения</UIRethemedFactions_Col_Settlements>
+  <UIRethemedFactions_Col_Tech>Технологии</UIRethemedFactions_Col_Tech>
+  <UIRethemedFactions_DriftDown>Сбрасывать</UIRethemedFactions_DriftDown>
+  <UIRethemedFactions_DriftUp>Дрочить</UIRethemedFactions_DriftUp>
+  <UIRethemedFactions_Favor>Благосклонность: {0}</UIRethemedFactions_Favor>
+  <UIRethemedFactions_FiltersTip>Сортируйте и фильтруйте фракции. Нажмите снова, чтобы вернуться в список.</UIRethemedFactions_FiltersTip>
+  <UIRethemedFactions_GoodwillNote>Отношения постепенно возвращаются в естественный диапазон. При {0} и ниже фракция враждебна, при {1} и выше становится союзником. При 0 отношения вновь нейтральные. Метка показывает текущее значение, стрелка под ней — естественное.</UIRethemedFactions_GoodwillNote>
+  <UIRethemedFactions_GraphHint>Перетащите, прокрутите, чтобы увеличить. Нажмите на поселение, чтобы перейти к нему.</UIRethemedFactions_GraphHint>
+  <UIRethemedFactions_Group_Standing>Стоя</UIRethemedFactions_Group_Standing>
+  <UIRethemedFactions_Group_Tech>Технологический уровень</UIRethemedFactions_Group_Tech>
+  <UIRethemedFactions_Group_Traits>Черты</UIRethemedFactions_Group_Traits>
+  <UIRethemedFactions_Guest>Гость</UIRethemedFactions_Guest>
+  <UIRethemedFactions_HeldTip>{0}, из {1}, с вами. Нажмите, чтобы перейти к ним.</UIRethemedFactions_HeldTip>
+  <UIRethemedFactions_HiddenTip>Скрытая фракция, указанная только потому, что в режиме «Покажи скрытое» включена.</UIRethemedFactions_HiddenTip>
+  <UIRethemedFactions_IdeoOpenTip>Нажмите, чтобы открыть этот идеолидж.</UIRethemedFactions_IdeoOpenTip>
+  <UIRethemedFactions_InfoCard>Инфо</UIRethemedFactions_InfoCard>
+  <UIRethemedFactions_InfoCardTip>Откройте информационную карту для {0}.</UIRethemedFactions_InfoCardTip>
+  <UIRethemedFactions_Kidnapped>Удержанный ими</UIRethemedFactions_Kidnapped>
+  <UIRethemedFactions_KidnappedTip>{0} был похищен {1}. Нажмите на их инфокарту.</UIRethemedFactions_KidnappedTip>
+  <UIRethemedFactions_LeaderTip>{0} из {1}. Нажмите на их инфокарту.</UIRethemedFactions_LeaderTip>
+  <UIRethemedFactions_Max>макс. {0}</UIRethemedFactions_Max>
+  <UIRethemedFactions_Memes>Мемы</UIRethemedFactions_Memes>
+  <UIRethemedFactions_MinorIdeosLabel>Также следуйте</UIRethemedFactions_MinorIdeosLabel>
+  <UIRethemedFactions_ModName>UI Rethemed — Фракции</UIRethemedFactions_ModName>
+  <UIRethemedFactions_NoRelations>Не знает других фракций</UIRethemedFactions_NoRelations>
+  <UIRethemedFactions_NoSettlements>Нет поселений</UIRethemedFactions_NoSettlements>
+  <UIRethemedFactions_NoneShown>Ни одна фракция не соответствует фильтрам.</UIRethemedFactions_NoneShown>
+  <UIRethemedFactions_OpenSettingsTip>Открывает эти настройки на карте окна, где установлены размер вкладки и ширина колонки.</UIRethemedFactions_OpenSettingsTip>
+  <UIRethemedFactions_Page_OverviewTip>Фракция в центре, с кем она знает вокруг себя, окрашенная тем, как они стоят и как это делается.</UIRethemedFactions_Page_OverviewTip>
+  <UIRethemedFactions_Page_Settlements>Поселения</UIRethemedFactions_Page_Settlements>
+  <UIRethemedFactions_Page_SettlementsTip>Столица фракции посередине и ее поселения вокруг нее, в направлении, в котором они действительно лежат, и дальше, чем дальше.</UIRethemedFactions_Page_SettlementsTip>
+  <UIRethemedFactions_PickFaction>Выберите фракцию слева.</UIRethemedFactions_PickFaction>
+  <UIRethemedFactions_PickTip>Нажмите, чтобы увидеть эту фракцию.</UIRethemedFactions_PickTip>
+  <UIRethemedFactions_PinTip>Пиннеды остаются на вершине списка.</UIRethemedFactions_PinTip>
+  <UIRethemedFactions_Prisoner>Заключенный</UIRethemedFactions_Prisoner>
+  <UIRethemedFactions_QuestOffered>Предлагаемый</UIRethemedFactions_QuestOffered>
+  <UIRethemedFactions_QuestOfferedTip>Предложено, но ещё не принято: {0}.</UIRethemedFactions_QuestOfferedTip>
+  <UIRethemedFactions_QuestOngoing>В пути</UIRethemedFactions_QuestOngoing>
+  <UIRethemedFactions_QuestOngoingTip>Принято и готово.</UIRethemedFactions_QuestOngoingTip>
+  <UIRethemedFactions_QuestOpenTip>Нажмите, чтобы открыть его во вкладке Задания.</UIRethemedFactions_QuestOpenTip>
+  <UIRethemedFactions_Range>{0} - {1}</UIRethemedFactions_Range>
+  <UIRethemedFactions_RelationStripTip>Другие фракции с отношением «{0}».</UIRethemedFactions_RelationStripTip>
+  <UIRethemedFactions_RequestNo>Не сейчас</UIRethemedFactions_RequestNo>
+  <UIRethemedFactions_RequestReadyTip>Готовы попросить с консоли связи.</UIRethemedFactions_RequestReadyTip>
+  <UIRethemedFactions_RequestWaitTip>Можно задать вопрос в {0}.</UIRethemedFactions_RequestWaitTip>
+  <UIRethemedFactions_Request_Aid>Военная помощь</UIRethemedFactions_Request_Aid>
+  <UIRethemedFactions_Request_AidNot>Только союзники оказывают военную помощь.</UIRethemedFactions_Request_AidNot>
+  <UIRethemedFactions_Request_AidTip>Призови солдат, из телекоммуникационной консоли, это стоит отношений.</UIRethemedFactions_Request_AidTip>
+  <UIRethemedFactions_Request_Orbital>Орбитальный трейдер</UIRethemedFactions_Request_Orbital>
+  <UIRethemedFactions_Request_OrbitalNot>Не пока они враждебны.</UIRethemedFactions_Request_OrbitalNot>
+  <UIRethemedFactions_Request_OrbitalTip>Попросите их отправить торговый корабль на орбиту, с коммсостава.</UIRethemedFactions_Request_OrbitalTip>
+  <UIRethemedFactions_Request_Trader>Торговый караван</UIRethemedFactions_Request_Trader>
+  <UIRethemedFactions_Request_TraderNot>Не пока они враждебны.</UIRethemedFactions_Request_TraderNot>
+  <UIRethemedFactions_Request_TraderTip>Попросите их отправить торговый караван с коммсостава, это стоит некоторого гудвила.</UIRethemedFactions_Request_TraderTip>
+  <UIRethemedFactions_ResetTip>Очистите поиск и каждый фильтр.</UIRethemedFactions_ResetTip>
+  <UIRethemedFactions_ResetView>Перезагрузить вид</UIRethemedFactions_ResetView>
+  <UIRethemedFactions_ResetViewTip>Положи карту туда, где она началась.</UIRethemedFactions_ResetViewTip>
+  <UIRethemedFactions_SearchHint>Поисковые группировки, лидеры, поселения...</UIRethemedFactions_SearchHint>
+  <UIRethemedFactions_Settings_FactionsTabTip>Заменяет список вкладок фракций большим тематическим окном: ваши фракции слева, выбранные в качестве живой карты пузырей посередине, и все, что о нем справа, в том числе, почему его отношение там, где она есть.</UIRethemedFactions_Settings_FactionsTabTip>
+  <UIRethemedFactions_Settings_ListView>Список вместо пузырей</UIRethemedFactions_Settings_ListView>
+  <UIRethemedFactions_Settings_ListViewTip>На вкладке показана середина, а не карта пузырей: сначала поселения фракции, капитал, с тем, как далеко каждая из них от столицы и от вас, затем каждая фракция, которую она знает и как они стоят, с ее тенденциями внизу. Все на одной странице, поэтому нет никаких расчётов и обзорных вкладок.</UIRethemedFactions_Settings_ListViewTip>
+  <UIRethemedFactions_Settings_Pulses>Пульсы на линиях графа</UIRethemedFactions_Settings_Pulses>
+  <UIRethemedFactions_Settings_PulsesListTip>Лишь у пузырьков есть линии: выключите «Список вместо пузырьков», чтобы изменить его.</UIRethemedFactions_Settings_PulsesListTip>
+  <UIRethemedFactions_Settings_PulsesTip>Свет проходит по каждой линии от середины до каждого пузыря. Выключенные линии просты, в цвете каждого пузыря, и только линия до пузыря под импульсами мыши.</UIRethemedFactions_Settings_PulsesTip>
+  <UIRethemedFactions_Settings_ResetColumnsConfirm>Верните фракции, карту и колонки деталей в их обычную ширину? Ширина, которую вы установите, будет потеряна.</UIRethemedFactions_Settings_ResetColumnsConfirm>
+  <UIRethemedFactions_Settings_ResetColumnsTip>Поместите три колонны обратно на их обычную ширину.</UIRethemedFactions_Settings_ResetColumnsTip>
+  <UIRethemedFactions_ShowAll>Разработка: показать всё</UIRethemedFactions_ShowAll>
+  <UIRethemedFactions_ShowAllTip>Перечисляет скрытые фракции ({0} из них), как это делает опция режима dev ванили.</UIRethemedFactions_ShowAllTip>
+  <UIRethemedFactions_ShownOf>Показать {0} из {1}</UIRethemedFactions_ShownOf>
+  <UIRethemedFactions_SortTip>Нажмите, чтобы отсортировать это, снова обратить вспять, и снова для обычного порядка.</UIRethemedFactions_SortTip>
+  <UIRethemedFactions_Standing_Ally>Союзники</UIRethemedFactions_Standing_Ally>
+  <UIRethemedFactions_Standing_AllyTip>Доброжелательность {1} или более. Союзники могут посылать помощь, торговать и посещать, а можно призывать к военной помощи. Они остаются союзниками до тех пор, пока доброжелательность не упадет до 0.</UIRethemedFactions_Standing_AllyTip>
+  <UIRethemedFactions_Standing_Hostile>Враги</UIRethemedFactions_Standing_Hostile>
+  <UIRethemedFactions_Standing_HostileTip>Отношения на уровне {0} или ниже. Фракция нападает и не торгует. Вражда закончится при достижении 0.</UIRethemedFactions_Standing_HostileTip>
+  <UIRethemedFactions_Standing_Neutral>Нейтральный</UIRethemedFactions_Standing_Neutral>
+  <UIRethemedFactions_Standing_NeutralTip>Нейтральная фракция. Торгует и приезжает в гости. При {0} и ниже становится враждебной, при {1} и выше — союзной.</UIRethemedFactions_Standing_NeutralTip>
+  <UIRethemedFactions_Standing_PermanentEnemy>Всегда враждевен</UIRethemedFactions_Standing_PermanentEnemy>
+  <UIRethemedFactions_Standing_PermanentEnemyTip>Эта фракция не имеет отношений к вам: она всегда враждебна, и ничто из того, что вы делаете, не меняет этого.</UIRethemedFactions_Standing_PermanentEnemyTip>
+  <UIRethemedFactions_TagHeldTip>Люди других фракций, которых вы держите: заключенные и гости.</UIRethemedFactions_TagHeldTip>
+  <UIRethemedFactions_TagKidnappedTip>Ваши колонисты, удерживаемые другими фракциями.</UIRethemedFactions_TagKidnappedTip>
+  <UIRethemedFactions_TagQuestsTip>Квесты, предлагаемые или проводимые с участием фракции.</UIRethemedFactions_TagQuestsTip>
+  <UIRethemedFactions_TechTip>Технический уровень: {0}. Он формирует их оружие и снаряжение, что несут их трейдеры и насколько сильны их рейды.</UIRethemedFactions_TechTip>
+  <UIRethemedFactions_Tiles>Клеток: {0}</UIRethemedFactions_Tiles>
+  <UIRethemedFactions_Times>{0} x{1}</UIRethemedFactions_Times>
+  <UIRethemedFactions_TitledTip>{0}: {1}, с {2} одолжением от {3}. Нажмите, чтобы перейти к ним.</UIRethemedFactions_TitledTip>
+  <UIRethemedFactions_Towards>до {0}</UIRethemedFactions_Towards>
+  <UIRethemedFactions_TraitCycleTip>Нажмите, чтобы показать только фракции с этим, снова показать только фракции без него, и снова, чтобы остановить фильтрацию.</UIRethemedFactions_TraitCycleTip>
+  <UIRethemedFactions_Trait_Defeated>Побежденный</UIRethemedFactions_Trait_Defeated>
+  <UIRethemedFactions_Trait_DefeatedTip>Побежденные: ни одно из их поселений не осталось.</UIRethemedFactions_Trait_DefeatedTip>
+  <UIRethemedFactions_Trait_Held>Ты держишь их</UIRethemedFactions_Trait_Held>
+  <UIRethemedFactions_Trait_HeldTip>Вы держите некоторых из их людей в качестве заключенных или гостей. Выпуск заключенных повышает доброжелательность.</UIRethemedFactions_Trait_HeldTip>
+  <UIRethemedFactions_Trait_Kidnapped>Держите колонистов</UIRethemedFactions_Trait_Kidnapped>
+  <UIRethemedFactions_Trait_KidnappedTip>Они держат ваших колонистов, которых похитили.</UIRethemedFactions_Trait_KidnappedTip>
+  <UIRethemedFactions_Trait_QuestsTip>Квесты, которые предлагаются или проводятся, которые включают их.</UIRethemedFactions_Trait_QuestsTip>
+  <UIRethemedFactions_Trait_Titles>Заголовки</UIRethemedFactions_Trait_Titles>
+  <UIRethemedFactions_Trait_TitlesTip>Ваши колонисты имеют титулы или от них зависит.</UIRethemedFactions_Trait_TitlesTip>
+  <UIRethemedFactions_Trait_Trade>Открыт для торговли</UIRethemedFactions_Trait_Trade>
+  <UIRethemedFactions_Trait_TradeTip>Не враждебные, с поселениями, которые можно посетить, или трейдеры, которых вы можете попросить.</UIRethemedFactions_Trait_TradeTip>
+  <UIRethemedFactions_TrendNoGoodwill>Эта фракция не имеет отношений, чтобы отслеживать.</UIRethemedFactions_TrendNoGoodwill>
+  <UIRethemedFactions_XenotypeTip>{0} их народа.</UIRethemedFactions_XenotypeTip>
+  <UIRethemedFactions_Xenotypes>Ксенотипы</UIRethemedFactions_Xenotypes>
+  <UIRethemedFactions_You>Ты</UIRethemedFactions_You>
+</LanguageData>

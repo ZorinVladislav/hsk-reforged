@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedPlants_AnimalFeed.description>Растения, выращенные для кормления животных, которые люди не будут есть.</UIRethemedPlants_AnimalFeed.description>
+  <UIRethemedPlants_AnimalFeed.label>корм для животных</UIRethemedPlants_AnimalFeed.label>
+  <UIRethemedPlants_Decoration.description>Растения выращивают так, как они выглядят.</UIRethemedPlants_Decoration.description>
+  <UIRethemedPlants_Decoration.label>украшение</UIRethemedPlants_Decoration.label>
+  <UIRethemedPlants_Drugs.description>Растения, выращенные для наркотиков: сам препарат, или из чего делают наркотики и напитки.</UIRethemedPlants_Drugs.description>
+  <UIRethemedPlants_Drugs.label>наркотики</UIRethemedPlants_Drugs.label>
+  <UIRethemedPlants_Food.description>Растения, выращенные для еды, люди едят: сырые или приготовленные в пищу.</UIRethemedPlants_Food.description>
+  <UIRethemedPlants_Food.label>пища</UIRethemedPlants_Food.label>
+  <UIRethemedPlants_Materials.description>Растения, выращенные для материальных вещей, сделаны из, например, ткани.</UIRethemedPlants_Materials.description>
+  <UIRethemedPlants_Materials.label>материалы</UIRethemedPlants_Materials.label>
+  <UIRethemedPlants_Medicine.description>Растения, выращенные для медицины.</UIRethemedPlants_Medicine.description>
+  <UIRethemedPlants_Medicine.label>медицина</UIRethemedPlants_Medicine.label>
+  <UIRethemedPlants_Other.description>Растения для чего-то другого.</UIRethemedPlants_Other.description>
+  <UIRethemedPlants_Other.label>прочее</UIRethemedPlants_Other.label>
+  <UIRethemedPlants_Trees.description>Деревья, выращенные для дерева или что еще они дают.</UIRethemedPlants_Trees.description>
+  <UIRethemedPlants_Trees.label>деревья</UIRethemedPlants_Trees.label>
+</LanguageData>

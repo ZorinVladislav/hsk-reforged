@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedSchedule_Aurora.label>сияние</UIRethemedSchedule_Aurora.label>
+  <UIRethemedSchedule_Eclipse.label>затмение</UIRethemedSchedule_Eclipse.label>
+  <UIRethemedSchedule_SolarFlare.label>Солнечная вспышка</UIRethemedSchedule_SolarFlare.label>
+  <UIRethemedSchedule_ToxicFallout.label>токсичные осадки</UIRethemedSchedule_ToxicFallout.label>
+  <UIRethemedSchedule_VolcanicWinter.label>Вулканическая зима</UIRethemedSchedule_VolcanicWinter.label>
+</LanguageData>

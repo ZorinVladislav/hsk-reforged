@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedFactions_Theme.colors.0.description>Что происходит на вашем пути: запрос готов, поиск идет, трейдер пополнился, фракция открыта для торговли, доброжелательность растет.</UIRethemedFactions_Theme.colors.0.description>
+  <UIRethemedFactions_Theme.colors.0.group>Состояние</UIRethemedFactions_Theme.colors.0.group>
+  <UIRethemedFactions_Theme.colors.0.label>хорошо</UIRethemedFactions_Theme.colors.0.label>
+  <UIRethemedFactions_Theme.colors.1.description>Что еще впереди: запрос, ожидающий своего охлаждения, квест на предложение, трейдер, который все еще пополняет запасы.</UIRethemedFactions_Theme.colors.1.description>
+  <UIRethemedFactions_Theme.colors.1.group>Состояние</UIRethemedFactions_Theme.colors.1.group>
+  <UIRethemedFactions_Theme.colors.1.label>в пути</UIRethemedFactions_Theme.colors.1.label>
+  <UIRethemedFactions_Theme.colors.2.description>Что против вас: просьба, которую фракция не примет сейчас, колонисты, которых она держит, доброжелательность падает или удерживается кепкой.</UIRethemedFactions_Theme.colors.2.description>
+  <UIRethemedFactions_Theme.colors.2.group>Состояние</UIRethemedFactions_Theme.colors.2.group>
+  <UIRethemedFactions_Theme.colors.2.label>против вас</UIRethemedFactions_Theme.colors.2.label>
+  <UIRethemedFactions_Theme.colors.3.description>Слова и иконы того, что происходит на вашем пути.</UIRethemedFactions_Theme.colors.3.description>
+  <UIRethemedFactions_Theme.colors.3.group>Состояние — текст</UIRethemedFactions_Theme.colors.3.group>
+  <UIRethemedFactions_Theme.colors.3.label>хорошо</UIRethemedFactions_Theme.colors.3.label>
+  <UIRethemedFactions_Theme.colors.4.description>Слова и иконы того, что еще впереди.</UIRethemedFactions_Theme.colors.4.description>
+  <UIRethemedFactions_Theme.colors.4.group>Состояние — текст</UIRethemedFactions_Theme.colors.4.group>
+  <UIRethemedFactions_Theme.colors.4.label>в пути</UIRethemedFactions_Theme.colors.4.label>
+  <UIRethemedFactions_Theme.colors.5.description>Слова и иконы того, что против тебя.</UIRethemedFactions_Theme.colors.5.description>
+  <UIRethemedFactions_Theme.colors.5.group>Состояние — текст</UIRethemedFactions_Theme.colors.5.group>
+  <UIRethemedFactions_Theme.colors.5.label>против вас</UIRethemedFactions_Theme.colors.5.label>
+  <UIRethemedFactions_Theme.description>Таблица фракций: ее заголовок, список, график и детали, а также цвета того, как все обстоит с фракцией.</UIRethemedFactions_Theme.description>
+  <UIRethemedFactions_Theme.label>Фракции</UIRethemedFactions_Theme.label>
+  <UIRethemedFactions_Theme.patterns.0.description>Рисунок на таблице заголовков вкладки «Факции» и рассчитывает на него.</UIRethemedFactions_Theme.patterns.0.description>
+  <UIRethemedFactions_Theme.patterns.0.group>Узоры</UIRethemedFactions_Theme.patterns.0.group>
+  <UIRethemedFactions_Theme.patterns.0.label>Название бара</UIRethemedFactions_Theme.patterns.0.label>
+  <UIRethemedFactions_Theme.patterns.1.description>Фон за графом пузырей, на вкладках «Поселения» и «Обзор».</UIRethemedFactions_Theme.patterns.1.description>
+  <UIRethemedFactions_Theme.patterns.1.group>Узоры</UIRethemedFactions_Theme.patterns.1.group>
+  <UIRethemedFactions_Theme.patterns.1.label>граф</UIRethemedFactions_Theme.patterns.1.label>
+  <UIRethemedFactions_Theme.patterns.2.description>Узор на заголовке деталей, группа в цвете фракции за ее иконой, именем и тегами.</UIRethemedFactions_Theme.patterns.2.description>
+  <UIRethemedFactions_Theme.patterns.2.group>Узоры</UIRethemedFactions_Theme.patterns.2.group>
+  <UIRethemedFactions_Theme.patterns.2.label>подробнее заголовок</UIRethemedFactions_Theme.patterns.2.label>
+  <UIRethemedFactions_Theme.patterns.3.description>Иконки слотов находятся в: каждая фракция слева, секции, поселения и отношения в виде списка, портрет лидера и голова каждой карты наведения.</UIRethemedFactions_Theme.patterns.3.description>
+  <UIRethemedFactions_Theme.patterns.3.group>Узоры</UIRethemedFactions_Theme.patterns.3.group>
+  <UIRethemedFactions_Theme.patterns.3.label>слоты</UIRethemedFactions_Theme.patterns.3.label>
+</LanguageData>

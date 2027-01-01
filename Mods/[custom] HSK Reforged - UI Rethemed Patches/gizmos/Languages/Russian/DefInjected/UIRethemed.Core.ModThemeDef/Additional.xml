@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedGizmos_Theme.colors.0.description>На чем стоит команда.</UIRethemedGizmos_Theme.colors.0.description>
+  <UIRethemedGizmos_Theme.colors.0.group>Команды</UIRethemedGizmos_Theme.colors.0.group>
+  <UIRethemedGizmos_Theme.colors.0.label>фон</UIRethemedGizmos_Theme.colors.0.label>
+  <UIRethemedGizmos_Theme.colors.1.description>Линия вокруг команда.</UIRethemedGizmos_Theme.colors.1.description>
+  <UIRethemedGizmos_Theme.colors.1.group>Команды</UIRethemedGizmos_Theme.colors.1.group>
+  <UIRethemedGizmos_Theme.colors.1.label>контур</UIRethemedGizmos_Theme.colors.1.label>
+  <UIRethemedGizmos_Theme.colors.10.description>Насколько быстрее боль заставляет тепло падать, рядом с псифокус-баром.</UIRethemedGizmos_Theme.colors.10.description>
+  <UIRethemedGizmos_Theme.colors.10.group>Пси-способности</UIRethemedGizmos_Theme.colors.10.group>
+  <UIRethemedGizmos_Theme.colors.10.label>болевой бонус</UIRethemedGizmos_Theme.colors.10.label>
+  <UIRethemedGizmos_Theme.colors.11.description>Клеща переключателя, пока он включен, и кольца вокруг его команда.</UIRethemedGizmos_Theme.colors.11.description>
+  <UIRethemedGizmos_Theme.colors.11.group>Переключатели</UIRethemedGizmos_Theme.colors.11.group>
+  <UIRethemedGizmos_Theme.colors.11.label>вкл.</UIRethemedGizmos_Theme.colors.11.label>
+  <UIRethemedGizmos_Theme.colors.12.description>Клеща переключателя, пока он выключен.</UIRethemedGizmos_Theme.colors.12.description>
+  <UIRethemedGizmos_Theme.colors.12.group>Переключатели</UIRethemedGizmos_Theme.colors.12.group>
+  <UIRethemedGizmos_Theme.colors.12.label>выкл.</UIRethemedGizmos_Theme.colors.12.label>
+  <UIRethemedGizmos_Theme.colors.13.description>Бары на команда статусе, которые игра заполняет в просто серый цвет, например, энергия щита. Бары с собственным цветом, как и псифокус, сохраняют его.</UIRethemedGizmos_Theme.colors.13.description>
+  <UIRethemedGizmos_Theme.colors.13.group>Индикаторы состояния</UIRethemedGizmos_Theme.colors.13.group>
+  <UIRethemedGizmos_Theme.colors.13.label>бар</UIRethemedGizmos_Theme.colors.13.label>
+  <UIRethemedGizmos_Theme.colors.14.description>Свечение, поднимающееся над тепловой панелью.</UIRethemedGizmos_Theme.colors.14.description>
+  <UIRethemedGizmos_Theme.colors.14.group>Индикаторы состояния</UIRethemedGizmos_Theme.colors.14.group>
+  <UIRethemedGizmos_Theme.colors.14.label>теплота светится</UIRethemedGizmos_Theme.colors.14.label>
+  <UIRethemedGizmos_Theme.colors.15.description>- Обстрелы на башне с боеприпасами, латунь, как только придет.</UIRethemedGizmos_Theme.colors.15.description>
+  <UIRethemedGizmos_Theme.colors.15.group>Индикаторы состояния</UIRethemedGizmos_Theme.colors.15.group>
+  <UIRethemedGizmos_Theme.colors.15.label>патроны</UIRethemedGizmos_Theme.colors.15.label>
+  <UIRethemedGizmos_Theme.colors.16.description>Карта папки в строке игры, пока папке не будет предоставлен собственный цвет.</UIRethemedGizmos_Theme.colors.16.description>
+  <UIRethemedGizmos_Theme.colors.16.group>Пальцы</UIRethemedGizmos_Theme.colors.16.group>
+  <UIRethemedGizmos_Theme.colors.16.label>папка</UIRethemedGizmos_Theme.colors.16.label>
+  <UIRethemedGizmos_Theme.colors.17.description>На чем стоят командасы открытой папки, когда каждый лоток одного цвета, его непрозрачность в настройках мода.</UIRethemedGizmos_Theme.colors.17.description>
+  <UIRethemedGizmos_Theme.colors.17.group>Пальцы</UIRethemedGizmos_Theme.colors.17.group>
+  <UIRethemedGizmos_Theme.colors.17.label>поднос</UIRethemedGizmos_Theme.colors.17.label>
+  <UIRethemedGizmos_Theme.colors.18.description>Карта кластера, пока кластеру не будет предоставлен собственный цвет.</UIRethemedGizmos_Theme.colors.18.description>
+  <UIRethemedGizmos_Theme.colors.18.group>Пальцы</UIRethemedGizmos_Theme.colors.18.group>
+  <UIRethemedGizmos_Theme.colors.18.label>кластер</UIRethemedGizmos_Theme.colors.18.label>
+  <UIRethemedGizmos_Theme.colors.19.description>Линия, заполняющая команда, удерживается секунду, чтобы начать режим редактирования.</UIRethemedGizmos_Theme.colors.19.description>
+  <UIRethemedGizmos_Theme.colors.19.group>Режим редактирования</UIRethemedGizmos_Theme.colors.19.group>
+  <UIRethemedGizmos_Theme.colors.19.label>держать</UIRethemedGizmos_Theme.colors.19.label>
+  <UIRethemedGizmos_Theme.colors.2.description>На чем стоит команда способности, например, на псикасте.</UIRethemedGizmos_Theme.colors.2.description>
+  <UIRethemedGizmos_Theme.colors.2.group>Способности</UIRethemedGizmos_Theme.colors.2.group>
+  <UIRethemedGizmos_Theme.colors.2.label>фон</UIRethemedGizmos_Theme.colors.2.label>
+  <UIRethemedGizmos_Theme.colors.3.description>Линия вокруг команда способности.</UIRethemedGizmos_Theme.colors.3.description>
+  <UIRethemedGizmos_Theme.colors.3.group>Способности</UIRethemedGizmos_Theme.colors.3.group>
+  <UIRethemedGizmos_Theme.colors.3.label>контур</UIRethemedGizmos_Theme.colors.3.label>
+  <UIRethemedGizmos_Theme.colors.4.description>Свет вокруг команда способности, когда она отливается или направляется, и метки, говорящие о щелчке ctrl, отбрасывают его со всеми.</UIRethemedGizmos_Theme.colors.4.description>
+  <UIRethemedGizmos_Theme.colors.4.group>Способности</UIRethemedGizmos_Theme.colors.4.group>
+  <UIRethemedGizmos_Theme.colors.4.label>литье</UIRethemedGizmos_Theme.colors.4.label>
+  <UIRethemedGizmos_Theme.colors.5.description>Линия, заполняющая команда способности, пока она остывает.</UIRethemedGizmos_Theme.colors.5.description>
+  <UIRethemedGizmos_Theme.colors.5.group>Способности</UIRethemedGizmos_Theme.colors.5.group>
+  <UIRethemedGizmos_Theme.colors.5.label>перезарядка</UIRethemedGizmos_Theme.colors.5.label>
+  <UIRethemedGizmos_Theme.colors.6.description>Псифокус кастера, на его баре и в линии внутри команда псикаста.</UIRethemedGizmos_Theme.colors.6.description>
+  <UIRethemedGizmos_Theme.colors.6.group>Пси-способности</UIRethemedGizmos_Theme.colors.6.group>
+  <UIRethemedGizmos_Theme.colors.6.label>фокус</UIRethemedGizmos_Theme.colors.6.label>
+  <UIRethemedGizmos_Theme.colors.7.description>Доля psyfocus, которую будет использовать psycast, и его стоимость.</UIRethemedGizmos_Theme.colors.7.description>
+  <UIRethemedGizmos_Theme.colors.7.group>Пси-способности</UIRethemedGizmos_Theme.colors.7.group>
+  <UIRethemedGizmos_Theme.colors.7.label>стоимость</UIRethemedGizmos_Theme.colors.7.label>
+  <UIRethemedGizmos_Theme.colors.8.description>Тепло, которое добавлял псикаст, на теплоотводе и пламя на его этикетке.</UIRethemedGizmos_Theme.colors.8.description>
+  <UIRethemedGizmos_Theme.colors.8.group>Пси-способности</UIRethemedGizmos_Theme.colors.8.group>
+  <UIRethemedGizmos_Theme.colors.8.label>тепло</UIRethemedGizmos_Theme.colors.8.label>
+  <UIRethemedGizmos_Theme.colors.9.description>Недостаточное количество псифокуса или слишком много тепла.</UIRethemedGizmos_Theme.colors.9.description>
+  <UIRethemedGizmos_Theme.colors.9.group>Пси-способности</UIRethemedGizmos_Theme.colors.9.group>
+  <UIRethemedGizmos_Theme.colors.9.label>короткий</UIRethemedGizmos_Theme.colors.9.label>
+  <UIRethemedGizmos_Theme.description>Командас: кнопки команд вдоль нижней части экрана для всего, что выбрано. Их фон и контур, а также способность.</UIRethemedGizmos_Theme.description>
+  <UIRethemedGizmos_Theme.label>командас</UIRethemedGizmos_Theme.label>
+</LanguageData>

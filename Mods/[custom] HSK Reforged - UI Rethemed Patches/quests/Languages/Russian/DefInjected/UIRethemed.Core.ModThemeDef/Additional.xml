@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedQuests_Theme.colors.0.description>Квест, ожидающий, когда вы его примете: его слот и план в списке, его полоса в деталях и предложение его временной шкалы.</UIRethemedQuests_Theme.colors.0.description>
+  <UIRethemedQuests_Theme.colors.0.group>Этапы</UIRethemedQuests_Theme.colors.0.group>
+  <UIRethemedQuests_Theme.colors.0.label>в предложении</UIRethemedQuests_Theme.colors.0.label>
+  <UIRethemedQuests_Theme.colors.1.description>Квест, который вы приняли, все еще продолжается: его слот и контур в списке и его группа в деталях.</UIRethemedQuests_Theme.colors.1.description>
+  <UIRethemedQuests_Theme.colors.1.group>Этапы</UIRethemedQuests_Theme.colors.1.group>
+  <UIRethemedQuests_Theme.colors.1.label>продвигающийся</UIRethemedQuests_Theme.colors.1.label>
+  <UIRethemedQuests_Theme.colors.2.description>Квест, который закончился успехом: его слот, его счет на титульном баре и его группе в деталях.</UIRethemedQuests_Theme.colors.2.description>
+  <UIRethemedQuests_Theme.colors.2.group>Этапы</UIRethemedQuests_Theme.colors.2.group>
+  <UIRethemedQuests_Theme.colors.2.label>успех</UIRethemedQuests_Theme.colors.2.label>
+  <UIRethemedQuests_Theme.colors.3.description>Квест, который закончился неудачей: его слот, его счет на титульном баре и его группе в деталях.</UIRethemedQuests_Theme.colors.3.description>
+  <UIRethemedQuests_Theme.colors.3.group>Этапы</UIRethemedQuests_Theme.colors.3.group>
+  <UIRethemedQuests_Theme.colors.3.label>неудачный</UIRethemedQuests_Theme.colors.3.label>
+  <UIRethemedQuests_Theme.colors.4.description>Предложение, которое закончилось раньше, чем кто-либо принял его: его слот, его счет на титульном столе и его группе в деталях.</UIRethemedQuests_Theme.colors.4.description>
+  <UIRethemedQuests_Theme.colors.4.group>Этапы</UIRethemedQuests_Theme.colors.4.group>
+  <UIRethemedQuests_Theme.colors.4.label>предложение истекло</UIRethemedQuests_Theme.colors.4.label>
+  <UIRethemedQuests_Theme.colors.5.description>Слова и иконки квеста на предложение.</UIRethemedQuests_Theme.colors.5.description>
+  <UIRethemedQuests_Theme.colors.5.group>Сценический текст</UIRethemedQuests_Theme.colors.5.group>
+  <UIRethemedQuests_Theme.colors.5.label>в предложении</UIRethemedQuests_Theme.colors.5.label>
+  <UIRethemedQuests_Theme.colors.6.description>Слова и иконки квеста, который идет полным ходом.</UIRethemedQuests_Theme.colors.6.description>
+  <UIRethemedQuests_Theme.colors.6.group>Сценический текст</UIRethemedQuests_Theme.colors.6.group>
+  <UIRethemedQuests_Theme.colors.6.label>продвигающийся</UIRethemedQuests_Theme.colors.6.label>
+  <UIRethemedQuests_Theme.colors.7.description>Слова и иконы квеста, который удался.</UIRethemedQuests_Theme.colors.7.description>
+  <UIRethemedQuests_Theme.colors.7.group>Сценический текст</UIRethemedQuests_Theme.colors.7.group>
+  <UIRethemedQuests_Theme.colors.7.label>успех</UIRethemedQuests_Theme.colors.7.label>
+  <UIRethemedQuests_Theme.colors.8.description>Слова и иконки квеста, который провалился.</UIRethemedQuests_Theme.colors.8.description>
+  <UIRethemedQuests_Theme.colors.8.group>Сценический текст</UIRethemedQuests_Theme.colors.8.group>
+  <UIRethemedQuests_Theme.colors.8.label>неудачный</UIRethemedQuests_Theme.colors.8.label>
+  <UIRethemedQuests_Theme.colors.9.description>Слова и иконки предложения, которое закончилось.</UIRethemedQuests_Theme.colors.9.description>
+  <UIRethemedQuests_Theme.colors.9.group>Сценический текст</UIRethemedQuests_Theme.colors.9.group>
+  <UIRethemedQuests_Theme.colors.9.label>предложение истекло</UIRethemedQuests_Theme.colors.9.label>
+  <UIRethemedQuests_Theme.description>Вкладка Задания и предпочтения вознаграждения: их титульные полосы, панели, список и детали, а также цвета, где стоит квест.</UIRethemedQuests_Theme.description>
+  <UIRethemedQuests_Theme.label>квесты</UIRethemedQuests_Theme.label>
+  <UIRethemedQuests_Theme.patterns.0.description>Табличка Задания и титульные планки предпочтений вознаграждения.</UIRethemedQuests_Theme.patterns.0.description>
+  <UIRethemedQuests_Theme.patterns.0.group>Узоры</UIRethemedQuests_Theme.patterns.0.group>
+  <UIRethemedQuests_Theme.patterns.0.label>Название бара</UIRethemedQuests_Theme.patterns.0.label>
+  <UIRethemedQuests_Theme.patterns.1.description>Группа в верхней части деталей, и карты, говорящие, что стоит на пути принятия квеста и что благотворительность он делает.</UIRethemedQuests_Theme.patterns.1.description>
+  <UIRethemedQuests_Theme.patterns.1.group>Узоры</UIRethemedQuests_Theme.patterns.1.group>
+  <UIRethemedQuests_Theme.patterns.1.label>Подробности</UIRethemedQuests_Theme.patterns.1.label>
+</LanguageData>

@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedSchedule_ActivitiesNone>Все действия скрыты, некоторые показывают в настройках.</UIRethemedSchedule_ActivitiesNone>
+  <UIRethemedSchedule_ActivitiesShown>{0} {1} показанный</UIRethemedSchedule_ActivitiesShown>
+  <UIRethemedSchedule_AllowedArea>Разрешенная зона</UIRethemedSchedule_AllowedArea>
+  <UIRethemedSchedule_AreaFor>Разрешенная площадь для {0}</UIRethemedSchedule_AreaFor>
+  <UIRethemedSchedule_AreaTip>Нажмите, чтобы выбрать другой, перетащите ряды, чтобы дать им этот.</UIRethemedSchedule_AreaTip>
+  <UIRethemedSchedule_BatchAreaTip>Нажмите, чтобы выбрать одну область для всех.</UIRethemedSchedule_BatchAreaTip>
+  <UIRethemedSchedule_BatchFoldedTip>Нажмите, чтобы открыть строку, которая устанавливает час или область для всех выбранных.</UIRethemedSchedule_BatchFoldedTip>
+  <UIRethemedSchedule_BatchNonePicked>Колонисты, которые меняют их вместе</UIRethemedSchedule_BatchNonePicked>
+  <UIRethemedSchedule_BatchOffTip>Нажмите, чтобы дать каждому ряду флажок и поместите пакет изменений в список, чтобы изменить многих колонистов вместе.</UIRethemedSchedule_BatchOffTip>
+  <UIRethemedSchedule_BatchOnTip>В каждой строке есть флажок для выбора, и пакет изменяется под списком, изменяет выбранные вместе.</UIRethemedSchedule_BatchOnTip>
+  <UIRethemedSchedule_BatchOpenTip>Нажмите, чтобы сложить ряд. Кнопки все еще меняют выбранные.</UIRethemedSchedule_BatchOpenTip>
+  <UIRethemedSchedule_BatchPicked>{0} выбранный</UIRethemedSchedule_BatchPicked>
+  <UIRethemedSchedule_BatchRow>Для всех {0}</UIRethemedSchedule_BatchRow>
+  <UIRethemedSchedule_BatchRowTip>Нарисуйте час здесь, как у колониста, и он будет установлен для всех выбранных.</UIRethemedSchedule_BatchRowTip>
+  <UIRethemedSchedule_BulkPasteTip>Применить к выбранным расписание персонажа {0}.</UIRethemedSchedule_BulkPasteTip>
+  <UIRethemedSchedule_BulkTemplate>Шаблон</UIRethemedSchedule_BulkTemplate>
+  <UIRethemedSchedule_BulkTemplateTip>Дайте избранным день шаблона.</UIRethemedSchedule_BulkTemplateTip>
+  <UIRethemedSchedule_CancelTip>Закрыть, ничего не держа.</UIRethemedSchedule_CancelTip>
+  <UIRethemedSchedule_ClearPicked>Четкая выборка</UIRethemedSchedule_ClearPicked>
+  <UIRethemedSchedule_ClearPickedTip>Никого не выбирай.</UIRethemedSchedule_ClearPickedTip>
+  <UIRethemedSchedule_ConditionLeft>{0}: {1} слева</UIRethemedSchedule_ConditionLeft>
+  <UIRethemedSchedule_ConditionOn>{0}</UIRethemedSchedule_ConditionOn>
+  <UIRethemedSchedule_ConfirmPaste>Скопировать расписание от {0} для {1}? Текущие расписания будут заменены. Действие можно отменить.</UIRethemedSchedule_ConfirmPaste>
+  <UIRethemedSchedule_ConfirmTemplate>Дайте шаблон {1} {0} Их расписания заменяются. Ундо возвращает их.</UIRethemedSchedule_ConfirmTemplate>
+  <UIRethemedSchedule_Copy>Копии {0} расписания</UIRethemedSchedule_Copy>
+  <UIRethemedSchedule_CopyButton>Расписание копий</UIRethemedSchedule_CopyButton>
+  <UIRethemedSchedule_CopyButtonTip>Скопировать настройки персонажа {0} для других.</UIRethemedSchedule_CopyButtonTip>
+  <UIRethemedSchedule_CopyFrom>День копирования {0}</UIRethemedSchedule_CopyFrom>
+  <UIRethemedSchedule_CopyFromTip>Возьмите расписание {0}, как сейчас для этого шаблона дня.</UIRethemedSchedule_CopyFromTip>
+  <UIRethemedSchedule_CopyOf>{0} копия</UIRethemedSchedule_CopyOf>
+  <UIRethemedSchedule_DayNightTip>Бар показывает день и ночь до сегодняшнего дня.</UIRethemedSchedule_DayNightTip>
+  <UIRethemedSchedule_DeleteConfirm>Удалить шаблон «{0}» без возможности восстановления? Расписания не изменятся.</UIRethemedSchedule_DeleteConfirm>
+  <UIRethemedSchedule_DeleteTip>Удалите шаблон, никто не меняет расписание.</UIRethemedSchedule_DeleteTip>
+  <UIRethemedSchedule_DuplicateTip>Создайте новый шаблон, который начинается как копия этого.</UIRethemedSchedule_DuplicateTip>
+  <UIRethemedSchedule_Edit>Редактировать</UIRethemedSchedule_Edit>
+  <UIRethemedSchedule_EditTemplateTitle>Изменить шаблон</UIRethemedSchedule_EditTemplateTitle>
+  <UIRethemedSchedule_EditTip>Измените название, икону, цвет и день.</UIRethemedSchedule_EditTip>
+  <UIRethemedSchedule_EditorHint>Выберите занятие, затем нажмите или перетащите часы. Правая кнопка рисует все, что угодно.</UIRethemedSchedule_EditorHint>
+  <UIRethemedSchedule_Empty>Никто не планирует.</UIRethemedSchedule_Empty>
+  <UIRethemedSchedule_GiveTemplate>Дайте шаблон...</UIRethemedSchedule_GiveTemplate>
+  <UIRethemedSchedule_GiveTo>Отдай {0}</UIRethemedSchedule_GiveTo>
+  <UIRethemedSchedule_GiveToNobody>Сначала выберите колонистов.</UIRethemedSchedule_GiveToNobody>
+  <UIRethemedSchedule_GiveToSelected>Подарите тем, кто выбран</UIRethemedSchedule_GiveToSelected>
+  <UIRethemedSchedule_GiveToTip>Дайте {1} день шаблона {0}.</UIRethemedSchedule_GiveToTip>
+  <UIRethemedSchedule_GoTo>Перейти к {0}</UIRethemedSchedule_GoTo>
+  <UIRethemedSchedule_GroupBy>Группа по {0}</UIRethemedSchedule_GroupBy>
+  <UIRethemedSchedule_GroupByMenu>Группа колонистов</UIRethemedSchedule_GroupByMenu>
+  <UIRethemedSchedule_GroupCount>({0})</UIRethemedSchedule_GroupCount>
+  <UIRethemedSchedule_GroupFoldedTip>Нажмите, чтобы открыть группу.</UIRethemedSchedule_GroupFoldedTip>
+  <UIRethemedSchedule_GroupPickedTip>Рисование с {0}. Нажмите, чтобы открыть.</UIRethemedSchedule_GroupPickedTip>
+  <UIRethemedSchedule_GroupUnfoldedTip>Нажмите, чтобы сложить группу.</UIRethemedSchedule_GroupUnfoldedTip>
+  <UIRethemedSchedule_GroupsManyTip>Нажмите, чтобы выбрать, как колонисты сгруппированы.</UIRethemedSchedule_GroupsManyTip>
+  <UIRethemedSchedule_GroupsOffTip>{0}\n\nНажмите на группу списка по ним, каждая группа складывается.</UIRethemedSchedule_GroupsOffTip>
+  <UIRethemedSchedule_GroupsOnTip>{0}\n\nНажмите, чтобы показать всех в одном списке.</UIRethemedSchedule_GroupsOnTip>
+  <UIRethemedSchedule_HelpTip>Каждый клик, ключ и отметка во вкладке, — пояснили в компании.</UIRethemedSchedule_HelpTip>
+  <UIRethemedSchedule_HelpTitle>Помощь в расписании</UIRethemedSchedule_HelpTitle>
+  <UIRethemedSchedule_Help_AreaCell>Разрешенная зона</UIRethemedSchedule_Help_AreaCell>
+  <UIRethemedSchedule_Help_AreaCellDoes>Выберите, куда они могут пойти, потяните ряды, чтобы отдать их каждому.</UIRethemedSchedule_Help_AreaCellDoes>
+  <UIRethemedSchedule_Help_AreaShift>Shift + щелчок по заголовку</UIRethemedSchedule_Help_AreaShift>
+  <UIRethemedSchedule_Help_AreaShiftDoes>Shift + ПКМ - все без ограничений.</UIRethemedSchedule_Help_AreaShiftDoes>
+  <UIRethemedSchedule_Help_BarGroups>Групповой переключатель на панели Колонистов</UIRethemedSchedule_Help_BarGroups>
+  <UIRethemedSchedule_Help_BarGroupsDoes>Группа колонистов группы другого мода, например, сделанные на колонистской барной стойке Колонистского портрета.</UIRethemedSchedule_Help_BarGroupsDoes>
+  <UIRethemedSchedule_Help_BatchArea>Его территория</UIRethemedSchedule_Help_BatchArea>
+  <UIRethemedSchedule_Help_BatchAreaDoes>Всем выбранным предоставляется одна область.</UIRethemedSchedule_Help_BatchAreaDoes>
+  <UIRethemedSchedule_Help_BatchAsk>Вопрос первый</UIRethemedSchedule_Help_BatchAsk>
+  <UIRethemedSchedule_Help_BatchAskDoes>Меняя сразу несколько графиков, сначала спрашивает, а потом отменяет их.</UIRethemedSchedule_Help_BatchAskDoes>
+  <UIRethemedSchedule_Help_BatchButtons>Шаблон и паста</UIRethemedSchedule_Help_BatchButtons>
+  <UIRethemedSchedule_Help_BatchButtonsDoes>Дайте каждому выбранный шаблон или скопированный график.</UIRethemedSchedule_Help_BatchButtonsDoes>
+  <UIRethemedSchedule_Help_BatchClear>Кнопка выбора</UIRethemedSchedule_Help_BatchClear>
+  <UIRethemedSchedule_Help_BatchClearDoes>Никого не выбирает.</UIRethemedSchedule_Help_BatchClearDoes>
+  <UIRethemedSchedule_Help_BatchDash>Тире</UIRethemedSchedule_Help_BatchDash>
+  <UIRethemedSchedule_Help_BatchDashDoes>У выбранных есть различные действия в этот час.</UIRethemedSchedule_Help_BatchDashDoes>
+  <UIRethemedSchedule_Help_BatchFold>Нажмите на его заголовок</UIRethemedSchedule_Help_BatchFold>
+  <UIRethemedSchedule_Help_BatchFoldDoes>Сложите ряд, кнопки все еще работают.</UIRethemedSchedule_Help_BatchFoldDoes>
+  <UIRethemedSchedule_Help_BatchMixedDoes>Их районы различаются.</UIRethemedSchedule_Help_BatchMixedDoes>
+  <UIRethemedSchedule_Help_BatchNoAsk>Сначала не сомневаюсь</UIRethemedSchedule_Help_BatchNoAsk>
+  <UIRethemedSchedule_Help_BatchNoAskDoes>Спросить первым - значит отключиться в настройках.</UIRethemedSchedule_Help_BatchNoAskDoes>
+  <UIRethemedSchedule_Help_BatchPickAllDoes>Поскольку никто не выбран, выбирает всех перечисленных.</UIRethemedSchedule_Help_BatchPickAllDoes>
+  <UIRethemedSchedule_Help_BatchRow>Покрасить свой ряд</UIRethemedSchedule_Help_BatchRow>
+  <UIRethemedSchedule_Help_BatchRowDoes>Установите эти часы для всех выбранных.</UIRethemedSchedule_Help_BatchRowDoes>
+  <UIRethemedSchedule_Help_BatchSwitch>Переключитесь на панель Колонистов</UIRethemedSchedule_Help_BatchSwitch>
+  <UIRethemedSchedule_Help_BatchSwitchDoes>Выключает флажок и пакетные изменения включены или выключены.</UIRethemedSchedule_Help_BatchSwitchDoes>
+  <UIRethemedSchedule_Help_BatchTick>Чекбокс в начале строки</UIRethemedSchedule_Help_BatchTick>
+  <UIRethemedSchedule_Help_BatchTickDoes>Выберите их. Перейдите вниз, чтобы выбрать несколько, или используйте заголовки, чтобы выбрать всех.</UIRethemedSchedule_Help_BatchTickDoes>
+  <UIRethemedSchedule_Help_Blocks>Блоки</UIRethemedSchedule_Help_Blocks>
+  <UIRethemedSchedule_Help_BlocksDoes>Часы одного занятия проходят вместе, названные там, где есть комната.</UIRethemedSchedule_Help_BlocksDoes>
+  <UIRethemedSchedule_Help_ColonistGroup>Нажмите на заголовок группы</UIRethemedSchedule_Help_ColonistGroup>
+  <UIRethemedSchedule_Help_ColonistGroupDoes>Складывает колонистов или открывает их, а чекбокс выбирает всех в нем.</UIRethemedSchedule_Help_ColonistGroupDoes>
+  <UIRethemedSchedule_Help_Controls>Клики и ключи</UIRethemedSchedule_Help_Controls>
+  <UIRethemedSchedule_Help_CopyPaste>Копировать и вставлять кнопки</UIRethemedSchedule_Help_CopyPaste>
+  <UIRethemedSchedule_Help_CopyPasteDoes>Копируйте их расписание или вставьте то, что скопировано на них.</UIRethemedSchedule_Help_CopyPasteDoes>
+  <UIRethemedSchedule_Help_DayNight>Бар в течение нескольких часов</UIRethemedSchedule_Help_DayNight>
+  <UIRethemedSchedule_Help_DayNightDoes>Сегодня ночь, сумерки и день, и что происходит на карте.</UIRethemedSchedule_Help_DayNightDoes>
+  <UIRethemedSchedule_Help_Fold>Стрела на боковой панели</UIRethemedSchedule_Help_Fold>
+  <UIRethemedSchedule_Help_FoldDoes>Сложите его на полоску, нажмите на полоску, чтобы открыть.</UIRethemedSchedule_Help_FoldDoes>
+  <UIRethemedSchedule_Help_GearDoes>Открывает настройки на размер окна.</UIRethemedSchedule_Help_GearDoes>
+  <UIRethemedSchedule_Help_GroupFold>Нажмите на название группы</UIRethemedSchedule_Help_GroupFold>
+  <UIRethemedSchedule_Help_GroupFoldDoes>Сложите или откройте, так и останется.</UIRethemedSchedule_Help_GroupFoldDoes>
+  <UIRethemedSchedule_Help_HeadClick>Нажмите на заголовок</UIRethemedSchedule_Help_HeadClick>
+  <UIRethemedSchedule_Help_HeadClickDoes>Сортирует по ней. Опять поворачивает ее, а в третий раз возвращает привычный порядок.</UIRethemedSchedule_Help_HeadClickDoes>
+  <UIRethemedSchedule_Help_HeadRight>Нажмите правой кнопкой мыши на заголовок</UIRethemedSchedule_Help_HeadRight>
+  <UIRethemedSchedule_Help_HeadRightDoes>Сортирует наоборот.</UIRethemedSchedule_Help_HeadRightDoes>
+  <UIRethemedSchedule_Help_HoursSort>Нажмите на цифры часов</UIRethemedSchedule_Help_HoursSort>
+  <UIRethemedSchedule_Help_HoursSortDoes>Сортировки по часам работы начинаются.</UIRethemedSchedule_Help_HoursSortDoes>
+  <UIRethemedSchedule_Help_Layout>Ваши собственные группы</UIRethemedSchedule_Help_Layout>
+  <UIRethemedSchedule_Help_LayoutDoes>Сделано в настройках мода, где также можно заказать и скрыть действия.</UIRethemedSchedule_Help_LayoutDoes>
+  <UIRethemedSchedule_Help_Lighter>Сверху светлее</UIRethemedSchedule_Help_Lighter>
+  <UIRethemedSchedule_Help_LighterDoes>Выбрано на карте.</UIRethemedSchedule_Help_LighterDoes>
+  <UIRethemedSchedule_Help_Locked>Час, который не рисует</UIRethemedSchedule_Help_Locked>
+  <UIRethemedSchedule_Help_LockedDoes>Другой мод устанавливает его.</UIRethemedSchedule_Help_LockedDoes>
+  <UIRethemedSchedule_Help_ManageAreas>Управление районами</UIRethemedSchedule_Help_ManageAreas>
+  <UIRethemedSchedule_Help_ManageAreasDoes>Делает, переименовывает, перекрашивает и удаляет области.</UIRethemedSchedule_Help_ManageAreasDoes>
+  <UIRethemedSchedule_Help_NameColours>Назовите цвета</UIRethemedSchedule_Help_NameColours>
+  <UIRethemedSchedule_Help_NameColoursDoes>Рабы и мехи в цветах игры. У раненого колониста есть бар здоровья за их именем.</UIRethemedSchedule_Help_NameColoursDoes>
+  <UIRethemedSchedule_Help_Now>Вниз по рядам</UIRethemedSchedule_Help_Now>
+  <UIRethemedSchedule_Help_NowDoes>Время пришло.</UIRethemedSchedule_Help_NowDoes>
+  <UIRethemedSchedule_Help_PageGeneral>Генерал</UIRethemedSchedule_Help_PageGeneral>
+  <UIRethemedSchedule_Help_PagePainting>Живопись</UIRethemedSchedule_Help_PagePainting>
+  <UIRethemedSchedule_Help_PageTemplates>Шаблоны</UIRethemedSchedule_Help_PageTemplates>
+  <UIRethemedSchedule_Help_Paint>Нажмите или перетащите в течение нескольких часов</UIRethemedSchedule_Help_Paint>
+  <UIRethemedSchedule_Help_PaintDoes>Дает им возможность порисовать нескольких колонистов.</UIRethemedSchedule_Help_PaintDoes>
+  <UIRethemedSchedule_Help_PaintRight>Нажмите правой кнопкой мыши или перетащите</UIRethemedSchedule_Help_PaintRight>
+  <UIRethemedSchedule_Help_PaintRightDoes>Дает им что угодно.</UIRethemedSchedule_Help_PaintRightDoes>
+  <UIRethemedSchedule_Help_Panels>Панели</UIRethemedSchedule_Help_Panels>
+  <UIRethemedSchedule_Help_PickActivity>Нажмите на активность</UIRethemedSchedule_Help_PickActivity>
+  <UIRethemedSchedule_Help_PickActivityDoes>Выберите его, чтобы покрасить.</UIRethemedSchedule_Help_PickActivityDoes>
+  <UIRethemedSchedule_Help_Picked>Белый ящик</UIRethemedSchedule_Help_Picked>
+  <UIRethemedSchedule_Help_PickedDoes>Сложенная группа, держащая его, тоже упакована.</UIRethemedSchedule_Help_PickedDoes>
+  <UIRethemedSchedule_Help_PresetCopy>Копия и вставка</UIRethemedSchedule_Help_PresetCopy>
+  <UIRethemedSchedule_Help_PresetCopyDoes>Копия берет предустановленное в использовании. Вставка ставит его над используемым.</UIRethemedSchedule_Help_PresetCopyDoes>
+  <UIRethemedSchedule_Help_PresetManageDoes>Открывает окно, чтобы добавить, переименовать и удалить предустановки.</UIRethemedSchedule_Help_PresetManageDoes>
+  <UIRethemedSchedule_Help_PresetPick>Нажмите предустановленное</UIRethemedSchedule_Help_PresetPick>
+  <UIRethemedSchedule_Help_PresetPickDoes>Сохраняет то, что есть у каждого, до того, что используется, а затем загружает то, что вы выбираете.</UIRethemedSchedule_Help_PresetPickDoes>
+  <UIRethemedSchedule_Help_Presets>Предустановки</UIRethemedSchedule_Help_Presets>
+  <UIRethemedSchedule_Help_Preview>Площадь под мышкой</UIRethemedSchedule_Help_Preview>
+  <UIRethemedSchedule_Help_PreviewDoes>Какой клик даст этот час.</UIRethemedSchedule_Help_PreviewDoes>
+  <UIRethemedSchedule_Help_RowClick>Нажмите имя</UIRethemedSchedule_Help_RowClick>
+  <UIRethemedSchedule_Help_RowClickDoes>Выберите только их. Нажатие на выбранный очищает выбор.</UIRethemedSchedule_Help_RowClickDoes>
+  <UIRethemedSchedule_Help_RowCtrl>Ctrl + клик</UIRethemedSchedule_Help_RowCtrl>
+  <UIRethemedSchedule_Help_RowCtrlDoes>Добавляет их в выбор или вынимает.</UIRethemedSchedule_Help_RowCtrlDoes>
+  <UIRethemedSchedule_Help_RowDouble>Двойной щелчок</UIRethemedSchedule_Help_RowDouble>
+  <UIRethemedSchedule_Help_RowDoubleDoes>Идет к ним по карте.</UIRethemedSchedule_Help_RowDoubleDoes>
+  <UIRethemedSchedule_Help_RowDrag>Проверь имена</UIRethemedSchedule_Help_RowDrag>
+  <UIRethemedSchedule_Help_RowDragDoes>Выберите всех, кого вы пропустите. Держите Ctrl, чтобы добавить их в выбор.</UIRethemedSchedule_Help_RowDragDoes>
+  <UIRethemedSchedule_Help_RowRight>Нажмите правой кнопкой мыши имя</UIRethemedSchedule_Help_RowRight>
+  <UIRethemedSchedule_Help_RowRightDoes>Открывает меню: дает шаблон, делает из него один из своего дня, копирует или вставляет.</UIRethemedSchedule_Help_RowRightDoes>
+  <UIRethemedSchedule_Help_RowShift>Переключение + клик</UIRethemedSchedule_Help_RowShift>
+  <UIRethemedSchedule_Help_RowShiftDoes>Выберите всех из последнего, на который вы нажали.</UIRethemedSchedule_Help_RowShiftDoes>
+  <UIRethemedSchedule_Help_Sorting>Сортировка</UIRethemedSchedule_Help_Sorting>
+  <UIRethemedSchedule_Help_TemplateCard>Нажмите на карту</UIRethemedSchedule_Help_TemplateCard>
+  <UIRethemedSchedule_Help_TemplateCardDoes>Открой его в окне, нажми еще раз, чтобы закрыть.</UIRethemedSchedule_Help_TemplateCardDoes>
+  <UIRethemedSchedule_Help_TemplateCount>Номер на карточке</UIRethemedSchedule_Help_TemplateCount>
+  <UIRethemedSchedule_Help_TemplateCountDoes>Сколько колонистов на нем.</UIRethemedSchedule_Help_TemplateCountDoes>
+  <UIRethemedSchedule_Help_TemplateDelete>Удалить или перезагрузить</UIRethemedSchedule_Help_TemplateDelete>
+  <UIRethemedSchedule_Help_TemplateDeleteDoes>Удалите один из ваших или поместите тот, который пришел с модом, как он пришел.</UIRethemedSchedule_Help_TemplateDeleteDoes>
+  <UIRethemedSchedule_Help_TemplateEdit>Редактировать, копировать и прятать</UIRethemedSchedule_Help_TemplateEdit>
+  <UIRethemedSchedule_Help_TemplateEditDoes>Измените его, начните новый или оставьте его в меню.</UIRethemedSchedule_Help_TemplateEditDoes>
+  <UIRethemedSchedule_Help_TemplateEditor>В редакторе</UIRethemedSchedule_Help_TemplateEditor>
+  <UIRethemedSchedule_Help_TemplateEditorDoes>Выберите активность, затем нажмите или перетащите часы.</UIRethemedSchedule_Help_TemplateEditorDoes>
+  <UIRethemedSchedule_Help_TemplateFromDay>Нажмите правой кнопкой мыши имя</UIRethemedSchedule_Help_TemplateFromDay>
+  <UIRethemedSchedule_Help_TemplateFromDayDoes>И в этот день они делают свой рай.</UIRethemedSchedule_Help_TemplateFromDayDoes>
+  <UIRethemedSchedule_Help_TemplateGive>Дай</UIRethemedSchedule_Help_TemplateGive>
+  <UIRethemedSchedule_Help_TemplateGiveDoes>Отдает свой день всем избранным.</UIRethemedSchedule_Help_TemplateGiveDoes>
+  <UIRethemedSchedule_Help_TemplateMark>Марк по имени</UIRethemedSchedule_Help_TemplateMark>
+  <UIRethemedSchedule_Help_TemplateMarkDoes>Их день - это храм.</UIRethemedSchedule_Help_TemplateMarkDoes>
+  <UIRethemedSchedule_Help_TemplateNew>Плюс на панели</UIRethemedSchedule_Help_TemplateNew>
+  <UIRethemedSchedule_Help_TemplateNewDoes>Создайте свой собственный шаблон.</UIRethemedSchedule_Help_TemplateNewDoes>
+  <UIRethemedSchedule_Help_TemplateStrip>Стриптиз на карточке</UIRethemedSchedule_Help_TemplateStrip>
+  <UIRethemedSchedule_Help_TemplateStripDoes>День его.</UIRethemedSchedule_Help_TemplateStripDoes>
+  <UIRethemedSchedule_Help_Undo>Ctrl + Z</UIRethemedSchedule_Help_Undo>
+  <UIRethemedSchedule_Help_UndoDoes>Отменит последнюю смену, так же как и кнопку отмены колониста.</UIRethemedSchedule_Help_UndoDoes>
+  <UIRethemedSchedule_HideTemplate>Прятаться</UIRethemedSchedule_HideTemplate>
+  <UIRethemedSchedule_HideTemplateTip>Оставьте это в меню, которое дает шаблон. Он остается в этом списке.</UIRethemedSchedule_HideTemplateTip>
+  <UIRethemedSchedule_Hours>Часы</UIRethemedSchedule_Hours>
+  <UIRethemedSchedule_HoursMany>{0} ч</UIRethemedSchedule_HoursMany>
+  <UIRethemedSchedule_HoursOne>1 час</UIRethemedSchedule_HoursOne>
+  <UIRethemedSchedule_Layout_ChooseGroup>Группа</UIRethemedSchedule_Layout_ChooseGroup>
+  <UIRethemedSchedule_Layout_ChooseGroupTip>Поместите его в группу или из одной.</UIRethemedSchedule_Layout_ChooseGroupTip>
+  <UIRethemedSchedule_Layout_ColourTip>Цвет группы на вкладке.</UIRethemedSchedule_Layout_ColourTip>
+  <UIRethemedSchedule_Layout_DeleteGroup>Исключить группу</UIRethemedSchedule_Layout_DeleteGroup>
+  <UIRethemedSchedule_Layout_DeleteGroupConfirm>Удалить группу {0}? Ее деятельность остается вне какой-либо группы.</UIRethemedSchedule_Layout_DeleteGroupConfirm>
+  <UIRethemedSchedule_Layout_DeleteGroupTip>Его деятельность остается вне какой-либо группы.</UIRethemedSchedule_Layout_DeleteGroupTip>
+  <UIRethemedSchedule_Layout_Drag>Драка</UIRethemedSchedule_Layout_Drag>
+  <UIRethemedSchedule_Layout_DragTip>Перетащите его или в группу.</UIRethemedSchedule_Layout_DragTip>
+  <UIRethemedSchedule_Layout_GroupByMod>Группа по модулю</UIRethemedSchedule_Layout_GroupByMod>
+  <UIRethemedSchedule_Layout_GroupByModConfirm>Группируйте каждое действие по моду? Ваши собственные группы и порядок будут потеряны.</UIRethemedSchedule_Layout_GroupByModConfirm>
+  <UIRethemedSchedule_Layout_GroupByModTip>Помещает действия игры в одну группу, а каждый мод в свою собственную группу.</UIRethemedSchedule_Layout_GroupByModTip>
+  <UIRethemedSchedule_Layout_GroupEmpty>Здесь проводятся мероприятия.</UIRethemedSchedule_Layout_GroupEmpty>
+  <UIRethemedSchedule_Layout_HideGroupTip>Скрывает группу и ее деятельность со вкладки.</UIRethemedSchedule_Layout_HideGroupTip>
+  <UIRethemedSchedule_Layout_HideTip>Скрытой деятельностью не предлагается рисовать.</UIRethemedSchedule_Layout_HideTip>
+  <UIRethemedSchedule_Layout_Hint>Заказывайте их и группируйте, а часы, расписанные скрытым, остаются такими, какие они есть.</UIRethemedSchedule_Layout_Hint>
+  <UIRethemedSchedule_Layout_IconTip>Нажмите, чтобы выбрать другой.</UIRethemedSchedule_Layout_IconTip>
+  <UIRethemedSchedule_Layout_IntoNewGroup>Новая группа...</UIRethemedSchedule_Layout_IntoNewGroup>
+  <UIRethemedSchedule_Layout_MoveDownTip>Ctrl + щелчок — переместить в конец.</UIRethemedSchedule_Layout_MoveDownTip>
+  <UIRethemedSchedule_Layout_MoveUpTip>Ctrl + щелчок — переместить в начало.</UIRethemedSchedule_Layout_MoveUpTip>
+  <UIRethemedSchedule_Layout_NewGroupTip>Добавляет группу в конце, чтобы включить действия.</UIRethemedSchedule_Layout_NewGroupTip>
+  <UIRethemedSchedule_Layout_NoGroup>Нет группы</UIRethemedSchedule_Layout_NoGroup>
+  <UIRethemedSchedule_Layout_Reset>Сброс макета</UIRethemedSchedule_Layout_Reset>
+  <UIRethemedSchedule_Layout_ResetConfirm>Сбросьте план действий? Ваши группы, порядок и скрытые действия будут потеряны.</UIRethemedSchedule_Layout_ResetConfirm>
+  <UIRethemedSchedule_Layout_ResetNothing>Планировка уже есть в игре.</UIRethemedSchedule_Layout_ResetNothing>
+  <UIRethemedSchedule_Layout_ResetTip>Помещает действия обратно в порядок игры, без групп и не скрытых.</UIRethemedSchedule_Layout_ResetTip>
+  <UIRethemedSchedule_Layout_ThemeColour>Тематический цвет</UIRethemedSchedule_Layout_ThemeColour>
+  <UIRethemedSchedule_Layout_ThemeColourTip>Вернемся к зеленой теме.</UIRethemedSchedule_Layout_ThemeColourTip>
+  <UIRethemedSchedule_Locked>Еще один мод устанавливает этот час.</UIRethemedSchedule_Locked>
+  <UIRethemedSchedule_MakeTemplate>Создать шаблон по расписанию персонажа {0}…</UIRethemedSchedule_MakeTemplate>
+  <UIRethemedSchedule_ManageAreasTip>Создавайте, переименовывайте, перекрашивайте и удаляйте области, в которых могут содержаться колонисты.</UIRethemedSchedule_ManageAreasTip>
+  <UIRethemedSchedule_ModName>UI Rethemed — Распорядок</UIRethemedSchedule_ModName>
+  <UIRethemedSchedule_NewTemplate>Новый шаблон...</UIRethemedSchedule_NewTemplate>
+  <UIRethemedSchedule_NewTemplateName>Новый шаблон</UIRethemedSchedule_NewTemplateName>
+  <UIRethemedSchedule_NewTemplateTip>Сделайте свой собственный шаблон: целый день, чтобы дать колонистам по щелчку.</UIRethemedSchedule_NewTemplateTip>
+  <UIRethemedSchedule_NewTemplateTitle>Новый шаблон</UIRethemedSchedule_NewTemplateTitle>
+  <UIRethemedSchedule_NoGroup>Нет группы</UIRethemedSchedule_NoGroup>
+  <UIRethemedSchedule_NoGroups>Нет групп</UIRethemedSchedule_NoGroups>
+  <UIRethemedSchedule_NoTemplates>Пока никаких шаблонов, сделай один с плюсом выше.</UIRethemedSchedule_NoTemplates>
+  <UIRethemedSchedule_NoTemplatesShown>Каждый шаблон скрыт. Покажите один из панели шаблонов.</UIRethemedSchedule_NoTemplatesShown>
+  <UIRethemedSchedule_OnTemplateTip>День {0} - это день этого шаблона.</UIRethemedSchedule_OnTemplateTip>
+  <UIRethemedSchedule_OpenSettingsTip>Откройте настройки на размер окна.</UIRethemedSchedule_OpenSettingsTip>
+  <UIRethemedSchedule_PaintingRightNote>ПКМ назначает «{0}».</UIRethemedSchedule_PaintingRightNote>
+  <UIRethemedSchedule_PaintingWith>Живопись с</UIRethemedSchedule_PaintingWith>
+  <UIRethemedSchedule_PaintingWithNote>Нажмите или проведите по часам, чтобы назначить «{0}».</UIRethemedSchedule_PaintingWithNote>
+  <UIRethemedSchedule_PaintingWithTip>Рисование с {0}. Нажмите, чтобы открыть мероприятия.</UIRethemedSchedule_PaintingWithTip>
+  <UIRethemedSchedule_Paste>Расписание вставки</UIRethemedSchedule_Paste>
+  <UIRethemedSchedule_PasteButton>Расписание вставки</UIRethemedSchedule_PasteButton>
+  <UIRethemedSchedule_PasteButtonTip>Расписание {0} на {1}.</UIRethemedSchedule_PasteButtonTip>
+  <UIRethemedSchedule_PasteNothing>Сначала копируйте чье-то расписание, с кнопки копирования в строке.</UIRethemedSchedule_PasteNothing>
+  <UIRethemedSchedule_PickAll>Выберите все {0}</UIRethemedSchedule_PickAll>
+  <UIRethemedSchedule_PickAllTick>Выберите всех</UIRethemedSchedule_PickAllTick>
+  <UIRethemedSchedule_PickAllTickTip>Выберите всех перечисленных или никого, если все они есть.</UIRethemedSchedule_PickAllTickTip>
+  <UIRethemedSchedule_PickAllTip>Выберите всех перечисленных, чтобы изменить их все сразу.</UIRethemedSchedule_PickAllTip>
+  <UIRethemedSchedule_PickGroup>Выбрать группу</UIRethemedSchedule_PickGroup>
+  <UIRethemedSchedule_PickGroupTip>Выберите всех в {0}, или никого в нем, если они все.</UIRethemedSchedule_PickGroupTip>
+  <UIRethemedSchedule_PickTick>Выбрать</UIRethemedSchedule_PickTick>
+  <UIRethemedSchedule_PickTickTip>Выберите изменить с другими выбранными, в пакете изменения под списком. Shift + щелчок выбирает пробежку; перетащите вниз флажок, чтобы выбрать много.</UIRethemedSchedule_PickTickTip>
+  <UIRethemedSchedule_PresetCopy>Копировать шаблон</UIRethemedSchedule_PresetCopy>
+  <UIRethemedSchedule_PresetCopyTip>Копии того, что используется.</UIRethemedSchedule_PresetCopyTip>
+  <UIRethemedSchedule_PresetManage>Управление предустановками</UIRethemedSchedule_PresetManage>
+  <UIRethemedSchedule_PresetManageTip>Открывает окно, чтобы добавить, переименовать и удалить их.</UIRethemedSchedule_PresetManageTip>
+  <UIRethemedSchedule_PresetPaste>Вставить предустановленное</UIRethemedSchedule_PresetPaste>
+  <UIRethemedSchedule_PresetPasteNoneTip>Пока ничего не скопировано.</UIRethemedSchedule_PresetPasteNoneTip>
+  <UIRethemedSchedule_PresetPasteTip>Вставляет скопированный один поверх используемого.</UIRethemedSchedule_PresetPasteTip>
+  <UIRethemedSchedule_PresetTip>Сохраняет то, что есть у каждого, до того, что используется, а затем загружает то, что вы выбираете.</UIRethemedSchedule_PresetTip>
+  <UIRethemedSchedule_ResetConfirm>Восстановить исходный шаблон «{0}»? Изменения будут потеряны.</UIRethemedSchedule_ResetConfirm>
+  <UIRethemedSchedule_ResetTemplateNoneTip>Всё как есть: нечего ставить.</UIRethemedSchedule_ResetTemplateNoneTip>
+  <UIRethemedSchedule_ResetTemplateTip>Верни его, как только оно придет.</UIRethemedSchedule_ResetTemplateTip>
+  <UIRethemedSchedule_RowPickedTip>Нажмите, чтобы очистить выбор: Ctrl отбрасывает только этот, Shift добавляет забег. Двойной клик, чтобы перейти к ним, правый клик для большего.</UIRethemedSchedule_RowPickedTip>
+  <UIRethemedSchedule_RowTip>Нажмите, чтобы выбрать только их: Ctrl добавляет или бросает один, Shift добавляет забег. Двойной щелчок, чтобы перейти к ним, ПКМ для большего.</UIRethemedSchedule_RowTip>
+  <UIRethemedSchedule_SaveNoName>Сначала назовите имя.</UIRethemedSchedule_SaveNoName>
+  <UIRethemedSchedule_SaveTip>Сохрани этот шаблон, никто не изменит расписание, пока ты не отдашь его им.</UIRethemedSchedule_SaveTip>
+  <UIRethemedSchedule_Settings_ActivitiesOnTop>Над колонистами</UIRethemedSchedule_Settings_ActivitiesOnTop>
+  <UIRethemedSchedule_Settings_ActivitiesOnTopTip>Показывает действия подряд над колонистами, как и вкладка игры. Вне игры они находятся в панели слева от вкладки.</UIRethemedSchedule_Settings_ActivitiesOnTopTip>
+  <UIRethemedSchedule_Settings_BatchChangesTip>Чек-бокс для выбора каждого колониста в своем ряду, и пакет меняет раздел под списком, чтобы изменить выбранные сразу: строка, которая устанавливает час или область для всех из них, и кнопки, чтобы дать им шаблон или скопированный график.\n\nВыключены, оба идут и стол - это просто ряды колонистов.</UIRethemedSchedule_Settings_BatchChangesTip>
+  <UIRethemedSchedule_Settings_BlockLabels>Имена в блоках</UIRethemedSchedule_Settings_BlockLabels>
+  <UIRethemedSchedule_Settings_BlockLabelsTip>Достаточно широкий блок показывает название его деятельности.</UIRethemedSchedule_Settings_BlockLabelsTip>
+  <UIRethemedSchedule_Settings_Conditions>Что происходит на карте</UIRethemedSchedule_Settings_Conditions>
+  <UIRethemedSchedule_Settings_ConditionsTip>Затмение, солнечная вспышка, токсичные осадки, вулканическая зима или сияние показывают на баре в течение нескольких часов.</UIRethemedSchedule_Settings_ConditionsTip>
+  <UIRethemedSchedule_Settings_ConfirmBulk>Задайте вопрос перед изменением нескольких графиков</UIRethemedSchedule_Settings_ConfirmBulk>
+  <UIRethemedSchedule_Settings_ConfirmBulkTip>Давая шаблон или вставляя расписание для более чем одного колониста, спрашивает первым.</UIRethemedSchedule_Settings_ConfirmBulkTip>
+  <UIRethemedSchedule_Settings_DayNightBar>Дневной и ночной бар</UIRethemedSchedule_Settings_DayNightBar>
+  <UIRethemedSchedule_Settings_DayNightBarTip>Бар по часам, показывающий ночь, сумерки и день до сегодняшнего дня, где находится карта и время года.</UIRethemedSchedule_Settings_DayNightBarTip>
+  <UIRethemedSchedule_Settings_FitToColonists>Только такой рост, какой нужен колонистам.</UIRethemedSchedule_Settings_FitToColonists>
+  <UIRethemedSchedule_Settings_FitToColonistsTip>Окно только такое высокое, как нужно всем, как в игре, растет из нижней планки, когда колонисты присоединяются. Высота выше - это самое большее, на что она растет.</UIRethemedSchedule_Settings_FitToColonistsTip>
+  <UIRethemedSchedule_Settings_GroupByTip>{0}\n\nУ каждой группы поселенцев появится заголовок с названием, значком и цветом. Нажмите на него, чтобы свернуть группу. Та же настройка есть рядом с массовыми изменениями на панели поселенцев. Доступно при включённом моде.</UIRethemedSchedule_Settings_GroupByTip>
+  <UIRethemedSchedule_Settings_HourMarks>Часовые отметки на блоках</UIRethemedSchedule_Settings_HourMarks>
+  <UIRethemedSchedule_Settings_HourMarksTip>Небольшой отметка в каждый час внутри блока, поэтому его часы можно подсчитать.</UIRethemedSchedule_Settings_HourMarksTip>
+  <UIRethemedSchedule_Settings_Hours>Часы</UIRethemedSchedule_Settings_Hours>
+  <UIRethemedSchedule_Settings_Look>Смотри.</UIRethemedSchedule_Settings_Look>
+  <UIRethemedSchedule_Settings_MergeBlocks>Часы как блоки</UIRethemedSchedule_Settings_MergeBlocks>
+  <UIRethemedSchedule_Settings_MergeBlocksTip>Часы одной и той же активности работают вместе, как один блок. Каждый час - это своя ячейка, как игра их рисует.</UIRethemedSchedule_Settings_MergeBlocksTip>
+  <UIRethemedSchedule_Settings_NowLine>Линия в то время, когда она</UIRethemedSchedule_Settings_NowLine>
+  <UIRethemedSchedule_Settings_NowLineTip>Линия через дневной и ночной бар и вниз каждый колонист часы в то время, до минуты.</UIRethemedSchedule_Settings_NowLineTip>
+  <UIRethemedSchedule_Settings_OtherMods>Другие моды исправляют вкладку расписания игры: {0} Тема остается включенной, поэтому все, что они добавляют, может не отображаться в ней.</UIRethemedSchedule_Settings_OtherMods>
+  <UIRethemedSchedule_Settings_Painting>Живопись</UIRethemedSchedule_Settings_Painting>
+  <UIRethemedSchedule_Settings_Parts>Части</UIRethemedSchedule_Settings_Parts>
+  <UIRethemedSchedule_Settings_PartsSummary>{0} из {1} тема</UIRethemedSchedule_Settings_PartsSummary>
+  <UIRethemedSchedule_Settings_PreviewPaint>Предварительный просмотр под мышкой</UIRethemedSchedule_Settings_PreviewPaint>
+  <UIRethemedSchedule_Settings_PreviewPaintTip>Час под мышкой показывает активность, которую дал бы клик.</UIRethemedSchedule_Settings_PreviewPaintTip>
+  <UIRethemedSchedule_Settings_ResetSize>Размер сброса</UIRethemedSchedule_Settings_ResetSize>
+  <UIRethemedSchedule_Settings_ResetSizeConfirm>Верните ширину и высоту вкладки в таблицу к их обычному размеру?</UIRethemedSchedule_Settings_ResetSizeConfirm>
+  <UIRethemedSchedule_Settings_ResetSizeNothing>Окно имеет уже привычный размер.</UIRethemedSchedule_Settings_ResetSizeNothing>
+  <UIRethemedSchedule_Settings_ResetSizeTip>Верните ширину и высоту окна в их обычный размер.</UIRethemedSchedule_Settings_ResetSizeTip>
+  <UIRethemedSchedule_Settings_RightPaintsAnything>Правая кнопка рисует все</UIRethemedSchedule_Settings_RightPaintsAnything>
+  <UIRethemedSchedule_Settings_RightPaintsAnythingTip>Держите правую кнопку мыши и перетащите часы, чтобы вернуть их на что угодно.</UIRethemedSchedule_Settings_RightPaintsAnythingTip>
+  <UIRethemedSchedule_Settings_ScheduleTabTip>Нарисуйте вкладку Расписание в теме. Выключите, там же будет и собственная вкладка игры.</UIRethemedSchedule_Settings_ScheduleTabTip>
+  <UIRethemedSchedule_Settings_SolidBar>Один сплошной бар</UIRethemedSchedule_Settings_SolidBar>
+  <UIRethemedSchedule_Settings_SolidBarTip>Каждый день - это один бар, округленный только на его концах. Каждый квартал или час - это округленный кусок своего собственного.</UIRethemedSchedule_Settings_SolidBarTip>
+  <UIRethemedSchedule_Settings_SummaryBlocks>блок</UIRethemedSchedule_Settings_SummaryBlocks>
+  <UIRethemedSchedule_Settings_SummaryCells>В камере час</UIRethemedSchedule_Settings_SummaryCells>
+  <UIRethemedSchedule_Settings_Table>Столик</UIRethemedSchedule_Settings_Table>
+  <UIRethemedSchedule_Settings_Templates>Шаблонная панель</UIRethemedSchedule_Settings_Templates>
+  <UIRethemedSchedule_Settings_TemplatesTip>Покажите шаблоны справа от вкладки. Вне, шаблон все еще дается из изменений пакета и меню колониста.</UIRethemedSchedule_Settings_TemplatesTip>
+  <UIRethemedSchedule_Settings_Time>Время суток</UIRethemedSchedule_Settings_Time>
+  <UIRethemedSchedule_Settings_TimeColours>Цвета неба, линии и каждого условия подобраны на вкладке этого мода в настройках темы.</UIRethemedSchedule_Settings_TimeColours>
+  <UIRethemedSchedule_Settings_TimeSummary>{0} {1} показанный</UIRethemedSchedule_Settings_TimeSummary>
+  <UIRethemedSchedule_Settings_WindowFitSummary>{0} × подходит для колонистов</UIRethemedSchedule_Settings_WindowFitSummary>
+  <UIRethemedSchedule_ShowTemplateTip>Предложите его снова в меню, которое дает шаблон.</UIRethemedSchedule_ShowTemplateTip>
+  <UIRethemedSchedule_SortAreaTip>Сортировать по разрешенной площади, снова поворачивать ее кругом, и в третий раз по обычному заказу.</UIRethemedSchedule_SortAreaTip>
+  <UIRethemedSchedule_SortHoursTip>Сортировать по часам начинается работа, снова ее оборачивать, и в третий раз по обычному заказу.</UIRethemedSchedule_SortHoursTip>
+  <UIRethemedSchedule_SortNameTip>Сортировать по имени, опять повернуть его кругом, и в третий раз по обычному порядку.</UIRethemedSchedule_SortNameTip>
+  <UIRethemedSchedule_SortTip>Сортируйте по этому, опять повернуть его кругом, и в третий раз по обычному порядку.</UIRethemedSchedule_SortTip>
+  <UIRethemedSchedule_Source_Game>RimWorld</UIRethemedSchedule_Source_Game>
+  <UIRethemedSchedule_Template>Шаблон</UIRethemedSchedule_Template>
+  <UIRethemedSchedule_TemplateCardTip>Нажмите, чтобы открыть его.</UIRethemedSchedule_TemplateCardTip>
+  <UIRethemedSchedule_TemplateColourTip>Цвет, который носит его карта, и его отметка на ряду колонистов.</UIRethemedSchedule_TemplateColourTip>
+  <UIRethemedSchedule_TemplateDay>День</UIRethemedSchedule_TemplateDay>
+  <UIRethemedSchedule_TemplateDayTip>Его день и часы дают ему каждое действие.</UIRethemedSchedule_TemplateDayTip>
+  <UIRethemedSchedule_TemplateDescriptionHint>Для чего это (необязательно)</UIRethemedSchedule_TemplateDescriptionHint>
+  <UIRethemedSchedule_TemplateFrom>Расписание персонажа {0}</UIRethemedSchedule_TemplateFrom>
+  <UIRethemedSchedule_TemplateHidden>Скрытый: он не предлагается в меню, которое дает шаблон.</UIRethemedSchedule_TemplateHidden>
+  <UIRethemedSchedule_TemplateIconTip>Нажмите, чтобы выбрать другую икону.</UIRethemedSchedule_TemplateIconTip>
+  <UIRethemedSchedule_TemplateNobody>Никто не хочет сегодня.</UIRethemedSchedule_TemplateNobody>
+  <UIRethemedSchedule_TemplateOnItTip>Колонисты, чей день здесь.</UIRethemedSchedule_TemplateOnItTip>
+  <UIRethemedSchedule_Templates>Шаблоны</UIRethemedSchedule_Templates>
+  <UIRethemedSchedule_TimeNow>Здесь {0}</UIRethemedSchedule_TimeNow>
+  <UIRethemedSchedule_TimeOfDay>Время суток</UIRethemedSchedule_TimeOfDay>
+  <UIRethemedSchedule_UndoNothing>Изменения, которые вы вносите в эту вкладку, можно вернуть с помощью Ctrl + Z.</UIRethemedSchedule_UndoNothing>
+  <UIRethemedSchedule_UndoTip>Отложите последние изменения, которые вы сделали в этой вкладке (Ctrl + Z).</UIRethemedSchedule_UndoTip>
+  <UIRethemedSchedule_Undone>Отменено последнее изменение «{0}».</UIRethemedSchedule_Undone>
+  <UIRethemedSchedule_Unnamed>Безымянный</UIRethemedSchedule_Unnamed>
+  <UIRethemedSchedule_UnnamedGroup>Неназванная группа</UIRethemedSchedule_UnnamedGroup>
+</LanguageData>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedPsycasts_Theme.colors.0.description>Свет вокруг псикаста, который можно разблокировать сейчас.</UIRethemedPsycasts_Theme.colors.0.description>
+  <UIRethemedPsycasts_Theme.colors.0.group>Пси-способности</UIRethemedPsycasts_Theme.colors.0.group>
+  <UIRethemedPsycasts_Theme.colors.0.label>может разблокировать</UIRethemedPsycasts_Theme.colors.0.label>
+  <UIRethemedPsycasts_Theme.colors.1.description>Линия к психкасту, который выучился.</UIRethemedPsycasts_Theme.colors.1.description>
+  <UIRethemedPsycasts_Theme.colors.1.group>Пси-способности</UIRethemedPsycasts_Theme.colors.1.group>
+  <UIRethemedPsycasts_Theme.colors.1.label>Узнанная линия</UIRethemedPsycasts_Theme.colors.1.label>
+  <UIRethemedPsycasts_Theme.colors.10.description>Путь Защитника на пассивном дереве, щите.</UIRethemedPsycasts_Theme.colors.10.description>
+  <UIRethemedPsycasts_Theme.colors.10.group>Пути</UIRethemedPsycasts_Theme.colors.10.group>
+  <UIRethemedPsycasts_Theme.colors.10.label>защитник</UIRethemedPsycasts_Theme.colors.10.label>
+  <UIRethemedPsycasts_Theme.colors.11.description>Путь военачальника по пассивному дереву, мечу.</UIRethemedPsycasts_Theme.colors.11.description>
+  <UIRethemedPsycasts_Theme.colors.11.group>Пути</UIRethemedPsycasts_Theme.colors.11.group>
+  <UIRethemedPsycasts_Theme.colors.11.label>военачальник</UIRethemedPsycasts_Theme.colors.11.label>
+  <UIRethemedPsycasts_Theme.colors.12.description>Тропа Хронопата на пассивном дереве, песочные часы.</UIRethemedPsycasts_Theme.colors.12.description>
+  <UIRethemedPsycasts_Theme.colors.12.group>Пути</UIRethemedPsycasts_Theme.colors.12.group>
+  <UIRethemedPsycasts_Theme.colors.12.label>хронопат</UIRethemedPsycasts_Theme.colors.12.label>
+  <UIRethemedPsycasts_Theme.colors.13.description>Археотехнический путь на пассивном дереве, кольцо.</UIRethemedPsycasts_Theme.colors.13.description>
+  <UIRethemedPsycasts_Theme.colors.13.group>Пути</UIRethemedPsycasts_Theme.colors.13.group>
+  <UIRethemedPsycasts_Theme.colors.13.label>археотехник</UIRethemedPsycasts_Theme.colors.13.label>
+  <UIRethemedPsycasts_Theme.colors.14.description>Путь Некропата на пассивном дереве, черепе.</UIRethemedPsycasts_Theme.colors.14.description>
+  <UIRethemedPsycasts_Theme.colors.14.group>Пути</UIRethemedPsycasts_Theme.colors.14.group>
+  <UIRethemedPsycasts_Theme.colors.14.label>некропат</UIRethemedPsycasts_Theme.colors.14.label>
+  <UIRethemedPsycasts_Theme.colors.15.description>Путь Статиклоорда по пассивному дереву, болту.</UIRethemedPsycasts_Theme.colors.15.description>
+  <UIRethemedPsycasts_Theme.colors.15.group>Пути</UIRethemedPsycasts_Theme.colors.15.group>
+  <UIRethemedPsycasts_Theme.colors.15.label>статичный лорд</UIRethemedPsycasts_Theme.colors.15.label>
+  <UIRethemedPsycasts_Theme.colors.16.description>Путь Архонта по пассивному дереву, короне.</UIRethemedPsycasts_Theme.colors.16.description>
+  <UIRethemedPsycasts_Theme.colors.16.group>Пути</UIRethemedPsycasts_Theme.colors.16.group>
+  <UIRethemedPsycasts_Theme.colors.16.label>архонт</UIRethemedPsycasts_Theme.colors.16.label>
+  <UIRethemedPsycasts_Theme.colors.17.description>Тропа Фростсхейпера на пассивном дереве, ледяном кристалле.</UIRethemedPsycasts_Theme.colors.17.description>
+  <UIRethemedPsycasts_Theme.colors.17.group>Пути</UIRethemedPsycasts_Theme.colors.17.group>
+  <UIRethemedPsycasts_Theme.colors.17.label>морозоустойчивый</UIRethemedPsycasts_Theme.colors.17.label>
+  <UIRethemedPsycasts_Theme.colors.18.description>Путь Уайлдспикер на пассивном дереве, листе.</UIRethemedPsycasts_Theme.colors.18.description>
+  <UIRethemedPsycasts_Theme.colors.18.group>Пути</UIRethemedPsycasts_Theme.colors.18.group>
+  <UIRethemedPsycasts_Theme.colors.18.label>дикий оратор</UIRethemedPsycasts_Theme.colors.18.label>
+  <UIRethemedPsycasts_Theme.colors.19.description>Гармонистский путь на пассивном дереве, весы.</UIRethemedPsycasts_Theme.colors.19.description>
+  <UIRethemedPsycasts_Theme.colors.19.group>Пути</UIRethemedPsycasts_Theme.colors.19.group>
+  <UIRethemedPsycasts_Theme.colors.19.label>гармонист</UIRethemedPsycasts_Theme.colors.19.label>
+  <UIRethemedPsycasts_Theme.colors.2.description>Строка на псикаст, который еще не изучен.</UIRethemedPsycasts_Theme.colors.2.description>
+  <UIRethemedPsycasts_Theme.colors.2.group>Пси-способности</UIRethemedPsycasts_Theme.colors.2.group>
+  <UIRethemedPsycasts_Theme.colors.2.label>неученая линия</UIRethemedPsycasts_Theme.colors.2.label>
+  <UIRethemedPsycasts_Theme.colors.20.description>Техномансерная тропа на пассивном дереве, передача.</UIRethemedPsycasts_Theme.colors.20.description>
+  <UIRethemedPsycasts_Theme.colors.20.group>Пути</UIRethemedPsycasts_Theme.colors.20.group>
+  <UIRethemedPsycasts_Theme.colors.20.label>техномансер</UIRethemedPsycasts_Theme.colors.20.label>
+  <UIRethemedPsycasts_Theme.colors.21.description>Путь Ночного Сталкера по пассивному дереву, глазу.</UIRethemedPsycasts_Theme.colors.21.description>
+  <UIRethemedPsycasts_Theme.colors.21.group>Пути</UIRethemedPsycasts_Theme.colors.21.group>
+  <UIRethemedPsycasts_Theme.colors.21.label>ночная стебельщик</UIRethemedPsycasts_Theme.colors.21.label>
+  <UIRethemedPsycasts_Theme.colors.22.description>Путь от другого мода, чье искусство не может быть прочитано за его цвет.</UIRethemedPsycasts_Theme.colors.22.description>
+  <UIRethemedPsycasts_Theme.colors.22.group>Пути</UIRethemedPsycasts_Theme.colors.22.group>
+  <UIRethemedPsycasts_Theme.colors.22.label>непрочитанное искусство</UIRethemedPsycasts_Theme.colors.22.label>
+  <UIRethemedPsycasts_Theme.colors.23.description>Звезды в пространстве вокруг пассивного дерева, и те, которые стреляют через него.</UIRethemedPsycasts_Theme.colors.23.description>
+  <UIRethemedPsycasts_Theme.colors.23.group>Дерево</UIRethemedPsycasts_Theme.colors.23.group>
+  <UIRethemedPsycasts_Theme.colors.23.label>звезды</UIRethemedPsycasts_Theme.colors.23.label>
+  <UIRethemedPsycasts_Theme.colors.24.description>Рама и клещи вокруг пассивного дерева.</UIRethemedPsycasts_Theme.colors.24.description>
+  <UIRethemedPsycasts_Theme.colors.24.group>Дерево</UIRethemedPsycasts_Theme.colors.24.group>
+  <UIRethemedPsycasts_Theme.colors.24.label>звездный график</UIRethemedPsycasts_Theme.colors.24.label>
+  <UIRethemedPsycasts_Theme.colors.3.description>Барная заправка к следующему уровню псикастера. Псифокус фиолетовый, как только он появится.</UIRethemedPsycasts_Theme.colors.3.description>
+  <UIRethemedPsycasts_Theme.colors.3.group>Псайкер</UIRethemedPsycasts_Theme.colors.3.group>
+  <UIRethemedPsycasts_Theme.colors.3.label>опыт</UIRethemedPsycasts_Theme.colors.3.label>
+  <UIRethemedPsycasts_Theme.colors.4.description>Типы фокусов, которые они могут использовать, и значки психических состояний.</UIRethemedPsycasts_Theme.colors.4.description>
+  <UIRethemedPsycasts_Theme.colors.4.group>Псайкер</UIRethemedPsycasts_Theme.colors.4.group>
+  <UIRethemedPsycasts_Theme.colors.4.label>экстрасенс</UIRethemedPsycasts_Theme.colors.4.label>
+  <UIRethemedPsycasts_Theme.colors.5.description>Иконки нейронной тепловой статистики, оранжевый цвет теплового бара, когда он появляется.</UIRethemedPsycasts_Theme.colors.5.description>
+  <UIRethemedPsycasts_Theme.colors.5.group>Псайкер</UIRethemedPsycasts_Theme.colors.5.group>
+  <UIRethemedPsycasts_Theme.colors.5.label>нейронное тепло</UIRethemedPsycasts_Theme.colors.5.label>
+  <UIRethemedPsycasts_Theme.colors.6.description>Звезда на те пункты, которые нужно потратить.</UIRethemedPsycasts_Theme.colors.6.description>
+  <UIRethemedPsycasts_Theme.colors.6.group>Псайкер</UIRethemedPsycasts_Theme.colors.6.group>
+  <UIRethemedPsycasts_Theme.colors.6.label>очки</UIRethemedPsycasts_Theme.colors.6.label>
+  <UIRethemedPsycasts_Theme.colors.7.description>Путь Эмпата на пассивном дереве, сердце.</UIRethemedPsycasts_Theme.colors.7.description>
+  <UIRethemedPsycasts_Theme.colors.7.group>Пути</UIRethemedPsycasts_Theme.colors.7.group>
+  <UIRethemedPsycasts_Theme.colors.7.label>эмпат</UIRethemedPsycasts_Theme.colors.7.label>
+  <UIRethemedPsycasts_Theme.colors.8.description>Путь Скипмастера на пассивном дереве, портал.</UIRethemedPsycasts_Theme.colors.8.description>
+  <UIRethemedPsycasts_Theme.colors.8.group>Пути</UIRethemedPsycasts_Theme.colors.8.group>
+  <UIRethemedPsycasts_Theme.colors.8.label>мастер</UIRethemedPsycasts_Theme.colors.8.label>
+  <UIRethemedPsycasts_Theme.colors.9.description>Путь Флагатора на пассивном дереве, пламя.</UIRethemedPsycasts_Theme.colors.9.description>
+  <UIRethemedPsycasts_Theme.colors.9.group>Пути</UIRethemedPsycasts_Theme.colors.9.group>
+  <UIRethemedPsycasts_Theme.colors.9.label>флагатор</UIRethemedPsycasts_Theme.colors.9.label>
+  <UIRethemedPsycasts_Theme.description>Vanilla Psycasts Expanded и его Psyset и Psycasts Windows.</UIRethemedPsycasts_Theme.description>
+  <UIRethemedPsycasts_Theme.label>психея</UIRethemedPsycasts_Theme.label>
+  <UIRethemedPsycasts_Theme.patterns.0.description>Узор на панели заголовков вкладки Psycasts, а также на ее психе и шприцевых окнах.</UIRethemedPsycasts_Theme.patterns.0.description>
+  <UIRethemedPsycasts_Theme.patterns.0.group>Узоры</UIRethemedPsycasts_Theme.patterns.0.group>
+  <UIRethemedPsycasts_Theme.patterns.0.label>Название бара</UIRethemedPsycasts_Theme.patterns.0.label>
+</LanguageData>

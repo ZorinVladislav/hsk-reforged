@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Archotech.description>Архонекс среди деревьев анимы.</Archotech.description>
+  <Archotech.label>архотек</Archotech.label>
+  <Battle.description>Колонисты сдерживают механоиды.</Battle.description>
+  <Battle.label>битва</Battle.label>
+  <DropPod.description>Проваливайтесь через небо вместе с другими стручками.</DropPod.description>
+  <DropPod.label>десантная капсула</DropPod.label>
+  <Neolithic.description>Каменный огонь в лесу, днем или ночью.</Neolithic.description>
+  <Neolithic.label>неолитический</Neolithic.label>
+  <Ocean.description>Потопить мимо рыбных школ.</Ocean.description>
+  <Ocean.label>Глубокий океан</Ocean.label>
+  <RoyalLanding.description>Шаттл дарителя отправляется.</RoyalLanding.description>
+  <RoyalLanding.label>Королевская посадка</RoyalLanding.label>
+  <Space.description>Пролетайте мимо звезд и планет.</Space.description>
+  <Space.label>гипердвигатель</Space.label>
+  <ThroneRoom.description>Стелларч на троне.</ThroneRoom.description>
+  <ThroneRoom.label>тронный зал</ThroneRoom.label>
+</LanguageData>

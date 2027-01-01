@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedLoadingScreen_Background_OffNote>Собственная картина игры.</UIRethemedLoadingScreen_Background_OffNote>
+  <UIRethemedLoadingScreen_Background_Random>Случайность</UIRethemedLoadingScreen_Background_Random>
+  <UIRethemedLoadingScreen_Background_RandomNote>Разная каждая нагрузка.</UIRethemedLoadingScreen_Background_RandomNote>
+  <UIRethemedLoadingScreen_Background_UseDefaultNote>Фон по умолчанию, теперь {0}.</UIRethemedLoadingScreen_Background_UseDefaultNote>
+  <UIRethemedLoadingScreen_Background_UseDefaultScenarioNote>Сценарий, иначе фон по умолчанию, теперь {0}.</UIRethemedLoadingScreen_Background_UseDefaultScenarioNote>
+  <UIRethemedLoadingScreen_ModName>UI Rethemed — Экран загрузки</UIRethemedLoadingScreen_ModName>
+  <UIRethemedLoadingScreen_PreviewHint>Щёлкните мышью или нажмите Esc для перехода к игре</UIRethemedLoadingScreen_PreviewHint>
+  <UIRethemedLoadingScreen_ScenPart_Summary>Загрузочные экраны воспроизводят фон {0}.</UIRethemedLoadingScreen_ScenPart_Summary>
+  <UIRethemedLoadingScreen_Settings_BackgroundTip>Играет на каждом экране, установленном по умолчанию. Случайно выбирает новый каждый загрузок.</UIRethemedLoadingScreen_Settings_BackgroundTip>
+  <UIRethemedLoadingScreen_Settings_LoadSaveTip>Загрузка сейва, из меню или в середине игры.</UIRethemedLoadingScreen_Settings_LoadSaveTip>
+  <UIRethemedLoadingScreen_Settings_LoadingProgress>Прогресс в области грузоперевозок в рамках темы</UIRethemedLoadingScreen_Settings_LoadingProgress>
+  <UIRethemedLoadingScreen_Settings_LoadingProgressTip>Покажи прогресс в загрузке внутри этого окна.</UIRethemedLoadingScreen_Settings_LoadingProgressTip>
+  <UIRethemedLoadingScreen_Settings_ModsTip>Покажи свои моди.</UIRethemedLoadingScreen_Settings_ModsTip>
+  <UIRethemedLoadingScreen_Settings_NewColonyTip>Пока сделана ваша первая карта.</UIRethemedLoadingScreen_Settings_NewColonyTip>
+  <UIRethemedLoadingScreen_Settings_NewMapsTip>Поселение, кемпинг или лабиринт, середина игры.</UIRethemedLoadingScreen_Settings_NewMapsTip>
+  <UIRethemedLoadingScreen_Settings_NewWorldTip>В то время как создается новый мир.</UIRethemedLoadingScreen_Settings_NewWorldTip>
+  <UIRethemedLoadingScreen_Settings_OfficialTip>Покажите основную игру и ваши DLC.</UIRethemedLoadingScreen_Settings_OfficialTip>
+  <UIRethemedLoadingScreen_Settings_On>Играйте в фон, пока игра загружается</UIRethemedLoadingScreen_Settings_On>
+  <UIRethemedLoadingScreen_Settings_OnTip>Движущийся фон во время загрузки игры.</UIRethemedLoadingScreen_Settings_OnTip>
+  <UIRethemedLoadingScreen_Settings_OtherMods>Эти моды также меняют окно загрузки, поэтому их биты могут не отображаться: {0}.</UIRethemedLoadingScreen_Settings_OtherMods>
+  <UIRethemedLoadingScreen_Settings_PreviewTip>Смотрите на полный экран.</UIRethemedLoadingScreen_Settings_PreviewTip>
+  <UIRethemedLoadingScreen_Settings_ScenarioTip>Сценарий, который устанавливает фон, воспроизводит его на каждом экране, установленном по умолчанию.</UIRethemedLoadingScreen_Settings_ScenarioTip>
+  <UIRethemedLoadingScreen_Settings_ScreensSummary>{0} экранов {1}</UIRethemedLoadingScreen_Settings_ScreensSummary>
+  <UIRethemedLoadingScreen_Settings_Smooth>Гладкий загруз (экспериментальный)</UIRethemedLoadingScreen_Settings_Smooth>
+  <UIRethemedLoadingScreen_Settings_SmoothTip>Прекратите заикание фона. Загрузки занимают немного больше времени.</UIRethemedLoadingScreen_Settings_SmoothTip>
+  <UIRethemedLoadingScreen_Settings_TipSetTip>Подсказок: {0}. Источник: {1}.</UIRethemedLoadingScreen_Settings_TipSetTip>
+  <UIRethemedLoadingScreen_Settings_TipsCard>Советы</UIRethemedLoadingScreen_Settings_TipsCard>
+  <UIRethemedLoadingScreen_Settings_TipsSummary>{0} {1} наборы</UIRethemedLoadingScreen_Settings_TipsSummary>
+  <UIRethemedLoadingScreen_Settings_ToMenu>Бросить меню</UIRethemedLoadingScreen_Settings_ToMenu>
+  <UIRethemedLoadingScreen_Settings_ToMenuTip>Вернемся к главному меню.</UIRethemedLoadingScreen_Settings_ToMenuTip>
+  <UIRethemedLoadingScreen_Settings_Window>Тема: Окно загрузки</UIRethemedLoadingScreen_Settings_Window>
+  <UIRethemedLoadingScreen_Settings_WindowTip>Что загружается, подсказка и ваш контент в одном окне.</UIRethemedLoadingScreen_Settings_WindowTip>
+  <UIRethemedLoadingScreen_Tips_BaseGame>RimWorld</UIRethemedLoadingScreen_Tips_BaseGame>
+</LanguageData>

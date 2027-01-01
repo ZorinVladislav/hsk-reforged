@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Rimbody_Button>Rimbody</UIRethemedInspectorTabs_Rimbody_Button>
+  <UIRethemedInspectorTabs_Rimbody_Exhaustion>Истощение</UIRethemedInspectorTabs_Rimbody_Exhaustion>
+  <UIRethemedInspectorTabs_Rimbody_ExhaustionTip>Персонажа набирает усталость во время тренировки. Как только она достигает 100%, они не могут снова тренироваться, пока она не упадет ниже 40%.</UIRethemedInspectorTabs_Rimbody_ExhaustionTip>
+  <UIRethemedInspectorTabs_Rimbody_Fatigue>Усталость мышц</UIRethemedInspectorTabs_Rimbody_Fatigue>
+  <UIRethemedInspectorTabs_Rimbody_Gain>Прибавка, превращение в мышцу на отдыхе</UIRethemedInspectorTabs_Rimbody_Gain>
+  <UIRethemedInspectorTabs_Rimbody_Physique>Физиология</UIRethemedInspectorTabs_Rimbody_Physique>
+</LanguageData>

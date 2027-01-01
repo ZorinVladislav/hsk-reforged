@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Animal.description>Рядом с портретом, затем ширина карты под ним: теги, считывания, активность и эффекты статуса - блоки, как и все остальное.</Animal.description>
+  <Animal.label>животное</Animal.label>
+  <Apparel.description>Одежда, доспехи и все остальное, что можно надеть.</Apparel.description>
+  <Apparel.label>одежда</Apparel.label>
+  <Apparel.layout.2.title>Защита</Apparel.layout.2.title>
+  <Bed.description>Кровать или спальное место, человека или животного, и комната, в которой он находится.</Bed.description>
+  <Bed.label>кровать</Bed.label>
+  <Building.description>Любое другое здание: мебель, искусство, власть, стены.</Building.description>
+  <Building.label>здание</Building.label>
+  <Corpse.description>Тело человека или животного, с портретом того, кто это был. Рядом с портретом, затем ширина карты под ним.</Corpse.description>
+  <Corpse.label>тело</Corpse.label>
+  <Crop.description>Растение, посеянное колонистами, или растущее в зоне выращивания.</Crop.description>
+  <Crop.label>урожай</Crop.label>
+  <Crop.layout.3.title>Урожай</Crop.layout.3.title>
+  <Drill.description>Глубокая дрель, что она поднимает снизу и как далеко она находится до следующей части.</Drill.description>
+  <Drill.label>глубинный бур</Drill.label>
+  <FishingZone.description>Рыболовная зона, и сколько рыбы в ее воде.</FishingZone.description>
+  <FishingZone.label>Рыболовная зона</FishingZone.label>
+  <Food.description>Питание, сырая пища и все остальное, что питает.</Food.description>
+  <Food.label>пища</Food.label>
+  <GrowingZone.description>Зона выращивания и как ее урожай делает через нее.</GrowingZone.description>
+  <GrowingZone.label>зона посадки</GrowingZone.label>
+  <Item.description>Любой другой предмет: ресурсы, материалы, тела, артефакты.</Item.description>
+  <Item.label>предмет</Item.label>
+  <Medicine.description>Медицина и лекарства от пива до люциферия.</Medicine.description>
+  <Medicine.label>лекарство или наркотик</Medicine.label>
+  <MeleeWeapon.description>Лезвие, клуб или любое другое оружие ближнего боя, о котором врут.</MeleeWeapon.description>
+  <MeleeWeapon.label>оружие ближнего боя</MeleeWeapon.label>
+  <MeleeWeapon.layout.2.title>Бой</MeleeWeapon.layout.2.title>
+  <Person.description>Колонисты и все прочие человекоподобные: заключенные, рабы, посетители, рейдеры. Рядом с портретом, затем ширина карты под ним: бирки, считывания, активность и статусные эффекты — блоки, как и остальные.</Person.description>
+  <Person.label>человек</Person.label>
+  <Plant.description>Любое другое растение: трава, кусты, деревья.</Plant.description>
+  <Plant.label>дикое растение или дерево</Plant.label>
+  <RangedWeapon.description>Оружие, лук или любое другое оружие, о котором врут.</RangedWeapon.description>
+  <RangedWeapon.label>оружие дальнего действия</RangedWeapon.label>
+  <RangedWeapon.layout.2.title>Бой</RangedWeapon.layout.2.title>
+  <ResearchBench.description>Научно-исследовательская скамья, простая или высокотехнологичная.</ResearchBench.description>
+  <ResearchBench.label>исследовательский стол</ResearchBench.label>
+  <Settlement.description>Поселение на карте мира, ваше или другой фракции.</Settlement.description>
+  <Settlement.label>поселение</Settlement.label>
+  <Stockpile.description>Зона запасов, насколько она заполнена и что в ней.</Stockpile.description>
+  <Stockpile.label>склад</Stockpile.label>
+  <Storage.description>Полка или любое другое здание, где хранятся вещи, насколько оно заполнено и что в нем.</Storage.description>
+  <Storage.label>хранилище</Storage.label>
+  <Turret.description>Башня и ее пистолет.</Turret.description>
+  <Turret.label>турель</Turret.label>
+  <Turret.layout.2.title>Орудие</Turret.layout.2.title>
+  <WildAnimal.description>Животные, которые не принадлежат ни к одной фракции, тоже охотники. Рядом с портретом, затем ширина карты под ним: бирки, считывания, активность и эффекты статуса — блоки, как и все остальные.</WildAnimal.description>
+  <WildAnimal.label>дикое животное</WildAnimal.label>
+  <Workbench.description>Скамейка, на которой берутся счета: крафтовые пятнышки, печи, кузнецы, мясные столы, нарколаборатории.</Workbench.description>
+  <Workbench.label>верстак</Workbench.label>
+  <Workbench.layout.3.title>Работа</Workbench.layout.3.title>
+  <WorldObject.description>Любой другой сайт на карте мира: караваны, лагеря, квесты.</WorldObject.description>
+  <WorldObject.label>объект на карте мира</WorldObject.label>
+  <WorldTile.description>Плитка на карте мира, на которой ничего не выбрано.</WorldTile.description>
+  <WorldTile.label>клетка карты мира</WorldTile.label>
+</LanguageData>

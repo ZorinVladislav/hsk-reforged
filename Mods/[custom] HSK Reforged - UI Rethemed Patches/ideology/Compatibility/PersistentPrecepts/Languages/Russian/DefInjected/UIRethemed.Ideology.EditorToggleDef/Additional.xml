@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedIdeology_Toggle_PersistentPrecepts.description>Сохраняет предписания, ритуалы и здания, когда структура или мемы меняются. Игра все еще предупреждает первой. Рандомизированные предписания переворачивают их в любом случае.</UIRethemedIdeology_Toggle_PersistentPrecepts.description>
+  <UIRethemedIdeology_Toggle_PersistentPrecepts.label>Постоянные предписания</UIRethemedIdeology_Toggle_PersistentPrecepts.label>
+</LanguageData>

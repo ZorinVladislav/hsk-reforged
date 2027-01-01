@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedAnimals_Theme.colors.0.description>Животное чувствует себя хорошо: прорезь и рельс его ряда и группы, высокий уровень, готовая к сбору шерсть или молоко, нахождение в ручке и медицинская помощь с помощью лекарств.</UIRethemedAnimals_Theme.colors.0.description>
+  <UIRethemedAnimals_Theme.colors.0.group>Уровни</UIRethemedAnimals_Theme.colors.0.group>
+  <UIRethemedAnimals_Theme.colors.0.label>хорошо</UIRethemedAnimals_Theme.colors.0.label>
+  <UIRethemedAnimals_Theme.colors.1.description>Стоит посмотреть: ранимое животное и рельс, уровень, который середина, шерсть или молоко все еще растет, будучи из-под пера, и медицинская помощь без лекарств.</UIRethemedAnimals_Theme.colors.1.description>
+  <UIRethemedAnimals_Theme.colors.1.group>Уровни</UIRethemedAnimals_Theme.colors.1.group>
+  <UIRethemedAnimals_Theme.colors.1.label>низкий</UIRethemedAnimals_Theme.colors.1.label>
+  <UIRethemedAnimals_Theme.colors.2.description>Что-то не так: уровень падает, и никакой медицинской помощи нет.</UIRethemedAnimals_Theme.colors.2.description>
+  <UIRethemedAnimals_Theme.colors.2.group>Уровни</UIRethemedAnimals_Theme.colors.2.group>
+  <UIRethemedAnimals_Theme.colors.2.label>плохо</UIRethemedAnimals_Theme.colors.2.label>
+  <UIRethemedAnimals_Theme.colors.3.description>Отмечено для убоя или рядом, чтобы перейти через предел автоматического убийства: свечение на его ряд, его слот и рельс, его метки, его клеща и его фильтра, и считается за предел.</UIRethemedAnimals_Theme.colors.3.description>
+  <UIRethemedAnimals_Theme.colors.3.group>Приказы</UIRethemedAnimals_Theme.colors.3.group>
+  <UIRethemedAnimals_Theme.colors.3.label>убийство</UIRethemedAnimals_Theme.colors.3.label>
+  <UIRethemedAnimals_Theme.colors.4.description>Отмечено, что его выпускают в дикую природу, и приказы, которые нельзя отменить (выпустить, стерилизовать): свечение на его ряде, его тег, его клещ и его фильтр.</UIRethemedAnimals_Theme.colors.4.description>
+  <UIRethemedAnimals_Theme.colors.4.group>Приказы</UIRethemedAnimals_Theme.colors.4.group>
+  <UIRethemedAnimals_Theme.colors.4.label>освобождение</UIRethemedAnimals_Theme.colors.4.label>
+  <UIRethemedAnimals_Theme.colors.5.description>Здоровье везде, где оно показывается: его площадь и бар в деталях и на карточке галереи, и его вид.</UIRethemedAnimals_Theme.colors.5.description>
+  <UIRethemedAnimals_Theme.colors.5.group>Значение уровней</UIRethemedAnimals_Theme.colors.5.group>
+  <UIRethemedAnimals_Theme.colors.5.label>здоровье</UIRethemedAnimals_Theme.colors.5.label>
+  <UIRethemedAnimals_Theme.colors.6.description>Еда везде, где она показывает: ее площадь и бар в деталях и на карточке галереи, что ест стадо, и его сорта.</UIRethemedAnimals_Theme.colors.6.description>
+  <UIRethemedAnimals_Theme.colors.6.group>Значение уровней</UIRethemedAnimals_Theme.colors.6.group>
+  <UIRethemedAnimals_Theme.colors.6.label>пища</UIRethemedAnimals_Theme.colors.6.label>
+  <UIRethemedAnimals_Theme.colors.7.description>Площадь отдыха и бар в деталях.</UIRethemedAnimals_Theme.colors.7.description>
+  <UIRethemedAnimals_Theme.colors.7.group>Значение уровней</UIRethemedAnimals_Theme.colors.7.group>
+  <UIRethemedAnimals_Theme.colors.7.label>отдыхать</UIRethemedAnimals_Theme.colors.7.label>
+  <UIRethemedAnimals_Theme.colors.8.description>Что-то животное узнало, в своей тренировочной карточке в деталях.</UIRethemedAnimals_Theme.colors.8.description>
+  <UIRethemedAnimals_Theme.colors.8.group>Дрессировка</UIRethemedAnimals_Theme.colors.8.group>
+  <UIRethemedAnimals_Theme.colors.8.label>выученный</UIRethemedAnimals_Theme.colors.8.label>
+  <UIRethemedAnimals_Theme.colors.9.description>Что-то, чему животное учится, но еще не научилось, в его карточке обучения в деталях.</UIRethemedAnimals_Theme.colors.9.description>
+  <UIRethemedAnimals_Theme.colors.9.group>Дрессировка</UIRethemedAnimals_Theme.colors.9.group>
+  <UIRethemedAnimals_Theme.colors.9.label>учить</UIRethemedAnimals_Theme.colors.9.label>
+  <UIRethemedAnimals_Theme.description>На вкладке «Животные»: панель заголовка, панели, стол и детали, тематические окна и цвета, которые говорят о том, как работает животное.</UIRethemedAnimals_Theme.description>
+  <UIRethemedAnimals_Theme.label>животные</UIRethemedAnimals_Theme.label>
+  <UIRethemedAnimals_Theme.patterns.0.description>Рисунок на таблице заголовков Животные.</UIRethemedAnimals_Theme.patterns.0.description>
+  <UIRethemedAnimals_Theme.patterns.0.group>Узоры</UIRethemedAnimals_Theme.patterns.0.group>
+  <UIRethemedAnimals_Theme.patterns.0.label>Название бара</UIRethemedAnimals_Theme.patterns.0.label>
+  <UIRethemedAnimals_Theme.patterns.1.description>Узор на заголовке деталей, полоса за изображением животного, имя и теги, а также на окне переименования.</UIRethemedAnimals_Theme.patterns.1.description>
+  <UIRethemedAnimals_Theme.patterns.1.group>Узоры</UIRethemedAnimals_Theme.patterns.1.group>
+  <UIRethemedAnimals_Theme.patterns.1.label>подробнее заголовок</UIRethemedAnimals_Theme.patterns.1.label>
+</LanguageData>

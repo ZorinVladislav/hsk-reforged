@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedPsycasts_AllPaths>Все пути</UIRethemedPsycasts_AllPaths>
+  <UIRethemedPsycasts_AllPathsTip>Перечислите все пути, чтобы пойти.</UIRethemedPsycasts_AllPathsTip>
+  <UIRethemedPsycasts_ArtStrength>Карточная сила</UIRethemedPsycasts_ArtStrength>
+  <UIRethemedPsycasts_CanvasPart>Окно специализаций</UIRethemedPsycasts_CanvasPart>
+  <UIRethemedPsycasts_CardArt>Карточная живопись</UIRethemedPsycasts_CardArt>
+  <UIRethemedPsycasts_CardArtOffTip>Скрывает карточное искусство в круге каждого пути.</UIRethemedPsycasts_CardArtOffTip>
+  <UIRethemedPsycasts_CardArtOnTip>Показывает карточное искусство каждого пути в его круге, за его псикастами.</UIRethemedPsycasts_CardArtOnTip>
+  <UIRethemedPsycasts_CardNext>Следующая карта</UIRethemedPsycasts_CardNext>
+  <UIRethemedPsycasts_CardNextKeys>Правая стрелка или D.</UIRethemedPsycasts_CardNextKeys>
+  <UIRethemedPsycasts_CardPick>Выбери дорогу</UIRethemedPsycasts_CardPick>
+  <UIRethemedPsycasts_CardPickPart>Выбор карточки</UIRethemedPsycasts_CardPickPart>
+  <UIRethemedPsycasts_CardPrevious>Предыдущая карта</UIRethemedPsycasts_CardPrevious>
+  <UIRethemedPsycasts_CardPreviousKeys>Левая стрела или А.</UIRethemedPsycasts_CardPreviousKeys>
+  <UIRethemedPsycasts_CardSize>Размер карты</UIRethemedPsycasts_CardSize>
+  <UIRethemedPsycasts_Caster>Псикастер</UIRethemedPsycasts_Caster>
+  <UIRethemedPsycasts_CasterHelp>Их уровень психокассера на портрете, а опыт рядом с ним. Медитация приносит опыт. Каждый уровень приносит очки, чтобы потратить их на пути и психкасты. Золотая тега показывает, сколько у них есть, и светится, пока некоторые ждут.</UIRethemedPsycasts_CasterHelp>
+  <UIRethemedPsycasts_CasterListPart>Список псайкеров</UIRethemedPsycasts_CasterListPart>
+  <UIRethemedPsycasts_ClickToRemove>Нажмите, чтобы удалить</UIRethemedPsycasts_ClickToRemove>
+  <UIRethemedPsycasts_ClickToUnlock>Кликните, чтобы разблокировать</UIRethemedPsycasts_ClickToUnlock>
+  <UIRethemedPsycasts_Contents>Содержание</UIRethemedPsycasts_Contents>
+  <UIRethemedPsycasts_ContentsEmpty>Драг научился здесь псикастам.</UIRethemedPsycasts_ContentsEmpty>
+  <UIRethemedPsycasts_ContentsHelp>Псикасты в этом псисете, вытаскивайте из их путей выученный псикаст, нажмите на него, чтобы вытащить.</UIRethemedPsycasts_ContentsHelp>
+  <UIRethemedPsycasts_CreatePsyring>Создать шприц</UIRethemedPsycasts_CreatePsyring>
+  <UIRethemedPsycasts_CreatePsyset>Создать набор</UIRethemedPsycasts_CreatePsyset>
+  <UIRethemedPsycasts_CreatePsysetTip>Создает новый псих и открывает его для заполнения.</UIRethemedPsycasts_CreatePsysetTip>
+  <UIRethemedPsycasts_DevModeTip>Разблокирует и обновляет бесплатно, а также добавляет кнопку повышения уровня.</UIRethemedPsycasts_DevModeTip>
+  <UIRethemedPsycasts_DialogsPart>Диалоги других модов</UIRethemedPsycasts_DialogsPart>
+  <UIRethemedPsycasts_EditTip>Открывает психею, чтобы изменить ее психею.</UIRethemedPsycasts_EditTip>
+  <UIRethemedPsycasts_EvenCircle>Даже круг</UIRethemedPsycasts_EvenCircle>
+  <UIRethemedPsycasts_EvenCircleOffTip>Снова выкладывает тропинки в два кольца.</UIRethemedPsycasts_EvenCircleOffTip>
+  <UIRethemedPsycasts_EvenCircleOnTip>Каждый путь проходит одинаковое расстояние от центра, по одному кругу.</UIRethemedPsycasts_EvenCircleOnTip>
+  <UIRethemedPsycasts_Experience>Опыт</UIRethemedPsycasts_Experience>
+  <UIRethemedPsycasts_FocusFirst>Нажмите, чтобы пойти по его пути первым.</UIRethemedPsycasts_FocusFirst>
+  <UIRethemedPsycasts_FocusHelp>На какие виды медитации они могут ориентироваться. Яркие, которые они могут использовать. Плюс в углу тратит точку, чтобы разблокировать один. Зависнуть один для того, что он есть и что ему нужно.</UIRethemedPsycasts_FocusHelp>
+  <UIRethemedPsycasts_FocusTypes>Фокусные типы</UIRethemedPsycasts_FocusTypes>
+  <UIRethemedPsycasts_FogOfWar>Туман войны</UIRethemedPsycasts_FogOfWar>
+  <UIRethemedPsycasts_FogPathTip>Откройте его путь, чтобы увидеть, что здесь.</UIRethemedPsycasts_FogPathTip>
+  <UIRethemedPsycasts_FogTip>Научитесь псикасту перед ним, чтобы увидеть его.</UIRethemedPsycasts_FogTip>
+  <UIRethemedPsycasts_FoldPaths>Кнопки скрытого пути</UIRethemedPsycasts_FoldPaths>
+  <UIRethemedPsycasts_FoldPathsTip>Сложите кнопки дорожек в одно меню.</UIRethemedPsycasts_FoldPathsTip>
+  <UIRethemedPsycasts_FullScreen>Во весь экран</UIRethemedPsycasts_FullScreen>
+  <UIRethemedPsycasts_FullScreenOffTip>Сжимает его обратно на панель проверки.</UIRethemedPsycasts_FullScreenOffTip>
+  <UIRethemedPsycasts_FullScreenOnTip>Развернуть на весь экран.</UIRethemedPsycasts_FullScreenOnTip>
+  <UIRethemedPsycasts_GateFocus>Нажмите, чтобы перейти к нему.</UIRethemedPsycasts_GateFocus>
+  <UIRethemedPsycasts_GateFocusUnlock>Нажмите, чтобы перейти к нему. Нажмите снова, чтобы разблокировать его.</UIRethemedPsycasts_GateFocusUnlock>
+  <UIRethemedPsycasts_GlowStrength>Светящаяся яркость</UIRethemedPsycasts_GlowStrength>
+  <UIRethemedPsycasts_HiddenView>Скрытый вид</UIRethemedPsycasts_HiddenView>
+  <UIRethemedPsycasts_HiddenViewOffTip>Показывает каждый путь снова, чтобы открыть другой.</UIRethemedPsycasts_HiddenViewOffTip>
+  <UIRethemedPsycasts_HiddenViewOnTip>Показаны только пути, которые они открыли.</UIRethemedPsycasts_HiddenViewOnTip>
+  <UIRethemedPsycasts_HiddenViewPickTip>Каждый путь показывает, пока они не откроют свой первый.</UIRethemedPsycasts_HiddenViewPickTip>
+  <UIRethemedPsycasts_Home>Целое дерево</UIRethemedPsycasts_Home>
+  <UIRethemedPsycasts_HomeTip>Возвращается ко всему дереву.</UIRethemedPsycasts_HomeTip>
+  <UIRethemedPsycasts_HubLevel>Уровень {0}</UIRethemedPsycasts_HubLevel>
+  <UIRethemedPsycasts_HubTip>{0} баллов, чтобы потратить на тропинки и псикасты. Кликните, чтобы увидеть все дерево.</UIRethemedPsycasts_HubTip>
+  <UIRethemedPsycasts_Level>Уровень псайкера: {0}</UIRethemedPsycasts_Level>
+  <UIRethemedPsycasts_LevelUp>Выравнивать</UIRethemedPsycasts_LevelUp>
+  <UIRethemedPsycasts_LevelUpTip>Это дает опыт для следующего уровня.</UIRethemedPsycasts_LevelUpTip>
+  <UIRethemedPsycasts_ModName>UI Rethemed — Пси-способности</UIRethemedPsycasts_ModName>
+  <UIRethemedPsycasts_MorePaths>Больше путей</UIRethemedPsycasts_MorePaths>
+  <UIRethemedPsycasts_MorePathsTip>Здесь перечислены пути без места для кнопки.</UIRethemedPsycasts_MorePathsTip>
+  <UIRethemedPsycasts_NextPath>Следующий путь</UIRethemedPsycasts_NextPath>
+  <UIRethemedPsycasts_NoCards>Никаких карт.</UIRethemedPsycasts_NoCards>
+  <UIRethemedPsycasts_NoCaster>Никакого псикастера.</UIRethemedPsycasts_NoCaster>
+  <UIRethemedPsycasts_NoPaths>Никаких путей.</UIRethemedPsycasts_NoPaths>
+  <UIRethemedPsycasts_NoPathsHidden>Здесь нет незапертых путей. Выключите скрытый вид, чтобы увидеть все пути.</UIRethemedPsycasts_NoPathsHidden>
+  <UIRethemedPsycasts_NoPathsYet>Все пути пока не разблокированы, каждый путь показывает, когда у них есть {0} очки.</UIRethemedPsycasts_NoPathsYet>
+  <UIRethemedPsycasts_NoPsyringPsycasts>Никаких выученных психок, чтобы положить в шприц.</UIRethemedPsycasts_NoPsyringPsycasts>
+  <UIRethemedPsycasts_NodeFocusUnlock>Нажмите, чтобы пойти по его пути. Нажмите снова, чтобы разблокировать его.</UIRethemedPsycasts_NodeFocusUnlock>
+  <UIRethemedPsycasts_OpenSettingsTip>Открывает настройки этого мода.</UIRethemedPsycasts_OpenSettingsTip>
+  <UIRethemedPsycasts_OtherPathColour>Ветвь «{0}» на дереве пассивных навыков из {1}. Цвет взят с иллюстрации.</UIRethemedPsycasts_OtherPathColour>
+  <UIRethemedPsycasts_OtherPathsGroup>Другие пути</UIRethemedPsycasts_OtherPathsGroup>
+  <UIRethemedPsycasts_PathCanUnlock>Можно разблокировать</UIRethemedPsycasts_PathCanUnlock>
+  <UIRethemedPsycasts_PathFirst>Сначала раскройте его путь.</UIRethemedPsycasts_PathFirst>
+  <UIRethemedPsycasts_PathMastered>Мастеринг</UIRethemedPsycasts_PathMastered>
+  <UIRethemedPsycasts_PathNeedsPoint>Нужен пункт</UIRethemedPsycasts_PathNeedsPoint>
+  <UIRethemedPsycasts_PathTabs>Закладки пути</UIRethemedPsycasts_PathTabs>
+  <UIRethemedPsycasts_PathTabsOffTip>Все пути проложены без вкладок.</UIRethemedPsycasts_PathTabsOffTip>
+  <UIRethemedPsycasts_PathTabsOnTip>Расщепляет тропинки на вкладки.</UIRethemedPsycasts_PathTabsOnTip>
+  <UIRethemedPsycasts_PathUnlocked>Незапертый</UIRethemedPsycasts_PathUnlocked>
+  <UIRethemedPsycasts_Paths>Пути</UIRethemedPsycasts_Paths>
+  <UIRethemedPsycasts_PathsHelp>Каждый путь представляет собой набор психкастов. Точка открывает тропинку, затем ее психкасты изучаются в порядке. Держите ctrl и поворачивайте колесо мыши до размера карт.</UIRethemedPsycasts_PathsHelp>
+  <UIRethemedPsycasts_Points>{0} баллы</UIRethemedPsycasts_Points>
+  <UIRethemedPsycasts_PointsWord>очки</UIRethemedPsycasts_PointsWord>
+  <UIRethemedPsycasts_PreviousPath>Предыдущий путь</UIRethemedPsycasts_PreviousPath>
+  <UIRethemedPsycasts_PsyringPart>Окно пси-кольца</UIRethemedPsycasts_PsyringPart>
+  <UIRethemedPsycasts_PsyringTitle>Выберите пси-способность</UIRethemedPsycasts_PsyringTitle>
+  <UIRethemedPsycasts_PsysetCount>{0} психеи</UIRethemedPsycasts_PsysetCount>
+  <UIRethemedPsycasts_PsysetPart>Окна наборов способностей</UIRethemedPsycasts_PsysetPart>
+  <UIRethemedPsycasts_PsysetPathsHelp>Их пути, по одному за раз, стрелки переворачивают страницу, перетаскивают в содержимое выученный псикаст, а те, которые они не выучили, затемняются.</UIRethemedPsycasts_PsysetPathsHelp>
+  <UIRethemedPsycasts_Psysets>Наборы способностей</UIRethemedPsycasts_Psysets>
+  <UIRethemedPsycasts_PsysetsHelp>Псисет - это группа их псикастов. Их псисет-команда переключается, какая группа показывает. Откройте один, чтобы перетащить в него изученные псикасты.</UIRethemedPsycasts_PsysetsHelp>
+  <UIRethemedPsycasts_PulseRate>Скорость пульса</UIRethemedPsycasts_PulseRate>
+  <UIRethemedPsycasts_RemoveConfirm>Удалить психушку {0}?</UIRethemedPsycasts_RemoveConfirm>
+  <UIRethemedPsycasts_RemovePsyset>Удалить набор</UIRethemedPsycasts_RemovePsyset>
+  <UIRethemedPsycasts_RemoveTip>Удалите психику.</UIRethemedPsycasts_RemoveTip>
+  <UIRethemedPsycasts_RenameTip>Дает питомцу новое имя.</UIRethemedPsycasts_RenameTip>
+  <UIRethemedPsycasts_Settings_ArtStrengthTip>Установите, насколько сильно карточное искусство показывает в каждом круге. Нижний позволяет линиям дерева и звездам показывать сквозь.</UIRethemedPsycasts_Settings_ArtStrengthTip>
+  <UIRethemedPsycasts_Settings_Canvas>Специализация</UIRethemedPsycasts_Settings_Canvas>
+  <UIRethemedPsycasts_Settings_CanvasTip>Нарисуйте окно специализации из Psycasts2 в теме. Его созвездие сохраняет собственный вид Psycasts2.</UIRethemedPsycasts_Settings_CanvasTip>
+  <UIRethemedPsycasts_Settings_CardArtTip>На дереве, за его псикастами, изображено карточное искусство каждого пути, и кнопка на стойке заголовка тоже его переключает.</UIRethemedPsycasts_Settings_CardArtTip>
+  <UIRethemedPsycasts_Settings_CardPick>Выбор карточки</UIRethemedPsycasts_Settings_CardPick>
+  <UIRethemedPsycasts_Settings_CardPickTip>Нарисуйте карту Просвещения из Psycasts2 в теме.</UIRethemedPsycasts_Settings_CardPickTip>
+  <UIRethemedPsycasts_Settings_CardSizeTip>Устанавливает, насколько велики карты пути. Ctrl и колесо мыши над ними тоже это делают.</UIRethemedPsycasts_Settings_CardSizeTip>
+  <UIRethemedPsycasts_Settings_CasterColumn>псайкер</UIRethemedPsycasts_Settings_CasterColumn>
+  <UIRethemedPsycasts_Settings_CasterList>Список псикастеров</UIRethemedPsycasts_Settings_CasterList>
+  <UIRethemedPsycasts_Settings_CasterListTip>Нарисуйте вкладку Псайкеры из Psycasts2 в теме.</UIRethemedPsycasts_Settings_CasterListTip>
+  <UIRethemedPsycasts_Settings_Dialogs>Диалоги</UIRethemedPsycasts_Settings_Dialogs>
+  <UIRethemedPsycasts_Settings_DialogsTip>Нарисуйте окна Psycasts2, в которых задаются вопросы, такие как инвестирование точки навыков.</UIRethemedPsycasts_Settings_DialogsTip>
+  <UIRethemedPsycasts_Settings_EvenCircleTip>Каждый путь проходит на одинаковом расстоянии от центра, в одном круге. Кнопка на его стойке заголовка тоже переключает его.</UIRethemedPsycasts_Settings_EvenCircleTip>
+  <UIRethemedPsycasts_Settings_FogOfWarTip>Каждый псих скрывает каждый псих больше, чем шаг вперед. Каждый показывает, как только он может научиться этому.</UIRethemedPsycasts_Settings_FogOfWarTip>
+  <UIRethemedPsycasts_Settings_FullScreenTip>Заполняет весь экран, когда открывается вкладка. Кнопка на его строке заголовка включает и выключает его тоже.</UIRethemedPsycasts_Settings_FullScreenTip>
+  <UIRethemedPsycasts_Settings_GlowStrengthTip>Установите, насколько ярко дерево светится и пульсирует. При 0 нет ни одного.</UIRethemedPsycasts_Settings_GlowStrengthTip>
+  <UIRethemedPsycasts_Settings_HiddenViewTip>Показаны только пути, которые разблокировал заклинатель. Кнопка на его стойке заголовка включает и выключает его.</UIRethemedPsycasts_Settings_HiddenViewTip>
+  <UIRethemedPsycasts_Settings_PathTabsTip>Разбивает дорожки на вкладки, когда мод добавляет свои собственные.</UIRethemedPsycasts_Settings_PathTabsTip>
+  <UIRethemedPsycasts_Settings_PathsColumn>пути</UIRethemedPsycasts_Settings_PathsColumn>
+  <UIRethemedPsycasts_Settings_Psyring>Шприцевое окно</UIRethemedPsycasts_Settings_Psyring>
+  <UIRethemedPsycasts_Settings_PsyringTip>Нарисуйте окно для изготовления шприца в теме.</UIRethemedPsycasts_Settings_PsyringTip>
+  <UIRethemedPsycasts_Settings_Psysets>Окна наборов способностей</UIRethemedPsycasts_Settings_Psysets>
+  <UIRethemedPsycasts_Settings_PsysetsTip>Нарисуйте окно и список психеток в теме.</UIRethemedPsycasts_Settings_PsysetsTip>
+  <UIRethemedPsycasts_Settings_PulseRateTip>Устанавливает, как часто пульсируют вдоль линий дерева и как быстро дышат его свечения. При 0 все остается неподвижным.</UIRethemedPsycasts_Settings_PulseRateTip>
+  <UIRethemedPsycasts_Settings_Tab>Вкладка пси-способностей</UIRethemedPsycasts_Settings_Tab>
+  <UIRethemedPsycasts_Settings_TabCard>Вкладка пси-способностей</UIRethemedPsycasts_Settings_TabCard>
+  <UIRethemedPsycasts_Settings_TabHint>Заполняется ли вкладка экраном, какие пути и психкаты она показывает, показывает ли пассивное дерево, насколько широка колонка заклепщика и насколько велика вкладка, когда она не является полным экраном.</UIRethemedPsycasts_Settings_TabHint>
+  <UIRethemedPsycasts_Settings_TabName>Вкладка пси-способностей</UIRethemedPsycasts_Settings_TabName>
+  <UIRethemedPsycasts_Settings_TabTip>Применяет тему к вкладке пси-способностей.</UIRethemedPsycasts_Settings_TabTip>
+  <UIRethemedPsycasts_Settings_TreeViewTip>Каждый путь показывается как одно дерево, каждое из которых имеет форму после эмблемы. Кнопка на титульном столбе тоже переключает его.</UIRethemedPsycasts_Settings_TreeViewTip>
+  <UIRethemedPsycasts_StatsGrowTip>Число по каждому показателю - это то, что каждый уровень добавляет к нему. Более высокое просветление добавляет больше. Нет никакого Обновления, поскольку очки, потраченные на статистику, будут потеряны.</UIRethemedPsycasts_StatsGrowTip>
+  <UIRethemedPsycasts_StatsHelp>Их нейронная теплота, чувствительность и психоцентрическая статистика. Обновление тратит время на улучшение всех. Сдвиг на 10 или ctrl на 100. Зависимость от состояния для того, что он делает.</UIRethemedPsycasts_StatsHelp>
+  <UIRethemedPsycasts_TreeHelp>Каждый путь находится вокруг своих точек посередине. Нажмите на ворота или псикаст, чтобы пойти на его путь. Как только там, нажмите на освещенные ворота, чтобы разблокировать путь, затем его псикасты в порядке. Кнопки на этой полосе идут на каждый путь тоже. Перетащите, чтобы двигаться вокруг дерева и прокрутите, чтобы увеличить. Нажмите на середину, чтобы снова увидеть все дерево.</UIRethemedPsycasts_TreeHelp>
+  <UIRethemedPsycasts_TreeView>Дерево пассивных навыков</UIRethemedPsycasts_TreeView>
+  <UIRethemedPsycasts_TreeViewOffTip>Пути показывают как карты.</UIRethemedPsycasts_TreeViewOffTip>
+  <UIRethemedPsycasts_TreeViewOnTip>Каждый путь показывается как одно дерево вокруг очков заклинателя.</UIRethemedPsycasts_TreeViewOnTip>
+  <UIRethemedPsycasts_Undiscovered>Необнаруженный</UIRethemedPsycasts_Undiscovered>
+  <UIRethemedPsycasts_UnfoldPaths>Покажи кнопки пути</UIRethemedPsycasts_UnfoldPaths>
+  <UIRethemedPsycasts_UnfoldPathsTip>Нажимает кнопку для каждого пути обратно.</UIRethemedPsycasts_UnfoldPathsTip>
+  <UIRethemedPsycasts_UnlockFocus>Разблокировать {0}</UIRethemedPsycasts_UnlockFocus>
+  <UIRethemedPsycasts_UnlockFocusTip>Потратьте время, чтобы позволить им медитировать с ним.</UIRethemedPsycasts_UnlockFocusTip>
+  <UIRethemedPsycasts_UpgradeTimes>Обновление ×{0}</UIRethemedPsycasts_UpgradeTimes>
+  <UIRethemedPsycasts_UpgradeTip>Потратил очко, чтобы поднять статистику, подержите смещение 10 или ctrl 100.</UIRethemedPsycasts_UpgradeTip>
+</LanguageData>

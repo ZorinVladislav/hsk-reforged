@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SmartFarming_EarliestHarvest.description>Первый день сбора урожая в зоне, из прогноза Smart Farming о погоде и сезонах. В красном цвете, когда прогнозирует гибель растений. Показаны, пока урожай не будет готов.</SmartFarming_EarliestHarvest.description>
+  <SmartFarming_EarliestHarvest.label>Самый ранний урожай</SmartFarming_EarliestHarvest.label>
+  <SmartFarming_EarliestHarvest.noText>Умирает первым</SmartFarming_EarliestHarvest.noText>
+  <SmartFarming_PotentialNutrition.description>Питание, которое урожай зоны даст на урожае, от Smart Farming.</SmartFarming_PotentialNutrition.description>
+  <SmartFarming_PotentialNutrition.label>Потенциальное питание</SmartFarming_PotentialNutrition.label>
+  <SmartFarming_WeakestFertility.description>Наименее плодородная почва в зоне, от Smart Farming. Урожай там растет медленнее всего.</SmartFarming_WeakestFertility.description>
+  <SmartFarming_WeakestFertility.label>Самая слабая фертильность</SmartFarming_WeakestFertility.label>
+</LanguageData>

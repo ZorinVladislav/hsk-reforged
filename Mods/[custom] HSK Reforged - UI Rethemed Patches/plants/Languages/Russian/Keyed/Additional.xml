@@ -1,0 +1,543 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedPlants_AlsoNeeds>Также необходимо {0}</UIRethemedPlants_AlsoNeeds>
+  <UIRethemedPlants_AlsoNeedsTip>Также требуется {0}.</UIRethemedPlants_AlsoNeedsTip>
+  <UIRethemedPlants_AsHarvestedTip>Урожай, как он собран.</UIRethemedPlants_AsHarvestedTip>
+  <UIRethemedPlants_BeautyBothTip>В помещении {0} · на открытом воздухе {1}</UIRethemedPlants_BeautyBothTip>
+  <UIRethemedPlants_BeautyIndoors>Растение в помещении</UIRethemedPlants_BeautyIndoors>
+  <UIRethemedPlants_BeautyOutdoors>Растение на открытом воздухе</UIRethemedPlants_BeautyOutdoors>
+  <UIRethemedPlants_BeautyTip>Красота от каждого растения: {0}.</UIRethemedPlants_BeautyTip>
+  <UIRethemedPlants_CalendarClick>Нажмите, чтобы увидеть день в календаре.</UIRethemedPlants_CalendarClick>
+  <UIRethemedPlants_Calendar_Growers>{0} {1}</UIRethemedPlants_Calendar_Growers>
+  <UIRethemedPlants_Calendar_Harvest>Готово ({0}): {1}</UIRethemedPlants_Calendar_Harvest>
+  <UIRethemedPlants_Calendar_HarvestMoved>{0} готов: {1} ({2})</UIRethemedPlants_Calendar_HarvestMoved>
+  <UIRethemedPlants_Calendar_HarvestNow>{0} для сбора урожая: {1}</UIRethemedPlants_Calendar_HarvestNow>
+  <UIRethemedPlants_Calendar_Later>Спустя {0}</UIRethemedPlants_Calendar_Later>
+  <UIRethemedPlants_Calendar_MovedTip>Сначала он был описан как {0}.</UIRethemedPlants_Calendar_MovedTip>
+  <UIRethemedPlants_Calendar_Sooner>{0} раньше</UIRethemedPlants_Calendar_Sooner>
+  <UIRethemedPlants_Calendar_Spread>Первый {0}, последний {1}</UIRethemedPlants_Calendar_Spread>
+  <UIRethemedPlants_Calendar_Unsown>{0} клетки еще не посеяны</UIRethemedPlants_Calendar_Unsown>
+  <UIRethemedPlants_Calendar_Yield>О {0} {1}.</UIRethemedPlants_Calendar_Yield>
+  <UIRethemedPlants_Cells>{0} клетки</UIRethemedPlants_Cells>
+  <UIRethemedPlants_ColonistsHereTip>Поселенцев здесь: {0}.</UIRethemedPlants_ColonistsHereTip>
+  <UIRethemedPlants_CropColdTip>Холод убивает их прежде, чем большинство из них вырастает.</UIRethemedPlants_CropColdTip>
+  <UIRethemedPlants_CropGrown>{0} {1} выращенный</UIRethemedPlants_CropGrown>
+  <UIRethemedPlants_CropNowTip>Большинство из них выращивается, готово к уборке урожая.</UIRethemedPlants_CropNowTip>
+  <UIRethemedPlants_CropTip>Большинство готово к {0}.</UIRethemedPlants_CropTip>
+  <UIRethemedPlants_DayUnit>день</UIRethemedPlants_DayUnit>
+  <UIRethemedPlants_Days>{0} дн.</UIRethemedPlants_Days>
+  <UIRethemedPlants_DaysUnit>дни</UIRethemedPlants_DaysUnit>
+  <UIRethemedPlants_Feeds>Кормление</UIRethemedPlants_Feeds>
+  <UIRethemedPlants_FeedsAnimals>Ваших животных: {0}</UIRethemedPlants_FeedsAnimals>
+  <UIRethemedPlants_FeedsAnimalsTip>Ваши животные ({0}) потребляют {1} ед. питательности в сутки. Здесь доступно {2}.</UIRethemedPlants_FeedsAnimalsTip>
+  <UIRethemedPlants_Fertility>Фертильность необходима</UIRethemedPlants_Fertility>
+  <UIRethemedPlants_FertilityAny>любой</UIRethemedPlants_FertilityAny>
+  <UIRethemedPlants_FertilityAnyTip>Вырастает одинаково на любой почве.</UIRethemedPlants_FertilityAnyTip>
+  <UIRethemedPlants_FertilityHereTip>Почва здесь {0}.</UIRethemedPlants_FertilityHereTip>
+  <UIRethemedPlants_FertilityJustTip>Только достаточно.</UIRethemedPlants_FertilityJustTip>
+  <UIRethemedPlants_FertilityTip>Нуждается в {0} фертильности или больше.</UIRethemedPlants_FertilityTip>
+  <UIRethemedPlants_FiltersHideAll>Фильтры скрывают все растения.</UIRethemedPlants_FiltersHideAll>
+  <UIRethemedPlants_Fold>Нажмите, чтобы сложить его.</UIRethemedPlants_Fold>
+  <UIRethemedPlants_FoldAllTip>Откладывает все виды.</UIRethemedPlants_FoldAllTip>
+  <UIRethemedPlants_FromPlants>{0} растения</UIRethemedPlants_FromPlants>
+  <UIRethemedPlants_FromPlantsTip>С растений: {0}.</UIRethemedPlants_FromPlantsTip>
+  <UIRethemedPlants_FromSowing>из сеяния</UIRethemedPlants_FromSowing>
+  <UIRethemedPlants_GearTip>Настройки пикера.</UIRethemedPlants_GearTip>
+  <UIRethemedPlants_GroupByKindTip>Растения сортируются по видам, каждый под заголовком, который складывается.</UIRethemedPlants_GroupByKindTip>
+  <UIRethemedPlants_GrowingNowTip>Сейчас здесь растёт {0}.</UIRethemedPlants_GrowingNowTip>
+  <UIRethemedPlants_GrowsHereOnly>Только то, что растет здесь</UIRethemedPlants_GrowsHereOnly>
+  <UIRethemedPlants_GrowsHereOnlyTip>Скрывает растения, которые здесь не растут.</UIRethemedPlants_GrowsHereOnlyTip>
+  <UIRethemedPlants_HarvestSort_Danger>Опасность</UIRethemedPlants_HarvestSort_Danger>
+  <UIRethemedPlants_HarvestSort_DangerTip>Хуже всего сначала: что умирает или останавливается, а потом что сдерживает.</UIRethemedPlants_HarvestSort_DangerTip>
+  <UIRethemedPlants_HarvestSort_NameTip>Названия или названия производителей.</UIRethemedPlants_HarvestSort_NameTip>
+  <UIRethemedPlants_HarvestSort_NutritionTip>Большинство диет в первый день. Дикие растения следуют за питанием, которое они содержат.</UIRethemedPlants_HarvestSort_NutritionTip>
+  <UIRethemedPlants_HarvestSort_Ready>Готовы к скорому</UIRethemedPlants_HarvestSort_Ready>
+  <UIRethemedPlants_HarvestSort_ReadyTip>Скоро будет готово первое, что не будет готово последнее.</UIRethemedPlants_HarvestSort_ReadyTip>
+  <UIRethemedPlants_HarvestSort_Value>Достойный</UIRethemedPlants_HarvestSort_Value>
+  <UIRethemedPlants_HarvestSort_ValueTip>Больше всего серебра в земле.</UIRethemedPlants_HarvestSort_ValueTip>
+  <UIRethemedPlants_HarvestTip>О {0} {1}, стоит {2}.</UIRethemedPlants_HarvestTip>
+  <UIRethemedPlants_HarvestTitle>Урожай</UIRethemedPlants_HarvestTitle>
+  <UIRethemedPlants_HarvestsPart>Сбор урожая</UIRethemedPlants_HarvestsPart>
+  <UIRethemedPlants_Harvests_AllGrownNote>Все выросли</UIRethemedPlants_Harvests_AllGrownNote>
+  <UIRethemedPlants_Harvests_AllRunning>все бегут</UIRethemedPlants_Harvests_AllRunning>
+  <UIRethemedPlants_Harvests_AllSown>Каждая клетка посеяна</UIRethemedPlants_Harvests_AllSown>
+  <UIRethemedPlants_Harvests_AlongNote>этого урожая</UIRethemedPlants_Harvests_AlongNote>
+  <UIRethemedPlants_Harvests_AnimalsFed>Животные, которых кормят</UIRethemedPlants_Harvests_AnimalsFed>
+  <UIRethemedPlants_Harvests_AnimalsFedNote>{0} Питание животных</UIRethemedPlants_Harvests_AnimalsFedNote>
+  <UIRethemedPlants_Harvests_AnimalsFedTip>Кормовые культуры дают {0} ед. питательности в сутки. Животные ({1}), которые едят {2}, потребляют {3} в сутки.</UIRethemedPlants_Harvests_AnimalsFedTip>
+  <UIRethemedPlants_Harvests_AutoGrowthTip>Как далеко зашел этот урожай.</UIRethemedPlants_Harvests_AutoGrowthTip>
+  <UIRethemedPlants_Harvests_AutoNowTip>Урожай готов в установках ({0}) и ждёт сбора.</UIRethemedPlants_Harvests_AutoNowTip>
+  <UIRethemedPlants_Harvests_AutoReadyTip>Первый из них выполняется {0}.</UIRethemedPlants_Harvests_AutoReadyTip>
+  <UIRethemedPlants_Harvests_Blight>Зараза</UIRethemedPlants_Harvests_Blight>
+  <UIRethemedPlants_Harvests_BlightTip>Заражено растений: {0}. Зараза распространяется на соседние растения. Срубите больные.</UIRethemedPlants_Harvests_BlightTip>
+  <UIRethemedPlants_Harvests_BrokenDown>Сломленный вниз</UIRethemedPlants_Harvests_BrokenDown>
+  <UIRethemedPlants_Harvests_BrokenDownAutoTip>Сломано установок: {0}. Рост возобновится после ремонта.</UIRethemedPlants_Harvests_BrokenDownAutoTip>
+  <UIRethemedPlants_Harvests_CardClick>Нажмите, чтобы увидеть его детали. Дважды щелкните, чтобы показать его на карте.</UIRethemedPlants_Harvests_CardClick>
+  <UIRethemedPlants_Harvests_CellsPlanted>клетки, высаженные</UIRethemedPlants_Harvests_CellsPlanted>
+  <UIRethemedPlants_Harvests_ChangeAutoTip>Выбирает его и открывает собственную вкладку, где подбирается то, что он выращивает.</UIRethemedPlants_Harvests_ChangeAutoTip>
+  <UIRethemedPlants_Harvests_ChangePlant>Вырасти что-нибудь другое</UIRethemedPlants_Harvests_ChangePlant>
+  <UIRethemedPlants_Harvests_ChangePlantTip>Выберите растение, чтобы расти здесь, как это делает его собственная кнопка.</UIRethemedPlants_Harvests_ChangePlantTip>
+  <UIRethemedPlants_Harvests_ColdKills>Холод убивает его</UIRethemedPlants_Harvests_ColdKills>
+  <UIRethemedPlants_Harvests_ColdKillsTip>Холод убивает урожай {1}, прежде чем большая часть его выращивается.</UIRethemedPlants_Harvests_ColdKillsTip>
+  <UIRethemedPlants_Harvests_ColonistsFed>Колонисты кормили</UIRethemedPlants_Harvests_ColonistsFed>
+  <UIRethemedPlants_Harvests_ColonistsFedNote>кормить их своими растениями</UIRethemedPlants_Harvests_ColonistsFedNote>
+  <UIRethemedPlants_Harvests_ColonistsFedTip>При повторном посеве после каждой уборки пищевые культуры дают {0} ед. питательности в сутки. Поселенцы и заключённые ({1}) потребляют {2} в сутки.\n\nРасчёт для сырых продуктов. Готовых блюд хватит на дольше.</UIRethemedPlants_Harvests_ColonistsFedTip>
+  <UIRethemedPlants_Harvests_Conditions>Растущие условия</UIRethemedPlants_Harvests_Conditions>
+  <UIRethemedPlants_Harvests_CropIn>{0} в {1}</UIRethemedPlants_Harvests_CropIn>
+  <UIRethemedPlants_Harvests_Crops>Посевы</UIRethemedPlants_Harvests_Crops>
+  <UIRethemedPlants_Harvests_DangerOnly>Только у растений проблемы</UIRethemedPlants_Harvests_DangerOnly>
+  <UIRethemedPlants_Harvests_DangerOnlyTip>Спрятал урожай, не ошибся.</UIRethemedPlants_Harvests_DangerOnlyTip>
+  <UIRethemedPlants_Harvests_Dying>Умирать</UIRethemedPlants_Harvests_Dying>
+  <UIRethemedPlants_Harvests_DyingDark>Слишком долго без света</UIRethemedPlants_Harvests_DyingDark>
+  <UIRethemedPlants_Harvests_DyingGround>Земля им не подходит</UIRethemedPlants_Harvests_DyingGround>
+  <UIRethemedPlants_Harvests_DyingLight>В свете</UIRethemedPlants_Harvests_DyingLight>
+  <UIRethemedPlants_Harvests_DyingNoPollution>Земля не загрязнена</UIRethemedPlants_Harvests_DyingNoPollution>
+  <UIRethemedPlants_Harvests_DyingOld>старость</UIRethemedPlants_Harvests_DyingOld>
+  <UIRethemedPlants_Harvests_DyingPollution>Земля загрязнена</UIRethemedPlants_Harvests_DyingPollution>
+  <UIRethemedPlants_Harvests_DyingTip>Погибают растения ({0}). Причина: {2}. Первое погибнет примерно через {3} дн.</UIRethemedPlants_Harvests_DyingTip>
+  <UIRethemedPlants_Harvests_DyingVacuum>В вакууме</UIRethemedPlants_Harvests_DyingVacuum>
+  <UIRethemedPlants_Harvests_EachHarvest>Каждый урожай</UIRethemedPlants_Harvests_EachHarvest>
+  <UIRethemedPlants_Harvests_EveryDays>каждые {0} дн.</UIRethemedPlants_Harvests_EveryDays>
+  <UIRethemedPlants_Harvests_EveryoneHere>Все здесь</UIRethemedPlants_Harvests_EveryoneHere>
+  <UIRethemedPlants_Harvests_EveryoneHereTip>При полном созревании получится {0} ед. питательности. Поселенцы и заключённые ({1}) потребляют {2} в сутки.</UIRethemedPlants_Harvests_EveryoneHereTip>
+  <UIRethemedPlants_Harvests_ForHarvestNote>для сбора урожая</UIRethemedPlants_Harvests_ForHarvestNote>
+  <UIRethemedPlants_Harvests_Freezing>Замораживание</UIRethemedPlants_Harvests_Freezing>
+  <UIRethemedPlants_Harvests_FreezingTip>Ниже {1} холод может убить его в любой момент.</UIRethemedPlants_Harvests_FreezingTip>
+  <UIRethemedPlants_Harvests_GearTip>Настройки вкладки "Урожаи".</UIRethemedPlants_Harvests_GearTip>
+  <UIRethemedPlants_Harvests_GroupByKindTip>Посевы сортировались по видам растений, каждый под заголовком, который складывается.</UIRethemedPlants_Harvests_GroupByKindTip>
+  <UIRethemedPlants_Harvests_GrowersCount>{0} Для производителей</UIRethemedPlants_Harvests_GrowersCount>
+  <UIRethemedPlants_Harvests_Grown>Выросший</UIRethemedPlants_Harvests_Grown>
+  <UIRethemedPlants_Harvests_GrownIn>Созреет за {0} дн.</UIRethemedPlants_Harvests_GrownIn>
+  <UIRethemedPlants_Harvests_GrownNote>взрослый</UIRethemedPlants_Harvests_GrownNote>
+  <UIRethemedPlants_Harvests_Growth>Рост</UIRethemedPlants_Harvests_Growth>
+  <UIRethemedPlants_Harvests_GrowthTip>Как далеко выросло среднее растение?</UIRethemedPlants_Harvests_GrowthTip>
+  <UIRethemedPlants_Harvests_HarvestOff>Не собрано</UIRethemedPlants_Harvests_HarvestOff>
+  <UIRethemedPlants_Harvests_HarvestOffTip>{0} находится в этой зоне, поэтому никто не собирает ее {1}.</UIRethemedPlants_Harvests_HarvestOffTip>
+  <UIRethemedPlants_Harvests_HarvestSwitch>Сбор урожая</UIRethemedPlants_Harvests_HarvestSwitch>
+  <UIRethemedPlants_Harvests_Harvesters>Жатва</UIRethemedPlants_Harvests_Harvesters>
+  <UIRethemedPlants_Harvests_HarvestersMechsTip>Твои мехи тоже так делают.</UIRethemedPlants_Harvests_HarvestersMechsTip>
+  <UIRethemedPlants_Harvests_HarvestersNote>Режущий завод</UIRethemedPlants_Harvests_HarvestersNote>
+  <UIRethemedPlants_Harvests_HarvestersTip>Рубкой растений занимаются {0} из {1} поселенцев на карте. Они собирают отмеченный урожай.</UIRethemedPlants_Harvests_HarvestersTip>
+  <UIRethemedPlants_Harvests_Idle>Нечего расти</UIRethemedPlants_Harvests_Idle>
+  <UIRethemedPlants_Harvests_IdleAutoTip>Не выбрана культура для установок: {0}. Задайте её на вкладке установки.</UIRethemedPlants_Harvests_IdleAutoTip>
+  <UIRethemedPlants_Harvests_LeftEmpty>{0} клетки остаются пустыми</UIRethemedPlants_Harvests_LeftEmpty>
+  <UIRethemedPlants_Harvests_Light>Свет</UIRethemedPlants_Harvests_Light>
+  <UIRethemedPlants_Harvests_LightTip>{0} он под открытым небом. Под крышей его лампы имеют его расти со скоростью {1}.</UIRethemedPlants_Harvests_LightTip>
+  <UIRethemedPlants_Harvests_MarkClick>Нажмите, чтобы отметить {0} готов сейчас, как это делает кнопка Harvest.</UIRethemedPlants_Harvests_MarkClick>
+  <UIRethemedPlants_Harvests_MarkedTitle>Отмечено</UIRethemedPlants_Harvests_MarkedTitle>
+  <UIRethemedPlants_Harvests_NeverReady>Не будет готов</UIRethemedPlants_Harvests_NeverReady>
+  <UIRethemedPlants_Harvests_NeverReadyTip>В предпоследнюю погоду большая часть не будет выращена в течение двух лет.</UIRethemedPlants_Harvests_NeverReadyTip>
+  <UIRethemedPlants_Harvests_NextHarvest>Следующий Урожай</UIRethemedPlants_Harvests_NextHarvest>
+  <UIRethemedPlants_Harvests_NextNowTip>«{0}» можно собирать. Готово культур: {1}.</UIRethemedPlants_Harvests_NextNowTip>
+  <UIRethemedPlants_Harvests_NextTip>{0} готово к {1}.</UIRethemedPlants_Harvests_NextTip>
+  <UIRethemedPlants_Harvests_NoAnimals>Никаких животных</UIRethemedPlants_Harvests_NoAnimals>
+  <UIRethemedPlants_Harvests_NoAnimalsTip>Ни одно ваше животное не ест {0}.</UIRethemedPlants_Harvests_NoAnimalsTip>
+  <UIRethemedPlants_Harvests_NoColonists>колонистов нет</UIRethemedPlants_Harvests_NoColonists>
+  <UIRethemedPlants_Harvests_NoColonistsTip>Никто на ваших картах не ест.</UIRethemedPlants_Harvests_NoColonistsTip>
+  <UIRethemedPlants_Harvests_NoCrops>Зоны выращивания и бассейны гидропоники показывают здесь, а с помощью кнопки желудя можно собирать дикие растения.</UIRethemedPlants_Harvests_NoCrops>
+  <UIRethemedPlants_Harvests_NoCropsOrWild>Пока нет посевов, и нет диких растений, чтобы собирать урожай там, где были ваши колонисты.</UIRethemedPlants_Harvests_NoCropsOrWild>
+  <UIRethemedPlants_Harvests_NoDetails>Нажмите на урожай, чтобы увидеть его детали.</UIRethemedPlants_Harvests_NoDetails>
+  <UIRethemedPlants_Harvests_NoFuel>Из топлива</UIRethemedPlants_Harvests_NoFuel>
+  <UIRethemedPlants_Harvests_NoFuelAutoTip>Нет топлива в установках: {0}. Для роста требуется заправка.</UIRethemedPlants_Harvests_NoFuelAutoTip>
+  <UIRethemedPlants_Harvests_NoHarvesters>Никто не собирается собирать</UIRethemedPlants_Harvests_NoHarvesters>
+  <UIRethemedPlants_Harvests_NoHarvestersTip>Некоторые отмечены, но никто здесь не занимается вырубкой растений, работой, которая их собирает.</UIRethemedPlants_Harvests_NoHarvestersTip>
+  <UIRethemedPlants_Harvests_NoNextTip>Ничто в земле не растет к урожаю.</UIRethemedPlants_Harvests_NoNextTip>
+  <UIRethemedPlants_Harvests_NoPowerNeeded>Не нуждается в власти</UIRethemedPlants_Harvests_NoPowerNeeded>
+  <UIRethemedPlants_Harvests_NoPowerNeededTip>Им не нужно никакой власти, чтобы бежать.</UIRethemedPlants_Harvests_NoPowerNeededTip>
+  <UIRethemedPlants_Harvests_NoPowerNote>нет питания</UIRethemedPlants_Harvests_NoPowerNote>
+  <UIRethemedPlants_Harvests_NoSowing>Сеять</UIRethemedPlants_Harvests_NoSowing>
+  <UIRethemedPlants_Harvests_NoSowingTip>Посев запрещён. Пустые клетки ({0}) останутся незасеянными.</UIRethemedPlants_Harvests_NoSowingTip>
+  <UIRethemedPlants_Harvests_NoneRunning>не бегать</UIRethemedPlants_Harvests_NoneRunning>
+  <UIRethemedPlants_Harvests_NoneRunningTip>Ни один из них не бегает, поэтому ничто не растет, пока не будет.</UIRethemedPlants_Harvests_NoneRunningTip>
+  <UIRethemedPlants_Harvests_NotReady>Не будет готов</UIRethemedPlants_Harvests_NotReady>
+  <UIRethemedPlants_Harvests_NothingGrowing>Ничего не растет</UIRethemedPlants_Harvests_NothingGrowing>
+  <UIRethemedPlants_Harvests_NothingPlanted>ничего не посажено</UIRethemedPlants_Harvests_NothingPlanted>
+  <UIRethemedPlants_Harvests_NothingPlantedTip>Пока ничего не осталось в земле.</UIRethemedPlants_Harvests_NothingPlantedTip>
+  <UIRethemedPlants_Harvests_NothingToHarvest>Нечего собирать</UIRethemedPlants_Harvests_NothingToHarvest>
+  <UIRethemedPlants_Harvests_NothingToHarvestTip>Он выращивается для того, как выглядит, а не для урожая.</UIRethemedPlants_Harvests_NothingToHarvestTip>
+  <UIRethemedPlants_Harvests_OfCount>из {0}</UIRethemedPlants_Harvests_OfCount>
+  <UIRethemedPlants_Harvests_OnAverage>в среднем</UIRethemedPlants_Harvests_OnAverage>
+  <UIRethemedPlants_Harvests_OpenSky>Открытое небо</UIRethemedPlants_Harvests_OpenSky>
+  <UIRethemedPlants_Harvests_PartSky>Под открытым небом: {0}</UIRethemedPlants_Harvests_PartSky>
+  <UIRethemedPlants_Harvests_Planted>Посаженный</UIRethemedPlants_Harvests_Planted>
+  <UIRethemedPlants_Harvests_PlantedTip>Растений: {0}. Пригодных клеток: {1}.</UIRethemedPlants_Harvests_PlantedTip>
+  <UIRethemedPlants_Harvests_PlantsCount>Растений: {0}</UIRethemedPlants_Harvests_PlantsCount>
+  <UIRethemedPlants_Harvests_Power>Мощность</UIRethemedPlants_Harvests_Power>
+  <UIRethemedPlants_Harvests_PowerNote>когда бегать</UIRethemedPlants_Harvests_PowerNote>
+  <UIRethemedPlants_Harvests_PowerTip>Они используют {0} W, все говорят, пока они бегут.</UIRethemedPlants_Harvests_PowerTip>
+  <UIRethemedPlants_Harvests_ReadyIn>Готовы к {0} дням</UIRethemedPlants_Harvests_ReadyIn>
+  <UIRethemedPlants_Harvests_ReadyNow>Готовы к сбору урожая</UIRethemedPlants_Harvests_ReadyNow>
+  <UIRethemedPlants_Harvests_ReadyOnly>Только урожай готов к уборке</UIRethemedPlants_Harvests_ReadyOnly>
+  <UIRethemedPlants_Harvests_ReadyOnlyTip>Спрятанные культуры продолжают расти.</UIRethemedPlants_Harvests_ReadyOnlyTip>
+  <UIRethemedPlants_Harvests_Running>Бегать</UIRethemedPlants_Harvests_Running>
+  <UIRethemedPlants_Harvests_RunningTip>{0} из {1} работают.</UIRethemedPlants_Harvests_RunningTip>
+  <UIRethemedPlants_Harvests_RunningWhyTip>Один останавливается для поломки, его переключателя, его мощности или топлива, или, как говорит его собственный мод.</UIRethemedPlants_Harvests_RunningWhyTip>
+  <UIRethemedPlants_Harvests_SearchHint>Поиск посевов...</UIRethemedPlants_Harvests_SearchHint>
+  <UIRethemedPlants_Harvests_ShowClick>Нажмите, чтобы увидеть его в деталях.</UIRethemedPlants_Harvests_ShowClick>
+  <UIRethemedPlants_Harvests_ShowOnMap>Показать на карте</UIRethemedPlants_Harvests_ShowOnMap>
+  <UIRethemedPlants_Harvests_ShowOnMapTip>Закрывает вкладку и выбирает ее на карте.</UIRethemedPlants_Harvests_ShowOnMapTip>
+  <UIRethemedPlants_Harvests_ShowWild>Показать дикие растения</UIRethemedPlants_Harvests_ShowWild>
+  <UIRethemedPlants_Harvests_ShowWildTip>Дикие растения можно собирать среди культур, готовых сейчас или позже: ягоды, исцеляющие и тому подобное.</UIRethemedPlants_Harvests_ShowWildTip>
+  <UIRethemedPlants_Harvests_Soil>Плодородие почв</UIRethemedPlants_Harvests_Soil>
+  <UIRethemedPlants_Harvests_SoilTip>Среднее плодородие почвы — {0}. Скорость роста — {1}.</UIRethemedPlants_Harvests_SoilTip>
+  <UIRethemedPlants_Harvests_Sowing>Сев</UIRethemedPlants_Harvests_Sowing>
+  <UIRethemedPlants_Harvests_SowingGrowersTip>Его производители сеют пустые клетки, пока они обладают энергией.</UIRethemedPlants_Harvests_SowingGrowersTip>
+  <UIRethemedPlants_Harvests_SowingModeClick>Нажмите, чтобы изменить его, как это делает собственная кнопка зоны.</UIRethemedPlants_Harvests_SowingModeClick>
+  <UIRethemedPlants_Harvests_SowingOffClick>Нажмите, чтобы отключить посев, как это делает собственная кнопка зоны.</UIRethemedPlants_Harvests_SowingOffClick>
+  <UIRethemedPlants_Harvests_SowingOffTip>Сев отключается: его пустые клетки остаются пустыми.</UIRethemedPlants_Harvests_SowingOffTip>
+  <UIRethemedPlants_Harvests_SowingOnClick>Нажмите, чтобы включить посев, как это делает собственная кнопка зоны.</UIRethemedPlants_Harvests_SowingOnClick>
+  <UIRethemedPlants_Harvests_SowingOnTip>Зона сеет свои пустые клетки.</UIRethemedPlants_Harvests_SowingOnTip>
+  <UIRethemedPlants_Harvests_Stat_Crops>Посевы</UIRethemedPlants_Harvests_Stat_Crops>
+  <UIRethemedPlants_Harvests_Stat_CropsTip>Растущие зоны и группы производителей, каждая с тем, что она растет.</UIRethemedPlants_Harvests_Stat_CropsTip>
+  <UIRethemedPlants_Harvests_Stat_Danger>В опасности</UIRethemedPlants_Harvests_Stat_Danger>
+  <UIRethemedPlants_Harvests_Stat_DangerTip>Посевы умирают, гибнут или замерзают, или растут не там, где они есть.</UIRethemedPlants_Harvests_Stat_DangerTip>
+  <UIRethemedPlants_Harvests_Stat_HeldBack>Спрятался</UIRethemedPlants_Harvests_Stat_HeldBack>
+  <UIRethemedPlants_Harvests_Stat_HeldBackTip>Посевы замедлились или на пути чего-то: холод, никакой мощности, посев выключен.</UIRethemedPlants_Harvests_Stat_HeldBackTip>
+  <UIRethemedPlants_Harvests_Stat_ReadyTip>Посевы выращиваются и ждут, когда их уберут.</UIRethemedPlants_Harvests_Stat_ReadyTip>
+  <UIRethemedPlants_Harvests_Stopped>Остановлен</UIRethemedPlants_Harvests_Stopped>
+  <UIRethemedPlants_Harvests_StoppedAutoTip>Рост остановлен в установках ({0}). Причины указаны на их вкладках.</UIRethemedPlants_Harvests_StoppedAutoTip>
+  <UIRethemedPlants_Harvests_SwitchedOff>Выключен</UIRethemedPlants_Harvests_SwitchedOff>
+  <UIRethemedPlants_Harvests_SwitchedOffAutoTip>Выключено установок: {0}. Рост возобновится после включения.</UIRethemedPlants_Harvests_SwitchedOffAutoTip>
+  <UIRethemedPlants_Harvests_TemperatureNow>Температура сейчас</UIRethemedPlants_Harvests_TemperatureNow>
+  <UIRethemedPlants_Harvests_ToSow>{0} клетки для сеяния</UIRethemedPlants_Harvests_ToSow>
+  <UIRethemedPlants_Harvests_TooCold>Слишком холодно, чтобы расти</UIRethemedPlants_Harvests_TooCold>
+  <UIRethemedPlants_Harvests_TooColdTip>Он перестает расти ниже {1}.</UIRethemedPlants_Harvests_TooColdTip>
+  <UIRethemedPlants_Harvests_TooHot>Слишком жарко, чтобы расти</UIRethemedPlants_Harvests_TooHot>
+  <UIRethemedPlants_Harvests_TooHotTip>Он перестает расти выше {1}.</UIRethemedPlants_Harvests_TooHotTip>
+  <UIRethemedPlants_Harvests_UnderRoof>Лампы, скорость {0}</UIRethemedPlants_Harvests_UnderRoof>
+  <UIRethemedPlants_Harvests_Unpowered>Нет власти</UIRethemedPlants_Harvests_Unpowered>
+  <UIRethemedPlants_Harvests_UnpoweredAutoTip>Нет питания у установок: {0}. Рост приостановлен.</UIRethemedPlants_Harvests_UnpoweredAutoTip>
+  <UIRethemedPlants_Harvests_UnpoweredPlantsTip>Обесточено установок: {0}. Без питания растения вянут.</UIRethemedPlants_Harvests_UnpoweredPlantsTip>
+  <UIRethemedPlants_Harvests_UnpoweredTip>Нет питания у установок: {0}. Посев невозможен.</UIRethemedPlants_Harvests_UnpoweredTip>
+  <UIRethemedPlants_Harvests_WattsUnit>Вау</UIRethemedPlants_Harvests_WattsUnit>
+  <UIRethemedPlants_Harvests_WildCardTip>Выращивается дико. {0} {1} уборочно, {2} помечено.</UIRethemedPlants_Harvests_WildCardTip>
+  <UIRethemedPlants_Harvests_WildGrowthTip>Медианная степень роста. Собирать урожай можно с {0}. Чем выше зрелость, тем больше урожай.</UIRethemedPlants_Harvests_WildGrowthTip>
+  <UIRethemedPlants_Harvests_WildHarvestTip>Все они выросли, дайте о {0} {1}, стоит {2}. Готовые сейчас дают о {3}.</UIRethemedPlants_Harvests_WildHarvestTip>
+  <UIRethemedPlants_Harvests_WildHarvestable>{0}/{1} Уборочный</UIRethemedPlants_Harvests_WildHarvestable>
+  <UIRethemedPlants_Harvests_WildMarkedCardTip>Вырастая дико. {0} отмечен для сбора урожая.</UIRethemedPlants_Harvests_WildMarkedCardTip>
+  <UIRethemedPlants_Harvests_WildMarkedTip>{0} из них помечены для сбора урожая. {1} Больше можно собрать сейчас.</UIRethemedPlants_Harvests_WildMarkedTip>
+  <UIRethemedPlants_Harvests_WildNeverTip>Ни один из них не будет готов к уборке урожая в ближайшие два года, где они произрастут.</UIRethemedPlants_Harvests_WildNeverTip>
+  <UIRethemedPlants_Harvests_WildNextTip>Следующий урожай созреет к {0}.</UIRethemedPlants_Harvests_WildNextTip>
+  <UIRethemedPlants_Harvests_WildReadyNote>{0} {1} готово</UIRethemedPlants_Harvests_WildReadyNote>
+  <UIRethemedPlants_Harvests_WildReadyTip>Можно собрать урожай с {0}. Нажмите «Собрать», и поселенцы, занятые рубкой растений, приступят к уборке.</UIRethemedPlants_Harvests_WildReadyTip>
+  <UIRethemedPlants_Harvests_WildWhere>Диких: {0}</UIRethemedPlants_Harvests_WildWhere>
+  <UIRethemedPlants_Harvests_WorkTabClick>Нажмите, чтобы открыть вкладку Работа.</UIRethemedPlants_Harvests_WorkTabClick>
+  <UIRethemedPlants_Harvests_Worth>Достойный</UIRethemedPlants_Harvests_Worth>
+  <UIRethemedPlants_Harvests_WorthAutoTip>Каждый урожай {0} {1} стоит {2}.</UIRethemedPlants_Harvests_WorthAutoTip>
+  <UIRethemedPlants_Harvests_WorthCropNote>когда собирают</UIRethemedPlants_Harvests_WorthCropNote>
+  <UIRethemedPlants_Harvests_WorthCropTip>Его урожай {0} {1} стоит {2}, из растений в земле и клеток еще предстоит посеять.</UIRethemedPlants_Harvests_WorthCropTip>
+  <UIRethemedPlants_Harvests_WorthNote>в земле</UIRethemedPlants_Harvests_WorthNote>
+  <UIRethemedPlants_Harvests_WorthTip>Стоимость урожая с уже засеянных и пока пустых клеток: {0}.</UIRethemedPlants_Harvests_WorthTip>
+  <UIRethemedPlants_Harvests_WorthWildTip>Все они вырастут, дадут {0} {1}, стоимостью {2}.</UIRethemedPlants_Harvests_WorthWildTip>
+  <UIRethemedPlants_HelpTipHarvests>Каждый клик и отметка во вкладке, - пояснили в компании.</UIRethemedPlants_HelpTipHarvests>
+  <UIRethemedPlants_HelpTipPicker>Каждый клик и отметка в пикере, - пояснили в компании.</UIRethemedPlants_HelpTipPicker>
+  <UIRethemedPlants_HelpTitleHarvests>Помогите собрать урожай</UIRethemedPlants_HelpTitleHarvests>
+  <UIRethemedPlants_HelpTitlePicker>Помощь в сборе растений</UIRethemedPlants_HelpTitlePicker>
+  <UIRethemedPlants_Help_Acorn>Желудь</UIRethemedPlants_Help_Acorn>
+  <UIRethemedPlants_Help_AcornDoes>Дикие растения, их никто не сеял, поэтому они не считаются ни с одной из плиток колонии.</UIRethemedPlants_Help_AcornDoes>
+  <UIRethemedPlants_Help_AnimalsFed>Животные, которых кормят</UIRethemedPlants_Help_AnimalsFed>
+  <UIRethemedPlants_Help_AnimalsFedDoes>Сколько кормов животных выращивают кормовые культуры.</UIRethemedPlants_Help_AnimalsFedDoes>
+  <UIRethemedPlants_Help_AutoGrowers>Здания</UIRethemedPlants_Help_AutoGrowers>
+  <UIRethemedPlants_Help_AutoGrowersDoes>В здании, где выращивается урожай, есть своя плитка, которая говорит, что она делает и как часто.</UIRethemedPlants_Help_AutoGrowersDoes>
+  <UIRethemedPlants_Help_Basket>Зеленая корзина</UIRethemedPlants_Help_Basket>
+  <UIRethemedPlants_Help_BasketDoes>Готовы к сбору урожая.</UIRethemedPlants_Help_BasketDoes>
+  <UIRethemedPlants_Help_CardInfo>Кнопка "Информация"</UIRethemedPlants_Help_CardInfo>
+  <UIRethemedPlants_Help_CardInfoDoes>Открывает свою информационную карту.</UIRethemedPlants_Help_CardInfoDoes>
+  <UIRethemedPlants_Help_Cards>Карточки</UIRethemedPlants_Help_Cards>
+  <UIRethemedPlants_Help_ChangePlant>Вырасти что-нибудь другое</UIRethemedPlants_Help_ChangePlant>
+  <UIRethemedPlants_Help_ChangePlantDoes>Выбирает другое растение, чтобы расти там, в сборщике. Здание, которое выращивает свой собственный урожай, открывает свою вкладку для него.</UIRethemedPlants_Help_ChangePlantDoes>
+  <UIRethemedPlants_Help_ClickAway>Кликните снаружи</UIRethemedPlants_Help_ClickAway>
+  <UIRethemedPlants_Help_ClickAwayDoes>Закрывает окно, так как закрывает меню игры.</UIRethemedPlants_Help_ClickAwayDoes>
+  <UIRethemedPlants_Help_Clicks>Кликнуть</UIRethemedPlants_Help_Clicks>
+  <UIRethemedPlants_Help_ColonistsFed>Колонисты кормили</UIRethemedPlants_Help_ColonistsFed>
+  <UIRethemedPlants_Help_ColonistsFedDoes>Сколько колонистов и заключенных кормят продовольственные культуры сырой пищей. Готовая, она идет дальше.</UIRethemedPlants_Help_ColonistsFedDoes>
+  <UIRethemedPlants_Help_CropClickDoes>Зеленое кольцо оборачивается вокруг него, и детали показывают это.</UIRethemedPlants_Help_CropClickDoes>
+  <UIRethemedPlants_Help_CropDouble>Двойной клик</UIRethemedPlants_Help_CropDouble>
+  <UIRethemedPlants_Help_CropDoubleDoes>Закрывает вкладку и выбирает её на карте. Она переходит на карту, если она другая.</UIRethemedPlants_Help_CropDoubleDoes>
+  <UIRethemedPlants_Help_CropHover>Навесить</UIRethemedPlants_Help_CropHover>
+  <UIRethemedPlants_Help_CropHoverDoes>Говорит, где он растет и как это делается.</UIRethemedPlants_Help_CropHoverDoes>
+  <UIRethemedPlants_Help_CropInfo>Кнопка "Информация"</UIRethemedPlants_Help_CropInfo>
+  <UIRethemedPlants_Help_CropInfoDoes>Открывает инфокарту своего завода.</UIRethemedPlants_Help_CropInfoDoes>
+  <UIRethemedPlants_Help_CropReadyTile>Готовая плитка</UIRethemedPlants_Help_CropReadyTile>
+  <UIRethemedPlants_Help_CropReadyTileDoes>Календарь открывается в день, когда он готов. Зависите, когда будут первые и последние растения.</UIRethemedPlants_Help_CropReadyTileDoes>
+  <UIRethemedPlants_Help_CropRed>Красный контур</UIRethemedPlants_Help_CropRed>
+  <UIRethemedPlants_Help_CropRedDoes>В опасности, она бледнеет, умирает или замерзает, или никогда не будет готова в предстоящую погоду.</UIRethemedPlants_Help_CropRedDoes>
+  <UIRethemedPlants_Help_CropSearchDoes>Найти урожай по месту, растению, урожаю или виду.</UIRethemedPlants_Help_CropSearchDoes>
+  <UIRethemedPlants_Help_CropWarnings>Предупреждения</UIRethemedPlants_Help_CropWarnings>
+  <UIRethemedPlants_Help_CropWarningsDoes>Показаны только тогда, когда что-то не так.</UIRethemedPlants_Help_CropWarningsDoes>
+  <UIRethemedPlants_Help_CropYellow>Желтый контур</UIRethemedPlants_Help_CropYellow>
+  <UIRethemedPlants_Help_CropYellowDoes>Слишком холодно или жарко, чтобы расти, сеять, или у производителей нет энергии.</UIRethemedPlants_Help_CropYellowDoes>
+  <UIRethemedPlants_Help_DangerOnly>Только у растений проблемы</UIRethemedPlants_Help_DangerOnly>
+  <UIRethemedPlants_Help_DangerOnlyDoes>Скрывает урожай не без ничего плохого.</UIRethemedPlants_Help_DangerOnlyDoes>
+  <UIRethemedPlants_Help_DetailsInfo>Кнопка "Информация"</UIRethemedPlants_Help_DetailsInfo>
+  <UIRethemedPlants_Help_DetailsInfoDoes>Открывает инфокарту завода.</UIRethemedPlants_Help_DetailsInfoDoes>
+  <UIRethemedPlants_Help_Drag>Перетащите заголовок</UIRethemedPlants_Help_Drag>
+  <UIRethemedPlants_Help_DragDoes>Двигай окно.</UIRethemedPlants_Help_DragDoes>
+  <UIRethemedPlants_Help_FactHover>Зависнуть от факта</UIRethemedPlants_Help_FactHover>
+  <UIRethemedPlants_Help_FactHoverDoes>Говорит, что это измеряется, например, почва здесь или лучший производитель.</UIRethemedPlants_Help_FactHoverDoes>
+  <UIRethemedPlants_Help_Faded>Скрытая карточка</UIRethemedPlants_Help_Faded>
+  <UIRethemedPlants_Help_FadedDoes>Игра не позволит тебе выбрать его.</UIRethemedPlants_Help_FadedDoes>
+  <UIRethemedPlants_Help_FirstShown>Как открывается</UIRethemedPlants_Help_FirstShown>
+  <UIRethemedPlants_Help_FirstShownDoes>Детали показывают выбранный урожай на карте, а другой готов.</UIRethemedPlants_Help_FirstShownDoes>
+  <UIRethemedPlants_Help_FoldAllDoes>Складывает каждый лоток или открывает их все.</UIRethemedPlants_Help_FoldAllDoes>
+  <UIRethemedPlants_Help_Green>Зеленый</UIRethemedPlants_Help_Green>
+  <UIRethemedPlants_Help_GreenDoes>Хорошие новости, например, кто-то ест его или почва подходит ему.</UIRethemedPlants_Help_GreenDoes>
+  <UIRethemedPlants_Help_GroupDoes>Помещает их в поднос для каждого вида, или все в одну сетку.</UIRethemedPlants_Help_GroupDoes>
+  <UIRethemedPlants_Help_Growing>Зеленая карта</UIRethemedPlants_Help_Growing>
+  <UIRethemedPlants_Help_GrowingDateDoes>Для растений, растущих здесь, готовая дата для растений, уже находящихся в земле.</UIRethemedPlants_Help_GrowingDateDoes>
+  <UIRethemedPlants_Help_GrowingDoes>Растение растет здесь и сейчас.</UIRethemedPlants_Help_GrowingDoes>
+  <UIRethemedPlants_Help_GrowsHere>Только то, что растет здесь</UIRethemedPlants_Help_GrowsHere>
+  <UIRethemedPlants_Help_GrowsHereDoes>Скрывает растения, которые здесь не растут.</UIRethemedPlants_Help_GrowsHereDoes>
+  <UIRethemedPlants_Help_GrowthBar>Панель</UIRethemedPlants_Help_GrowthBar>
+  <UIRethemedPlants_Help_GrowthBarDoes>Как далеко он вырос, зеленый, как только он вырос. Для диких растений, сколько можно собрать сейчас.</UIRethemedPlants_Help_GrowthBarDoes>
+  <UIRethemedPlants_Help_HarvestTile>Плитка для сбора урожая</UIRethemedPlants_Help_HarvestTile>
+  <UIRethemedPlants_Help_HarvestTileDoes>Выберите один, и плитка покажет его, и ничего не будет сделано, он откроет информационную карту.</UIRethemedPlants_Help_HarvestTileDoes>
+  <UIRethemedPlants_Help_HarvestersTile>Плитка для сбора урожая</UIRethemedPlants_Help_HarvestersTile>
+  <UIRethemedPlants_Help_HarvestersTileDoes>Открывает вкладку «Работа», чтобы установить, кто занимается стрижкой растений.</UIRethemedPlants_Help_HarvestersTileDoes>
+  <UIRethemedPlants_Help_KindBadge>Добрый икона</UIRethemedPlants_Help_KindBadge>
+  <UIRethemedPlants_Help_KindBadgeDoes>Его вид, в цвете, в верхнем левом углу картины.</UIRethemedPlants_Help_KindBadgeDoes>
+  <UIRethemedPlants_Help_LooksTiles>Красота и продолжительность жизни</UIRethemedPlants_Help_LooksTiles>
+  <UIRethemedPlants_Help_LooksTilesDoes>Красота каждого растения добавляется сюда, и сколько он живет, прежде чем его снова посеют.</UIRethemedPlants_Help_LooksTilesDoes>
+  <UIRethemedPlants_Help_MarkedTile>Помеченная плитка</UIRethemedPlants_Help_MarkedTile>
+  <UIRethemedPlants_Help_MarkedTileDoes>Отмечает дикие растения, готовые к урожаю, как это делает кнопка «Урожай».</UIRethemedPlants_Help_MarkedTileDoes>
+  <UIRethemedPlants_Help_MoveKindDoes>Переносит свое растение на другой вид, как хмель на еду. Его обычный вид отмечен в меню.</UIRethemedPlants_Help_MoveKindDoes>
+  <UIRethemedPlants_Help_NeedTag>Бросить тег</UIRethemedPlants_Help_NeedTag>
+  <UIRethemedPlants_Help_NeedTagDoes>Зеленый, где почва здесь богаче, желтый, где ее достаточно, красный, где она слишком бедна.</UIRethemedPlants_Help_NeedTagDoes>
+  <UIRethemedPlants_Help_NextHarvest>Следующий Урожай</UIRethemedPlants_Help_NextHarvest>
+  <UIRethemedPlants_Help_NextHarvestDoes>Следующий урожай будет готов. Левый клик, чтобы показать его в деталях.</UIRethemedPlants_Help_NextHarvestDoes>
+  <UIRethemedPlants_Help_PageColony>Колония</UIRethemedPlants_Help_PageColony>
+  <UIRethemedPlants_Help_PageCrops>Посевы</UIRethemedPlants_Help_PageCrops>
+  <UIRethemedPlants_Help_Peeking>Растения вокруг окна</UIRethemedPlants_Help_Peeking>
+  <UIRethemedPlants_Help_PeekingDoes>Растение растет здесь, выглядывает наружу, выбирает другое и выходит наружу.</UIRethemedPlants_Help_PeekingDoes>
+  <UIRethemedPlants_Help_PickCloseDoes>Выберите его, чтобы расти здесь и закройте окно.</UIRethemedPlants_Help_PickCloseDoes>
+  <UIRethemedPlants_Help_PickDoes>Выберите, чтобы оно росло здесь. Окно остается открытым для другого.</UIRethemedPlants_Help_PickDoes>
+  <UIRethemedPlants_Help_PickerClose>Побег или X</UIRethemedPlants_Help_PickerClose>
+  <UIRethemedPlants_Help_PickerCloseDoes>Закрывает окно.</UIRethemedPlants_Help_PickerCloseDoes>
+  <UIRethemedPlants_Help_PickerGearDoes>Открывает настройки пикера, его размер и карты там.</UIRethemedPlants_Help_PickerGearDoes>
+  <UIRethemedPlants_Help_PickerHover>Навесить</UIRethemedPlants_Help_PickerHover>
+  <UIRethemedPlants_Help_PickerHoverDoes>Показывает это в деталях через мгновение.</UIRethemedPlants_Help_PickerHoverDoes>
+  <UIRethemedPlants_Help_PickerRed>Красный контур</UIRethemedPlants_Help_PickerRed>
+  <UIRethemedPlants_Help_PickerRedDoes>Здесь он не вырастет, его никто не сможет посеять, или игра не позволит вам его выбрать.</UIRethemedPlants_Help_PickerRedDoes>
+  <UIRethemedPlants_Help_PickerSearchDoes>Найти растения по названию, виду или урожаю.</UIRethemedPlants_Help_PickerSearchDoes>
+  <UIRethemedPlants_Help_PickerWarnings>Предупреждения</UIRethemedPlants_Help_PickerWarnings>
+  <UIRethemedPlants_Help_PickerWarningsDoes>Что здесь не работает, например, холод, который убивает его до того, как он вырастет.</UIRethemedPlants_Help_PickerWarningsDoes>
+  <UIRethemedPlants_Help_PickerYellow>Желтый контур</UIRethemedPlants_Help_PickerYellow>
+  <UIRethemedPlants_Help_PickerYellowDoes>Здесь рискованно, подробности говорят, почему.</UIRethemedPlants_Help_PickerYellowDoes>
+  <UIRethemedPlants_Help_ProblemBadge>Предупреждающая икона</UIRethemedPlants_Help_ProblemBadge>
+  <UIRethemedPlants_Help_ProblemBadgeDoes>Самое худшее, что не так, детали перечислите остальное.</UIRethemedPlants_Help_ProblemBadgeDoes>
+  <UIRethemedPlants_Help_ReadyOnly>Только урожай готов к уборке</UIRethemedPlants_Help_ReadyOnly>
+  <UIRethemedPlants_Help_ReadyOnlyDoes>Скрывает все еще растущие культуры.</UIRethemedPlants_Help_ReadyOnlyDoes>
+  <UIRethemedPlants_Help_ReadyTile>Готовая плитка</UIRethemedPlants_Help_ReadyTile>
+  <UIRethemedPlants_Help_ReadyTileDoes>Календарь открывается в день, когда он готов.</UIRethemedPlants_Help_ReadyTileDoes>
+  <UIRethemedPlants_Help_Red>Красный</UIRethemedPlants_Help_Red>
+  <UIRethemedPlants_Help_RedDoes>Остановился, как никто не в состоянии посеять.</UIRethemedPlants_Help_RedDoes>
+  <UIRethemedPlants_Help_Ring>Зеленое кольцо</UIRethemedPlants_Help_Ring>
+  <UIRethemedPlants_Help_RingDoes>Урожаи, как показывают детали.</UIRethemedPlants_Help_RingDoes>
+  <UIRethemedPlants_Help_SeasonRow>Сезон роста</UIRethemedPlants_Help_SeasonRow>
+  <UIRethemedPlants_Help_SeasonRowDoes>Календарь открывается в день его начала.</UIRethemedPlants_Help_SeasonRowDoes>
+  <UIRethemedPlants_Help_SensitivityTag>Огонь</UIRethemedPlants_Help_SensitivityTag>
+  <UIRethemedPlants_Help_SensitivityTagDoes>Как сильно изменяется почва, как быстро она растет. Зеленый, где почва здесь ускоряет ее, желтый, где замедляет.</UIRethemedPlants_Help_SensitivityTagDoes>
+  <UIRethemedPlants_Help_ShowOnMap>Показать на карте</UIRethemedPlants_Help_ShowOnMap>
+  <UIRethemedPlants_Help_ShowOnMapDoes>Закрывает вкладку и выбирает ее на карте.</UIRethemedPlants_Help_ShowOnMapDoes>
+  <UIRethemedPlants_Help_ShowWild>Показать дикие растения</UIRethemedPlants_Help_ShowWild>
+  <UIRethemedPlants_Help_ShowWildDoes>Показывает дикие растения, которые колония может собирать среди сельскохозяйственных культур.</UIRethemedPlants_Help_ShowWildDoes>
+  <UIRethemedPlants_Help_SortDoes>Выберите, чем они занимаются, выберите тот же, чтобы перевернуть заказ.</UIRethemedPlants_Help_SortDoes>
+  <UIRethemedPlants_Help_Sowable>Только то, что можно посеять</UIRethemedPlants_Help_Sowable>
+  <UIRethemedPlants_Help_SowableDoes>Спрятал растения, которые никто здесь не может посеять.</UIRethemedPlants_Help_SowableDoes>
+  <UIRethemedPlants_Help_SowingTile>Севная плитка</UIRethemedPlants_Help_SowingTile>
+  <UIRethemedPlants_Help_SowingTileDoes>Включает или выключает посев, как это делает собственная кнопка зоны. С ReGrowth 2 он передвигает режим посева.</UIRethemedPlants_Help_SowingTileDoes>
+  <UIRethemedPlants_Help_StatCrops>Посевы</UIRethemedPlants_Help_StatCrops>
+  <UIRethemedPlants_Help_StatCropsDoes>Сколько культур выращивает колония.</UIRethemedPlants_Help_StatCropsDoes>
+  <UIRethemedPlants_Help_StatDanger>В опасности</UIRethemedPlants_Help_StatDanger>
+  <UIRethemedPlants_Help_StatDangerDoes>Сколько их в опасности, обозначено красным.</UIRethemedPlants_Help_StatDangerDoes>
+  <UIRethemedPlants_Help_StatHeldBack>Спрятался</UIRethemedPlants_Help_StatHeldBack>
+  <UIRethemedPlants_Help_StatHeldBackDoes>Сколько их сдержали, очерчено желтым цветом.</UIRethemedPlants_Help_StatHeldBackDoes>
+  <UIRethemedPlants_Help_StatReadyDoes>Сколько готовых к сбору урожая.</UIRethemedPlants_Help_StatReadyDoes>
+  <UIRethemedPlants_Help_TabButton>Кнопка сбора урожая</UIRethemedPlants_Help_TabButton>
+  <UIRethemedPlants_Help_TabButtonDoes>Открывает вкладку или закрывает ее. Нажимает, когда она выходит, она возвращается.</UIRethemedPlants_Help_TabButtonDoes>
+  <UIRethemedPlants_Help_TabClose>Побег или X</UIRethemedPlants_Help_TabClose>
+  <UIRethemedPlants_Help_TabCloseDoes>Закрывает вкладку.</UIRethemedPlants_Help_TabCloseDoes>
+  <UIRethemedPlants_Help_TabGearDoes>Открывает настройки вкладки, размер карточек там.</UIRethemedPlants_Help_TabGearDoes>
+  <UIRethemedPlants_Help_Tiles>Плитка</UIRethemedPlants_Help_Tiles>
+  <UIRethemedPlants_Help_TitleBar>Название панели</UIRethemedPlants_Help_TitleBar>
+  <UIRethemedPlants_Help_Tools>Инструменты</UIRethemedPlants_Help_Tools>
+  <UIRethemedPlants_Help_TrayHead>Трейлер</UIRethemedPlants_Help_TrayHead>
+  <UIRethemedPlants_Help_TrayHeadDoes>Складывает поднос или открывает его. Поиск открывает каждый поднос, в котором он что-то находит.</UIRethemedPlants_Help_TrayHeadDoes>
+  <UIRethemedPlants_Help_Worth>Достойный</UIRethemedPlants_Help_Worth>
+  <UIRethemedPlants_Help_WorthDoes>Что посевы в земле и клетки, оставленные для посева, стоит собрать.</UIRethemedPlants_Help_WorthDoes>
+  <UIRethemedPlants_Help_Yellow>Желтый</UIRethemedPlants_Help_Yellow>
+  <UIRethemedPlants_Help_YellowDoes>Откидываясь назад, как холод, замедляя его.</UIRethemedPlants_Help_YellowDoes>
+  <UIRethemedPlants_InDays>в {0} дней</UIRethemedPlants_InDays>
+  <UIRethemedPlants_InfoCardTip>Инфокарта игры для {0}.</UIRethemedPlants_InfoCardTip>
+  <UIRethemedPlants_InfoClick>Нажмите на его инфографическую карту.</UIRethemedPlants_InfoClick>
+  <UIRethemedPlants_KeepsFed>Кормили нас</UIRethemedPlants_KeepsFed>
+  <UIRethemedPlants_KeepsFedTip>Питательность в сутки при повторном посеве после сбора: {0}.</UIRethemedPlants_KeepsFedTip>
+  <UIRethemedPlants_KindUsual>обычный</UIRethemedPlants_KindUsual>
+  <UIRethemedPlants_KindUsualTip>Когда он возвращается, он забывает о движении.</UIRethemedPlants_KindUsualTip>
+  <UIRethemedPlants_LifespanGrownTip>Выращиваемый в {0} дней здесь · полностью выращенный в течение {1} дней</UIRethemedPlants_LifespanGrownTip>
+  <UIRethemedPlants_LifespanNoneTip>Он никогда не умирает от старости.</UIRethemedPlants_LifespanNoneTip>
+  <UIRethemedPlants_LifespanOldAgeTip>Здесь рост займёт {0} дн. Растение погибнет раньше.</UIRethemedPlants_LifespanOldAgeTip>
+  <UIRethemedPlants_LifespanTip>Погибает от старости через {0} дн. после посева. Потребуется повторный посев.</UIRethemedPlants_LifespanTip>
+  <UIRethemedPlants_MadeInto>Сделано в</UIRethemedPlants_MadeInto>
+  <UIRethemedPlants_MadeTip>{0} {1} от {2} {3}.</UIRethemedPlants_MadeTip>
+  <UIRethemedPlants_ManyGrowers>Мест: {0}</UIRethemedPlants_ManyGrowers>
+  <UIRethemedPlants_ModName>UI Rethemed — Растения</UIRethemedPlants_ModName>
+  <UIRethemedPlants_MoveKindHint>Нажмите правой кнопкой мыши на его карту, чтобы переместить его в другой вид.</UIRethemedPlants_MoveKindHint>
+  <UIRethemedPlants_MoveToKind>Переместить в</UIRethemedPlants_MoveToKind>
+  <UIRethemedPlants_NoDetails>Положите мышь на растение, чтобы увидеть его детали.</UIRethemedPlants_NoDetails>
+  <UIRethemedPlants_NoLimit>Нет предела</UIRethemedPlants_NoLimit>
+  <UIRethemedPlants_NoneFound>Ни одно растение не соответствует поиску.</UIRethemedPlants_NoneFound>
+  <UIRethemedPlants_Now>Теперь</UIRethemedPlants_Now>
+  <UIRethemedPlants_NutritionSummary>Питательность: {0}</UIRethemedPlants_NutritionSummary>
+  <UIRethemedPlants_OneColonist>Один колонист</UIRethemedPlants_OneColonist>
+  <UIRethemedPlants_OneColonistTip>Питательность: {0}. При обычной скорости голода поселенец съедает {1} в сутки.</UIRethemedPlants_OneColonistTip>
+  <UIRethemedPlants_OnePlant>растение</UIRethemedPlants_OnePlant>
+  <UIRethemedPlants_OpenAllTip>Открывает все виды.</UIRethemedPlants_OpenAllTip>
+  <UIRethemedPlants_OtherChoice>Еще один мод, добавленный в меню.</UIRethemedPlants_OtherChoice>
+  <UIRethemedPlants_PeekingPlants_Full>Весь путь вокруг</UIRethemedPlants_PeekingPlants_Full>
+  <UIRethemedPlants_PeekingPlants_HalfBottom>Половину, внизу</UIRethemedPlants_PeekingPlants_HalfBottom>
+  <UIRethemedPlants_PeekingPlants_HalfTop>Половину, наверху</UIRethemedPlants_PeekingPlants_HalfTop>
+  <UIRethemedPlants_PerPlantTip>{0} {1} растение.</UIRethemedPlants_PerPlantTip>
+  <UIRethemedPlants_PickerPart>сборщик растений</UIRethemedPlants_PickerPart>
+  <UIRethemedPlants_Problem_AllRoofedTip>Она не может расти под крышей, и у каждой клетки есть такая.</UIRethemedPlants_Problem_AllRoofedTip>
+  <UIRethemedPlants_Problem_ColdDeath>Умирает на холоде</UIRethemedPlants_Problem_ColdDeath>
+  <UIRethemedPlants_Problem_ColdDeathTip>Холод ниже {2} убивает его {1}, прежде чем он вырастет.</UIRethemedPlants_Problem_ColdDeathTip>
+  <UIRethemedPlants_Problem_ColdRisk>Может умереть на холоде</UIRethemedPlants_Problem_ColdRisk>
+  <UIRethemedPlants_Problem_ColdRiskTip>Холод ниже {2} может убить некоторых {1}, прежде чем они вырастут.</UIRethemedPlants_Problem_ColdRiskTip>
+  <UIRethemedPlants_Problem_Dark>Слишком темно</UIRethemedPlants_Problem_Dark>
+  <UIRethemedPlants_Problem_DarkTip>Требуется освещённость {1}. Под крышей слишком темно. Установите солнечную лампу.</UIRethemedPlants_Problem_DarkTip>
+  <UIRethemedPlants_Problem_Exposed>В свете</UIRethemedPlants_Problem_Exposed>
+  <UIRethemedPlants_Problem_NeverGrows>Слишком холодно или жарко</UIRethemedPlants_Problem_NeverGrows>
+  <UIRethemedPlants_Problem_NeverGrowsTip>Рост возможен лишь при температуре от {1} до {2}. Здесь растение не успеет созреть за два года.</UIRethemedPlants_Problem_NeverGrowsTip>
+  <UIRethemedPlants_Problem_NoCells>Здесь нельзя расти</UIRethemedPlants_Problem_NoCells>
+  <UIRethemedPlants_Problem_NoCellsTip>Он не может расти ни в одной из этих клеток.</UIRethemedPlants_Problem_NoCellsTip>
+  <UIRethemedPlants_Problem_OldAge>Умерла старость первой</UIRethemedPlants_Problem_OldAge>
+  <UIRethemedPlants_Problem_OldAgeTip>Срок жизни — {1} дн., для роста здесь нужно {2} дн.</UIRethemedPlants_Problem_OldAgeTip>
+  <UIRethemedPlants_Problem_Roofed>Под крышей</UIRethemedPlants_Problem_Roofed>
+  <UIRethemedPlants_Problem_Skill>Ни один фермер не может посеять его.</UIRethemedPlants_Problem_Skill>
+  <UIRethemedPlants_Problem_Slow>Замедленная погода</UIRethemedPlants_Problem_Slow>
+  <UIRethemedPlants_Problem_SlowTip>{1} дней здесь, {2} при наилучшей температуре.</UIRethemedPlants_Problem_SlowTip>
+  <UIRethemedPlants_Problem_SomeCells>Растет в {0} из {1} клеток</UIRethemedPlants_Problem_SomeCells>
+  <UIRethemedPlants_Problem_SomeCellsTip>В клетках {1} она не может расти: {2}</UIRethemedPlants_Problem_SomeCellsTip>
+  <UIRethemedPlants_Problem_SomeDark>Слишком темно в местах</UIRethemedPlants_Problem_SomeDark>
+  <UIRethemedPlants_Problem_SomeDarkTip>Для этого нужен {1} свет, а некоторые кровельные клетки здесь темнее.</UIRethemedPlants_Problem_SomeDarkTip>
+  <UIRethemedPlants_ReadyIn>Готовы к</UIRethemedPlants_ReadyIn>
+  <UIRethemedPlants_ReadyNeverTip>Здесь не будет роста, см. предупреждения.</UIRethemedPlants_ReadyNeverTip>
+  <UIRethemedPlants_ReadyTip>Засеяно сейчас, готово к {0}.</UIRethemedPlants_ReadyTip>
+  <UIRethemedPlants_Safest>Безопасная температура</UIRethemedPlants_Safest>
+  <UIRethemedPlants_SafestColdTip>На улице погибает при температуре ниже {0}.</UIRethemedPlants_SafestColdTip>
+  <UIRethemedPlants_SafestGoodTip>Погода здесь подходит.</UIRethemedPlants_SafestGoodTip>
+  <UIRethemedPlants_SafestRiskTip>Холод здесь может убить его первым.</UIRethemedPlants_SafestRiskTip>
+  <UIRethemedPlants_SafestSlowTip>Погода замедляет рост до {0} дн. вместо {1}.</UIRethemedPlants_SafestSlowTip>
+  <UIRethemedPlants_SafestTip>Быстрее всего от {0} до {1}. Остановка ниже {2} или выше {3}.</UIRethemedPlants_SafestTip>
+  <UIRethemedPlants_SafestWarnTip>Погода здесь останавливает его.</UIRethemedPlants_SafestWarnTip>
+  <UIRethemedPlants_Season>Сезон роста</UIRethemedPlants_Season>
+  <UIRethemedPlants_SeasonAllYear>Весь год</UIRethemedPlants_SeasonAllYear>
+  <UIRethemedPlants_SeasonAllYearTip>Оптимальная температура от {0} до {1} держится здесь круглый год.</UIRethemedPlants_SeasonAllYearTip>
+  <UIRethemedPlants_SeasonEnds>Сезон заканчивается</UIRethemedPlants_SeasonEnds>
+  <UIRethemedPlants_SeasonInTime>Выращивается во времени</UIRethemedPlants_SeasonInTime>
+  <UIRethemedPlants_SeasonNeverTip>Оптимальная температура от {0} до {1} здесь не держится.</UIRethemedPlants_SeasonNeverTip>
+  <UIRethemedPlants_SeasonPeriod>Период роста</UIRethemedPlants_SeasonPeriod>
+  <UIRethemedPlants_SeasonShort>{0} Короткие дни</UIRethemedPlants_SeasonShort>
+  <UIRethemedPlants_SeasonShortTip>Сезон закончится за {0} дн. до созревания.</UIRethemedPlants_SeasonShortTip>
+  <UIRethemedPlants_SeasonSpareTip>{0} дней в запасе.</UIRethemedPlants_SeasonSpareTip>
+  <UIRethemedPlants_SeasonStarts>Начинается сезон</UIRethemedPlants_SeasonStarts>
+  <UIRethemedPlants_SecondAnd>{0} и {1} {2}</UIRethemedPlants_SecondAnd>
+  <UIRethemedPlants_SecondCount>+ {0}</UIRethemedPlants_SecondCount>
+  <UIRethemedPlants_SecondHarvestTip>Собрано с {0} при каждом сборе урожая.</UIRethemedPlants_SecondHarvestTip>
+  <UIRethemedPlants_SecondNote>+ {0} {1}</UIRethemedPlants_SecondNote>
+  <UIRethemedPlants_SecondOrAnother>{0} или другое</UIRethemedPlants_SecondOrAnother>
+  <UIRethemedPlants_SecondRandomTip>Один из {0}, наугад.</UIRethemedPlants_SecondRandomTip>
+  <UIRethemedPlants_SecondShownTip>О {0} {1}, с {2} {3}.</UIRethemedPlants_SecondShownTip>
+  <UIRethemedPlants_SensitivityHereTip>Скорость роста на этой почве: {0}.</UIRethemedPlants_SensitivityHereTip>
+  <UIRethemedPlants_SensitivityTip>Как сильно изменяется скорость почвы. Высокое означает медленное в бедной почве и быстрое в богатой.</UIRethemedPlants_SensitivityTip>
+  <UIRethemedPlants_Settings_ByKind>Вежливый</UIRethemedPlants_Settings_ByKind>
+  <UIRethemedPlants_Settings_CardHeight>Высота карт</UIRethemedPlants_Settings_CardHeight>
+  <UIRethemedPlants_Settings_CardsPerRow>Карты в ряд</UIRethemedPlants_Settings_CardsPerRow>
+  <UIRethemedPlants_Settings_CloseOnPick>Близко к выбору</UIRethemedPlants_Settings_CloseOnPick>
+  <UIRethemedPlants_Settings_CloseOnPickTip>Выбирая растение, выбираешь, как и меню игры.</UIRethemedPlants_Settings_CloseOnPickTip>
+  <UIRethemedPlants_Settings_ClosesOnPick>Закрытие на выбор</UIRethemedPlants_Settings_ClosesOnPick>
+  <UIRethemedPlants_Settings_CropCardHeightTip>Как высоки карты урожая, они квадратные, пока ты не переведешь их.</UIRethemedPlants_Settings_CropCardHeightTip>
+  <UIRethemedPlants_Settings_CropCardsPerRowTip>Сколько карточек для урожая в каждом ряду, пока не переместишь, столько же, сколько уместится на вкладке.</UIRethemedPlants_Settings_CropCardsPerRowTip>
+  <UIRethemedPlants_Settings_CropsFitConfirm>Пригодится столько карточек урожая подряд, сколько таблица держит снова?</UIRethemedPlants_Settings_CropsFitConfirm>
+  <UIRethemedPlants_Settings_CropsSquareConfirm>Снова склеить карты урожая?</UIRethemedPlants_Settings_CropsSquareConfirm>
+  <UIRethemedPlants_Settings_FertilityOnCards>Фертильность на картах</UIRethemedPlants_Settings_FertilityOnCards>
+  <UIRethemedPlants_Settings_FertilityOnCardsTip>На каждой карте показано, насколько плодородна почва и насколько она меняет скорость. Они окрашены тем, как почва здесь подходит.</UIRethemedPlants_Settings_FertilityOnCardsTip>
+  <UIRethemedPlants_Settings_Fit>Приличный</UIRethemedPlants_Settings_Fit>
+  <UIRethemedPlants_Settings_FitAgainTip>Помещает столько карт подряд, сколько есть места для повторного использования.</UIRethemedPlants_Settings_FitAgainTip>
+  <UIRethemedPlants_Settings_Harvests>Закладка урожая</UIRethemedPlants_Settings_Harvests>
+  <UIRethemedPlants_Settings_HarvestsCard>Закладка урожая</UIRethemedPlants_Settings_HarvestsCard>
+  <UIRethemedPlants_Settings_HarvestsHint>Закладка "Урожаи" на нижней панели.</UIRethemedPlants_Settings_HarvestsHint>
+  <UIRethemedPlants_Settings_HarvestsTabName>Закладка урожая</UIRethemedPlants_Settings_HarvestsTabName>
+  <UIRethemedPlants_Settings_HarvestsTip>Кнопка "Урожаи" на нижней панели: каждый урожай, который вы выращиваете, кого он кормит и кто находится в опасности.</UIRethemedPlants_Settings_HarvestsTip>
+  <UIRethemedPlants_Settings_HeightTip>Самый высокий пикер, никогда не пролетает мимо экрана.</UIRethemedPlants_Settings_HeightTip>
+  <UIRethemedPlants_Settings_HideNotes>Спрятать геймплей заметки</UIRethemedPlants_Settings_HideNotes>
+  <UIRethemedPlants_Settings_HideNotesTip>Оставляет заметки, которые модифицируют под описанием растения, такие как «эффект игры» Vanilla Expanded.</UIRethemedPlants_Settings_HideNotesTip>
+  <UIRethemedPlants_Settings_OneGrid>Одна сетка</UIRethemedPlants_Settings_OneGrid>
+  <UIRethemedPlants_Settings_OtherMods>Другие модифицируют кнопку «Установить растение для роста»: {0}. То, что они добавляют в его меню, все еще показывает.</UIRethemedPlants_Settings_OtherMods>
+  <UIRethemedPlants_Settings_PeekingDensity>Плотность растений</UIRethemedPlants_Settings_PeekingDensity>
+  <UIRethemedPlants_Settings_PeekingDensityTip>Как близко растут выглядывающие растения: больше их, больше перекрывающихся или меньше с промежутками между ними.</UIRethemedPlants_Settings_PeekingDensityTip>
+  <UIRethemedPlants_Settings_PeekingMoves>Растения оживляют внутри и снаружи</UIRethemedPlants_Settings_PeekingMoves>
+  <UIRethemedPlants_Settings_PeekingMovesTip>Растения выходят из-за пикера, когда он открывается и возвращается, когда он закрывается, и, выбирая другой, они рябчатся вокруг нового. Выключены, они просто там, затухают и вылетают с окном. Независимо от того, исчезает ли само окно в и из него, находится в UI Rethemed - настройках Core, под анимациями; выключение анимации там останавливает их тоже.</UIRethemedPlants_Settings_PeekingMovesTip>
+  <UIRethemedPlants_Settings_PeekingPlants>Растения, выглядывающие наружу</UIRethemedPlants_Settings_PeekingPlants>
+  <UIRethemedPlants_Settings_PeekingPlantsTip>Там, где растение, растущее здесь, выглядывает из-за пикера, выглядывая из него, выбирая другое, оно возвращается, и новое выходит.</UIRethemedPlants_Settings_PeekingPlantsTip>
+  <UIRethemedPlants_Settings_PeekingScale>Масштаб растений</UIRethemedPlants_Settings_PeekingScale>
+  <UIRethemedPlants_Settings_PeekingScaleTip>Насколько велики выглядящие растения, насколько далеко они достигают.</UIRethemedPlants_Settings_PeekingScaleTip>
+  <UIRethemedPlants_Settings_Picker>Тематический сборщик растений</UIRethemedPlants_Settings_Picker>
+  <UIRethemedPlants_Settings_PickerCard>Пикер</UIRethemedPlants_Settings_PickerCard>
+  <UIRethemedPlants_Settings_PickerHint>Окно «Садись, чтобы расти».</UIRethemedPlants_Settings_PickerHint>
+  <UIRethemedPlants_Settings_PickerTip>Меню "Садись, чтобы расти" как тематический пикер.</UIRethemedPlants_Settings_PickerTip>
+  <UIRethemedPlants_Settings_Pixels>{0} пкс</UIRethemedPlants_Settings_Pixels>
+  <UIRethemedPlants_Settings_PlantCardHeightTip>Как высоки растительные карты, они квадратные, пока вы не переместите их.</UIRethemedPlants_Settings_PlantCardHeightTip>
+  <UIRethemedPlants_Settings_PlantCardsPerRowTip>Сколько карточек растений в каждом ряду, пока не переместишь, столько же поместится, сколько удержит окно.</UIRethemedPlants_Settings_PlantCardsPerRowTip>
+  <UIRethemedPlants_Settings_PlantsFitConfirm>Подойдет столько карточек растений подряд, сколько окно держит снова?</UIRethemedPlants_Settings_PlantsFitConfirm>
+  <UIRethemedPlants_Settings_PlantsSquareConfirm>Снова сложить карты растений?</UIRethemedPlants_Settings_PlantsSquareConfirm>
+  <UIRethemedPlants_Settings_ResetKinds>Перезагрузка перевезенных растений</UIRethemedPlants_Settings_ResetKinds>
+  <UIRethemedPlants_Settings_ResetKindsConfirm>Вернуть растения ({0}) в исходные категории?</UIRethemedPlants_Settings_ResetKindsConfirm>
+  <UIRethemedPlants_Settings_ResetKindsTip>Вернуть перемещённые растения ({0}) в исходные категории.</UIRethemedPlants_Settings_ResetKindsTip>
+  <UIRethemedPlants_Settings_Square>Площадь</UIRethemedPlants_Settings_Square>
+  <UIRethemedPlants_Settings_SquareAgainTip>Опять карты склеиваются.</UIRethemedPlants_Settings_SquareAgainTip>
+  <UIRethemedPlants_Settings_StaysOpen>Оставайтесь открытыми</UIRethemedPlants_Settings_StaysOpen>
+  <UIRethemedPlants_Settings_WidthTip>Самый широкий пикер, никогда не пролетает мимо экрана.</UIRethemedPlants_Settings_WidthTip>
+  <UIRethemedPlants_SkillBestTip>Уровень лучшего растениевода: {0}.</UIRethemedPlants_SkillBestTip>
+  <UIRethemedPlants_SkillMechTip>Ваша меха может посеять его.</UIRethemedPlants_SkillMechTip>
+  <UIRethemedPlants_SkillNoGrowersTip>Никто из ваших колонистов здесь не растет.</UIRethemedPlants_SkillNoGrowersTip>
+  <UIRethemedPlants_SkillToSow>Умение сеять</UIRethemedPlants_SkillToSow>
+  <UIRethemedPlants_SkillValue>Растения {0}</UIRethemedPlants_SkillValue>
+  <UIRethemedPlants_SortAgainTip>Нажмите снова, чтобы повернуть назад.</UIRethemedPlants_SortAgainTip>
+  <UIRethemedPlants_SortByTip>Сортировка: {0}. Нажмите, чтобы изменить.</UIRethemedPlants_SortByTip>
+  <UIRethemedPlants_Sort_Beauty>Красота</UIRethemedPlants_Sort_Beauty>
+  <UIRethemedPlants_Sort_BeautyTip>В первую очередь, здесь красота.</UIRethemedPlants_Sort_BeautyTip>
+  <UIRethemedPlants_Sort_Fertility>Фертильность необходима</UIRethemedPlants_Sort_Fertility>
+  <UIRethemedPlants_Sort_FertilityTip>Меньше всего плодовитости нужно в первую очередь.</UIRethemedPlants_Sort_FertilityTip>
+  <UIRethemedPlants_Sort_Harvest>Сбор урожая за день</UIRethemedPlants_Sort_Harvest>
+  <UIRethemedPlants_Sort_HarvestTip>Большая часть урожая здесь в первый день.</UIRethemedPlants_Sort_HarvestTip>
+  <UIRethemedPlants_Sort_Lifespan>Продолжительность жизни</UIRethemedPlants_Sort_Lifespan>
+  <UIRethemedPlants_Sort_LifespanTip>Самый долгоживущий жил первым, поэтому наименее посевной снова.</UIRethemedPlants_Sort_LifespanTip>
+  <UIRethemedPlants_Sort_NutritionTip>Больше всего питания в день здесь в первую очередь.</UIRethemedPlants_Sort_NutritionTip>
+  <UIRethemedPlants_Sort_Sensitivity>Чувствительность к фертильности</UIRethemedPlants_Sort_Sensitivity>
+  <UIRethemedPlants_Sort_SensitivityTip>Меньше всего изменила почва.</UIRethemedPlants_Sort_SensitivityTip>
+  <UIRethemedPlants_Sort_Time>Время расти</UIRethemedPlants_Sort_Time>
+  <UIRethemedPlants_Sort_TimeTip>Сначала быстрее.</UIRethemedPlants_Sort_TimeTip>
+  <UIRethemedPlants_Sort_UsualTip>Собственный порядок игры.</UIRethemedPlants_Sort_UsualTip>
+  <UIRethemedPlants_Sort_Value>Серебро в день</UIRethemedPlants_Sort_Value>
+  <UIRethemedPlants_Sort_ValueTip>Больше всего серебра в день здесь.</UIRethemedPlants_Sort_ValueTip>
+  <UIRethemedPlants_SowableOnly>Только то, что можно посеять</UIRethemedPlants_SowableOnly>
+  <UIRethemedPlants_SowableOnlyTip>Спрятанные растения никто здесь не может посеять.</UIRethemedPlants_SowableOnlyTip>
+  <UIRethemedPlants_StockTip>{0} {1} в хранилище на этой карте.</UIRethemedPlants_StockTip>
+  <UIRethemedPlants_StockTitle>В хранилище</UIRethemedPlants_StockTitle>
+  <UIRethemedPlants_ToHarvest>собирать урожай</UIRethemedPlants_ToHarvest>
+  <UIRethemedPlants_Unfold>Нажмите, чтобы открыть его.</UIRethemedPlants_Unfold>
+  <UIRethemedPlants_UseTip>{0} {1} сделать {2} {3}.</UIRethemedPlants_UseTip>
+  <UIRethemedPlants_UsesClick>Нажмите, чтобы увидеть, что он делает.</UIRethemedPlants_UsesClick>
+  <UIRethemedPlants_Warnings>Предупреждения</UIRethemedPlants_Warnings>
+  <UIRethemedPlants_WhoTip_Animals>Этим питаются {0} из {1} ваших животных.</UIRethemedPlants_WhoTip_Animals>
+  <UIRethemedPlants_WhoTip_AnyAnimals>Растительные животные едят его.</UIRethemedPlants_WhoTip_AnyAnimals>
+  <UIRethemedPlants_WhoTip_Colonists>Колонисты едят его, сырым или приготовленным.</UIRethemedPlants_WhoTip_Colonists>
+  <UIRethemedPlants_WhoTip_NoAnimals>Животные не едят его.</UIRethemedPlants_WhoTip_NoAnimals>
+  <UIRethemedPlants_WhoTip_NotColonists>Колонисты не едят его.</UIRethemedPlants_WhoTip_NotColonists>
+  <UIRethemedPlants_Who_Both>Колонисты, животные</UIRethemedPlants_Who_Both>
+  <UIRethemedPlants_Who_Nobody>Здесь никого нет.</UIRethemedPlants_Who_Nobody>
+  <UIRethemedPlants_WontGrow>Здесь не будет расти</UIRethemedPlants_WontGrow>
+  <UIRethemedPlants_Yes>Да.</UIRethemedPlants_Yes>
+</LanguageData>

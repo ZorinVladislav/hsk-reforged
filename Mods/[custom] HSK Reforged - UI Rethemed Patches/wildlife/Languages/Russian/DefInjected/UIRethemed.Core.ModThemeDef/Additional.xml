@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedWildlife_Theme.colors.0.description>Животное, которое никогда ни на кого не включится: его угроза, слот и рельс, а его заголовок в деталях.</UIRethemedWildlife_Theme.colors.0.description>
+  <UIRethemedWildlife_Theme.colors.0.group>Угрозы</UIRethemedWildlife_Theme.colors.0.group>
+  <UIRethemedWildlife_Theme.colors.0.label>пассивный</UIRethemedWildlife_Theme.colors.0.label>
+  <UIRethemedWildlife_Theme.colors.1.description>Животное, которое может включить своего охотника: его ярлык угрозы, слот и рельс, а также его заголовок в деталях.</UIRethemedWildlife_Theme.colors.1.description>
+  <UIRethemedWildlife_Theme.colors.1.group>Угрозы</UIRethemedWildlife_Theme.colors.1.group>
+  <UIRethemedWildlife_Theme.colors.1.label>осторожный</UIRethemedWildlife_Theme.colors.1.label>
+  <UIRethemedWildlife_Theme.colors.10.description>Что легко или хорошо: низкая дикая природа, навык укрощения, хорошее здоровье, самое тренированное, то, что животное дает когда-то прирученным.</UIRethemedWildlife_Theme.colors.10.description>
+  <UIRethemedWildlife_Theme.colors.10.group>Уровни</UIRethemedWildlife_Theme.colors.10.group>
+  <UIRethemedWildlife_Theme.colors.10.label>хорошо</UIRethemedWildlife_Theme.colors.10.label>
+  <UIRethemedWildlife_Theme.colors.11.description>Что такое середина: навык укрощения, только некоторые из видов потребности, здоровье, которое становится низким, больное животное, шанс, что оно включает свой укротитель.</UIRethemedWildlife_Theme.colors.11.description>
+  <UIRethemedWildlife_Theme.colors.11.group>Уровни</UIRethemedWildlife_Theme.colors.11.group>
+  <UIRethemedWildlife_Theme.colors.11.label>низкий</UIRethemedWildlife_Theme.colors.11.label>
+  <UIRethemedWildlife_Theme.colors.12.description>Что трудно или опасно: высокая дикая природа, укрощающее мастерство, которого нет ни у кого из ваших укротителей, плохое здоровье, боевая мощь, минувшая Опасного, хищника, охотников.</UIRethemedWildlife_Theme.colors.12.description>
+  <UIRethemedWildlife_Theme.colors.12.group>Уровни</UIRethemedWildlife_Theme.colors.12.group>
+  <UIRethemedWildlife_Theme.colors.12.label>плохо</UIRethemedWildlife_Theme.colors.12.label>
+  <UIRethemedWildlife_Theme.colors.13.description>Обычные факты, не имеющие ничего хорошего или плохого для них: размер тела, скорость, боевая мощь ниже опасной, тренировка между наименьшим и самым большим, беременность.</UIRethemedWildlife_Theme.colors.13.description>
+  <UIRethemedWildlife_Theme.colors.13.group>Уровни</UIRethemedWildlife_Theme.colors.13.group>
+  <UIRethemedWildlife_Theme.colors.13.label>информация</UIRethemedWildlife_Theme.colors.13.label>
+  <UIRethemedWildlife_Theme.colors.14.description>Лучшее, что есть: животные колониста или умение стрелять из 15 в "Кто выбирает". Из 10 это хорошо, из 5 информации.</UIRethemedWildlife_Theme.colors.14.description>
+  <UIRethemedWildlife_Theme.colors.14.group>Уровни</UIRethemedWildlife_Theme.colors.14.group>
+  <UIRethemedWildlife_Theme.colors.14.label>превосходный</UIRethemedWildlife_Theme.colors.14.label>
+  <UIRethemedWildlife_Theme.colors.15.description>Текст и иконки в хорошем цвете.</UIRethemedWildlife_Theme.colors.15.description>
+  <UIRethemedWildlife_Theme.colors.15.group>Уровень текста</UIRethemedWildlife_Theme.colors.15.group>
+  <UIRethemedWildlife_Theme.colors.15.label>хорошо</UIRethemedWildlife_Theme.colors.15.label>
+  <UIRethemedWildlife_Theme.colors.16.description>Текст и иконки в низком цвете.</UIRethemedWildlife_Theme.colors.16.description>
+  <UIRethemedWildlife_Theme.colors.16.group>Уровень текста</UIRethemedWildlife_Theme.colors.16.group>
+  <UIRethemedWildlife_Theme.colors.16.label>низкий</UIRethemedWildlife_Theme.colors.16.label>
+  <UIRethemedWildlife_Theme.colors.17.description>Текст и иконки в плохом цвете.</UIRethemedWildlife_Theme.colors.17.description>
+  <UIRethemedWildlife_Theme.colors.17.group>Уровень текста</UIRethemedWildlife_Theme.colors.17.group>
+  <UIRethemedWildlife_Theme.colors.17.label>плохо</UIRethemedWildlife_Theme.colors.17.label>
+  <UIRethemedWildlife_Theme.colors.18.description>Текст и иконки в информационном цвете.</UIRethemedWildlife_Theme.colors.18.description>
+  <UIRethemedWildlife_Theme.colors.18.group>Уровень текста</UIRethemedWildlife_Theme.colors.18.group>
+  <UIRethemedWildlife_Theme.colors.18.label>информация</UIRethemedWildlife_Theme.colors.18.label>
+  <UIRethemedWildlife_Theme.colors.19.description>Животное, которое еще не выросло.</UIRethemedWildlife_Theme.colors.19.description>
+  <UIRethemedWildlife_Theme.colors.19.group>Возраст</UIRethemedWildlife_Theme.colors.19.group>
+  <UIRethemedWildlife_Theme.colors.19.label>молодой</UIRethemedWildlife_Theme.colors.19.label>
+  <UIRethemedWildlife_Theme.colors.2.description>Животное, которое, скорее всего, включит своего охотника: его бирку, слот и рельс, и его заголовок в деталях. Кожа также носит его, где бы ни показывали результаты охоты.</UIRethemedWildlife_Theme.colors.2.description>
+  <UIRethemedWildlife_Theme.colors.2.group>Угрозы</UIRethemedWildlife_Theme.colors.2.group>
+  <UIRethemedWildlife_Theme.colors.2.label>агрессивный</UIRethemedWildlife_Theme.colors.2.label>
+  <UIRethemedWildlife_Theme.colors.20.description>Животное, приближающееся к своей продолжительности жизни, между низким и плохим цветом.</UIRethemedWildlife_Theme.colors.20.description>
+  <UIRethemedWildlife_Theme.colors.20.group>Возраст</UIRethemedWildlife_Theme.colors.20.group>
+  <UIRethemedWildlife_Theme.colors.20.label>старый</UIRethemedWildlife_Theme.colors.20.label>
+  <UIRethemedWildlife_Theme.colors.21.description>Отмечено для охоты: его коробка, свечение на его ряде и счет резюме.</UIRethemedWildlife_Theme.colors.21.description>
+  <UIRethemedWildlife_Theme.colors.21.group>Знаки</UIRethemedWildlife_Theme.colors.21.group>
+  <UIRethemedWildlife_Theme.colors.21.label>охота</UIRethemedWildlife_Theme.colors.21.label>
+  <UIRethemedWildlife_Theme.colors.22.description>Отмечено для укрощения: его коробка, свечение на его ряде и счет резюме.</UIRethemedWildlife_Theme.colors.22.description>
+  <UIRethemedWildlife_Theme.colors.22.group>Знаки</UIRethemedWildlife_Theme.colors.22.group>
+  <UIRethemedWildlife_Theme.colors.22.label>укрощение</UIRethemedWildlife_Theme.colors.22.label>
+  <UIRethemedWildlife_Theme.colors.23.description>Мясо везде, где показывает урожай охоты: его место в деталях и резюме.</UIRethemedWildlife_Theme.colors.23.description>
+  <UIRethemedWildlife_Theme.colors.23.group>Знаки</UIRethemedWildlife_Theme.colors.23.group>
+  <UIRethemedWildlife_Theme.colors.23.label>мясо</UIRethemedWildlife_Theme.colors.23.label>
+  <UIRethemedWildlife_Theme.colors.24.description>Сколько мяса, где бы ни показывали урожайность охоты.</UIRethemedWildlife_Theme.colors.24.description>
+  <UIRethemedWildlife_Theme.colors.24.group>Знаки</UIRethemedWildlife_Theme.colors.24.group>
+  <UIRethemedWildlife_Theme.colors.24.label>Количество мяса</UIRethemedWildlife_Theme.colors.24.label>
+  <UIRethemedWildlife_Theme.colors.3.description>Животное, достаточно сильное, чтобы убить: его ярлык, слот и рельс, а также его заголовок в деталях.</UIRethemedWildlife_Theme.colors.3.description>
+  <UIRethemedWildlife_Theme.colors.3.group>Угрозы</UIRethemedWildlife_Theme.colors.3.group>
+  <UIRethemedWildlife_Theme.colors.3.label>опасный</UIRethemedWildlife_Theme.colors.3.label>
+  <UIRethemedWildlife_Theme.colors.4.description>Дикие мужчины и женщины: их тег, слот и рельс, и их заголовок в деталях. Цвет Ванильной для имени дикого человека, углубился в силу темы.</UIRethemedWildlife_Theme.colors.4.description>
+  <UIRethemedWildlife_Theme.colors.4.group>Угрозы</UIRethemedWildlife_Theme.colors.4.group>
+  <UIRethemedWildlife_Theme.colors.4.label>дикие люди</UIRethemedWildlife_Theme.colors.4.label>
+  <UIRethemedWildlife_Theme.colors.5.description>Текст и иконки в пассивном цвете: имя угрозы и ее значок на бирке.</UIRethemedWildlife_Theme.colors.5.description>
+  <UIRethemedWildlife_Theme.colors.5.group>Угроза текст</UIRethemedWildlife_Theme.colors.5.group>
+  <UIRethemedWildlife_Theme.colors.5.label>пассивный</UIRethemedWildlife_Theme.colors.5.label>
+  <UIRethemedWildlife_Theme.colors.6.description>Текст и иконки в настороженном цвете: имя угрозы, ее иконка на ярлыке и ее шанс отомстить.</UIRethemedWildlife_Theme.colors.6.description>
+  <UIRethemedWildlife_Theme.colors.6.group>Угроза текст</UIRethemedWildlife_Theme.colors.6.group>
+  <UIRethemedWildlife_Theme.colors.6.label>осторожный</UIRethemedWildlife_Theme.colors.6.label>
+  <UIRethemedWildlife_Theme.colors.7.description>Текст и иконки в агрессивном цвете: имя угрозы, ее значок на ярлыке, ее шанс мести и количество кожи.</UIRethemedWildlife_Theme.colors.7.description>
+  <UIRethemedWildlife_Theme.colors.7.group>Угроза текст</UIRethemedWildlife_Theme.colors.7.group>
+  <UIRethemedWildlife_Theme.colors.7.label>агрессивный</UIRethemedWildlife_Theme.colors.7.label>
+  <UIRethemedWildlife_Theme.colors.8.description>Текст и иконки в опасном цвете: имя угрозы, иконка на бирке и шанс отомстить.</UIRethemedWildlife_Theme.colors.8.description>
+  <UIRethemedWildlife_Theme.colors.8.group>Угроза текст</UIRethemedWildlife_Theme.colors.8.group>
+  <UIRethemedWildlife_Theme.colors.8.label>опасный</UIRethemedWildlife_Theme.colors.8.label>
+  <UIRethemedWildlife_Theme.colors.9.description>Текст и иконки в цвете диких людей.</UIRethemedWildlife_Theme.colors.9.description>
+  <UIRethemedWildlife_Theme.colors.9.group>Угроза текст</UIRethemedWildlife_Theme.colors.9.group>
+  <UIRethemedWildlife_Theme.colors.9.label>дикие люди</UIRethemedWildlife_Theme.colors.9.label>
+  <UIRethemedWildlife_Theme.description>Закладка «Дикая природа»: ее заголовок, панели, список и детали, а также цвета угроз.</UIRethemedWildlife_Theme.description>
+  <UIRethemedWildlife_Theme.label>дикая природа</UIRethemedWildlife_Theme.label>
+  <UIRethemedWildlife_Theme.patterns.0.description>Узор на панели заголовка вкладки Дикие животные, в окне или, в компактном режиме, на блоке над ней.</UIRethemedWildlife_Theme.patterns.0.description>
+  <UIRethemedWildlife_Theme.patterns.0.group>Узоры</UIRethemedWildlife_Theme.patterns.0.group>
+  <UIRethemedWildlife_Theme.patterns.0.label>Название бара</UIRethemedWildlife_Theme.patterns.0.label>
+  <UIRethemedWildlife_Theme.patterns.1.description>Рисунок на заголовке деталей, полоса в цвете угрозы за изображением, именем и фишками.</UIRethemedWildlife_Theme.patterns.1.description>
+  <UIRethemedWildlife_Theme.patterns.1.group>Узоры</UIRethemedWildlife_Theme.patterns.1.group>
+  <UIRethemedWildlife_Theme.patterns.1.label>подробнее заголовок</UIRethemedWildlife_Theme.patterns.1.label>
+</LanguageData>

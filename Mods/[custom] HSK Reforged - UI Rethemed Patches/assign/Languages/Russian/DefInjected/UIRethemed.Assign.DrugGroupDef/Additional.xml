@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedAssign_Alcohol.description>Пиво и все остальное, что вызывает привыкание, как алкоголь, например, мод вина и спиртные напитки.</UIRethemedAssign_Alcohol.description>
+  <UIRethemedAssign_Alcohol.label>алкоголь</UIRethemedAssign_Alcohol.label>
+  <UIRethemedAssign_HardDrugs.description>Другие тяжелые наркотики игры, такие как хлопья и яё.</UIRethemedAssign_HardDrugs.description>
+  <UIRethemedAssign_HardDrugs.label>тяжелые наркотики</UIRethemedAssign_HardDrugs.label>
+  <UIRethemedAssign_MedicalDrugs.description>Медицинские препараты игры, такие как пеноксицилин и люциферий.</UIRethemedAssign_MedicalDrugs.description>
+  <UIRethemedAssign_MedicalDrugs.label>лекарства</UIRethemedAssign_MedicalDrugs.label>
+  <UIRethemedAssign_OtherDrugs.description>Все препараты, которые не принимает ни одна группа.</UIRethemedAssign_OtherDrugs.description>
+  <UIRethemedAssign_OtherDrugs.label>Другие наркотики</UIRethemedAssign_OtherDrugs.label>
+  <UIRethemedAssign_Serums.description>Сыворотки, каждый из которых берет один раз за то, что он делает.</UIRethemedAssign_Serums.description>
+  <UIRethemedAssign_Serums.label>сыворотки</UIRethemedAssign_Serums.label>
+  <UIRethemedAssign_Smokes.description>Социальные наркотики, которые курят, такие как суставы из дымовых листьев. Флейк тоже курят, но это твердый наркотик.</UIRethemedAssign_Smokes.description>
+  <UIRethemedAssign_Smokes.label>курительные смеси</UIRethemedAssign_Smokes.label>
+  <UIRethemedAssign_SocialDrugs.description>Другие социальные наркотики игры, такие как чай с психозом и амброзия.</UIRethemedAssign_SocialDrugs.description>
+  <UIRethemedAssign_SocialDrugs.label>лёгкие наркотики</UIRethemedAssign_SocialDrugs.label>
+  <UIRethemedAssign_Stimulants.description>Наркотики, которые поддерживают колонистов: сок и пробуждение.</UIRethemedAssign_Stimulants.description>
+  <UIRethemedAssign_Stimulants.label>стимуляторы</UIRethemedAssign_Stimulants.label>
+</LanguageData>

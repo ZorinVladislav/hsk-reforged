@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CombatExtended_Held.description>Забрала ваши заказы, так что он остается в инвентаре, даже когда загрузка не просит его.</CombatExtended_Held.description>
+  <CombatExtended_Held.label>проведенный</CombatExtended_Held.label>
+  <CombatExtended_MechanoidWeapon.description>Часть механоида: его нельзя сбросить.</CombatExtended_MechanoidWeapon.description>
+  <CombatExtended_MechanoidWeapon.label>встроенный в</CombatExtended_MechanoidWeapon.label>
+</LanguageData>

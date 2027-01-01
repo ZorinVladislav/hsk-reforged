@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedHistory_EnemyAggression.description>Угрозы, которые принесли нападавшим (рейды, стаи охотников, меховые кластеры, заражение...), нападавшие убили и колонисты проиграли, подсчитывались с начала колонии. Подсчитано из записи боевой вкладки, которая начинается, когда мод добавляется.</UIRethemedHistory_EnemyAggression.description>
+  <UIRethemedHistory_EnemyAggression.label>вражеская агрессия</UIRethemedHistory_EnemyAggression.label>
+</LanguageData>

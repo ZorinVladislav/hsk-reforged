@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedColonistPortrait_Theme.colors.0.description>Счастливое настроение.</UIRethemedColonistPortrait_Theme.colors.0.description>
+  <UIRethemedColonistPortrait_Theme.colors.0.group>Настроение</UIRethemedColonistPortrait_Theme.colors.0.group>
+  <UIRethemedColonistPortrait_Theme.colors.0.label>счастливый</UIRethemedColonistPortrait_Theme.colors.0.label>
+  <UIRethemedColonistPortrait_Theme.colors.1.description>Настроение, между нейтральным и счастливым.</UIRethemedColonistPortrait_Theme.colors.1.description>
+  <UIRethemedColonistPortrait_Theme.colors.1.group>Настроение</UIRethemedColonistPortrait_Theme.colors.1.group>
+  <UIRethemedColonistPortrait_Theme.colors.1.label>содержание</UIRethemedColonistPortrait_Theme.colors.1.label>
+  <UIRethemedColonistPortrait_Theme.colors.10.description>Здоровье в опасности, и полоса опасности.</UIRethemedColonistPortrait_Theme.colors.10.description>
+  <UIRethemedColonistPortrait_Theme.colors.10.group>Здоровье и условия</UIRethemedColonistPortrait_Theme.colors.10.group>
+  <UIRethemedColonistPortrait_Theme.colors.10.label>плохо</UIRethemedColonistPortrait_Theme.colors.10.label>
+  <UIRethemedColonistPortrait_Theme.colors.11.description>Ни хорошо, ни плохо, как иммунитет все еще строится.</UIRethemedColonistPortrait_Theme.colors.11.description>
+  <UIRethemedColonistPortrait_Theme.colors.11.group>Здоровье и условия</UIRethemedColonistPortrait_Theme.colors.11.group>
+  <UIRethemedColonistPortrait_Theme.colors.11.label>информация</UIRethemedColonistPortrait_Theme.colors.11.label>
+  <UIRethemedColonistPortrait_Theme.colors.12.description>Квадрат беременности в первом триместре.</UIRethemedColonistPortrait_Theme.colors.12.description>
+  <UIRethemedColonistPortrait_Theme.colors.12.group>Беременность</UIRethemedColonistPortrait_Theme.colors.12.group>
+  <UIRethemedColonistPortrait_Theme.colors.12.label>Первый триместр</UIRethemedColonistPortrait_Theme.colors.12.label>
+  <UIRethemedColonistPortrait_Theme.colors.13.description>Квадрат беременности во втором триместре, медленнее на ногах.</UIRethemedColonistPortrait_Theme.colors.13.description>
+  <UIRethemedColonistPortrait_Theme.colors.13.group>Беременность</UIRethemedColonistPortrait_Theme.colors.13.group>
+  <UIRethemedColonistPortrait_Theme.colors.13.label>второй триместр</UIRethemedColonistPortrait_Theme.colors.13.label>
+  <UIRethemedColonistPortrait_Theme.colors.14.description>Беременность в третьем триместре беременности с половинной скоростью.</UIRethemedColonistPortrait_Theme.colors.14.description>
+  <UIRethemedColonistPortrait_Theme.colors.14.group>Беременность</UIRethemedColonistPortrait_Theme.colors.14.group>
+  <UIRethemedColonistPortrait_Theme.colors.14.label>третий триместр</UIRethemedColonistPortrait_Theme.colors.14.label>
+  <UIRethemedColonistPortrait_Theme.colors.15.description>Наброски вокруг выбранного колониста. Белый, как в игре.</UIRethemedColonistPortrait_Theme.colors.15.description>
+  <UIRethemedColonistPortrait_Theme.colors.15.group>Выбранный</UIRethemedColonistPortrait_Theme.colors.15.group>
+  <UIRethemedColonistPortrait_Theme.colors.15.label>выбранный</UIRethemedColonistPortrait_Theme.colors.15.label>
+  <UIRethemedColonistPortrait_Theme.colors.16.description>Наброски колониста и площадь меча.</UIRethemedColonistPortrait_Theme.colors.16.description>
+  <UIRethemedColonistPortrait_Theme.colors.16.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.16.group>
+  <UIRethemedColonistPortrait_Theme.colors.16.label>в боевом режиме</UIRethemedColonistPortrait_Theme.colors.16.label>
+  <UIRethemedColonistPortrait_Theme.colors.17.description>За спиной подготовленного колониста.</UIRethemedColonistPortrait_Theme.colors.17.description>
+  <UIRethemedColonistPortrait_Theme.colors.17.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.17.group>
+  <UIRethemedColonistPortrait_Theme.colors.17.label>портретный фон</UIRethemedColonistPortrait_Theme.colors.17.label>
+  <UIRethemedColonistPortrait_Theme.colors.18.description>Мечи или оружие, стоящие за колонистом.</UIRethemedColonistPortrait_Theme.colors.18.description>
+  <UIRethemedColonistPortrait_Theme.colors.18.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.18.group>
+  <UIRethemedColonistPortrait_Theme.colors.18.label>Перекрестное оружие</UIRethemedColonistPortrait_Theme.colors.18.label>
+  <UIRethemedColonistPortrait_Theme.colors.19.description>Красный пульс скрещенного оружия в бою.</UIRethemedColonistPortrait_Theme.colors.19.description>
+  <UIRethemedColonistPortrait_Theme.colors.19.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.19.group>
+  <UIRethemedColonistPortrait_Theme.colors.19.label>оружейный импульс</UIRethemedColonistPortrait_Theme.colors.19.label>
+  <UIRethemedColonistPortrait_Theme.colors.2.description>Нейтральное настроение.</UIRethemedColonistPortrait_Theme.colors.2.description>
+  <UIRethemedColonistPortrait_Theme.colors.2.group>Настроение</UIRethemedColonistPortrait_Theme.colors.2.group>
+  <UIRethemedColonistPortrait_Theme.colors.2.label>нейтральный</UIRethemedColonistPortrait_Theme.colors.2.label>
+  <UIRethemedColonistPortrait_Theme.colors.20.description>Красный цвет имени коробки пульсирует в бою.</UIRethemedColonistPortrait_Theme.colors.20.description>
+  <UIRethemedColonistPortrait_Theme.colors.20.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.20.group>
+  <UIRethemedColonistPortrait_Theme.colors.20.label>Имя фоновый импульс</UIRethemedColonistPortrait_Theme.colors.20.label>
+  <UIRethemedColonistPortrait_Theme.colors.21.description>Имя колониста, написанное на драфте.</UIRethemedColonistPortrait_Theme.colors.21.description>
+  <UIRethemedColonistPortrait_Theme.colors.21.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.21.group>
+  <UIRethemedColonistPortrait_Theme.colors.21.label>имя</UIRethemedColonistPortrait_Theme.colors.21.label>
+  <UIRethemedColonistPortrait_Theme.colors.22.description>Линия под именем колониста.</UIRethemedColonistPortrait_Theme.colors.22.description>
+  <UIRethemedColonistPortrait_Theme.colors.22.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.22.group>
+  <UIRethemedColonistPortrait_Theme.colors.22.label>подчеркивать</UIRethemedColonistPortrait_Theme.colors.22.label>
+  <UIRethemedColonistPortrait_Theme.colors.23.description>Коробка с именем колониста.</UIRethemedColonistPortrait_Theme.colors.23.description>
+  <UIRethemedColonistPortrait_Theme.colors.23.group>В боевом режиме</UIRethemedColonistPortrait_Theme.colors.23.group>
+  <UIRethemedColonistPortrait_Theme.colors.23.label>имя и фамилия</UIRethemedColonistPortrait_Theme.colors.23.label>
+  <UIRethemedColonistPortrait_Theme.colors.24.description>Караванная рама и площадь на колонистах.</UIRethemedColonistPortrait_Theme.colors.24.description>
+  <UIRethemedColonistPortrait_Theme.colors.24.group>Караван</UIRethemedColonistPortrait_Theme.colors.24.group>
+  <UIRethemedColonistPortrait_Theme.colors.24.label>караван</UIRethemedColonistPortrait_Theme.colors.24.label>
+  <UIRethemedColonistPortrait_Theme.colors.25.description>Остальная часть на портрете.</UIRethemedColonistPortrait_Theme.colors.25.description>
+  <UIRethemedColonistPortrait_Theme.colors.25.group>Шкалы потребностей</UIRethemedColonistPortrait_Theme.colors.25.group>
+  <UIRethemedColonistPortrait_Theme.colors.25.label>линия отдыха</UIRethemedColonistPortrait_Theme.colors.25.label>
+  <UIRethemedColonistPortrait_Theme.colors.26.description>Линия питания на портрете.</UIRethemedColonistPortrait_Theme.colors.26.description>
+  <UIRethemedColonistPortrait_Theme.colors.26.group>Шкалы потребностей</UIRethemedColonistPortrait_Theme.colors.26.group>
+  <UIRethemedColonistPortrait_Theme.colors.26.label>продовольственная линия</UIRethemedColonistPortrait_Theme.colors.26.label>
+  <UIRethemedColonistPortrait_Theme.colors.27.description>Линия отдыха на портрете.</UIRethemedColonistPortrait_Theme.colors.27.description>
+  <UIRethemedColonistPortrait_Theme.colors.27.group>Шкалы потребностей</UIRethemedColonistPortrait_Theme.colors.27.group>
+  <UIRethemedColonistPortrait_Theme.colors.27.label>линия отдыха</UIRethemedColonistPortrait_Theme.colors.27.label>
+  <UIRethemedColonistPortrait_Theme.colors.3.description>Настроение достаточно низкое для незначительного умственного перерыва.</UIRethemedColonistPortrait_Theme.colors.3.description>
+  <UIRethemedColonistPortrait_Theme.colors.3.group>Настроение</UIRethemedColonistPortrait_Theme.colors.3.group>
+  <UIRethemedColonistPortrait_Theme.colors.3.label>незначительный риск</UIRethemedColonistPortrait_Theme.colors.3.label>
+  <UIRethemedColonistPortrait_Theme.colors.4.description>Настроение достаточно низкое для серьезного умственного срыва.</UIRethemedColonistPortrait_Theme.colors.4.description>
+  <UIRethemedColonistPortrait_Theme.colors.4.group>Настроение</UIRethemedColonistPortrait_Theme.colors.4.group>
+  <UIRethemedColonistPortrait_Theme.colors.4.label>Большой риск</UIRethemedColonistPortrait_Theme.colors.4.label>
+  <UIRethemedColonistPortrait_Theme.colors.5.description>Настроение достаточно низкое для экстремального умственного срыва.</UIRethemedColonistPortrait_Theme.colors.5.description>
+  <UIRethemedColonistPortrait_Theme.colors.5.group>Настроение</UIRethemedColonistPortrait_Theme.colors.5.group>
+  <UIRethemedColonistPortrait_Theme.colors.5.label>экстремальный риск</UIRethemedColonistPortrait_Theme.colors.5.label>
+  <UIRethemedColonistPortrait_Theme.colors.6.description>Цвет, который стоит за каждым колонистом на их портрете, делает его светлее, так что темная одежда выделяется.</UIRethemedColonistPortrait_Theme.colors.6.description>
+  <UIRethemedColonistPortrait_Theme.colors.6.group>Портретный фон</UIRethemedColonistPortrait_Theme.colors.6.group>
+  <UIRethemedColonistPortrait_Theme.colors.6.label>За персонажой</UIRethemedColonistPortrait_Theme.colors.6.label>
+  <UIRethemedColonistPortrait_Theme.colors.7.description>Узор или сплошной цвет за персонажой, когда их настроение не окрашивает его.</UIRethemedColonistPortrait_Theme.colors.7.description>
+  <UIRethemedColonistPortrait_Theme.colors.7.group>Портретный фон</UIRethemedColonistPortrait_Theme.colors.7.group>
+  <UIRethemedColonistPortrait_Theme.colors.7.label>шаблон</UIRethemedColonistPortrait_Theme.colors.7.label>
+  <UIRethemedColonistPortrait_Theme.colors.8.description>Здоровье это нормально, или болезнь избита.</UIRethemedColonistPortrait_Theme.colors.8.description>
+  <UIRethemedColonistPortrait_Theme.colors.8.group>Здоровье и условия</UIRethemedColonistPortrait_Theme.colors.8.group>
+  <UIRethemedColonistPortrait_Theme.colors.8.label>хорошо</UIRethemedColonistPortrait_Theme.colors.8.label>
+  <UIRethemedColonistPortrait_Theme.colors.9.description>Здоровье, которое нужно смотреть</UIRethemedColonistPortrait_Theme.colors.9.description>
+  <UIRethemedColonistPortrait_Theme.colors.9.group>Здоровье и условия</UIRethemedColonistPortrait_Theme.colors.9.group>
+  <UIRethemedColonistPortrait_Theme.colors.9.label>низкий</UIRethemedColonistPortrait_Theme.colors.9.label>
+  <UIRethemedColonistPortrait_Theme.description>Колонистский бар, его группы и меню.</UIRethemedColonistPortrait_Theme.description>
+  <UIRethemedColonistPortrait_Theme.label>колониальный бар</UIRethemedColonistPortrait_Theme.label>
+  <UIRethemedColonistPortrait_Theme.patterns.0.description>Узор за каждым портретом.</UIRethemedColonistPortrait_Theme.patterns.0.description>
+  <UIRethemedColonistPortrait_Theme.patterns.0.group>Узоры</UIRethemedColonistPortrait_Theme.patterns.0.group>
+  <UIRethemedColonistPortrait_Theme.patterns.0.label>портретный фон</UIRethemedColonistPortrait_Theme.patterns.0.label>
+</LanguageData>

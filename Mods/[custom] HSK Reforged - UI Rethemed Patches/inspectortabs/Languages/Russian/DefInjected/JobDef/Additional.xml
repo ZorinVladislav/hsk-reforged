@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedInspectorTabs_CarryGear.reportString>переносит TargetA.</UIRethemedInspectorTabs_CarryGear.reportString>
+  <UIRethemedInspectorTabs_PutInInventory.reportString>убирает TargetA.</UIRethemedInspectorTabs_PutInInventory.reportString>
+  <UIRethemedInspectorTabs_StripGear.reportString>раздевает TargetA.</UIRethemedInspectorTabs_StripGear.reportString>
+  <UIRethemedInspectorTabs_WearFromInventory.reportString>надевает TargetA.</UIRethemedInspectorTabs_WearFromInventory.reportString>
+  <UIRethemedInspectorTabs_WieldFromInventory.reportString>экипирует TargetA.</UIRethemedInspectorTabs_WieldFromInventory.reportString>
+</LanguageData>

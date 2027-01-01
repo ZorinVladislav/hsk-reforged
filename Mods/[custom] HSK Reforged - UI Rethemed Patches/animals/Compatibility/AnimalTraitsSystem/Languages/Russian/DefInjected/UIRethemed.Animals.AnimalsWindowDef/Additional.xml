@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <UIRethemedAnimals_AnimalTraitsCull.description>Выберите черты, которые обозначают животное для убоя, если только запасная черта не удержит его.</UIRethemedAnimals_AnimalTraitsCull.description>
+  <UIRethemedAnimals_AnimalTraitsCull.label>характерные черты кулака</UIRethemedAnimals_AnimalTraitsCull.label>
+  <UIRethemedAnimals_AnimalTraitsSpare.description>Выберите черты, которые не позволяют животным быть убитыми в авто.</UIRethemedAnimals_AnimalTraitsSpare.description>
+  <UIRethemedAnimals_AnimalTraitsSpare.label>запасные черты</UIRethemedAnimals_AnimalTraitsSpare.label>
+</LanguageData>

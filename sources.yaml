@@ -157,7 +157,7 @@ mods:
     packageId: dawnsglow.qualcolor
     path: Mods/[custom] Quality Colors
   - method: manual
-    activation: required
+    activation: optional
     permission: author_granted
     packageId: jaxe.rimhud
     path: Mods/[custom] RimHUD
