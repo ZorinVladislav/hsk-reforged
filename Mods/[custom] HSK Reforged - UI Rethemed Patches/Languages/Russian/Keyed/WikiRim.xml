@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HSKWiki_All>Все записи</HSKWiki_All>
+  <HSKWiki_Things>Предметы</HSKWiki_Things>
+  <HSKWiki_Recipes>Рецепты</HSKWiki_Recipes>
+  <HSKWiki_Research>Исследования</HSKWiki_Research>
+  <HSKWiki_Topics>Темы справки</HSKWiki_Topics>
+  <HSKWiki_AllMods>Все моды</HSKWiki_AllMods>
+  <HSKWiki_Mod>Фильтр модов</HSKWiki_Mod>
+  <HSKWiki_Back>Назад</HSKWiki_Back>
+  <HSKWiki_Forward>Вперёд</HSKWiki_Forward>
+  <HSKWiki_Search>Поиск по названию, ID или моду</HSKWiki_Search>
+  <HSKWiki_SearchHint>Поиск по справке</HSKWiki_SearchHint>
+  <HSKWiki_SelectedThing>Открыть выбранный объект</HSKWiki_SelectedThing>
+  <HSKWiki_Results>Найдено: {0}</HSKWiki_Results>
+  <HSKWiki_Empty>Ничего не найдено</HSKWiki_Empty>
+  <HSKWiki_Select>Выберите запись, чтобы открыть страницу</HSKWiki_Select>
+  <HSKWiki_FullArticle>Полная статья WikiRim</HSKWiki_FullArticle>
+  <HSKWiki_Overview>Краткая карточка</HSKWiki_Overview>
+  <HSKWiki_MadeBy>Как изготовить</HSKWiki_MadeBy>
+  <HSKWiki_UsedBy>Где используется</HSKWiki_UsedBy>
+  <HSKWiki_Workbench>Рецепты на этом станке</HSKWiki_Workbench>
+  <HSKWiki_Products>Результат</HSKWiki_Products>
+  <HSKWiki_Ingredients>Ингредиенты</HSKWiki_Ingredients>
+  <HSKWiki_Benches>Станки</HSKWiki_Benches>
+  <HSKWiki_Prerequisites>Предыдущие исследования</HSKWiki_Prerequisites>
+  <HSKWiki_Unlocks>Что открывает</HSKWiki_Unlocks>
+  <HSKWiki_ResearchCost>Стоимость исследования: {0}</HSKWiki_ResearchCost>
+</LanguageData>

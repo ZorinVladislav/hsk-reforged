@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <HSKWiki_All>All entries</HSKWiki_All>
+  <HSKWiki_Things>Things</HSKWiki_Things>
+  <HSKWiki_Recipes>Recipes</HSKWiki_Recipes>
+  <HSKWiki_Research>Research</HSKWiki_Research>
+  <HSKWiki_Topics>Help topics</HSKWiki_Topics>
+  <HSKWiki_AllMods>All mods</HSKWiki_AllMods>
+  <HSKWiki_Mod>Mod filter</HSKWiki_Mod>
+  <HSKWiki_Back>Back</HSKWiki_Back>
+  <HSKWiki_Forward>Forward</HSKWiki_Forward>
+  <HSKWiki_Search>Search by name, ID, or mod</HSKWiki_Search>
+  <HSKWiki_SearchHint>Search the guide</HSKWiki_SearchHint>
+  <HSKWiki_SelectedThing>Open selected thing</HSKWiki_SelectedThing>
+  <HSKWiki_Results>Results: {0}</HSKWiki_Results>
+  <HSKWiki_Empty>No matching entries</HSKWiki_Empty>
+  <HSKWiki_Select>Select an entry to open its page</HSKWiki_Select>
+  <HSKWiki_FullArticle>Full WikiRim article</HSKWiki_FullArticle>
+  <HSKWiki_Overview>Overview</HSKWiki_Overview>
+  <HSKWiki_MadeBy>How to make it</HSKWiki_MadeBy>
+  <HSKWiki_UsedBy>Used in recipes</HSKWiki_UsedBy>
+  <HSKWiki_Workbench>Recipes at this bench</HSKWiki_Workbench>
+  <HSKWiki_Products>Products</HSKWiki_Products>
+  <HSKWiki_Ingredients>Ingredients</HSKWiki_Ingredients>
+  <HSKWiki_Benches>Workbenches</HSKWiki_Benches>
+  <HSKWiki_Prerequisites>Prerequisites</HSKWiki_Prerequisites>
+  <HSKWiki_Unlocks>Unlocks</HSKWiki_Unlocks>
+  <HSKWiki_ResearchCost>Research cost: {0}</HSKWiki_ResearchCost>
+</LanguageData>

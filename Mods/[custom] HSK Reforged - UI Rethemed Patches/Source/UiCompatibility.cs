@@ -20,6 +20,7 @@ internal static class UiCompatibility
         bool architect = ModsConfig.IsActive("lazyfridaystudio.uirethemed.architect");
         bool fluffyWork = ModsConfig.IsActive("fluffy.worktab");
         bool betterWorkbench = ModsConfig.IsActive("falconne.bwm");
+        bool wikiRim = ModsConfig.IsActive("mlie.wikirim");
         LongEventHandler.ExecuteWhenFinished(() =>
         {
             var harmony = new Harmony(HarmonyId);
@@ -27,6 +28,8 @@ internal static class UiCompatibility
             Install("Map context menus", () => MapContextMenuTheme.Apply(harmony));
             if (betterWorkbench)
                 Install("Better Workbench Management / target counts", () => WorkbenchBillCounting.Apply(harmony));
+            if (wikiRim)
+                Install("WikiRim", () => WikiRimBrowser.Apply(harmony));
             if (architect)
                 Install("Architect / ArchitectSense", () => ArchitectCategories.Apply(harmony));
             if (mainBar)

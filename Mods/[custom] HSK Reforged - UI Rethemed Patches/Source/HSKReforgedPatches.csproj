@@ -30,5 +30,9 @@
       <HintPath>../../HugsLib/v1.7/Assemblies/HugsLib.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="HelpTab">
+      <HintPath>../../WikiRim/Assemblies/HelpTab.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 </Project>
