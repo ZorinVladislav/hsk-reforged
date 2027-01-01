@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <UIRethemed.ColonistCard.CardHeaderButtonDef MayRequire="pirateby.ce.extendedloadout">
+    <defName>HSKReforged_Loadouts</defName>
+    <label>extended loadouts</label>
+    <description>Edit this colonist's personal loadout or one of the assigned loadouts.</description>
+    <icon>backpack</icon>
+    <order>30</order>
+    <selectionClass>Verse.Pawn</selectionClass>
+    <action>HSKReforgedPatches.HskCardActions.Loadouts</action>
+    <showWhen>HSKReforgedPatches.HskCardActions.ShowLoadouts</showWhen>
+  </UIRethemed.ColonistCard.CardHeaderButtonDef>
+</Defs>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>HSKReforged_Interface</defName>
+    <label>HSK interface</label>
+    <description>Open mod buttons and inspection tabs, change the appearance of individual panels and check shared Harmony targets.</description>
+    <workerClass>HSKReforgedPatches.HskInterfaceButton</workerClass>
+    <iconPath>UIRethemedCore/Phosphor/grid-four</iconPath>
+    <order>498</order>
+    <minimized>true</minimized>
+    <hotKey>HSKReforged_Interface</hotKey>
+  </MainButtonDef>
+  <KeyBindingDef>
+    <defName>HSKReforged_Interface</defName>
+    <label>Open HSK interface compatibility</label>
+    <category>MainTabs</category>
+    <defaultKeyCodeA>None</defaultKeyCodeA>
+  </KeyBindingDef>
+</Defs>

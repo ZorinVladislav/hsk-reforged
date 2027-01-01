@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HSKUI_Title>HSK · Совместимость интерфейса</HSKUI_Title>
+  <HSKUI_Buttons>Кнопки</HSKUI_Buttons>
+  <HSKUI_Selection>Выбор</HSKUI_Selection>
+  <HSKUI_Rendering>Оформление</HSKUI_Rendering>
+  <HSKUI_Overlap>Пересечения</HSKUI_Overlap>
+  <HSKUI_ButtonsHint>Здесь доступны кнопки игры и модов, в том числе из свёрнутых групп нижней панели.</HSKUI_ButtonsHint>
+  <HSKUI_SelectionHint>Выберите объект на карте до открытия этого окна. Здесь появятся доступные вкладки осмотра.</HSKUI_SelectionHint>
+  <HSKUI_RenderingHint>На кнопке указан текущий вид. Щелчок меняет и сохраняет его только для этого раздела. Заново откройте нужное окно.</HSKUI_RenderingHint>
+  <HSKUI_OverlapHint>Эти методы изменяют и UI Rethemed, и другие моды. Наведите курсор для подробностей. Само пересечение ещё не означает конфликт.</HSKUI_OverlapHint>
+  <HSKUI_Search>Поиск</HSKUI_Search>
+  <HSKUI_Open>Открыть</HSKUI_Open>
+  <HSKUI_Themed>Новая тема</HSKUI_Themed>
+  <HSKUI_Original>Исходный вид</HSKUI_Original>
+  <HSKUI_Empty>Нет подходящих записей.</HSKUI_Empty>
+  <HSKUI_Unavailable>Действие недоступно. Проверьте выбор и заново откройте окно.</HSKUI_Unavailable>
+  <HSKUI_Personal>Изменить личный комплект</HSKUI_Personal>
+  <HSKUI_Slot>Слот {0} · {1}</HSKUI_Slot>
+  <HSKUI_card>Карточка выбранного объекта</HSKUI_card>
+  <HSKUI_tabs>Кнопки вкладок осмотра</HSKUI_tabs>
+  <HSKUI_gear>Снаряжение и инвентарь</HSKUI_gear>
+  <HSKUI_health>Здоровье</HSKUI_health>
+  <HSKUI_bio>Биография</HSKUI_bio>
+  <HSKUI_social>Общение</HSKUI_social>
+  <HSKUI_needs>Потребности</HSKUI_needs>
+  <HSKUI_log>Журнал</HSKUI_log>
+  <HSKUI_training>Дрессировка</HSKUI_training>
+  <HSKUI_prisoner>Заключённый</HSKUI_prisoner>
+  <HSKUI_slave>Раб</HSKUI_slave>
+  <HSKUI_terrain>Местность</HSKUI_terrain>
+  <HSKUI_planet>Планета</HSKUI_planet>
+  <HSKUI_themedGizmos>Панель команд</HSKUI_themedGizmos>
+  <HSKUI_themedStatus>Индикаторы состояния</HSKUI_themedStatus>
+  <HSKUI_weaponCluster>Панель оружия</HSKUI_weaponCluster>
+  <HSKUI_themedBar>Портреты поселенцев</HSKUI_themedBar>
+  <HSKUI_assignTab>Назначения</HSKUI_assignTab>
+  <HSKUI_policyWindows>Настройка правил и рационов</HSKUI_policyWindows>
+  <HSKUI_scheduleTab>Распорядок</HSKUI_scheduleTab>
+  <HSKUI_animalsTab>Животные</HSKUI_animalsTab>
+  <HSKUI_themedWindows>Окна управления животными</HSKUI_themedWindows>
+  <HSKUI_wildlifeTab>Дикие животные</HSKUI_wildlifeTab>
+  <HSKUI_architectTab>Строительство</HSKUI_architectTab>
+  <HSKUI_themedMenus>Меню строительства</HSKUI_themedMenus>
+  <HSKUI_plantPicker>Выбор культуры</HSKUI_plantPicker>
+  <HSKUI_infoCard>Информационная карточка</HSKUI_infoCard>
+  <HSKUI_letters>Письма</HSKUI_letters>
+  <HSKUI_messages>Сообщения</HSKUI_messages>
+  <HSKUI_alerts>Предупреждения</HSKUI_alerts>
+  <HSKUI_conditions>Условия на карте</HSKUI_conditions>
+  <HSKUI_mainButtons>Нижняя панель</HSKUI_mainButtons>
+  <HSKUI_themedRoomStats>Параметры помещения</HSKUI_themedRoomStats>
+  <HSKUI_themedMouseover>Сведения под курсором</HSKUI_themedMouseover>
+  <HSKUI_historyTab>История</HSKUI_historyTab>
+  <HSKUI_factionsTab>Фракции</HSKUI_factionsTab>
+  <HSKUI_questsTab>Задания</HSKUI_questsTab>
+  <HSKUI_ideologyTab>Идеолигии</HSKUI_ideologyTab>
+  <HSKUI_ideoWindows>Окна идеолигий</HSKUI_ideoWindows>
+  <HSKUI_saveWindow>Окно сохранений</HSKUI_saveWindow>
+</LanguageData>

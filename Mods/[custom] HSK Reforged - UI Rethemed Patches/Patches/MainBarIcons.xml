@@ -51,6 +51,62 @@
             </match>
           </nomatch>
         </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="Animals" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="Animals" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/paw-print</iconPath></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="Research" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="Research" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/flask</iconPath></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="ResearchOriginal" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="ResearchOriginal" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/books</iconPath></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="WiseClock_DaysMatter" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="WiseClock_DaysMatter" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/calendar</iconPath></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="MintMenus" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="MintMenus" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/hammer</iconPath></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="MintResearch" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="MintResearch" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/books</iconPath></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="MintDesignators" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="MintDesignators" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/toolbox</iconPath></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MainButtonDef[defName="Timers" and not(iconPath)]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/MainButtonDef[defName="Timers" and not(iconPath)]</xpath>
+            <value><iconPath>UIRethemedCore/Phosphor/timer</iconPath></value>
+          </match>
+        </li>
       </operations>
     </match>
   </Operation>

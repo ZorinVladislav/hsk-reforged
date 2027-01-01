@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HSKUI_Title>HSK · Interface compatibility</HSKUI_Title>
+  <HSKUI_Buttons>Buttons</HSKUI_Buttons>
+  <HSKUI_Selection>Selection</HSKUI_Selection>
+  <HSKUI_Rendering>Appearance</HSKUI_Rendering>
+  <HSKUI_Overlap>Shared methods</HSKUI_Overlap>
+  <HSKUI_ButtonsHint>Open a currently visible game or mod button, even if it is tucked into a group on the bar.</HSKUI_ButtonsHint>
+  <HSKUI_SelectionHint>Select an object on the map before opening this window to see its available inspection tabs.</HSKUI_SelectionHint>
+  <HSKUI_RenderingHint>The button shows the current mode. Click to switch this section only. The setting is saved. Reopen the affected window.</HSKUI_RenderingHint>
+  <HSKUI_OverlapHint>UI Rethemed and other assemblies patch these methods. Hover for details. Sharing a method does not prove a conflict.</HSKUI_OverlapHint>
+  <HSKUI_Search>Search</HSKUI_Search>
+  <HSKUI_Open>Open</HSKUI_Open>
+  <HSKUI_Themed>UI Rethemed</HSKUI_Themed>
+  <HSKUI_Original>Original</HSKUI_Original>
+  <HSKUI_Empty>No matching entries.</HSKUI_Empty>
+  <HSKUI_Unavailable>Action unavailable. Reopen the window and check your selection.</HSKUI_Unavailable>
+  <HSKUI_Personal>Edit personal loadout</HSKUI_Personal>
+  <HSKUI_Slot>Slot {0} · {1}</HSKUI_Slot>
+  <HSKUI_card>Selection card</HSKUI_card>
+  <HSKUI_tabs>Inspection tab buttons</HSKUI_tabs>
+  <HSKUI_gear>Gear and inventory</HSKUI_gear>
+  <HSKUI_health>Health</HSKUI_health>
+  <HSKUI_bio>Bio</HSKUI_bio>
+  <HSKUI_social>Social</HSKUI_social>
+  <HSKUI_needs>Needs</HSKUI_needs>
+  <HSKUI_log>Log</HSKUI_log>
+  <HSKUI_training>Training</HSKUI_training>
+  <HSKUI_prisoner>Prisoner</HSKUI_prisoner>
+  <HSKUI_slave>Slave</HSKUI_slave>
+  <HSKUI_terrain>Terrain</HSKUI_terrain>
+  <HSKUI_planet>Planet</HSKUI_planet>
+  <HSKUI_themedGizmos>Command panel</HSKUI_themedGizmos>
+  <HSKUI_themedStatus>Status indicators</HSKUI_themedStatus>
+  <HSKUI_weaponCluster>Weapons panel</HSKUI_weaponCluster>
+  <HSKUI_themedBar>Colonist portraits</HSKUI_themedBar>
+  <HSKUI_assignTab>Assignments</HSKUI_assignTab>
+  <HSKUI_policyWindows>Policy windows</HSKUI_policyWindows>
+  <HSKUI_scheduleTab>Schedule</HSKUI_scheduleTab>
+  <HSKUI_animalsTab>Animals</HSKUI_animalsTab>
+  <HSKUI_themedWindows>Animal management windows</HSKUI_themedWindows>
+  <HSKUI_wildlifeTab>Wildlife</HSKUI_wildlifeTab>
+  <HSKUI_architectTab>Architect</HSKUI_architectTab>
+  <HSKUI_themedMenus>Architect menus</HSKUI_themedMenus>
+  <HSKUI_plantPicker>Plant picker</HSKUI_plantPicker>
+  <HSKUI_infoCard>Info card</HSKUI_infoCard>
+  <HSKUI_letters>Letters</HSKUI_letters>
+  <HSKUI_messages>Messages</HSKUI_messages>
+  <HSKUI_alerts>Alerts</HSKUI_alerts>
+  <HSKUI_conditions>Game conditions</HSKUI_conditions>
+  <HSKUI_mainButtons>Main buttons</HSKUI_mainButtons>
+  <HSKUI_themedRoomStats>Room stats</HSKUI_themedRoomStats>
+  <HSKUI_themedMouseover>Mouseover readout</HSKUI_themedMouseover>
+  <HSKUI_historyTab>History</HSKUI_historyTab>
+  <HSKUI_factionsTab>Factions</HSKUI_factionsTab>
+  <HSKUI_questsTab>Quests</HSKUI_questsTab>
+  <HSKUI_ideologyTab>Ideoligions</HSKUI_ideologyTab>
+  <HSKUI_ideoWindows>Ideoligion windows</HSKUI_ideoWindows>
+  <HSKUI_saveWindow>Save window</HSKUI_saveWindow>
+</LanguageData>
