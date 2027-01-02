@@ -18,7 +18,11 @@ def build(archive):
         if member.is_dir() or not member.filename.startswith(prefix):
             continue
         name = member.filename[len(prefix):]
-        if any(part.startswith('.') for part in name.split('/')):
+        # Ammo icons such as .50BMG_EMP.png are actual game textures.
+        parts = name.split('/')
+        if any(part.startswith('.') for part in parts[:-1]):
+            continue
+        if parts[-1].startswith('.') and not ('Textures' in parts and name.lower().endswith('.png')):
             continue
         if name == 'ModsConfig.xml':
             name = 'Config/ModsConfig.xml'
