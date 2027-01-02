@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_SpaceshipArchway.label>우주선 아치</MDV_SpaceshipArchway.label>
+  <MDV_SpaceshipArchway.description>높은 기술력의 우주선 아치입니다. 주변을 밝히고 지붕을 지지합니다.</MDV_SpaceshipArchway.description>
+  <MDV_StonyArchway.label>석조 아치</MDV_StonyArchway.label>
+  <MDV_StonyArchway.description>횃불이 달린 석조 아치입니다. 지붕을 지지합니다.</MDV_StonyArchway.description>
+  <MDV_WoodyArchway.label>목조 아치</MDV_WoodyArchway.label>
+  <MDV_WoodyArchway.description>목재로 만든 아치입니다. 지붕을 지지합니다.</MDV_WoodyArchway.description>
+</LanguageData>

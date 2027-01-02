@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_DoorAccess>통행 권한</MDV_DoorAccess>
+  <MDV_AllowVisitors>방문객 허용</MDV_AllowVisitors>
+  <MDV_AllowPrisoners>수감자 허용</MDV_AllowPrisoners>
+  <MDV_AllowSlaves>노예 허용</MDV_AllowSlaves>
+  <MDV_AllowAnimals>동물 허용</MDV_AllowAnimals>
+  <MDV_AllowMechanoids>메카노이드 허용</MDV_AllowMechanoids>
+  <MDV_RequiresSideWalls>양옆에 벽이 필요합니다.</MDV_RequiresSideWalls>
+  <MDV_AccessColonists>정착민</MDV_AccessColonists>
+</LanguageData>

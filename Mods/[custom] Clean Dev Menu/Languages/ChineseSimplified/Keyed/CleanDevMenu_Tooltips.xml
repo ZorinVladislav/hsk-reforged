@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_Set_ShowTooltips>显示悬停提示</CDM_Set_ShowTooltips>
+  <CDM_ModDescription>替换 RimWorld 1.6 和 1.7 原版开发者菜单，提供更清晰有序的界面。支持快速搜索、9 大分类与独立 Mod 区、收藏夹、历史记录、14 个可保存快捷开关、快捷键、悬停即时提示、危险命令确认框、可自定义顶部工具栏以及多种配色主题。</CDM_ModDescription>
+  <CDM_Set_InstantTooltips>悬停时立即显示提示（无延迟）</CDM_Set_InstantTooltips>
+
+  <CDM_Tip_TabActions>所有开发者操作：生成角色与物品、袭击、治疗、地图编辑和 Mod 命令。</CDM_Tip_TabActions>
+  <CDM_Tip_TabSettings>调试开关：上帝模式、路径显示、战争迷雾、电网和 FPS/TPS 计数。</CDM_Tip_TabSettings>
+  <CDM_Tip_TabOutput>开发者技术输出表与诊断报告。</CDM_Tip_TabOutput>
+  <CDM_Tip_DetailsBtn>展开或收起右侧详情、子选项与历史记录面板。</CDM_Tip_DetailsBtn>
+  <CDM_Tip_VanillaBtn>打开 RimWorld 原版开发者菜单。</CDM_Tip_VanillaBtn>
+  <CDM_Tip_AllCat>显示当前标签页下的全部命令。</CDM_Tip_AllCat>
+  <CDM_Tip_FavCat>已加星标收藏的常用命令。</CDM_Tip_FavCat>
+  <CDM_Tip_Star>将此命令加入或移出收藏夹与快捷栏。</CDM_Tip_Star>
+  <CDM_Tip_HistoryBtn>查看最近执行过的命令历史。</CDM_Tip_HistoryBtn>
+  <CDM_Tip_RunBtn>执行当前选中的命令（回车或双击）。</CDM_Tip_RunBtn>
+  <CDM_Tip_SearchBox>按名称或分类搜索命令（快捷键 Ctrl+K）。</CDM_Tip_SearchBox>
+  <CDM_Tip_CloseWindow>关闭开发者菜单（Esc）。</CDM_Tip_CloseWindow>
+  <CDM_Tip_ModsHeader>折叠或展开第三方 Mod 分类。</CDM_Tip_ModsHeader>
+  <CDM_Tip_RightTabCmd>查看选中命令的详情与子选项。</CDM_Tip_RightTabCmd>
+  <CDM_Tip_RightTabHist>查看最近运行过的命令。</CDM_Tip_RightTabHist>
+  <CDM_Tip_RepeatBtn>再次运行此命令。</CDM_Tip_RepeatBtn>
+  <CDM_Tip_CloseInspector>收起右侧面板以加宽命令列表。</CDM_Tip_CloseInspector>
+  <CDM_Tip_FavQuick>一键运行此收藏命令。</CDM_Tip_FavQuick>
+  <CDM_Tip_BackSub>返回上一级子菜单（Esc）。</CDM_Tip_BackSub>
+
+  <CDM_SetTip_ReplaceVanilla>关闭后将使用 RimWorld 原版开发者菜单。</CDM_SetTip_ReplaceVanilla>
+  <CDM_SetTip_OpenInspector>打开菜单时默认展开右侧详情面板。</CDM_SetTip_OpenInspector>
+  <CDM_SetTip_CloseAfterRun>执行即时命令后自动关闭菜单。</CDM_SetTip_CloseAfterRun>
+  <CDM_SetTip_CleanLabels>移除命令名称中的 "T:" 前缀和末尾 "..."。</CDM_SetTip_CleanLabels>
+  <CDM_SetTip_HighlightDanger>用红色图标标记破坏性命令。</CDM_SetTip_HighlightDanger>
+  <CDM_SetTip_CustomTopToolbar>将顶部原版开发图标替换为紧凑工具栏。</CDM_SetTip_CustomTopToolbar>
+  <CDM_SetTip_ShowTooltips>鼠标悬停在按钮、分类和命令上时显示说明。</CDM_SetTip_ShowTooltips>
+  <CDM_SetTip_InstantTooltips>立即显示提示，无需等待原版延迟。</CDM_SetTip_InstantTooltips>
+
+  <CDM_Welcome_Title>欢迎使用 Clean Dev Menu</CDM_Welcome_Title>
+  <CDM_Welcome_Subtitle>选择你喜欢的开发者菜单样式与设置。随时可在 选项 / Mod 设置 / Clean Dev Menu 中修改。</CDM_Welcome_Subtitle>
+  <CDM_Welcome_SaveBtn>保存并继续</CDM_Welcome_SaveBtn>
+  <CDM_Preview_Header>样式预览</CDM_Preview_Header>
+  <CDM_Settings_Behavior>行为与界面</CDM_Settings_Behavior>
+  <CDM_Settings_Appearance>外观样式</CDM_Settings_Appearance>
+  <CDM_Settings_Maintenance>数据管理</CDM_Settings_Maintenance>
+
+  <CDM_Theme_Sage>鼠尾草</CDM_Theme_Sage>
+  <CDM_Theme_Cyan>青色</CDM_Theme_Cyan>
+  <CDM_Theme_Gold>金色</CDM_Theme_Gold>
+  <CDM_Theme_Violet>紫罗兰</CDM_Theme_Violet>
+  <CDM_Theme_Crimson>绯红</CDM_Theme_Crimson>
+  <CDM_Theme_Custom>自定义颜色</CDM_Theme_Custom>
+  <CDM_TypeLabel>类型：{0}</CDM_TypeLabel>
+  <CDM_SetTab_Appearance>外观样式</CDM_SetTab_Appearance>
+  <CDM_SetTab_Quick>快捷栏与热键</CDM_SetTab_Quick>
+  <CDM_SetTab_Behavior>行为与数据</CDM_SetTab_Behavior>
+  <CDM_Set_CustomHue>强调色色相</CDM_Set_CustomHue>
+  <CDM_Set_CustomSat>饱和度</CDM_Set_CustomSat>
+  <CDM_Set_CustomBg>背景亮度</CDM_Set_CustomBg>
+  <CDM_Set_Density>列表行密度</CDM_Set_Density>
+  <CDM_Density_Compact>紧凑</CDM_Density_Compact>
+  <CDM_Density_Normal>标准</CDM_Density_Normal>
+  <CDM_Density_Large>宽松</CDM_Density_Large>
+  <CDM_Set_WindowWidth>菜单窗口宽度</CDM_Set_WindowWidth>
+  <CDM_Set_HotkeySection>快捷键与顶部工具栏</CDM_Set_HotkeySection>
+  <CDM_Set_Hotkey>开关菜单快捷键</CDM_Set_Hotkey>
+  <CDM_Hotkey_None>已禁用</CDM_Hotkey_None>
+  <CDM_SetTip_Hotkey>在开发者模式下使用键盘快速打开或关闭菜单。</CDM_SetTip_Hotkey>
+  <CDM_Set_QuickSection>侧边栏快捷开关</CDM_Set_QuickSection>
+  <CDM_Set_QuickNote>选择显示在左侧栏底部的快捷开关：</CDM_Set_QuickNote>
+  <CDM_Set_TestMenu>打开菜单（预览）</CDM_Set_TestMenu>
+  <CDM_SetTip_TestMenu>立即打开 Clean Dev Menu 预览当前主题、宽度和密度。</CDM_SetTip_TestMenu>
+
+  <CDM_Bar_Menu>菜单</CDM_Bar_Menu>
+  <CDM_Bar_Log>日志</CDM_Bar_Log>
+  <CDM_Bar_Inspect>检查</CDM_Bar_Inspect>
+  <CDM_Bar_Quick>快捷</CDM_Bar_Quick>
+  <CDM_Bar_God>上帝</CDM_Bar_God>
+  <CDM_Tip_Menu>打开 Clean Dev Menu</CDM_Tip_Menu>
+  <CDM_Tip_Log>错误日志</CDM_Tip_Log>
+  <CDM_Tip_CellInspect>检查格子</CDM_Tip_CellInspect>
+  <CDM_Tip_QuickBar>快捷面板</CDM_Tip_QuickBar>
+  <CDM_Tip_GodMode>上帝模式</CDM_Tip_GodMode>
+  <CDM_Tip_CollapseBar>折叠工具栏</CDM_Tip_CollapseBar>
+  <CDM_Tip_ExpandBar>展开开发者工具栏</CDM_Tip_ExpandBar>
+  <CDM_Set_CustomTopToolbar>紧凑顶部开发者工具栏</CDM_Set_CustomTopToolbar>
+  <CDM_Set_ToolbarSize>顶部工具栏大小</CDM_Set_ToolbarSize>
+  <CDM_Set_ToolbarPos>顶部工具栏位置</CDM_Set_ToolbarPos>
+  <CDM_Pos_Left>左侧</CDM_Pos_Left>
+  <CDM_Pos_Center>居中</CDM_Pos_Center>
+  <CDM_Pos_Right>右侧</CDM_Pos_Right>
+  <CDM_Pos_Free>自由</CDM_Pos_Free>
+  <CDM_Set_ToolbarLabels>在工具栏按钮上显示文字</CDM_Set_ToolbarLabels>
+  <CDM_SetTip_ToolbarLabels>在顶部工具栏图标旁显示简短文字标签。</CDM_SetTip_ToolbarLabels>
+  <CDM_Set_ToolbarOpacity>工具栏背景不透明度</CDM_Set_ToolbarOpacity>
+
+  <CDM_ModSettingsBtn>Mod 设置</CDM_ModSettingsBtn>
+  <CDM_Tip_ModSettingsBtn>打开 Clean Dev Menu 设置窗口。</CDM_Tip_ModSettingsBtn>
+  <CDM_Set_ConfirmDanger>执行危险命令前请求确认</CDM_Set_ConfirmDanger>
+  <CDM_SetTip_ConfirmDanger>在执行即时破坏性命令（如删除或重新生成地图）前弹出确认框。</CDM_SetTip_ConfirmDanger>
+  <CDM_ConfirmDangerTitle>确认操作</CDM_ConfirmDangerTitle>
+  <CDM_ConfirmDangerMsg>确定要执行危险命令“{0}”吗？</CDM_ConfirmDangerMsg>
+  <CDM_ConfirmDangerBody>命令：“{0}”
+
+作用：{1}
+
+后果：{2}</CDM_ConfirmDangerBody>
+  <CDM_Conseq_Map>当前殖民地地图可能会被永久删除或重新生成，所有建筑、物品和角色将丢失（只能通过读档恢复）。</CDM_Conseq_Map>
+  <CDM_Conseq_Area>所选区域内的所有建筑、物品、植物和屋顶将被永久清除，无法撤销。</CDM_Conseq_Area>
+  <CDM_Conseq_Units>目标角色或物体将被立即销毁且无法撤销，误操作只能读档恢复。</CDM_Conseq_Units>
+  <CDM_Conseq_Combat>会立即触发危险战斗事件、爆炸、火灾或精神崩溃，可能导致殖民者伤亡或基地受损。</CDM_Conseq_Combat>
+  <CDM_Conseq_Fog>将地图上未探索的房间、洞穴和远古威胁重新覆盖战争迷雾。</CDM_Conseq_Fog>
+  <CDM_Conseq_Default>此破坏性操作无法撤销，如出现意外需重新读取存档。</CDM_Conseq_Default>
+
+  <CDM_AutoDesc_Destroy>从地图上永久移除指定对象（{0}）。</CDM_AutoDesc_Destroy>
+  <CDM_AutoDesc_Kill>对地图目标造成伤害或直接销毁（{0}）。</CDM_AutoDesc_Kill>
+  <CDM_AutoDesc_Spawn>在地图上生成并放置所选对象（{0}）。</CDM_AutoDesc_Spawn>
+  <CDM_AutoDesc_Log>在调试日志中输出技术诊断信息（{0}）。</CDM_AutoDesc_Log>
+  <CDM_AutoDesc_Flash>在地图上短暂高亮显示目标格子用于调试（{0}）。</CDM_AutoDesc_Flash>
+  <CDM_AutoDesc_Set>修改目标的指定属性或状态（{0}）。</CDM_AutoDesc_Set>
+  <CDM_AutoDesc_Add>添加指定效果、物品或特性（{0}）。</CDM_AutoDesc_Add>
+  <CDM_AutoDesc_Remove>移除、清理或重置指定状态（{0}）。</CDM_AutoDesc_Remove>
+  <CDM_AutoDesc_Toggle>开启或关闭目标上的指定选项（{0}）。</CDM_AutoDesc_Toggle>
+  <CDM_AutoDesc_Test>运行 RimWorld 内置自动测试（{0}）。</CDM_AutoDesc_Test>
+  <CDM_AutoDesc_Gen>在地图上生成结构或程序化元素（{0}）。</CDM_AutoDesc_Gen>
+  <CDM_AutoDesc_Force>强制触发指定的游戏事件或动作（{0}）。</CDM_AutoDesc_Force>
+  <CDM_AutoDesc_Audio>播放所选音效、音乐或动画效果（{0}）。</CDM_AutoDesc_Audio>
+  <CDM_AutoDesc_Env>修改地图环境、植物、迷雾或地形（{0}）。</CDM_AutoDesc_Env>
+  <CDM_ModeDesc_Tool>地图工具：选择后点击地图上的目标格子或角色（{0}）。</CDM_ModeDesc_Tool>
+  <CDM_ModeDesc_Menu>打开“{0}”的可选子菜单列表。</CDM_ModeDesc_Menu>
+  <CDM_ModeDesc_Instant>在当前游戏中立即执行“{0}”。</CDM_ModeDesc_Instant>
+  <CDM_Tip_SettingNamed>调试开关：“{0}”（点击切换开启或关闭）。</CDM_Tip_SettingNamed>
+
+  <CDM_QuickFastCrafting>快速制作</CDM_QuickFastCrafting>
+  <CDM_QuickFastLearning>快速学习</CDM_QuickFastLearning>
+  <CDM_QuickFastCaravans>快速远行队</CDM_QuickFastCaravans>
+  <CDM_QuickUnlimitedPower>无限电力</CDM_QuickUnlimitedPower>
+  <CDM_QuickInstantRecruit>瞬间招募</CDM_QuickInstantRecruit>
+  <CDM_QuickNoPlayerDamage>殖民者无敌</CDM_QuickNoPlayerDamage>
+  <CDM_QuickNoMentalBreaks>无精神崩溃</CDM_QuickNoMentalBreaks>
+  <CDM_QuickNoDiseases>无疾病</CDM_QuickNoDiseases>
+  <CDM_QuickNoFog>关闭战争迷雾</CDM_QuickNoFog>
+  <CDM_QuickShowFps>显示 FPS</CDM_QuickShowFps>
+  <CDM_QuickShowTps>显示 TPS</CDM_QuickShowTps>
+
+  <CDM_Tip_QuickGod>无消耗瞬间建造与拆除。</CDM_Tip_QuickGod>
+  <CDM_Tip_QuickFastResearch>几秒内完成当前研究项目。</CDM_Tip_QuickFastResearch>
+  <CDM_Tip_QuickPause>在不关闭菜单的情况下暂停或继续游戏。</CDM_Tip_QuickPause>
+  <CDM_Tip_QuickFastCrafting>所有工作台瞬间完成制作任务。</CDM_Tip_QuickFastCrafting>
+  <CDM_Tip_QuickFastLearning>殖民者和儿童大幅加快技能与学习速度。</CDM_Tip_QuickFastLearning>
+  <CDM_Tip_QuickFastCaravans>远行队在世界地图上以极快速度移动。</CDM_Tip_QuickFastCaravans>
+  <CDM_Tip_QuickUnlimitedPower>所有电网获得无限电力供应。</CDM_Tip_QuickUnlimitedPower>
+  <CDM_Tip_QuickInstantRecruit>囚犯首次招募即可成功。</CDM_Tip_QuickInstantRecruit>
+  <CDM_Tip_QuickNoPlayerDamage>玩家的殖民者和驯服动物不会受到伤害。</CDM_Tip_QuickNoPlayerDamage>
+  <CDM_Tip_QuickNoMentalBreaks>禁用因心情低落引起的随机精神崩溃。</CDM_Tip_QuickNoMentalBreaks>
+  <CDM_Tip_QuickNoDiseases>禁用随机疾病爆发。</CDM_Tip_QuickNoDiseases>
+  <CDM_Tip_QuickNoFog>移除地图战争迷雾，显示隐藏洞穴与远古威胁。</CDM_Tip_QuickNoFog>
+  <CDM_Tip_QuickShowFps>在屏幕上显示帧率（FPS）。</CDM_Tip_QuickShowFps>
+  <CDM_Tip_QuickShowTps>在屏幕上显示模拟速度（TPS）。</CDM_Tip_QuickShowTps>
+
+  <CDM_Tip_FilterAll>显示全部命令。</CDM_Tip_FilterAll>
+  <CDM_Tip_FilterBase>仅显示 RimWorld 与官方 DLC 命令。</CDM_Tip_FilterBase>
+  <CDM_Tip_FilterMod>仅显示第三方 Mod 命令。</CDM_Tip_FilterMod>
+  <CDM_Tip_FilterSafe>隐藏破坏性命令。</CDM_Tip_FilterSafe>
+
+  <CDM_Smart_Combat>战斗与伤害</CDM_Smart_Combat>
+  <CDM_Smart_PawnSkills>角色：技能与基因</CDM_Smart_PawnSkills>
+  <CDM_Smart_PawnHealth>角色：健康与精神</CDM_Smart_PawnHealth>
+  <CDM_Smart_PawnSocial>角色：派系与俘虏</CDM_Smart_PawnSocial>
+  <CDM_Smart_Spawning>生成</CDM_Smart_Spawning>
+  <CDM_Smart_Events>事件与任务</CDM_Smart_Events>
+  <CDM_Smart_MapEdit>地图与殖民地</CDM_Smart_MapEdit>
+  <CDM_Smart_WorldGen>世界与生成</CDM_Smart_WorldGen>
+  <CDM_Smart_DebugTech>调试与测试</CDM_Smart_DebugTech>
+
+  <CDM_CatTip_Combat>击杀、摧毁、伤害、爆炸与火焰。</CDM_CatTip_Combat>
+  <CDM_CatTip_Spawning>生成角色、动物、物品、武器与建筑。</CDM_CatTip_Spawning>
+  <CDM_CatTip_PawnSkills>技能、兴趣、基因、异种与爵位。</CDM_CatTip_PawnSkills>
+  <CDM_CatTip_PawnHealth>治疗、状态、复活与精神崩溃。</CDM_CatTip_PawnHealth>
+  <CDM_CatTip_PawnSocial>招募、奴役、文化与派系关系。</CDM_CatTip_PawnSocial>
+  <CDM_CatTip_Events>袭击、商队、任务与天气事件。</CDM_CatTip_Events>
+  <CDM_CatTip_MapEdit>地形、屋顶、迷雾、植物、研究与时间。</CDM_CatTip_MapEdit>
+  <CDM_CatTip_WorldGen>地图重新生成、生态群落与世界物体。</CDM_CatTip_WorldGen>
+  <CDM_CatTip_DebugTech>日志、测试、音频、光照与热重载 Defs。</CDM_CatTip_DebugTech>
+  <CDM_CatTip_ModFallback>来自 Mod（{0}）的调试命令。</CDM_CatTip_ModFallback>
+  <CDM_Tip_ModCmdFallback>由 Mod（{0}）添加的命令。</CDM_Tip_ModCmdFallback>
+  <CDM_Tip_CoreCmdFallback>RimWorld 原版命令（{0}）。</CDM_Tip_CoreCmdFallback>
+  <CDM_Tip_SettingFallback>RimWorld 调试开关（点击切换）。</CDM_Tip_SettingFallback>
+  <CDM_MinifiedSuffix>（打包）</CDM_MinifiedSuffix>
+</LanguageData>

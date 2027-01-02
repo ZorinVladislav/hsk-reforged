@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Categories -->
+  <CDM_Cat_General>Общие</CDM_Cat_General>
+  <CDM_Cat_Pawns>Пешки</CDM_Cat_Pawns>
+  <CDM_Cat_Spawning>Спавн</CDM_Cat_Spawning>
+  <CDM_Cat_Incidents>Инциденты</CDM_Cat_Incidents>
+  <CDM_Cat_Quests>Квесты</CDM_Cat_Quests>
+  <CDM_Cat_Map>Карта</CDM_Cat_Map>
+  <CDM_Cat_Generation>Генерация</CDM_Cat_Generation>
+  <CDM_Cat_Pathing>Пути</CDM_Cat_Pathing>
+  <CDM_Cat_Lighting>Освещение</CDM_Cat_Lighting>
+  <CDM_Cat_Sound>Звук</CDM_Cat_Sound>
+  <CDM_Cat_Autotests>Автотесты</CDM_Cat_Autotests>
+  <CDM_Cat_Mechanoid>Механоиды</CDM_Cat_Mechanoid>
+  <CDM_Cat_Anomaly>Аномалия</CDM_Cat_Anomaly>
+  <CDM_Cat_Biotech>Биотех</CDM_Cat_Biotech>
+  <CDM_Cat_Ideology>Идеология</CDM_Cat_Ideology>
+  <CDM_Cat_Royalty>Роялти</CDM_Cat_Royalty>
+  <CDM_Cat_Odyssey>Одиссея</CDM_Cat_Odyssey>
+  <CDM_Cat_MoreDebugActions>Ещё действия</CDM_Cat_MoreDebugActions>
+  <CDM_Cat_World>Мир</CDM_Cat_World>
+  <CDM_Cat_Music>Музыка</CDM_Cat_Music>
+  <CDM_Cat_View>Отображение</CDM_Cat_View>
+  <CDM_Cat_Debug>Отладка</CDM_Cat_Debug>
+  <CDM_Cat_Write>Вывод на экран</CDM_Cat_Write>
+  <CDM_Cat_Log>Логи</CDM_Cat_Log>
+
+  <!-- Smart Categories -->
+  <CDM_Smart_Combat>Бой и урон</CDM_Smart_Combat>
+  <CDM_Smart_PawnSkills>Навыки и гены</CDM_Smart_PawnSkills>
+  <CDM_Smart_PawnHealth>Здоровье и психика</CDM_Smart_PawnHealth>
+  <CDM_Smart_PawnSocial>Фракции и пленные</CDM_Smart_PawnSocial>
+  <CDM_Smart_Spawning>Спавн</CDM_Smart_Spawning>
+  <CDM_Smart_Events>События и квесты</CDM_Smart_Events>
+  <CDM_Smart_MapEdit>Карта и колония</CDM_Smart_MapEdit>
+  <CDM_Smart_WorldGen>Генерация и мир</CDM_Smart_WorldGen>
+  <CDM_Smart_DebugTech>Отладка и тесты</CDM_Smart_DebugTech>
+
+  <!-- Extra Incidents -->
+  <CDM_Cmd_DoIncidentMap>Вызвать инцидент (карта)</CDM_Cmd_DoIncidentMap>
+  <CDM_Cmd_DoIncidentX10Map>Вызвать инцидент x10 (карта)</CDM_Cmd_DoIncidentX10Map>
+  <CDM_Cmd_DoIncidentWPointsMap>Вызвать инцидент по очкам (карта)</CDM_Cmd_DoIncidentWPointsMap>
+
+  <!-- All Vanilla Actions (RimWorld 1.6) -->
+  <CDM_Cmd_10Damage>10 урона</CDM_Cmd_10Damage>
+  <CDM_Cmd_10DamageUntilDead>По 10 урона до смерти</CDM_Cmd_10DamageUntilDead>
+  <CDM_Cmd_300Damage>300 урона</CDM_Cmd_300Damage>
+  <CDM_Cmd_500Damage>500 урона</CDM_Cmd_500Damage>
+  <CDM_Cmd_5000Damage>5000 урона</CDM_Cmd_5000Damage>
+  <CDM_Cmd_AbandonThing>Бросить предмет</CDM_Cmd_AbandonThing>
+  <CDM_Cmd_ActivateHediffGiver>Запустить выдачу состояний</CDM_Cmd_ActivateHediffGiver>
+  <CDM_Cmd_ActivateHediffGiverWorldPawn>Выдача состояний (пешка мира)</CDM_Cmd_ActivateHediffGiverWorldPawn>
+  <CDM_Cmd_AdaptionProgress10Days>Прогресс адаптации (+10 дней)</CDM_Cmd_AdaptionProgress10Days>
+  <CDM_Cmd_Add5DaysToObligationTimer>Добавить 5 дней к таймеру ритуала</CDM_Cmd_Add5DaysToObligationTimer>
+  <CDM_Cmd_AddGas>Добавить газ</CDM_Cmd_AddGas>
+  <CDM_Cmd_AddTechprintToProject>Добавить техночертёж в проект</CDM_Cmd_AddTechprintToProject>
+  <CDM_Cmd_AddRemovePawnRelation>Добавить/убрать связь пешек</CDM_Cmd_AddRemovePawnRelation>
+  <CDM_Cmd_AddDevelopmentPoint>Добавить очко развития</CDM_Cmd_AddDevelopmentPoint>
+  <CDM_Cmd_AddGameCondition>Добавить условие игры</CDM_Cmd_AddGameCondition>
+  <CDM_Cmd_AddGene>Добавить ген</CDM_Cmd_AddGene>
+  <CDM_Cmd_AddGuest>Добавить гостя</CDM_Cmd_AddGuest>
+  <CDM_Cmd_AddHediff>Добавить состояние (Hediff)</CDM_Cmd_AddHediff>
+  <CDM_Cmd_AddInfectionPathway>Добавить путь заражения</CDM_Cmd_AddInfectionPathway>
+  <CDM_Cmd_AddLearningDesire>Добавить желание обучения</CDM_Cmd_AddLearningDesire>
+  <CDM_Cmd_AddMutatorToCurrentMapTile>Добавить мутатор к клетке карты</CDM_Cmd_AddMutatorToCurrentMapTile>
+  <CDM_Cmd_AddOpinionTalksAbout>Добавить мнение о пешке</CDM_Cmd_AddOpinionTalksAbout>
+  <CDM_Cmd_AddPrecept>Добавить заповедь</CDM_Cmd_AddPrecept>
+  <CDM_Cmd_AddPrisoner>Добавить пленника</CDM_Cmd_AddPrisoner>
+  <CDM_Cmd_AddSand>Добавить песок</CDM_Cmd_AddSand>
+  <CDM_Cmd_AddSlave>Добавить раба</CDM_Cmd_AddSlave>
+  <CDM_Cmd_AddSnow>Добавить снег</CDM_Cmd_AddSnow>
+  <CDM_Cmd_AddTestPlanetLayer>Добавить тестовый слой планеты</CDM_Cmd_AddTestPlanetLayer>
+  <CDM_Cmd_AddTradeShipOfKind>Вызвать торговый корабль</CDM_Cmd_AddTradeShipOfKind>
+  <CDM_Cmd_AddTraitToUniqueWeapon>Добавить черту уникальному оружию</CDM_Cmd_AddTraitToUniqueWeapon>
+  <CDM_Cmd_ApplyDamage>Нанести урон</CDM_Cmd_ApplyDamage>
+  <CDM_Cmd_ApplyTechprintOnProject>Применить техночертёж</CDM_Cmd_ApplyTechprintOnProject>
+  <CDM_Cmd_AtlasRebuild>Пересобрать атласы текстур</CDM_Cmd_AtlasRebuild>
+  <CDM_Cmd_AttachFire>Поджечь</CDM_Cmd_AttachFire>
+  <CDM_Cmd_Award10Honor>Выдать 10 чести</CDM_Cmd_Award10Honor>
+  <CDM_Cmd_Award4Honor>Выдать 4 чести</CDM_Cmd_Award4Honor>
+  <CDM_Cmd_BaseGen>Генератор базы (BaseGen)</CDM_Cmd_BaseGen>
+  <CDM_Cmd_BattleRoyaleAllPawnKinds>Королевская битва: все виды пешек</CDM_Cmd_BattleRoyaleAllPawnKinds>
+  <CDM_Cmd_BattleRoyaleByDamagetype>Королевская битва: по типу урона</CDM_Cmd_BattleRoyaleByDamagetype>
+  <CDM_Cmd_BattleRoyaleHumanlikes>Королевская битва: люди</CDM_Cmd_BattleRoyaleHumanlikes>
+  <CDM_Cmd_BenchmarkPerformance>Тест производительности</CDM_Cmd_BenchmarkPerformance>
+  <CDM_Cmd_Breach>Пролом (Breach)</CDM_Cmd_Breach>
+  <CDM_Cmd_BreakDown>Сломать постройку</CDM_Cmd_BreakDown>
+  <CDM_Cmd_CarriedDamageToDeath>Убить переносимую пешку</CDM_Cmd_CarriedDamageToDeath>
+  <CDM_Cmd_CelestialDebugger>Отладчик небесных тел</CDM_Cmd_CelestialDebugger>
+  <CDM_Cmd_CertaintyMinus20>Уверенность -20%</CDM_Cmd_CertaintyMinus20>
+  <CDM_Cmd_ChangeCameraConfig>Сменить настройки камеры</CDM_Cmd_ChangeCameraConfig>
+  <CDM_Cmd_ChangeStyle>Сменить стиль</CDM_Cmd_ChangeStyle>
+  <CDM_Cmd_ChangeWeather>Сменить погоду</CDM_Cmd_ChangeWeather>
+  <CDM_Cmd_ChangeMap>Переключить карту</CDM_Cmd_ChangeMap>
+  <CDM_Cmd_ChangeThingStyle>Изменить стиль предмета</CDM_Cmd_ChangeThingStyle>
+  <CDM_Cmd_CheckForJobOverride>Проверить смену задачи</CDM_Cmd_CheckForJobOverride>
+  <CDM_Cmd_CheckReachability>Проверить достижимость</CDM_Cmd_CheckReachability>
+  <CDM_Cmd_CheckRegionListers>Проверить списки регионов</CDM_Cmd_CheckRegionListers>
+  <CDM_Cmd_ClearAreaRect>Очистить область</CDM_Cmd_ClearAreaRect>
+  <CDM_Cmd_ClearCachedMaterials>Очистить кэш материалов</CDM_Cmd_ClearCachedMaterials>
+  <CDM_Cmd_ClearLandmark>Убрать ориентир</CDM_Cmd_ClearLandmark>
+  <CDM_Cmd_ClearSuppressionSchedule>Сбросить график подавления</CDM_Cmd_ClearSuppressionSchedule>
+  <CDM_Cmd_ClearTempTerrainRect>Убрать временную почву</CDM_Cmd_ClearTempTerrainRect>
+  <CDM_Cmd_ClearAllFog>Убрать весь туман войны</CDM_Cmd_ClearAllFog>
+  <CDM_Cmd_ClearAllGas>Убрать весь газ</CDM_Cmd_ClearAllGas>
+  <CDM_Cmd_ClearAllSand>Убрать весь песок</CDM_Cmd_ClearAllSand>
+  <CDM_Cmd_ClearAllSnow>Убрать весь снег</CDM_Cmd_ClearAllSnow>
+  <CDM_Cmd_ClearBoundUnfinishedThings>Очистить незаконченные предметы</CDM_Cmd_ClearBoundUnfinishedThings>
+  <CDM_Cmd_ClearDevelopmentPoints>Обнулить очки развития</CDM_Cmd_ClearDevelopmentPoints>
+  <CDM_Cmd_ClearPrisonerInteractionSchedule>Сбросить график работы с пленниками</CDM_Cmd_ClearPrisonerInteractionSchedule>
+  <CDM_Cmd_CompareLineOfSight>Сравнить линию обзора</CDM_Cmd_CompareLineOfSight>
+  <CDM_Cmd_ConvertToIdeo>Обратить в идеологию</CDM_Cmd_ConvertToIdeo>
+  <CDM_Cmd_CreateBabyFromParents>Создать ребёнка от родителей</CDM_Cmd_CreateBabyFromParents>
+  <CDM_Cmd_CreateColonistDuplicate>Создать копию колониста</CDM_Cmd_CreateColonistDuplicate>
+  <CDM_Cmd_CreatePrefab>Создать префаб</CDM_Cmd_CreatePrefab>
+  <CDM_Cmd_DamageHeldPawnToDeath>Убить удерживаемую пешку</CDM_Cmd_DamageHeldPawnToDeath>
+  <CDM_Cmd_DamageLegs>Повредить ноги</CDM_Cmd_DamageLegs>
+  <CDM_Cmd_DamageToDeath>Нанести смертельный урон</CDM_Cmd_DamageToDeath>
+  <CDM_Cmd_DamageUntilDown>Ранить до потери сознания</CDM_Cmd_DamageUntilDown>
+  <CDM_Cmd_DamageUntilIncapableOfManipulation>Повредить руки</CDM_Cmd_DamageUntilIncapableOfManipulation>
+  <CDM_Cmd_DarklightAtPosition>Тёмный свет в клетке</CDM_Cmd_DarklightAtPosition>
+  <CDM_Cmd_Destroy>Уничтожить</CDM_Cmd_Destroy>
+  <CDM_Cmd_DestroyFactionlessAnimals>Удалить диких животных</CDM_Cmd_DestroyFactionlessAnimals>
+  <CDM_Cmd_DestroyFire>Потушить огонь</CDM_Cmd_DestroyFire>
+  <CDM_Cmd_DestroyNonMinusColonists>Удалить не-колонистов</CDM_Cmd_DestroyNonMinusColonists>
+  <CDM_Cmd_DestroyPlayerAnimals>Удалить животных колонии</CDM_Cmd_DestroyPlayerAnimals>
+  <CDM_Cmd_DestroyAllCorpses>Удалить все трупы</CDM_Cmd_DestroyAllCorpses>
+  <CDM_Cmd_DestroyAllHats>Удалить все головные уборы</CDM_Cmd_DestroyAllHats>
+  <CDM_Cmd_DestroyAllPlants>Удалить все растения</CDM_Cmd_DestroyAllPlants>
+  <CDM_Cmd_DestroyAllThings>Удалить все предметы</CDM_Cmd_DestroyAllThings>
+  <CDM_Cmd_DestroyClutter>Удалить мусор</CDM_Cmd_DestroyClutter>
+  <CDM_Cmd_DestroyMap>Уничтожить карту</CDM_Cmd_DestroyMap>
+  <CDM_Cmd_DestroySite>Уничтожить локацию</CDM_Cmd_DestroySite>
+  <CDM_Cmd_DisableMechs>Отключить механоидов</CDM_Cmd_DisableMechs>
+  <CDM_Cmd_Discard>Сбросить предмет</CDM_Cmd_Discard>
+  <CDM_Cmd_DiscoverAllEntities>Изучить все сущности</CDM_Cmd_DiscoverAllEntities>
+  <CDM_Cmd_DiscoverHediffs>Раскрыть скрытые состояния</CDM_Cmd_DiscoverHediffs>
+  <CDM_Cmd_DisplayInteractionsInfo>Показать данные взаимодействий</CDM_Cmd_DisplayInteractionsInfo>
+  <CDM_Cmd_DisplayRelationsInfo>Показать данные отношений</CDM_Cmd_DisplayRelationsInfo>
+  <CDM_Cmd_DoTradeCaravanArrival>Прибытие торгового каравана</CDM_Cmd_DoTradeCaravanArrival>
+  <CDM_Cmd_DoNextGenStep>Следующий шаг генерации</CDM_Cmd_DoNextGenStep>
+  <CDM_Cmd_DoVoiceCall>Проиграть голосовой сигнал</CDM_Cmd_DoVoiceCall>
+  <CDM_Cmd_DrawAttachPoints>Показать точки крепления</CDM_Cmd_DrawAttachPoints>
+  <CDM_Cmd_DrawBreachPath>Показать путь пролома</CDM_Cmd_DrawBreachPath>
+  <CDM_Cmd_DropPodRaidAtLocation>Десантный рейд в точку</CDM_Cmd_DropPodRaidAtLocation>
+  <CDM_Cmd_DumpPawnAtlases>Выгрузить атласы пешек</CDM_Cmd_DumpPawnAtlases>
+  <CDM_Cmd_DumpStaticAtlases>Выгрузить статические атласы</CDM_Cmd_DumpStaticAtlases>
+  <CDM_Cmd_Duplicate>Дублировать</CDM_Cmd_Duplicate>
+  <CDM_Cmd_EditAnimation>Редактировать анимацию</CDM_Cmd_EditAnimation>
+  <CDM_Cmd_EditEffecter>Редактировать эффект</CDM_Cmd_EditEffecter>
+  <CDM_Cmd_EditRoofRect>Редактировать крышу (область)</CDM_Cmd_EditRoofRect>
+  <CDM_Cmd_EmergeMetalhorrors>Пробудить металлужасов</CDM_Cmd_EmergeMetalhorrors>
+  <CDM_Cmd_EnableWoundDebugDraw>Отладка отрисовки ран</CDM_Cmd_EnableWoundDebugDraw>
+  <CDM_Cmd_EndGameCondition>Завершить условие игры</CDM_Cmd_EndGameCondition>
+  <CDM_Cmd_EndRevenantHypnosis>Снять гипноз ревенанта</CDM_Cmd_EndRevenantHypnosis>
+  <CDM_Cmd_EndCurrentJobInterruptForced>Прервать текущую задачу</CDM_Cmd_EndCurrentJobInterruptForced>
+  <CDM_Cmd_Enslave>Поработить</CDM_Cmd_Enslave>
+  <CDM_Cmd_EquipPrimarySelected>Экипировать оружие (выбранной)</CDM_Cmd_EquipPrimarySelected>
+  <CDM_Cmd_ExecuteRaidWithFaction>Рейд выбранной фракции</CDM_Cmd_ExecuteRaidWithFaction>
+  <CDM_Cmd_ExecuteRaidWithPoints>Рейд по очкам</CDM_Cmd_ExecuteRaidWithPoints>
+  <CDM_Cmd_ExecuteRaidWithSpecifics>Рейд с параметрами</CDM_Cmd_ExecuteRaidWithSpecifics>
+  <CDM_Cmd_Explosion>Взрыв</CDM_Cmd_Explosion>
+  <CDM_Cmd_FaceCellSelected>Повернуть к клетке (выбранную)</CDM_Cmd_FaceCellSelected>
+  <CDM_Cmd_FillAllGas>Заполнить карту газом</CDM_Cmd_FillAllGas>
+  <CDM_Cmd_FillMapWithTrees>Засадить карту деревьями</CDM_Cmd_FillMapWithTrees>
+  <CDM_Cmd_FinishAllResearch>Завершить все исследования</CDM_Cmd_FinishAllResearch>
+  <CDM_Cmd_FlashTryFindRandomPawnExitCell>Подсветить точку выхода с карты</CDM_Cmd_FlashTryFindRandomPawnExitCell>
+  <CDM_Cmd_FlashBlockedLandingCells>Подсветить занятые клетки посадки</CDM_Cmd_FlashBlockedLandingCells>
+  <CDM_Cmd_FlashClosewalkCell30>Подсветить ближайшую клетку (30)</CDM_Cmd_FlashClosewalkCell30>
+  <CDM_Cmd_FlashDirectFleeDest>Подсветить точку бегства</CDM_Cmd_FlashDirectFleeDest>
+  <CDM_Cmd_FlashShuttleDropCellsNear>Подсветить клетки посадки шаттла</CDM_Cmd_FlashShuttleDropCellsNear>
+  <CDM_Cmd_FlashSkygazeCell>Подсветить клетку наблюдения за небом</CDM_Cmd_FlashSkygazeCell>
+  <CDM_Cmd_FlashSpectatorsCells>Подсветить места зрителей</CDM_Cmd_FlashSpectatorsCells>
+  <CDM_Cmd_FlashTradeDropSpot>Подсветить зону сброса торговли</CDM_Cmd_FlashTradeDropSpot>
+  <CDM_Cmd_FlashWalkPath>Подсветить путь ходьбы</CDM_Cmd_FlashWalkPath>
+  <CDM_Cmd_FogRect>Затуманить область</CDM_Cmd_FogRect>
+  <CDM_Cmd_ForceAgeReversalDemandNow>Запросить омоложение сейчас</CDM_Cmd_ForceAgeReversalDemandNow>
+  <CDM_Cmd_ForceSleep>Усыпить</CDM_Cmd_ForceSleep>
+  <CDM_Cmd_ForceVomit>Вызвать рвоту</CDM_Cmd_ForceVomit>
+  <CDM_Cmd_ForceBirthday>Вызвать день рождения</CDM_Cmd_ForceBirthday>
+  <CDM_Cmd_ForceEnemyAssault>Приказать врагам штурмовать</CDM_Cmd_ForceEnemyAssault>
+  <CDM_Cmd_ForceEnemyFlee>Заставить врагов бежать</CDM_Cmd_ForceEnemyFlee>
+  <CDM_Cmd_ForceInteraction>Принудительное общение</CDM_Cmd_ForceInteraction>
+  <CDM_Cmd_ForceReformInCurrentMap>Принудительно переформировать караван</CDM_Cmd_ForceReformInCurrentMap>
+  <CDM_Cmd_ForceShipCountdown>Запустить отсчёт корабля</CDM_Cmd_ForceShipCountdown>
+  <CDM_Cmd_ForceStartShip>Мгновенно запустить корабль</CDM_Cmd_ForceStartShip>
+  <CDM_Cmd_GarbageCollectWorldPawn>Очистить лишних пешек мира</CDM_Cmd_GarbageCollectWorldPawn>
+  <CDM_Cmd_Generate200RitualNames>Сгенерировать 200 названий ритуалов</CDM_Cmd_Generate200RitualNames>
+  <CDM_Cmd_GenerateCreepJoiner>Создать странного пришельца</CDM_Cmd_GenerateCreepJoiner>
+  <CDM_Cmd_GenerateQuest>Сгенерировать квест</CDM_Cmd_GenerateQuest>
+  <CDM_Cmd_GenerateQuests1xForEachPoints>Сгенерировать квесты (по 1 на очки)</CDM_Cmd_GenerateQuests1xForEachPoints>
+  <CDM_Cmd_GenerateQuestsX>Сгенерировать несколько квестов</CDM_Cmd_GenerateQuestsX>
+  <CDM_Cmd_GenerateLandmarkScreenshots>Скриншоты ориентиров</CDM_Cmd_GenerateLandmarkScreenshots>
+  <CDM_Cmd_GenerateMap>Сгенерировать карту</CDM_Cmd_GenerateMap>
+  <CDM_Cmd_GenerateMapWithCaves>Сгенерировать карту с пещерами</CDM_Cmd_GenerateMapWithCaves>
+  <CDM_Cmd_GeneratePawnsOfAllShapes>Создать пешек всех форм</CDM_Cmd_GeneratePawnsOfAllShapes>
+  <CDM_Cmd_GeneratePocketMap>Сгенерировать карманную карту</CDM_Cmd_GeneratePocketMap>
+  <CDM_Cmd_GiveBadThought>Выдать плохую мысль</CDM_Cmd_GiveBadThought>
+  <CDM_Cmd_GiveGoodThought>Выдать хорошую мысль</CDM_Cmd_GiveGoodThought>
+  <CDM_Cmd_GiveAbility>Выдать способность</CDM_Cmd_GiveAbility>
+  <CDM_Cmd_GiveBirth>Вызвать роды</CDM_Cmd_GiveBirth>
+  <CDM_Cmd_GivePsylink>Выдать пси-связь</CDM_Cmd_GivePsylink>
+  <CDM_Cmd_GiveTrait>Выдать черту характера</CDM_Cmd_GiveTrait>
+  <CDM_Cmd_GlowAtPosition>Освещение в клетке</CDM_Cmd_GlowAtPosition>
+  <CDM_Cmd_Goto>Отправить в клетку (Goto)</CDM_Cmd_Goto>
+  <CDM_Cmd_GrantImmunities>Выдать иммунитеты</CDM_Cmd_GrantImmunities>
+  <CDM_Cmd_GrowPlant1Day>Вырастить растение (+1 день)</CDM_Cmd_GrowPlant1Day>
+  <CDM_Cmd_GrowPlantToMaturity>Вырастить растение полностью</CDM_Cmd_GrowPlantToMaturity>
+  <CDM_Cmd_GrowPollutionX10Cell>Расширить загрязнение (x10 клеток)</CDM_Cmd_GrowPollutionX10Cell>
+  <CDM_Cmd_GrowPollutionX100Cell>Расширить загрязнение (x100 клеток)</CDM_Cmd_GrowPollutionX100Cell>
+  <CDM_Cmd_GrowPollutionX1000Cell>Расширить загрязнение (x1000 клеток)</CDM_Cmd_GrowPollutionX1000Cell>
+  <CDM_Cmd_GrowPawnToMaturity>Сделать пешку взрослой</CDM_Cmd_GrowPawnToMaturity>
+  <CDM_Cmd_HealRandomInjury10>Вылечить случайную рану (10)</CDM_Cmd_HealRandomInjury10>
+  <CDM_Cmd_HotReloadDefs>Горячая перезагрузка Defs</CDM_Cmd_HotReloadDefs>
+  <CDM_Cmd_HSVAtPosition>Цвет HSV в клетке</CDM_Cmd_HSVAtPosition>
+  <CDM_Cmd_IncrementTime>Промотать время</CDM_Cmd_IncrementTime>
+  <CDM_Cmd_InfectionPathwayDebugger>Отладчик путей заражения</CDM_Cmd_InfectionPathwayDebugger>
+  <CDM_Cmd_Inspiration>Выдать вдохновение</CDM_Cmd_Inspiration>
+  <CDM_Cmd_KidnapColonist>Похитить колониста</CDM_Cmd_KidnapColonist>
+  <CDM_Cmd_Kill>Убить</CDM_Cmd_Kill>
+  <CDM_Cmd_KillFactionLeader>Убить лидера фракции</CDM_Cmd_KillFactionLeader>
+  <CDM_Cmd_KillKidnappedPawn>Убить похищенную пешку</CDM_Cmd_KillKidnappedPawn>
+  <CDM_Cmd_KillRandomLentColonist>Убить одолженного колониста</CDM_Cmd_KillRandomLentColonist>
+  <CDM_Cmd_KillWorldPawn>Убить пешку мира</CDM_Cmd_KillWorldPawn>
+  <CDM_Cmd_LayerPathfinder>Поиск пути между слоями</CDM_Cmd_LayerPathfinder>
+  <CDM_Cmd_LeakMap>Тест утечки карты</CDM_Cmd_LeakMap>
+  <CDM_Cmd_LightningStrike>Удар молнии</CDM_Cmd_LightningStrike>
+  <CDM_Cmd_LightningStrikeDelayed>Отложенный удар молнии</CDM_Cmd_LightningStrikeDelayed>
+  <CDM_Cmd_ListMeleeVerbs>Список атак ближнего боя</CDM_Cmd_ListMeleeVerbs>
+  <CDM_Cmd_LoadedFilesForMod>Загруженные файлы мода</CDM_Cmd_LoadedFilesForMod>
+  <CDM_Cmd_LockRotation>Заблокировать поворот</CDM_Cmd_LockRotation>
+  <CDM_Cmd_LogGeneratedQuestSavedata>Лог данных квеста</CDM_Cmd_LogGeneratedQuestSavedata>
+  <CDM_Cmd_LogLightsAffectingCell>Лог света в клетке</CDM_Cmd_LogLightsAffectingCell>
+  <CDM_Cmd_LogCellGridResult>Лог сетки клетки</CDM_Cmd_LogCellGridResult>
+  <CDM_Cmd_LogCellMapData>Лог данных клетки карты</CDM_Cmd_LogCellMapData>
+  <CDM_Cmd_LogJobDetails>Лог деталей задачи</CDM_Cmd_LogJobDetails>
+  <CDM_Cmd_LogMapPollution>Лог загрязнения карты</CDM_Cmd_LogMapPollution>
+  <CDM_Cmd_LogPathfinderState>Лог состояния поиска пути</CDM_Cmd_LogPathfinderState>
+  <CDM_Cmd_LogPlanetLayerConnections>Лог связей слоёв планеты</CDM_Cmd_LogPlanetLayerConnections>
+  <CDM_Cmd_MakePlus1DayOlder>Состарить на 1 день</CDM_Cmd_MakePlus1DayOlder>
+  <CDM_Cmd_MakePlus1YearOlder>Состарить на 1 год</CDM_Cmd_MakePlus1YearOlder>
+  <CDM_Cmd_MakeColonyAncientJunk>Создать колонию (древний хлам)</CDM_Cmd_MakeColonyAncientJunk>
+  <CDM_Cmd_MakeColonyAnimals>Создать колонию (животные)</CDM_Cmd_MakeColonyAnimals>
+  <CDM_Cmd_MakeColonyFull>Создать полную колонию</CDM_Cmd_MakeColonyFull>
+  <CDM_Cmd_MakeEmptyRoomRect>Создать пустую комнату</CDM_Cmd_MakeEmptyRoomRect>
+  <CDM_Cmd_MakeFilthX100>Намусорить x100</CDM_Cmd_MakeFilthX100>
+  <CDM_Cmd_MakeGuilty>Сделать виновным</CDM_Cmd_MakeGuilty>
+  <CDM_Cmd_MakeInjuriesPermanent>Сделать раны постоянными</CDM_Cmd_MakeInjuriesPermanent>
+  <CDM_Cmd_MakePlantLeafless>Убрать листву у растения</CDM_Cmd_MakePlantLeafless>
+  <CDM_Cmd_MakeRockRect>Создать скалу (область)</CDM_Cmd_MakeRockRect>
+  <CDM_Cmd_MakeFactionLeader>Сделать лидером фракции</CDM_Cmd_MakeFactionLeader>
+  <CDM_Cmd_MapNoiseVisualizer>Визуализатор шума карты</CDM_Cmd_MapNoiseVisualizer>
+  <CDM_Cmd_MaxGhoulUpgrades>Максимум улучшений упыря</CDM_Cmd_MaxGhoulUpgrades>
+  <CDM_Cmd_MaxAllPassions>Максимум всех интересов</CDM_Cmd_MaxAllPassions>
+  <CDM_Cmd_MaxAllSkills>Максимум всех навыков</CDM_Cmd_MaxAllSkills>
+  <CDM_Cmd_MaxDevelopmentPoints>Максимум очков развития</CDM_Cmd_MaxDevelopmentPoints>
+  <CDM_Cmd_MaxPassion>Максимум интереса</CDM_Cmd_MaxPassion>
+  <CDM_Cmd_MaxSkill>Максимум навыка</CDM_Cmd_MaxSkill>
+  <CDM_Cmd_MeasureDrawSize>Измерить размер отрисовки</CDM_Cmd_MeasureDrawSize>
+  <CDM_Cmd_MeasureWorldDistance>Измерить расстояние в мире</CDM_Cmd_MeasureWorldDistance>
+  <CDM_Cmd_MeleeAttackTarget>Атаковать в ближнем бою</CDM_Cmd_MeleeAttackTarget>
+  <CDM_Cmd_MentalBreak>Нервный срыв</CDM_Cmd_MentalBreak>
+  <CDM_Cmd_MentalState>Психическое состояние</CDM_Cmd_MentalState>
+  <CDM_Cmd_MusicDebugger>Отладчик музыки</CDM_Cmd_MusicDebugger>
+  <CDM_Cmd_NameSettlement>Переименовать поселение</CDM_Cmd_NameSettlement>
+  <CDM_Cmd_NextLesson>Следующий урок обучения</CDM_Cmd_NextLesson>
+  <CDM_Cmd_NuzzlePawn>Приласкать пешку</CDM_Cmd_NuzzlePawn>
+  <CDM_Cmd_PassToWorld>Перенести в мир</CDM_Cmd_PassToWorld>
+  <CDM_Cmd_PawnKindAbilityCheck>Проверка способностей вида пешки</CDM_Cmd_PawnKindAbilityCheck>
+  <CDM_Cmd_PawnKindApparelCheck>Проверка одежды вида пешки</CDM_Cmd_PawnKindApparelCheck>
+  <CDM_Cmd_PickCopy>Скопировать объект</CDM_Cmd_PickCopy>
+  <CDM_Cmd_PlayAnimation>Проиграть анимацию</CDM_Cmd_PlayAnimation>
+  <CDM_Cmd_PlaySong>Включить трек</CDM_Cmd_PlaySong>
+  <CDM_Cmd_PlaySound>Проиграть звук</CDM_Cmd_PlaySound>
+  <CDM_Cmd_PolluteRect>Загрязнить (область)</CDM_Cmd_PolluteRect>
+  <CDM_Cmd_PollutionPlus1>Загрязнение +1%</CDM_Cmd_PollutionPlus1>
+  <CDM_Cmd_PollutionPlus25>Загрязнение +25%</CDM_Cmd_PollutionPlus25>
+  <CDM_Cmd_PollutionMinus25>Загрязнение -25%</CDM_Cmd_PollutionMinus25>
+  <CDM_Cmd_PrintLeakedMap>Вывести утечки карты</CDM_Cmd_PrintLeakedMap>
+  <CDM_Cmd_ProgressLifeStage>Следующая стадия жизни</CDM_Cmd_ProgressLifeStage>
+  <CDM_Cmd_PsychicRitualSiege>Пси-ритуальная осада</CDM_Cmd_PsychicRitualSiege>
+  <CDM_Cmd_PushHeat>Нагреть/охладить клетку</CDM_Cmd_PushHeat>
+  <CDM_Cmd_QuestPartTest>Тест части квеста</CDM_Cmd_QuestPartTest>
+  <CDM_Cmd_QueueTrainingDecay>Снизить дрессировку</CDM_Cmd_QueueTrainingDecay>
+  <CDM_Cmd_RaiseCorpseAsShambler>Поднять труп как шамблера</CDM_Cmd_RaiseCorpseAsShambler>
+  <CDM_Cmd_RandomSpotJustOutsideColony>Случайная точка у колонии</CDM_Cmd_RandomSpotJustOutsideColony>
+  <CDM_Cmd_RandomSpotNearThingAvoidingHostiles>Безопасная точка рядом с объектом</CDM_Cmd_RandomSpotNearThingAvoidingHostiles>
+  <CDM_Cmd_RecalculateThreatPoints>Пересчитать очки угрозы</CDM_Cmd_RecalculateThreatPoints>
+  <CDM_Cmd_Recruit>Завербовать</CDM_Cmd_Recruit>
+  <CDM_Cmd_ReduceRoyalTitle>Понизить титул</CDM_Cmd_ReduceRoyalTitle>
+  <CDM_Cmd_RefogMap>Затуманить всю карту</CDM_Cmd_RefogMap>
+  <CDM_Cmd_RegenGlowGridCellsRect>Обновить сетку света (область)</CDM_Cmd_RegenGlowGridCellsRect>
+  <CDM_Cmd_RegenAllMapMeshSections>Обновить все секции карты</CDM_Cmd_RegenAllMapMeshSections>
+  <CDM_Cmd_RegenerateCurrentMap>Перегенерировать текущую карту</CDM_Cmd_RegenerateCurrentMap>
+  <CDM_Cmd_RegenerateCurrentMapStepped>Перегенерировать карту пошагово</CDM_Cmd_RegenerateCurrentMapStepped>
+  <CDM_Cmd_RegenerateMapFeatures>Перегенерировать объекты карты</CDM_Cmd_RegenerateMapFeatures>
+  <CDM_Cmd_RegenerateMapWithLandmark>Перегенерировать карту с ориентиром</CDM_Cmd_RegenerateMapWithLandmark>
+  <CDM_Cmd_RegenSection>Обновить секцию карты</CDM_Cmd_RegenSection>
+  <CDM_Cmd_Remove4Honor>Снять 4 чести</CDM_Cmd_Remove4Honor>
+  <CDM_Cmd_RemoveAllTraits>Удалить все черты</CDM_Cmd_RemoveAllTraits>
+  <CDM_Cmd_RemoveRitualObligation>Снять обязательство ритуала</CDM_Cmd_RemoveRitualObligation>
+  <CDM_Cmd_RemoveWorldPawn>Удалить пешку мира</CDM_Cmd_RemoveWorldPawn>
+  <CDM_Cmd_RemoveGameCondition>Убрать условие игры</CDM_Cmd_RemoveGameCondition>
+  <CDM_Cmd_RemoveGene>Удалить ген</CDM_Cmd_RemoveGene>
+  <CDM_Cmd_RemoveMutatorFromCurrentMapTile>Убрать мутатор с клетки карты</CDM_Cmd_RemoveMutatorFromCurrentMapTile>
+  <CDM_Cmd_RemovePrecept>Удалить заповедь</CDM_Cmd_RemovePrecept>
+  <CDM_Cmd_RemoveSand>Убрать песок</CDM_Cmd_RemoveSand>
+  <CDM_Cmd_RemoveSnow>Убрать снег</CDM_Cmd_RemoveSnow>
+  <CDM_Cmd_RemoveTestPlanetLayer>Удалить тестовый слой планеты</CDM_Cmd_RemoveTestPlanetLayer>
+  <CDM_Cmd_RemoveTraitFromUniqueWeapon>Убрать черту уникального оружия</CDM_Cmd_RemoveTraitFromUniqueWeapon>
+  <CDM_Cmd_ReplaceAllTradeShips>Заменить все торговые корабли</CDM_Cmd_ReplaceAllTradeShips>
+  <CDM_Cmd_RequestStyleChange>Запросить смену стиля</CDM_Cmd_RequestStyleChange>
+  <CDM_Cmd_ResetAgeReversalDemand>Сбросить запрос омоложения</CDM_Cmd_ResetAgeReversalDemand>
+  <CDM_Cmd_ResetPawnRenderCache>Сбросить кэш рендера пешки</CDM_Cmd_ResetPawnRenderCache>
+  <CDM_Cmd_ResetBossgroupCooldown>Сбросить кулдаун босса</CDM_Cmd_ResetBossgroupCooldown>
+  <CDM_Cmd_ResetBossgroupKilledPawns>Сбросить убитых боссов</CDM_Cmd_ResetBossgroupKilledPawns>
+  <CDM_Cmd_ResistanceMinus1>Сопротивление -1</CDM_Cmd_ResistanceMinus1>
+  <CDM_Cmd_ResistanceMinus10>Сопротивление -10</CDM_Cmd_ResistanceMinus10>
+  <CDM_Cmd_RestoreBodyPart>Восстановить часть тела</CDM_Cmd_RestoreBodyPart>
+  <CDM_Cmd_Resurrect>Воскресить</CDM_Cmd_Resurrect>
+  <CDM_Cmd_RetroactivelyAddLandmarksToWorld>Добавить ориентиры на карту мира</CDM_Cmd_RetroactivelyAddLandmarksToWorld>
+  <CDM_Cmd_RevealHiddenDefs>Раскрыть скрытые Defs</CDM_Cmd_RevealHiddenDefs>
+  <CDM_Cmd_RevertMutant>Вернуть из мутанта</CDM_Cmd_RevertMutant>
+  <CDM_Cmd_Rot1Day>Сгнить на 1 день</CDM_Cmd_Rot1Day>
+  <CDM_Cmd_Rotate>Повернуть</CDM_Cmd_Rotate>
+  <CDM_Cmd_RotatePrefabSpawn>Повернуть спавн префаба</CDM_Cmd_RotatePrefabSpawn>
+  <CDM_Cmd_RunMapGenerator>Запустить генератор карты</CDM_Cmd_RunMapGenerator>
+  <CDM_Cmd_SaveTranslationReport>Сохранить отчёт перевода</CDM_Cmd_SaveTranslationReport>
+  <CDM_Cmd_SetAnomalyLevel>Задать уровень Аномалии</CDM_Cmd_SetAnomalyLevel>
+  <CDM_Cmd_SetBiome>Задать биом</CDM_Cmd_SetBiome>
+  <CDM_Cmd_SetEnemyTargetForSelected>Задать вражескую цель</CDM_Cmd_SetEnemyTargetForSelected>
+  <CDM_Cmd_SetIdeoRole>Назначить роль идеологии</CDM_Cmd_SetIdeoRole>
+  <CDM_Cmd_SetLandmark>Задать ориентир</CDM_Cmd_SetLandmark>
+  <CDM_Cmd_SetMutant>Превратить в мутанта</CDM_Cmd_SetMutant>
+  <CDM_Cmd_SetRoyalTitle>Выдать титул</CDM_Cmd_SetRoyalTitle>
+  <CDM_Cmd_SetTempTerrainRect>Временная почва (область)</CDM_Cmd_SetTempTerrainRect>
+  <CDM_Cmd_SetTerrainRect>Изменить почву (область)</CDM_Cmd_SetTerrainRect>
+  <CDM_Cmd_SetBackstory>Задать предысторию</CDM_Cmd_SetBackstory>
+  <CDM_Cmd_SetBodyType>Задать телосложение</CDM_Cmd_SetBodyType>
+  <CDM_Cmd_SetColor>Задать цвет</CDM_Cmd_SetColor>
+  <CDM_Cmd_SetFaction>Задать фракцию</CDM_Cmd_SetFaction>
+  <CDM_Cmd_SetFactionRect>Задать фракцию (область)</CDM_Cmd_SetFactionRect>
+  <CDM_Cmd_SetFactionRelations>Задать отношения фракций</CDM_Cmd_SetFactionRelations>
+  <CDM_Cmd_SetGraphicsDirty>Обновить графику</CDM_Cmd_SetGraphicsDirty>
+  <CDM_Cmd_SetHeadType>Задать форму головы</CDM_Cmd_SetHeadType>
+  <CDM_Cmd_SetIdeo>Задать идеологию</CDM_Cmd_SetIdeo>
+  <CDM_Cmd_SetPassion>Задать интерес</CDM_Cmd_SetPassion>
+  <CDM_Cmd_SetQuality>Задать качество</CDM_Cmd_SetQuality>
+  <CDM_Cmd_SetSkill>Задать навык</CDM_Cmd_SetSkill>
+  <CDM_Cmd_SetSourcePrecept>Задать исходную заповедь</CDM_Cmd_SetSourcePrecept>
+  <CDM_Cmd_SetStuff>Задать материал</CDM_Cmd_SetStuff>
+  <CDM_Cmd_SetXenotype>Задать ксенотип</CDM_Cmd_SetXenotype>
+  <CDM_Cmd_SimulateSanguophageMeeting>Симулировать встречу сангвофагов</CDM_Cmd_SimulateSanguophageMeeting>
+  <CDM_Cmd_SketchGen>Генератор эскизов (SketchGen)</CDM_Cmd_SketchGen>
+  <CDM_Cmd_SpawnApparel>Создать одежду</CDM_Cmd_SpawnApparel>
+  <CDM_Cmd_SpawnCocoonInfestation>Создать коконы насекомых</CDM_Cmd_SpawnCocoonInfestation>
+  <CDM_Cmd_SpawnFillAreaRect>Заполнить область предметом</CDM_Cmd_SpawnFillAreaRect>
+  <CDM_Cmd_SpawnFullThingStack>Создать полную стопку</CDM_Cmd_SpawnFullThingStack>
+  <CDM_Cmd_SpawnMealWithSpecifics>Создать блюдо с параметрами</CDM_Cmd_SpawnMealWithSpecifics>
+  <CDM_Cmd_SpawnStackOf25>Создать стопку (25 шт.)</CDM_Cmd_SpawnStackOf25>
+  <CDM_Cmd_SpawnStackOf75>Создать стопку (75 шт.)</CDM_Cmd_SpawnStackOf75>
+  <CDM_Cmd_SpawnThing>Создать предмет</CDM_Cmd_SpawnThing>
+  <CDM_Cmd_SpawnThingSet>Создать набор предметов</CDM_Cmd_SpawnThingSet>
+  <CDM_Cmd_SpawnThingWithStyle>Создать предмет со стилем</CDM_Cmd_SpawnThingWithStyle>
+  <CDM_Cmd_SpawnThingWithWipeMode>Создать предмет (с заменой)</CDM_Cmd_SpawnThingWithWipeMode>
+  <CDM_Cmd_SpawnUnminifiedThing>Создать неупакованный объект</CDM_Cmd_SpawnUnminifiedThing>
+  <CDM_Cmd_SpawnWorldPawn>Создать пешку мира</CDM_Cmd_SpawnWorldPawn>
+  <CDM_Cmd_SpawnAnimalGroup>Создать группу животных</CDM_Cmd_SpawnAnimalGroup>
+  <CDM_Cmd_SpawnBossgroup>Вызвать группу босса</CDM_Cmd_SpawnBossgroup>
+  <CDM_Cmd_SpawnChild>Создать ребёнка</CDM_Cmd_SpawnChild>
+  <CDM_Cmd_SpawnComplex>Создать комплекс</CDM_Cmd_SpawnComplex>
+  <CDM_Cmd_SpawnFactionLeader>Создать лидера фракции</CDM_Cmd_SpawnFactionLeader>
+  <CDM_Cmd_SpawnFilth>Создать грязь</CDM_Cmd_SpawnFilth>
+  <CDM_Cmd_SpawnFlare>Создать вспышку</CDM_Cmd_SpawnFlare>
+  <CDM_Cmd_SpawnFleshmassHeart>Создать сердце плоти</CDM_Cmd_SpawnFleshmassHeart>
+  <CDM_Cmd_SpawnMechCluster>Создать кластер механоидов</CDM_Cmd_SpawnMechCluster>
+  <CDM_Cmd_SpawnNewborn>Создать младенца</CDM_Cmd_SpawnNewborn>
+  <CDM_Cmd_SpawnPawn>Создать пешку</CDM_Cmd_SpawnPawn>
+  <CDM_Cmd_SpawnPawnWithLifestage>Создать пешку (возраст)</CDM_Cmd_SpawnPawnWithLifestage>
+  <CDM_Cmd_SpawnPitBurrow>Создать нору</CDM_Cmd_SpawnPitBurrow>
+  <CDM_Cmd_SpawnPitGate>Создать врата бездны</CDM_Cmd_SpawnPitGate>
+  <CDM_Cmd_SpawnPlayerPrefab>Создать префаб игрока</CDM_Cmd_SpawnPlayerPrefab>
+  <CDM_Cmd_SpawnPrefab>Создать префаб</CDM_Cmd_SpawnPrefab>
+  <CDM_Cmd_SpawnPrefabBlueprint>Создать чертёж префаба</CDM_Cmd_SpawnPrefabBlueprint>
+  <CDM_Cmd_SpawnRandomCaravan>Создать случайный караван</CDM_Cmd_SpawnRandomCaravan>
+  <CDM_Cmd_SpawnRandomFactionBase>Создать базу случайной фракции</CDM_Cmd_SpawnRandomFactionBase>
+  <CDM_Cmd_SpawnRelic>Создать реликвию</CDM_Cmd_SpawnRelic>
+  <CDM_Cmd_SpawnShuttle>Создать шаттл</CDM_Cmd_SpawnShuttle>
+  <CDM_Cmd_SpawnSite>Создать локацию</CDM_Cmd_SpawnSite>
+  <CDM_Cmd_SpawnSiteWithPoints>Создать локацию по очкам</CDM_Cmd_SpawnSiteWithPoints>
+  <CDM_Cmd_SpawnStatueCraftedBy>Создать статую от пешки</CDM_Cmd_SpawnStatueCraftedBy>
+  <CDM_Cmd_SpawnWeapon>Создать оружие</CDM_Cmd_SpawnWeapon>
+  <CDM_Cmd_SpawnWorldObject>Создать объект на карте мира</CDM_Cmd_SpawnWorldObject>
+  <CDM_Cmd_StartSlaveRebellionAggressive>Восстание рабов (агрессивное)</CDM_Cmd_StartSlaveRebellionAggressive>
+  <CDM_Cmd_StartSlaveRebellionRandom>Восстание рабов (случайное)</CDM_Cmd_StartSlaveRebellionRandom>
+  <CDM_Cmd_StartGathering>Начать собрание</CDM_Cmd_StartGathering>
+  <CDM_Cmd_StartMarriageCeremony>Начать свадьбу</CDM_Cmd_StartMarriageCeremony>
+  <CDM_Cmd_StartPrisonBreak>Начать побег узников</CDM_Cmd_StartPrisonBreak>
+  <CDM_Cmd_StopMentalState>Остановить срыв</CDM_Cmd_StopMentalState>
+  <CDM_Cmd_StorywatcherTick1Day>Промотать счётчик рассказчика (+1 день)</CDM_Cmd_StorywatcherTick1Day>
+  <CDM_Cmd_SuppressionPlus10>Подавление +10%</CDM_Cmd_SuppressionPlus10>
+  <CDM_Cmd_SuppressionMinus10>Подавление -10%</CDM_Cmd_SuppressionMinus10>
+  <CDM_Cmd_SwimAt>Плыть в точку</CDM_Cmd_SwimAt>
+  <CDM_Cmd_TameAnimal>Приручить животное</CDM_Cmd_TameAnimal>
+  <CDM_Cmd_Teleport>Телепортировать</CDM_Cmd_Teleport>
+  <CDM_Cmd_TendBleedingHediffs>Перевязать кровотечения</CDM_Cmd_TendBleedingHediffs>
+  <CDM_Cmd_TestForceDownedX100>Тест нокаута x100</CDM_Cmd_TestForceDownedX100>
+  <CDM_Cmd_TestForceKillX100>Тест убийства x100</CDM_Cmd_TestForceKillX100>
+  <CDM_Cmd_TestGeneratePawnX1000>Тест генерации пешек x1000</CDM_Cmd_TestGeneratePawnX1000>
+  <CDM_Cmd_TestMusicFadeoutAndSilence>Тест затухания музыки</CDM_Cmd_TestMusicFadeoutAndSilence>
+  <CDM_Cmd_TestTimeMinusToMinusDown>Тест времени до падения</CDM_Cmd_TestTimeMinusToMinusDown>
+  <CDM_Cmd_TestDeferredSpawner>Тест отложенного спавна</CDM_Cmd_TestDeferredSpawner>
+  <CDM_Cmd_TestFloodUnfog>Тест рассеивания тумана</CDM_Cmd_TestFloodUnfog>
+  <CDM_Cmd_ToggleImmunity>Переключить иммунитет</CDM_Cmd_ToggleImmunity>
+  <CDM_Cmd_ToggleJobLogging>Логирование задач</CDM_Cmd_ToggleJobLogging>
+  <CDM_Cmd_ToggleMaxMoveSpeed>Максимальная скорость ходьбы</CDM_Cmd_ToggleMaxMoveSpeed>
+  <CDM_Cmd_ToggleMovement>Переключить движение</CDM_Cmd_ToggleMovement>
+  <CDM_Cmd_TogglePathDebugging>Отладка поиска пути</CDM_Cmd_TogglePathDebugging>
+  <CDM_Cmd_ToggleRecruitable>Переключить вербовку</CDM_Cmd_ToggleRecruitable>
+  <CDM_Cmd_ToggleStanceLogging>Логирование стоек</CDM_Cmd_ToggleStanceLogging>
+  <CDM_Cmd_TrainAnimal>Обучить животное</CDM_Cmd_TrainAnimal>
+  <CDM_Cmd_Transfer>Перенести объект</CDM_Cmd_Transfer>
+  <CDM_Cmd_TriggerEffecter>Запустить эффект</CDM_Cmd_TriggerEffecter>
+  <CDM_Cmd_TriggerMaintainedEffecter12s>Постоянный эффект (12с)</CDM_Cmd_TriggerMaintainedEffecter12s>
+  <CDM_Cmd_TriggerMaintainedEffecter5s>Постоянный эффект (5с)</CDM_Cmd_TriggerMaintainedEffecter5s>
+  <CDM_Cmd_TriggerMaintainedEffecter>Постоянный эффект</CDM_Cmd_TriggerMaintainedEffecter>
+  <CDM_Cmd_TriggerTransition>Запустить переход</CDM_Cmd_TriggerTransition>
+  <CDM_Cmd_TriggerDateRitual>Запустить ритуал по дате</CDM_Cmd_TriggerDateRitual>
+  <CDM_Cmd_TryMakeAnimalFishForFood>Заставить животное ловить рыбу</CDM_Cmd_TryMakeAnimalFishForFood>
+  <CDM_Cmd_TryPlaceDirectFullStack>Поместить полную стопку</CDM_Cmd_TryPlaceDirectFullStack>
+  <CDM_Cmd_TryPlaceDirectStackOf25>Поместить стопку (25 шт.)</CDM_Cmd_TryPlaceDirectStackOf25>
+  <CDM_Cmd_TryPlaceDirectThing>Поместить предмет напрямую</CDM_Cmd_TryPlaceDirectThing>
+  <CDM_Cmd_TrySpawnStackOfMarketValue>Создать стопку по цене</CDM_Cmd_TrySpawnStackOfMarketValue>
+  <CDM_Cmd_TryDevelopBoundRelation>Развить привязанность</CDM_Cmd_TryDevelopBoundRelation>
+  <CDM_Cmd_TryJobGiver>Проверить выдачу задачи</CDM_Cmd_TryJobGiver>
+  <CDM_Cmd_TryJoyGiver>Проверить выдачу отдыха</CDM_Cmd_TryJoyGiver>
+  <CDM_Cmd_TryLearningGiver>Проверить выдачу обучения</CDM_Cmd_TryLearningGiver>
+  <CDM_Cmd_UnfogRect>Рассеять туман (область)</CDM_Cmd_UnfogRect>
+  <CDM_Cmd_UnloadUnusedAssets>Выгрузить неиспользуемые ассеты</CDM_Cmd_UnloadUnusedAssets>
+  <CDM_Cmd_UnlockAllApparel>Разблокировать всю одежду</CDM_Cmd_UnlockAllApparel>
+  <CDM_Cmd_UnlockRotation>Разблокировать поворот</CDM_Cmd_UnlockRotation>
+  <CDM_Cmd_UnpolluteRect>Очистить загрязнение (область)</CDM_Cmd_UnpolluteRect>
+  <CDM_Cmd_UseGenStep>Применить шаг генерации</CDM_Cmd_UseGenStep>
+  <CDM_Cmd_UseScatterer>Применить распределитель</CDM_Cmd_UseScatterer>
+  <CDM_Cmd_ViewRenderTree>Показать дерево рендера</CDM_Cmd_ViewRenderTree>
+  <CDM_Cmd_VisitorGift>Подарок от гостей</CDM_Cmd_VisitorGift>
+  <CDM_Cmd_VolcanicDebris>Вулканические обломки</CDM_Cmd_VolcanicDebris>
+  <CDM_Cmd_VolcanicDebrisDelayed>Отложенные вулканические обломки</CDM_Cmd_VolcanicDebrisDelayed>
+  <CDM_Cmd_WaterEmergePawn>Выход пешки из воды</CDM_Cmd_WaterEmergePawn>
+  <CDM_Cmd_WearApparelSelected>Надеть одежду (выбранной)</CDM_Cmd_WearApparelSelected>
+  <CDM_Cmd_WillPlus1>Воля +1</CDM_Cmd_WillPlus1>
+  <CDM_Cmd_WillMinus1>Воля -1</CDM_Cmd_WillMinus1>
+  <CDM_Cmd_WorldNoiseVisualizer>Визуализатор шума мира</CDM_Cmd_WorldNoiseVisualizer>
+  <CDM_Cmd_WoundDebugExportNonMinusHumanlike>Экспорт отладки ран (не люди)</CDM_Cmd_WoundDebugExportNonMinusHumanlike>
+  <CDM_Cmd_WriteBackstoryTranslationFile>Записать файл перевода предысторий</CDM_Cmd_WriteBackstoryTranslationFile>
+  <CDM_Cmd_ShowMoreActions>Показать больше действий</CDM_Cmd_ShowMoreActions>
+
+  <!-- Settings (DebugSettings & DebugViewSettings) -->
+  <CDM_Cmd_GodMode>Режим бога</CDM_Cmd_GodMode>
+  <CDM_Cmd_FastResearch>Быстрые исследования</CDM_Cmd_FastResearch>
+  <CDM_Cmd_FastLearning>Быстрое обучение</CDM_Cmd_FastLearning>
+  <CDM_Cmd_FastCrafting>Быстрое изготовление</CDM_Cmd_FastCrafting>
+  <CDM_Cmd_FastCaravans>Быстрые караваны</CDM_Cmd_FastCaravans>
+  <CDM_Cmd_FastEcology>Быстрая экология</CDM_Cmd_FastEcology>
+  <CDM_Cmd_FastMapUnpollution>Быстрая очистка загрязнения</CDM_Cmd_FastMapUnpollution>
+  <CDM_Cmd_FastMonolithRespawn>Быстрый респавн монолита</CDM_Cmd_FastMonolithRespawn>
+  <CDM_Cmd_UnlimitedPower>Бесконечная энергия</CDM_Cmd_UnlimitedPower>
+  <CDM_Cmd_InstantRecruit>Мгновенная вербовка</CDM_Cmd_InstantRecruit>
+  <CDM_Cmd_InstantVisitorsGift>Мгновенный подарок гостей</CDM_Cmd_InstantVisitorsGift>
+  <CDM_Cmd_PathThroughWalls>Ходить сквозь стены</CDM_Cmd_PathThroughWalls>
+  <CDM_Cmd_PauseOnError>Пауза при ошибке</CDM_Cmd_PauseOnError>
+  <CDM_Cmd_EnableDamage>Включить урон</CDM_Cmd_EnableDamage>
+  <CDM_Cmd_EnablePlayerDamage>Включить урон по игроку</CDM_Cmd_EnablePlayerDamage>
+  <CDM_Cmd_EnableRandomDiseases>Случайные болезни</CDM_Cmd_EnableRandomDiseases>
+  <CDM_Cmd_EnableRandomMentalStates>Случайные нервные срывы</CDM_Cmd_EnableRandomMentalStates>
+  <CDM_Cmd_EnableStoryteller>Включить рассказчика</CDM_Cmd_EnableStoryteller>
+  <CDM_Cmd_NoAnimals>Отключить животных</CDM_Cmd_NoAnimals>
+  <CDM_Cmd_DevPalette>Палитра разработчика</CDM_Cmd_DevPalette>
+  <CDM_Cmd_AlwaysDoLovin>Всегда романтика</CDM_Cmd_AlwaysDoLovin>
+  <CDM_Cmd_AlwaysSocialFight>Всегда драться при ссорах</CDM_Cmd_AlwaysSocialFight>
+  <CDM_Cmd_AllowUndraftedMechOrders>Приказы немобилизованным мехам</CDM_Cmd_AllowUndraftedMechOrders>
+  <CDM_Cmd_EditableGlowerColors>Редактируемые цвета ламп</CDM_Cmd_EditableGlowerColors>
+  <CDM_Cmd_ShowHiddenInfo>Показывать скрытую информацию</CDM_Cmd_ShowHiddenInfo>
+  <CDM_Cmd_ShowHiddenPawns>Показывать скрытых пешек</CDM_Cmd_ShowHiddenPawns>
+  <CDM_Cmd_ShowFpsCounter>Счётчик FPS</CDM_Cmd_ShowFpsCounter>
+  <CDM_Cmd_ShowTpsCounter>Счётчик TPS</CDM_Cmd_ShowTpsCounter>
+  <CDM_Cmd_ShowMemoryInfo>Информация о памяти</CDM_Cmd_ShowMemoryInfo>
+  <CDM_Cmd_ShowAllRoomStats>Вся статистика комнат</CDM_Cmd_ShowAllRoomStats>
+  <CDM_Cmd_NeverForceNormalSpeed>Не сбрасывать скорость</CDM_Cmd_NeverForceNormalSpeed>
+  <CDM_Cmd_LowFPS>Низкий FPS (тест)</CDM_Cmd_LowFPS>
+  <CDM_Cmd_DrawPaths>Отрисовка путей</CDM_Cmd_DrawPaths>
+  <CDM_Cmd_DrawFog>Отрисовка тумана войны</CDM_Cmd_DrawFog>
+  <CDM_Cmd_DrawRegions>Отрисовка регионов</CDM_Cmd_DrawRegions>
+  <CDM_Cmd_DrawRooms>Отрисовка комнат</CDM_Cmd_DrawRooms>
+  <CDM_Cmd_DrawPower>Отрисовка электросети</CDM_Cmd_DrawPower>
+  <CDM_Cmd_DrawPowerNetGrid>Сетка электросети</CDM_Cmd_DrawPowerNetGrid>
+  <CDM_Cmd_DrawGlow>Отрисовка освещения</CDM_Cmd_DrawGlow>
+  <CDM_Cmd_DrawGas>Отрисовка газов</CDM_Cmd_DrawGas>
+  <CDM_Cmd_DrawSnow>Отрисовка снега</CDM_Cmd_DrawSnow>
+  <CDM_Cmd_DrawSand>Отрисовка песка</CDM_Cmd_DrawSand>
+  <CDM_Cmd_DrawShadows>Отрисовка теней</CDM_Cmd_DrawShadows>
+  <CDM_Cmd_DrawTerrain>Отрисовка почвы</CDM_Cmd_DrawTerrain>
+  <CDM_Cmd_DrawDeepResources>Глубинные ресурсы</CDM_Cmd_DrawDeepResources>
+  <CDM_Cmd_DrawInfestationChance>Шанс вторжения насекомых</CDM_Cmd_DrawInfestationChance>
+  <CDM_Cmd_DrawInteractionCells>Клетки взаимодействия</CDM_Cmd_DrawInteractionCells>
+  <CDM_Cmd_DrawShooting>Отладка стрельбы</CDM_Cmd_DrawShooting>
+  <CDM_Cmd_DrawPawnDebug>Отладка пешек</CDM_Cmd_DrawPawnDebug>
+  <CDM_Cmd_DrawLords>Отрисовка лордов ИИ</CDM_Cmd_DrawLords>
+  <CDM_Cmd_DrawDuties>Отрисовка обязанностей ИИ</CDM_Cmd_DrawDuties>
+  <CDM_Cmd_DrawAvoidGrid>Сетка избегания</CDM_Cmd_DrawAvoidGrid>
+  <CDM_Cmd_DrawBreachingGrid>Сетка пролома</CDM_Cmd_DrawBreachingGrid>
+  <CDM_Cmd_DrawDarknessOverlay>Слой темноты</CDM_Cmd_DrawDarknessOverlay>
+  <CDM_Cmd_DrawLightingOverlay>Слой освещения</CDM_Cmd_DrawLightingOverlay>
+  <CDM_Cmd_DrawWorldObjects>Объекты карты мира</CDM_Cmd_DrawWorldObjects>
+  <CDM_Cmd_DrawWorldOverlays>Слои карты мира</CDM_Cmd_DrawWorldOverlays>
+  <CDM_Cmd_DrawWaterBodies>Водоёмы</CDM_Cmd_DrawWaterBodies>
+  <CDM_Cmd_DrawRoadPaths>Пути дорог</CDM_Cmd_DrawRoadPaths>
+  <CDM_Cmd_WriteBeauty>Показывать красоту</CDM_Cmd_WriteBeauty>
+  <CDM_Cmd_WriteCover>Показывать укрытие</CDM_Cmd_WriteCover>
+  <CDM_Cmd_WriteFertility>Показывать плодородие</CDM_Cmd_WriteFertility>
+  <CDM_Cmd_WriteTerrain>Показывать тип почвы</CDM_Cmd_WriteTerrain>
+  <CDM_Cmd_WritePathCosts>Показывать стоимость пути</CDM_Cmd_WritePathCosts>
+  <CDM_Cmd_WriteCellContents>Показывать содержимое клетки</CDM_Cmd_WriteCellContents>
+  <CDM_Cmd_WriteRoomRoles>Показывать роли комнат</CDM_Cmd_WriteRoomRoles>
+  <CDM_Cmd_WriteWind>Показывать ветер</CDM_Cmd_WriteWind>
+  <CDM_Cmd_WriteStoryteller>Показывать данные рассказчика</CDM_Cmd_WriteStoryteller>
+  <CDM_Cmd_WriteMemoryUsage>Показывать расход памяти</CDM_Cmd_WriteMemoryUsage>
+  <CDM_Cmd_WriteWorkSettings>Показывать приоритеты работы</CDM_Cmd_WriteWorkSettings>
+  <CDM_Cmd_LogRaidInfo>Лог информации о рейдах</CDM_Cmd_LogRaidInfo>
+  <CDM_Cmd_LogCauseOfDeath>Лог причин смерти</CDM_Cmd_LogCauseOfDeath>
+  <CDM_Cmd_LogSignals>Лог сигналов</CDM_Cmd_LogSignals>
+  <CDM_Cmd_LogMapLoad>Лог загрузки карты</CDM_Cmd_LogMapLoad>
+
+  <!-- Remaining Settings (100% coverage) -->
+  <CDM_Cmd_ActivateAllBuildingDemands>Активировать все требования построек</CDM_Cmd_ActivateAllBuildingDemands>
+  <CDM_Cmd_ActivateAllIdeoRoles>Активировать все роли идеологии</CDM_Cmd_ActivateAllIdeoRoles>
+  <CDM_Cmd_AlwaysNegativeCatches>Всегда негативный улов</CDM_Cmd_AlwaysNegativeCatches>
+  <CDM_Cmd_AlwaysRareCatches>Всегда редкий улов</CDM_Cmd_AlwaysRareCatches>
+  <CDM_Cmd_AnomalyDarkeningFX>Эффект затемнения Аномалии</CDM_Cmd_AnomalyDarkeningFX>
+  <CDM_Cmd_DebugApparelOptimize>Отладка подбора одежды</CDM_Cmd_DebugApparelOptimize>
+  <CDM_Cmd_DebugBuild>Режим Debug-сборки</CDM_Cmd_DebugBuild>
+  <CDM_Cmd_DetectRegionListersBugs>Поиск багов списков регионов</CDM_Cmd_DetectRegionListersBugs>
+  <CDM_Cmd_DisableGravshipRenderShader>Отключить шейдер гравикорабля</CDM_Cmd_DisableGravshipRenderShader>
+  <CDM_Cmd_DrawAttackTargetScores>Очки целей атаки</CDM_Cmd_DrawAttackTargetScores>
+  <CDM_Cmd_DrawBreachingNoise>Шум пролома</CDM_Cmd_DrawBreachingNoise>
+  <CDM_Cmd_DrawCastPositionSearch>Поиск позиции применения</CDM_Cmd_DrawCastPositionSearch>
+  <CDM_Cmd_DrawDamageRects>Прямоугольники урона</CDM_Cmd_DrawDamageRects>
+  <CDM_Cmd_DrawDestReservations>Бронирование точек назначения</CDM_Cmd_DrawDestReservations>
+  <CDM_Cmd_DrawDestSearch>Поиск точки назначения</CDM_Cmd_DrawDestSearch>
+  <CDM_Cmd_DrawDissolutionCells>Клетки распада</CDM_Cmd_DrawDissolutionCells>
+  <CDM_Cmd_DrawDistricts>Отрисовка районов</CDM_Cmd_DrawDistricts>
+  <CDM_Cmd_DrawDoorsDebug>Отладка дверей</CDM_Cmd_DrawDoorsDebug>
+  <CDM_Cmd_DrawFleshmassHeartChance>Шанс сердца плоти</CDM_Cmd_DrawFleshmassHeartChance>
+  <CDM_Cmd_DrawFoodSearchFromMouse>Поиск еды от курсора</CDM_Cmd_DrawFoodSearchFromMouse>
+  <CDM_Cmd_DrawFOVSymmetry>Симметрия обзора (FOV)</CDM_Cmd_DrawFOVSymmetry>
+  <CDM_Cmd_DrawGravshipMask>Маска гравикорабля</CDM_Cmd_DrawGravshipMask>
+  <CDM_Cmd_DrawHateChanterPositions>Позиции поющих ненависть</CDM_Cmd_DrawHateChanterPositions>
+  <CDM_Cmd_DrawIndoorMask>Маска помещений</CDM_Cmd_DrawIndoorMask>
+  <CDM_Cmd_DrawMapGraphs>Графы карты</CDM_Cmd_DrawMapGraphs>
+  <CDM_Cmd_DrawMapRooms>Комнаты карты</CDM_Cmd_DrawMapRooms>
+  <CDM_Cmd_DrawMeltingIce>Тающий лёд</CDM_Cmd_DrawMeltingIce>
+  <CDM_Cmd_DrawNonCombatantTimer>Таймер небоевых целей</CDM_Cmd_DrawNonCombatantTimer>
+  <CDM_Cmd_DrawOpportunisticJobs>Случайные попутные задачи</CDM_Cmd_DrawOpportunisticJobs>
+  <CDM_Cmd_DrawOutdoorMask>Маска улицы</CDM_Cmd_DrawOutdoorMask>
+  <CDM_Cmd_DrawPatherState>Состояние поиска пути</CDM_Cmd_DrawPatherState>
+  <CDM_Cmd_DrawPawnRotatorTarget>Цель поворота пешки</CDM_Cmd_DrawPawnRotatorTarget>
+  <CDM_Cmd_DrawPreyInfo>Информация о добыче</CDM_Cmd_DrawPreyInfo>
+  <CDM_Cmd_DrawRecordedNoise>Записанный шум</CDM_Cmd_DrawRecordedNoise>
+  <CDM_Cmd_DrawRegionDirties>Обновляемые регионы</CDM_Cmd_DrawRegionDirties>
+  <CDM_Cmd_DrawRegionLinks>Связи регионов</CDM_Cmd_DrawRegionLinks>
+  <CDM_Cmd_DrawRegionThings>Предметы в регионах</CDM_Cmd_DrawRegionThings>
+  <CDM_Cmd_DrawRegionTraversal>Обход регионов</CDM_Cmd_DrawRegionTraversal>
+  <CDM_Cmd_DrawRiverDebug>Отладка рек</CDM_Cmd_DrawRiverDebug>
+  <CDM_Cmd_DrawRiverFlowDebug>Отладка течения рек</CDM_Cmd_DrawRiverFlowDebug>
+  <CDM_Cmd_DrawSectionEdges>Границы секций карты</CDM_Cmd_DrawSectionEdges>
+  <CDM_Cmd_DrawShamblerAlertMote>Тревога шамблеров</CDM_Cmd_DrawShamblerAlertMote>
+  <CDM_Cmd_DrawStealDebug>Отладка кражи</CDM_Cmd_DrawStealDebug>
+  <CDM_Cmd_DrawStyleSearch>Поиск стиля</CDM_Cmd_DrawStyleSearch>
+  <CDM_Cmd_DrawTerrainCurtain>Завеса почвы</CDM_Cmd_DrawTerrainCurtain>
+  <CDM_Cmd_DrawTerrainWater>Отрисовка воды</CDM_Cmd_DrawTerrainWater>
+  <CDM_Cmd_DrawThingsDynamic>Динамические объекты</CDM_Cmd_DrawThingsDynamic>
+  <CDM_Cmd_DrawThingsPrinted>Статические объекты</CDM_Cmd_DrawThingsPrinted>
+  <CDM_Cmd_DrawTooltipEdges>Границы подсказок</CDM_Cmd_DrawTooltipEdges>
+  <CDM_Cmd_DrawUnpollutionCells>Клетки очистки загрязнения</CDM_Cmd_DrawUnpollutionCells>
+  <CDM_Cmd_DrawUsedRects>Занятые прямоугольники</CDM_Cmd_DrawUsedRects>
+  <CDM_Cmd_DrawWoundAnchorsOnHover>Точки ран при наведении</CDM_Cmd_DrawWoundAnchorsOnHover>
+  <CDM_Cmd_EnableTranslationWindowInEnglish>Окно перевода на английском</CDM_Cmd_EnableTranslationWindowInEnglish>
+  <CDM_Cmd_FastEcologyRegrowRateOnly>Быстрый рост растений (только экология)</CDM_Cmd_FastEcologyRegrowRateOnly>
+  <CDM_Cmd_IgnoreGravshipRange>Игнорировать дальность гравикорабля</CDM_Cmd_IgnoreGravshipRange>
+  <CDM_Cmd_LogApparelGeneration>Лог генерации одежды</CDM_Cmd_LogApparelGeneration>
+  <CDM_Cmd_LogCarriedBetweenJobs>Лог переноски между задачами</CDM_Cmd_LogCarriedBetweenJobs>
+  <CDM_Cmd_LogCombatLogMouseover>Лог боя под курсором</CDM_Cmd_LogCombatLogMouseover>
+  <CDM_Cmd_LogComplexGenPoints>Лог точек генерации комплексов</CDM_Cmd_LogComplexGenPoints>
+  <CDM_Cmd_LogFilthSummary>Лог сводки грязи</CDM_Cmd_LogFilthSummary>
+  <CDM_Cmd_LogGrammarResolution>Лог разбора грамматики</CDM_Cmd_LogGrammarResolution>
+  <CDM_Cmd_LogHourlyScreenshot>Почасовые скриншоты</CDM_Cmd_LogHourlyScreenshot>
+  <CDM_Cmd_LogIncapChance>Лог шанса нокаута</CDM_Cmd_LogIncapChance>
+  <CDM_Cmd_LogInput>Лог ввода</CDM_Cmd_LogInput>
+  <CDM_Cmd_LogLordToilTransitions>Лог переходов лордов ИИ</CDM_Cmd_LogLordToilTransitions>
+  <CDM_Cmd_LogMismatchedLayoutFactions>Лог несовпадений фракций</CDM_Cmd_LogMismatchedLayoutFactions>
+  <CDM_Cmd_LogPsychicRitualTransitions>Лог переходов пси-ритуалов</CDM_Cmd_LogPsychicRitualTransitions>
+  <CDM_Cmd_LogTaleRecording>Лог записи историй</CDM_Cmd_LogTaleRecording>
+  <CDM_Cmd_LogTranslationLookupErrors>Лог ошибок перевода</CDM_Cmd_LogTranslationLookupErrors>
+  <CDM_Cmd_LogTutor>Лог обучения</CDM_Cmd_LogTutor>
+  <CDM_Cmd_LogWorldPawnGC>Лог очистки пешек мира</CDM_Cmd_LogWorldPawnGC>
+  <CDM_Cmd_LoopGravshipCutscene>Зациклить катсцену гравикорабля</CDM_Cmd_LoopGravshipCutscene>
+  <CDM_Cmd_PlayRitualAmbience>Звук окружения ритуалов</CDM_Cmd_PlayRitualAmbience>
+  <CDM_Cmd_SaveGravshipRenders>Сохранять рендеры гравикорабля</CDM_Cmd_SaveGravshipRenders>
+  <CDM_Cmd_SearchIgnoresRestrictions>Поиск без ограничений</CDM_Cmd_SearchIgnoresRestrictions>
+  <CDM_Cmd_ShowArchitectMenuOrder>Порядок в меню «Проекты»</CDM_Cmd_ShowArchitectMenuOrder>
+  <CDM_Cmd_ShowFloatMenuWorkGivers>WorkGivers в контекстном меню</CDM_Cmd_ShowFloatMenuWorkGivers>
+  <CDM_Cmd_ShowLocomotionUrgency>Срочность передвижения</CDM_Cmd_ShowLocomotionUrgency>
+  <CDM_Cmd_SimulateUsingSteamDeck>Эмуляция Steam Deck</CDM_Cmd_SimulateUsingSteamDeck>
+  <CDM_Cmd_SingleThreadedDrawing>Однопоточная отрисовка</CDM_Cmd_SingleThreadedDrawing>
+  <CDM_Cmd_SkipGravshipTileSelection>Пропустить выбор клетки гравикорабля</CDM_Cmd_SkipGravshipTileSelection>
+  <CDM_Cmd_WriteApparelScore>Показывать оценку одежды</CDM_Cmd_WriteApparelScore>
+  <CDM_Cmd_WriteAttackTargets>Показывать цели атаки</CDM_Cmd_WriteAttackTargets>
+  <CDM_Cmd_WriteCanReachColony>Показывать достижимость колонии</CDM_Cmd_WriteCanReachColony>
+  <CDM_Cmd_WriteConcepts>Показывать концепты обучения</CDM_Cmd_WriteConcepts>
+  <CDM_Cmd_WriteEcosystem>Показывать экосистему</CDM_Cmd_WriteEcosystem>
+  <CDM_Cmd_WriteGame>Показывать состояние игры</CDM_Cmd_WriteGame>
+  <CDM_Cmd_WriteLinkFlags>Показывать флаги связей</CDM_Cmd_WriteLinkFlags>
+  <CDM_Cmd_WriteListFilthInHomeArea>Показывать грязь в домашней зоне</CDM_Cmd_WriteListFilthInHomeArea>
+  <CDM_Cmd_WriteListHaulables>Показывать переносимые предметы</CDM_Cmd_WriteListHaulables>
+  <CDM_Cmd_WriteListMergeables>Показывать объединяемые стопки</CDM_Cmd_WriteListMergeables>
+  <CDM_Cmd_WriteListRepairableBldgs>Показывать постройки для ремонта</CDM_Cmd_WriteListRepairableBldgs>
+  <CDM_Cmd_WriteMapGameConditions>Показывать условия карты</CDM_Cmd_WriteMapGameConditions>
+  <CDM_Cmd_WriteMentalStateCalcs>Показывать расчёт срывов</CDM_Cmd_WriteMentalStateCalcs>
+  <CDM_Cmd_WriteMoteSaturation>Показывать насыщенность частиц</CDM_Cmd_WriteMoteSaturation>
+  <CDM_Cmd_WriteMusicManagerPlay>Показывать плеер музыки</CDM_Cmd_WriteMusicManagerPlay>
+  <CDM_Cmd_WritePlayingSounds>Показывать активные звуки</CDM_Cmd_WritePlayingSounds>
+  <CDM_Cmd_WriteRecentStrikes>Показывать последние удары</CDM_Cmd_WriteRecentStrikes>
+  <CDM_Cmd_WriteReservations>Показывать бронирования</CDM_Cmd_WriteReservations>
+  <CDM_Cmd_WriteRopesAndPens>Показывать верёвки и загоны</CDM_Cmd_WriteRopesAndPens>
+  <CDM_Cmd_WriteSandDepth>Показывать глубину песка</CDM_Cmd_WriteSandDepth>
+  <CDM_Cmd_WriteSkyManager>Показывать состояние неба</CDM_Cmd_WriteSkyManager>
+  <CDM_Cmd_WriteSnowDepth>Показывать глубину снега</CDM_Cmd_WriteSnowDepth>
+  <CDM_Cmd_WriteSoundEventsRecord>Показывать события звука</CDM_Cmd_WriteSoundEventsRecord>
+  <CDM_Cmd_WriteSteamItems>Показывать предметы Steam</CDM_Cmd_WriteSteamItems>
+  <CDM_Cmd_WriteTotalSnowDepth>Показывать общую глубину снега</CDM_Cmd_WriteTotalSnowDepth>
+</LanguageData>

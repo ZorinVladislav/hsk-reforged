@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_DoorRepair>문 점검</MDV_DoorRepair>
+  <MDV_RepairQueued>이미 문 점검이 지정되어 있습니다.</MDV_RepairQueued>
+  <MDV_SecurityDoorEffect>보안 문</MDV_SecurityDoorEffect>
+  <MDV_CurtainMaterialValueAdjustment>재료 가치 차이</MDV_CurtainMaterialValueAdjustment>
+  <MDV_CurtainFixedMaterialStat>재료와 무관한 고정값</MDV_CurtainFixedMaterialStat>
+  <MDV_FleshmassRegrowthRemaining>복구까지 남은 시간: {0}</MDV_FleshmassRegrowthRemaining>
+  <MDV_EnableVacuumBarriers>우주선 방호문 진공 장벽 활성화</MDV_EnableVacuumBarriers>
+  <MDV_MaterialValueDifference>재료 및 작업량 가치 차이</MDV_MaterialValueDifference>
+  <MDV_EnableAccessPermissions>우주선 방호문 통행 권한 기능 활성화</MDV_EnableAccessPermissions>
+</LanguageData>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MDV_FleshmassDoor</defName>
+    <label>Fleshmass Door</label>
+    <description>A door made of living flesh. When held open, it bites hostile creatures passing through it. When destroyed, it leaves behind remains that regenerate into the original door after some time.</description>
+    <thingClass>MoreDoorVariants.Building_FleshmassDoor</thingClass>
+    <size>(1,1)</size><rotatable>false</rotatable><uiOrder>2025</uiOrder>
+    <altitudeLayer>DoorMoveable</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Building/FleshmassDoor/FleshmassDoor_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass><shaderType>Cutout</shaderType>
+      <drawSize>(1.14296875,1.14296875)</drawSize><damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/FleshmassDoor/FleshmassDoor_MenuIcon</uiIconPath>
+    <stuffCategories IsNull="True"/><costStuffCount>0</costStuffCount>
+    <costList><Meat_Twisted>125</Meat_Twisted><Shard>1</Shard></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <researchPrerequisites><li>MutationWeaponry</li></researchPrerequisites>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>140</MaxHitPoints><Beauty>-8</Beauty><Flammability>1</Flammability>
+      <WorkToBuild>1200</WorkToBuild><DoorOpenSpeed>1.2</DoorOpenSpeed>
+    </statBases>
+    <filthLeaving>Filth_Fleshmass</filthLeaving><soundImpactDefault>Fleshmass_Damaged</soundImpactDefault>
+    <resourcesFractionWhenDeconstructed>1</resourcesFractionWhenDeconstructed>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <building>
+      <paintable>false</paintable>
+      <soundDoorOpenPowered>Fleshmass_Damaged</soundDoorOpenPowered><soundDoorClosePowered>Fleshmass_Damaged</soundDoorClosePowered>
+      <soundDoorOpenManual>Fleshmass_Damaged</soundDoorOpenManual><soundDoorCloseManual>Fleshmass_Damaged</soundDoorCloseManual>
+      <leavingsBlacklist><li>Meat_Twisted</li></leavingsBlacklist>
+      <forcedCostLeavings><li>Shard</li></forcedCostLeavings>
+      <destroyEffecter>FleshmassDestroyed</destroyEffecter><destroyShakeAmount>0</destroyShakeAmount>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>MDV_FleshmassDoorRemains</defName>
+    <label>fleshmass door remains</label>
+    <description>The remains of a fleshmass door. It will regenerate after some time.</description>
+    <thingClass>MoreDoorVariants.Building_FleshmassDoorRemains</thingClass>
+    <size>(1,1)</size><rotatable>true</rotatable><tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType><altitudeLayer>DoorMoveable</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Building/FleshmassDoor/FleshmassDoor.remain_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass><shaderType>Cutout</shaderType>
+      <drawSize>(1.0390625,1.0390625)</drawSize><damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <designationCategory IsNull="True"/><canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <passability>Standable</passability><pathCost>0</pathCost><fillPercent>0</fillPercent>
+    <blockLight>false</blockLight><blockWind>false</blockWind><holdsRoof>false</holdsRoof>
+    <noRightClickDraftAttack>true</noRightClickDraftAttack><canOverlapZones>false</canOverlapZones>
+    <costList><Shard>1</Shard></costList>
+    <resourcesFractionWhenDeconstructed>1</resourcesFractionWhenDeconstructed>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled><killedLeavings><Shard>1</Shard></killedLeavings>
+    <statBases><MaxHitPoints>80</MaxHitPoints><Beauty>-8</Beauty><Flammability>1</Flammability></statBases>
+    <filthLeaving>Filth_Fleshmass</filthLeaving><soundImpactDefault>Fleshmass_Damaged</soundImpactDefault>
+    <building>
+      <isEdifice>false</isEdifice><isInert>true</isInert><isTargetable>false</isTargetable><paintable>false</paintable>
+      <neverBuildable>true</neverBuildable>
+      <destroyEffecter>FleshmassDestroyed</destroyEffecter><destroyShakeAmount>0</destroyShakeAmount>
+    </building>
+  </ThingDef>
+</Defs>

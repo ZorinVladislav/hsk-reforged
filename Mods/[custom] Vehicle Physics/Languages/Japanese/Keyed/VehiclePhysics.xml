@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VehiclePhysics_Smoke>煙とパーティクル</VehiclePhysics_Smoke>
+  <VehiclePhysics_Pause>煙と効果を一時停止（Alt+Shift+V）</VehiclePhysics_Pause>
+  <VehiclePhysics_Sound>立体音響</VehiclePhysics_Sound>
+  <VehiclePhysics_BulletSoundsNotice>内蔵の立体音響機能は削除されました。より優れた音響効果を楽しめるコミュニティ製Mod&lt;color=#80CFFF&gt;[Bullet Sounds]&lt;/color&gt;をご利用ください。</VehiclePhysics_BulletSoundsNotice>
+  <VehiclePhysics_Ricochet>跳弾の火花</VehiclePhysics_Ricochet>
+  <VehiclePhysics_RicochetHint>金属への着弾で火花と煙を表示します。</VehiclePhysics_RicochetHint>
+  <VehiclePhysics_Impact>着弾の粒子と煙</VehiclePhysics_Impact>
+  <VehiclePhysics_ImpactHint>表面に応じた破片と風に流れる砂ぼこりを表示します。</VehiclePhysics_ImpactHint>
+  <VehiclePhysics_Blast>衝撃波と煙</VehiclePhysics_Blast>
+  <VehiclePhysics_BlastHint>爆発時に閃光、破片、流れる煙を表示します。</VehiclePhysics_BlastHint>
+  <VehiclePhysics_PhysicsTab>運転</VehiclePhysics_PhysicsTab>
+  <VehiclePhysics_ControlsTab>砲塔と操作</VehiclePhysics_ControlsTab>
+  <VehiclePhysics_VehiclesTab>車両設定</VehiclePhysics_VehiclesTab>
+  <VehiclePhysics_Model>車種</VehiclePhysics_Model>
+  <VehiclePhysics_DriveType>駆動方式</VehiclePhysics_DriveType>
+  <VehiclePhysics_Hull>車体の描画</VehiclePhysics_Hull>
+  <VehiclePhysics_FindModel>車種・Mod検索</VehiclePhysics_FindModel>
+  <VehiclePhysics_ModifiedOnly>変更済みのみ</VehiclePhysics_ModifiedOnly>
+  <VehiclePhysics_Inherit>グループ設定を継承</VehiclePhysics_Inherit>
+  <VehiclePhysics_Inherited>継承</VehiclePhysics_Inherited>
+  <VehiclePhysics_AutoDrive>自動判定</VehiclePhysics_AutoDrive>
+  <VehiclePhysics_Wheeled>車輪式</VehiclePhysics_Wheeled>
+  <VehiclePhysics_Tracked>履帯式</VehiclePhysics_Tracked>
+  <VehiclePhysics_DisablePhysics>物理演算を無効化</VehiclePhysics_DisablePhysics>
+  <VehiclePhysics_WheelsGroup>装輪車両</VehiclePhysics_WheelsGroup>
+  <VehiclePhysics_TracksGroup>装軌車両</VehiclePhysics_TracksGroup>
+  <VehiclePhysics_SmokeTab>エフェクト</VehiclePhysics_SmokeTab>
+  <VehiclePhysics_Driving>走行物理</VehiclePhysics_Driving>
+  <VehiclePhysics_Inertia>車両の慣性と連続移動</VehiclePhysics_Inertia>
+  <VehiclePhysics_InertiaHint>加減速、サスペンション、旋回時の慣性を再現します。</VehiclePhysics_InertiaHint>
+  <VehiclePhysics_Drift>到着時のドリフト（試験機能）</VehiclePhysics_Drift>
+  <VehiclePhysics_DriftHint>最後のカーブで後輪を滑らせます。無効時は緩く曲がるか、到着後にその場で旋回します。</VehiclePhysics_DriftHint>
+  <VehiclePhysics_Suspension>車体の揺れと反動</VehiclePhysics_Suspension>
+  <VehiclePhysics_SuspensionHint>車重と口径に応じて反動、揺れ、砂ぼこりが変わります。</VehiclePhysics_SuspensionHint>
+  <VehiclePhysics_TerrainEffects>地形の影響</VehiclePhysics_TerrainEffects>
+  <VehiclePhysics_TerrainEffectsHint>オフにすると地形による速度とグリップの変化がなくなり、植物や地面のアイテムを踏みつぶさなくなります。ユニットや建物との衝突は別設定です。</VehiclePhysics_TerrainEffectsHint>
+  <VehiclePhysics_Grip>車輪と履帯のグリップ差</VehiclePhysics_Grip>
+  <VehiclePhysics_GripHint>砂、泥、雪、氷、水、雨で滑りやすさや抵抗、最高速度が変わります。</VehiclePhysics_GripHint>
+  <VehiclePhysics_GroundFriction>地面の摩擦倍率</VehiclePhysics_GroundFriction>
+  <VehiclePhysics_ImpactTab>衝突と轢過</VehiclePhysics_ImpactTab>
+  <VehiclePhysics_Normal>通常</VehiclePhysics_Normal>
+  <VehiclePhysics_Ramming>衝突（全速を含む）</VehiclePhysics_Ramming>
+  <VehiclePhysics_FriendlyPawn>味方ユニット</VehiclePhysics_FriendlyPawn>
+  <VehiclePhysics_HostilePawn>敵ユニット</VehiclePhysics_HostilePawn>
+  <VehiclePhysics_NeutralPawn>中立ユニット</VehiclePhysics_NeutralPawn>
+  <VehiclePhysics_FriendlyBuilding>味方の建物</VehiclePhysics_FriendlyBuilding>
+  <VehiclePhysics_OtherBuilding>その他の建物</VehiclePhysics_OtherBuilding>
+  <VehiclePhysics_AllowedItem>許可された物品</VehiclePhysics_AllowedItem>
+  <VehiclePhysics_ForbiddenItem>禁止された物品</VehiclePhysics_ForbiddenItem>
+  <VehiclePhysics_HullDamage>車体の衝突ダメージ</VehiclePhysics_HullDamage>
+  <VehiclePhysics_Collisions>衝突と轢過</VehiclePhysics_Collisions>
+  <VehiclePhysics_Crew>衝突時の乗員負傷</VehiclePhysics_Crew>
+  <VehiclePhysics_Roof>屋根崩落時の保護</VehiclePhysics_Roof>
+  <VehiclePhysics_RoofHint>装甲で落下物の衝撃を和らげ、立ち往生を防ぎます。</VehiclePhysics_RoofHint>
+  <VehiclePhysics_Plants>草木との衝突</VehiclePhysics_Plants>
+  <VehiclePhysics_PlantsHint>車輪と履帯が草を踏み潰します。大木は車重と速度に応じて折れるか車両を止めます。</VehiclePhysics_PlantsHint>
+  <VehiclePhysics_Runover>転倒と巻き込み</VehiclePhysics_Runover>
+  <VehiclePhysics_RunoverHint>衝突でポーンが転倒します。小さなポーンや低い物は車輪や履帯の間を通り抜けることがあります。</VehiclePhysics_RunoverHint>
+  <VehiclePhysics_Stabilization>砲塔の安定化</VehiclePhysics_Stabilization>
+  <VehiclePhysics_Stabilize>二軸安定化を有効化</VehiclePhysics_Stabilize>
+  <VehiclePhysics_StabilizeHint>車体の移動中も旋回速度の範囲内で砲塔の向きを保ちます。</VehiclePhysics_StabilizeHint>
+  <VehiclePhysics_Center>走行中に砲塔を正面に戻す</VehiclePhysics_Center>
+  <VehiclePhysics_CenterHint>照準終了後、走行中のみ徐々に正面に戻します。停車中は動きません。</VehiclePhysics_CenterHint>
+  <VehiclePhysics_ClearOnly>範囲内に敵がいない場合のみ</VehiclePhysics_ClearOnly>
+  <VehiclePhysics_Delay>復帰まで: {0} 秒</VehiclePhysics_Delay>
+  <VehiclePhysics_Hold>発射後の保持: {0} tick</VehiclePhysics_Hold>
+  <VehiclePhysics_AimLines>追加の照準表示</VehiclePhysics_AimLines>
+  <VehiclePhysics_AimHint>照準中や射界外で破線を表示します。標準の射程表示も残ります。</VehiclePhysics_AimHint>
+  <VehiclePhysics_Hardcore>ハードコアモード</VehiclePhysics_Hardcore>
+  <VehiclePhysics_HardcoreHint>走行物理、ひき倒し、装甲、乗員への影響を有効にし、両モードで敵のひき倒しと衝突時の自車・乗員へのダメージを100%にします。各項目は個別に調整できます。オフにするとプリセットと同じ値の項目だけが元に戻ります。</VehiclePhysics_HardcoreHint>
+  <VehiclePhysics_CrewEffects>乗員の状態を操作に反映</VehiclePhysics_CrewEffects>
+  <VehiclePhysics_CrewEffectsHint>ダウン、気絶、失明などで操作可能な乗員が足りなくなると、運転や担当武器の操作ができなくなります。回復や交代で再開できます。</VehiclePhysics_CrewEffectsHint>
+  <VehiclePhysics_CrewUnavailable>操作不能の役割：{0}</VehiclePhysics_CrewUnavailable>
+  <VehiclePhysics_SpallHint>破片は着弾時の高さに応じた部位に当たり、その部位の防具でダメージが軽減されます。</VehiclePhysics_SpallHint>
+  <VehiclePhysics_ArmorTab>装甲</VehiclePhysics_ArmorTab>
+  <VehiclePhysics_ArmorCrew>乗員への命中</VehiclePhysics_ArmorCrew>
+  <VehiclePhysics_CrewLayout>座席ごとの被弾判定</VehiclePhysics_CrewLayout>
+  <VehiclePhysics_CrewLayoutHint>命中した座席の乗員が被弾します。位置指定のない車両では座席を自動配置します。座席を区別できない共用区画には従来の判定を使います。</VehiclePhysics_CrewLayoutHint>
+  <VehiclePhysics_CrewEfficiency>負傷で作業効率が低下</VehiclePhysics_CrewEfficiency>
+  <VehiclePhysics_CrewEfficiencyHint>視覚や指の機能が低下すると加速や照準が遅くなります。装填は指の機能のみに依存します。同じ持ち場では状態の良い乗員が優先します。</VehiclePhysics_CrewEfficiencyHint>
+  <VehiclePhysics_Armor>車体装甲</VehiclePhysics_Armor>
+  <VehiclePhysics_EffectiveArmor>入射角に応じて実効装甲を計算</VehiclePhysics_EffectiveArmor>
+  <VehiclePhysics_EffectiveArmorHint>斜めに当たるほど装甲を通る距離が長くなります。垂直に当たるときは元の厚さを使います。</VehiclePhysics_EffectiveArmorHint>
+  <VehiclePhysics_ArmorRicochet>跳弾後も飛翔を続ける</VehiclePhysics_ArmorRicochet>
+  <VehiclePhysics_ArmorNormalization>徹甲弾の標準化</VehiclePhysics_ArmorNormalization>
+  <VehiclePhysics_ArmorOvermatch>大口径弾の薄い装甲に対する跳弾抑制</VehiclePhysics_ArmorOvermatch>
+  <VehiclePhysics_ArmorScreens>履帯と空間装甲の個別判定</VehiclePhysics_ArmorScreens>
+  <VehiclePhysics_ArmorSpall>貫通時に車内に破片が飛散</VehiclePhysics_ArmorSpall>
+  <VehiclePhysics_Steering>旋回とショートカット</VehiclePhysics_Steering>
+  <VehiclePhysics_MultiplayerTab>マルチプレイ</VehiclePhysics_MultiplayerTab>
+  <VehiclePhysics_LocalDriving>ローカル運転設定</VehiclePhysics_LocalDriving>
+  <VehiclePhysics_Prediction>車両の動きを予測する</VehiclePhysics_Prediction>
+  <VehiclePhysics_PredictionHint>サーバーの応答を待たずに加速、旋回、ブレーキを表示します。車両の位置が頻繁に戻る場合は上限を下げてください。</VehiclePhysics_PredictionHint>
+  <VehiclePhysics_LeadLimit>予測の上限  {0} ティック</VehiclePhysics_LeadLimit>
+  <VehiclePhysics_ConnectionLoss>運転入力が途切れたとき</VehiclePhysics_ConnectionLoss>
+  <VehiclePhysics_BrakeAfter>自動ブレーキまで  {0} ティック（通常速度で {1} 秒）</VehiclePhysics_BrakeAfter>
+  <VehiclePhysics_ReleaseAfter>運転権の解放まで  {0} ティック（通常速度で {1} 秒）</VehiclePhysics_ReleaseAfter>
+  <VehiclePhysics_LocalReset>ローカル運転設定をリセット</VehiclePhysics_LocalReset>
+  <VehiclePhysics_MultiplayerReset>マルチプレイ設定をリセット</VehiclePhysics_MultiplayerReset>
+  <VehiclePhysics_SessionSettings>マルチプレイ中は開始時のホストの車両設定を使用します。</VehiclePhysics_SessionSettings>
+  <VehiclePhysics_DraftOnExit>手動で降車するときは常に徴兵する</VehiclePhysics_DraftOnExit>
+  <VehiclePhysics_Facing>停車時に向きを維持</VehiclePhysics_Facing>
+  <VehiclePhysics_FacingHint>到着時に固定方向へ向き直りません。</VehiclePhysics_FacingHint>
+  <VehiclePhysics_Swap>ShiftとCtrlを入れ替える</VehiclePhysics_Swap>
+  <VehiclePhysics_SwapHint>既定はCtrlで衝突許可、Shiftで経路追加。Altの全速走行は変わりません。</VehiclePhysics_SwapHint>
+  <VehiclePhysics_TurnRate>旋回速度: {0}°/秒</VehiclePhysics_TurnRate>
+  <VehiclePhysics_Backup>方向別画像がない場合</VehiclePhysics_Backup>
+  <VehiclePhysics_Seam>画像切替の許容角度: {0}°</VehiclePhysics_Seam>
+  <VehiclePhysics_Effects>車両効果</VehiclePhysics_Effects>
+  <VehiclePhysics_Dust>砂ぼこりと排気</VehiclePhysics_Dust>
+  <VehiclePhysics_DustHint>移動方向、地形、風に応じて砂ぼこり、火花、陽炎が変化します。</VehiclePhysics_DustHint>
+  <VehiclePhysics_Flash>高解像度の発射光</VehiclePhysics_Flash>
+  <VehiclePhysics_FlashHint>標準画像をGPU効果と動的照明に置き換えます。</VehiclePhysics_FlashHint>
+  <VehiclePhysics_Shadows>リアルタイムの車両影</VehiclePhysics_Shadows>
+  <VehiclePhysics_Fixed>固定（標準）</VehiclePhysics_Fixed>
+  <VehiclePhysics_TopDown>真上から360°</VehiclePhysics_TopDown>
+  <VehiclePhysics_Nearest>最も近い画像を回転</VehiclePhysics_Nearest>
+  <VehiclePhysics_Directional>多方向画像パック</VehiclePhysics_Directional>
+  <VehiclePhysics_Affine>リアルタイム2.5D（GPU）</VehiclePhysics_Affine>
+  <VehiclePhysics_AreaCount>範囲内の対象: {0}</VehiclePhysics_AreaCount>
+  <VehiclePhysics_AreaHint>Shift＋ドラッグで範囲内の対象を追加</VehiclePhysics_AreaHint>
+  <VehiclePhysics_Collision>衝突を許可</VehiclePhysics_Collision>
+  <VehiclePhysics_CollisionHint>次の指示のみ。 低い障害物を乗り越え、建物や岩への衝突を許可します。{0}＋右クリックで今回のみ、{1}＋右クリックで経路追加。</VehiclePhysics_CollisionHint>
+  <VehiclePhysics_DirectDriving>直接運転</VehiclePhysics_DirectDriving>
+  <VehiclePhysics_DriverOccupied>{0} がこの車両を運転中です。</VehiclePhysics_DriverOccupied>
+  <VehiclePhysics_DriveFailed>運転を開始できませんでした。もう一度お試しください。</VehiclePhysics_DriveFailed>
+  <VehiclePhysics_DirectDrivingHint>{0}/{1} で前進・後退、{2}/{3} で旋回、{4}でブレーキ、{5} で終了。履帯車両はその場で旋回できます。</VehiclePhysics_DirectDrivingHint>
+  <VehiclePhysics_SpeedLimit>速度制限</VehiclePhysics_SpeedLimit>
+  <VehiclePhysics_SpeedLimitHint>ドラッグして前進・後退それぞれの最高速度に対する割合を設定します。</VehiclePhysics_SpeedLimitHint>
+  <VehiclePhysics_DefaultSpeed>全車両の初期速度</VehiclePhysics_DefaultSpeed>
+  <VehiclePhysics_ResetSpeed>全車両の初期速度に戻す</VehiclePhysics_ResetSpeed>
+  <VehiclePhysics_IgnoreSpeedZones>マップに敵がいる間は速度制限を解除</VehiclePhysics_IgnoreSpeedZones>
+  <VehiclePhysics_IgnoreSpeedZonesHint>このマップに脅威がある間、区域の速度制限を無効にします。個別または全体の設定は維持されます。</VehiclePhysics_IgnoreSpeedZonesHint>
+  <VehiclePhysics_SpeedZone>速度制限区域</VehiclePhysics_SpeedZone>
+  <VehiclePhysics_SpeedZoneHint>最高速度の割合を選んでドラッグします。車体の中心が区域に入ると低い方の上限が適用されます。</VehiclePhysics_SpeedZoneHint>
+  <VehiclePhysics_ClearSpeedZone>速度制限区域を消す</VehiclePhysics_ClearSpeedZone>
+  <VehiclePhysics_Full>全速走行</VehiclePhysics_Full>
+  <VehiclePhysics_FullHint>次の指示のみ。 目的地を全速で通過し惰性で停止します。衝突も許可します。Alt＋右クリックで今回のみ。</VehiclePhysics_FullHint>
+  <VehiclePhysics_Reverse>後退</VehiclePhysics_Reverse>
+  <VehiclePhysics_ReverseHint>車体の向きを保って後退します。後方の地点を選んでも自動で後退できます。</VehiclePhysics_ReverseHint>
+  <VehiclePhysics_ClearQueue>対象リストを消去</VehiclePhysics_ClearQueue>
+  <VehiclePhysics_ClearHint>この車両の範囲指定した対象をすべて解除します。</VehiclePhysics_ClearHint>
+  <VehiclePhysics_BothSuffix>(衝突＋全速)</VehiclePhysics_BothSuffix>
+  <VehiclePhysics_ColSuffix>(衝突)</VehiclePhysics_ColSuffix>
+  <VehiclePhysics_SpeedSuffix>(全速)</VehiclePhysics_SpeedSuffix>
+  <VehiclePhysics_QueueSuffix>[経路追加]</VehiclePhysics_QueueSuffix>
+  <VehiclePhysics_Stuck>{0}は深水で停止しました。脱出には救援が必要です。</VehiclePhysics_Stuck>
+  <VehiclePhysics_Water>水</VehiclePhysics_Water>
+  <VehiclePhysics_Ice>氷</VehiclePhysics_Ice>
+  <VehiclePhysics_Snow>雪</VehiclePhysics_Snow>
+  <VehiclePhysics_Mud>泥</VehiclePhysics_Mud>
+  <VehiclePhysics_Sand>砂</VehiclePhysics_Sand>
+  <VehiclePhysics_Rough>荒地</VehiclePhysics_Rough>
+  <VehiclePhysics_Slow>({0}で減速)</VehiclePhysics_Slow>
+  <VehiclePhysics_Bogged>水没停止</VehiclePhysics_Bogged>
+  <VehiclePhysics_Off>停止</VehiclePhysics_Off>
+  <VehiclePhysics_Standby>待機</VehiclePhysics_Standby>
+  <VehiclePhysics_Push>押し出し</VehiclePhysics_Push>
+  <VehiclePhysics_Idle>アイドリング</VehiclePhysics_Idle>
+  <VehiclePhysics_Power>全出力</VehiclePhysics_Power>
+  <VehiclePhysics_Accelerating>加速中</VehiclePhysics_Accelerating>
+  <VehiclePhysics_Cruise>巡航</VehiclePhysics_Cruise>
+  <VehiclePhysics_Fuel>燃料×{0}</VehiclePhysics_Fuel>
+  <VehiclePhysics_Overload>(積載で減速)</VehiclePhysics_Overload>
+  <VehiclePhysics_Status>出力 {0}%（{1}）{2} · 速度 {3}/{4} マス/秒 · 積載 {5}/{6} kg{7}</VehiclePhysics_Status>
+  <VehiclePhysics_Tracks>履帯</VehiclePhysics_Tracks>
+  <VehiclePhysics_Wheels>車輪</VehiclePhysics_Wheels>
+  <VehiclePhysics_Left>(左に偏る)</VehiclePhysics_Left>
+  <VehiclePhysics_Right>(右に偏る)</VehiclePhysics_Right>
+  <VehiclePhysics_Drive>駆動系 {0}%</VehiclePhysics_Drive>
+  <VehiclePhysics_Springs>サスペンション {0}%</VehiclePhysics_Springs>
+  <VehiclePhysics_Condition>エンジン耐久 {0}%{1}{2} · {3} 左{4}% / 右{5}%{6}</VehiclePhysics_Condition>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_FleshmassDoor.label>살덩이 문</MDV_FleshmassDoor.label>
+  <MDV_FleshmassDoor.description>살아있는 살덩이로 이루어진 문입니다. 열린 채로 고정되어 있으면 문을 통과하는 적대적인 생명체를 깨뭅니다. 파괴되면 잔해가 남아 일정 시간 뒤, 원래 모습으로 복구됩니다.</MDV_FleshmassDoor.description>
+  <MDV_FleshmassDoorRemains.label>살덩이 문 잔해</MDV_FleshmassDoorRemains.label>
+  <MDV_FleshmassDoorRemains.description>살덩이 문의 잔해입니다. 일정 시간 뒤 복구됩니다.</MDV_FleshmassDoorRemains.description>
+</LanguageData>

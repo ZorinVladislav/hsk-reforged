@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_Set_ShowTooltips>Mostrar descripciones emergentes</CDM_Set_ShowTooltips>
+  <CDM_ModDescription>Reemplaza el menú de desarrollador estándar de RimWorld 1.6 y 1.7 por una interfaz mejor organizada. Incluye búsqueda, categorías agrupadas, favoritos, historial, 14 interruptores rápidos persistentes, tecla rápida, descripciones instantáneas, confirmación para comandos peligrosos, barra superior personalizable y temas de color.</CDM_ModDescription>
+  <CDM_Set_InstantTooltips>Descripciones instantáneas (sin retraso)</CDM_Set_InstantTooltips>
+
+  <CDM_Tip_TabActions>Todas las acciones de desarrollador: generación, asaltos, curación, mapa y mods.</CDM_Tip_TabActions>
+  <CDM_Tip_TabSettings>Interruptores de depuración: modo dios, rutas, niebla, FPS/TPS.</CDM_Tip_TabSettings>
+  <CDM_Tip_TabOutput>Informes técnicos y tablas de diagnóstico.</CDM_Tip_TabOutput>
+  <CDM_Tip_DetailsBtn>Mostrar u ocultar el panel derecho con detalles e historial.</CDM_Tip_DetailsBtn>
+  <CDM_Tip_VanillaBtn>Abrir el menú de desarrollador estándar de RimWorld.</CDM_Tip_VanillaBtn>
+  <CDM_Tip_AllCat>Mostrar todos los comandos de esta pestaña.</CDM_Tip_AllCat>
+  <CDM_Tip_FavCat>Comandos marcados como favoritos.</CDM_Tip_FavCat>
+  <CDM_Tip_Star>Fijar o quitar de favoritos y la barra rápida.</CDM_Tip_Star>
+  <CDM_Tip_HistoryBtn>Abrir el historial de comandos recientes.</CDM_Tip_HistoryBtn>
+  <CDM_Tip_RunBtn>Ejecutar el comando seleccionado (Enter o doble clic).</CDM_Tip_RunBtn>
+  <CDM_Tip_SearchBox>Buscar comandos o categorías (Ctrl+K).</CDM_Tip_SearchBox>
+  <CDM_Tip_CloseWindow>Cerrar el menú de desarrollador (Esc).</CDM_Tip_CloseWindow>
+  <CDM_Tip_ModsHeader>Contraer o expandir las categorías de mods.</CDM_Tip_ModsHeader>
+  <CDM_Tip_RightTabCmd>Detalles y subopciones del comando seleccionado.</CDM_Tip_RightTabCmd>
+  <CDM_Tip_RightTabHist>Comandos ejecutados recientemente.</CDM_Tip_RightTabHist>
+  <CDM_Tip_RepeatBtn>Ejecutar de nuevo.</CDM_Tip_RepeatBtn>
+  <CDM_Tip_CloseInspector>Cerrar el panel lateral derecho.</CDM_Tip_CloseInspector>
+  <CDM_Tip_FavQuick>Ejecutar rápidamente este comando favorito.</CDM_Tip_FavQuick>
+  <CDM_Tip_BackSub>Volver al nivel anterior (Esc).</CDM_Tip_BackSub>
+
+  <CDM_SetTip_ReplaceVanilla>Si se desactiva, se abrirá el menú estándar de RimWorld.</CDM_SetTip_ReplaceVanilla>
+  <CDM_SetTip_OpenInspector>Mantener abierto el panel de detalles al iniciar.</CDM_SetTip_OpenInspector>
+  <CDM_SetTip_CloseAfterRun>Cerrar automáticamente tras ejecutar acciones instantáneas.</CDM_SetTip_CloseAfterRun>
+  <CDM_SetTip_CleanLabels>Quitar los prefijos "T:" y "..." de los nombres.</CDM_SetTip_CleanLabels>
+  <CDM_SetTip_HighlightDanger>Marcar comandos destructivos con icono rojo.</CDM_SetTip_HighlightDanger>
+  <CDM_SetTip_CustomTopToolbar>Reemplazar los iconos dev superiores por una barra compacta.</CDM_SetTip_CustomTopToolbar>
+  <CDM_SetTip_ShowTooltips>Mostrar descripciones al pasar el ratón.</CDM_SetTip_ShowTooltips>
+  <CDM_SetTip_InstantTooltips>Mostrar descripciones al instante sin esperar.</CDM_SetTip_InstantTooltips>
+
+  <CDM_Welcome_Title>Bienvenido a Clean Dev Menu</CDM_Welcome_Title>
+  <CDM_Welcome_Subtitle>Elige tu estilo y opciones. Puedes cambiar todo en cualquier momento en Opciones / Ajustes de mods / Clean Dev Menu.</CDM_Welcome_Subtitle>
+  <CDM_Welcome_SaveBtn>Guardar y continuar</CDM_Welcome_SaveBtn>
+  <CDM_Preview_Header>Vista previa</CDM_Preview_Header>
+  <CDM_Settings_Behavior>Comportamiento e interfaz</CDM_Settings_Behavior>
+  <CDM_Settings_Appearance>Apariencia</CDM_Settings_Appearance>
+  <CDM_Settings_Maintenance>Gestión de datos</CDM_Settings_Maintenance>
+
+  <CDM_Theme_Sage>Salvia</CDM_Theme_Sage>
+  <CDM_Theme_Cyan>Cian</CDM_Theme_Cyan>
+  <CDM_Theme_Gold>Oro</CDM_Theme_Gold>
+  <CDM_Theme_Violet>Violeta</CDM_Theme_Violet>
+  <CDM_Theme_Crimson>Carmesí</CDM_Theme_Crimson>
+  <CDM_Theme_Custom>Personalizado</CDM_Theme_Custom>
+  <CDM_TypeLabel>Tipo: {0}</CDM_TypeLabel>
+  <CDM_SetTab_Appearance>Apariencia</CDM_SetTab_Appearance>
+  <CDM_SetTab_Quick>Barra rápida y tecla</CDM_SetTab_Quick>
+  <CDM_SetTab_Behavior>Comportamiento y datos</CDM_SetTab_Behavior>
+  <CDM_Set_CustomHue>Tono de acento</CDM_Set_CustomHue>
+  <CDM_Set_CustomSat>Saturación</CDM_Set_CustomSat>
+  <CDM_Set_CustomBg>Brillo del fondo</CDM_Set_CustomBg>
+  <CDM_Set_Density>Densidad de filas</CDM_Set_Density>
+  <CDM_Density_Compact>Compacto</CDM_Density_Compact>
+  <CDM_Density_Normal>Normal</CDM_Density_Normal>
+  <CDM_Density_Large>Grande</CDM_Density_Large>
+  <CDM_Set_WindowWidth>Ancho de ventana</CDM_Set_WindowWidth>
+  <CDM_Set_HotkeySection>Tecla rápida y barra superior</CDM_Set_HotkeySection>
+  <CDM_Set_Hotkey>Tecla para abrir menú</CDM_Set_Hotkey>
+  <CDM_Hotkey_None>Desactivado</CDM_Hotkey_None>
+  <CDM_SetTip_Hotkey>Abrir o cerrar el menú con el teclado (en modo desarrollador).</CDM_SetTip_Hotkey>
+  <CDM_Set_QuickSection>Interruptores rápidos</CDM_Set_QuickSection>
+  <CDM_Set_QuickNote>Elige los interruptores de la barra lateral izquierda:</CDM_Set_QuickNote>
+  <CDM_Set_TestMenu>Abrir menú (prueba)</CDM_Set_TestMenu>
+  <CDM_SetTip_TestMenu>Abrir Clean Dev Menu ahora para probar tu estilo y tamaño.</CDM_SetTip_TestMenu>
+
+  <CDM_Bar_Menu>Menú</CDM_Bar_Menu>
+  <CDM_Bar_Log>Registro</CDM_Bar_Log>
+  <CDM_Bar_Inspect>Celda</CDM_Bar_Inspect>
+  <CDM_Bar_Quick>Paleta</CDM_Bar_Quick>
+  <CDM_Bar_God>Dios</CDM_Bar_God>
+  <CDM_Tip_Menu>Abrir Clean Dev Menu</CDM_Tip_Menu>
+  <CDM_Tip_Log>Registro de errores</CDM_Tip_Log>
+  <CDM_Tip_CellInspect>Inspeccionar celda</CDM_Tip_CellInspect>
+  <CDM_Tip_QuickBar>Barra rápida</CDM_Tip_QuickBar>
+  <CDM_Tip_GodMode>Modo dios</CDM_Tip_GodMode>
+  <CDM_Tip_CollapseBar>Contraer barra</CDM_Tip_CollapseBar>
+  <CDM_Tip_ExpandBar>Expandir barra</CDM_Tip_ExpandBar>
+  <CDM_Set_CustomTopToolbar>Barra superior compacta de desarrollador</CDM_Set_CustomTopToolbar>
+  <CDM_Set_ToolbarSize>Tamaño de la barra superior</CDM_Set_ToolbarSize>
+  <CDM_Set_ToolbarPos>Posición de la barra superior</CDM_Set_ToolbarPos>
+  <CDM_Pos_Left>Izquierda</CDM_Pos_Left>
+  <CDM_Pos_Center>Centro</CDM_Pos_Center>
+  <CDM_Pos_Right>Derecha</CDM_Pos_Right>
+  <CDM_Pos_Free>Libre</CDM_Pos_Free>
+  <CDM_Set_ToolbarLabels>Mostrar texto en los botones</CDM_Set_ToolbarLabels>
+  <CDM_SetTip_ToolbarLabels>Muestra etiquetas cortas junto a los iconos de la barra superior.</CDM_SetTip_ToolbarLabels>
+  <CDM_Set_ToolbarOpacity>Opacidad del fondo</CDM_Set_ToolbarOpacity>
+
+  <CDM_ModSettingsBtn>Ajustes del mod</CDM_ModSettingsBtn>
+  <CDM_Tip_ModSettingsBtn>Abrir los ajustes de Clean Dev Menu.</CDM_Tip_ModSettingsBtn>
+  <CDM_Set_ConfirmDanger>Pedir confirmación para comandos peligrosos</CDM_Set_ConfirmDanger>
+  <CDM_SetTip_ConfirmDanger>Muestra una confirmación antes de ejecutar comandos destructivos instantáneos.</CDM_SetTip_ConfirmDanger>
+  <CDM_ConfirmDangerTitle>Confirmar</CDM_ConfirmDangerTitle>
+  <CDM_ConfirmDangerMsg>¿Ejecutar el comando destructivo "{0}"?</CDM_ConfirmDangerMsg>
+  <CDM_ConfirmDangerBody>Comando: "{0}"
+
+Qué hace: {1}
+
+Consecuencias: {2}</CDM_ConfirmDangerBody>
+  <CDM_Conseq_Map>El mapa actual puede borrarse o regenerarse desde cero. Todo se perderá salvo que cargues una partida guardada.</CDM_Conseq_Map>
+  <CDM_Conseq_Area>Todas las estructuras, objetos, plantas y techos de la zona se borrarán permanentemente.</CDM_Conseq_Area>
+  <CDM_Conseq_Units>Los peones u objetos seleccionados serán destruidos al instante sin posibilidad de deshacer.</CDM_Conseq_Units>
+  <CDM_Conseq_Combat>Inicia de inmediato un peligro de combate, explosión, incendio o colapso mental.</CDM_Conseq_Combat>
+  <CDM_Conseq_Fog>Vuelve a cubrir las salas cerradas y cuevas del mapa con niebla de guerra.</CDM_Conseq_Fog>
+  <CDM_Conseq_Default>Acción destructiva irreversible; si algo sale mal, tendrás que cargar tu última partida guardada.</CDM_Conseq_Default>
+
+  <CDM_AutoDesc_Destroy>Elimina permanentemente los objetos indicados del mapa ({0}).</CDM_AutoDesc_Destroy>
+  <CDM_AutoDesc_Kill>Inflige daño o elimina al objetivo en el mapa ({0}).</CDM_AutoDesc_Kill>
+  <CDM_AutoDesc_Spawn>Crea y coloca el objeto seleccionado en el mapa ({0}).</CDM_AutoDesc_Spawn>
+  <CDM_AutoDesc_Log>Escribe datos técnicos de diagnóstico en el registro ({0}).</CDM_AutoDesc_Log>
+  <CDM_AutoDesc_Flash>Resalta temporalmente celdas del mapa para depuración ({0}).</CDM_AutoDesc_Flash>
+  <CDM_AutoDesc_Set>Modifica el parámetro o estado del objetivo ({0}).</CDM_AutoDesc_Set>
+  <CDM_AutoDesc_Add>Añade el efecto, objeto o rasgo indicado ({0}).</CDM_AutoDesc_Add>
+  <CDM_AutoDesc_Remove>Elimina, limpia o restablece el estado indicado ({0}).</CDM_AutoDesc_Remove>
+  <CDM_AutoDesc_Toggle>Activa o desactiva la opción indicada ({0}).</CDM_AutoDesc_Toggle>
+  <CDM_AutoDesc_Test>Ejecuta una prueba automática interna de RimWorld ({0}).</CDM_AutoDesc_Test>
+  <CDM_AutoDesc_Gen>Genera estructuras o elementos procedurales en el mapa ({0}).</CDM_AutoDesc_Gen>
+  <CDM_AutoDesc_Force>Fuerza la ejecución del evento o acción indicada ({0}).</CDM_AutoDesc_Force>
+  <CDM_AutoDesc_Audio>Reproduce el sonido, música o animación seleccionada ({0}).</CDM_AutoDesc_Audio>
+  <CDM_AutoDesc_Env>Modifica el entorno, plantas, niebla o terreno del mapa ({0}).</CDM_AutoDesc_Env>
+  <CDM_ModeDesc_Tool>Herramienta de mapa: haz clic sobre un objetivo en el mapa ({0}).</CDM_ModeDesc_Tool>
+  <CDM_ModeDesc_Menu>Abre una lista de opciones para "{0}".</CDM_ModeDesc_Menu>
+  <CDM_ModeDesc_Instant>Ejecuta "{0}" de inmediato en la partida actual.</CDM_ModeDesc_Instant>
+  <CDM_Tip_SettingNamed>Interruptor de depuración: "{0}" (clic para alternar).</CDM_Tip_SettingNamed>
+
+  <CDM_QuickFastCrafting>Fabricación rápida</CDM_QuickFastCrafting>
+  <CDM_QuickFastLearning>Aprendizaje rápido</CDM_QuickFastLearning>
+  <CDM_QuickFastCaravans>Caravanas rápidas</CDM_QuickFastCaravans>
+  <CDM_QuickUnlimitedPower>Energía infinita</CDM_QuickUnlimitedPower>
+  <CDM_QuickInstantRecruit>Reclutamiento instantáneo</CDM_QuickInstantRecruit>
+  <CDM_QuickNoPlayerDamage>Colonos invencibles</CDM_QuickNoPlayerDamage>
+  <CDM_QuickNoMentalBreaks>Sin colapsos mentales</CDM_QuickNoMentalBreaks>
+  <CDM_QuickNoDiseases>Sin enfermedades</CDM_QuickNoDiseases>
+  <CDM_QuickNoFog>Quitar niebla de guerra</CDM_QuickNoFog>
+  <CDM_QuickShowFps>Mostrar FPS</CDM_QuickShowFps>
+  <CDM_QuickShowTps>Mostrar TPS</CDM_QuickShowTps>
+
+  <CDM_Tip_QuickGod>Construcción y demolición instantáneas y gratis.</CDM_Tip_QuickGod>
+  <CDM_Tip_QuickFastResearch>Completa investigaciones en segundos.</CDM_Tip_QuickFastResearch>
+  <CDM_Tip_QuickPause>Pausar o reanudar sin cerrar el menú.</CDM_Tip_QuickPause>
+  <CDM_Tip_QuickFastCrafting>Termina al instante las tareas en bancos de trabajo.</CDM_Tip_QuickFastCrafting>
+  <CDM_Tip_QuickFastLearning>Los colonos aprenden habilidades mucho más rápido.</CDM_Tip_QuickFastLearning>
+  <CDM_Tip_QuickFastCaravans>Las caravanas viajan a velocidad extrema.</CDM_Tip_QuickFastCaravans>
+  <CDM_Tip_QuickUnlimitedPower>Energía infinita en toda la red eléctrica.</CDM_Tip_QuickUnlimitedPower>
+  <CDM_Tip_QuickInstantRecruit>Recluta prisioneros en el primer intento.</CDM_Tip_QuickInstantRecruit>
+  <CDM_Tip_QuickNoPlayerDamage>Los colonos y animales del jugador no reciben daño.</CDM_Tip_QuickNoPlayerDamage>
+  <CDM_Tip_QuickNoMentalBreaks>Desactiva los colapsos mentales aleatorios.</CDM_Tip_QuickNoMentalBreaks>
+  <CDM_Tip_QuickNoDiseases>Desactiva enfermedades aleatorias.</CDM_Tip_QuickNoDiseases>
+  <CDM_Tip_QuickNoFog>Revela cuevas y peligros antiguos en el mapa.</CDM_Tip_QuickNoFog>
+  <CDM_Tip_QuickShowFps>Muestra el contador de FPS.</CDM_Tip_QuickShowFps>
+  <CDM_Tip_QuickShowTps>Muestra el contador de TPS.</CDM_Tip_QuickShowTps>
+
+  <CDM_Tip_FilterAll>Mostrar todos los comandos.</CDM_Tip_FilterAll>
+  <CDM_Tip_FilterBase>Solo comandos de RimWorld y DLC.</CDM_Tip_FilterBase>
+  <CDM_Tip_FilterMod>Solo comandos de mods.</CDM_Tip_FilterMod>
+  <CDM_Tip_FilterSafe>Ocultar comandos destructivos.</CDM_Tip_FilterSafe>
+
+  <CDM_Smart_Combat>Combate y daño</CDM_Smart_Combat>
+  <CDM_Smart_PawnSkills>Peones: Habilidades y genes</CDM_Smart_PawnSkills>
+  <CDM_Smart_PawnHealth>Peones: Salud y mente</CDM_Smart_PawnHealth>
+  <CDM_Smart_PawnSocial>Peones: Facciones y cautivos</CDM_Smart_PawnSocial>
+  <CDM_Smart_Spawning>Generación</CDM_Smart_Spawning>
+  <CDM_Smart_Events>Eventos y misiones</CDM_Smart_Events>
+  <CDM_Smart_MapEdit>Mapa y colonia</CDM_Smart_MapEdit>
+  <CDM_Smart_WorldGen>Mundo y generación</CDM_Smart_WorldGen>
+  <CDM_Smart_DebugTech>Depuración y pruebas</CDM_Smart_DebugTech>
+
+  <CDM_CatTip_Combat>Matar, destruir, daño, explosiones y fuego.</CDM_CatTip_Combat>
+  <CDM_CatTip_Spawning>Generar peones, animales, objetos y estructuras.</CDM_CatTip_Spawning>
+  <CDM_CatTip_PawnSkills>Habilidades, pasiones, genes, xenotipos y títulos.</CDM_CatTip_PawnSkills>
+  <CDM_CatTip_PawnHealth>Curación, hediffs, resurrección y colapsos mentales.</CDM_CatTip_PawnHealth>
+  <CDM_CatTip_PawnSocial>Reclutamiento, esclavitud, ideología y facciones.</CDM_CatTip_PawnSocial>
+  <CDM_CatTip_Events>Asaltos, caravanas, misiones y clima.</CDM_CatTip_Events>
+  <CDM_CatTip_MapEdit>Terreno, techos, niebla, plantas, investigación y tiempo.</CDM_CatTip_MapEdit>
+  <CDM_CatTip_WorldGen>Generación de mapas, biomas y mapa mundial.</CDM_CatTip_WorldGen>
+  <CDM_CatTip_DebugTech>Registros, pruebas, audio, luz y recarga de Defs.</CDM_CatTip_DebugTech>
+  <CDM_CatTip_ModFallback>Comandos del mod ({0}).</CDM_CatTip_ModFallback>
+  <CDM_Tip_ModCmdFallback>Comando añadido por ({0}).</CDM_Tip_ModCmdFallback>
+  <CDM_Tip_CoreCmdFallback>Comando de RimWorld en "{0}".</CDM_Tip_CoreCmdFallback>
+  <CDM_Tip_SettingFallback>Interruptor de depuración de RimWorld.</CDM_Tip_SettingFallback>
+  <CDM_MinifiedSuffix> (emp.)</CDM_MinifiedSuffix>
+</LanguageData>

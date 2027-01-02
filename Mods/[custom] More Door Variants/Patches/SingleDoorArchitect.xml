@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Vanilla Furniture Expanded - Architect</li></mods>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="VFEArch_SingleDoor"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MDV_SingleDoor"]</xpath>
+        <value><canGenerateDefaultDesignator>false</canGenerateDefaultDesignator></value>
+      </match>
+    </match>
+  </Operation>
+</Patch>

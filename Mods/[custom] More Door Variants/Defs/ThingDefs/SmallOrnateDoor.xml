@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase">
+    <defName>MDV_SmallOrnateDoor</defName>
+    <label>Small Ornate door</label>
+    <description>A small, ornate door decorated with gold.</description>
+    <size>(1,1)</size><rotatable>false</rotatable><uiOrder>2020</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/SmallOrnateDoor/SmallOrnateDoor</texPath>
+      <graphicClass>MoreDoorVariants.Graphic_SmallOrnateDoor</graphicClass><shaderType>CutoutComplex</shaderType>
+      <drawSize>(1,1)</drawSize><damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/SmallOrnateDoor/SmallOrnateDoor_MenuIcon</uiIconPath>
+    <stuffCategories Inherit="False"><li>Metallic</li><li>Woody</li><li>Stony</li></stuffCategories>
+    <costStuffCount>40</costStuffCount>
+    <costList><Gold>20</Gold></costList>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints><Beauty>20</Beauty><WorkToBuild>8500</WorkToBuild>
+    </statBases>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <researchPrerequisites><li>ComplexFurniture</li></researchPrerequisites>
+    <building>
+      <isStuffableAirtight>true</isStuffableAirtight>
+      <blueprintGraphicData>
+        <texPath>Things/Building/SmallOrnateDoor/SmallOrnateDoor_MenuIcon</texPath>
+        <graphicClass>Graphic_Single</graphicClass><shaderType>EdgeDetect</shaderType><drawSize>(1,1)</drawSize>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

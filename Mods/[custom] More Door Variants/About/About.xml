@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>[DG]More Door Variants</name>
+  <author>Local mod</author>
+  <packageId>local.moredoorvariants</packageId>
+  <modVersion>0.1</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>ReBuild.COTR.DoorsAndCorners</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>VanillaExpanded.VTEXVariations</li>
+    <li>VanillaExpanded.VFEArchitect</li>
+    <li>vanillaexpanded.gravship</li>
+  </loadAfter>
+  <description>Adds a variety of doors suited to different technological eras, from the primitive age to the space age.
+
+원시 시대부터 우주 시대까지, 각 시대에 어울리는 다양한 문을 추가합니다. </description>
+</ModMetaData>

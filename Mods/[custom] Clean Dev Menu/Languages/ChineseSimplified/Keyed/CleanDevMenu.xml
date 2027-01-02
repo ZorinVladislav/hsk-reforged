@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_ModName>Clean Dev Menu</CDM_ModName>
+  <CDM_TabActions>操作</CDM_TabActions>
+  <CDM_TabSettings>设置</CDM_TabSettings>
+  <CDM_TabOutput>输出</CDM_TabOutput>
+  <CDM_SearchPlaceholder>搜索命令、模组...</CDM_SearchPlaceholder>
+  <CDM_Inspector>详情面板</CDM_Inspector>
+  <CDM_VanillaView>原版</CDM_VanillaView>
+  <CDM_AllCommands>全部命令</CDM_AllCommands>
+  <CDM_Favorites>收藏</CDM_Favorites>
+  <CDM_Categories>分类</CDM_Categories>
+  <CDM_Mods>模组</CDM_Mods>
+  <CDM_QuickGodMode>上帝模式</CDM_QuickGodMode>
+  <CDM_QuickFastResearch>快速研究</CDM_QuickFastResearch>
+  <CDM_QuickPause>暂停</CDM_QuickPause>
+  <CDM_FilterAll>全部</CDM_FilterAll>
+  <CDM_FilterBase>原版</CDM_FilterBase>
+  <CDM_FilterMod>模组</CDM_FilterMod>
+  <CDM_FilterSafe>隐藏危险</CDM_FilterSafe>
+  <CDM_CommandsCount>命令数: {0}</CDM_CommandsCount>
+  <CDM_NoResults>未找到匹配命令</CDM_NoResults>
+  <CDM_Back>返回</CDM_Back>
+  <CDM_FilterList>筛选列表...</CDM_FilterList>
+  <CDM_RightTabCommand>命令</CDM_RightTabCommand>
+  <CDM_RightTabHistory>历史 ({0})</CDM_RightTabHistory>
+  <CDM_HistoryEmpty>暂无历史记录</CDM_HistoryEmpty>
+  <CDM_CategoryLabel>分类: {0}</CDM_CategoryLabel>
+  <CDM_SourceLabel>来源: {0}</CDM_SourceLabel>
+  <CDM_TypeTool>地图工具</CDM_TypeTool>
+  <CDM_TypeWorldTool>世界工具</CDM_TypeWorldTool>
+  <CDM_TypeMenu>子菜单</CDM_TypeMenu>
+  <CDM_TypeInstant>立即执行</CDM_TypeInstant>
+  <CDM_DangerNotice>危险操作，执行前请确认目标</CDM_DangerNotice>
+  <CDM_Run>执行</CDM_Run>
+  <CDM_RunNamed>执行: {0}</CDM_RunNamed>
+  <CDM_Enable>启用</CDM_Enable>
+  <CDM_Disable>禁用</CDM_Disable>
+  <CDM_On>开</CDM_On>
+  <CDM_Off>关</CDM_Off>
+  <CDM_HistoryBtn>历史 ({0})</CDM_HistoryBtn>
+  <CDM_Set_Theme>界面主题</CDM_Set_Theme>
+  <CDM_Theme_Vanilla>原版风格</CDM_Theme_Vanilla>
+  <CDM_Set_ReplaceVanilla>替换原版调试菜单</CDM_Set_ReplaceVanilla>
+  <CDM_Set_OpenInspectorDefault>默认展开右侧详情面板</CDM_Set_OpenInspectorDefault>
+  <CDM_Set_CloseAfterRun>执行普通命令后关闭菜单</CDM_Set_CloseAfterRun>
+  <CDM_Set_CleanLabels>移除名称中的“T:”前缀和“...”</CDM_Set_CleanLabels>
+  <CDM_Set_HighlightDanger>用红色图标标记危险命令</CDM_Set_HighlightDanger>
+  <CDM_Set_ClearFavorites>清空收藏</CDM_Set_ClearFavorites>
+  <CDM_Set_ClearHistory>清空历史</CDM_Set_ClearHistory>
+  <CDM_Set_ResetDefaults>恢复默认设置</CDM_Set_ResetDefaults>
+  <CDM_ConflictBanner>兼容性警告：其他模组也修改了调试菜单 ({0})</CDM_ConflictBanner>
+  <CDM_Cat_General>常规</CDM_Cat_General>
+  <CDM_Cat_Pawns>角色</CDM_Cat_Pawns>
+  <CDM_Cat_Spawning>生成</CDM_Cat_Spawning>
+  <CDM_Cat_Incidents>事件</CDM_Cat_Incidents>
+  <CDM_Cat_Quests>任务</CDM_Cat_Quests>
+  <CDM_Cat_Map>地图</CDM_Cat_Map>
+  <CDM_Cat_Generation>生成工具</CDM_Cat_Generation>
+  <CDM_Cat_Pathing>寻路</CDM_Cat_Pathing>
+  <CDM_Cat_Lighting>光照</CDM_Cat_Lighting>
+  <CDM_Cat_Sound>音效</CDM_Cat_Sound>
+</LanguageData>

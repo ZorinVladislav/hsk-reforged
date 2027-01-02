@@ -431,3 +431,46 @@ mods:
     asset: 3816961380_storagehud.zip
     sha256: 9cf65b4cd3a9421e7986b72ce48068b7e73e53e2e6ef6cf6c66d4d9060c6b357
     requires: [brrainz.harmony]
+  - method: manual
+    activation: required
+    packageId: spincrus.dinosauria
+    path: Mods/[custom] Dinosauria
+    asset: workshop-6a173c0c4c1e.zip
+    sha256: 86b9d53626c6a4215f6801246fd5c8ae95f4de38838f0192b309595a43bd5b4b
+  - method: manual
+    activation: required
+    packageId: fuu.bloodanimations
+    path: Mods/[custom] Blood Animations
+    asset: workshop-e80c9696bb8f.zip
+    sha256: e5f2d8a7a180804335eecbff708d0707d842a11429fe7933000aad6ce393fd7c
+    requires: [brrainz.harmony]
+    license: MIT
+  - method: manual
+    activation: required
+    packageId: ch4acko3.vehiclephysics
+    path: Mods/[custom] Vehicle Physics
+    asset: workshop-9d3437b8c0dc.zip
+    sha256: cd200a447e88b2abc9348372594d22505ef2d0494dc210a31e30ca8ce60814c7
+    requires: [brrainz.harmony, smashphil.vehicleframework]
+    license: MIT
+  - method: manual
+    activation: required
+    packageId: local.moredoorvariants
+    path: Mods/[custom] More Door Variants
+    asset: workshop-a23db50ce7fd.zip
+    sha256: d2c6ffef764b9646c2196b01025ba3b314554bc70060fe941419c029ec331396
+    requires: [brrainz.harmony]
+  - method: manual
+    activation: required
+    packageId: metinuas.cleandevmenu
+    path: Mods/[custom] Clean Dev Menu
+    asset: workshop-8643c8bebbc7.zip
+    sha256: 2a85c75ab13faa533874474b7a67b410aa960e168017d137bf82894235aeec39
+    requires: [brrainz.harmony]
+  - method: manual
+    activation: required
+    packageId: costel.stylishdialogs
+    path: Mods/[custom] Stylish Dialogs
+    asset: workshop-e806eeb71eb9.zip
+    sha256: dfb0aad04761ae579217f5fcd39c9ab8e0b762fe4e90c676cf68aea3de97e5e8
+    requires: [brrainz.harmony]

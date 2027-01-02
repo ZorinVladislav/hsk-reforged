@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="MDV_SpaceshipBulwarkDoorBase"]/building/soundDoorOpenPowered</xpath>
+        <value><soundDoorOpenPowered IsNull="True"/></value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="MDV_SpaceshipBulwarkDoorBase"]/building/soundDoorClosePowered</xpath>
+        <value><soundDoorClosePowered IsNull="True"/></value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="MDV_SpaceshipBulwarkDoorBase"]/building/soundDoorOpenManual</xpath>
+        <value><soundDoorOpenManual IsNull="True"/></value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="MDV_SpaceshipBulwarkDoorBase"]/building/soundDoorCloseManual</xpath>
+        <value><soundDoorCloseManual IsNull="True"/></value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="MDV_SpaceshipBulwarkDoorBase"]/building/soundDoorCloseEnd</xpath>
+        <value><soundDoorCloseEnd IsNull="True"/></value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

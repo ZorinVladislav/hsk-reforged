@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignationDef>
+    <defName>MDV_DoorRepair</defName>
+    <texturePath>Designations/Repair.Icon</texturePath>
+    <targetType>Thing</targetType>
+    <removeIfBuildingDespawned>true</removeIfBuildingDespawned>
+  </DesignationDef>
+  <WorkGiverDef>
+    <defName>MDV_RepairDoor</defName>
+    <label>inspect broken bulkhead doors</label>
+    <giverClass>MoreDoorVariants.WorkGiver_RepairDoor</giverClass>
+    <workType>Construction</workType>
+    <priorityInType>45</priorityInType>
+    <verb>inspect</verb><gerund>inspecting</gerund>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>MDV_RepairDoor</defName>
+    <driverClass>MoreDoorVariants.JobDriver_RepairDoor</driverClass>
+    <reportString>inspecting TargetA.</reportString>
+  </JobDef>
+</Defs>

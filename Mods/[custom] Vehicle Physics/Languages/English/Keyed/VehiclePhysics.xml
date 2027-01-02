@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VehiclePhysics_Smoke>Smoke and particles</VehiclePhysics_Smoke>
+  <VehiclePhysics_Pause>Pause smoke and effects (Alt+Shift+V)</VehiclePhysics_Pause>
+  <VehiclePhysics_Sound>Spatial audio</VehiclePhysics_Sound>
+  <VehiclePhysics_BulletSoundsNotice>The built-in spatial audio has been removed. For better sound, try the community mod &lt;color=#80CFFF&gt;[Bullet Sounds]&lt;/color&gt;.</VehiclePhysics_BulletSoundsNotice>
+  <VehiclePhysics_Ricochet>Ricochet sparks</VehiclePhysics_Ricochet>
+  <VehiclePhysics_RicochetHint>Show sparks and smoke on metal impacts.</VehiclePhysics_RicochetHint>
+  <VehiclePhysics_Impact>Impact particles and smoke</VehiclePhysics_Impact>
+  <VehiclePhysics_ImpactHint>Debris varies by surface. Wind carries the dust.</VehiclePhysics_ImpactHint>
+  <VehiclePhysics_Blast>Shock waves and smoke</VehiclePhysics_Blast>
+  <VehiclePhysics_BlastHint>Show flashes, debris and drifting smoke from explosions.</VehiclePhysics_BlastHint>
+  <VehiclePhysics_PhysicsTab>Driving</VehiclePhysics_PhysicsTab>
+  <VehiclePhysics_ControlsTab>Turrets &amp; controls</VehiclePhysics_ControlsTab>
+  <VehiclePhysics_VehiclesTab>Vehicles</VehiclePhysics_VehiclesTab>
+  <VehiclePhysics_Model>Vehicle</VehiclePhysics_Model>
+  <VehiclePhysics_DriveType>Drive type</VehiclePhysics_DriveType>
+  <VehiclePhysics_Hull>Hull rendering</VehiclePhysics_Hull>
+  <VehiclePhysics_FindModel>Vehicle or mod</VehiclePhysics_FindModel>
+  <VehiclePhysics_ModifiedOnly>Modified only</VehiclePhysics_ModifiedOnly>
+  <VehiclePhysics_Inherit>Inherit from group</VehiclePhysics_Inherit>
+  <VehiclePhysics_Inherited>Inherited</VehiclePhysics_Inherited>
+  <VehiclePhysics_AutoDrive>Auto-detect</VehiclePhysics_AutoDrive>
+  <VehiclePhysics_Wheeled>Wheeled</VehiclePhysics_Wheeled>
+  <VehiclePhysics_Tracked>Tracked</VehiclePhysics_Tracked>
+  <VehiclePhysics_DisablePhysics>Disable physics</VehiclePhysics_DisablePhysics>
+  <VehiclePhysics_WheelsGroup>Wheeled</VehiclePhysics_WheelsGroup>
+  <VehiclePhysics_TracksGroup>Tracked</VehiclePhysics_TracksGroup>
+  <VehiclePhysics_SmokeTab>Effects</VehiclePhysics_SmokeTab>
+  <VehiclePhysics_Driving>Driving physics</VehiclePhysics_Driving>
+  <VehiclePhysics_Inertia>Vehicle inertia and continuous movement</VehiclePhysics_Inertia>
+  <VehiclePhysics_InertiaHint>Simulate acceleration, braking, suspension and turning inertia.</VehiclePhysics_InertiaHint>
+  <VehiclePhysics_Drift>Handbrake drift on arrival (experimental)</VehiclePhysics_Drift>
+  <VehiclePhysics_DriftHint>Slide into the final turn. When off, vehicles follow a gentle curve or turn in place on arrival.</VehiclePhysics_DriftHint>
+  <VehiclePhysics_Suspension>Suspension pitch and recoil</VehiclePhysics_Suspension>
+  <VehiclePhysics_SuspensionHint>Vehicle weight and caliber affect recoil, suspension bounce and dust.</VehiclePhysics_SuspensionHint>
+  <VehiclePhysics_TerrainEffects>Terrain effects</VehiclePhysics_TerrainEffects>
+  <VehiclePhysics_TerrainEffectsHint>Turn off terrain speed and grip changes and prevent vehicles from crushing plants and items on the ground. Unit and building collisions use their own settings.</VehiclePhysics_TerrainEffectsHint>
+  <VehiclePhysics_Grip>Terrain grip for wheels and tracks</VehiclePhysics_Grip>
+  <VehiclePhysics_GripHint>Sand, mud, snow, ice, water and rain affect slipping, resistance and top speed.</VehiclePhysics_GripHint>
+  <VehiclePhysics_GroundFriction>Ground friction multiplier</VehiclePhysics_GroundFriction>
+  <VehiclePhysics_ImpactTab>Collisions</VehiclePhysics_ImpactTab>
+  <VehiclePhysics_Normal>Normal</VehiclePhysics_Normal>
+  <VehiclePhysics_Ramming>Ramming (incl. full speed)</VehiclePhysics_Ramming>
+  <VehiclePhysics_FriendlyPawn>Friendly units</VehiclePhysics_FriendlyPawn>
+  <VehiclePhysics_HostilePawn>Hostile units</VehiclePhysics_HostilePawn>
+  <VehiclePhysics_NeutralPawn>Neutral units</VehiclePhysics_NeutralPawn>
+  <VehiclePhysics_FriendlyBuilding>Friendly buildings</VehiclePhysics_FriendlyBuilding>
+  <VehiclePhysics_OtherBuilding>Other buildings</VehiclePhysics_OtherBuilding>
+  <VehiclePhysics_AllowedItem>Allowed items</VehiclePhysics_AllowedItem>
+  <VehiclePhysics_ForbiddenItem>Forbidden items</VehiclePhysics_ForbiddenItem>
+  <VehiclePhysics_HullDamage>Vehicle damage</VehiclePhysics_HullDamage>
+  <VehiclePhysics_Collisions>Collisions and runovers</VehiclePhysics_Collisions>
+  <VehiclePhysics_Crew>Crew injuries in collisions</VehiclePhysics_Crew>
+  <VehiclePhysics_Roof>Protection from collapsing roofs</VehiclePhysics_Roof>
+  <VehiclePhysics_RoofHint>Armored roofs soften falling debris and help prevent vehicles from getting stuck.</VehiclePhysics_RoofHint>
+  <VehiclePhysics_Plants>Run over plants and collide with trees</VehiclePhysics_Plants>
+  <VehiclePhysics_PlantsHint>Wheels and tracks flatten plants. Large trees may break or stop the vehicle depending on weight and speed.</VehiclePhysics_PlantsHint>
+  <VehiclePhysics_Runover>Knockdowns and runovers</VehiclePhysics_Runover>
+  <VehiclePhysics_RunoverHint>Impacts can knock pawns down. Small pawns and low items may fit between the wheels or tracks.</VehiclePhysics_RunoverHint>
+  <VehiclePhysics_Stabilization>Turret stabilization</VehiclePhysics_Stabilization>
+  <VehiclePhysics_Stabilize>Enable two-axis stabilization</VehiclePhysics_Stabilize>
+  <VehiclePhysics_StabilizeHint>The turret keeps its heading as the hull moves, within its rotation speed limit.</VehiclePhysics_StabilizeHint>
+  <VehiclePhysics_Center>Recenter idle turrets while moving</VehiclePhysics_Center>
+  <VehiclePhysics_CenterHint>After aiming stops, the turret gradually turns forward while driving. It stays put when parked.</VehiclePhysics_CenterHint>
+  <VehiclePhysics_ClearOnly>Only if no hostiles are in range</VehiclePhysics_ClearOnly>
+  <VehiclePhysics_Delay>Recenter delay: {0} s</VehiclePhysics_Delay>
+  <VehiclePhysics_Hold>Hold after firing: {0} ticks</VehiclePhysics_Hold>
+  <VehiclePhysics_AimLines>Show additional aim indicators</VehiclePhysics_AimLines>
+  <VehiclePhysics_AimHint>Show dashed lines while aiming or when a target leaves the firing arc. The original range guides remain visible.</VehiclePhysics_AimHint>
+  <VehiclePhysics_Hardcore>Hardcore mode</VehiclePhysics_Hardcore>
+  <VehiclePhysics_HardcoreHint>Enables driving physics, runovers, armor and crew effects. Sets enemy runover damage and collision damage to the hull and crew to 100% in both modes. You can adjust each setting. Turning this off restores only values that still match the preset.</VehiclePhysics_HardcoreHint>
+  <VehiclePhysics_CrewEffects>Disable controls when crew are incapacitated</VehiclePhysics_CrewEffects>
+  <VehiclePhysics_CrewEffectsHint>Driving or a weapon stops working if too few operators remain fit. Downed, stunned or blind crew cannot operate their stations. Recovery or a replacement restores control.</VehiclePhysics_CrewEffectsHint>
+  <VehiclePhysics_CrewUnavailable>Unavailable stations: {0}</VehiclePhysics_CrewUnavailable>
+  <VehiclePhysics_SpallHint>Fragments use the impact height. Protection depends on the body part hit and the armor covering it.</VehiclePhysics_SpallHint>
+  <VehiclePhysics_ArmorTab>Armor</VehiclePhysics_ArmorTab>
+  <VehiclePhysics_ArmorCrew>Crew hits</VehiclePhysics_ArmorCrew>
+  <VehiclePhysics_CrewLayout>Seat-specific crew hits</VehiclePhysics_CrewLayout>
+  <VehiclePhysics_CrewLayoutHint>Hits affect the occupant of the struck seat. Seats are assigned automatically if the vehicle has no layout. Shared zones without distinct seats use the original hit rules.</VehiclePhysics_CrewLayoutHint>
+  <VehiclePhysics_CrewEfficiency>Injuries affect crew efficiency</VehiclePhysics_CrewEfficiency>
+  <VehiclePhysics_CrewEfficiencyHint>Poor sight or manipulation slows acceleration and aiming. Reloading depends on manipulation alone. The fittest available crew operate each station.</VehiclePhysics_CrewEfficiencyHint>
+  <VehiclePhysics_Armor>Hull armor</VehiclePhysics_Armor>
+  <VehiclePhysics_EffectiveArmor>Angle-dependent effective armor</VehiclePhysics_EffectiveArmor>
+  <VehiclePhysics_EffectiveArmorHint>Oblique hits travel through more armor. A square hit uses the plate’s nominal thickness.</VehiclePhysics_EffectiveArmorHint>
+  <VehiclePhysics_ArmorRicochet>Ricochets continue in flight</VehiclePhysics_ArmorRicochet>
+  <VehiclePhysics_ArmorNormalization>Shell normalization</VehiclePhysics_ArmorNormalization>
+  <VehiclePhysics_ArmorOvermatch>Caliber overmatch</VehiclePhysics_ArmorOvermatch>
+  <VehiclePhysics_ArmorScreens>Tracks and spaced armor</VehiclePhysics_ArmorScreens>
+  <VehiclePhysics_ArmorSpall>Internal spalling after penetration</VehiclePhysics_ArmorSpall>
+  <VehiclePhysics_Steering>Steering and shortcuts</VehiclePhysics_Steering>
+  <VehiclePhysics_MultiplayerTab>Multiplayer</VehiclePhysics_MultiplayerTab>
+  <VehiclePhysics_LocalDriving>Local driving</VehiclePhysics_LocalDriving>
+  <VehiclePhysics_Prediction>Predict vehicle movement</VehiclePhysics_Prediction>
+  <VehiclePhysics_PredictionHint>Preview acceleration, steering and braking before the server responds. Lower the limit if your vehicle often snaps back.</VehiclePhysics_PredictionHint>
+  <VehiclePhysics_LeadLimit>Prediction limit  {0} ticks</VehiclePhysics_LeadLimit>
+  <VehiclePhysics_ConnectionLoss>Lost driver input</VehiclePhysics_ConnectionLoss>
+  <VehiclePhysics_BrakeAfter>Brake after  {0} ticks ({1} s at normal speed)</VehiclePhysics_BrakeAfter>
+  <VehiclePhysics_ReleaseAfter>Release control after  {0} ticks ({1} s at normal speed)</VehiclePhysics_ReleaseAfter>
+  <VehiclePhysics_LocalReset>Reset local driving settings</VehiclePhysics_LocalReset>
+  <VehiclePhysics_MultiplayerReset>Reset multiplayer settings</VehiclePhysics_MultiplayerReset>
+  <VehiclePhysics_SessionSettings>Multiplayer uses the host’s vehicle settings at the start of the session.</VehiclePhysics_SessionSettings>
+  <VehiclePhysics_DraftOnExit>Always draft when manually disembarking</VehiclePhysics_DraftOnExit>
+  <VehiclePhysics_Facing>Keep heading when stopped</VehiclePhysics_Facing>
+  <VehiclePhysics_FacingHint>Do not snap to a fixed sprite direction on arrival.</VehiclePhysics_FacingHint>
+  <VehiclePhysics_Swap>Swap Shift and Ctrl</VehiclePhysics_Swap>
+  <VehiclePhysics_SwapHint>By default Ctrl allows collisions and Shift queues waypoints. Swap these bindings without changing Alt for full speed.</VehiclePhysics_SwapHint>
+  <VehiclePhysics_TurnRate>Turn speed: {0}°/s</VehiclePhysics_TurnRate>
+  <VehiclePhysics_Backup>Missing directions</VehiclePhysics_Backup>
+  <VehiclePhysics_Seam>Sprite switching tolerance: {0}°</VehiclePhysics_Seam>
+  <VehiclePhysics_Effects>Vehicle effects</VehiclePhysics_Effects>
+  <VehiclePhysics_Dust>Dust and exhaust</VehiclePhysics_Dust>
+  <VehiclePhysics_DustHint>Movement, terrain and wind affect dust, sparks and heat haze.</VehiclePhysics_DustHint>
+  <VehiclePhysics_Flash>High-resolution muzzle flashes</VehiclePhysics_Flash>
+  <VehiclePhysics_FlashHint>Light up the area around the muzzle when firing.</VehiclePhysics_FlashHint>
+  <VehiclePhysics_Shadows>Real-time vehicle shadows</VehiclePhysics_Shadows>
+  <VehiclePhysics_Fixed>Fixed (vanilla)</VehiclePhysics_Fixed>
+  <VehiclePhysics_TopDown>Top-down 360°</VehiclePhysics_TopDown>
+  <VehiclePhysics_Nearest>Nearest sprite with rotation</VehiclePhysics_Nearest>
+  <VehiclePhysics_Directional>Directional sprites</VehiclePhysics_Directional>
+  <VehiclePhysics_Affine>Simulated 3D sides</VehiclePhysics_Affine>
+  <VehiclePhysics_AreaCount>Area targets: {0}</VehiclePhysics_AreaCount>
+  <VehiclePhysics_AreaHint>Shift + drag to queue area targets</VehiclePhysics_AreaHint>
+  <VehiclePhysics_Collision>Allow collisions</VehiclePhysics_Collision>
+  <VehiclePhysics_CollisionHint>Next order only. Drive through low obstacles and collide with buildings or rocks. {0} + right-click for one order. {1} + right-click adds a waypoint.</VehiclePhysics_CollisionHint>
+  <VehiclePhysics_DirectDriving>Direct driving</VehiclePhysics_DirectDriving>
+  <VehiclePhysics_DriverOccupied>Already driven by {0}.</VehiclePhysics_DriverOccupied>
+  <VehiclePhysics_DriveFailed>Could not take control. Try again.</VehiclePhysics_DriveFailed>
+  <VehiclePhysics_DirectDrivingHint>{0}/{1} to drive forward or reverse, {2}/{3} to steer, {4} to brake. {5} exits. Tracked vehicles can turn in place.</VehiclePhysics_DirectDrivingHint>
+  <VehiclePhysics_SpeedLimit>Speed limit</VehiclePhysics_SpeedLimit>
+  <VehiclePhysics_SpeedLimitHint>Drag to set a percentage of the top speed in each direction.</VehiclePhysics_SpeedLimitHint>
+  <VehiclePhysics_DefaultSpeed>Global default speed</VehiclePhysics_DefaultSpeed>
+  <VehiclePhysics_ResetSpeed>Use global default speed</VehiclePhysics_ResetSpeed>
+  <VehiclePhysics_IgnoreSpeedZones>Suspend speed zones when enemies are present</VehiclePhysics_IgnoreSpeedZones>
+  <VehiclePhysics_IgnoreSpeedZonesHint>Active threats on this map suspend zone limits. Each vehicle keeps its own speed setting or the global default.</VehiclePhysics_IgnoreSpeedZonesHint>
+  <VehiclePhysics_SpeedZone>Speed zone</VehiclePhysics_SpeedZone>
+  <VehiclePhysics_SpeedZoneHint>Choose a percentage of top speed and drag to paint. The lower limit applies when the center of a vehicle enters the zone.</VehiclePhysics_SpeedZoneHint>
+  <VehiclePhysics_ClearSpeedZone>Erase speed zone</VehiclePhysics_ClearSpeedZone>
+  <VehiclePhysics_Full>Full speed</VehiclePhysics_Full>
+  <VehiclePhysics_FullHint>Next order only. Pass the destination at full speed and coast to a stop. Includes collisions. Alt + right-click for one order.</VehiclePhysics_FullHint>
+  <VehiclePhysics_Reverse>Reverse</VehiclePhysics_Reverse>
+  <VehiclePhysics_ReverseHint>Drive backwards to keep facing forward. Choosing a point behind the vehicle can also trigger reverse.</VehiclePhysics_ReverseHint>
+  <VehiclePhysics_ClearQueue>Clear target queue</VehiclePhysics_ClearQueue>
+  <VehiclePhysics_ClearHint>Remove all queued area targets for this vehicle.</VehiclePhysics_ClearHint>
+  <VehiclePhysics_BothSuffix>(collisions + full speed)</VehiclePhysics_BothSuffix>
+  <VehiclePhysics_ColSuffix>(collisions)</VehiclePhysics_ColSuffix>
+  <VehiclePhysics_SpeedSuffix>(full speed)</VehiclePhysics_SpeedSuffix>
+  <VehiclePhysics_QueueSuffix>[queue]</VehiclePhysics_QueueSuffix>
+  <VehiclePhysics_Stuck>{0} stalled in deep water and needs help getting out.</VehiclePhysics_Stuck>
+  <VehiclePhysics_Water>Water</VehiclePhysics_Water>
+  <VehiclePhysics_Ice>Ice</VehiclePhysics_Ice>
+  <VehiclePhysics_Snow>Snow</VehiclePhysics_Snow>
+  <VehiclePhysics_Mud>Mud</VehiclePhysics_Mud>
+  <VehiclePhysics_Sand>Sand</VehiclePhysics_Sand>
+  <VehiclePhysics_Rough>Rough terrain</VehiclePhysics_Rough>
+  <VehiclePhysics_Slow>({0} – reduced speed)</VehiclePhysics_Slow>
+  <VehiclePhysics_Bogged>Stalled in water</VehiclePhysics_Bogged>
+  <VehiclePhysics_Off>Off</VehiclePhysics_Off>
+  <VehiclePhysics_Standby>Standby</VehiclePhysics_Standby>
+  <VehiclePhysics_Push>Pushing</VehiclePhysics_Push>
+  <VehiclePhysics_Idle>Idling</VehiclePhysics_Idle>
+  <VehiclePhysics_Power>Full power</VehiclePhysics_Power>
+  <VehiclePhysics_Accelerating>Accelerating</VehiclePhysics_Accelerating>
+  <VehiclePhysics_Cruise>Cruising</VehiclePhysics_Cruise>
+  <VehiclePhysics_Fuel>Fuel ×{0}</VehiclePhysics_Fuel>
+  <VehiclePhysics_Overload>(load penalty)</VehiclePhysics_Overload>
+  <VehiclePhysics_Status>Engine {0}% ({1}){2} · Speed {3}/{4} c/s · Cargo {5}/{6} kg{7}</VehiclePhysics_Status>
+  <VehiclePhysics_Tracks>Tracks</VehiclePhysics_Tracks>
+  <VehiclePhysics_Wheels>Wheels</VehiclePhysics_Wheels>
+  <VehiclePhysics_Left>(pulls left)</VehiclePhysics_Left>
+  <VehiclePhysics_Right>(pulls right)</VehiclePhysics_Right>
+  <VehiclePhysics_Drive>Transmission {0}%</VehiclePhysics_Drive>
+  <VehiclePhysics_Springs>Suspension {0}%</VehiclePhysics_Springs>
+  <VehiclePhysics_Condition>Engine health {0}%{1}{2} · {3} L {4}% / R {5}%{6}</VehiclePhysics_Condition>
+</LanguageData>

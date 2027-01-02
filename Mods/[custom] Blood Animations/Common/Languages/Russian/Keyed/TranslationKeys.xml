@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BloodAnimations_Title>Анимации крови</BloodAnimations_Title>
+  <BloodAnimations_Warning>*Высокие значения могут снизить производительность</BloodAnimations_Warning>
+  <BloodAnimations_BloodMultiplier>Количество частиц крови (разлетающиеся частицы при прямом попадании по пешкам)</BloodAnimations_BloodMultiplier>
+  <BloodAnimations_DebrisMultiplier>Количество частиц обломков (разлетающиеся частицы при прямом попадании по постройкам)</BloodAnimations_DebrisMultiplier>
+  <BloodAnimations_BleedRate>Количество частиц кровотечения (анимация кровотечения зависит от скорости потери крови пешкой)</BloodAnimations_BleedRate>
+  <BloodAnimations_BloodTime>Время до исчезновения частиц</BloodAnimations_BloodTime>
+  <BloodAnimations_FilthMultiplier>Оставляемые частицами загрязнения (процент частиц, оставляющих кровь или обломки, которые колонистам придётся убирать)</BloodAnimations_FilthMultiplier>
+  <BloodAnimations_BulletCasingToggle>Включить гильзы (анимация выброса гильз при стрельбе)</BloodAnimations_BulletCasingToggle>
+  <BloodAnimations_BulletCasingFilthToggle>Включить гильзы на земле (вероятность того, что после стрельбы останутся гильзы, которые колонистам придётся убирать)</BloodAnimations_BulletCasingFilthToggle>
+  <BloodAnimations_GroundImpactToggle>Включить частицы от попаданий в землю (при попадании пуль в землю разлетаются комья грязи)</BloodAnimations_GroundImpactToggle>
+  <BloodAnimations_ResetAll>Сбросить всё</BloodAnimations_ResetAll>
+</LanguageData>

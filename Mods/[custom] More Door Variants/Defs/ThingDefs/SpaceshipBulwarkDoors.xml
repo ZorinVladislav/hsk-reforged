@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="MDV_SpaceshipBulwarkDoorBase" ParentName="DoorBase" Abstract="True">
+    <label>Spaceship Bulwark Door</label>
+    <designatorDropdown>MDV_SpaceshipBulwarkDoors</designatorDropdown>
+    <description>A reinforced spaceship door.</description>
+    <thingClass>MoreDoorVariants.Building_SpaceshipBulwarkDoor</thingClass>
+    <rotatable>true</rotatable>
+    <stuffCategories Inherit="False" />
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <statBases>
+      <Beauty>0</Beauty>
+      <Flammability>0</Flammability>
+      <WorkToBuild>6600</WorkToBuild>
+      <DoorOpenSpeed>1</DoorOpenSpeed>
+    </statBases>
+    <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>MDV_ProtectiveDoors</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>75</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <placeWorkers>
+      <li>MoreDoorVariants.PlaceWorker_SpaceshipDoor</li>
+    </placeWorkers>
+    <building>
+      <poweredDoorOpenSpeedFactor>4</poweredDoorOpenSpeedFactor>
+      <unpoweredDoorOpenSpeedFactor>2</unpoweredDoorOpenSpeedFactor>
+      <unpoweredDoorCloseSpeedFactor>2</unpoweredDoorCloseSpeedFactor>
+      <isSupportDoor>true</isSupportDoor>
+      <isAirtight>true</isAirtight>
+      <blueprintClass>Blueprint_Build</blueprintClass>
+      <soundDoorOpenPowered IsNull="True" />
+      <soundDoorClosePowered IsNull="True" />
+      <soundDoorOpenManual IsNull="True" />
+      <soundDoorCloseManual IsNull="True" />
+      <soundDoorCloseEnd IsNull="True" />
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="MDV_SpaceshipBulwarkDoorBase">
+    <defName>MDV_SpaceshipBulwarkDoorA</defName>
+    <size>(1,1)</size>
+    <uiOrder>2040</uiOrder>
+    <label>Spaceship Bulwark Door</label>
+    <description>A small spaceship bulwark door with powerful protective features. Designed to allow passage only to authorized creatures.</description>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <MarketValue>520</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>250</Steel>
+      <Plasteel>30</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <RB_BallisticGlass MayRequire="ReBuild.COTR.DoorsAndCorners">1</RB_BallisticGlass>
+    </costList>
+    <graphicData>
+      <texPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.A_Mover</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2.6666667,2.6666667)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.A_MenuIcon</uiIconPath>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.A_MenuIcon</texPath>
+        <graphicClass>MoreDoorVariants.Graphic_SpaceshipDoorPreview</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(2.3,2.3)</drawSize>
+        <drawRotated>false</drawRotated>
+        <drawOffset>(0,0,0.2)</drawOffset>
+        <drawOffsetEast>(0,0,0.3)</drawOffsetEast>
+        <drawOffsetWest>(0,0,0.3)</drawOffsetWest>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="MDV_SpaceshipBulwarkDoorBase">
+    <defName>MDV_SpaceshipBulwarkDoorB</defName>
+    <size>(2,1)</size>
+    <uiOrder>2041</uiOrder>
+    <label>Spaceship Bulwark Door</label>
+    <description>A medium-sized spaceship bulwark door with powerful protective features. Designed to allow passage only to authorized creatures.</description>
+    <statBases>
+      <MaxHitPoints>950</MaxHitPoints>
+      <MarketValue>660</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>300</Steel>
+      <Plasteel>45</Plasteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <RB_BallisticGlass MayRequire="ReBuild.COTR.DoorsAndCorners">3</RB_BallisticGlass>
+    </costList>
+    <graphicData>
+      <texPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.B_Mover</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(4,2.6666667)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.B_MenuIcon</uiIconPath>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.B_MenuIcon</texPath>
+        <graphicClass>MoreDoorVariants.Graphic_SpaceshipDoorPreview</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(3.5,3.5)</drawSize>
+        <drawRotated>false</drawRotated>
+        <drawOffset>(0,0,0.2)</drawOffset>
+        <drawOffsetEast>(0,0,0.5)</drawOffsetEast>
+        <drawOffsetWest>(0,0,0.5)</drawOffsetWest>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+  <ThingDef ParentName="MDV_SpaceshipBulwarkDoorBase">
+    <defName>MDV_SpaceshipBulwarkDoorC</defName>
+    <size>(3,1)</size>
+    <uiOrder>2042</uiOrder>
+    <label>Spaceship Bulwark Door</label>
+    <description>A large spaceship bulwark door with powerful protective features. Designed to allow passage only to authorized creatures.</description>
+    <statBases>
+      <MaxHitPoints>1100</MaxHitPoints>
+      <MarketValue>800</MarketValue>
+    </statBases>
+    <costList>
+      <Steel>350</Steel>
+      <Plasteel>60</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <RB_BallisticGlass MayRequire="ReBuild.COTR.DoorsAndCorners">5</RB_BallisticGlass>
+    </costList>
+    <graphicData>
+      <texPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.C_Mover</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(5.3333333,2.6666667)</drawSize>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.C_MenuIcon</uiIconPath>
+    <building>
+      <blueprintGraphicData>
+        <texPath>Things/Building/SpaceshipBulwarkDoor/BulwarkDoor.C_MenuIcon</texPath>
+        <graphicClass>MoreDoorVariants.Graphic_SpaceshipDoorPreview</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(4.35,4.35)</drawSize>
+        <drawRotated>false</drawRotated>
+        <drawOffset>(0,0,0.2)</drawOffset>
+        <drawOffsetEast>(0,0,0.7)</drawOffsetEast>
+        <drawOffsetWest>(0,0,0.7)</drawOffsetWest>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

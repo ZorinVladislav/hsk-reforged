@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_DoorRepair>Door inspection</MDV_DoorRepair>
+  <MDV_RepairQueued>Door inspection has already been designated.</MDV_RepairQueued>
+  <MDV_SecurityDoorEffect>Security door</MDV_SecurityDoorEffect>
+  <MDV_CurtainMaterialValueAdjustment>Material value difference</MDV_CurtainMaterialValueAdjustment>
+  <MDV_CurtainFixedMaterialStat>Fixed value regardless of material</MDV_CurtainFixedMaterialStat>
+  <MDV_FleshmassRegrowthRemaining>Time until regrowth: {0}</MDV_FleshmassRegrowthRemaining>
+  <MDV_EnableVacuumBarriers>Enable spaceship bulwark door vac barriers</MDV_EnableVacuumBarriers>
+  <MDV_MaterialValueDifference>Material and work value difference</MDV_MaterialValueDifference>
+  <MDV_EnableAccessPermissions>Enable spaceship bulwark door access permissions</MDV_EnableAccessPermissions>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_DoorAccess>Access permissions</MDV_DoorAccess>
+  <MDV_AllowVisitors>Allow visitors</MDV_AllowVisitors>
+  <MDV_AllowPrisoners>Allow prisoners</MDV_AllowPrisoners>
+  <MDV_AllowSlaves>Allow slaves</MDV_AllowSlaves>
+  <MDV_AllowAnimals>Allow animals</MDV_AllowAnimals>
+  <MDV_AllowMechanoids>Allow mechanoids</MDV_AllowMechanoids>
+  <MDV_RequiresSideWalls>Requires walls on both sides.</MDV_RequiresSideWalls>
+  <MDV_AccessColonists>Colonists</MDV_AccessColonists>
+</LanguageData>

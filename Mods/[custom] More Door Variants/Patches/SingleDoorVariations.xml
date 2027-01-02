@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Vanilla Textures Expanded - Variations</li></mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="MDV_SingleDoor"]/comps</xpath>
+      <value>
+        <li Class="VEF.Buildings.CompProperties_RandomBuildingGraphic">
+          <randomGraphics>
+            <li>Things/Building/SingleDoor/SingleDoor.A_south</li>
+            <li>Things/Building/SingleDoor/SingleDoor.B_south</li>
+            <li>Things/Building/SingleDoor/SingleDoor.C_south</li>
+            <li>Things/Building/SingleDoor/SingleDoor.D_south</li>
+            <li>Things/Building/SingleDoor/SingleDoor.E_south</li>
+          </randomGraphics>
+          <optionalNames><li>A</li><li>B</li><li>C</li><li>D</li><li>E</li></optionalNames>
+          <startAsRandom>false</startAsRandom>
+          <onlyApplyToThisDef>MDV_SingleDoor</onlyApplyToThisDef>
+        </li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

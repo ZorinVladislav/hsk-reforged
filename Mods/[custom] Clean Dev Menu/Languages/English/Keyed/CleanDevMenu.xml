@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_ModName>Clean Dev Menu</CDM_ModName>
+
+  <CDM_TabActions>Actions</CDM_TabActions>
+  <CDM_TabSettings>Settings</CDM_TabSettings>
+  <CDM_TabOutput>Output</CDM_TabOutput>
+
+  <CDM_SearchPlaceholder>Search commands, mods...</CDM_SearchPlaceholder>
+  <CDM_Inspector>Details</CDM_Inspector>
+  <CDM_VanillaView>Vanilla</CDM_VanillaView>
+
+  <CDM_AllCommands>All commands</CDM_AllCommands>
+  <CDM_Favorites>Favorites</CDM_Favorites>
+  <CDM_Categories>CATEGORIES</CDM_Categories>
+  <CDM_Mods>MODS</CDM_Mods>
+
+  <CDM_QuickGodMode>God mode</CDM_QuickGodMode>
+  <CDM_QuickFastResearch>Fast research</CDM_QuickFastResearch>
+  <CDM_QuickPause>Pause</CDM_QuickPause>
+
+  <CDM_FilterAll>All</CDM_FilterAll>
+  <CDM_FilterBase>Core</CDM_FilterBase>
+  <CDM_FilterMod>Mods</CDM_FilterMod>
+  <CDM_FilterSafe>No dangerous</CDM_FilterSafe>
+  <CDM_CommandsCount>Commands: {0}</CDM_CommandsCount>
+
+  <CDM_NoResults>No matching commands</CDM_NoResults>
+  <CDM_Back>Back</CDM_Back>
+  <CDM_FilterList>Filter list...</CDM_FilterList>
+  <CDM_MinifiedSuffix> (minified)</CDM_MinifiedSuffix>
+
+  <CDM_RightTabCommand>Command</CDM_RightTabCommand>
+  <CDM_RightTabHistory>History ({0})</CDM_RightTabHistory>
+  <CDM_HistoryEmpty>History is empty</CDM_HistoryEmpty>
+  <CDM_CategoryLabel>Category: {0}</CDM_CategoryLabel>
+  <CDM_TypeLabel>Type: {0}</CDM_TypeLabel>
+  <CDM_TypeTool>Map tool</CDM_TypeTool>
+  <CDM_TypeWorldTool>World tool</CDM_TypeWorldTool>
+  <CDM_TypeMenu>Submenu</CDM_TypeMenu>
+  <CDM_TypeInstant>Instant</CDM_TypeInstant>
+  <CDM_DangerNotice>Destructive action - verify target before running</CDM_DangerNotice>
+
+  <CDM_Run>Run</CDM_Run>
+  <CDM_RunNamed>Run: {0}</CDM_RunNamed>
+  <CDM_Enable>Enable</CDM_Enable>
+  <CDM_Disable>Disable</CDM_Disable>
+  <CDM_On>On</CDM_On>
+  <CDM_Off>Off</CDM_Off>
+  <CDM_HistoryBtn>History ({0})</CDM_HistoryBtn>
+
+  <CDM_Theme_Vanilla>RimWorld Native</CDM_Theme_Vanilla>
+  <CDM_Theme_Sage>Sage</CDM_Theme_Sage>
+  <CDM_Theme_Cyan>Cyan</CDM_Theme_Cyan>
+  <CDM_Theme_Gold>Gold</CDM_Theme_Gold>
+  <CDM_Theme_Violet>Violet</CDM_Theme_Violet>
+  <CDM_Theme_Crimson>Crimson</CDM_Theme_Crimson>
+
+  <CDM_Set_ReplaceVanilla>Replace vanilla debug menu</CDM_Set_ReplaceVanilla>
+  <CDM_Set_OpenInspectorDefault>Open inspector panel by default</CDM_Set_OpenInspectorDefault>
+  <CDM_Set_CloseAfterRun>Close menu after running instant action</CDM_Set_CloseAfterRun>
+  <CDM_Set_CleanLabels>Strip "T:" prefix and trailing "..." from command names</CDM_Set_CleanLabels>
+  <CDM_Set_HighlightDanger>Mark destructive actions with a red icon</CDM_Set_HighlightDanger>
+  <CDM_Set_CustomTopToolbar>Use compact top developer toolbar</CDM_Set_CustomTopToolbar>
+  <CDM_Bar_Menu>Menu</CDM_Bar_Menu>
+  <CDM_Tip_Menu>Open Clean Dev Menu</CDM_Tip_Menu>
+  <CDM_Tip_Log>Error log</CDM_Tip_Log>
+  <CDM_Tip_CellInspect>Inspect cell</CDM_Tip_CellInspect>
+  <CDM_Tip_QuickBar>Quick bar</CDM_Tip_QuickBar>
+  <CDM_Tip_GodMode>God mode</CDM_Tip_GodMode>
+  <CDM_Tip_CollapseBar>Collapse toolbar</CDM_Tip_CollapseBar>
+  <CDM_Tip_ExpandBar>Expand developer toolbar</CDM_Tip_ExpandBar>
+  <CDM_Set_ClearFavorites>Clear favorites</CDM_Set_ClearFavorites>
+  <CDM_Set_ClearHistory>Clear history</CDM_Set_ClearHistory>
+  <CDM_Set_ResetDefaults>Reset to defaults</CDM_Set_ResetDefaults>
+  <CDM_ConflictBanner>Compatibility warning: another mod also patches the debug menu ({0})</CDM_ConflictBanner>
+  <CDM_Smart_Combat>Combat &amp; Damage</CDM_Smart_Combat>
+  <CDM_Smart_PawnSkills>Pawns: Skills &amp; Genes</CDM_Smart_PawnSkills>
+  <CDM_Smart_PawnHealth>Pawns: Health &amp; Mind</CDM_Smart_PawnHealth>
+  <CDM_Smart_PawnSocial>Pawns: Factions &amp; Captives</CDM_Smart_PawnSocial>
+  <CDM_Smart_Spawning>Spawning</CDM_Smart_Spawning>
+  <CDM_Smart_Events>Events &amp; Quests</CDM_Smart_Events>
+  <CDM_Smart_MapEdit>Map &amp; Colony</CDM_Smart_MapEdit>
+  <CDM_Smart_WorldGen>World &amp; Generation</CDM_Smart_WorldGen>
+  <CDM_Smart_DebugTech>Debug &amp; Tests</CDM_Smart_DebugTech>
+</LanguageData>

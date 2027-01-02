@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_ModName>Clean Dev Menu</CDM_ModName>
+  <CDM_TabActions>Aktionen</CDM_TabActions>
+  <CDM_TabSettings>Einstellungen</CDM_TabSettings>
+  <CDM_TabOutput>Ausgabe</CDM_TabOutput>
+  <CDM_SearchPlaceholder>Befehle, Mods suchen...</CDM_SearchPlaceholder>
+  <CDM_Inspector>Inspektor</CDM_Inspector>
+  <CDM_VanillaView>Vanilla</CDM_VanillaView>
+  <CDM_AllCommands>Alle Befehle</CDM_AllCommands>
+  <CDM_Favorites>Favoriten</CDM_Favorites>
+  <CDM_Categories>KATEGORIEN</CDM_Categories>
+  <CDM_Mods>MODS</CDM_Mods>
+  <CDM_QuickGodMode>Gott-Modus</CDM_QuickGodMode>
+  <CDM_QuickFastResearch>Schnelle Forschung</CDM_QuickFastResearch>
+  <CDM_QuickPause>Pause</CDM_QuickPause>
+  <CDM_FilterAll>Alle</CDM_FilterAll>
+  <CDM_FilterBase>Basis</CDM_FilterBase>
+  <CDM_FilterMod>Mods</CDM_FilterMod>
+  <CDM_FilterSafe>Ohne gefährliche</CDM_FilterSafe>
+  <CDM_CommandsCount>Befehle: {0}</CDM_CommandsCount>
+  <CDM_NoResults>Keine Befehle gefunden</CDM_NoResults>
+  <CDM_Back>Zurück</CDM_Back>
+  <CDM_FilterList>Liste filtern...</CDM_FilterList>
+  <CDM_RightTabCommand>Befehl</CDM_RightTabCommand>
+  <CDM_RightTabHistory>Verlauf ({0})</CDM_RightTabHistory>
+  <CDM_HistoryEmpty>Verlauf ist leer</CDM_HistoryEmpty>
+  <CDM_CategoryLabel>Kategorie: {0}</CDM_CategoryLabel>
+  <CDM_SourceLabel>Quelle: {0}</CDM_SourceLabel>
+  <CDM_TypeTool>Kartenwerkzeug</CDM_TypeTool>
+  <CDM_TypeWorldTool>Weltwerkzeug</CDM_TypeWorldTool>
+  <CDM_TypeMenu>Untermenü</CDM_TypeMenu>
+  <CDM_TypeInstant>Sofort</CDM_TypeInstant>
+  <CDM_DangerNotice>Gefährliche Aktion - Ziel vor Ausführung prüfen</CDM_DangerNotice>
+  <CDM_Run>Ausführen</CDM_Run>
+  <CDM_RunNamed>Ausführen: {0}</CDM_RunNamed>
+  <CDM_Enable>Aktivieren</CDM_Enable>
+  <CDM_Disable>Deaktivieren</CDM_Disable>
+  <CDM_On>Ein</CDM_On>
+  <CDM_Off>Aus</CDM_Off>
+  <CDM_HistoryBtn>Verlauf ({0})</CDM_HistoryBtn>
+  <CDM_Set_Theme>UI-Stil</CDM_Set_Theme>
+  <CDM_Theme_Vanilla>RimWorld Standard</CDM_Theme_Vanilla>
+  <CDM_Set_ReplaceVanilla>Standard-Entwicklermenü ersetzen</CDM_Set_ReplaceVanilla>
+  <CDM_Set_OpenInspectorDefault>Inspektor standardmäßig öffnen</CDM_Set_OpenInspectorDefault>
+  <CDM_Set_CloseAfterRun>Menü nach Ausführung schließen</CDM_Set_CloseAfterRun>
+  <CDM_Set_CleanLabels>„T:“ und „...“ aus Namen entfernen</CDM_Set_CleanLabels>
+  <CDM_Set_HighlightDanger>Gefährliche Befehle rot markieren</CDM_Set_HighlightDanger>
+  <CDM_Set_ClearFavorites>Favoriten leeren</CDM_Set_ClearFavorites>
+  <CDM_Set_ClearHistory>Verlauf leeren</CDM_Set_ClearHistory>
+  <CDM_Set_ResetDefaults>Zurücksetzen</CDM_Set_ResetDefaults>
+  <CDM_ConflictBanner>Kompatibilitätswarnung: ein anderer Mod ändert ebenfalls das Entwicklermenü ({0})</CDM_ConflictBanner>
+  <CDM_Cat_General>Allgemein</CDM_Cat_General>
+  <CDM_Cat_Pawns>Kolonisten</CDM_Cat_Pawns>
+  <CDM_Cat_Spawning>Spawnen</CDM_Cat_Spawning>
+  <CDM_Cat_Incidents>Ereignisse</CDM_Cat_Incidents>
+  <CDM_Cat_Quests>Quests</CDM_Cat_Quests>
+  <CDM_Cat_Map>Karte</CDM_Cat_Map>
+  <CDM_Cat_Generation>Generierung</CDM_Cat_Generation>
+  <CDM_Cat_Pathing>Wegfindung</CDM_Cat_Pathing>
+  <CDM_Cat_Lighting>Beleuchtung</CDM_Cat_Lighting>
+  <CDM_Cat_Sound>Ton</CDM_Cat_Sound>
+</LanguageData>

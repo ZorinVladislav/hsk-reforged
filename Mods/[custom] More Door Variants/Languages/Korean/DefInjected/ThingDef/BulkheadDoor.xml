@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_BulkheadDoor.label>격벽 문</MDV_BulkheadDoor.label>
+  <MDV_BulkheadDoor.description>튼튼한 격벽 문입니다. 파손되면 통로를 막으며, 폐쇄된 문은 점검하여 다시 사용할 수 있습니다.</MDV_BulkheadDoor.description>
+  <MDV_BulkheadDoorDestroyed.label>파손된 격벽 문</MDV_BulkheadDoorDestroyed.label>
+  <MDV_BulkheadDoorDestroyed.description>통로를 막고 있는 파손된 격벽 문입니다. 점검하여 문으로 복구할 수 있습니다.</MDV_BulkheadDoorDestroyed.description>
+</LanguageData>

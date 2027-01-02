@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase">
+    <defName>MDV_LouverDoor</defName>
+    <label>Louver door</label>
+    <description>A door with louvers that can be opened and closed to allow heat and gases to pass through.</description>
+    <thingClass>MoreDoorVariants.Building_LouverDoor</thingClass>
+    <size>(1,1)</size><rotatable>false</rotatable><uiOrder>2030</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/LouverDoor/LouverDoor.closed_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass><shaderType>Cutout</shaderType>
+      <drawSize>(1,1)</drawSize><damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/LouverDoor/LouverDoor_MenuIcon</uiIconPath>
+    <stuffCategories Inherit="False"><li>Metallic</li><li>Woody</li><li>Stony</li></stuffCategories>
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints><Beauty>5</Beauty><WorkToBuild>850</WorkToBuild>
+      <Flammability>1</Flammability><DoorOpenSpeed>1</DoorOpenSpeed>
+    </statBases>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <researchPrerequisites><li>ComplexFurniture</li></researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Flickable">
+        <compClass>MoreDoorVariants.CompLouverVent</compClass>
+        <commandTexture>UI/Commands/Vent</commandTexture>
+        <commandLabelKey>CommandDesignateOpenCloseVentLabel</commandLabelKey>
+        <commandDescKey>CommandDesignateOpenCloseVentDesc</commandDescKey>
+      </li>
+    </comps>
+    <building>
+      <isStuffableAirtight>true</isStuffableAirtight>
+      <blueprintGraphicData>
+        <texPath>Things/Building/LouverDoor/LouverDoor_MenuIcon</texPath>
+        <graphicClass>Graphic_Single</graphicClass><shaderType>EdgeDetect</shaderType><drawSize>(1,1)</drawSize>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

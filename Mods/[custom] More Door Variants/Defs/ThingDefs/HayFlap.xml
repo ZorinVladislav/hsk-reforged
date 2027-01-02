@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase">
+    <defName>MDV_HayFlap</defName>
+    <label>Hay flap</label>
+    <description>A makeshift door loosely woven from hay. It can be easily removed.</description>
+    <thingClass>MoreDoorVariants.Building_HayFlap</thingClass>
+    <size>(1,1)</size><rotatable>false</rotatable><uiOrder>2005</uiOrder>
+    <altitudeLayer>Blueprint</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Building/HayFlap/StrawDoor_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass><shaderType>Cutout</shaderType>
+      <drawSize>(1.246875,1.246875)</drawSize>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/HayFlap/StrawDoor_MenuIcon</uiIconPath>
+    <stuffCategories IsNull="True"/><costStuffCount>0</costStuffCount>
+    <costList><Hay>20</Hay></costList>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <resourcesFractionWhenDeconstructed>1</resourcesFractionWhenDeconstructed>
+    <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsMisc</li></thingCategories>
+    <statBases>
+      <MaxHitPoints>30</MaxHitPoints><Beauty>-5</Beauty><MarketValue>5</MarketValue>
+      <Flammability>1</Flammability><Mass>1</Mass><WorkToBuild>200</WorkToBuild><DoorOpenSpeed>1.2</DoorOpenSpeed>
+    </statBases>
+    <building><paintable>false</paintable></building>
+  </ThingDef>
+</Defs>

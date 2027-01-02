@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Clean Dev Menu</name>
+  <author>Metinuas</author>
+  <packageId>Metinuas.CleanDevMenu</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>GeTeL.DevKit</li>
+    <li>LingXiRisk.DebugMenu</li>
+    <li>randoo.DebugMenuOptimizer</li>
+  </incompatibleWith>
+  <description>Replaces the default RimWorld 1.6 and 1.7 developer menu with a more organized layout. Includes search, grouped categories, favorites, command history, customizable quick toggles, hotkey support, hover tooltips, a compact top dev bar, and color themes.</description>
+</ModMetaData>

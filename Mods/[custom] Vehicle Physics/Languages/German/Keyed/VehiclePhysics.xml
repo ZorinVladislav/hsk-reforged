@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VehiclePhysics_Smoke>Rauch und Partikel</VehiclePhysics_Smoke>
+  <VehiclePhysics_Pause>Rauch und Effekte pausieren (Alt+Shift+V)</VehiclePhysics_Pause>
+  <VehiclePhysics_Sound>Raumklang</VehiclePhysics_Sound>
+  <VehiclePhysics_BulletSoundsNotice>Der integrierte Raumklang wurde entfernt. Für besseren Klang empfehlen wir die Community-Mod &lt;color=#80CFFF&gt;[Bullet Sounds]&lt;/color&gt;.</VehiclePhysics_BulletSoundsNotice>
+  <VehiclePhysics_Ricochet>Abprallfunken</VehiclePhysics_Ricochet>
+  <VehiclePhysics_RicochetHint>Funken und Rauch bei Metalltreffern.</VehiclePhysics_RicochetHint>
+  <VehiclePhysics_Impact>Partikel und Rauch bei Treffern</VehiclePhysics_Impact>
+  <VehiclePhysics_ImpactHint>Splitter hängen vom Material ab. Wind trägt Staub fort.</VehiclePhysics_ImpactHint>
+  <VehiclePhysics_Blast>Druckwellen und Rauch</VehiclePhysics_Blast>
+  <VehiclePhysics_BlastHint>Lichtblitze, Trümmer und Rauchwolken bei Explosionen.</VehiclePhysics_BlastHint>
+  <VehiclePhysics_PhysicsTab>Fahren</VehiclePhysics_PhysicsTab>
+  <VehiclePhysics_ControlsTab>Steuerung</VehiclePhysics_ControlsTab>
+  <VehiclePhysics_VehiclesTab>Fahrzeuge</VehiclePhysics_VehiclesTab>
+  <VehiclePhysics_Model>Fahrzeug</VehiclePhysics_Model>
+  <VehiclePhysics_DriveType>Antrieb</VehiclePhysics_DriveType>
+  <VehiclePhysics_Hull>Darstellung</VehiclePhysics_Hull>
+  <VehiclePhysics_FindModel>Fahrzeug oder Mod</VehiclePhysics_FindModel>
+  <VehiclePhysics_ModifiedOnly>Nur geänderte</VehiclePhysics_ModifiedOnly>
+  <VehiclePhysics_Inherit>Gruppe übernehmen</VehiclePhysics_Inherit>
+  <VehiclePhysics_Inherited>Geerbt</VehiclePhysics_Inherited>
+  <VehiclePhysics_AutoDrive>Automatisch</VehiclePhysics_AutoDrive>
+  <VehiclePhysics_Wheeled>Räder</VehiclePhysics_Wheeled>
+  <VehiclePhysics_Tracked>Ketten</VehiclePhysics_Tracked>
+  <VehiclePhysics_DisablePhysics>Physik aus</VehiclePhysics_DisablePhysics>
+  <VehiclePhysics_WheelsGroup>Radfahrzeuge</VehiclePhysics_WheelsGroup>
+  <VehiclePhysics_TracksGroup>Kettenfahrzeuge</VehiclePhysics_TracksGroup>
+  <VehiclePhysics_SmokeTab>Effekte</VehiclePhysics_SmokeTab>
+  <VehiclePhysics_Driving>Fahrphysik</VehiclePhysics_Driving>
+  <VehiclePhysics_Inertia>Trägheit und stufenlose Bewegung</VehiclePhysics_Inertia>
+  <VehiclePhysics_InertiaHint>Simuliert Beschleunigung, Bremsen, Federung und Trägheit beim Lenken.</VehiclePhysics_InertiaHint>
+  <VehiclePhysics_Drift>Handbremsdrift am Ziel (experimentell)</VehiclePhysics_Drift>
+  <VehiclePhysics_DriftHint>Das Heck bricht in der letzten Kurve aus. Sonst fährt das Fahrzeug einen Bogen oder dreht am Ziel auf der Stelle.</VehiclePhysics_DriftHint>
+  <VehiclePhysics_Suspension>Federung und Rückstoß</VehiclePhysics_Suspension>
+  <VehiclePhysics_SuspensionHint>Gewicht und Kaliber beeinflussen Rückstoß, Nachfedern und Staub.</VehiclePhysics_SuspensionHint>
+  <VehiclePhysics_TerrainEffects>Geländeeinfluss</VehiclePhysics_TerrainEffects>
+  <VehiclePhysics_TerrainEffectsHint>Ausgeschaltet bleiben Tempo und Bodenhaftung vom Gelände unabhängig. Pflanzen und Gegenstände am Boden bleiben verschont. Kollisionen mit Einheiten und Gebäuden werden separat geregelt.</VehiclePhysics_TerrainEffectsHint>
+  <VehiclePhysics_Grip>Bodenhaftung von Rädern und Ketten</VehiclePhysics_Grip>
+  <VehiclePhysics_GripHint>Sand, Schlamm, Schnee, Eis, Wasser und Regen beeinflussen Schlupf, Widerstand und Höchstgeschwindigkeit.</VehiclePhysics_GripHint>
+  <VehiclePhysics_GroundFriction>Bodenreibungsmultiplikator</VehiclePhysics_GroundFriction>
+  <VehiclePhysics_ImpactTab>Kollisionen</VehiclePhysics_ImpactTab>
+  <VehiclePhysics_Normal>Normal</VehiclePhysics_Normal>
+  <VehiclePhysics_Ramming>Rammen (auch Vollgas)</VehiclePhysics_Ramming>
+  <VehiclePhysics_FriendlyPawn>Verbündete Einheiten</VehiclePhysics_FriendlyPawn>
+  <VehiclePhysics_HostilePawn>Feindliche Einheiten</VehiclePhysics_HostilePawn>
+  <VehiclePhysics_NeutralPawn>Neutrale Einheiten</VehiclePhysics_NeutralPawn>
+  <VehiclePhysics_FriendlyBuilding>Eigene und verbündete Bauten</VehiclePhysics_FriendlyBuilding>
+  <VehiclePhysics_OtherBuilding>Andere Bauten</VehiclePhysics_OtherBuilding>
+  <VehiclePhysics_AllowedItem>Erlaubte Gegenstände</VehiclePhysics_AllowedItem>
+  <VehiclePhysics_ForbiddenItem>Verbotene Gegenstände</VehiclePhysics_ForbiddenItem>
+  <VehiclePhysics_HullDamage>Fahrzeugschaden</VehiclePhysics_HullDamage>
+  <VehiclePhysics_Collisions>Kollisionen und Überfahren</VehiclePhysics_Collisions>
+  <VehiclePhysics_Crew>Verletzungen der Besatzung bei Unfällen</VehiclePhysics_Crew>
+  <VehiclePhysics_Roof>Schutz bei Dacheinsturz</VehiclePhysics_Roof>
+  <VehiclePhysics_RoofHint>Panzerung dämpft herabfallende Trümmer und mindert das Risiko festzustecken.</VehiclePhysics_RoofHint>
+  <VehiclePhysics_Plants>Pflanzen überfahren und Bäume rammen</VehiclePhysics_Plants>
+  <VehiclePhysics_PlantsHint>Räder und Ketten zerdrücken Pflanzen. Je nach Gewicht und Tempo brechen Bäume oder halten das Fahrzeug auf.</VehiclePhysics_PlantsHint>
+  <VehiclePhysics_Runover>Umstoßen und Überfahren</VehiclePhysics_Runover>
+  <VehiclePhysics_RunoverHint>Ein Aufprall kann Figuren umwerfen. Kleine Figuren und flache Gegenstände passen eventuell zwischen die Räder oder Ketten.</VehiclePhysics_RunoverHint>
+  <VehiclePhysics_Stabilization>Turmstabilisierung</VehiclePhysics_Stabilization>
+  <VehiclePhysics_Stabilize>Zweiachsige Stabilisierung</VehiclePhysics_Stabilize>
+  <VehiclePhysics_StabilizeHint>Der Turm hält bei Bewegung des Fahrzeugs die Richtung, soweit seine Drehgeschwindigkeit es zulässt.</VehiclePhysics_StabilizeHint>
+  <VehiclePhysics_Center>Ungenutzten Turm bei Fahrt zentrieren</VehiclePhysics_Center>
+  <VehiclePhysics_CenterHint>Nach dem Zielen dreht sich der Turm nur während der Fahrt langsam nach vorn.</VehiclePhysics_CenterHint>
+  <VehiclePhysics_ClearOnly>Nur ohne Feinde in Reichweite</VehiclePhysics_ClearOnly>
+  <VehiclePhysics_Delay>Verzögerung: {0} s</VehiclePhysics_Delay>
+  <VehiclePhysics_Hold>Halten nach Schuss: {0} Ticks</VehiclePhysics_Hold>
+  <VehiclePhysics_AimLines>Zusätzliche Ziellinien</VehiclePhysics_AimLines>
+  <VehiclePhysics_AimHint>Zeigt gestrichelte Linien beim Zielen und außerhalb des Schwenkbereichs. Die normalen Reichweiten bleiben sichtbar.</VehiclePhysics_AimHint>
+  <VehiclePhysics_Hardcore>Hardcore-Modus</VehiclePhysics_Hardcore>
+  <VehiclePhysics_HardcoreHint>Aktiviert Fahrphysik, Überfahren, Panzerung und Besatzungseffekte. Der Schaden beim Überfahren von Feinden und der Kollisionsschaden an Fahrzeug und Besatzung werden in beiden Modi auf 100 % gesetzt. Alle Werte bleiben einstellbar. Beim Ausschalten werden nur Werte zurückgesetzt, die noch der Voreinstellung entsprechen.</VehiclePhysics_HardcoreHint>
+  <VehiclePhysics_CrewEffects>Bedienung bei Ausfall der Besatzung sperren</VehiclePhysics_CrewEffects>
+  <VehiclePhysics_CrewEffectsHint>Verwundete, die am Boden liegen, sowie betäubte oder blinde Personen fallen aus. Fehlt dadurch Personal, bleiben das Fahrzeug oder die betroffenen Waffen bis zur Genesung oder Ablösung außer Betrieb.</VehiclePhysics_CrewEffectsHint>
+  <VehiclePhysics_CrewUnavailable>Ausgefallene Posten: {0}</VehiclePhysics_CrewUnavailable>
+  <VehiclePhysics_SpallHint>Splitter treffen auf Einschlaghöhe. Der Schutz hängt von der Rüstung am getroffenen Körperteil ab.</VehiclePhysics_SpallHint>
+  <VehiclePhysics_ArmorTab>Panzerung</VehiclePhysics_ArmorTab>
+  <VehiclePhysics_ArmorCrew>Besatzungstreffer</VehiclePhysics_ArmorCrew>
+  <VehiclePhysics_CrewLayout>Sitzplatzgenaue Treffer</VehiclePhysics_CrewLayout>
+  <VehiclePhysics_CrewLayoutHint>Treffer betreffen den Insassen am getroffenen Platz. Fehlen Positionsangaben, werden Sitze automatisch verteilt. Für gemeinsame Zonen ohne erkennbare Einzelplätze gelten die bisherigen Regeln.</VehiclePhysics_CrewLayoutHint>
+  <VehiclePhysics_CrewEfficiency>Verletzungen mindern die Leistung</VehiclePhysics_CrewEfficiency>
+  <VehiclePhysics_CrewEfficiencyHint>Schwächeres Sehvermögen oder eingeschränkte Manipulation verlangsamt Beschleunigung und Zielen. Beim Nachladen zählt nur die Manipulation. Die fittesten Besatzungsmitglieder übernehmen den jeweiligen Posten.</VehiclePhysics_CrewEfficiencyHint>
+  <VehiclePhysics_Armor>Wannenpanzerung</VehiclePhysics_Armor>
+  <VehiclePhysics_EffectiveArmor>Effektive Panzerung nach Auftreffwinkel</VehiclePhysics_EffectiveArmor>
+  <VehiclePhysics_EffectiveArmorHint>Bei schrägen Treffern ist der Weg durch die Panzerung länger. Bei senkrechten Treffern gilt die Nennstärke.</VehiclePhysics_EffectiveArmorHint>
+  <VehiclePhysics_ArmorRicochet>Abpraller fliegen weiter</VehiclePhysics_ArmorRicochet>
+  <VehiclePhysics_ArmorNormalization>Geschossnormalisierung</VehiclePhysics_ArmorNormalization>
+  <VehiclePhysics_ArmorOvermatch>Kaliberregel für dünne Panzerung</VehiclePhysics_ArmorOvermatch>
+  <VehiclePhysics_ArmorScreens>Ketten und Schottpanzerung</VehiclePhysics_ArmorScreens>
+  <VehiclePhysics_ArmorSpall>Splitter im Innenraum nach Durchschlag</VehiclePhysics_ArmorSpall>
+  <VehiclePhysics_Steering>Lenkung und Tasten</VehiclePhysics_Steering>
+  <VehiclePhysics_MultiplayerTab>Mehrspieler</VehiclePhysics_MultiplayerTab>
+  <VehiclePhysics_LocalDriving>Lokale Steuerung</VehiclePhysics_LocalDriving>
+  <VehiclePhysics_Prediction>Fahrzeugbewegung vorhersagen</VehiclePhysics_Prediction>
+  <VehiclePhysics_PredictionHint>Zeigt Beschleunigen, Lenken und Bremsen vor der Serverantwort an. Bei häufigen Positionssprüngen das Limit senken.</VehiclePhysics_PredictionHint>
+  <VehiclePhysics_LeadLimit>Vorhersagelimit  {0} Ticks</VehiclePhysics_LeadLimit>
+  <VehiclePhysics_ConnectionLoss>Fehlende Fahreingaben</VehiclePhysics_ConnectionLoss>
+  <VehiclePhysics_BrakeAfter>Bremsen nach  {0} Ticks ({1} s bei normalem Tempo)</VehiclePhysics_BrakeAfter>
+  <VehiclePhysics_ReleaseAfter>Steuerung freigeben nach  {0} Ticks ({1} s bei normalem Tempo)</VehiclePhysics_ReleaseAfter>
+  <VehiclePhysics_LocalReset>Lokale Steuerung zurücksetzen</VehiclePhysics_LocalReset>
+  <VehiclePhysics_MultiplayerReset>Mehrspielereinstellungen zurücksetzen</VehiclePhysics_MultiplayerReset>
+  <VehiclePhysics_SessionSettings>Im Mehrspielermodus gelten die Fahrzeugeinstellungen des Hosts bei Spielbeginn.</VehiclePhysics_SessionSettings>
+  <VehiclePhysics_DraftOnExit>Beim manuellen Aussteigen immer rekrutieren</VehiclePhysics_DraftOnExit>
+  <VehiclePhysics_Facing>Ausrichtung beim Anhalten beibehalten</VehiclePhysics_Facing>
+  <VehiclePhysics_FacingHint>Am Ziel nicht auf feste Bildrichtungen einrasten.</VehiclePhysics_FacingHint>
+  <VehiclePhysics_Swap>Shift und Ctrl vertauschen</VehiclePhysics_Swap>
+  <VehiclePhysics_SwapHint>Standardmäßig erlaubt Ctrl Kollisionen und Shift hängt Wegpunkte an. Alt bleibt Vollgas.</VehiclePhysics_SwapHint>
+  <VehiclePhysics_TurnRate>Drehgeschwindigkeit: {0}°/s</VehiclePhysics_TurnRate>
+  <VehiclePhysics_Backup>Fehlende Ansichten</VehiclePhysics_Backup>
+  <VehiclePhysics_Seam>Toleranz beim Bildwechsel: {0}°</VehiclePhysics_Seam>
+  <VehiclePhysics_Effects>Fahrzeugeffekte</VehiclePhysics_Effects>
+  <VehiclePhysics_Dust>Staub und Abgase</VehiclePhysics_Dust>
+  <VehiclePhysics_DustHint>Bewegung, Gelände und Wind beeinflussen Staub, Funken und Hitzeflimmern.</VehiclePhysics_DustHint>
+  <VehiclePhysics_Flash>Hochauflösendes Mündungsfeuer</VehiclePhysics_Flash>
+  <VehiclePhysics_FlashHint>Ersetzt das Standardbild durch einen GPU-Effekt mit dynamischem Licht.</VehiclePhysics_FlashHint>
+  <VehiclePhysics_Shadows>Fahrzeugschatten in Echtzeit</VehiclePhysics_Shadows>
+  <VehiclePhysics_Fixed>Fest (Original)</VehiclePhysics_Fixed>
+  <VehiclePhysics_TopDown>Draufsicht 360°</VehiclePhysics_TopDown>
+  <VehiclePhysics_Nearest>Nächstes Bild drehen</VehiclePhysics_Nearest>
+  <VehiclePhysics_Directional>Richtungsgrafiken</VehiclePhysics_Directional>
+  <VehiclePhysics_Affine>2,5D in Echtzeit (GPU)</VehiclePhysics_Affine>
+  <VehiclePhysics_AreaCount>Ziele im Gebiet: {0}</VehiclePhysics_AreaCount>
+  <VehiclePhysics_AreaHint>Shift + Ziehen: Ziele hinzufügen</VehiclePhysics_AreaHint>
+  <VehiclePhysics_Collision>Kollisionen erlauben</VehiclePhysics_Collision>
+  <VehiclePhysics_CollisionHint>Nur für den nächsten Befehl. Niedrige Hindernisse überfahren und mit Gebäuden oder Felsen kollidieren. {0} + Rechtsklick für einen Befehl, {1} + Rechtsklick für einen Wegpunkt.</VehiclePhysics_CollisionHint>
+  <VehiclePhysics_DirectDriving>Direkt steuern</VehiclePhysics_DirectDriving>
+  <VehiclePhysics_DriverOccupied>{0} steuert dieses Fahrzeug bereits.</VehiclePhysics_DriverOccupied>
+  <VehiclePhysics_DriveFailed>Steuerung nicht übernommen. Bitte erneut versuchen.</VehiclePhysics_DriveFailed>
+  <VehiclePhysics_DirectDrivingHint>{0}/{1} zum Vorwärts- und Rückwärtsfahren, {2}/{3} zum Lenken, {4} zum Bremsen. {5} zum Beenden. Kettenfahrzeuge können auf der Stelle drehen.</VehiclePhysics_DirectDrivingHint>
+  <VehiclePhysics_SpeedLimit>Tempolimit</VehiclePhysics_SpeedLimit>
+  <VehiclePhysics_SpeedLimitHint>Legt die Höchstgeschwindigkeit für Vorwärts- und Rückwärtsfahrt in Prozent fest.</VehiclePhysics_SpeedLimitHint>
+  <VehiclePhysics_DefaultSpeed>Globale Standardgeschwindigkeit</VehiclePhysics_DefaultSpeed>
+  <VehiclePhysics_ResetSpeed>Globale Standardgeschwindigkeit verwenden</VehiclePhysics_ResetSpeed>
+  <VehiclePhysics_IgnoreSpeedZones>Tempolimits bei Feinden auf der Karte aussetzen</VehiclePhysics_IgnoreSpeedZones>
+  <VehiclePhysics_IgnoreSpeedZonesHint>Bei aktiven Bedrohungen auf dieser Karte entfallen die Zonenlimits. Die Fahrzeug- oder Standardeinstellung bleibt erhalten.</VehiclePhysics_IgnoreSpeedZonesHint>
+  <VehiclePhysics_SpeedZone>Tempozone</VehiclePhysics_SpeedZone>
+  <VehiclePhysics_SpeedZoneHint>Prozentsatz der Höchstgeschwindigkeit wählen und Zone aufziehen. Sobald die Fahrzeugmitte die Zone erreicht, gilt das niedrigere Limit.</VehiclePhysics_SpeedZoneHint>
+  <VehiclePhysics_ClearSpeedZone>Tempozone löschen</VehiclePhysics_ClearSpeedZone>
+  <VehiclePhysics_Full>Vollgas</VehiclePhysics_Full>
+  <VehiclePhysics_FullHint>Nur für den nächsten Befehl. Mit Vollgas über das Ziel hinausfahren und ausrollen. Kollisionen erlaubt. Alt + Rechtsklick für einen Befehl.</VehiclePhysics_FullHint>
+  <VehiclePhysics_Reverse>Rückwärts</VehiclePhysics_Reverse>
+  <VehiclePhysics_ReverseHint>Rückwärtsfahren, ohne zu wenden. Ein Ziel hinter dem Fahrzeug kann ebenfalls den Rückwärtsgang auslösen.</VehiclePhysics_ReverseHint>
+  <VehiclePhysics_ClearQueue>Zielliste leeren</VehiclePhysics_ClearQueue>
+  <VehiclePhysics_ClearHint>Entfernt alle vorgemerkten Gebietsziele dieses Fahrzeugs.</VehiclePhysics_ClearHint>
+  <VehiclePhysics_BothSuffix>(Kollisionen + Vollgas)</VehiclePhysics_BothSuffix>
+  <VehiclePhysics_ColSuffix>(Kollisionen)</VehiclePhysics_ColSuffix>
+  <VehiclePhysics_SpeedSuffix>(Vollgas)</VehiclePhysics_SpeedSuffix>
+  <VehiclePhysics_QueueSuffix>[anhängen]</VehiclePhysics_QueueSuffix>
+  <VehiclePhysics_Stuck>{0} steckt im tiefen Wasser fest und braucht Hilfe.</VehiclePhysics_Stuck>
+  <VehiclePhysics_Water>Wasser</VehiclePhysics_Water>
+  <VehiclePhysics_Ice>Eis</VehiclePhysics_Ice>
+  <VehiclePhysics_Snow>Schnee</VehiclePhysics_Snow>
+  <VehiclePhysics_Mud>Schlamm</VehiclePhysics_Mud>
+  <VehiclePhysics_Sand>Sand</VehiclePhysics_Sand>
+  <VehiclePhysics_Rough>Unwegsames Gelände</VehiclePhysics_Rough>
+  <VehiclePhysics_Slow>({0} – langsamer)</VehiclePhysics_Slow>
+  <VehiclePhysics_Bogged>Im Wasser fest</VehiclePhysics_Bogged>
+  <VehiclePhysics_Off>Aus</VehiclePhysics_Off>
+  <VehiclePhysics_Standby>Bereit</VehiclePhysics_Standby>
+  <VehiclePhysics_Push>Schiebt</VehiclePhysics_Push>
+  <VehiclePhysics_Idle>Leerlauf</VehiclePhysics_Idle>
+  <VehiclePhysics_Power>Volllast</VehiclePhysics_Power>
+  <VehiclePhysics_Accelerating>Beschleunigung</VehiclePhysics_Accelerating>
+  <VehiclePhysics_Cruise>Reisefahrt</VehiclePhysics_Cruise>
+  <VehiclePhysics_Fuel>Verbrauch ×{0}</VehiclePhysics_Fuel>
+  <VehiclePhysics_Overload>(Überlast)</VehiclePhysics_Overload>
+  <VehiclePhysics_Status>Motor {0}% ({1}){2} · Tempo {3}/{4} F/s · Last {5}/{6} kg{7}</VehiclePhysics_Status>
+  <VehiclePhysics_Tracks>Ketten</VehiclePhysics_Tracks>
+  <VehiclePhysics_Wheels>Räder</VehiclePhysics_Wheels>
+  <VehiclePhysics_Left>(zieht links)</VehiclePhysics_Left>
+  <VehiclePhysics_Right>(zieht rechts)</VehiclePhysics_Right>
+  <VehiclePhysics_Drive>Antrieb {0}%</VehiclePhysics_Drive>
+  <VehiclePhysics_Springs>Federung {0}%</VehiclePhysics_Springs>
+  <VehiclePhysics_Condition>Motorzustand {0}%{1}{2} · {3} L {4}% / R {5}%{6}</VehiclePhysics_Condition>
+</LanguageData>

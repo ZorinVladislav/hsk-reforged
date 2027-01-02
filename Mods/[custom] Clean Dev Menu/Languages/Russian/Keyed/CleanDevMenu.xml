@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_ModName>Clean Dev Menu</CDM_ModName>
+
+  <CDM_TabActions>Действия</CDM_TabActions>
+  <CDM_TabSettings>Настройки</CDM_TabSettings>
+  <CDM_TabOutput>Вывод</CDM_TabOutput>
+
+  <CDM_SearchPlaceholder>Поиск команд, модов...</CDM_SearchPlaceholder>
+  <CDM_Inspector>Детали</CDM_Inspector>
+  <CDM_VanillaView>Стандартное</CDM_VanillaView>
+
+  <CDM_AllCommands>Все команды</CDM_AllCommands>
+  <CDM_Favorites>Избранное</CDM_Favorites>
+  <CDM_Categories>КАТЕГОРИИ</CDM_Categories>
+  <CDM_Mods>МОДЫ</CDM_Mods>
+
+  <CDM_QuickGodMode>Режим бога</CDM_QuickGodMode>
+  <CDM_QuickFastResearch>Быстрые исследования</CDM_QuickFastResearch>
+  <CDM_QuickPause>Пауза</CDM_QuickPause>
+
+  <CDM_FilterAll>Все</CDM_FilterAll>
+  <CDM_FilterBase>Базовые</CDM_FilterBase>
+  <CDM_FilterMod>Моды</CDM_FilterMod>
+  <CDM_FilterSafe>Без опасных</CDM_FilterSafe>
+  <CDM_CommandsCount>Команд: {0}</CDM_CommandsCount>
+
+  <CDM_NoResults>Команды не найдены</CDM_NoResults>
+  <CDM_Back>Назад</CDM_Back>
+  <CDM_FilterList>Фильтр списка...</CDM_FilterList>
+  <CDM_MinifiedSuffix> (упак.)</CDM_MinifiedSuffix>
+
+  <CDM_RightTabCommand>Команда</CDM_RightTabCommand>
+  <CDM_RightTabHistory>История ({0})</CDM_RightTabHistory>
+  <CDM_HistoryEmpty>История пуста</CDM_HistoryEmpty>
+  <CDM_CategoryLabel>Категория: {0}</CDM_CategoryLabel>
+  <CDM_TypeLabel>Тип: {0}</CDM_TypeLabel>
+  <CDM_TypeTool>Инструмент карты</CDM_TypeTool>
+  <CDM_TypeWorldTool>Инструмент мира</CDM_TypeWorldTool>
+  <CDM_TypeMenu>Список</CDM_TypeMenu>
+  <CDM_TypeInstant>Сразу</CDM_TypeInstant>
+  <CDM_DangerNotice>Опасная команда, проверь цель перед запуском</CDM_DangerNotice>
+
+  <CDM_Run>Выполнить</CDM_Run>
+  <CDM_RunNamed>Выполнить: {0}</CDM_RunNamed>
+  <CDM_Enable>Включить</CDM_Enable>
+  <CDM_Disable>Выключить</CDM_Disable>
+  <CDM_On>Вкл</CDM_On>
+  <CDM_Off>Выкл</CDM_Off>
+  <CDM_HistoryBtn>История ({0})</CDM_HistoryBtn>
+
+  <CDM_Theme_Vanilla>Родной RimWorld</CDM_Theme_Vanilla>
+  <CDM_Theme_Sage>Шалфей</CDM_Theme_Sage>
+  <CDM_Theme_Cyan>Циан</CDM_Theme_Cyan>
+  <CDM_Theme_Gold>Золото</CDM_Theme_Gold>
+  <CDM_Theme_Violet>Аметист</CDM_Theme_Violet>
+  <CDM_Theme_Crimson>Рубин</CDM_Theme_Crimson>
+
+  <CDM_Set_ReplaceVanilla>Заменять стандартное меню разработчика</CDM_Set_ReplaceVanilla>
+  <CDM_Set_OpenInspectorDefault>Открывать панель деталей по умолчанию</CDM_Set_OpenInspectorDefault>
+  <CDM_Set_CloseAfterRun>Закрывать меню после мгновенной команды</CDM_Set_CloseAfterRun>
+  <CDM_Set_CleanLabels>Убирать префикс «T:» и «...» из названий команд</CDM_Set_CleanLabels>
+  <CDM_Set_HighlightDanger>Помечать опасные команды красной иконкой</CDM_Set_HighlightDanger>
+  <CDM_Set_CustomTopToolbar>Компактная верхняя панель разработчика</CDM_Set_CustomTopToolbar>
+  <CDM_Bar_Menu>Меню</CDM_Bar_Menu>
+  <CDM_Tip_Menu>Открыть Clean Dev Menu</CDM_Tip_Menu>
+  <CDM_Tip_Log>Лог ошибок</CDM_Tip_Log>
+  <CDM_Tip_CellInspect>Осмотр клетки</CDM_Tip_CellInspect>
+  <CDM_Tip_QuickBar>Быстрая панель</CDM_Tip_QuickBar>
+  <CDM_Tip_GodMode>Режим бога</CDM_Tip_GodMode>
+  <CDM_Tip_CollapseBar>Свернуть панель</CDM_Tip_CollapseBar>
+  <CDM_Tip_ExpandBar>Развернуть панель разработчика</CDM_Tip_ExpandBar>
+  <CDM_Set_ClearFavorites>Очистить избранное</CDM_Set_ClearFavorites>
+  <CDM_Set_ClearHistory>Очистить историю</CDM_Set_ClearHistory>
+  <CDM_Set_ResetDefaults>Сбросить настройки по умолчанию</CDM_Set_ResetDefaults>
+  <CDM_ConflictBanner>Обнаружен возможный конфликт: другой мод тоже меняет дебаг-меню ({0})</CDM_ConflictBanner>
+</LanguageData>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="MDV_ArchwayBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <size>(1,1)</size><rotatable>true</rotatable>
+    <designationCategory>Structure</designationCategory>
+    <drawerType>RealtimeOnly</drawerType><altitudeLayer>Blueprint</altitudeLayer>
+    <passability>PassThroughOnly</passability><pathCost>0</pathCost><fillPercent>0.25</fillPercent>
+    <holdsRoof>true</holdsRoof><specialDisplayRadius>6.9</specialDisplayRadius>
+    <blockLight>false</blockLight><blockWind>false</blockWind><canOverlapZones>false</canOverlapZones>
+    <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <placeWorkers><li>PlaceWorker_GlowRadius</li><li>MoreDoorVariants.PlaceWorker_SpaceshipDoor</li></placeWorkers>
+    <statBases><Beauty>0</Beauty><Flammability>0</Flammability><Mass>10</Mass></statBases>
+    <building><isInert>true</isInert><isWall>false</isWall><isAirtight>false</isAirtight><paintable>true</paintable></building>
+    <graphicData>
+      <graphicClass>MoreDoorVariants.Graphic_Archway</graphicClass>
+      <drawSize>(2.6666667,2.6666667)</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip>
+      <drawOffset>(0,0,0.2)</drawOffset><drawOffsetEast>(0,0,0.3)</drawOffsetEast><drawOffsetWest>(0,0,0.3)</drawOffsetWest>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="MDV_ArchwayBase">
+    <defName>MDV_SpaceshipArchway</defName>
+    <label>Spaceship Archway</label>
+    <description>A high-tech spaceship archway. Lights the surrounding area and supports a roof.</description>
+    <uiOrder>2050</uiOrder>
+    <graphicData><texPath>Things/Building/Archways/Spaceship.Archway</texPath><shaderType>Cutout</shaderType></graphicData>
+    <uiIconPath>Things/Building/Archways/Spaceship.Archway_south</uiIconPath>
+    <stuffCategories Inherit="False"><li>Metallic</li></stuffCategories>
+    <costStuffCount>80</costStuffCount><costList><ComponentIndustrial>1</ComponentIndustrial></costList>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <researchPrerequisites><li>MDV_ProtectiveDoors</li></researchPrerequisites>
+    <tickerType>Normal</tickerType>
+    <statBases><MaxHitPoints>180</MaxHitPoints><WorkToBuild>2000</WorkToBuild></statBases>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass><basePowerConsumption>50</basePowerConsumption>
+        <powerUpgrades><li><researchProject>ColoredLights</researchProject><factor>0.5</factor></li></powerUpgrades>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>12</glowRadius><glowColor>(214,148,94,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled><darklightToggle>true</darklightToggle>
+      </li>
+    </comps>
+    <building><blueprintGraphicData>
+      <texPath>Things/Building/Archways/Spaceship.Archway</texPath><graphicClass>Graphic_Multi</graphicClass><shaderType>EdgeDetect</shaderType>
+      <drawSize>(2.6666667,2.6666667)</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip>
+      <drawOffset>(0,0,0.2)</drawOffset><drawOffsetEast>(0,0,0.3)</drawOffsetEast><drawOffsetWest>(0,0,0.3)</drawOffsetWest>
+    </blueprintGraphicData></building>
+  </ThingDef>
+
+  <ThingDef ParentName="MDV_ArchwayBase">
+    <defName>MDV_StonyArchway</defName>
+    <label>Stony Archway</label>
+    <description>A stone archway fitted with torches. Supports a roof.</description>
+    <thingClass>MoreDoorVariants.Building_StonyArchway</thingClass>
+    <uiOrder>2051</uiOrder>
+    <graphicData><texPath>Things/Building/Archways/Stony.Archway.off</texPath><shaderType>CutoutComplex</shaderType></graphicData>
+    <uiIconPath>Things/Building/Archways/Stony.Archway.off_south</uiIconPath>
+    <stuffCategories Inherit="False"><li>Stony</li></stuffCategories><costStuffCount>90</costStuffCount>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+    <researchPrerequisites><li>ComplexFurniture</li></researchPrerequisites>
+    <tickerType>Normal</tickerType>
+    <statBases><MaxHitPoints>220</MaxHitPoints><WorkToBuild>2800</WorkToBuild></statBases>
+    <placeWorkers><li>PlaceWorker_Heater</li></placeWorkers>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>2</fuelConsumptionRate><fuelCapacity>20</fuelCapacity>
+        <fuelConsumptionPerTickInRain>0.0006</fuelConsumptionPerTickInRain>
+        <fuelFilter><thingDefs><li>WoodLog</li></thingDefs></fuelFilter>
+        <initialFuelPercent>1</initialFuelPercent><showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <functionsInVacuum>false</functionsInVacuum>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass><heatPerSecond>3.5</heatPerSecond><heatPushMaxTemperature>23</heatPushMaxTemperature>
+      </li>
+      <li Class="MoreDoorVariants.CompProperties_ArchwayFireOverlay">
+        <compClass>MoreDoorVariants.CompFireOverlay_Archway</compClass><fireSize>0.4</fireSize><offset>(0,0,0)</offset>
+      </li>
+      <li Class="CompProperties_Glower"><glowRadius>10</glowRadius><glowColor>(184,136,83,0)</glowColor></li>
+    </comps>
+    <building><blueprintGraphicData>
+      <texPath>Things/Building/Archways/Stony.Archway.off</texPath><graphicClass>Graphic_Multi</graphicClass><shaderType>EdgeDetect</shaderType>
+      <drawSize>(2.6666667,2.6666667)</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip>
+      <drawOffset>(0,0,0.2)</drawOffset><drawOffsetEast>(0,0,0.3)</drawOffsetEast><drawOffsetWest>(0,0,0.3)</drawOffsetWest>
+    </blueprintGraphicData></building>
+  </ThingDef>
+  <ThingDef ParentName="MDV_ArchwayBase">
+    <defName>MDV_WoodyArchway</defName>
+    <label>Woody Archway</label>
+    <description>A wooden archway. Supports a roof.</description>
+    <thingClass>MoreDoorVariants.Building_WoodyArchway</thingClass>
+    <uiOrder>2052</uiOrder>
+    <graphicData><texPath>Things/Building/Archways/Woody.Archway</texPath><shaderType>Cutout</shaderType></graphicData>
+    <uiIconPath>Things/Building/Archways/Woody.Archway_south</uiIconPath>
+    <costList><WoodLog>60</WoodLog></costList>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <statBases><MaxHitPoints>140</MaxHitPoints><Beauty>0</Beauty><Flammability>1</Flammability><WorkToBuild>1400</WorkToBuild></statBases>
+    <placeWorkers Inherit="False"><li>MoreDoorVariants.PlaceWorker_SpaceshipDoor</li></placeWorkers>
+    <building><blueprintGraphicData>
+      <texPath>Things/Building/Archways/Woody.Archway</texPath><graphicClass>Graphic_Multi</graphicClass><shaderType>EdgeDetect</shaderType>
+      <drawSize>(2.6666667,2.6666667)</drawSize><drawRotated>false</drawRotated><allowFlip>true</allowFlip>
+      <drawOffset>(0,0,0.2)</drawOffset><drawOffsetEast>(0,0,0.3)</drawOffsetEast><drawOffsetWest>(0,0,0.3)</drawOffsetWest>
+    </blueprintGraphicData></building>
+  </ThingDef>
+</Defs>

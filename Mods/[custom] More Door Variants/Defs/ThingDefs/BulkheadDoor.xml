@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase">
+    <defName>MDV_BulkheadDoor</defName>
+    <label>Bulkhead Door</label>
+    <description>A sturdy bulkhead door. When broken, it blocks the passage and can be inspected for reuse.</description>
+    <thingClass>MoreDoorVariants.Building_BulkheadDoor</thingClass>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <uiOrder>2015</uiOrder>
+    <uiIconPath>Things/Building/BulkheadDoor/starshipdoor_MenuIcon</uiIconPath>
+    <graphicData>
+      <texPath>Things/Building/BulkheadDoor/starshipdoor.mover</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(2,2)</drawSize>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <costStuffCount>200</costStuffCount>
+    <useStuffTerrainAffordance>false</useStuffTerrainAffordance>
+    <costList>
+      <Plasteel>25</Plasteel>
+    </costList>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <placeWorkers>
+      <li>MoreDoorVariants.PlaceWorker_SpaceshipDoor</li>
+    </placeWorkers>
+    <statBases>
+      <MaxHitPoints>550</MaxHitPoints>
+      <MarketValue>400</MarketValue>
+      <Beauty>0</Beauty>
+      <Flammability>0</Flammability>
+      <WorkToBuild>3200</WorkToBuild>
+      <Mass>40</Mass>
+      <DoorOpenSpeed>1</DoorOpenSpeed>
+    </statBases>
+    <researchPrerequisites>
+      <li>MDV_ProtectiveDoors</li>
+    </researchPrerequisites>
+    <building>
+      <blueprintClass>Blueprint_Door</blueprintClass>
+      <paintable>true</paintable>
+      <isAirtight>true</isAirtight>
+      <doorTopGraphic>
+        <texPath>Things/Building/BulkheadDoor/starshipdoor.top</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>Cutout</shaderType>
+        <drawSize>(2,2)</drawSize>
+        <drawRotated>false</drawRotated>
+        <allowFlip>false</allowFlip>
+        <color>(255,255,255,255)</color>
+        <damageData>
+          <enabled>false</enabled>
+        </damageData>
+      </doorTopGraphic>
+      <blueprintGraphicData>
+        <texPath>Things/Building/BulkheadDoor/starshipdoor.mover</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(2,2)</drawSize>
+        <drawRotated>false</drawRotated>
+        <allowFlip>false</allowFlip>
+      </blueprintGraphicData>
+    </building>
+    <useBlueprintGraphicAsGhost>true</useBlueprintGraphicAsGhost>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>50</basePowerConsumption>
+      </li>
+    </comps>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MDV_BulkheadDoorDestroyed</defName>
+    <label>broken bulkhead door</label>
+    <description>A broken bulkhead door blocking the passage. It can be inspected and restored to a working door.</description>
+    <thingClass>MoreDoorVariants.Building_BrokenBulkheadDoor</thingClass>
+    <size>(1,1)</size>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>Blueprint</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Building/BulkheadDoor/starshipdoor.destroyed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(2,2)</drawSize>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+      <drawOffset>(0,0.001,0)</drawOffset>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/BulkheadDoor/starshipdoor_MenuIcon</uiIconPath>
+    <designationCategory IsNull="True" />
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <costList>
+      <Plasteel>25</Plasteel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <MarketValue>400</MarketValue>
+      <Beauty>0</Beauty>
+      <Flammability>0</Flammability>
+      <WorkToBuild>3200</WorkToBuild>
+      <Mass>40</Mass>
+    </statBases>
+    <fillPercent>1</fillPercent>
+    <passability>Impassable</passability>
+    <blockLight>true</blockLight>
+    <blockWind>true</blockWind>
+    <holdsRoof>true</holdsRoof>
+    <blockWeather>true</blockWeather>
+    <coversFloor>true</coversFloor>
+    <canOverlapZones>false</canOverlapZones>
+    <castEdgeShadows>true</castEdgeShadows>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <forceMoveItemsBeforeConstruction>true</forceMoveItemsBeforeConstruction>
+    <building>
+      <isEdifice>true</isEdifice>
+      <isWall>true</isWall>
+      <isAirtight>true</isAirtight>
+      <paintable>true</paintable>
+      <isInert>true</isInert>
+      <canExchangeVacuum>false</canExchangeVacuum>
+      <alwaysExchangeVacuum>false</alwaysExchangeVacuum>
+    </building>
+    <stuffCategories Inherit="False">
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>200</costStuffCount>
+  </ThingDef>
+</Defs>

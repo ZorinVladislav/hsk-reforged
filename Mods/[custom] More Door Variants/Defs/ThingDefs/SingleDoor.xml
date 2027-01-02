@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase">
+    <defName>MDV_SingleDoor</defName>
+    <label>Single Door</label>
+    <description>A door with a single sliding panel.</description>
+    <thingClass>MoreDoorVariants.Building_SingleDoor</thingClass>
+    <size>(1,1)</size><rotatable>false</rotatable><uiOrder>2022</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/SingleDoor/SingleDoor.A_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass><shaderType>Cutout</shaderType>
+      <drawSize>(1,1)</drawSize><drawRotated>false</drawRotated><damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/SingleDoor/SingleDoor.A_south</uiIconPath>
+    <stuffCategories Inherit="False"><li>Metallic</li><li>Woody</li><li>Stony</li></stuffCategories>
+    <costStuffCount>20</costStuffCount>
+    <researchPrerequisites><li>ComplexFurniture</li></researchPrerequisites>
+    <statBases><MaxHitPoints>120</MaxHitPoints><Beauty>0</Beauty><WorkToBuild>700</WorkToBuild><DoorOpenSpeed>1.2</DoorOpenSpeed></statBases>
+    <comps><li Class="MoreDoorVariants.CompProperties_SingleDoorAppearance"/></comps>
+    <building>
+      <paintable>true</paintable><isStuffableAirtight>true</isStuffableAirtight>
+      <blueprintGraphicData>
+        <texPath>Things/Building/SingleDoor/SingleDoor.A_south</texPath><graphicClass>Graphic_Single</graphicClass>
+        <shaderType>EdgeDetect</shaderType><drawSize>(1,1)</drawSize>
+      </blueprintGraphicData>
+    </building>
+  </ThingDef>
+</Defs>

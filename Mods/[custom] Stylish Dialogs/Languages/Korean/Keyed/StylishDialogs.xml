@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SD_Threat>위협</SD_Threat>
+    <SD_Warning>경고</SD_Warning>
+    <SD_Caution>주의</SD_Caution>
+    <SD_GoodNews>호재</SD_GoodNews>
+    <SD_WorldEvent>세계적 사건</SD_WorldEvent>
+    <SD_Quest>임무</SD_Quest>
+    <SD_Notice>알림</SD_Notice>
+    <SD_NoticeSetting>그 외 편지 (알림)</SD_NoticeSetting>
+    <SD_ArrivalHeading>편지 자동 열기</SD_ArrivalHeading>
+    <SD_ArrivalSettings>선택한 종류의 편지가 도착하면 자동으로 팝업을 엽니다. 응답 기한이 임박한 편지와 선택이 필요한 사건 창은 설정과 관계없이 열립니다.</SD_ArrivalSettings>
+    <SD_ThreatTip>습격, 곤충 군락, 메카노이드 전초기지 같은 즉각적인 위협 편지를 자동으로 엽니다.</SD_ThreatTip>
+    <SD_WarningTip>폭염, 한파, 유독성 낙진처럼 대비가 필요한 경고 편지를 자동으로 엽니다.</SD_WarningTip>
+    <SD_CautionTip>질병 발생, 정신 이상, 설비 고장 같은 나쁜 소식을 자동으로 엽니다.</SD_CautionTip>
+    <SD_GoodNewsTip>오로라, 암브로시아 발아, 상단 방문 같은 반가운 소식을 자동으로 엽니다.</SD_GoodNewsTip>
+    <SD_WorldEventTip>장기적인 기후나 세계 변화를 알리는 보라색 사건 편지를 자동으로 엽니다.</SD_WorldEventTip>
+    <SD_QuestTip>새 임무가 도착하면 편지 창으로 알려 줍니다. 창을 닫아도 임무는 거절되지 않으며, 임무 보기를 누르면 퀘스트 탭으로 이동합니다.</SD_QuestTip>
+    <SD_NoticeTip>일반 알림과 위 분류에 속하지 않는 나머지 편지(모드 전용 편지 포함)를 자동으로 엽니다.</SD_NoticeTip>
+    <SD_AutoPopupPause>자동 팝업 일시정지</SD_AutoPopupPause>
+    <SD_AutoPopupPauseOffNote>일반 편지가 열려도 지도와 카메라를 바로 조작할 수 있습니다.</SD_AutoPopupPauseOffNote>
+    <SD_AutoPopupPauseOnNote>편지가 자동으로 열릴 때 게임을 일시정지합니다.</SD_AutoPopupPauseOnNote>
+    <SD_AutoPopupPauseTip>끄면 일반 편지와 새 임무 알림이 자동으로 열려도 게임이 멈추지 않고, 창 바깥의 지도와 카메라를 그대로 조작할 수 있습니다.&#10;&#10;응답 기한이 있는 편지나 결정을 내려야 하는 창은 평소처럼 일시정지되며, 위협 도착으로 게임이 이미 멈춰 있었다면 그 상태도 유지됩니다.</SD_AutoPopupPauseTip>
+    <SD_DisplayHeading>창 동작 및 표시</SD_DisplayHeading>
+    <SD_OpeningAnimation>팝업 애니메이션</SD_OpeningAnimation>
+    <SD_OpeningAnimationOnNote>편지가 열리고 닫힐 때 연출 애니메이션을 재생합니다.</SD_OpeningAnimationOnNote>
+    <SD_OpeningAnimationOffNote>애니메이션 없이 편지를 바로 열고 닫습니다.</SD_OpeningAnimationOffNote>
+    <SD_OpeningAnimationTip>편지가 열리고 닫힐 때 연출 애니메이션을 재생합니다. 끄면 연출 없이 바로 열리고 닫힙니다.&#10;&#10;연출 도중 창을 클릭하면 애니메이션만 즉시 건너뛸 수 있으며, 일시정지 상태에서도 정상 재생됩니다.</SD_OpeningAnimationTip>
+    <SD_EditPlacement>창 배치 조정</SD_EditPlacement>
+    <SD_EditPlacementTip>배치 편집기를 열어 팝업 창의 크기와 화면 위치를 조정합니다.</SD_EditPlacementTip>
+    <SD_PlacementSummaryDefault>현재: 기본 위치 (크기 100%, 화면 중앙)</SD_PlacementSummaryDefault>
+    <SD_PlacementSummaryCustom>현재: 크기 {0}%, 가로 {1}, 세로 {2}</SD_PlacementSummaryCustom>
+    <SD_PlacementTitle>창 배치 편집</SD_PlacementTitle>
+    <SD_PlacementShortcut>드래그 또는 방향키로 이동, Enter로 숫자 미리보기</SD_PlacementShortcut>
+    <SD_PlacementSize>크기 (%)</SD_PlacementSize>
+    <SD_PlacementSizeTip>팝업 창의 크기를 50%에서 200% 사이로 조절합니다. 본문 글자 크기는 그대로 유지됩니다.</SD_PlacementSizeTip>
+    <SD_PlacementX>가로 위치</SD_PlacementX>
+    <SD_PlacementXTip>화면 중앙이 0이며, 오른쪽으로 갈수록 커집니다.</SD_PlacementXTip>
+    <SD_PlacementY>세로 위치</SD_PlacementY>
+    <SD_PlacementYTip>화면 중앙이 0이며, 아래쪽으로 갈수록 커집니다.</SD_PlacementYTip>
+    <SD_PlacementReset>기본 배치로</SD_PlacementReset>
+    <SD_PlacementResetTip>편집 중인 크기와 위치를 화면 중앙, 100%로 되돌립니다. ‘적용’을 눌러야 저장됩니다.</SD_PlacementResetTip>
+    <SD_PlacementCancelTip>바꾼 내용을 버리고 이전 배치로 돌아갑니다.</SD_PlacementCancelTip>
+    <SD_PlacementApply>적용</SD_PlacementApply>
+    <SD_PlacementApplyTip>현재 크기와 위치를 저장하고 팝업 창에 바로 반영합니다.</SD_PlacementApplyTip>
+    <SD_PlacementSample>배치 조정 중</SD_PlacementSample>
+    <SD_PlacementHint>이 창을 마우스로 끌거나 방향키로 움직여 위치를 조절할 수 있습니다.&#10;&#10;아래 패널에서 크기와 좌표를 세밀하게 조정할 수도 있으며, ‘적용’을 누르면 저장됩니다.</SD_PlacementHint>
+    <SD_PortraitHeading>이야기꾼 초상화</SD_PortraitHeading>
+    <SD_PortraitSummary>편지 창에 표시되는 초상화와 이름만 바뀝니다. 실제 이야기꾼과 사건 진행에는 영향을 주지 않습니다.</SD_PortraitSummary>
+    <SD_PortraitStoryteller>이야기꾼</SD_PortraitStoryteller>
+    <SD_PortraitStorytellerTip>편지 창에 나올 초상화와 이름을 고릅니다. 변경 내용은 새로 열리는 편지부터 적용되며, 선택한 이야기꾼을 불러올 수 없으면 현재 게임의 이야기꾼으로 표시됩니다.</SD_PortraitStorytellerTip>
+    <SD_PortraitCurrent>현재 이야기꾼 따르기</SD_PortraitCurrent>
+    <SD_CustomPortrait>사용자 지정</SD_CustomPortrait>
+    <SD_CustomName>표시 이름</SD_CustomName>
+    <SD_CustomPath>이미지 경로</SD_CustomPath>
+    <SD_CustomImport>등록</SD_CustomImport>
+    <SD_CustomPathTip>PNG 파일 경로를 붙여 넣고 Enter 또는 ‘등록’을 누르세요. 탐색기의 ‘경로로 복사’로 얻은 따옴표 포함 경로도 그대로 넣을 수 있습니다. 배경이 투명한 PNG 이미지를 권장합니다.</SD_CustomPathTip>
+    <SD_CustomPathExample>D:\Pictures\portrait.png</SD_CustomPathExample>
+    <SD_CustomImageTip>PNG 형식, 최대 4096×4096 픽셀, 20MB 이하</SD_CustomImageTip>
+    <SD_CustomRegistered>이미지를 등록했습니다.</SD_CustomRegistered>
+    <SD_CustomNoImage>등록된 이미지가 없어 현재 이야기꾼을 대신 표시합니다.</SD_CustomNoImage>
+    <SD_CustomImageError>이미지를 불러오지 못했습니다. 이전 설정을 유지합니다.</SD_CustomImageError>
+    <SD_CustomErrorMissing>해당 경로에서 파일을 찾지 못했습니다.</SD_CustomErrorMissing>
+    <SD_CustomErrorFormat>지원하지 않는 형식입니다. PNG 파일만 등록할 수 있습니다.</SD_CustomErrorFormat>
+    <SD_CustomErrorFileSize>파일 크기가 20MB를 넘습니다.</SD_CustomErrorFileSize>
+    <SD_CustomErrorDimension>이미지 크기가 4096×4096 픽셀을 넘습니다.</SD_CustomErrorDimension>
+    <SD_CustomSaveError>이미지를 저장하지 못했습니다. 폴더 권한이나 저장 공간을 확인해 주세요.</SD_CustomSaveError>
+    <SD_PreviewUnavailable>미리보기 없음</SD_PreviewUnavailable>
+</LanguageData>

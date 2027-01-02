@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="DoorBase">
+    <defName>MDV_DoorCurtain</defName>
+    <label>Door curtain</label>
+    <description>A door made of two curtains hanging from a fixed metal rod. It does not divide rooms or wake people sleeping on the other side.</description>
+    <thingClass>MoreDoorVariants.Building_DoorCurtain</thingClass>
+    <graphicData>
+      <texPath>Things/Building/DoorCurtain/Doorcurtain.mover</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.5,1.5)</drawSize>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+      <damageData><enabled>false</enabled></damageData>
+    </graphicData>
+    <uiIconPath>Things/Building/DoorCurtain/Doorcurtain_MenuIcon</uiIconPath>
+    <uiOrder>2055</uiOrder>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <constructionSkillPrerequisite>0</constructionSkillPrerequisite>
+    <stuffCategories Inherit="False"><li>Fabric</li><li>Leathery</li></stuffCategories>
+    <costStuffCount>25</costStuffCount>
+    <costList Inherit="False"><Steel>10</Steel></costList>
+    <minifiedDef IsNull="True" />
+    <thingCategories IsNull="True" />
+    <statBases>
+      <MaxHitPoints>20</MaxHitPoints>
+      <MarketValue>50</MarketValue>
+      <Beauty>0</Beauty>
+      <Flammability>1</Flammability>
+      <WorkToBuild>650</WorkToBuild>
+      <DoorOpenSpeed>4</DoorOpenSpeed>
+    </statBases>
+    <building>
+      <blueprintClass>Blueprint_Door</blueprintClass>
+      <blueprintGraphicData>
+        <texPath>Things/Building/DoorCurtain/Doorcurtain.mover</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>EdgeDetect</shaderType>
+        <drawSize>(1.5,1.5)</drawSize>
+        <drawRotated>false</drawRotated>
+        <allowFlip>false</allowFlip>
+      </blueprintGraphicData>
+      <paintable>true</paintable>
+      <roamerCanOpen>true</roamerCanOpen>
+      <alwaysExchangeVacuum>true</alwaysExchangeVacuum>
+      <isAirtight>false</isAirtight>
+      <isStuffableAirtight>false</isStuffableAirtight>
+      <doorTempEqualizeIntervalClosed>34</doorTempEqualizeIntervalClosed>
+      <doorTempEqualizeIntervalOpen>34</doorTempEqualizeIntervalOpen>
+      <doorTempEqualizeRate>0</doorTempEqualizeRate>
+      <doorTopGraphic>
+        <texPath>Things/Building/DoorCurtain/Doorcurtain.top</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <shaderType>Cutout</shaderType>
+        <drawSize>(1.5,1.5)</drawSize>
+        <drawRotated>false</drawRotated>
+        <allowFlip>false</allowFlip>
+        <color>(255,255,255,255)</color>
+        <damageData><enabled>false</enabled></damageData>
+      </doorTopGraphic>
+    </building>
+  </ThingDef>
+</Defs>

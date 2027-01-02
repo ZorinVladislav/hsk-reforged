@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_Set_ShowTooltips>Show hover tooltips</CDM_Set_ShowTooltips>
+  <CDM_ModDescription>Replaces the default RimWorld 1.6 and 1.7 developer menu with a more organized layout. Includes search, grouped categories, favorites, command history, 14 persistent quick toggles, hotkey support, instant hover tooltips, danger confirmations, a customizable top dev bar, and color themes.</CDM_ModDescription>
+  <CDM_Set_InstantTooltips>Show tooltips instantly (no hover delay)</CDM_Set_InstantTooltips>
+
+  <CDM_Tip_TabActions>All developer actions: spawning pawns &amp; items, raids, healing, map editing, and modded commands.</CDM_Tip_TabActions>
+  <CDM_Tip_TabSettings>Debug toggles (DebugSettings &amp; DebugViewSettings): god mode, path overlays, fog, power grids, FPS/TPS.</CDM_Tip_TabSettings>
+  <CDM_Tip_TabOutput>Technical developer output tables and diagnostic reports.</CDM_Tip_TabOutput>
+  <CDM_Tip_DetailsBtn>Show or hide the right panel with command info, sub-options, and execution history.</CDM_Tip_DetailsBtn>
+  <CDM_Tip_VanillaBtn>Open the standard vanilla RimWorld debug menu.</CDM_Tip_VanillaBtn>
+  <CDM_Tip_AllCat>Show all available commands in the current tab.</CDM_Tip_AllCat>
+  <CDM_Tip_FavCat>Commands starred for quick access.</CDM_Tip_FavCat>
+  <CDM_Tip_Star>Pin or unpin this command in Favorites and the bottom quick bar.</CDM_Tip_Star>
+  <CDM_Tip_HistoryBtn>Open recent execution history to re-run commands in one click.</CDM_Tip_HistoryBtn>
+  <CDM_Tip_RunBtn>Execute the selected command (or press Enter / double-click).</CDM_Tip_RunBtn>
+  <CDM_Tip_SearchBox>Search by localized or original command name and category. Shortcut: Ctrl+K.</CDM_Tip_SearchBox>
+  <CDM_Tip_CloseWindow>Close the developer menu (Esc).</CDM_Tip_CloseWindow>
+  <CDM_Tip_ModsHeader>Collapse or expand third-party mod categories.</CDM_Tip_ModsHeader>
+  <CDM_Tip_RightTabCmd>Show details and sub-options for the selected command.</CDM_Tip_RightTabCmd>
+  <CDM_Tip_RightTabHist>Show recently executed commands.</CDM_Tip_RightTabHist>
+  <CDM_Tip_RepeatBtn>Re-run this command.</CDM_Tip_RepeatBtn>
+  <CDM_Tip_CloseInspector>Collapse the right panel to widen the command list.</CDM_Tip_CloseInspector>
+  <CDM_Tip_FavQuick>Quickly run this favorited command.</CDM_Tip_FavQuick>
+  <CDM_Tip_BackSub>Return to the previous submenu level (Esc).</CDM_Tip_BackSub>
+
+  <CDM_SetTip_ReplaceVanilla>When disabled, the standard vanilla RimWorld debug menu opens instead.</CDM_SetTip_ReplaceVanilla>
+  <CDM_SetTip_OpenInspector>Keep the right Details panel expanded whenever you open the menu.</CDM_SetTip_OpenInspector>
+  <CDM_SetTip_CloseAfterRun>Automatically close the menu after running instant actions (map tools always close it).</CDM_SetTip_CloseAfterRun>
+  <CDM_SetTip_CleanLabels>Remove technical "T:" prefixes and trailing "..." from command labels.</CDM_SetTip_CleanLabels>
+  <CDM_SetTip_HighlightDanger>Tint destructive commands (kill, destroy, explosions) with a red icon.</CDM_SetTip_HighlightDanger>
+  <CDM_SetTip_CustomTopToolbar>Replace the default top dev icons with a compact collapsible toolbar.</CDM_SetTip_CustomTopToolbar>
+  <CDM_SetTip_ShowTooltips>Show descriptive tooltips when hovering buttons, categories, and commands.</CDM_SetTip_ShowTooltips>
+  <CDM_SetTip_InstantTooltips>Display tooltips immediately without RimWorld's default hover delay.</CDM_SetTip_InstantTooltips>
+
+  <CDM_Welcome_Title>Welcome to Clean Dev Menu</CDM_Welcome_Title>
+  <CDM_Welcome_Subtitle>Choose your preferred developer menu style. You can change the theme and all other options anytime in Options -> Mod Settings -> Clean Dev Menu.</CDM_Welcome_Subtitle>
+  <CDM_Welcome_SaveBtn>Save and Continue</CDM_Welcome_SaveBtn>
+  <CDM_Preview_Header>Style Preview</CDM_Preview_Header>
+  <CDM_Settings_Behavior>Behavior &amp; Interface</CDM_Settings_Behavior>
+  <CDM_Settings_Appearance>Appearance</CDM_Settings_Appearance>
+  <CDM_Settings_Maintenance>Data Management</CDM_Settings_Maintenance>
+
+  <CDM_Theme_Custom>Custom</CDM_Theme_Custom>
+  <CDM_SetTab_Appearance>Appearance</CDM_SetTab_Appearance>
+  <CDM_SetTab_Quick>Quick Bar &amp; Hotkey</CDM_SetTab_Quick>
+  <CDM_SetTab_Behavior>Behavior &amp; Data</CDM_SetTab_Behavior>
+  <CDM_Set_CustomHue>Accent Hue</CDM_Set_CustomHue>
+  <CDM_Set_CustomSat>Saturation</CDM_Set_CustomSat>
+  <CDM_Set_CustomBg>Background Brightness</CDM_Set_CustomBg>
+  <CDM_Set_Density>Row Density</CDM_Set_Density>
+  <CDM_Density_Compact>Compact</CDM_Density_Compact>
+  <CDM_Density_Normal>Normal</CDM_Density_Normal>
+  <CDM_Density_Large>Large</CDM_Density_Large>
+  <CDM_Set_WindowWidth>Menu Window Width</CDM_Set_WindowWidth>
+  <CDM_Set_HotkeySection>Hotkey &amp; Top Toolbar</CDM_Set_HotkeySection>
+  <CDM_Set_Hotkey>Toggle Menu Hotkey</CDM_Set_Hotkey>
+  <CDM_Hotkey_None>Disabled</CDM_Hotkey_None>
+  <CDM_SetTip_Hotkey>Quickly open or close the developer menu from anywhere (active while Dev Mode is enabled).</CDM_SetTip_Hotkey>
+  <CDM_Set_QuickSection>Sidebar Quick Toggles</CDM_Set_QuickSection>
+  <CDM_Set_QuickNote>Choose which quick toggles appear at the bottom of the left sidebar:</CDM_Set_QuickNote>
+  <CDM_Set_TestMenu>Open Menu (Preview)</CDM_Set_TestMenu>
+  <CDM_SetTip_TestMenu>Open Clean Dev Menu right now to test your theme, width, and row density.</CDM_SetTip_TestMenu>
+
+  <CDM_Bar_Log>Log</CDM_Bar_Log>
+  <CDM_Bar_Inspect>Inspect</CDM_Bar_Inspect>
+  <CDM_Bar_Quick>Palette</CDM_Bar_Quick>
+  <CDM_Bar_God>God</CDM_Bar_God>
+  <CDM_Tip_DragBar>Drag with left mouse button to place the toolbar anywhere on screen</CDM_Tip_DragBar>
+  <CDM_Set_ToolbarSize>Top toolbar size</CDM_Set_ToolbarSize>
+  <CDM_Set_ToolbarPos>Top toolbar position</CDM_Set_ToolbarPos>
+  <CDM_Pos_Left>Left</CDM_Pos_Left>
+  <CDM_Pos_Center>Center</CDM_Pos_Center>
+  <CDM_Pos_Right>Right</CDM_Pos_Right>
+  <CDM_Pos_Free>Free</CDM_Pos_Free>
+  <CDM_Set_ToolbarLabels>Show text labels on toolbar buttons</CDM_Set_ToolbarLabels>
+  <CDM_SetTip_ToolbarLabels>Display short text labels next to icons on the top dev bar (Log, Inspect, Palette, God).</CDM_SetTip_ToolbarLabels>
+  <CDM_Set_ToolbarOpacity>Toolbar background opacity</CDM_Set_ToolbarOpacity>
+
+  <CDM_ModSettingsBtn>Mod Settings</CDM_ModSettingsBtn>
+  <CDM_Tip_ModSettingsBtn>Open Clean Dev Menu settings (themes, width, quick cheats, and top toolbar).</CDM_Tip_ModSettingsBtn>
+  <CDM_Set_ConfirmDanger>Ask confirmation before dangerous actions</CDM_Set_ConfirmDanger>
+  <CDM_SetTip_ConfirmDanger>Shows a confirmation dialog before running instant destructive actions (such as destroying or regenerating the map).</CDM_SetTip_ConfirmDanger>
+  <CDM_ConfirmDangerTitle>Confirm Action</CDM_ConfirmDangerTitle>
+  <CDM_ConfirmDangerMsg>Run destructive command "{0}"?</CDM_ConfirmDangerMsg>
+  <CDM_ConfirmDangerBody>Command: "{0}"
+
+What it does: {1}
+
+Consequences: {2}</CDM_ConfirmDangerBody>
+
+  <CDM_Conseq_Map>The current colony map may be permanently deleted or regenerated from scratch. All buildings, items, and pawns on it will be lost unless you reload a save.</CDM_Conseq_Map>
+  <CDM_Conseq_Area>All structures, items, plants, and roofs in the affected area will be permanently erased. This cannot be undone without reloading a save.</CDM_Conseq_Area>
+  <CDM_Conseq_Units>Targeted or matching pawns/objects will be immediately destroyed without undo. You will need to reload a save or resurrect them if triggered by mistake.</CDM_Conseq_Units>
+  <CDM_Conseq_Combat>Triggers an immediate combat threat, explosion, fire, or mental break that may harm colonists or your base.</CDM_Conseq_Combat>
+  <CDM_Conseq_Fog>Re-covers enclosed rooms, caves, and ancient dangers across the map with fog of war.</CDM_Conseq_Fog>
+  <CDM_Conseq_Default>This destructive action cannot be undone. If anything goes wrong, you will need to reload your last save.</CDM_Conseq_Default>
+
+  <CDM_AutoDesc_Destroy>Permanently removes matching objects from the map ({0}).</CDM_AutoDesc_Destroy>
+  <CDM_AutoDesc_Kill>Deals damage or destroys the selected target on the map ({0}).</CDM_AutoDesc_Kill>
+  <CDM_AutoDesc_Spawn>Creates and places the selected object on the map ({0}).</CDM_AutoDesc_Spawn>
+  <CDM_AutoDesc_Log>Writes diagnostic technical details to the debug log ({0}).</CDM_AutoDesc_Log>
+  <CDM_AutoDesc_Flash>Temporarily highlights map cells for debugging ({0}).</CDM_AutoDesc_Flash>
+  <CDM_AutoDesc_Set>Modifies the specified property or state on the target ({0}).</CDM_AutoDesc_Set>
+  <CDM_AutoDesc_Add>Adds the specified effect, item, or trait ({0}).</CDM_AutoDesc_Add>
+  <CDM_AutoDesc_Remove>Removes, clears, or resets the specified state ({0}).</CDM_AutoDesc_Remove>
+  <CDM_AutoDesc_Toggle>Toggles the specified state on the selected target ({0}).</CDM_AutoDesc_Toggle>
+  <CDM_AutoDesc_Test>Runs a built-in RimWorld engine autotest ({0}).</CDM_AutoDesc_Test>
+  <CDM_AutoDesc_Gen>Generates structures or procedural map elements ({0}).</CDM_AutoDesc_Gen>
+  <CDM_AutoDesc_Force>Forces the specified game event or action to execute ({0}).</CDM_AutoDesc_Force>
+  <CDM_AutoDesc_Audio>Plays the selected sound, music track, or visual animation ({0}).</CDM_AutoDesc_Audio>
+  <CDM_AutoDesc_Env>Modifies map environment, plants, fog, or terrain ({0}).</CDM_AutoDesc_Env>
+  <CDM_ModeDesc_Tool>Map tool: select and click a target cell or pawn on the map ({0}).</CDM_ModeDesc_Tool>
+  <CDM_ModeDesc_Menu>Opens a list of options for "{0}".</CDM_ModeDesc_Menu>
+  <CDM_ModeDesc_Instant>Immediately executes "{0}" in the current game.</CDM_ModeDesc_Instant>
+  <CDM_Tip_SettingNamed>Debug toggle: "{0}" (click to enable or disable).</CDM_Tip_SettingNamed>
+
+  <CDM_QuickFastCrafting>Fast Crafting</CDM_QuickFastCrafting>
+  <CDM_QuickFastLearning>Fast Learning</CDM_QuickFastLearning>
+  <CDM_QuickFastCaravans>Fast Caravans</CDM_QuickFastCaravans>
+  <CDM_QuickUnlimitedPower>Unlimited Power</CDM_QuickUnlimitedPower>
+  <CDM_QuickInstantRecruit>Instant Recruit</CDM_QuickInstantRecruit>
+  <CDM_QuickNoPlayerDamage>Invincible Colonists</CDM_QuickNoPlayerDamage>
+  <CDM_QuickNoMentalBreaks>No Mental Breaks</CDM_QuickNoMentalBreaks>
+  <CDM_QuickNoDiseases>No Diseases</CDM_QuickNoDiseases>
+  <CDM_QuickNoFog>Disable Fog of War</CDM_QuickNoFog>
+  <CDM_QuickShowFps>Show FPS</CDM_QuickShowFps>
+  <CDM_QuickShowTps>Show TPS</CDM_QuickShowTps>
+
+  <CDM_Tip_QuickFastCrafting>Instantly finishes crafting bills at all workbenches.</CDM_Tip_QuickFastCrafting>
+  <CDM_Tip_QuickFastLearning>Colonists and children gain skills and learning dramatically faster.</CDM_Tip_QuickFastLearning>
+  <CDM_Tip_QuickFastCaravans>Caravans travel across the world map at extreme speed.</CDM_Tip_QuickFastCaravans>
+  <CDM_Tip_QuickUnlimitedPower>Supplies infinite power to every power net in the colony.</CDM_Tip_QuickUnlimitedPower>
+  <CDM_Tip_QuickInstantRecruit>Recruits prisoners on the first attempt regardless of resistance.</CDM_Tip_QuickInstantRecruit>
+  <CDM_Tip_QuickNoPlayerDamage>Prevents player colonists and tamed animals from taking damage.</CDM_Tip_QuickNoPlayerDamage>
+  <CDM_Tip_QuickNoMentalBreaks>Disables random mental breaks caused by low mood.</CDM_Tip_QuickNoMentalBreaks>
+  <CDM_Tip_QuickNoDiseases>Disables random illness and disease outbreaks.</CDM_Tip_QuickNoDiseases>
+  <CDM_Tip_QuickNoFog>Reveals all fogged caves, ancient dangers, and hidden rooms on the map.</CDM_Tip_QuickNoFog>
+  <CDM_Tip_QuickShowFps>Displays the frames-per-second (FPS) counter on screen.</CDM_Tip_QuickShowFps>
+  <CDM_Tip_QuickShowTps>Displays the simulation ticks-per-second (TPS) counter on screen.</CDM_Tip_QuickShowTps>
+
+  <CDM_Tip_FilterAll>Show all commands without filtering.</CDM_Tip_FilterAll>
+  <CDM_Tip_FilterBase>Show only built-in RimWorld and official DLC commands.</CDM_Tip_FilterBase>
+  <CDM_Tip_FilterMod>Show only commands added by third-party mods.</CDM_Tip_FilterMod>
+  <CDM_Tip_FilterSafe>Hide destructive actions (kill, destroy, explosions).</CDM_Tip_FilterSafe>
+
+  <CDM_Tip_QuickGod>Instant free building and deconstruction without materials.</CDM_Tip_QuickGod>
+  <CDM_Tip_QuickFastResearch>Colonists finish active research projects in seconds.</CDM_Tip_QuickFastResearch>
+  <CDM_Tip_QuickPause>Pause or unpause the game while keeping the dev menu open.</CDM_Tip_QuickPause>
+
+  <CDM_CatTip_Combat>Killing, destroying objects, damage, explosions, fire, and enemy control.</CDM_CatTip_Combat>
+  <CDM_CatTip_Spawning>Spawning pawns, animals, items, weapons, apparel, mechanoids, and structures.</CDM_CatTip_Spawning>
+  <CDM_CatTip_PawnSkills>Skills, passions, traits, genes, xenotypes, psylinks, and royal titles.</CDM_CatTip_PawnSkills>
+  <CDM_CatTip_PawnHealth>Healing, hediffs, resurrection, mental breaks, inspirations, and aging.</CDM_CatTip_PawnHealth>
+  <CDM_CatTip_PawnSocial>Recruiting, slavery, resistance, will, ideology, faction relations, and taming.</CDM_CatTip_PawnSocial>
+  <CDM_CatTip_Events>Raids, trade caravans, incidents, quests, weather, and map conditions.</CDM_CatTip_Events>
+  <CDM_CatTip_MapEdit>Terrain, roofs, fog, snow, pollution, clearing areas, plants, research, and time.</CDM_CatTip_MapEdit>
+  <CDM_CatTip_WorldGen>Map regeneration, pocket maps, landmarks, biomes, pathing, and world objects.</CDM_CatTip_WorldGen>
+  <CDM_CatTip_DebugTech>Logs, cell flashes, autotests, audio, lighting, and hot-reloading Defs.</CDM_CatTip_DebugTech>
+  <CDM_CatTip_ModFallback>Debug actions from mod ({0}).</CDM_CatTip_ModFallback>
+
+  <CDM_Tip_ModCmdFallback>Debug command added by mod ({0}).</CDM_Tip_ModCmdFallback>
+  <CDM_Tip_CoreCmdFallback>Built-in RimWorld command in "{0}".</CDM_Tip_CoreCmdFallback>
+  <CDM_Tip_SettingFallback>RimWorld debug toggle (click to enable or disable).</CDM_Tip_SettingFallback>
+</LanguageData>

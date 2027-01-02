@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MDV_RepairDoor.label>파손된 격벽 문 점검</MDV_RepairDoor.label>
+  <MDV_RepairDoor.verb>점검</MDV_RepairDoor.verb>
+  <MDV_RepairDoor.gerund>점검</MDV_RepairDoor.gerund>
+</LanguageData>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CDM_Set_ShowTooltips>Показывать всплывающие подсказки</CDM_Set_ShowTooltips>
+  <CDM_ModDescription>Заменяет стандартное меню разработчика RimWorld 1.6 и 1.7 на удобный и понятный интерфейс. Включает быстрый поиск, 9 категорий и отдельный блок модов, избранное, историю, 14 сохраняемых быстрых читов, горячую клавишу, мгновенные подсказки, подтверждение опасных команд, настраиваемую верхнюю панель и цветовые темы.</CDM_ModDescription>
+  <CDM_Set_InstantTooltips>Мгновенные подсказки при наведении (без задержки)</CDM_Set_InstantTooltips>
+
+  <!-- UI Tooltips -->
+  <CDM_Tip_TabActions>Все игровые команды разработчика: спавн пешек и предметов, рейды, лечение, редактирование карты и команды модов.</CDM_Tip_TabActions>
+  <CDM_Tip_TabSettings>Переключатели отладки игры: режим бога, отрисовка путей, тумана, электросетей, счётчики FPS/TPS и логи.</CDM_Tip_TabSettings>
+  <CDM_Tip_TabOutput>Технические таблицы и отчёты разработчика (выводятся в лог или сохраняются в файл).</CDM_Tip_TabOutput>
+  <CDM_Tip_DetailsBtn>Открывает или скрывает правую панель с информацией о команде, подвариантами и журналом истории.</CDM_Tip_DetailsBtn>
+  <CDM_Tip_VanillaBtn>Открывает исходное стандартное меню разработчика RimWorld в обход Clean Dev Menu.</CDM_Tip_VanillaBtn>
+  <CDM_Tip_AllCat>Показать все доступные команды текущей вкладки.</CDM_Tip_AllCat>
+  <CDM_Tip_FavCat>Команды, отмеченные звёздочкой для быстрого доступа.</CDM_Tip_FavCat>
+  <CDM_Tip_Star>Добавить или убрать команду из «Избранного» и нижней панели быстрого доступа.</CDM_Tip_Star>
+  <CDM_Tip_HistoryBtn>Открыть журнал последних запущенных команд с возможностью повторить любую в один клик.</CDM_Tip_HistoryBtn>
+  <CDM_Tip_RunBtn>Выполнить выбранную команду (или нажать Enter / двойной клик по строке).</CDM_Tip_RunBtn>
+  <CDM_Tip_SearchBox>Поиск сразу по русскому и английскому названию команды или категории. Горячая клавиша: Ctrl+K.</CDM_Tip_SearchBox>
+  <CDM_Tip_CloseWindow>Закрыть меню разработчика (клавиша Esc).</CDM_Tip_CloseWindow>
+  <CDM_Tip_ModsHeader>Свернуть или развернуть список категорий от сторонних модов.</CDM_Tip_ModsHeader>
+  <CDM_Tip_RightTabCmd>Показать подробности выбранной команды и список её подвариантов.</CDM_Tip_RightTabCmd>
+  <CDM_Tip_RightTabHist>Показать журнал последних запущенных команд.</CDM_Tip_RightTabHist>
+  <CDM_Tip_RepeatBtn>Повторить эту команду ещё раз.</CDM_Tip_RepeatBtn>
+  <CDM_Tip_CloseInspector>Свернуть правую панель и расширить список команд.</CDM_Tip_CloseInspector>
+  <CDM_Tip_FavQuick>Быстрый запуск избранной команды в один клик.</CDM_Tip_FavQuick>
+  <CDM_Tip_BackSub>Вернуться на предыдущий уровень подменю (или клавиша Esc).</CDM_Tip_BackSub>
+
+  <!-- Settings Tooltips -->
+  <CDM_SetTip_ReplaceVanilla>Если выключено, открывается стандартное меню RimWorld.</CDM_SetTip_ReplaceVanilla>
+  <CDM_SetTip_OpenInspector>Если включено, правая панель «Детали» будет открыта сразу при запуске меню.</CDM_SetTip_OpenInspector>
+  <CDM_SetTip_CloseAfterRun>Автоматически закрывать окно после запуска мгновенных команд (инструменты карты всегда закрывают окно).</CDM_SetTip_CloseAfterRun>
+  <CDM_SetTip_CleanLabels>Убирает технические префиксы «T:» и многоточия «...» в конце названий команд.</CDM_SetTip_CleanLabels>
+  <CDM_SetTip_HighlightDanger>Окрашивает иконку разрушительных команд (убийство, уничтожение, взрывы) в красный цвет.</CDM_SetTip_HighlightDanger>
+  <CDM_SetTip_CustomTopToolbar>Заменяет стандартный верхний ряд иконок разработчика на компактную сворачиваемую полоску.</CDM_SetTip_CustomTopToolbar>
+  <CDM_SetTip_ShowTooltips>Включает всплывающие описания при наведении мыши на кнопки, категории и команды.</CDM_SetTip_ShowTooltips>
+  <CDM_SetTip_InstantTooltips>Показывать подсказки сразу без стандартной задержки RimWorld.</CDM_SetTip_InstantTooltips>
+
+  <!-- First-run & Settings UI -->
+  <CDM_Welcome_Title>Добро пожаловать в Clean Dev Menu</CDM_Welcome_Title>
+  <CDM_Welcome_Subtitle>Выбери удобный стиль меню разработчика. Поменять тему и любые настройки можно в любой момент в меню «Настройки / Настройки модов / Clean Dev Menu».</CDM_Welcome_Subtitle>
+  <CDM_Welcome_SaveBtn>Сохранить и продолжить</CDM_Welcome_SaveBtn>
+  <CDM_Preview_Header>Предпросмотр стиля</CDM_Preview_Header>
+  <CDM_Settings_Behavior>Поведение и интерфейс</CDM_Settings_Behavior>
+  <CDM_Settings_Appearance>Оформление</CDM_Settings_Appearance>
+  <CDM_Settings_Maintenance>Управление данными</CDM_Settings_Maintenance>
+
+  <CDM_Theme_Custom>Свой цвет</CDM_Theme_Custom>
+  <CDM_SetTab_Appearance>Оформление</CDM_SetTab_Appearance>
+  <CDM_SetTab_Quick>Быстрые кнопки и клавиша</CDM_SetTab_Quick>
+  <CDM_SetTab_Behavior>Поведение и данные</CDM_SetTab_Behavior>
+  <CDM_Set_CustomHue>Оттенок акцента</CDM_Set_CustomHue>
+  <CDM_Set_CustomSat>Насыщенность</CDM_Set_CustomSat>
+  <CDM_Set_CustomBg>Яркость фона</CDM_Set_CustomBg>
+  <CDM_Set_Density>Плотность списка команд</CDM_Set_Density>
+  <CDM_Density_Compact>Компактно</CDM_Density_Compact>
+  <CDM_Density_Normal>Обычно</CDM_Density_Normal>
+  <CDM_Density_Large>Крупно</CDM_Density_Large>
+  <CDM_Set_WindowWidth>Ширина окна меню</CDM_Set_WindowWidth>
+  <CDM_Set_HotkeySection>Горячая клавиша и верхняя панель</CDM_Set_HotkeySection>
+  <CDM_Set_Hotkey>Клавиша открытия меню</CDM_Set_Hotkey>
+  <CDM_Hotkey_None>Отключено</CDM_Hotkey_None>
+  <CDM_SetTip_Hotkey>Быстрое открытие и закрытие меню разработчика с клавиатуры (работает при включённом режиме разработчика).</CDM_SetTip_Hotkey>
+  <CDM_Set_QuickSection>Быстрые переключатели в меню</CDM_Set_QuickSection>
+  <CDM_Set_QuickNote>Выбери, какие переключатели отображать внизу левой панели меню разработчика:</CDM_Set_QuickNote>
+  <CDM_Set_TestMenu>Открыть меню (тест)</CDM_Set_TestMenu>
+  <CDM_SetTip_TestMenu>Сразу открыть окно Clean Dev Menu поверх настроек, чтобы проверить выбранную тему, ширину и плотность.</CDM_SetTip_TestMenu>
+
+  <CDM_Bar_Log>Лог</CDM_Bar_Log>
+  <CDM_Bar_Inspect>Осмотр</CDM_Bar_Inspect>
+  <CDM_Bar_Quick>Панель</CDM_Bar_Quick>
+  <CDM_Bar_God>Бог</CDM_Bar_God>
+  <CDM_Tip_DragBar>Зажми ЛКМ, чтобы перетащить панель в любое место экрана</CDM_Tip_DragBar>
+  <CDM_Set_ToolbarSize>Размер верхней панели</CDM_Set_ToolbarSize>
+  <CDM_Set_ToolbarPos>Положение верхней панели</CDM_Set_ToolbarPos>
+  <CDM_Pos_Left>Слева</CDM_Pos_Left>
+  <CDM_Pos_Center>Центр</CDM_Pos_Center>
+  <CDM_Pos_Right>Справа</CDM_Pos_Right>
+  <CDM_Pos_Free>Свободно</CDM_Pos_Free>
+  <CDM_Set_ToolbarLabels>Показывать подписи на кнопках панели</CDM_Set_ToolbarLabels>
+  <CDM_SetTip_ToolbarLabels>Добавляет короткие текстовые подписи рядом с иконками на верхней панели (Лог, Осмотр, Панель, Бог).</CDM_SetTip_ToolbarLabels>
+  <CDM_Set_ToolbarOpacity>Прозрачность фона панели</CDM_Set_ToolbarOpacity>
+
+  <CDM_ModSettingsBtn>Настройки мода</CDM_ModSettingsBtn>
+  <CDM_Tip_ModSettingsBtn>Открыть настройки Clean Dev Menu (тема, ширина, быстрые читы и верхняя панель).</CDM_Tip_ModSettingsBtn>
+  <CDM_Set_ConfirmDanger>Спрашивать подтверждение для опасных команд</CDM_Set_ConfirmDanger>
+  <CDM_SetTip_ConfirmDanger>Показывает окно подтверждения перед запуском мгновенных разрушительных команд (например, удаление или перегенерация карты).</CDM_SetTip_ConfirmDanger>
+  <CDM_ConfirmDangerTitle>Подтверждение</CDM_ConfirmDangerTitle>
+  <CDM_ConfirmDangerMsg>Выполнить опасную команду «{0}»?</CDM_ConfirmDangerMsg>
+  <CDM_ConfirmDangerBody>Команда: «{0}»
+
+Что делает: {1}
+
+Последствия: {2}</CDM_ConfirmDangerBody>
+
+  <CDM_Conseq_Map>Текущая карта колонии может быть полностью удалена или пересоздана с нуля. Все постройки, предметы и пешки на ней пропадут без возможности отмены (вернуть можно только загрузкой сохранения).</CDM_Conseq_Map>
+  <CDM_Conseq_Area>Все постройки, предметы, растения и ресурсы в затронутой области будут безвозвратно удалены. Отменить действие без загрузки сохранения нельзя.</CDM_Conseq_Area>
+  <CDM_Conseq_Units>Выбранные или все подходящие пешки/объекты будут мгновенно уничтожены без возможности отмены. Если зацепить нужного персонажа, вернуть его можно только загрузкой сохранения или воскрешением.</CDM_Conseq_Units>
+  <CDM_Conseq_Combat>На карте сразу начнётся опасное боевое событие, взрыв, пожар или нервный срыв, и колонисты могут пострадать.</CDM_Conseq_Combat>
+  <CDM_Conseq_Fog>Вся карта снова покроется туманом войны, скрывая закрытые комнаты, пещеры и древние опасности.</CDM_Conseq_Fog>
+  <CDM_Conseq_Default>Это разрушительное действие нельзя отменить. Если что-то пойдёт не так, придётся загружать последнее сохранение.</CDM_Conseq_Default>
+
+  <CDM_AutoDesc_Destroy>Безвозвратно удаляет указанные объекты с карты ({0}).</CDM_AutoDesc_Destroy>
+  <CDM_AutoDesc_Kill>Наносит урон или уничтожает выбранную цель на карте ({0}).</CDM_AutoDesc_Kill>
+  <CDM_AutoDesc_Spawn>Создаёт и размещает выбранный объект на карте ({0}).</CDM_AutoDesc_Spawn>
+  <CDM_AutoDesc_Log>Выводит техническую отладочную информацию в окно лога ({0}).</CDM_AutoDesc_Log>
+  <CDM_AutoDesc_Flash>Временно подсвечивает нужные клетки на карте для проверки ({0}).</CDM_AutoDesc_Flash>
+  <CDM_AutoDesc_Set>Изменяет указанный параметр или состояние у выбранной цели ({0}).</CDM_AutoDesc_Set>
+  <CDM_AutoDesc_Add>Добавляет выбранный эффект, предмет или свойство ({0}).</CDM_AutoDesc_Add>
+  <CDM_AutoDesc_Remove>Удаляет, очищает или сбрасывает указанное состояние ({0}).</CDM_AutoDesc_Remove>
+  <CDM_AutoDesc_Toggle>Включает или выключает указанный параметр на выбранной цели ({0}).</CDM_AutoDesc_Toggle>
+  <CDM_AutoDesc_Test>Запускает встроенный автоматический тест движка RimWorld ({0}).</CDM_AutoDesc_Test>
+  <CDM_AutoDesc_Gen>Генерирует и создаёт выбранные структуры или элементы на карте ({0}).</CDM_AutoDesc_Gen>
+  <CDM_AutoDesc_Force>Принудительно запускает указанное игровое событие или действие ({0}).</CDM_AutoDesc_Force>
+  <CDM_AutoDesc_Audio>Проигрывает выбранный звук, музыку или визуальный эффект ({0}).</CDM_AutoDesc_Audio>
+  <CDM_AutoDesc_Env>Изменяет окружение, растения, погоду или покрытие на карте ({0}).</CDM_AutoDesc_Env>
+  <CDM_ModeDesc_Tool>Инструмент карты: выбери команду и кликни по нужной цели на карте ({0}).</CDM_ModeDesc_Tool>
+  <CDM_ModeDesc_Menu>Открывает список доступных вариантов для команды «{0}».</CDM_ModeDesc_Menu>
+  <CDM_ModeDesc_Instant>Мгновенно применяет действие «{0}» в текущей игре.</CDM_ModeDesc_Instant>
+  <CDM_Tip_SettingNamed>Переключатель отладки: «{0}» (клик включает или выключает).</CDM_Tip_SettingNamed>
+
+  <CDM_QuickFastCrafting>Быстрый крафт</CDM_QuickFastCrafting>
+  <CDM_QuickFastLearning>Быстрое обучение</CDM_QuickFastLearning>
+  <CDM_QuickFastCaravans>Быстрые караваны</CDM_QuickFastCaravans>
+  <CDM_QuickUnlimitedPower>Бесконечная энергия</CDM_QuickUnlimitedPower>
+  <CDM_QuickInstantRecruit>Мгновенная вербовка</CDM_QuickInstantRecruit>
+  <CDM_QuickNoPlayerDamage>Бессмертие колонистов</CDM_QuickNoPlayerDamage>
+  <CDM_QuickNoMentalBreaks>Без нервных срывов</CDM_QuickNoMentalBreaks>
+  <CDM_QuickNoDiseases>Без болезней</CDM_QuickNoDiseases>
+  <CDM_QuickNoFog>Убрать туман войны</CDM_QuickNoFog>
+  <CDM_QuickShowFps>Счётчик FPS</CDM_QuickShowFps>
+  <CDM_QuickShowTps>Счётчик TPS</CDM_QuickShowTps>
+
+  <CDM_Tip_QuickFastCrafting>Мгновенное изготовление предметов, оружия и одежды на любых верстаках.</CDM_Tip_QuickFastCrafting>
+  <CDM_Tip_QuickFastLearning>Колонисты и дети прокачивают навыки многократно быстрее.</CDM_Tip_QuickFastLearning>
+  <CDM_Tip_QuickFastCaravans>Караваны передвигаются по карте мира с огромной скоростью.</CDM_Tip_QuickFastCaravans>
+  <CDM_Tip_QuickUnlimitedPower>Вся электросеть колонии получает бесконечную мощность без генераторов.</CDM_Tip_QuickUnlimitedPower>
+  <CDM_Tip_QuickInstantRecruit>Пленники вербуются с первой попытки без снижения сопротивления.</CDM_Tip_QuickInstantRecruit>
+  <CDM_Tip_QuickNoPlayerDamage>Колонисты и животные игрока вообще не получают урон в бою.</CDM_Tip_QuickNoPlayerDamage>
+  <CDM_Tip_QuickNoMentalBreaks>Отключает случайные нервные срывы у колонистов при плохом настроении.</CDM_Tip_QuickNoMentalBreaks>
+  <CDM_Tip_QuickNoDiseases>Отключает случайные болезни, чуму и инфекции у колонистов.</CDM_Tip_QuickNoDiseases>
+  <CDM_Tip_QuickNoFog>Убирает туман войны на карте, открывая все скрытые пещеры и древние опасности.</CDM_Tip_QuickNoFog>
+  <CDM_Tip_QuickShowFps>Показывает текущий счётчик кадров в секунду (FPS) в углу экрана.</CDM_Tip_QuickShowFps>
+  <CDM_Tip_QuickShowTps>Показывает скорость симуляции игры (TPS) в углу экрана.</CDM_Tip_QuickShowTps>
+
+  <CDM_Tip_FilterAll>Показать все команды без ограничений.</CDM_Tip_FilterAll>
+  <CDM_Tip_FilterBase>Показать только встроенные команды RimWorld и официальных DLC.</CDM_Tip_FilterBase>
+  <CDM_Tip_FilterMod>Показать только команды, добавленные сторонними модами.</CDM_Tip_FilterMod>
+  <CDM_Tip_FilterSafe>Скрыть опасные и разрушительные команды (убийство, уничтожение, взрывы).</CDM_Tip_FilterSafe>
+
+  <CDM_Tip_QuickGod>Мгновенное строительство и снос любых построек без траты ресурсов и времени.</CDM_Tip_QuickGod>
+  <CDM_Tip_QuickFastResearch>Колонисты изучают выбранную технологию за исследовательским столом за пару секунд.</CDM_Tip_QuickFastResearch>
+  <CDM_Tip_QuickPause>Ставит игру на паузу или снимает с паузы, не закрывая меню разработчика.</CDM_Tip_QuickPause>
+
+  <!-- Smart Category Tooltips -->
+  <CDM_CatTip_Combat>Убийство и уничтожение объектов, нанесение урона, взрывы, огонь и управление врагами.</CDM_CatTip_Combat>
+  <CDM_CatTip_Spawning>Создание пешек, животных, предметов, оружия, одежды, механоидов и готовых построек.</CDM_CatTip_Spawning>
+  <CDM_CatTip_PawnSkills>Навыки, интересы, черты характера, гены, ксенотипы, пси-связь и королевские титулы.</CDM_CatTip_PawnSkills>
+  <CDM_CatTip_PawnHealth>Лечение ран, болезни и состояния (Hediff), воскрешение, психические срывы, вдохновение и возраст.</CDM_CatTip_PawnHealth>
+  <CDM_CatTip_PawnSocial>Вербовка, рабство, сопротивление, воля, идеология, отношения фракций и приручение животных.</CDM_CatTip_PawnSocial>
+  <CDM_CatTip_Events>Рейды, торговые караваны, инциденты, генерация квестов, смена погоды и условий карты.</CDM_CatTip_Events>
+  <CDM_CatTip_MapEdit>Почва, крыши, туман войны, снег, загрязнение, очистка областей, растения, исследования и промотка времени.</CDM_CatTip_MapEdit>
+  <CDM_CatTip_WorldGen>Перегенерация карты, карманные карты, ориентиры, биомы, поиск пути и объекты на карте мира.</CDM_CatTip_WorldGen>
+  <CDM_CatTip_DebugTech>Технические логи, подсветка клеток, автотесты, звук, освещение и горячая перезагрузка Defs.</CDM_CatTip_DebugTech>
+  <CDM_CatTip_ModFallback>Команды от стороннего мода ({0}).</CDM_CatTip_ModFallback>
+
+  <!-- Auto-fallback command tooltip parts -->
+  <CDM_Tip_ModCmdFallback>Команда стороннего мода ({0}).</CDM_Tip_ModCmdFallback>
+  <CDM_Tip_CoreCmdFallback>Встроенная команда RimWorld из раздела «{0}».</CDM_Tip_CoreCmdFallback>
+  <CDM_Tip_SettingFallback>Переключатель отладки RimWorld (клик включает или выключает).</CDM_Tip_SettingFallback>
+
+  <!-- Detailed Descriptions for Popular Commands -->
+  <CDM_Desc_Kill>Мгновенно убивает выбранную пешку на карте.</CDM_Desc_Kill>
+  <CDM_Desc_Destroy>Полностью удаляет выбранный предмет, постройку или пешку с карты без следа.</CDM_Desc_Destroy>
+  <CDM_Desc_10Damage>Наносит 10 единиц урона выбранной цели на карте.</CDM_Desc_10Damage>
+  <CDM_Desc_300Damage>Наносит 300 единиц урона выбранной цели на карте.</CDM_Desc_300Damage>
+  <CDM_Desc_5000Damage>Наносит 5000 единиц урона выбранной цели на карте.</CDM_Desc_5000Damage>
+  <CDM_Desc_Explosion>Вызывает взрыв в указанной клетке карты.</CDM_Desc_Explosion>
+  <CDM_Desc_AttachFire>Поджигает выбранный объект или клетку.</CDM_Desc_AttachFire>
+  <CDM_Desc_DestroyFire>Мгновенно тушит огонь в указанной клетке.</CDM_Desc_DestroyFire>
+  <CDM_Desc_FinishAllResearch>Мгновенно открывает все технологии в дереве исследований колонии.</CDM_Desc_FinishAllResearch>
+  <CDM_Desc_HotReloadDefs>Перезагружает XML-дефы игры и модов без перезапуска RimWorld.</CDM_Desc_HotReloadDefs>
+  <CDM_Desc_SpawnPawn>Открывает список всех пешек и животных (с иконками) для размещения на карте.</CDM_Desc_SpawnPawn>
+  <CDM_Desc_SpawnThing>Открывает список всех предметов, ресурсов, оружия и построек (с иконками) для спавна.</CDM_Desc_SpawnThing>
+  <CDM_Desc_SpawnFullThingStack>Спавнит максимальную стопку выбранного предмета в указанной клетке.</CDM_Desc_SpawnFullThingStack>
+  <CDM_Desc_SpawnWeapon>Открывает список оружия для быстрого спавна на карте.</CDM_Desc_SpawnWeapon>
+  <CDM_Desc_SpawnApparel>Открывает список одежды и брони для быстрого спавна на карте.</CDM_Desc_SpawnApparel>
+  <CDM_Desc_ExecuteRaidWithPoints>Запускает вражеский рейд с выбранным количеством очков угрозы.</CDM_Desc_ExecuteRaidWithPoints>
+  <CDM_Desc_ExecuteRaidWithFaction>Запускает рейд от конкретной выбранной фракции.</CDM_Desc_ExecuteRaidWithFaction>
+  <CDM_Desc_ExecuteRaidWithSpecifics>Пошаговая настройка рейда: фракция, очки, тактика и способ прибытия.</CDM_Desc_ExecuteRaidWithSpecifics>
+  <CDM_Desc_DropPodRaidAtLocation>Сбрасывает десантный рейд в выбранную точку карты.</CDM_Desc_DropPodRaidAtLocation>
+  <CDM_Desc_DoTradeCaravanArrival>Призывает торговый караван выбранного типа на текущую карту.</CDM_Desc_DoTradeCaravanArrival>
+  <CDM_Desc_GenerateQuest>Генерирует новый случайный квест для колонии.</CDM_Desc_GenerateQuest>
+  <CDM_Desc_ChangeWeather>Мгновенно меняет текущую погоду на карте.</CDM_Desc_ChangeWeather>
+  <CDM_Desc_AddGameCondition>Запускает выбранное событие/условие карты (солнечная вспышка, затмение, жара и др.).</CDM_Desc_AddGameCondition>
+  <CDM_Desc_ClearAreaRect>Полностью очищает выделенный прямоугольник от построек, предметов, растений и крыши.</CDM_Desc_ClearAreaRect>
+  <CDM_Desc_MakeEmptyRoomRect>Создаёт пустую комнату со стенами, полом и крышей в выделенной области.</CDM_Desc_MakeEmptyRoomRect>
+  <CDM_Desc_SetTerrainRect>Заменяет тип почвы или покрытия в выделенном прямоугольнике.</CDM_Desc_SetTerrainRect>
+  <CDM_Desc_EditRoofRect>Позволяет добавлять или убирать крышу в выделенной области.</CDM_Desc_EditRoofRect>
+  <CDM_Desc_ClearAllFog>Полностью убирает туман войны со всей текущей карты.</CDM_Desc_ClearAllFog>
+  <CDM_Desc_RefogMap>Заново покрывает всю карту туманом войны.</CDM_Desc_RefogMap>
+  <CDM_Desc_DestroyMap>Полностью удаляет текущую карту колонии.</CDM_Desc_DestroyMap>
+  <CDM_Desc_RegenerateCurrentMap>Заново генерирует текущую карту с нуля.</CDM_Desc_RegenerateCurrentMap>
+  <CDM_Desc_SetSkill>Устанавливает конкретный уровень выбранного навыка у пешки.</CDM_Desc_SetSkill>
+  <CDM_Desc_MaxSkill>Повышает выбранный навык пешки до 20 уровня.</CDM_Desc_MaxSkill>
+  <CDM_Desc_MaxAllSkills>Повышает все навыки пешки до 20 уровня.</CDM_Desc_MaxAllSkills>
+  <CDM_Desc_SetPassion>Меняет уровень интереса (огонёк) у выбранного навыка пешки.</CDM_Desc_SetPassion>
+  <CDM_Desc_MaxAllPassions>Ставит максимальный интерес на все навыки пешки.</CDM_Desc_MaxAllPassions>
+  <CDM_Desc_HealRandomInjury10>Лечит случайную рану выбранной пешки.</CDM_Desc_HealRandomInjury10>
+  <CDM_Desc_RestoreBodyPart>Полностью восстанавливает повреждённую или утраченную часть тела пешки.</CDM_Desc_RestoreBodyPart>
+  <CDM_Desc_AddHediff>Добавляет выбранную болезнь, травму, имплант или эффект пешке.</CDM_Desc_AddHediff>
+  <CDM_Desc_TendBleedingHediffs>Мгновенно перевязывает все кровоточащие раны выбранной пешки.</CDM_Desc_TendBleedingHediffs>
+  <CDM_Desc_Resurrect>Воскрешает выбранный труп пешки.</CDM_Desc_Resurrect>
+  <CDM_Desc_MentalBreak>Вызывает выбранный нервный срыв у пешки.</CDM_Desc_MentalBreak>
+  <CDM_Desc_StopMentalState>Мгновенно успокаивает пешку и снимает нервный срыв.</CDM_Desc_StopMentalState>
+  <CDM_Desc_Inspiration>Выдаёт выбранное вдохновение колонисту.</CDM_Desc_Inspiration>
+  <CDM_Desc_Recruit>Мгновенно вербует выбранную пешку в твою колонию.</CDM_Desc_Recruit>
+  <CDM_Desc_Enslave>Мгновенно делает выбранную пешку рабом колонии.</CDM_Desc_Enslave>
+  <CDM_Desc_SetFaction>Меняет принадлежность пешки или объекта к выбранной фракции.</CDM_Desc_SetFaction>
+  <CDM_Desc_SetXenotype>Меняет ксенотип выбранной пешки (Biotech).</CDM_Desc_SetXenotype>
+  <CDM_Desc_AddGene>Добавляет выбранный ген пешке (Biotech).</CDM_Desc_AddGene>
+  <CDM_Desc_GivePsylink>Повышает уровень пси-связи пешки (Royalty).</CDM_Desc_GivePsylink>
+  <CDM_Desc_SetRoyalTitle>Назначает выбранный королевский титул пешке (Royalty).</CDM_Desc_SetRoyalTitle>
+  <CDM_Desc_TameAnimal>Мгновенно приручает выбранное дикое животное.</CDM_Desc_TameAnimal>
+  <CDM_Desc_Teleport>Телепортирует выбранную пешку в указанную клетку карты.</CDM_Desc_Teleport>
+  <CDM_Desc_GodMode>Мгновенное строительство и снос любых построек без ресурсов и затрат времени.</CDM_Desc_GodMode>
+  <CDM_Desc_FastResearch>Ускоряет изучение технологий за столом в тысячи раз.</CDM_Desc_FastResearch>
+  <CDM_Desc_FastLearning>Колонисты и дети учатся многократно быстрее.</CDM_Desc_FastLearning>
+  <CDM_Desc_FastCrafting>Мгновенное изготовление предметов на верстаках.</CDM_Desc_FastCrafting>
+  <CDM_Desc_UnlimitedPower>Вся электросеть колонии получает бесконечную энергию.</CDM_Desc_UnlimitedPower>
+  <CDM_Desc_InstantRecruit>Пленники вербуются с первой попытки без снижения сопротивления.</CDM_Desc_InstantRecruit>
+  <CDM_Desc_PathThroughWalls>Пешки игнорируют стены при поиске пути.</CDM_Desc_PathThroughWalls>
+  <CDM_Desc_DrawPaths>Отображает линии маршрутов движения всех пешек на карте.</CDM_Desc_DrawPaths>
+  <CDM_Desc_DrawFog>Включает или выключает отрисовку тумана войны на карте.</CDM_Desc_DrawFog>
+  <CDM_Desc_ShowFpsCounter>Показывает счётчик кадров в секунду (FPS) на экране.</CDM_Desc_ShowFpsCounter>
+  <CDM_Desc_ShowTpsCounter>Показывает скорость симуляции (TPS) на экране.</CDM_Desc_ShowTpsCounter>
+  <CDM_Desc_DestroyNonColonists>Мгновенно удаляет с текущей карты всех пешек и животных, кроме твоих колонистов (рейдеров, торговцев, диких зверей).</CDM_Desc_DestroyNonColonists>
+  <CDM_Desc_BaseGen>Генерирует готовую структуру (вражеский аванпост, руины, комнату, древнюю опасность) в выбранном прямоугольнике карты.</CDM_Desc_BaseGen>
+  <CDM_Desc_SketchGen>Генерирует и размещает на карте процедурный эскиз постройки, руин или декоративной площадки.</CDM_Desc_SketchGen>
+  <CDM_Desc_ApplyGenStep>Запускает отдельный этап генерации карты (руды, руины, растения, постройки, гейзеры) прямо на текущей карте.</CDM_Desc_ApplyGenStep>
+  <CDM_Desc_ClearArea>Полностью очищает выделенный прямоугольник от построек, предметов, растений, мусора и крыш.</CDM_Desc_ClearArea>
+  <CDM_Desc_DestroyAllThings>Полностью удаляет все предметы и постройки на текущей карте.</CDM_Desc_DestroyAllThings>
+  <CDM_Desc_DestroyAllPlants>Мгновенно уничтожает все деревья, кусты и посевы на текущей карте.</CDM_Desc_DestroyAllPlants>
+  <CDM_Desc_DestroyAllHives>Уничтожает все ульи насекомых на текущей карте.</CDM_Desc_DestroyAllHives>
+  <CDM_Desc_DestroyAllInsects>Удаляет всех гигантских насекомых с текущей карты.</CDM_Desc_DestroyAllInsects>
+  <CDM_Desc_DestroyAllCorpses>Убирает все трупы с текущей карты.</CDM_Desc_DestroyAllCorpses>
+  <CDM_Desc_ChangeMap>Переключает камеру на другую активную карту (например, карманную карту или аванпост).</CDM_Desc_ChangeMap>
+  <CDM_Desc_DoIncidentMap>Запускает выбранный игровой инцидент прямо на текущей карте.</CDM_Desc_DoIncidentMap>
+  <CDM_Desc_DoIncidentX10Map>Запускает выбранный инцидент 10 раз подряд (осторожно с производительностью).</CDM_Desc_DoIncidentX10Map>
+  <CDM_Desc_DoIncidentWPointsMap>Запускает выбранный инцидент с вручную заданным количеством очков угрозы.</CDM_Desc_DoIncidentWPointsMap>
+  <CDM_Desc_IncrementTime>Проматывает игровое время вперёд на выбранный промежуток (часы, дни или сезоны).</CDM_Desc_IncrementTime>
+  <CDM_Desc_GiveTrait>Добавляет выбранную черту характера указанной пешке.</CDM_Desc_GiveTrait>
+  <CDM_Desc_RemoveTrait>Удаляет выбранную черту характера у указанной пешки.</CDM_Desc_RemoveTrait>
+  <CDM_Desc_MakeDowned>Мгновенно сбивает выбранную пешку с ног (состояние «лежит»).</CDM_Desc_MakeDowned>
+  <CDM_Desc_Strip>Снимает всю одежду, броню и экипировку с выбранной пешки.</CDM_Desc_Strip>
+  <CDM_Desc_PassToWorld>Отправляет выбранную пешку с карты в мировой список персонажей (как ушедшую с карты).</CDM_Desc_PassToWorld>
+  <CDM_Desc_EndCurrentGameCondition>Досрочно завершает активное погодное или мировое событие (затмение, токсичные осадки, жару и др.).</CDM_Desc_EndCurrentGameCondition>
+  <CDM_Desc_MakeColonyFull>Создаёт готовую тестовую колонию со стенами, мебелью и ресурсами для проверки механик.</CDM_Desc_MakeColonyFull>
+  <CDM_Desc_SetQuality>Меняет качество выбранного предмета, оружия или мебели (от ужасного до легендарного).</CDM_Desc_SetQuality>
+  <CDM_Desc_ForceEnemyAssault>Заставляет всех врагов на карте немедленно пойти в прямую атаку на колонию.</CDM_Desc_ForceEnemyAssault>
+  <CDM_Desc_LogCellMapData>Выводит в лог подробные технические данные о выбранной клетке (почва, крыша, освещение, температура, предметы).</CDM_Desc_LogCellMapData>
+  <CDM_Desc_LogPathfinderState>Выводит в лог текущее состояние системы поиска пути (Pathfinder).</CDM_Desc_LogPathfinderState>
+  <CDM_Desc_StartRitual>Принудительно запускает выбранный ритуал идеологии или аномалии.</CDM_Desc_StartRitual>
+  <CDM_Desc_SpawnWorldObject>Создаёт выбранный объект (лагерь, руины, аванпост) на глобальной карте мира.</CDM_Desc_SpawnWorldObject>
+</LanguageData>

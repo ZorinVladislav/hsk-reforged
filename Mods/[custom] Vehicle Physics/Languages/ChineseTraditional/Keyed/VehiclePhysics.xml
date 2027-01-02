@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VehiclePhysics_Smoke>煙霧與粒子特效</VehiclePhysics_Smoke>
+  <VehiclePhysics_Pause>暫停煙霧與特效（Alt+Shift+V）</VehiclePhysics_Pause>
+  <VehiclePhysics_Sound>音效</VehiclePhysics_Sound>
+  <VehiclePhysics_BulletSoundsNotice>本模組內建的聲場已移除，請使用效果更好的社群模組&lt;color=#80CFFF&gt;[子彈聲音]&lt;/color&gt;</VehiclePhysics_BulletSoundsNotice>
+  <VehiclePhysics_Ricochet>裝甲跳彈與未擊穿火花</VehiclePhysics_Ricochet>
+  <VehiclePhysics_RicochetHint>在載具、機械族及金屬護甲未擊穿或跳彈時按真實入射角與車體朝向生成跳彈火星、曳光劃痕與金屬灼煙（支援原版與 CE）。</VehiclePhysics_RicochetHint>
+  <VehiclePhysics_Impact>彈道與破片擊中粒子及煙霧</VehiclePhysics_Impact>
+  <VehiclePhysics_ImpactHint>按石質/鋼鐵/木質/泥土/沙地/泥濘/水面/冰雪/血肉差分生成高速飛濺粒子與隨風擴散煙塵（含 CE 彈藥與破片去重）。</VehiclePhysics_ImpactHint>
+  <VehiclePhysics_Blast>爆炸衝擊波與翻湧煙雲</VehiclePhysics_Blast>
+  <VehiclePhysics_BlastHint>為手雷、迫擊炮、高爆炮彈與殉爆生成折射衝擊波、瞬時火光碎屑以及可隨風漂移的爆炸煙雲（支援原版與 CE）。</VehiclePhysics_BlastHint>
+  <VehiclePhysics_PhysicsTab>駕駛</VehiclePhysics_PhysicsTab>
+  <VehiclePhysics_ControlsTab>炮塔與控制</VehiclePhysics_ControlsTab>
+  <VehiclePhysics_VehiclesTab>載具設定</VehiclePhysics_VehiclesTab>
+  <VehiclePhysics_Model>車型</VehiclePhysics_Model>
+  <VehiclePhysics_DriveType>驅動類型</VehiclePhysics_DriveType>
+  <VehiclePhysics_Hull>貼圖模式</VehiclePhysics_Hull>
+  <VehiclePhysics_FindModel>搜尋車型或模組</VehiclePhysics_FindModel>
+  <VehiclePhysics_ModifiedOnly>僅顯示已修改</VehiclePhysics_ModifiedOnly>
+  <VehiclePhysics_Inherit>繼承群組設定</VehiclePhysics_Inherit>
+  <VehiclePhysics_Inherited>繼承</VehiclePhysics_Inherited>
+  <VehiclePhysics_AutoDrive>自動辨識</VehiclePhysics_AutoDrive>
+  <VehiclePhysics_Wheeled>輪式</VehiclePhysics_Wheeled>
+  <VehiclePhysics_Tracked>履帶式</VehiclePhysics_Tracked>
+  <VehiclePhysics_DisablePhysics>停用物理</VehiclePhysics_DisablePhysics>
+  <VehiclePhysics_WheelsGroup>輪式載具</VehiclePhysics_WheelsGroup>
+  <VehiclePhysics_TracksGroup>履帶載具</VehiclePhysics_TracksGroup>
+  <VehiclePhysics_SmokeTab>特效</VehiclePhysics_SmokeTab>
+  <VehiclePhysics_Driving>運動學與駕駛物理</VehiclePhysics_Driving>
+  <VehiclePhysics_Inertia>啟用陸地載具慣性與連續運動學引擎</VehiclePhysics_Inertia>
+  <VehiclePhysics_InertiaHint>啟用真實的加減速、懸掛與航向慣性積分。</VehiclePhysics_InertiaHint>
+  <VehiclePhysics_Drift>啟用實驗性到達手剎漂移 (預設關閉)</VehiclePhysics_Drift>
+  <VehiclePhysics_DriftHint>關閉時小角度平滑弧線駛入、大角度到位後自旋；開啟後會嘗試大幅度甩尾手剎入位。</VehiclePhysics_DriftHint>
+  <VehiclePhysics_Suspension>啟用懸掛點頭與開火後坐力</VehiclePhysics_Suspension>
+  <VehiclePhysics_SuspensionHint>按彈藥口徑與車重計算後坐力衝量、懸掛俯仰回彈與地面揚塵。</VehiclePhysics_SuspensionHint>
+  <VehiclePhysics_TerrainEffects>地形影響</VehiclePhysics_TerrainEffects>
+  <VehiclePhysics_TerrainEffectsHint>關閉後，地形不再影響車速與抓地力，車輛也不會輾壓植被和地面物品。單位和建築碰撞仍由各自設定控制。</VehiclePhysics_TerrainEffectsHint>
+  <VehiclePhysics_Grip>啟用履帶/輪式地形阻力與抓地差異</VehiclePhysics_Grip>
+  <VehiclePhysics_GripHint>沙地、泥濘、雪地、冰面、涉水及雨水會動態影響打滑、阻力與最高車速。</VehiclePhysics_GripHint>
+  <VehiclePhysics_GroundFriction>地面摩擦力倍率</VehiclePhysics_GroundFriction>
+  <VehiclePhysics_ImpactTab>碰撞與輾壓</VehiclePhysics_ImpactTab>
+  <VehiclePhysics_Normal>普通</VehiclePhysics_Normal>
+  <VehiclePhysics_Ramming>碰撞（含全速）</VehiclePhysics_Ramming>
+  <VehiclePhysics_FriendlyPawn>友方單位</VehiclePhysics_FriendlyPawn>
+  <VehiclePhysics_HostilePawn>敵方單位</VehiclePhysics_HostilePawn>
+  <VehiclePhysics_NeutralPawn>中立單位</VehiclePhysics_NeutralPawn>
+  <VehiclePhysics_FriendlyBuilding>友方建築</VehiclePhysics_FriendlyBuilding>
+  <VehiclePhysics_OtherBuilding>其他建築</VehiclePhysics_OtherBuilding>
+  <VehiclePhysics_AllowedItem>允許的物品</VehiclePhysics_AllowedItem>
+  <VehiclePhysics_ForbiddenItem>禁止的物品</VehiclePhysics_ForbiddenItem>
+  <VehiclePhysics_HullDamage>車體碰撞傷害</VehiclePhysics_HullDamage>
+  <VehiclePhysics_Collisions>碰撞與碾壓物理</VehiclePhysics_Collisions>
+  <VehiclePhysics_Crew>乘員碰撞傷害</VehiclePhysics_Crew>
+  <VehiclePhysics_Roof>啟用載具屋頂坍塌物理減傷與防卡模</VehiclePhysics_Roof>
+  <VehiclePhysics_RoofHint>裝甲車頂有效緩衝落石坍塌，避免載具被坍塌屋頂瞬間卡死。</VehiclePhysics_RoofHint>
+  <VehiclePhysics_Plants>啟用植物/農作物履帶碾壓與撞樹物理</VehiclePhysics_Plants>
+  <VehiclePhysics_PlantsHint>低矮植被僅受履帶/輪胎壓痕區域碾壓；成熟大樹按車重與速度發生撞斷或阻擋反彈。</VehiclePhysics_PlantsHint>
+  <VehiclePhysics_Runover>車輛與單位碰撞</VehiclePhysics_Runover>
+  <VehiclePhysics_RunoverHint>關閉後沿用載具框架的輾壓判定。</VehiclePhysics_RunoverHint>
+  <VehiclePhysics_Stabilization>炮塔雙軸穩像</VehiclePhysics_Stabilization>
+  <VehiclePhysics_Stabilize>啟用炮塔雙軸穩像</VehiclePhysics_Stabilize>
+  <VehiclePhysics_StabilizeHint>車體連續轉向或行駛時保持炮塔獨立穩定指向目標，並受實際轉速約束。</VehiclePhysics_StabilizeHint>
+  <VehiclePhysics_Center>行駛時啟用空閒自動回正</VehiclePhysics_Center>
+  <VehiclePhysics_CenterHint>脫戰且停止瞄準一段時間後，炮塔在行駛期間平滑回正到車體前方（靜止時不自動回正）。</VehiclePhysics_CenterHint>
+  <VehiclePhysics_ClearOnly>僅在範圍內無敵對目標時回正</VehiclePhysics_ClearOnly>
+  <VehiclePhysics_Delay>無瞄準回正延遲: {0} s</VehiclePhysics_Delay>
+  <VehiclePhysics_Hold>開火後穩像保持: {0} ticks</VehiclePhysics_Hold>
+  <VehiclePhysics_AimLines>顯示自定義炮塔瞄準/超界記憶虛線 (預設關閉)</VehiclePhysics_AimLines>
+  <VehiclePhysics_AimHint>開啟後在瞄準炮塔或目標超出射界時顯示額外虛線與瞄準指示（原版射程圈與射界線始終保留）。</VehiclePhysics_AimHint>
+  <VehiclePhysics_Hardcore>硬核模式</VehiclePhysics_Hardcore>
+  <VehiclePhysics_HardcoreHint>一鍵啟用駕駛物理、輾壓、裝甲和乘員效果。兩種行駛模式下，對敵輾壓、車體自傷和乘員碰撞傷害設為 100%。各項仍可調整。關閉時只還原仍與預設相同的選項。</VehiclePhysics_HardcoreHint>
+  <VehiclePhysics_CrewEffects>乘員失能影響操作</VehiclePhysics_CrewEffects>
+  <VehiclePhysics_CrewEffectsHint>駕駛員或武器操作員倒地、暈眩、失明或喪失操作能力時，若合格人數不足，對應崗位暫停工作。恢復或換人後可繼續操作。</VehiclePhysics_CrewEffectsHint>
+  <VehiclePhysics_CrewUnavailable>無法操作的崗位：{0}</VehiclePhysics_CrewUnavailable>
+  <VehiclePhysics_SpallHint>破片沿用來彈的命中高度，按擊中部位和穿戴的護甲結算。</VehiclePhysics_SpallHint>
+  <VehiclePhysics_ArmorTab>裝甲</VehiclePhysics_ArmorTab>
+  <VehiclePhysics_ArmorCrew>乘員受擊</VehiclePhysics_ArmorCrew>
+  <VehiclePhysics_CrewLayout>精確座位受擊</VehiclePhysics_CrewLayout>
+  <VehiclePhysics_CrewLayoutHint>依命中的格子判定受擊乘員。車型未指定位置時自動安排座位，共用受擊區且無法區分座位時沿用原判定。</VehiclePhysics_CrewLayoutHint>
+  <VehiclePhysics_CrewEfficiency>傷勢影響操作效率</VehiclePhysics_CrewEfficiency>
+  <VehiclePhysics_CrewEfficiencyHint>視力或操作能力下降會減慢加速和瞄準。裝填只受操作能力影響，同職位優先由狀態最好的乘員操作。</VehiclePhysics_CrewEfficiencyHint>
+  <VehiclePhysics_Armor>車體裝甲</VehiclePhysics_Armor>
+  <VehiclePhysics_EffectiveArmor>依入射角計算等效裝甲</VehiclePhysics_EffectiveArmor>
+  <VehiclePhysics_EffectiveArmorHint>斜射時依彈道穿過裝甲的長度計算防護。正對裝甲時厚度不變。</VehiclePhysics_EffectiveArmorHint>
+  <VehiclePhysics_ArmorRicochet>大角度跳彈並繼續飛行</VehiclePhysics_ArmorRicochet>
+  <VehiclePhysics_ArmorNormalization>穿甲彈轉正</VehiclePhysics_ArmorNormalization>
+  <VehiclePhysics_ArmorOvermatch>大口徑穿甲彈壓制薄甲</VehiclePhysics_ArmorOvermatch>
+  <VehiclePhysics_ArmorScreens>履帶和間隙裝甲分層計算</VehiclePhysics_ArmorScreens>
+  <VehiclePhysics_ArmorSpall>擊穿後產生車內破片</VehiclePhysics_ArmorSpall>
+  <VehiclePhysics_Steering>轉向與操作熱鍵</VehiclePhysics_Steering>
+  <VehiclePhysics_MultiplayerTab>多人</VehiclePhysics_MultiplayerTab>
+  <VehiclePhysics_LocalDriving>本機駕駛</VehiclePhysics_LocalDriving>
+  <VehiclePhysics_Prediction>啟用本機預測</VehiclePhysics_Prediction>
+  <VehiclePhysics_PredictionHint>提前顯示加速、轉向和煞車。若車身經常跳回原位，可調低預測上限。</VehiclePhysics_PredictionHint>
+  <VehiclePhysics_LeadLimit>預測上限  {0} 刻</VehiclePhysics_LeadLimit>
+  <VehiclePhysics_ConnectionLoss>輸入中斷保護</VehiclePhysics_ConnectionLoss>
+  <VehiclePhysics_BrakeAfter>未收到輸入時自動煞車  {0} 刻（正常速度下 {1} 秒）</VehiclePhysics_BrakeAfter>
+  <VehiclePhysics_ReleaseAfter>釋放駕駛權  {0} 刻（正常速度下 {1} 秒）</VehiclePhysics_ReleaseAfter>
+  <VehiclePhysics_LocalReset>重設本機駕駛設定</VehiclePhysics_LocalReset>
+  <VehiclePhysics_MultiplayerReset>重設多人設定</VehiclePhysics_MultiplayerReset>
+  <VehiclePhysics_SessionSettings>連線期間使用房主開局時的載具設定。</VehiclePhysics_SessionSettings>
+  <VehiclePhysics_DraftOnExit>手動下車時一律徵召</VehiclePhysics_DraftOnExit>
+  <VehiclePhysics_Facing>停車保持當前任意朝向</VehiclePhysics_Facing>
+  <VehiclePhysics_FacingHint>避免載具到達終點後強制回正為四方向或原版貼圖方向。</VehiclePhysics_FacingHint>
+  <VehiclePhysics_Swap>對調 Shift 與 Ctrl 快捷鍵功能</VehiclePhysics_Swap>
+  <VehiclePhysics_SwapHint>預設 Ctrl=強行碰撞 / Shift=路徑佇列 / Alt=全速（自動包含碰撞）；勾選後改為 Shift=強行碰撞 / Ctrl=路徑佇列。</VehiclePhysics_SwapHint>
+  <VehiclePhysics_TurnRate>平滑轉向速度: {0} deg/s</VehiclePhysics_TurnRate>
+  <VehiclePhysics_Backup>缺少多向貼圖時</VehiclePhysics_Backup>
+  <VehiclePhysics_Seam>切換朝向的緩衝角度  {0}°</VehiclePhysics_Seam>
+  <VehiclePhysics_Effects>載具特效</VehiclePhysics_Effects>
+  <VehiclePhysics_Dust>啟用動態履帶甩塵、後坐揚塵與發動機尾氣</VehiclePhysics_Dust>
+  <VehiclePhysics_DustHint>行駛時根據地形和風速揚起塵土。</VehiclePhysics_DustHint>
+  <VehiclePhysics_Flash>用 GPU 高畫質炮口焰與制退器噴焰替換原版貼圖</VehiclePhysics_Flash>
+  <VehiclePhysics_FlashHint>精確對齊炮管貼圖炮口，附帶動態火光照明。</VehiclePhysics_FlashHint>
+  <VehiclePhysics_Shadows>啟用 360° 實時載具地面投影陰影</VehiclePhysics_Shadows>
+  <VehiclePhysics_Fixed>原版朝向</VehiclePhysics_Fixed>
+  <VehiclePhysics_TopDown>俯視旋轉</VehiclePhysics_TopDown>
+  <VehiclePhysics_Nearest>就近選擇朝向</VehiclePhysics_Nearest>
+  <VehiclePhysics_Directional>多向貼圖</VehiclePhysics_Directional>
+  <VehiclePhysics_Affine>側面偽 3D</VehiclePhysics_Affine>
+  <VehiclePhysics_AreaCount>區域摧毀: {0} 個目標</VehiclePhysics_AreaCount>
+  <VehiclePhysics_AreaHint>Shift + 拖拽框選：加入區域摧毀佇列</VehiclePhysics_AreaHint>
+  <VehiclePhysics_Collision>碰撞碾壓</VehiclePhysics_Collision>
+  <VehiclePhysics_CollisionHint>僅下一條指令。 開啟後允許碾壓低矮掩體並撞擊/推倒建築與山岩（按住 {0} + 右鍵可臨時生效；{1} + 右鍵追加路徑點）。</VehiclePhysics_CollisionHint>
+  <VehiclePhysics_DirectDriving>直接駕駛</VehiclePhysics_DirectDriving>
+  <VehiclePhysics_DriverOccupied>{0} 正在駕駛這輛車。</VehiclePhysics_DriverOccupied>
+  <VehiclePhysics_DriveFailed>未能接管車輛，請重試。</VehiclePhysics_DriveFailed>
+  <VehiclePhysics_DirectDrivingHint>{0}/{1} 前進或倒車，{2}/{3} 轉向，{4}煞車，{5} 退出。履帶車可原地轉向。</VehiclePhysics_DirectDrivingHint>
+  <VehiclePhysics_SpeedLimit>速限</VehiclePhysics_SpeedLimit>
+  <VehiclePhysics_SpeedLimitHint>拖曳設定前進與倒車的最高速度百分比。</VehiclePhysics_SpeedLimitHint>
+  <VehiclePhysics_DefaultSpeed>全域預設車速</VehiclePhysics_DefaultSpeed>
+  <VehiclePhysics_ResetSpeed>恢復全域預設車速</VehiclePhysics_ResetSpeed>
+  <VehiclePhysics_IgnoreSpeedZones>地圖上有敵人時取消限速</VehiclePhysics_IgnoreSpeedZones>
+  <VehiclePhysics_IgnoreSpeedZonesHint>本地圖有活動威脅時暫停區域限速，保留單車或全域車速。</VehiclePhysics_IgnoreSpeedZonesHint>
+  <VehiclePhysics_SpeedZone>限速區</VehiclePhysics_SpeedZone>
+  <VehiclePhysics_SpeedZoneHint>選擇最高車速百分比，拖曳畫出限速區。車體中心進入後依較低的上限行駛。</VehiclePhysics_SpeedZoneHint>
+  <VehiclePhysics_ClearSpeedZone>清除限速區</VehiclePhysics_ClearSpeedZone>
+  <VehiclePhysics_Full>全速模式</VehiclePhysics_Full>
+  <VehiclePhysics_FullHint>僅下一條指令。 開啟後到達目標點時不提前減速，以全油門衝過目標點後慣性滑停，並自動包含碰撞碾壓（按住 Alt + 右鍵可臨時生效）。</VehiclePhysics_FullHint>
+  <VehiclePhysics_Reverse>倒車移動</VehiclePhysics_Reverse>
+  <VehiclePhysics_ReverseHint>強制使用倒擋移動以保持正面裝甲朝向（點選車尾後方或拖動保持車頭朝向時也會自動觸發倒車）。</VehiclePhysics_ReverseHint>
+  <VehiclePhysics_ClearQueue>清空摧毀佇列</VehiclePhysics_ClearQueue>
+  <VehiclePhysics_ClearHint>清空當前載具所有武器炮塔的區域摧毀目標佇列。</VehiclePhysics_ClearHint>
+  <VehiclePhysics_BothSuffix>(碰撞+全速)</VehiclePhysics_BothSuffix>
+  <VehiclePhysics_ColSuffix>(碰撞)</VehiclePhysics_ColSuffix>
+  <VehiclePhysics_SpeedSuffix>(全速)</VehiclePhysics_SpeedSuffix>
+  <VehiclePhysics_QueueSuffix>[追加路徑]</VehiclePhysics_QueueSuffix>
+  <VehiclePhysics_Stuck>{0} 已陷入深水熄火，無法自行移動（需推拉或救援脫困）。</VehiclePhysics_Stuck>
+  <VehiclePhysics_Water>涉水</VehiclePhysics_Water>
+  <VehiclePhysics_Ice>冰面</VehiclePhysics_Ice>
+  <VehiclePhysics_Snow>積雪</VehiclePhysics_Snow>
+  <VehiclePhysics_Mud>泥濘</VehiclePhysics_Mud>
+  <VehiclePhysics_Sand>沙地</VehiclePhysics_Sand>
+  <VehiclePhysics_Rough>崎嶇</VehiclePhysics_Rough>
+  <VehiclePhysics_Slow>({0}地形降速)</VehiclePhysics_Slow>
+  <VehiclePhysics_Bogged>深水陷車熄火</VehiclePhysics_Bogged>
+  <VehiclePhysics_Off>熄火</VehiclePhysics_Off>
+  <VehiclePhysics_Standby>待命</VehiclePhysics_Standby>
+  <VehiclePhysics_Push>高負荷推擠</VehiclePhysics_Push>
+  <VehiclePhysics_Idle>怠速</VehiclePhysics_Idle>
+  <VehiclePhysics_Power>全功率</VehiclePhysics_Power>
+  <VehiclePhysics_Accelerating>加速/高負荷</VehiclePhysics_Accelerating>
+  <VehiclePhysics_Cruise>巡航</VehiclePhysics_Cruise>
+  <VehiclePhysics_Fuel>油耗{0}x</VehiclePhysics_Fuel>
+  <VehiclePhysics_Overload>(超重降速)</VehiclePhysics_Overload>
+  <VehiclePhysics_Status>引擎 {0}%({1}){2} | 速度 {3}/{4} c/s | 載重 {5}/{6}kg{7}</VehiclePhysics_Status>
+  <VehiclePhysics_Tracks>履帶</VehiclePhysics_Tracks>
+  <VehiclePhysics_Wheels>車輪</VehiclePhysics_Wheels>
+  <VehiclePhysics_Left>(向左跑偏)</VehiclePhysics_Left>
+  <VehiclePhysics_Right>(向右跑偏)</VehiclePhysics_Right>
+  <VehiclePhysics_Drive>傳動 {0}%</VehiclePhysics_Drive>
+  <VehiclePhysics_Springs>懸掛 {0}%</VehiclePhysics_Springs>
+  <VehiclePhysics_Condition>機械狀態: 引擎 {0}%{1}{2} | {3} 左{4}%/右{5}%{6}</VehiclePhysics_Condition>
+</LanguageData>
