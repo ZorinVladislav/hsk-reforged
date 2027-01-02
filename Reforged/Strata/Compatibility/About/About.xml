@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>HSK Reforged — Strata Compatibility</name>
+  <author>HSK Reforged</author>
+  <packageId>hskreforged.strata</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Подземные этажи Strata в технологической цепочке Hardcore SK. Проходка требует горного дела, спуски строятся из досок, а надземные спуски и подъёмники колонии скрыты из меню строительства.</description>
+  <modDependencies>
+    <li>
+      <packageId>azraelgodking.strata</packageId>
+      <displayName>Strata</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3762844292</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>skyarkhangel.hsk</packageId>
+      <displayName>Core SK</displayName>
+      <downloadUrl>https://github.com/HardcoreSK/Hardcore-SK/tree/alpha</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>azraelgodking.strata</li>
+    <li>skyarkhangel.hsk</li>
+    <li>skyarkhangel.hsk.core</li>
+    <li>hskreforged.patches</li>
+  </loadAfter>
+</ModMetaData>

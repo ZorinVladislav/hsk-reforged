@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Strata</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="Strata_DiggingDown"]</xpath>
+          <value>
+            <prerequisites>
+              <li>Mining_B1</li>
+            </prerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="Strata_Excavation"]/prerequisites</xpath>
+          <value>
+            <li>Mining_C1</li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Strata_StairsDown" or defName="Strata_DigDownShaft"]/costList/WoodLog</xpath>
+          <value>
+            <WoodPlank>30</WoodPlank>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Strata_LoadingDock"]/costList/WoodLog</xpath>
+          <value>
+            <WoodPlank>12</WoodPlank>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="Strata_StairsBuildUp" or defName="Strata_ElevatorBuildUp"]/designationCategory</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>
