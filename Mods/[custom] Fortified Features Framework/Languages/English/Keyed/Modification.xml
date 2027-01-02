@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Weapon system not supported -->
+  <FFF.Reason.WeaponNotSupported>Weapon system not supported</FFF.Reason.WeaponNotSupported>
+  <!-- EN: Mech frame not supported -->
+  <FFF.Reason.FrameNotSupported>Mech frame not supported</FFF.Reason.FrameNotSupported>
+  
+  <!-- EN: mech model does not support this modification -->
+  <FFF.Modification_RaceNotSupported>mech model does not support this modification</FFF.Modification_RaceNotSupported>
+  <!-- EN: mech has no free body part for this modification -->
+  <FFF.Modification_NoValidPart>mech has no free body part for this modification</FFF.Modification_NoValidPart>
+  
+  <!-- EN: remove {0} -->
+  <FFF.Modification_Remove>remove {0}</FFF.Modification_Remove>
+  
+  <!-- EN: A modification installed on a mech has been completely destroyed -->
+  <FFF.Message.AddonBroken>A modification installed on a mech has been completely destroyed</FFF.Message.AddonBroken>
+  <!-- EN: {0}: modification installed -->
+  <FFF.Message.Modification.Applied>{0}: modification installed</FFF.Message.Modification.Applied>
+  <!-- EN: {0}: modification removed -->
+  <FFF.Message.Modification.Removed>{0}: modification removed</FFF.Message.Modification.Removed>
+  
+  <!-- EN: Disposable protective plating that withstands most damage. Its maximum durability scales with the mech's body size and does not recover on its own. -->
+  <FFF.PlatingTooltip>Disposable protective plating that withstands most damage. Its maximum durability scales with the mech's body size and does not recover on its own.</FFF.PlatingTooltip>
+
+  <!-- Weapon mod targeting rejection reasons -->
+  <FFF.Mod.CannotUseDueToNotSupport>This modification cannot be applied here</FFF.Mod.CannotUseDueToNotSupport>
+  <FFF.Mod.NotAGun>Target is not a weapon</FFF.Mod.NotAGun>
+  <FFF.Mod.NotModifiable>This weapon does not support modifications</FFF.Mod.NotModifiable>
+  <FFF.Mod.NotValidForThisWeapon>This modification is not valid for this weapon</FFF.Mod.NotValidForThisWeapon>
+
+  <FFF.MechModification.InfoName>Name: {0}</FFF.MechModification.InfoName>
+  <FFF.MechModification.InfoRace>Model: {0}</FFF.MechModification.InfoRace>
+  <FFF.MechModification.InfoAge>Service age: {0}</FFF.MechModification.InfoAge>
+  <FFF.MechModification.GizmoLabel>Mech modification</FFF.MechModification.GizmoLabel>
+  <FFF.MechModification.GizmoDesc>Open this mech's modification window.</FFF.MechModification.GizmoDesc>
+  <FFF.MechModification.SelectModsFor>Available modifications for {0}</FFF.MechModification.SelectModsFor>
+  <FFF.MechModification.SelectPartPrompt>Select a body slot.</FFF.MechModification.SelectPartPrompt>
+  <FFF.MechModification.NoModsOnMap>No compatible modification is available on this map.</FFF.MechModification.NoModsOnMap>
+  <FFF.MechModification.QueueEmpty>No queued operations.</FFF.MechModification.QueueEmpty>
+  <FFF.MechModification.QueueInstall>Install {0} on {1}</FFF.MechModification.QueueInstall>
+  <FFF.MechModification.QueueUninstall>Remove {0} from {1}</FFF.MechModification.QueueUninstall>
+  <FFF.MechModification.Missing>missing</FFF.MechModification.Missing>
+  <FFF.MechModification.PartFallback>frame</FFF.MechModification.PartFallback>
+  <FFF.MechModification.SavePreset>Save preset</FFF.MechModification.SavePreset>
+  <FFF.MechModification.LoadPreset>Load preset</FFF.MechModification.LoadPreset>
+  <FFF.MechModification.PresetDefaultName>Mech preset</FFF.MechModification.PresetDefaultName>
+  <FFF.MechModification.PresetSaved>Preset saved: {0}</FFF.MechModification.PresetSaved>
+  <FFF.MechModification.PresetLoaded>Preset loaded: {0}</FFF.MechModification.PresetLoaded>
+  <FFF.MechModification.PresetLoadFailed>Could not load preset: {0}</FFF.MechModification.PresetLoadFailed>
+  <FFF.MechModification.Apply>Apply</FFF.MechModification.Apply>
+  <FFF.MechModification.Reset>Reset</FFF.MechModification.Reset>
+  <FFF.MechModification.Return>Return</FFF.MechModification.Return>
+  <FFF.MechModification.AppliedQueued>Settings applied; {0} operation(s) queued.</FFF.MechModification.AppliedQueued>
+  <FFF.MechModification.InvalidModification>This item does not define a valid mech modification.</FFF.MechModification.InvalidModification>
+  <FFF.MechModification.NotEnoughItems>There are not enough reachable {0} on this map.</FFF.MechModification.NotEnoughItems>
+  <FFF.MechModification.PartOccupied>{0} already has another modification installed or queued.</FFF.MechModification.PartOccupied>
+  <FFF.MechModification.Unique>{0} is unique and cannot be installed more than once in the same slot.</FFF.MechModification.Unique>
+  <FFF.MechModification.StackFull>{0} has reached its installation limit ({1}).</FFF.MechModification.StackFull>
+  <FFF.MechModification.MergeFailed>{0} could not be merged into the modification already installed on {1}.</FFF.MechModification.MergeFailed>
+  <FFF.Modification_NotColonyMech>Only mechanoids of your colony can be modified.</FFF.Modification_NotColonyMech>
+  <FFF.MechModification.WindowTitle>Modify {0}</FFF.MechModification.WindowTitle>
+  <FFF.MechModification.QueueTitle>Queued operations</FFF.MechModification.QueueTitle>
+  <FFF.MechModification.SlotsTitle>Body slots and installed modifications</FFF.MechModification.SlotsTitle>
+  <FFF.MechModification.PendingUninstall>queued for removal</FFF.MechModification.PendingUninstall>
+  <FFF.Mod.AvailableUsers>Compatible weapons:</FFF.Mod.AvailableUsers>
+</LanguageData>

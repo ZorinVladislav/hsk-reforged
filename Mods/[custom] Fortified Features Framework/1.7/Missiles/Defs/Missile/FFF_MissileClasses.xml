@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2026-11 由列舉改成 Def（Framework/AerospaceClassDefs.cs）。defName 與原列舉名稱相同，既有 XML 與存檔照樣讀得到。
+     其他 mod 可以加新的類別、分級、禁射類別與交戰領域。 -->
+<Defs>
+
+  <Fortified.MissilePartCategoryDef>
+    <defName>Warhead</defName>
+    <label>warhead</label>
+    <order>0</order>
+  </Fortified.MissilePartCategoryDef>
+
+  <Fortified.MissilePartCategoryDef>
+    <defName>Guidance</defName>
+    <label>guidance</label>
+    <order>10</order>
+  </Fortified.MissilePartCategoryDef>
+
+  <Fortified.MissilePartCategoryDef>
+    <defName>Propulsion</defName>
+    <label>propulsion</label>
+    <order>20</order>
+  </Fortified.MissilePartCategoryDef>
+
+  <Fortified.MissilePartCategoryDef>
+    <defName>Payload</defName>
+    <label>payload</label>
+    <order>30</order>
+  </Fortified.MissilePartCategoryDef>
+
+  <Fortified.MissileSizeClassDef>
+    <defName>Loitering</defName>
+    <label>loitering munitions</label>
+    <description>A slow beyond-visual-range weapon whose small radar signature makes it harder to detect.</description>
+    <order>0</order>
+    <allowsLoiter>true</allowsLoiter>
+    <holdFireClass>Loitering</holdFireClass>
+  </Fortified.MissileSizeClassDef>
+
+  <Fortified.MissileSizeClassDef>
+    <defName>Light</defName>
+    <label>light missiles</label>
+    <description>A missile body under 4 meters long, mostly used for short- to medium-range air defense or ground attack. It can be launched from many types of launch platform.</description>
+    <order>10</order>
+    <!-- 搬運時放在掛彈車上拖行（車長隨彈長）；個別物品可用 Fortified.MissileTowExtension 覆寫或關閉。 -->
+    <tow>
+      <cartTexPath>Things/MissileTow/vehicleSmall</cartTexPath>
+      <cartTexLengthFraction>0.71</cartTexLengthFraction>
+      <cartLengthFactor>0.78</cartLengthFactor>
+      <cartLength>1.6</cartLength>
+      <handleLength>0.65</handleLength>
+      <moveSpeedFactor>0.7</moveSpeedFactor>
+    </tow>
+  </Fortified.MissileSizeClassDef>
+
+  <Fortified.MissileSizeClassDef>
+    <defName>Medium</defName>
+    <label>medium missiles</label>
+    <description>A large missile body under 10 meters long, built for supersonic cruise or anti-ballistic missions. It can be fitted with payloads for a wide range of strike missions.</description>
+    <order>20</order>
+    <tow>
+      <cartLength>2.4</cartLength>
+      <handleLength>0.9</handleLength>
+      <moveSpeedFactor>0.5</moveSpeedFactor>
+    </tow>
+  </Fortified.MissileSizeClassDef>
+
+  <Fortified.MissileSizeClassDef>
+    <defName>Ballistic</defName>
+    <label>ballistic missiles</label>
+    <description>A heavy long-range strike missile that crosses the edge of the atmosphere in flight. It can only be launched, built and assembled in a vertical silo or tower rack.</description>
+    <order>30</order>
+    <groundChannelCost>2</groundChannelCost>
+    <holdFireClass>Ballistic</holdFireClass>
+  </Fortified.MissileSizeClassDef>
+
+  <Fortified.HoldFireClassDef>
+    <defName>Loitering</defName>
+    <label>loitering munitions</label>
+    <order>0</order>
+  </Fortified.HoldFireClassDef>
+
+  <Fortified.HoldFireClassDef>
+    <defName>DropPod</defName>
+    <label>drop pods</label>
+    <order>10</order>
+  </Fortified.HoldFireClassDef>
+
+  <Fortified.HoldFireClassDef>
+    <defName>Ballistic</defName>
+    <label>ballistic missiles</label>
+    <order>20</order>
+  </Fortified.HoldFireClassDef>
+
+  <Fortified.HoldFireClassDef>
+    <defName>Aerocraft</defName>
+    <label>aircraft</label>
+    <order>30</order>
+  </Fortified.HoldFireClassDef>
+
+  <Fortified.CombatDomainDef>
+    <defName>Air</defName>
+    <label>air</label>
+    <description>Aircraft, missiles, drop pods and interceptors.</description>
+  </Fortified.CombatDomainDef>
+
+  <Fortified.CombatDomainDef>
+    <defName>Underwater</defName>
+    <label>underwater</label>
+    <description>Torpedoes and submersibles.</description>
+  </Fortified.CombatDomainDef>
+
+</Defs>

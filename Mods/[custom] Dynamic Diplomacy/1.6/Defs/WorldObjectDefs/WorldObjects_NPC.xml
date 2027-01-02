@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <WorldObjectDef>
+    <defName>NPCArena</defName>
+    <worldObjectClass>DynamicDiplomacy.MapParentNPCArena</worldObjectClass>
+    <!--<texture>World/WorldObjects/Ambush</texture>-->
+	<texture>World/WorldObjects/DDMapParentNPCArena</texture>
+    <expandingIconTexture>World/WorldObjects/DDMapParentNPCArena</expandingIconTexture>
+    <expandingIcon>true</expandingIcon>
+  </WorldObjectDef>
+  
+  <WorldObjectDef>
+    <defName>NPCArenaSemiSim</defName>
+    <worldObjectClass>DynamicDiplomacy.MapParentNPCArena</worldObjectClass>
+    <!--<texture>World/WorldObjects/Ambush</texture>-->
+	<texture>World/WorldObjects/DDMapParentNPCArena</texture>
+    <expandingIconTexture>World/WorldObjects/DDMapParentNPCArena</expandingIconTexture>
+    <expandingIcon>true</expandingIcon>
+    <comps>
+	  <li Class="WorldObjectCompProperties_FormCaravan"/>
+    </comps>
+  </WorldObjectDef>
+</Defs>

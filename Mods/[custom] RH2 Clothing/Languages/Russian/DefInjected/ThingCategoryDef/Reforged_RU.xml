@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <RNApparel_Main.label>Одежда Rimmu-Nation</RNApparel_Main.label>
+  <RNApparel_Casual.label>Повседневная одежда</RNApparel_Casual.label>
+  <RNApparel_Belts.label>аксессуары</RNApparel_Belts.label>
+  <RNApparel_Combat.label>боевая форма</RNApparel_Combat.label>
+  <RNApparel_BodyArmor.label>бронежилет</RNApparel_BodyArmor.label>
+  <RNApparel_Formal.label>формальный</RNApparel_Formal.label>
+  <RNApparel_ShellCasual.label>случайные куртки</RNApparel_ShellCasual.label>
+  <RNApparel_ShellCombat.label>боевые куртки</RNApparel_ShellCombat.label>
+  <RNApparel_ShellFormal.label>формальные куртки</RNApparel_ShellFormal.label>
+  <RNHeadgear_Main.label>Головной убор Римму-Нации</RNHeadgear_Main.label>
+  <RNHeadgear_Hats.label>шляпы</RNHeadgear_Hats.label>
+  <RNHeadgear_Helmets.label>шлемы</RNHeadgear_Helmets.label>
+  <RNHeadgear_Masks.label>маски</RNHeadgear_Masks.label>
+  <RNApparel_PoweredArmor.label>броня с питанием</RNApparel_PoweredArmor.label>
+  <RNHeadgear_PoweredArmorHelmets.label>Броневые шлемы Powered Armour</RNHeadgear_PoweredArmorHelmets.label>
+</LanguageData>

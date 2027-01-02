@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <HSKR_MegaFlipper.label>ласт</HSKR_MegaFlipper.label>
+  <CentipedeFirstSegment.label>Первый сегмент тела</CentipedeFirstSegment.label>
+  <CentipedeSecondSegment.label>второй сегмент тела</CentipedeSecondSegment.label>
+  <CentipedeThirdSegment.label>Третий сегмент тела</CentipedeThirdSegment.label>
+  <CentipedeFourthSegment.label>Четвертый сегмент тела</CentipedeFourthSegment.label>
+  <CentipedeFifthSegment.label>Пятый сегмент тела</CentipedeFifthSegment.label>
+  <CentipedeSixthSegment.label>Шестой сегмент тела</CentipedeSixthSegment.label>
+  <Fangs.label>клыки</Fangs.label>
+  <GlyptodonCarapace.label>карапать</GlyptodonCarapace.label>
+  <GlyptodonShell.label>снаряд</GlyptodonShell.label>
+  <InsectWing.label>крыло</InsectWing.label>
+  <Pincer.label>пинсер</Pincer.label>
+  <InsectTail.label>хвост</InsectTail.label>
+  <Stinger.label>жало</Stinger.label>
+</LanguageData>

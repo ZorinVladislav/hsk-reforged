@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_NPCAirDefenseCircles.label>РЛС обнаружения NPC и дальность ПВО</FFF_NPCAirDefenseCircles.label>
+  <FFF_BVRChain.label>Сеть противовоздушной обороны</FFF_BVRChain.label>
+  <FFF_SeekerTargeting.label>Искать целевой выбор</FFF_SeekerTargeting.label>
+  <FFF_ElectronicWarfare.label>Электронная война</FFF_ElectronicWarfare.label>
+  <FFF_MissileAssembly.label>Сборка ракет</FFF_MissileAssembly.label>
+  <FFF_StrikePlanning.label>Планирование забастовки</FFF_StrikePlanning.label>
+  <FFF_BallisticPlatforms.label>Баллистические стартовые платформы</FFF_BallisticPlatforms.label>
+  <FFF_EnemyMissileBases.label>Ракетные базы противника</FFF_EnemyMissileBases.label>
+  <FFF_FirstAirDefense.label>Первая система противовоздушной обороны</FFF_FirstAirDefense.label>
+  <FFF_AirDefenseCrew.label>Манипуляция ПВО</FFF_AirDefenseCrew.label>
+  <FFF_InterceptorSupply.label>Поставка интерцепторов</FFF_InterceptorSupply.label>
+  <FFF_EnvironmentalBill.label>Специальный экологический рецепт</FFF_EnvironmentalBill.label>
+  <FFF_MechTrade.label>автоматическая торговля</FFF_MechTrade.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FT_ENIAC.label>ЭНИАК</FT_ENIAC.label>
+  <FT_ENIAC.description>Электронный численный интегратор и компьютер, также известный как ENIAC, является ранним цифровым компьютером общего назначения Тьюринга, способным решать «большой класс численных задач» посредством перепрограммирования. Жестокий и жаждущий власти, но незаменимый для исследовательских целей.</FT_ENIAC.description>
+  <FT_Lathe.label>промышленный токарный станок</FT_Lathe.label>
+  <FT_Lathe.description>Построить токарные станки для изготовления компонентов без необходимости в передовых средствах изготовления и создать ранее невозможные армированные бочки для использования в различных оборонительных вооружениях.</FT_Lathe.description>
+  <FT_HeavyArtillery.label>тяжелая артиллерия</FT_HeavyArtillery.label>
+  <FT_HeavyArtillery.description>Постройте тяжелые артиллерийские орудия, чтобы еще больше повысить огневую мощь вашей обороны.</FT_HeavyArtillery.description>
+  <FT_IndustrialCannon.label>Промышленные пушки</FT_IndustrialCannon.label>
+  <FT_IndustrialCannon.description>Используйте усиленные стволы для создания противотанковых орудий и зенитных орудий.</FT_IndustrialCannon.description>
+  <FT_Concrete.label>бетон</FT_Concrete.label>
+  <FT_Concrete.description>Исследуйте промышленный бетон, очень прочный каменистый материал, используемый для различных инженерных применений и инфраструктуры.</FT_Concrete.description>
+  <FT_Chemistry.label>химия</FT_Chemistry.label>
+  <FT_Chemistry.description>Создайте таблицу химии для искусственного синтеза сложных соединений, таких как нейтроамин, для использования в различных промышленных применениях.</FT_Chemistry.description>
+</LanguageData>

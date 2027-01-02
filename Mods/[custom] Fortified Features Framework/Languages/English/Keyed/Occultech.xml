@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ==================== Occultech knowledge extraction ==================== -->
+  <!-- Source (font) inspect -->
+  <FFF_Occultech_SourceRemaining>Extractable data: {0} / {1} remaining</FFF_Occultech_SourceRemaining>
+  <FFF_Occultech_SourceDepleted>Depleted: nothing more can be extracted</FFF_Occultech_SourceDepleted>
+  <FFF_Occultech_SourceStatLabel>Research point reserve</FFF_Occultech_SourceStatLabel>
+  <!-- Extractor inspect -->
+  <FFF_Occultech_ExtractorNoPower>Inactive: no power</FFF_Occultech_ExtractorNoPower>
+  <FFF_Occultech_ExtractorNoSource>Inactive: must face a data source</FFF_Occultech_ExtractorNoSource>
+  <FFF_Occultech_ExtractorSourceDepleted>Inactive: data source depleted</FFF_Occultech_ExtractorSourceDepleted>
+  <FFF_Occultech_ExtractorNoResearch>Inactive: no research project in progress</FFF_Occultech_ExtractorNoResearch>
+  <FFF_Occultech_ExtractorWorking>Extracting {0} data/day ({1} left)</FFF_Occultech_ExtractorWorking>
+  <FFF_Occultech_ExtractorStatLabel>Extraction rate</FFF_Occultech_ExtractorStatLabel>
+  <FFF_Occultech_ExtractorStatDesc>Research points extracted per day while running. The data is filed into the {0} category, overflowing into later categories in research tab order.</FFF_Occultech_ExtractorStatDesc>
+
+</LanguageData>

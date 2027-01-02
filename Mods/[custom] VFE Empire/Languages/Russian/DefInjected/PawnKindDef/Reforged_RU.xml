@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_Deserter.label>дезертир</VFEE_Deserter.label>
+  <VFEE_Empire_Royal_Archcount.label>аркадный счет</VFEE_Empire_Royal_Archcount.label>
+  <VFEE_Empire_Royal_Archcount.labelFemale>графиня</VFEE_Empire_Royal_Archcount.labelFemale>
+  <VFEE_Empire_Royal_Marquess.label>маркиз</VFEE_Empire_Royal_Marquess.label>
+  <VFEE_Empire_Royal_Marquess.labelFemale>марионетка</VFEE_Empire_Royal_Marquess.labelFemale>
+  <VFEE_Empire_Royal_Archduke.label>эрцгерцог</VFEE_Empire_Royal_Archduke.label>
+  <VFEE_Empire_Royal_Archduke.labelFemale>эрцгерцогиня</VFEE_Empire_Royal_Archduke.labelFemale>
+  <VFEE_Empire_Royal_Magister.label>мастер</VFEE_Empire_Royal_Magister.label>
+  <VFEE_Empire_Royal_Despot.label>деспот</VFEE_Empire_Royal_Despot.label>
+  <VFEE_Empire_Royal_HighStellarch.label>высокий звездный</VFEE_Empire_Royal_HighStellarch.label>
+  <VFEE_Empire_Royal_Emperor.label>император</VFEE_Empire_Royal_Emperor.label>
+  <VFEE_Empire_Fighter_Absolver.label>отводящий</VFEE_Empire_Fighter_Absolver.label>
+  <VFEE_Empire_Royal_Techfriar.label>технолог</VFEE_Empire_Royal_Techfriar.label>
+</LanguageData>

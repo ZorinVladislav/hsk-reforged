@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Infusion_Preservation.label>инфузионное сохранение</Infusion_Preservation.label>
+  <Infusion_Preservation.description>Этому существу был дан последний шанс!</Infusion_Preservation.description>
+  <SK_Infusion_DamageImmunity.label>иммунитет</SK_Infusion_DamageImmunity.label>
+  <SK_Infusion_DamageImmunity.description>Пешка невосприимчива к любому повреждению.</SK_Infusion_DamageImmunity.description>
+</LanguageData>

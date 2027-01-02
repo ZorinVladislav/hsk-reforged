@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Infusion_InfuserEmpty.label>пустой инфузор</Infusion_InfuserEmpty.label>
+  <Infusion_InfuserEmpty.description>Пустая канистра, которая может соскребать и удерживать оборудование, улучшающее механику.</Infusion_InfuserEmpty.description>
+  <Infusion_Infuser_Common.description>Одноразовый канистр, содержащий механики, запрограммированные на улучшение оборудования.</Infusion_Infuser_Common.description>
+  <Infusion_Infuser_Common.label>Обычный инфузор</Infusion_Infuser_Common.label>
+  <Infusion_Infuser_Uncommon.description>Одноразовый канистр, содержащий механики, запрограммированные на улучшение оборудования.</Infusion_Infuser_Uncommon.description>
+  <Infusion_Infuser_Uncommon.label>Необычный инфузор</Infusion_Infuser_Uncommon.label>
+  <Infusion_Infuser_Rare.description>Одноразовый канистр, содержащий механики, запрограммированные на улучшение оборудования.</Infusion_Infuser_Rare.description>
+  <Infusion_Infuser_Rare.label>Редкий инфузор</Infusion_Infuser_Rare.label>
+  <Infusion_Infuser_Legendary.description>Одноразовый канистр, содержащий механики, запрограммированные на улучшение оборудования.</Infusion_Infuser_Legendary.description>
+  <Infusion_Infuser_Legendary.label>Легендарный инфузор</Infusion_Infuser_Legendary.label>
+</LanguageData>

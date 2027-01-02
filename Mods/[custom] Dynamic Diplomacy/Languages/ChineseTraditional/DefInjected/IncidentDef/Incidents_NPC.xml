@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: npcconquest -->
+  <NPC_Conquest.label>NPC征服</NPC_Conquest.label>
+  
+  <!-- EN: npcconvert -->
+  <NPC_Convert.label>NPC轉化</NPC_Convert.label>
+  
+  <!-- EN: npcdiplochange -->
+  <NPC_DiploChange.label>NPC外交變化</NPC_DiploChange.label>
+  
+  <!-- EN: npcexpansion -->
+  <NPC_Expansion.label>NPC擴張</NPC_Expansion.label>
+  
+</LanguageData>

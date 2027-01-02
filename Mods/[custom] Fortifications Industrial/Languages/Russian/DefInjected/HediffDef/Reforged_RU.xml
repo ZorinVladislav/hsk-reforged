@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FT_ShellShock.label>Штурм снаряда</FT_ShellShock.label>
+  <FT_ShellShock.description>Психологическая травма, вызванная длительным воздействием взрывов и интенсивным боем. Жертвы испытывают снижение концентрации внимания, задержку реакции и нарушение боевой эффективности.</FT_ShellShock.description>
+  <FT_VFES_TrenchTerrain.label>в траншею</FT_VFES_TrenchTerrain.label>
+  <FT_VFES_TrenchTerrain.description>Этот человек стоит в окопе или другом оборонительном строении.</FT_VFES_TrenchTerrain.description>
+  <FT_VFES_PlatformTerrain.label>на платформе</FT_VFES_PlatformTerrain.label>
+  <FT_VFES_PlatformTerrain.description>Этот человек стоит на платформе или другой структуре.</FT_VFES_PlatformTerrain.description>
+</LanguageData>

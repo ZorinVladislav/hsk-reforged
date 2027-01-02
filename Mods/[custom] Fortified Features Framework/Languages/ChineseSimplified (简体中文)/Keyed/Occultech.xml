@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- ==================== Occultech knowledge extraction ==================== -->
+  <!-- Source (font) inspect -->
+  <!-- EN: Extractable data: {0} / {1} remaining -->
+  <FFF_Occultech_SourceRemaining>可提取数据：剩余 {0} / {1}</FFF_Occultech_SourceRemaining>
+  <!-- EN: Depleted: nothing more can be extracted -->
+  <FFF_Occultech_SourceDepleted>已耗尽，无法进一步提取</FFF_Occultech_SourceDepleted>
+  <!-- EN: Research point reserve -->
+  <FFF_Occultech_SourceStatLabel>研究点数存量</FFF_Occultech_SourceStatLabel>
+  <!-- Extractor inspect -->
+  <!-- EN: Inactive: no power -->
+  <FFF_Occultech_ExtractorNoPower>停止运作：无电力</FFF_Occultech_ExtractorNoPower>
+  <!-- EN: Inactive: must face a data source -->
+  <FFF_Occultech_ExtractorNoSource>停止运作：需要面向数据源</FFF_Occultech_ExtractorNoSource>
+  <!-- EN: Inactive: data source depleted -->
+  <FFF_Occultech_ExtractorSourceDepleted>停止运作：数据源耗尽</FFF_Occultech_ExtractorSourceDepleted>
+  <!-- EN: Inactive: no research project in progress -->
+  <FFF_Occultech_ExtractorNoResearch>停止运作：目前没有研究中的科研项目</FFF_Occultech_ExtractorNoResearch>
+  <!-- EN: Extracting {0} data/day ({1} left) -->
+  <FFF_Occultech_ExtractorWorking>正在提取 {0} 数据/日（尚余 {1}）</FFF_Occultech_ExtractorWorking>
+  <!-- EN: Extraction rate -->
+  <FFF_Occultech_ExtractorStatLabel>提取速率</FFF_Occultech_ExtractorStatLabel>
+  <!-- EN: Research points extracted per day while running. The data is filed into the {0} category, overflowing into later categories in research tab order. -->
+  <FFF_Occultech_ExtractorStatDesc>运作时每日提取的研究点数。数据会归档进“{0}”类别，满溢后依研究标签页顺序流向后续类别。</FFF_Occultech_ExtractorStatDesc>
+
+</LanguageData>

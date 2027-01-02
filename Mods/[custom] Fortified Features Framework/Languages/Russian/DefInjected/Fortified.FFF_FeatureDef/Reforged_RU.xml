@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_Feature_Relocatable.label>переезд в здание</FFF_Feature_Relocatable.label>
+  <FFF_Feature_Relocatable.description>Колонисты подталкивают здания, которые нельзя смонтировать, на новое место, сохраняя их содержимое.</FFF_Feature_Relocatable.description>
+  <FFF_Feature_Missiles.label>ракеты и противовоздушная оборона</FFF_Feature_Missiles.label>
+  <FFF_Feature_Missiles.description>Ракетные корпуса, сборочные стенды и пусковые установки, планирование ударов, противовоздушная оборона вне визуальной дальности, радары, радиоэлектронная война, радиолокационная артиллерия, ракетные площадки НПЦ и блокады воздушного пространства.</FFF_Feature_Missiles.description>
+  <FFF_Feature_SeaPlatform.label>Морские платформы</FFF_Feature_SeaPlatform.label>
+  <FFF_Feature_SeaPlatform.description>Карты морских платформ: палуба, удерживаемая столбами над открытым морем, с опорными проверками и обвалом.</FFF_Feature_SeaPlatform.description>
+  <FFF_Feature_Aerocraft.label>самолет</FFF_Feature_Aerocraft.label>
+  <FFF_Feature_Aerocraft.description>Самолеты с фиксированным крылом и VTOL: данные планера, ворота запуска и восстановления, а также самолеты как мировые воздушные трассы.</FFF_Feature_Aerocraft.description>
+  <FFF_Feature_StructuralPiles.label>структурные сваи</FFF_Feature_StructuralPiles.label>
+  <FFF_Feature_StructuralPiles.description>Структурные сваи и стальные балки, которые связывают их в сети.</FFF_Feature_StructuralPiles.description>
+  <FFF_Feature_Transfer.label>Трансферные суда</FFF_Feature_Transfer.label>
+  <FFF_Feature_Transfer.description>Трансферные полеты: сеть свай переносит часть карты на другой плиточный или планетарный слой, включая взлет, побережье и посадку.</FFF_Feature_Transfer.description>
+  <FFF_Feature_WorldFlight.label>Всемирный полет</FFF_Feature_WorldFlight.label>
+  <FFF_Feature_WorldFlight.description>Одежда или оборудование, которое позволяет его владельцу или владельцу летать на большие расстояния, включая взлет и посадку. Условия полета и дальность полета зависят от оборудования и психических способностей пользователя. Караваны с членом, который может летать, показывают команду на карте мира.</FFF_Feature_WorldFlight.description>
+</LanguageData>

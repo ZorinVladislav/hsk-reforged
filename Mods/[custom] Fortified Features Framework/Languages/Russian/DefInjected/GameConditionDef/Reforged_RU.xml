@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_TransferGrace.label>Безопасный период после передачи</FFF_TransferGrace.label>
+  <FFF_TransferGrace.description>Корабль только что завершил пересадочный рейс, и никто здесь его пока не заметил. Никаких событий, включая рейды, на этой карте не будет, пока это не закончится. Маленькие корабли остаются незамеченными дольше.\n\nСобытия, вызванные квестами, не предотвращаются.</FFF_TransferGrace.description>
+</LanguageData>

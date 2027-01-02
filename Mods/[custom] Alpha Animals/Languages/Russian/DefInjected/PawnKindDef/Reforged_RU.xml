@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_Lockjaw.label>челюстян</AA_Lockjaw.label>
+  <AA_OcularCactus.label>глазной кактус</AA_OcularCactus.label>
+  <AA_OcularCactus.labelPlural>глазные кактусы</AA_OcularCactus.labelPlural>
+  <AA_Helixien.label>cпиральный слизень</AA_Helixien.label>
+  <AA_Skiphound.label>шкифунд</AA_Skiphound.label>
+  <AA_Terramorph.label>терраморф</AA_Terramorph.label>
+  <AA_NightRam.label>найтрам</AA_NightRam.label>
+  <AA_SpinedGow.label>шипастый корозёл</AA_SpinedGow.label>
+  <AA_ArcticLion.label>арктический лев</AA_ArcticLion.label>
+  <AA_ArcticLion.labelPlural>арктические львы</AA_ArcticLion.labelPlural>
+  <AA_Blizzarisk.label>метелиск</AA_Blizzarisk.label>
+  <AA_BlizzariskClutchMother.label>королева метелисков</AA_BlizzariskClutchMother.label>
+  <AA_RedSpore.label>красная спора</AA_RedSpore.label>
+  <AA_Thunderox.label>грозорёв</AA_Thunderox.label>
+  <AA_Metallovore.label>металловора</AA_Metallovore.label>
+  <AA_BoulderMit.label>глыбонос</AA_BoulderMit.label>
+  <AA_SummitCrab.label>высший краб</AA_SummitCrab.label>
+  <AA_Needleroll.label>иглокат</AA_Needleroll.label>
+  <AA_MatureFleshbeast.label>зрелый плотоядный зверь</AA_MatureFleshbeast.label>
+  <AA_GreatDevourer.label>великий пожиратель</AA_GreatDevourer.label>
+  <AA_AnimusVox.label>духолис</AA_AnimusVox.label>
+  <AA_AnimusVox.labelPlural>духолисы</AA_AnimusVox.labelPlural>
+  <AA_SandProwler.label>песчаный бродяга</AA_SandProwler.label>
+  <AA_SmallButterfly.label>Маленькие бабочки</AA_SmallButterfly.label>
+  <AA_DarkVandal.label>тёмный вандал</AA_DarkVandal.label>
+  <AA_ChameleonYak.label>як-хамелеон</AA_ChameleonYak.label>
+  <AA_FissionMouse.label>дублимышь</AA_FissionMouse.label>
+  <AA_FissionMouse.labelPlural>дублимыши</AA_FissionMouse.labelPlural>
+  <AA_FissionMouseSecond.label>дублимышь (второе поколение)</AA_FissionMouseSecond.label>
+  <AA_FissionMouseSecond.labelPlural>дублимыши (второе поколение)</AA_FissionMouseSecond.labelPlural>
+  <AA_FissionMouseThird.label>дублимышь (третье поколение)</AA_FissionMouseThird.label>
+  <AA_FissionMouseThird.labelPlural>дублимыши (третье поколение)</AA_FissionMouseThird.labelPlural>
+  <AA_AnimaColossus.label>анима-колосс</AA_AnimaColossus.label>
+  <AA_Junglelisk.label>джунглиск</AA_Junglelisk.label>
+  <AA_Darkbeast.label>мракозверь</AA_Darkbeast.label>
+  <AA_GreenGoo.label>зеленая слизь</AA_GreenGoo.label>
+  <AA_Radyak.label>радиак</AA_Radyak.label>
+  <AA_GiantCrownedSilkie.label>коронованная силки</AA_GiantCrownedSilkie.label>
+  <AA_DuskRat.label>сумеречная крыса</AA_DuskRat.label>
+  <AA_Genix.label>геникс</AA_Genix.label>
+  <AA_Swarmling.label>рой</AA_Swarmling.label>
+  <AA_Agaripod.label>грибобрюх</AA_Agaripod.label>
+  <AA_Cactipine.label>кактипин</AA_Cactipine.label>
+  <AA_MegaLouse.label>мегавошь</AA_MegaLouse.label>
+  <AA_MegaLouse.labelPlural>мегавши</AA_MegaLouse.labelPlural>
+  <AA_RayHound.label>электрогончая</AA_RayHound.label>
+  <AA_LarvalAtispec.label>личинка атиспека</AA_LarvalAtispec.label>
+  <AA_Atispec.label>вид</AA_Atispec.label>
+  <AA_RoyalAve.label>королевский цезарь</AA_RoyalAve.label>
+  <AA_RoyalAve.labelPlural>королевские цезари</AA_RoyalAve.labelPlural>
+  <AA_Wildpod.label>дикобрюх</AA_Wildpod.label>
+  <AA_Aerofleet.label>аэрофлит</AA_Aerofleet.label>
+  <AA_ColossalAerofleet.label>колоссальный аэрофлит</AA_ColossalAerofleet.label>
+  <AA_Needlepost.label>иглодон</AA_Needlepost.label>
+  <AA_Thunderbeast.label>громозверь</AA_Thunderbeast.label>
+  <AA_Slurrypede.label>навозница</AA_Slurrypede.label>
+  <AA_Plasmorph.label>плазморф</AA_Plasmorph.label>
+  <AA_Feralisk.label>фералиск</AA_Feralisk.label>
+  <AA_FeraliskClutchMother.label>королева фералисков</AA_FeraliskClutchMother.label>
+  <AA_RoughPlatedMonitor.label>пластинчатый варан</AA_RoughPlatedMonitor.label>
+  <AA_DuskProwler.label>сумерки</AA_DuskProwler.label>
+  <AA_Frostling.label>фростлинг</AA_Frostling.label>
+  <AA_SandLion.label>песчаный лев</AA_SandLion.label>
+  <AA_CrescendoAnole.label>крещендо-анол</AA_CrescendoAnole.label>
+  <AA_DecayDrake.label>дрейк</AA_DecayDrake.label>
+  <AA_CrystalMit.label>рифонос</AA_CrystalMit.label>
+  <AA_AuroraSylph.label>сильф полярного сияния</AA_AuroraSylph.label>
+  <AA_Barbslinger.label>шипомёт</AA_Barbslinger.label>
+  <AA_InfectedAerofleet.label>инфицированный аэрофлит</AA_InfectedAerofleet.label>
+  <AA_Mime.label>мим</AA_Mime.label>
+  <AA_NightMule.label>найтмул</AA_NightMule.label>
+  <AA_TetraSlug.label>тетраслизень</AA_TetraSlug.label>
+  <AA_Erin.label>эрин</AA_Erin.label>
+  <AA_FungalHusk.label>грибковая оболочка</AA_FungalHusk.label>
+  <AA_PedigreedRaptor.label>породистый раптор</AA_PedigreedRaptor.label>
+  <AA_PhoenixOwlcat.label>совиный кот-феникс</AA_PhoenixOwlcat.label>
+  <AA_Gallatross.label>галлатросс</AA_Gallatross.label>
+  <AA_GallatrossMoribund.label>умирающий галлатросс</AA_GallatrossMoribund.label>
+  <AA_Agaripawn.label>грибоход</AA_Agaripawn.label>
+  <AA_Groundrunner.label>землеход</AA_Groundrunner.label>
+  <AA_Gigantelope.label>гигантелопа</AA_Gigantelope.label>
+  <AA_DevilSheep.label>дьявольская овца</AA_DevilSheep.label>
+  <AA_DevilSheep.labelMale>дьявольский баран</AA_DevilSheep.labelMale>
+  <AA_DevilSheep.labelFemale>дьявольская овца</AA_DevilSheep.labelFemale>
+  <AA_ShockGoat.label>шоковый козёл</AA_ShockGoat.label>
+  <AA_ShockGoat.labelMale>шоковый козёл</AA_ShockGoat.labelMale>
+  <AA_ShockGoat.labelFemale>шоковая коза</AA_ShockGoat.labelFemale>
+  <AA_AcanthamoebaGiganteaSmall.label>акантамёба (малая)</AA_AcanthamoebaGiganteaSmall.label>
+  <AA_AcanthamoebaGiganteaLarge.label>акантамёба (большая)</AA_AcanthamoebaGiganteaLarge.label>
+  <AA_AcanthamoebaGiganteaHuge.label>акантамёба (огромная)</AA_AcanthamoebaGiganteaHuge.label>
+  <AA_DrainerLarva.label>личинка осушителя</AA_DrainerLarva.label>
+  <AA_Drainer.label>осушитель</AA_Drainer.label>
+  <AA_FlamingoPhoenix.label>фламинго-феникс</AA_FlamingoPhoenix.label>
+  <AA_FlamingoPhoenix.labelPlural>фламинго-фениксы</AA_FlamingoPhoenix.labelPlural>
+  <AA_DesertAve.label>пустынный цезарь</AA_DesertAve.label>
+  <AA_DesertAve.labelPlural>пустынные цезари</AA_DesertAve.labelPlural>
+  <AA_FrostboundBehemoth.label>морозный бегемот</AA_FrostboundBehemoth.label>
+  <AA_Locusts.label>саранча</AA_Locusts.label>
+  <AA_Razorjack.label>бритворот</AA_Razorjack.label>
+  <AA_EngorgedTentacularAberration.label>набухшая тентаклевая абберация</AA_EngorgedTentacularAberration.label>
+  <AA_Wildpawn.label>дикоход</AA_Wildpawn.label>
+  <AA_Cinderlisk.label>пеплолиск</AA_Cinderlisk.label>
+  <AA_FrostLynx.label>морозная рысь</AA_FrostLynx.label>
+  <AA_NightAve.label>ночной цезарь</AA_NightAve.label>
+  <AA_NightAve.labelPlural>ночные цезари</AA_NightAve.labelPlural>
+  <AA_Frostmite.label>морозный клещ</AA_Frostmite.label>
+  <AA_FrostAve.label>морозный цезарь</AA_FrostAve.label>
+  <AA_FrostAve.labelPlural>морозные цезари</AA_FrostAve.labelPlural>
+  <AA_MeadowAve.label>луговой цезарь</AA_MeadowAve.label>
+  <AA_MeadowAve.labelPlural>луговые цезари</AA_MeadowAve.labelPlural>
+  <AA_Mantrap.label>людоловка</AA_Mantrap.label>
+  <AA_GreyCoatedMouflon.label>серошерстый муфлон</AA_GreyCoatedMouflon.label>
+  <AA_GreyCoatedMouflon.labelMale>серошерстый муфроне</AA_GreyCoatedMouflon.labelMale>
+  <AA_GreyCoatedMouflon.labelFemale>серошерстая муфра</AA_GreyCoatedMouflon.labelFemale>
+  <AA_RaptorShrimp.label>хищная креветка</AA_RaptorShrimp.label>
+  <AA_Thermadon.label>термадон</AA_Thermadon.label>
+  <AA_RedGoo.label>красная слизь</AA_RedGoo.label>
+  <AA_MycoidColossus.label>грибной колосс</AA_MycoidColossus.label>
+  <AA_PebbleMit.label>гальконос</AA_PebbleMit.label>
+  <AA_ShadowCharger.label>теневой бодальщик</AA_ShadowCharger.label>
+  <AA_Skyeel.label>небесный угорь</AA_Skyeel.label>
+  <AA_Nightling.label>найтлинг</AA_Nightling.label>
+  <AA_Animalisk.label>анималиск</AA_Animalisk.label>
+  <AA_Bobeene.label>бобин</AA_Bobeene.label>
+  <AA_IronhuskBeetle.label>сталеродный жук</AA_IronhuskBeetle.label>
+  <AA_CrystallineCaracal.label>хрустальный каракал</AA_CrystallineCaracal.label>
+  <AA_Bumbledrone.label>шмель</AA_Bumbledrone.label>
+  <AA_BumbledroneHierophant.label>шмель-иерофант</AA_BumbledroneHierophant.label>
+  <AA_BumbledroneQueen.label>королева шмелей</AA_BumbledroneQueen.label>
+  <AA_TarGuzzler.label>смололюб</AA_TarGuzzler.label>
+  <AA_LuciferBug.label>жук-люцифер</AA_LuciferBug.label>
+  <AA_WindBeast.label>ветрозверь</AA_WindBeast.label>
+  <AA_OcularNightling.label>окулярный найтлинг</AA_OcularNightling.label>
+  <AA_BloodShrimp.label>кровавая креветка</AA_BloodShrimp.label>
+  <AA_CrepuscularBeetle.label>сумеречный жук</AA_CrepuscularBeetle.label>
+  <AA_RipperHound.label>рипперхаунд</AA_RipperHound.label>
+  <AA_Murkling.label>мраклинг</AA_Murkling.label>
+  <AA_BlackScarab.label>чёрный скарабей</AA_BlackScarab.label>
+  <AA_BlackSpelopede.label>чёрная многоножка</AA_BlackSpelopede.label>
+  <AA_BlackSpider.label>чёрный паук</AA_BlackSpider.label>
+  <AA_Eyeling.label>глазлинг</AA_Eyeling.label>
+  <AA_TeratogenicOriginator.label>тератогенный изобретатель</AA_TeratogenicOriginator.label>
+  <AA_FireWasp.label>огненная оса</AA_FireWasp.label>
+  <AA_Dunealisk.label>дюналиск</AA_Dunealisk.label>
+  <AA_DunealiskClutchMother.label>королева дюналисков</AA_DunealiskClutchMother.label>
+  <AA_AngelMothLarva.label>личинка ангельской моли</AA_AngelMothLarva.label>
+  <AA_AngelMoth.label>ангельская моль</AA_AngelMoth.label>
+  <AA_EmpressButterflyLarva.label>личинка бабочки-императрицы</AA_EmpressButterflyLarva.label>
+  <AA_EmpressButterfly.label>бабочка-императрица</AA_EmpressButterfly.label>
+  <AA_Ravager.label>опустошитель</AA_Ravager.label>
+  <AA_Behemoth.label>Бегемот</AA_Behemoth.label>
+  <AA_OcularJelly.label>окулярная медуза</AA_OcularJelly.label>
+  <AA_MammothWorm.label>червь-мамонт</AA_MammothWorm.label>
+  <AA_ChemfuelMyrmidon.label>химирдон</AA_ChemfuelMyrmidon.label>
+  <AA_UnblinkingEye.label>немигающий глаз</AA_UnblinkingEye.label>
+  <AA_SandSquid.label>песчаный кальмар</AA_SandSquid.label>
+  <AA_BedBug.label>клоп</AA_BedBug.label>
+  <AA_OvergrownColossus.label>поросший колосс</AA_OvergrownColossus.label>
+  <VFEI2_BlackSwarmling.label>черные рои</VFEI2_BlackSwarmling.label>
+  <VFEI2_BlackQueen.label>Черная инсектоидная королева</VFEI2_BlackQueen.label>
+  <VFEI2_BlackEmpress.label>Черная императрица</VFEI2_BlackEmpress.label>
+  <AA_Summoned_Eyeling.label>призванный глазлинг</AA_Summoned_Eyeling.label>
+  <AA_BlackLarvae.label>чёрная личинка</AA_BlackLarvae.label>
+  <AA_BlackScarab_Temporary.label>призванный чёрный скарабей</AA_BlackScarab_Temporary.label>
+  <AA_BlackSpelopede_Temporary.label>призванная чёрная многоножка</AA_BlackSpelopede_Temporary.label>
+  <AA_BlackSpider_Temporary.label>призванный чёрный паук</AA_BlackSpider_Temporary.label>
+  <AA_MammothWorm_Temporary.label>призванный червь-мамонт</AA_MammothWorm_Temporary.label>
+  <AAVPE_BlackQueen.label>призванная чёрная королева</AAVPE_BlackQueen.label>
+  <AA_OcularOriginator.label>окулярный изобретатель</AA_OcularOriginator.label>
+</LanguageData>

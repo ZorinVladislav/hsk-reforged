@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_MassCarryCapacity.label>Массовая грузоподъемность</FFF_MassCarryCapacity.label>
+  <FFF_MassCarryCapacity.description>Общая масса этого человека может нести в своем инвентаре и в качестве снаряжения.</FFF_MassCarryCapacity.description>
+  <FFF_UsableWeapons.label>системы вооружения</FFF_UsableWeapons.label>
+  <FFF_UsableWeapons.description>Оружие этот механоид может использовать без каких-либо дополнительных модификаций или апгрейдов.</FFF_UsableWeapons.description>
+  <FFF_HeavyGears.label>Поддерживаемый размер тела</FFF_HeavyGears.label>
+  <FFF_HeavyGears.description>Требуется пешка размера корпуса для оснащения этим оружием.</FFF_HeavyGears.description>
+  <FFF_MechCommandRange.label>Диапазон команд меха</FFF_MechCommandRange.label>
+  <FFF_MechCommandRange.description>Радиус, в пределах которого этот надзиратель может командовать механоидами, которые он контролирует. Механоиды вне этого радиуса не могут быть отданы приказам.</FFF_MechCommandRange.description>
+  <FFF_FearResistance.label>Страх сопротивления</FFF_FearResistance.label>
+  <FFF_FearResistance.description>Определяет влияние страха на эту пешку при столкновении с крупными механоидами. Поднимите его на 100% или выше, чтобы полностью сопротивляться.</FFF_FearResistance.description>
+</LanguageData>

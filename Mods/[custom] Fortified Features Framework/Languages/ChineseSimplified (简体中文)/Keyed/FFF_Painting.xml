@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Paint &amp; Color System -->
+  <FFF_PaintSystemTitle>涂装与着色系统</FFF_PaintSystemTitle>
+  <!-- EN: Change Paint -->
+  <FFF_ChangePaint>更改涂装</FFF_ChangePaint>
+  <!-- EN: No dye available nearby -->
+  <FFF_NoDye>附近没有可用的染料</FFF_NoDye>
+  <!-- EN: Cancel Paint -->
+  <FFF_CancelPaint>取消涂装</FFF_CancelPaint>
+  <!-- EN: Paint job dispatched -->
+  <FFF_PaintRequestSent>涂装任务已下达</FFF_PaintRequestSent>
+  <!-- EN: Confirm Color -->
+  <FFF_ConfirmPaint>确认着色</FFF_ConfirmPaint>
+  <!-- EN: Camouflage Scheme -->
+  <FFF_CamoScheme>迷彩方案</FFF_CamoScheme>
+  <!-- EN: 2 Columns -->
+  <FFF_2Columns>2列</FFF_2Columns>
+  <!-- EN: 4 Columns -->
+  <FFF_4Columns>4列</FFF_4Columns>
+  <!-- EN: 6 Columns -->
+  <FFF_6Columns>6列</FFF_6Columns>
+  <!-- EN: Standard -->
+  <FFF_CamoStandard>标准</FFF_CamoStandard>
+  <!-- EN: Standard (no camouflage) -->
+  <FFF_CamoStandardDesc>标准 (无迷彩)</FFF_CamoStandardDesc>
+  <!-- EN: Color 1 (R) -->
+  <FFF_Color1>颜色1 (R)</FFF_Color1>
+  <!-- EN: Color 2 (G) -->
+  <FFF_Color2>颜色2 (G)</FFF_Color2>
+  <!-- EN: Color 3 (B) -->
+  <FFF_Color3>颜色3 (B)</FFF_Color3>
+  <!-- EN: Red -->
+  <FFF_Red>红</FFF_Red>
+  <!-- EN: Green -->
+  <FFF_Green>绿</FFF_Green>
+  <!-- EN: Blue -->
+  <FFF_Blue>蓝</FFF_Blue>
+  <!-- EN: Base Brightness -->
+  <FFF_BaseBrightness>底色提亮</FFF_BaseBrightness>
+  <!-- EN:  [Multiply] -->
+  <FFF_OverlayMultiply> [叠乘]</FFF_OverlayMultiply>
+  <!-- EN:  [Direct] -->
+  <FFF_OverlayDirect> [直接]</FFF_OverlayDirect>
+  <!-- EN: Overlay -->
+  <FFF_OverlayTitle>叠加层</FFF_OverlayTitle>
+  <!-- EN: No overlay -->
+  <FFF_OverlayNone>无叠加层</FFF_OverlayNone>
+  <!-- EN: Copy Config -->
+  <FFF_CopyPaintConfig>复制配置</FFF_CopyPaintConfig>
+  <!-- EN: Config copied -->
+  <FFF_PaintConfigCopied>配置已复制</FFF_PaintConfigCopied>
+  <!-- EN: Paste Config -->
+  <FFF_PastePaintConfig>粘贴配置</FFF_PastePaintConfig>
+  <!-- EN: Paint Equipment -->
+  <FFF_PaintEquipment>装备涂装</FFF_PaintEquipment>
+  <!-- EN: Choose a weapon or apparel this pawn is carrying and change its paint. Someone with the crafting skill will apply the camouflage. -->
+  <FFF_PaintEquipmentDesc>选择身上的武器或衣物并更改涂装，由具备手工技能的人员应用迷彩。</FFF_PaintEquipmentDesc>
+  <!-- EN: Reset -->
+  <FFF_ResetPaint>恢复默认</FFF_ResetPaint>
+  <!-- EN: Set the preview back to the default paint. Confirm to apply it. -->
+  <FFF_ResetPaintDesc>将预览恢复为默认涂装，确认后应用。</FFF_ResetPaintDesc>
+  <!-- EN: Set the preview back to unpainted, showing the original color or dye. Confirm to apply it. -->
+  <FFF_ResetPaintApparelDesc>将预览恢复为未涂装，显示原本的颜色或染色，确认后应用。</FFF_ResetPaintApparelDesc>
+  <!-- EN: Presets -->
+  <FFF_PaintPresets>涂装预设</FFF_PaintPresets>
+  <!-- EN: Save the current paint as a preset, or load a saved one. Presets are shared by all mechs, buildings, weapons and apparel, and are available in every save. -->
+  <FFF_PaintPresetsDesc>将当前的涂装存为预设，或加载已保存的预设。预设由所有机体、建筑、武器与衣物共用，并在任何存档中都可使用。</FFF_PaintPresetsDesc>
+  <!-- EN: Save current paint as preset -->
+  <FFF_SavePaintPreset>将当前涂装存为预设</FFF_SavePaintPreset>
+  <!-- EN: No saved presets -->
+  <FFF_NoPaintPresets>尚未保存任何预设</FFF_NoPaintPresets>
+  <!-- EN: Load -->
+  <FFF_LoadPaintPreset>加载</FFF_LoadPaintPreset>
+  <!-- EN: Rename -->
+  <FFF_RenamePaintPreset>重命名</FFF_RenamePaintPreset>
+  <!-- EN: Overwrite with current paint -->
+  <FFF_OverwritePaintPreset>以当前涂装覆盖</FFF_OverwritePaintPreset>
+  <!-- EN: Delete -->
+  <FFF_DeletePaintPreset>删除</FFF_DeletePaintPreset>
+  <!-- EN: Paint {0} -->
+  <FFF_PaintPresetDefaultName>涂装 {0}</FFF_PaintPresetDefaultName>
+  <!-- EN: {0} (missing) -->
+  <FFF_PaintPresetMissing>{0}（缺失）</FFF_PaintPresetMissing>
+  <!-- EN: Preset saved: {0} -->
+  <FFF_PaintPresetSaved>已保存预设：{0}</FFF_PaintPresetSaved>
+  <!-- EN: Preset file error: {0} -->
+  <FFF_PaintPresetFileError>预设文件错误：{0}</FFF_PaintPresetFileError>
+  <!-- EN: A preset named "{0}" already exists. Overwrite it with the current paint? -->
+  <FFF_ConfirmOverwritePaintPreset>已有名为“{0}”的预设，要以当前的涂装覆盖吗？</FFF_ConfirmOverwritePaintPreset>
+  <!-- EN: Delete the preset "{0}"? -->
+  <FFF_ConfirmDeletePaintPreset>要删除预设“{0}”吗？</FFF_ConfirmDeletePaintPreset>
+</LanguageData>

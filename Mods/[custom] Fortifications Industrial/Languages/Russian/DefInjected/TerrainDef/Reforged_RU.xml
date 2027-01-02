@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FT_Concrete.label>Конкретный путь</FT_Concrete.label>
+  <FT_Concrete.description>Бетон заложен как дорожки для пешеходов и транспортных средств. Быстро лежать, но нейтрально с точки зрения внешности.</FT_Concrete.description>
+  <FT_ConcreteTile.label>бетонная плитка</FT_ConcreteTile.label>
+  <FT_ConcreteTile.description>Бетонная плитка. Дешево, но нейтрально с точки зрения внешности и медленно строится.</FT_ConcreteTile.description>
+  <FT_FineConcreteTile.label>тонкая бетонная плитка</FT_FineConcreteTile.label>
+  <FT_FineConcreteTile.description>Плитка, сделанная из архитектурного бетона, выглядит красиво, хотя она все еще бетонная. Медленно строить.</FT_FineConcreteTile.description>
+  <FT_FlagstoneConcrete.label>бетонный флагшток</FT_FlagstoneConcrete.label>
+  <FT_TileStoneConcrete.label>бетонная плитка</FT_TileStoneConcrete.label>
+  <FT_PlankFloor.label>деревянный бетонный пол</FT_PlankFloor.label>
+  <FT_PlankFloor.description>Бетон из сборного железа, уложенный в деревянный узор, для этого теплого, домашнего ощущения. Хотя он быстро укладывается, он не горючий из-за используемого материала.</FT_PlankFloor.description>
+  <VFEArch_BridgeConcrete.description>Каменные мосты – это сооружения, которые можно построить на воде. Мосты позволяют более быстро перемещаться по воде. После строительства они могут поддерживать множество конструкций, включая тяжелые конструкции и любой тип стены. Мосты позволяют легче строить в болотистых биомах.\n\nМожно изготовить из любых каменных блоков.</VFEArch_BridgeConcrete.description>
+  <VFEArch_BridgeConcrete.label>бетонный мост</VFEArch_BridgeConcrete.label>
+  <VFEArch_WoodenParquetConcrete.description>использовать бетонную сборную доску для этого красиво уложенного пола. Несмотря на свою красоту, требуется много времени, чтобы уложиться, но не горюче.</VFEArch_WoodenParquetConcrete.description>
+  <VFEArch_WoodenParquetConcrete.label>бетонный паркет</VFEArch_WoodenParquetConcrete.label>
+  <VFEArch_WoodPlankFloorConcrete.label>бетонный пол</VFEArch_WoodPlankFloorConcrete.label>
+  <VFEArch_WoodPlankFloorConcrete.description>бетонные плиточные полы вместо деревянных, для этого теплого, домашнего ощущения (не совсем). Пока еще быстро лежит, но негорючий.</VFEArch_WoodPlankFloorConcrete.description>
+  <VFEArch_PolishedStoneFloorConcrete.description>Причудливая, полированная каменная плитка для элегантного, похожего на особняк взгляда. Не нужно тратить столько времени, чтобы уложиться, как более тонкие каменные полы, но требуют много ресурсов. Они невероятно красивы, чтобы смотреть.</VFEArch_PolishedStoneFloorConcrete.description>
+  <VFEArch_PolishedStoneFloorConcrete.label>бетонный полированный каменный пол</VFEArch_PolishedStoneFloorConcrete.label>
+  <VFEArch_SlabsConcrete.description>Большие каменные плиты, выложенные наугад для этого храмового вида. Красивые, чтобы смотреть, они требуют много работы, чтобы разместить и использовать большие объемы ресурсов.</VFEArch_SlabsConcrete.description>
+  <VFEArch_SlabsConcrete.label>бетонные плиты</VFEArch_SlabsConcrete.label>
+  <VFEArch_CobblestoneFloorConcrete.description>Каменная плитка случайного размера для рустального, замкового чувства. Потратьте меньше времени на строительство, чем обычная каменная плитка, и не требуйте опыта резки камня, но не хватает красоты полированного дизайна.</VFEArch_CobblestoneFloorConcrete.description>
+  <VFEArch_CobblestoneFloorConcrete.label>бетонный брусчатый пол</VFEArch_CobblestoneFloorConcrete.label>
+  <VFEArch_BridgeSteelConcrete.description>Стальные мосты — это сооружения, которые можно построить на воде. Мосты позволяют более быстро перемещаться по воде. После строительства они могут поддерживать множество конструкций, включая тяжелые конструкции и любой другой тип стены. Стальные мосты чрезвычайно долговечны. Мосты позволяют легче строить в болотистых биомах.</VFEArch_BridgeSteelConcrete.description>
+  <VFEArch_BridgeSteelConcrete.label>железобетонный мост</VFEArch_BridgeSteelConcrete.label>
+</LanguageData>

@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFED.ContactDeserters>Связаться с дезертирами</VFED.ContactDeserters>
+  <VFED.Visibility>Заметность: {0}</VFED.Visibility>
+  <VFED.CurrentVisibility>Текущая заметность:</VFED.CurrentVisibility>
+  <VFED.Effects>Эффекты:</VFED.Effects>
+  <VFED.IntelCostModifier>Цена в разведданных:</VFED.IntelCostModifier>
+  <VFED.ContrabandRecieveTimeModifier>Срок доставки контрабанды:</VFED.ContrabandRecieveTimeModifier>
+  <VFED.ContrabandSiteTimeModifier>Доступность тайников:</VFED.ContrabandSiteTimeModifier>
+  <VFED.ImperialResponseTime>Время до ответа Империи:</VFED.ImperialResponseTime>
+  <VFED.ImperialResponseType>Ответные меры Империи:</VFED.ImperialResponseType>
+  <VFED.SpecialEffects>Специальные эффекты:</VFED.SpecialEffects>
+  <VFED.NoResponse>Нет ответа</VFED.NoResponse>
+  <VFED.None>Ни одного</VFED.None>
+  <VFED.ItemName>Название пункта</VFED.ItemName>
+  <VFED.Cost>Стоимость</VFED.Cost>
+  <VFED.Basket>корзина</VFED.Basket>
+  <VFED.ContrabandRecieveDesc>Товары, приобретенные через систему контрабанды, не прибывают в вашу колонию с грузовыми контейнерами. Вместо этого, квест «смерть» станет доступным через некоторое время, и квест будет доступен только на короткий момент. Именно здесь вы покупаете контрабанду.</VFED.ContrabandRecieveDesc>
+  <VFED.Purchase>Покупка</VFED.Purchase>
+  <VFED.RushDelivery>Срочная доставка</VFED.RushDelivery>
+  <VFED.TotalCost>Итого в корзине</VFED.TotalCost>
+  <VFED.RushDeliveryDesc>Вы можете ускорить доставку, чтобы получить товары мгновенно через капельницы, но это удваивает стоимость этого заказа.</VFED.RushDeliveryDesc>
+  <VFED.TimeToReceive>Предполагаемое время получения: (*Дата){0}-{1} День (/Дата)</VFED.TimeToReceive>
+  <VFED.TimeToPickup>Время на сбор: (* Дата){0} День (/Дата)</VFED.TimeToPickup>
+  <VFED.TimeLimitDesc>Время получения и время получения зависит от количества предметов, которые вы покупаете, а также от вашего текущего уровня видимости. После того, как время для получения истекло, квест мертвой капли станет доступным. Он будет активен только в течение всего времени в «Время забрать». Если вы не соберете его вовремя, предметы исчезнут.</VFED.TimeLimitDesc>
+  <VFED.NotEnough>Недостаточно {0}. нужда {1}иметь {2}</VFED.NotEnough>
+  <VFED.DeserterQuestDesc>Это квест дезертиров. Это может предоставить информацию о разбитой империи, но это также может повысить видимость вашей фракции.</VFED.DeserterQuestDesc>
+  <VFED.AvailableQuests>Доступные квесты</VFED.AvailableQuests>
+  <VFED.CriticalQuests>Ключевые задания</VFED.CriticalQuests>
+  <VFED.QuestDescription>Описание квеста</VFED.QuestDescription>
+  <VFED.NoQuestSelected>Задание не выбрано</VFED.NoQuestSelected>
+  <VFED.QuestPurchaseDesc>Вы можете заплатить за получение квестов из сети Deserter, но вы не будете знать вознаграждений, которые можно получить из квеста, пока не купите его.</VFED.QuestPurchaseDesc>
+  <VFED.TotalQuestCost>Общая стоимость квеста</VFED.TotalQuestCost>
+  <VFED.Activate>активировать</VFED.Activate>
+  <VFED.OtherServices>Другие услуги</VFED.OtherServices>
+  <VFED.VisibilityAlreadyZero>Заметность уже равна нулю.</VFED.VisibilityAlreadyZero>
+  <VFED.NoEligibleGoodwillFaction>Доброй воли не может быть увеличена ни с одной фракцией прямо сейчас.</VFED.NoEligibleGoodwillFaction>
+  <VFED.ServiceGoodwillFailed>Дезертиры не смогли улучшить вашу доброжелательность. {0}.</VFED.ServiceGoodwillFailed>
+  <VFED.NoActiveImperialResponse>Активного ответа на промедление у имперцев нет.</VFED.NoActiveImperialResponse>
+  <VFED.TauntImperialsFailed>Дезертиры не могли спровоцировать имперский набег на эту карту.</VFED.TauntImperialsFailed>
+  <VFED.Rewards>Вознаграждение</VFED.Rewards>
+  <VFED.PlotDesc>Описание заговора</VFED.PlotDesc>
+  <VFED.PlotTarget>Цель: {0}</VFED.PlotTarget>
+  <VFED.CompletedOn>Завершено на {0}</VFED.CompletedOn>
+  <VFED.CombatHigh>Ожесточённый бой</VFED.CombatHigh>
+  <VFED.CombatMedium>Умеренное сопротивление</VFED.CombatMedium>
+  <VFED.CombatLow>Слабое сопротивление</VFED.CombatLow>
+  <VFED.CombatHighDesc>Ожидайте интенсивных боев</VFED.CombatHighDesc>
+  <VFED.CombatMediumDesc>Ожидайте боя</VFED.CombatMediumDesc>
+  <VFED.CombatLowDesc>Минимальный бой</VFED.CombatLowDesc>
+  <VFED.ShowActiveQuest>Показать активный квест</VFED.ShowActiveQuest>
+  <VFED.Select>Выбрать</VFED.Select>
+  <VFED.HullIntegrity>Целостность корпуса</VFED.HullIntegrity>
+  <VFED.Flagship>Флагман</VFED.Flagship>
+  <VFED.StartMission>Начать операцию</VFED.StartMission>
+  <VFED.IntelAmount>количество {0} В ассортименте мощных торговых маяков.</VFED.IntelAmount>
+  <VFED.EndgameText>Разрушенная Империя, некогда символ тирании и угнетения, распалась. По всей планете храбрые дезертиры поднялись в хоре восстания, разбив цепи рабства, которые держали их связанными. Каждый ребенок, который сейчас просыпается на заре свободы, будет помнить и почитать эти имена, имена героев, которые осмелились бросить вызов невозможному:
+{0}
+\nОднако это не конец, а просто переход. Теперь, когда старая империя, но руины и их флагман, с неба упали горящие обломки, настало время для исцеления и восстановления. Вельможи, когда-то лояльные империи, теперь сдаются диковинным общинам или теряют себя в преступной жизни. Нельзя отрицать истину — мир изменился навсегда.
+\nСтоя на пороге новой эры, вы помните эту главу неповиновения и мужества. Отголоски Разрушенной Империи будут служить напоминанием о вашей стойкости, свидетельством вашего неуклонного стремления к свободе. Вы смотрите вперед, зная, что вы вступаете в будущее, построенное на надежде, единстве и освобождении.</VFED.EndgameText>
+  <VFED.EndgameWarningText>Вы собираетесь начать последнюю миссию в Vanilla Factions Expanded: Deserters. После завершения миссии Империи и Дезертиров больше не будет. Вы уверены, что хотите начать финальную миссию?</VFED.EndgameWarningText>
+  <VFEDeserters>VFE - Дезертиры</VFEDeserters>
+  <VFED.VisibilityChangePerDay>Изменение видимости в день: {0}</VFED.VisibilityChangePerDay>
+  <VFED.IntelFromExtractingIntel>Intel извлекает информацию: {0}</VFED.IntelFromExtractingIntel>
+  <VFED.VisibilityFromPillar>Показатель заметности от колонны наблюдения: {0}</VFED.VisibilityFromPillar>
+  <VFED.ResponseTimeMultiplier>Умножитель времени отклика: {0}</VFED.ResponseTimeMultiplier>
+  <VFED.Detonate>взрывать</VFED.Detonate>
+  <VFED.IntelOutOfDate>Intel устареет в следующих областях: {0}</VFED.IntelOutOfDate>
+  <VFED.IntelOutOfDateNow>{0} Ушла в прошлое. Подумайте об использовании информации, которую вы собираете, прежде чем она устареет.</VFED.IntelOutOfDateNow>
+  <VFED.SwitchTo>Нажмите, чтобы переключиться на {0}</VFED.SwitchTo>
+  <VFED.SurveillancePillarActivated>Вы активировали имперский столп наблюдения. Видимость вашей фракции увеличилась {1}. Сейчас {0}.</VFED.SurveillancePillarActivated>
+  <VFED.IntelFromTitle>{0} Они были лишены своего титула {1}. Они предоставили вам {2} Интел.</VFED.IntelFromTitle>
+  <VFED.ResponseComing>Имперский ответ</VFED.ResponseComing>
+  <VFED.ResponseComingDesc>Имперский {0} Он уже на пути к этому месту. Он прибудет в {1}s.</VFED.ResponseComingDesc>
+  <VFED.ResponseMessage>Из-за запуска имперского ответа ваша видимость увеличилась. {0}. Сейчас {1}. В будущем вы можете избежать увеличения видимости, выполнив миссию до прибытия ответа.</VFED.ResponseMessage>
+  <VFED.Detonate.BombPack>Пакет взрывчатых веществ</VFED.Detonate.BombPack>
+  <VFED.Detonate.BombPack.Desc>Удалённо взорвать эту бомбу, чтобы произвести большой взрыв. Предупреждение: Нажатие этой кнопки немедленно приведет к взрыву бомбы.</VFED.Detonate.BombPack.Desc>
+  <VFED.Deploy>развертывать</VFED.Deploy>
+  <VFED.Deploy.Desc>Разверните это {0} Для создания {1} в этом месте.</VFED.Deploy.Desc>
+  <VFED.EnableInvisibility>Позволяет невидимость</VFED.EnableInvisibility>
+  <VFED.EnableInvisibility.Desc>Поверните колониста в невидимое положение на 1 час. Если колонист нападет на кого-нибудь, невидимость закончится.</VFED.EnableInvisibility.Desc>
+  <VFED.OnCooldown>Остынь</VFED.OnCooldown>
+  <VFED.AlreadyInvisibile>Уже невидимый</VFED.AlreadyInvisibile>
+  <VFED.MustHavePsylink>Должно быть, у него есть псилинк</VFED.MustHavePsylink>
+  <VFED.ExtractIntel>Извлекать информацию</VFED.ExtractIntel>
+  <VFED.ExtractIntel.Desc>Выведи информацию из мозга благородного человека. Они могут быть живыми или сбитыми, но мозг должен присутствовать. Это уничтожит мозг.</VFED.ExtractIntel.Desc>
+  <VFED.ImperialPatrol>{0} патрулирование</VFED.ImperialPatrol>
+  <VFED.ImperialPatrol.Desc>{0} Имперский патруль из {1}. Они были замечены! {0} может попытаться сбежать, но это неизбежно увеличит видимость {2}. Борьба с патрулем может быть сложной, но она будет продолжаться. {2} безопасно. Патруль состоит из:\n\n{3}</VFED.ImperialPatrol.Desc>
+  <VFED.ImperialPatrol.Escape>Сбежать от патруля.</VFED.ImperialPatrol.Escape>
+  <VFED.ImperialPatrol.Attack>Нападайте на патруль.</VFED.ImperialPatrol.Attack>
+  <VFED.ImperialPatrol.GiveUp>Сдаваться {0}.</VFED.ImperialPatrol.GiveUp>
+  <VFED.ImperialPatrol.GaveUp>{0} Сдаться некуда. {1} В Империю. Маловероятно, что вы когда-нибудь увидите их снова. Империя не принимает доброжелательных диверсантов.</VFED.ImperialPatrol.GaveUp>
+  <VFED.AerodroneBombardment>Бомбардировка аэродрона</VFED.AerodroneBombardment>
+  <VFED.AerodroneBombardment.Desc>The {0} Он отправил несколько аэродронов к вашему месту. Они подозревают, что вы укрываете дезертиров с дурным намерением по отношению к Великой Иерархии.
+Аэродрон — это беспилотный атмосферный беспилотник, предназначенный для военных целей. Контролируемый высококвалифицированными программистами из имперских установок, аэродрон является высокоэффективным инструментом для устранения врагов Империи. Оснащенный современными датчиками и системами наведения, аэродрон может обнаруживать и отслеживать цели с больших расстояний. После того, как цель будет определена, аэродрон выпустит разрушительный залп высокоточных ракет, каждая из которых предназначена для нанесения максимального ущерба и разрушения.
+Империя определила местоположение вашей критической инфраструктуры, и вскоре аэродроны начнут бомбардировки. Рекомендуется эвакуация.</VFED.AerodroneBombardment.Desc>
+  <VFED.GlassingDate>Дата остекления</VFED.GlassingDate>
+  <VFED.DivineInferno.Init>Божественный ад начинается</VFED.DivineInferno.Init>
+  <VFED.DivineInferno.Desc>Спутники Orbital Slicer Beam закончили раскладываться в красивый цветочный узор над вашей колонией. То, что происходит дальше, можно назвать полным уничтожением. Лучи слайсера спускаются с неба, создавая сеть энергии, которая систематически уравновешивает все на своем пути. Сам ландшафт, кажется, пряжется и тянет, когда лучи ломаются сквозь землю, оставляя позади глубокие расщелины и заполненные щебнем кратеры. Люди, транспортные средства и даже здания превращаются в пыль и пепел за считанные секунды. Сам воздух перегревается интенсивной энергией лучей, создавая взрывную волну, которая может путешествовать на многие километры.
+Нет выхода из Божественного ада. Пойманные на его пути мгновенно испаряются, оставляя после себя лишь обугленные остатки того, что было когда-то там. Даже подземные убежища не соответствуют разрушительной силе слайсерных балок, поскольку они прорезают землю, как горячий нож через масло.
+Последствия Божественного Ада — это пустошь разрушения. Пейзаж неузнаваем, с немногим больше, чем щебень и пепел, насколько глаз может видеть. Воздух по-прежнему густой с едким запахом сгоревшей плоти и плавящимся металлом. Некогда процветающая колония теперь не что иное, как выжженная и безжизненная шелуха.</VFED.DivineInferno.Desc>
+  <VFED.GoodwillDropVisibility>Из-за имперской дезинформации ваши отношения с Россией {0} Они упали на 10.</VFED.GoodwillDropVisibility>
+  <VFED.ShotsFiredLeft>{0} лучи выстрелили, {1} оставленные лучи</VFED.ShotsFiredLeft>
+  <VFED.VisibilityIncreases>Видимость увеличивается за счет {0}</VFED.VisibilityIncreases>
+  <VFED.VisibilityDecreases>Видимость уменьшается {0}</VFED.VisibilityDecreases>
+  <VFED.VisibilityIncreases.Desc>Видимость будет увеличиваться {0}. Это может привести к более сильным имперским реакциям.</VFED.VisibilityIncreases.Desc>
+  <VFED.VisibilityDecreases.Desc>Видимость будет уменьшаться {0}. Это может уменьшить имперские реакции.</VFED.VisibilityDecreases.Desc>
+  <VFED.BiosecuredCrateWarning>Биосекьюритизированные ящики могут быть открыты только персонажами с благородной предысторией.</VFED.BiosecuredCrateWarning>
+  <VFED.CantOpenBiosecured>Требуется благородная предыстория</VFED.CantOpenBiosecured>
+  <VFED.ServiceIncreasedGoodwill>С доброй волей {0} Увеличился на 5 из-за положительных слухов от имперских дезертиров.</VFED.ServiceIncreasedGoodwill>
+  <VFED.DetectedWarning>Вас обнаружили охранники. Гарнизон разворачивается против вас.</VFED.DetectedWarning>
+  <VFED.HighAlertWarning>Защитники переходят в состояние повышенной готовности.</VFED.HighAlertWarning>
+  <VFED.FleeWarning>{0} Пытается сбежать!</VFED.FleeWarning>
+  <VFED.NobleKilledRevenge>{0} из {1} Пытаются отомстить {2}.</VFED.NobleKilledRevenge>
+  <VFED.ContrabandArrived>Ваша контрабанда прибыла.</VFED.ContrabandArrived>
+  <VFED.VisibilityChange>Видимость изменилась: {0}</VFED.VisibilityChange>
+  <VFED.VisibilityChange.Desc>Уровень видимости изменился. Сейчас {0}.</VFED.VisibilityChange.Desc>
+  <VFED.VisibilityEffectsActive>Активировались следующие эффекты:</VFED.VisibilityEffectsActive>
+  <VFED.VisibilityEffectsInactive>Деактивированы следующие эффекты:</VFED.VisibilityEffectsInactive>
+  <VFED.TimeToNextPulse>Время до следующего импульса: {0}</VFED.TimeToNextPulse>
+  <VFED.PulsesBeforeOut>Пульсы перед выгоранием: {0}</VFED.PulsesBeforeOut>
+  <VFED.BurnoutWarning>Построение выгоревшего скребка будет считаться объявлением войны Империи.</VFED.BurnoutWarning>
+  <VFED.ActivateScraper>Активировать скребок</VFED.ActivateScraper>
+  <VFED.ActivateScraper.Desc>Включите обратный отсчет, который будет выпускать импульс каждые 60 секунд, давая вам шанс получить ценную информацию, чтобы вызвать имперское расследование.</VFED.ActivateScraper.Desc>
+  <VFED.DeactivateScraper>Деактивировать скребок</VFED.DeactivateScraper>
+  <VFED.DeactivateScraper.Desc>Отключите скребок информации, остановите обратный отсчет до следующего импульса.</VFED.DeactivateScraper.Desc>
+  <VFED.Exhausted>истощенный</VFED.Exhausted>
+  <VFED.BurnoutIntelGained>Скребок с выгоревшими разведданными перехватил имперскую связь и сгенерировал {0} Интеллект.</VFED.BurnoutIntelGained>
+  <VFED.BurnoutCriticalIntelGained>Скребок с выгоревшими разведданными перехватывал имперскую связь и генерировал {0} критической информации.</VFED.BurnoutCriticalIntelGained>
+  <VFED.BurnoutVisibilityIncreased>Скребок с выгоревшими данными привлек имперское внимание и увеличил вашу видимость благодаря {0}(Текущая видимость {1}.)</VFED.BurnoutVisibilityIncreased>
+  <VFED.BurnoutRaid>Скребок с выгоревшими данными был перехвачен имперским патрулем неподалеку. Они переезжают, чтобы взаимодействовать.</VFED.BurnoutRaid>
+</LanguageData>

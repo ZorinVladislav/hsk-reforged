@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Infusion_AllowInfusedApparels.label>разрешать вливать</Infusion_AllowInfusedApparels.label>
+  <Infusion_AllowInfusedApparels.description>Разрешить одежду с одним или несколькими настоями.</Infusion_AllowInfusedApparels.description>
+  <Infusion_AllowNonInfusedApparels.label>разрешать неинфузионные</Infusion_AllowNonInfusedApparels.label>
+  <Infusion_AllowNonInfusedApparels.description>Разрешить одежду без инфузии.</Infusion_AllowNonInfusedApparels.description>
+  <Infusion_AllowInfusedWeapons.label>разрешать вливать</Infusion_AllowInfusedWeapons.label>
+  <Infusion_AllowInfusedWeapons.description>Разрешить оружие с одним или несколькими настоями.</Infusion_AllowInfusedWeapons.description>
+  <Infusion_AllowNonInfusedWeapons.label>разрешать неинфузионные</Infusion_AllowNonInfusedWeapons.label>
+  <Infusion_AllowNonInfusedWeapons.description>Разрешить оружие без вливания.</Infusion_AllowNonInfusedWeapons.description>
+</LanguageData>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- Inspect strings -->
+  <!-- EN: Status: Online -->
+  <FFF_Substation_Online>狀態：運作中</FFF_Substation_Online>
+  <!-- EN: Status: Offline (manually shut down) -->
+  <FFF_Substation_Offline>狀態：離線（手動關閉）</FFF_Substation_Offline>
+  <!-- EN: Status: Disabled by EMP -->
+  <FFF_Substation_EMPDisabled>狀態：電磁脈衝保護</FFF_Substation_EMPDisabled>
+
+  <!-- Event messages -->
+  <!-- EN: {PAWN_labelShort} was shocked while shutting down the substation! -->
+  <FFF_Substation_ShockMessage>{PAWN_labelShort} 在關閉配電箱時遭到電擊！</FFF_Substation_ShockMessage>
+  <!-- EN: With {SUBSTATION_label} down, {BUILDING_label} has switched off. -->
+  <FFF_Substation_FlickedOffMessage>{SUBSTATION_label}斷電，{BUILDING_label}跟著關閉了。</FFF_Substation_FlickedOffMessage>
+</LanguageData>

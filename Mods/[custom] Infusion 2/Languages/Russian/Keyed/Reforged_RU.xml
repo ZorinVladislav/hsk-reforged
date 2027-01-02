@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Infusion.Savant.Message>+{0} очк. исследований</Infusion.Savant.Message>
+  <Infusion.Disarming.Message>Оружие выбито!</Infusion.Disarming.Message>
+  <Infusion.Prospecting.Message>Удачная находка!</Infusion.Prospecting.Message>
+  <Infusion.Refunding.Message>Ресурсы возвращены!</Infusion.Refunding.Message>
+  <Infusion.Settings.Label.RestartGameInfo>После изменения настроек перезапустите игру.</Infusion.Settings.Label.RestartGameInfo>
+  <Infusion.Settings.AccuracyOvercapping>Разрешить точность выше 100%</Infusion.Settings.AccuracyOvercapping>
+  <Infusion.Settings.AccuracyOvercapping.Description>Точность дальнобойного оружия может превышать 100%. Чем выше точность, тем меньше прирост.</Infusion.Settings.AccuracyOvercapping.Description>
+  <Infusion.Settings.BiocodeBonus>Бонус для биокодированного снаряжения</Infusion.Settings.BiocodeBonus>
+  <Infusion.Settings.BiocodeBonus.Description>При выборе улучшений качество биокодированного снаряжения считается на две ступени выше. Например, обычный предмет получает улучшения отличного качества.</Infusion.Settings.BiocodeBonus.Description>
+  <Infusion.Settings.InfusionsFromCrafting>Улучшения при изготовлении</Infusion.Settings.InfusionsFromCrafting>
+  <Infusion.Settings.InfusionsFromCrafting.Description>Созданное снаряжение может получить улучшения.</Infusion.Settings.InfusionsFromCrafting.Description>
+  <Infusion.Settings.ExtractionChanceFactor>Множитель шанса извлечения</Infusion.Settings.ExtractionChanceFactor>
+  <Infusion.Settings.ExtractionChanceFactor.Description>Умножает вероятность успешного извлечения улучшения. Диапазон от 0 до 100, по умолчанию 1.</Infusion.Settings.ExtractionChanceFactor.Description>
+  <Infusion.Settings.ReusableInfusers>Многоразовые капсулы</Infusion.Settings.ReusableInfusers>
+  <Infusion.Settings.ReusableInfusers.Description>После применения улучшения остаётся пустая капсула.</Infusion.Settings.ReusableInfusers.Description>
+  <Infusion.Settings.Mu>Среднее значение распределения (μ)</Infusion.Settings.Mu>
+  <Infusion.Settings.Mu.Description>Множитель среднего значения при выборе улучшений. Диапазон от 0,5 до 10, по умолчанию 1. Чем больше значение, тем строже отбор по качеству предмета. Количество улучшений зависит также от множителя вероятности.</Infusion.Settings.Mu.Description>
+  <Infusion.Settings.Sigma>Стандартное отклонение (σ)</Infusion.Settings.Sigma>
+  <Infusion.Settings.Sigma.Description>Диапазон от 0,5 до 10, по умолчанию 1,5. Чем больше значение, тем разнообразнее улучшения при любом качестве снаряжения. Количество улучшений зависит также от множителя вероятности.</Infusion.Settings.Sigma.Description>
+  <Infusion.Settings.ChanceFactor>Множитель вероятности улучшения</Infusion.Settings.ChanceFactor>
+  <Infusion.Settings.ChanceFactor.Description>Множитель шанса применить выбранное улучшение. Диапазон от 0 до 10, по умолчанию 1. При нуле новые улучшения не появляются.</Infusion.Settings.ChanceFactor.Description>
+  <Infusion.Settings.BodyPartLimit>Ограничивать число ячеек по частям тела</Infusion.Settings.BodyPartLimit>
+  <Infusion.Settings.BodyPartLimit.Description>Максимальное число ячеек равно числу групп частей тела, которые закрывает одежда.</Infusion.Settings.BodyPartLimit.Description>
+  <Infusion.Settings.LayerBonuses>Дополнительные ячейки за слои одежды</Infusion.Settings.LayerBonuses>
+  <Infusion.Settings.LayerBonuses.Description>Каждый дополнительный слой даёт одну ячейку сверх лимита по частям тела. Например, трёхслойная одежда для рук и туловища получит четыре ячейки вместо двух.</Infusion.Settings.LayerBonuses.Description>
+  <Infusion.Settings.Slots.OpenSettings>Показать настройки ячеек</Infusion.Settings.Slots.OpenSettings>
+  <Infusion.Settings.Slots.CloseSettings>Скрыть настройки ячеек</Infusion.Settings.Slots.CloseSettings>
+  <Infusion.Settings.Slot.Description>От 0 до 20, по умолчанию {0}</Infusion.Settings.Slot.Description>
+  <Infusion.Settings.Tiers.OpenSettings>Показать уровни</Infusion.Settings.Tiers.OpenSettings>
+  <Infusion.Settings.Tiers.CloseSettings>Скрыть уровни</Infusion.Settings.Tiers.CloseSettings>
+  <Infusion.Settings.Tier.Description>Найдено улучшений: {0}</Infusion.Settings.Tier.Description>
+  <Infusion.Settings.Infusions.Slots.Title>Число ячеек по качеству</Infusion.Settings.Infusions.Slots.Title>
+  <Infusion.Settings.Tiers.Title>Доступные уровни</Infusion.Settings.Tiers.Title>
+  <Infusion.Settings.Tiers.Color.Title>Цвет уровня</Infusion.Settings.Tiers.Color.Title>
+  <Infusion.Settings.Tiers.SaveColorButton.Label>Сохранить цвет</Infusion.Settings.Tiers.SaveColorButton.Label>
+  <Infusion.Settings.General.Title>Общие настройки</Infusion.Settings.General.Title>
+  <Infusion.Settings.Infusions.Title>Настройки улучшений</Infusion.Settings.Infusions.Title>
+  <Infusion.Settings.Infusions.Defs.Title>Доступные улучшения</Infusion.Settings.Infusions.Defs.Title>
+  <Infusion.Settings.Infusions.Defs.EnableButton>Включить</Infusion.Settings.Infusions.Defs.EnableButton>
+  <Infusion.Settings.Infusions.Defs.DisableButton>Отключить</Infusion.Settings.Infusions.Defs.DisableButton>
+  <Infusion.Settings.Infusions.Defs.EnableMessage>Включено: {0}</Infusion.Settings.Infusions.Defs.EnableMessage>
+  <Infusion.Settings.Infusions.Defs.DisableMessage>Отключено: {0}</Infusion.Settings.Infusions.Defs.DisableMessage>
+  <Infusion.Settings.StatsGlobalMultiplier>Общий множитель характеристик</Infusion.Settings.StatsGlobalMultiplier>
+  <Infusion.Settings.ChanceGlobalMultiplier>Общий множитель вероятности</Infusion.Settings.ChanceGlobalMultiplier>
+  <Infusion.Settings.AmountGlobalMultiplier>Общий множитель количества</Infusion.Settings.AmountGlobalMultiplier>
+  <Infusion.Settings.StatsGlobalMultiplier.Description>Изменяет бонусы к характеристикам от всех улучшений.</Infusion.Settings.StatsGlobalMultiplier.Description>
+  <Infusion.Settings.ChanceGlobalMultiplier.Description>Изменяет вероятность срабатывания эффектов всех улучшений.</Infusion.Settings.ChanceGlobalMultiplier.Description>
+  <Infusion.Settings.AmountGlobalMultiplier.Description>Изменяет величину эффектов всех улучшений.</Infusion.Settings.AmountGlobalMultiplier.Description>
+  <Infusion.Settings.Tiers.ColorResetMessage>Восстановлен исходный цвет: {0}</Infusion.Settings.Tiers.ColorResetMessage>
+  <Infusion.Settings.Tiers.ColorAlreadyDefaultMessage>Уже используется исходный цвет: {0}</Infusion.Settings.Tiers.ColorAlreadyDefaultMessage>
+  <Infusion.Settings.Tiers.ColorSavedMessage>Цвет сохранён: {0}</Infusion.Settings.Tiers.ColorSavedMessage>
+  <Infusion.Settings.Label.DisableItemInfusion>Отключить автоматические улучшения</Infusion.Settings.Label.DisableItemInfusion>
+  <Infusion.Settings.Tooltip.DisableItemInfusion>Применять улучшения можно только с помощью капсул, найденных среди добычи или полученных за задания.</Infusion.Settings.Tooltip.DisableItemInfusion>
+  <Infusion.Settings.Infusions.Defs.EnableDisableAllTiers>Переключить все уровни</Infusion.Settings.Infusions.Defs.EnableDisableAllTiers>
+  <Infusion.Settings.Infusions.Defs.EnableAllTiersMessage>Включены все уровни: {0}</Infusion.Settings.Infusions.Defs.EnableAllTiersMessage>
+  <Infusion.Settings.Infusions.Defs.DisableAllTiersMessage>Отключены все уровни: {0}</Infusion.Settings.Infusions.Defs.DisableAllTiersMessage>
+  <Infusion.Settings.Debug.Title>Отладка (режим разработчика)</Infusion.Settings.Debug.Title>
+  <Infusion.Settings.Debug.ForceChances>Установить все вероятности на 100%</Infusion.Settings.Debug.ForceChances>
+  <Infusion.Settings.Debug.ForceChances.Description>Улучшения и их эффекты срабатывают при каждой проверке.</Infusion.Settings.Debug.ForceChances.Description>
+  <Infusion.ApparelPolicy.ManageWindowTitle>Улучшения в комплекте одежды: {0}</Infusion.ApparelPolicy.ManageWindowTitle>
+  <Infusion.ApparelPolicy.ManageDescription>Выберите допустимые улучшения для этого комплекта одежды. По умолчанию разрешены все.</Infusion.ApparelPolicy.ManageDescription>
+  <Infusion.ApparelPolicy.ManageTip>Настроить допустимые улучшения для комплекта «{0}».</Infusion.ApparelPolicy.ManageTip>
+  <Infusion.ApparelPolicy.AllowAll>Разрешить всё</Infusion.ApparelPolicy.AllowAll>
+  <Infusion.ApparelPolicy.DisallowAll>Запретить всё</Infusion.ApparelPolicy.DisallowAll>
+  <Infusion.ApparelPolicy.Allowed>Разрешено</Infusion.ApparelPolicy.Allowed>
+  <Infusion.ApparelPolicy.Disallowed>Запрещено</Infusion.ApparelPolicy.Disallowed>
+  <Infusion.ApparelPolicy.DisallowedCount>Запрещено: {0}</Infusion.ApparelPolicy.DisallowedCount>
+  <Infusion.ApparelPolicy.NoInfusions>Подходящих улучшений одежды нет.</Infusion.ApparelPolicy.NoInfusions>
+  <Infusion.Label.Suffixed>{1} ({0})</Infusion.Label.Suffixed>
+  <Infusion.Label.NotInfused>{0} (без улучшений)</Infusion.Label.NotInfused>
+  <Infusion.Matchers.Apparel>одежда</Infusion.Matchers.Apparel>
+  <Infusion.Matchers.Melee>ближний бой</Infusion.Matchers.Melee>
+  <Infusion.Matchers.Ranged>дальний бой</Infusion.Matchers.Ranged>
+  <Infusion.Matchers.NotUtility>броня</Infusion.Matchers.NotUtility>
+  <Infusion.Matchers.Negate>кроме [{$0}]</Infusion.Matchers.Negate>
+  <Infusion.Matchers.ShieldBelt>пояс-щит</Infusion.Matchers.ShieldBelt>
+  <Infusion.Sacrificed>Принесено в жертву: {0}!</Infusion.Sacrificed>
+  <Infusion.Infuser.Label>Капсула «{0}»</Infusion.Infuser.Label>
+  <Infusion.Infuser.Description>Одноразовая капсула с механитами, запрограммированными на улучшение снаряжения.</Infusion.Infuser.Description>
+  <Infusion.StatPart.Start>Улучшения:</Infusion.StatPart.Start>
+  <Infusion.Job.Message.ExtractionFailure>Не удалось извлечь «{0}» из предмета «{1}». Улучшение и капсула потеряны.</Infusion.Job.Message.ExtractionFailure>
+  <Infusion.Job.Message.ExtractionFailureInfusion>Не удалось извлечь «{0}» из предмета «{1}». Улучшение уничтожено.</Infusion.Job.Message.ExtractionFailureInfusion>
+  <Infusion.Job.Message.ExtractionFailureInfuser>Не удалось извлечь «{0}» из предмета «{1}». Капсула уничтожена.</Infusion.Job.Message.ExtractionFailureInfuser>
+  <Infusion.Job.FailReason.NoExtractor>Нет доступной свободной пустой капсулы.</Infusion.Job.FailReason.NoExtractor>
+  <Infusion.Job.FailReason.NoMatchingInfuser>Нет подходящей свободной капсулы в пределах досягаемости.</Infusion.Job.FailReason.NoMatchingInfuser>
+  <Infusion.Allure.Success>{0} очаровывает торговца и крадёт: {1}</Infusion.Allure.Success>
+  <Infusion.EffectGizmo>Улучшение</Infusion.EffectGizmo>
+  <Infusion.EffectGizmo.Description>Включить особые эффекты улучшений снаряжения.</Infusion.EffectGizmo.Description>
+  <Infusion.ITab>Улучшения</Infusion.ITab>
+  <Infusion.ITab.Hint>Нажмите на улучшение, чтобы назначить извлечение или удаление.</Infusion.ITab.Hint>
+  <Infusion.ITab.NoSlot>Качество снаряжения слишком низкое для улучшений.</Infusion.ITab.NoSlot>
+  <Infusion.ITab.ApplyInfuser>Применить капсулу…</Infusion.ITab.ApplyInfuser>
+  <Infusion.ITab.ApplyInfuser.Description>Показаны только капсулы, подходящие для этого предмета.</Infusion.ITab.ApplyInfuser.Description>
+  <Infusion.ITab.ApplyInfuser.SlotsFull>Нельзя применить капсулу.\\nВсе ячейки заняты.</Infusion.ITab.ApplyInfuser.SlotsFull>
+  <Infusion.ITab.ApplyInfuser.NoSuitableInfuser>Нельзя применить капсулу.\\nНет подходящих капсул.</Infusion.ITab.ApplyInfuser.NoSuitableInfuser>
+  <Infusion.ITab.MarkForExtraction>Нажмите, чтобы назначить извлечение улучшения. Шанс успеха: {0}.</Infusion.ITab.MarkForExtraction>
+  <Infusion.ITab.MarkForRemoval>Назначено извлечение. Шанс успеха: {0}. Потребуется пустая капсула. При неудаче можно потерять и улучшение, и капсулу. Работу выполнит ремесленник. Нажмите ещё раз, чтобы назначить удаление.</Infusion.ITab.MarkForRemoval>
+  <Infusion.ITab.Unmark>Назначено бесплатное удаление улучшения. Работу выполнит ремесленник. Нажмите ещё раз для отмены.</Infusion.ITab.Unmark>
+  <Infusion.LoadingLabel>Улучшение снаряжения…</Infusion.LoadingLabel>
+  <Infusion.Settings.InfuseUniqueWeapons>Улучшать уникальное оружие</Infusion.Settings.InfuseUniqueWeapons>
+</LanguageData>

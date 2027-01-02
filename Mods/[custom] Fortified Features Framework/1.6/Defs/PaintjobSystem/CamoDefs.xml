@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <Fortified.FFF_CamoDef>
+    <defName>FFF_Camo_Army</defName>
+    <label>Army camo</label>
+    <texPath>Patterns/Army</texPath>
+  </Fortified.FFF_CamoDef>
+
+  <Fortified.FFF_CamoDef>
+    <defName>FFF_Camo_ArmyDark</defName>
+    <label>Army camo dark</label>
+    <texPath>Patterns/Army_Dark</texPath>
+  </Fortified.FFF_CamoDef>
+
+  <Fortified.FFF_CamoDef>
+    <defName>FFF_Camo_Digital</defName>
+    <label>Digital camo</label>
+    <texPath>Patterns/Digital</texPath>
+  </Fortified.FFF_CamoDef>
+
+  <Fortified.FFF_CamoDef>
+    <defName>FFF_Camo_DigitalDark</defName>
+    <label>Digital camo dark</label>
+    <texPath>Patterns/Digital_Dark</texPath>
+  </Fortified.FFF_CamoDef>
+
+  <Fortified.FFF_CamoDef>
+    <defName>FFF_Camo_Hex</defName>
+    <label>Hexagon camo</label>
+    <texPath>Patterns/Hex</texPath>
+  </Fortified.FFF_CamoDef>
+
+  <Fortified.FFF_CamoDef>
+    <defName>FFF_Camo_Marine</defName>
+    <label>Navy camo</label>
+    <texPath>Patterns/Marine</texPath>
+  </Fortified.FFF_CamoDef>
+</Defs>

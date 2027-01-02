@@ -474,3 +474,87 @@ mods:
     asset: workshop-e806eeb71eb9.zip
     sha256: dfb0aad04761ae579217f5fcd39c9ab8e0b762fe4e90c676cf68aea3de97e5e8
     requires: [brrainz.harmony]
+  - method: manual
+    activation: required
+    packageId: aoba.framework
+    path: Mods/[custom] Fortified Features Framework
+    repository: AobaKuma/Fortified-Framework
+    commit: f74fde4ff9f0278e8ba97e5d798743a6236d98f9
+  - method: manual
+    activation: required
+    packageId: aoba.fortress.industrial
+    path: Mods/[custom] Fortifications Industrial
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: aoba.fortress.industrial.nucleardawn
+    path: Mods/[custom] Nuclear Dawn
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: sarg.alphaanimals
+    path: Mods/[custom] Alpha Animals
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: spino.megafauna
+    path: Mods/[custom] Megafauna
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: oskarpotocki.vfe.empire
+    path: Mods/[custom] VFE Empire
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: oskarpotocki.vfe.deserters
+    path: Mods/[custom] VFE Deserters
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: cp.rimmunation.2.clothing
+    path: Mods/[custom] RH2 Clothing
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: cp.rimmunation.2.weapons
+    path: Mods/[custom] RH2 Weapons
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: sk.infusion
+    path: Mods/[custom] Infusion 2
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: io.github.relvl.rimworld.bestapparel
+    path: Mods/[custom] BestApparel
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: jpt.openthewindows
+    path: Mods/[custom] Open The Windows
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: nilchei.dynamicdiplomacycontinued
+    path: Mods/[custom] Dynamic Diplomacy
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0
+  - method: manual
+    activation: required
+    packageId: roolo.runandgun.kotobike
+    path: Mods/[custom] RunAndGun
+    asset: archive.zip
+    sha256: 74e0bdddfc81df2fbac06f978994ba998416fbc60e97bd14a0224a54e2cb3ad0

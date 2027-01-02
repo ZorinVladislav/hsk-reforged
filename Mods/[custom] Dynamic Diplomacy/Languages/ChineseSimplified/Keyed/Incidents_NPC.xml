@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: News of Peace -->
+  <LabelDCPeace>和平</LabelDCPeace>
+  <!-- EN: News of War -->
+  <LabelDCWar>战争</LabelDCWar>
+  <!-- EN: After several diplomatic overtures, {0} and {1} have decided to cease all hostilities between them. -->
+  <DescDCPeace>在经过多次外交交涉后, {0}和{1}决定停止他们之间的一切敌对行为。</DescDCPeace>
+  <!-- EN: After several diplomatic incidents, {0} and {1} have become hostile with each other. -->
+  <DescDCWar>在经过多次外交事件后, {0}和{1}成为了敌人。</DescDCWar>
+  <!-- EN: Conquest! -->
+  <LabelConquest>征服！</LabelConquest>
+  <!-- EN: {0} has lost {1} to {2} after failing to repel the invaders. -->
+  <DescConquest>因{0}未能成功抵御入侵者，{1}的控制权被{2}接管。</DescConquest>
+  <!-- EN: Settlement razed! -->
+  <LabelConquestRaze>聚落被摧毁！</LabelConquestRaze>
+  <!-- EN: {1} has conquered and razed one of {0} settlement! -->
+  <DescConquestRaze>{1}征服并摧毁了一个{0}的聚落！</DescConquestRaze>
+  <!-- EN: Great Alliance -->
+  <LabelAlliance>伟大的同盟</LabelAlliance>
+  <!-- EN: {0} have come together to form military alliance against {1}, alarmed by its clear dominance. -->
+  <DescAlliance>{0}已经决定成立一个同盟来应对{1}的霸权.</DescAlliance>
+  <!-- EN: Rebellion -->
+  <LabelRebellion>起义</LabelRebellion>
+  <!-- EN: {0} members oppressed by {1} government are revolting en masse! -->
+  <DescRebellion>被{1}政府压迫的{0}人民开始了一场浩浩荡荡的起义！</DescRebellion>
+  <!-- EN: Generated -->
+  <LabelHisGen>生成完成</LabelHisGen>
+  <!-- EN: History generation is finished. -->
+  <DescHisGen>历史生成完毕</DescHisGen>
+  <!-- EN: Expansion -->
+  <LabelExpansion>扩张</LabelExpansion>
+  <!-- EN: {0} settlers from {1} have successfully founded {2}. -->
+  <DescExpansion>{1}的{0}名移民成功建立了{2}。</DescExpansion>
+  <!-- EN: Proselytization -->
+  <LabelDDProselytization>传教</LabelDDProselytization>
+  <!-- EN: {0} have been inspired by {1} faith from {2} as innovative way to purse their interest in {3} meme, and have adopted it as their official ideology. -->
+  <DescDDProselytization>{0}被来自{2}的{1}所影响，为了更好地诠释{3}的模因，他们已将此接纳为新的主流文化。</DescDDProselytization>
+  <!-- EN: New Ideology -->
+  <LabelDDFoundation>新文化</LabelDDFoundation>
+  <!-- EN: {0} has officially adopted {1} as their official ideology which majority of their populance now believes. -->
+  <DescDDFoundation>在多数人口已经开始信仰{1}后，{0}终于正式将其定为自己的主流文化。</DescDDFoundation>
+  <!-- EN: Ideological Surrender -->
+  <LabelDDSurrender>文化皈依</LabelDDSurrender>
+  <!-- EN: {1} have surrendered to {0} and were forced to adopt their {2} belief. -->
+  <DescDDSurrender>{1}已向{0}投降，并按照条款转化到了对方的{2}文化。</DescDDSurrender>
+  <!-- EN: Battle of {0} -->
+  <LabelConquestBattleStart>{0}之战</LabelConquestBattleStart>
+  <!-- EN: {0} forces are about to engage defensive forces in {1} settlement of {2}, and its fate will soon be decided. -->
+  <DescConquestBattleStart>{0}的军队正在进攻{2}的{1}，战斗的结果很快就会决出</DescConquestBattleStart>
+  <!-- EN: Conquerers Repelled -->
+  <LabelConquestBattleDefended>进攻者被击退</LabelConquestBattleDefended>
+  <!-- EN: {0} defenders have successfully defended {1} settlement from {2} invaders! -->
+  <DescConquestBattleDefended>{0}的守军成功从{2}的进攻者手中守下{2}</DescConquestBattleDefended>
+
+  <DescConquestBattleSimArenaDescription>当前参战方\n\n攻方：{0}\n守方：{1}\n争夺据点：{2}</DescConquestBattleSimArenaDescription>
+</LanguageData>

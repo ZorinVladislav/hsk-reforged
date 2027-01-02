@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FT_Make_RA_SplitUranium.label>Сплит уран для компании Rimatomics</FT_Make_RA_SplitUranium.label>
+  <FT_Make_RA_SplitUranium.description>Разделите уран на обогащенный уран и обедненный уран со стандартом для компаний-производителей риматомики.</FT_Make_RA_SplitUranium.description>
+  <FT_Make_RA_SplitUranium.jobString>Расщепление урана.</FT_Make_RA_SplitUranium.jobString>
+  <FT_Make_SplitUranium.label>Разделенный уран</FT_Make_SplitUranium.label>
+  <FT_Make_SplitUranium.description>Разделите уран на обогащенный уран и обедненный уран.</FT_Make_SplitUranium.description>
+  <FT_Make_SplitUranium.jobString>Расщепление урана.</FT_Make_SplitUranium.jobString>
+  <FTND_Make_UraniumCompound.label>струйное соединение урана</FTND_Make_UraniumCompound.label>
+  <FTND_Make_UraniumCompound.description>Разделение уранового соединения центрифугой для обогащения.</FTND_Make_UraniumCompound.description>
+  <FTND_Make_UraniumCompound.jobString>Разделение урана.</FTND_Make_UraniumCompound.jobString>
+  <FTND_Make_NukeLauncher.label>Сборка ядерных пусковых установок</FTND_Make_NukeLauncher.label>
+  <FTND_Make_NukeLauncher.description>Сборка одноразовой безоткатной ядерной пусковой установки.</FTND_Make_NukeLauncher.description>
+  <FTND_Make_NukeLauncher.jobString>сборка боеголовки.</FTND_Make_NukeLauncher.jobString>
+  <FTND_Dismantle_NukeLauncher.label>демонтаж ядерных пусковых установок</FTND_Dismantle_NukeLauncher.label>
+  <FTND_Dismantle_NukeLauncher.description>демонтировать одноразовую безоткатную ядерную пусковую установку.</FTND_Dismantle_NukeLauncher.description>
+  <FTND_Dismantle_NukeLauncher.jobString>сборка боеголовки.</FTND_Dismantle_NukeLauncher.jobString>
+  <FT_Dismantle_NuclearWarhead.label>демонтаж ядерной боеголовки</FT_Dismantle_NuclearWarhead.label>
+  <FT_Dismantle_NuclearWarhead.description>Разоружить ядерную боеголовку и восстановить мир в этом ужасном мире.</FT_Dismantle_NuclearWarhead.description>
+  <FT_Dismantle_NuclearWarhead.jobString>демонтаж боеголовки.</FT_Dismantle_NuclearWarhead.jobString>
+  <FT_Make_NuclearWarhead.label>Сборка ядерной боеголовки</FT_Make_NuclearWarhead.label>
+  <FT_Make_NuclearWarhead.description>Сборка ядерной боеголовки обогащенным ураном.</FT_Make_NuclearWarhead.description>
+  <FT_Make_NuclearWarhead.jobString>сборка боеголовки.</FT_Make_NuclearWarhead.jobString>
+  <MakeAmmo_105x607mmRCannonShell_FT_Nuke.label>Сборка ядерной боеголовки</MakeAmmo_105x607mmRCannonShell_FT_Nuke.label>
+  <MakeAmmo_105x607mmRCannonShell_FT_Nuke.description>Сборка ядерной боеголовки обогащенным ураном.</MakeAmmo_105x607mmRCannonShell_FT_Nuke.description>
+  <MakeAmmo_105x607mmRCannonShell_FT_Nuke.jobString>сборка боеголовки.</MakeAmmo_105x607mmRCannonShell_FT_Nuke.jobString>
+  <FT_Dismantle_NuclearWarhead_B.label>демонтаж 105-мм ядерной боеголовки</FT_Dismantle_NuclearWarhead_B.label>
+  <FT_Dismantle_NuclearWarhead_B.description>Разрушьте 105-мм ядерную боеголовку и восстановите мир в этом ужасном мире.</FT_Dismantle_NuclearWarhead_B.description>
+  <FT_Dismantle_NuclearWarhead_B.jobString>демонтаж боеголовки.</FT_Dismantle_NuclearWarhead_B.jobString>
+</LanguageData>

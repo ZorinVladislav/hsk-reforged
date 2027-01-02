@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_MissileBody_Hellfire.label>передовой ракетный корпус общего назначения</FFF_MissileBody_Hellfire.label>
+  <FFF_MissileBody_Hellfire.description>Компактный многоцелевой ракетный планер. Он достаточно мал для переносных и ракетных пусковых установок, но более точен и способен нести больше старых легких ракет.</FFF_MissileBody_Hellfire.description>
+  <FFF_MissileBody_LightLoiter.label>легкий боеприпас</FFF_MissileBody_LightLoiter.label>
+  <FFF_MissileBody_LightLoiter.description>Легкий боеприпас, который может быть выпущен из плечевой пусковой установки, оснащен искателем распознавания изображений.\n\nИскатель погружается во враждебные угрозы, которые он может видеть. Если он ничего не видит, боеприпас держится над областью цели и продолжает поиск.</FFF_MissileBody_LightLoiter.description>
+  <FFF_MissileBody_Stinger.label>легкий корпус противовоздушной ракеты</FFF_MissileBody_Stinger.label>
+  <FFF_MissileBody_Stinger.description>Тонкий, переносной человек противовоздушной ракеты. Он имеет малую дальность и небольшую боеголовку и является менее точным перехватчиком, чем полноразмерная ракета.</FFF_MissileBody_Stinger.description>
+</LanguageData>

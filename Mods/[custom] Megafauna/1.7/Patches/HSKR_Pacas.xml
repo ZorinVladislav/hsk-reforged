@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Daeodon"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Gigantopithecus"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Paraceratherium"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Elasmotherium"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Palaeeudyptes"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Gigantophis"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Purussaurus"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Dinopithecus"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Castoroides"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Dinornis"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Megalochelys"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Uintatherium"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Doedicurus"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Enhydriodon"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Gomphotaria"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Diprotodon"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Dinocrocuta"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Quinkana"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Titanoboa"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Chalicotherium"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Procoptodon"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Megalania"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Josephoartigasia"]/race</xpath>
+    <value>
+      <useMeatFrom>Elephant</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Titanis"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="WoollyMammoth"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Smilodon"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Megaloceros"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Aurochs"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="ShortfacedBear"]/race/useMeatFrom</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Sivatherium"]/race</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Andrewsarchus"]/race</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Macrauchenia"]/race</xpath>
+    <value>
+      <useMeatFrom>Muffalo</useMeatFrom>
+    </value>
+  </Operation>
+</Patch>

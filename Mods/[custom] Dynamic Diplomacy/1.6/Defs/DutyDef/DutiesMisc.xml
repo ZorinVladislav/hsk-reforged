@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!--突击派系优先-->
+    <DutyDef>
+        <defName>DDSrAssaultFactionFirst</defName>
+        <alwaysShowWeapon>true</alwaysShowWeapon>
+        <thinkNode Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="JobGiver_TakeCombatEnhancingDrug"/>
+                <li Class="DynamicDiplomacy.JobGiverAIFightHostileFaction">
+                    <targetAcquireRadius>35</targetAcquireRadius>
+                    <targetKeepRadius>72</targetKeepRadius>
+                </li>
+                <li Class="DynamicDiplomacy.JobGiverAIGotoNearestHostileFactionMember"/>
+                <li Class="DynamicDiplomacy.JobGiverAISapper">
+                    <canMineNonMineables>false</canMineNonMineables>
+                </li>
+            </subNodes>
+        </thinkNode>
+        <constantThinkNode Class="ThinkNode_ConditionalCanPickupOpportunisticWeapon">
+            <subNodes>
+                <li Class="JobGiver_PickUpOpportunisticWeapon"/>
+            </subNodes>
+        </constantThinkNode>
+    </DutyDef>
+    <!--击杀敌对派系成员-->
+    <DutyDef>
+        <defName>DDSrKillHostileFactionMember</defName>
+        <thinkNode Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="JobGiver_AIDefendSelf">
+                    <targetAcquireRadius>35</targetAcquireRadius>
+                    <targetKeepRadius>40</targetKeepRadius>
+                </li>
+                <li Class="JobGiver_SelfTend"/>
+                <li Class="DynamicDiplomacy.JobGiverKillHostileFactionMember"/>
+            </subNodes>
+        </thinkNode>
+    </DutyDef>
+    <!--清理战场-->
+    <DutyDef>
+        <defName>DDSrClearBattlefield</defName>
+        <thinkNode Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="JobGiver_TakeWoundedGuest"/>
+                <li Class="DynamicDiplomacy.JobGiverTakeSpoils"/>
+                <li Class="JobGiver_AIDefendSelf">
+                    <targetAcquireRadius>35</targetAcquireRadius>
+                    <targetKeepRadius>40</targetKeepRadius>
+                </li>
+                <li Class="JobGiver_ExitMapBest">
+                    <defaultLocomotion>Jog</defaultLocomotion>
+                    <jobMaxDuration>500</jobMaxDuration>
+                    <forceCanDigIfAnyHostileActiveThreat>true</forceCanDigIfAnyHostileActiveThreat>
+                    <forceCanDigIfCantReachMapEdge>true</forceCanDigIfCantReachMapEdge>
+                </li>
+            </subNodes>
+        </thinkNode>
+    </DutyDef>
+    <!--防守据点-->
+    <DutyDef>
+        <defName>DDSrDefend</defName>
+        <alwaysShowWeapon>true</alwaysShowWeapon>
+        <thinkNode Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="JobGiver_TakeCombatEnhancingDrug">
+                    <onlyIfInDanger>true</onlyIfInDanger>
+                </li>
+                <li Class="JobGiver_AIDefendPoint">
+                    <targetAcquireRadius>80</targetAcquireRadius>
+                    <targetKeepRadius>80</targetKeepRadius>
+                </li>
+                <li Class="JobGiver_FightFiresNearPoint">
+                    <maxDistFromPoint>40</maxDistFromPoint>
+                </li>
+                <li Class="ThinkNode_ForbidOutsideFlagRadius">
+                    <maxDistToSquadFlag>16</maxDistToSquadFlag>
+                    <subNodes>
+                        <li Class="ThinkNode_Subtree">
+                            <treeDef>SatisfyBasicNeedsAndWork</treeDef>
+                        </li>
+                    </subNodes>
+                </li>
+                <li Class="JobGiver_SelfTend"/>
+                <li Class="JobGiver_WanderNearDutyLocation">
+                    <wanderRadius>8</wanderRadius>
+                </li>
+            </subNodes>
+        </thinkNode>
+    </DutyDef>
+    <!--撤退-->
+    <DutyDef>
+        <defName>DDSrRetreat</defName>
+        <thinkNode Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="JobGiver_TakeWoundedGuest"/>
+                <li Class="DynamicDiplomacy.JobGiverTakeBestThing"/>
+                <li Class="JobGiver_AIDefendSelf">
+                    <targetAcquireRadius>35</targetAcquireRadius>
+                    <targetKeepRadius>40</targetKeepRadius>
+                </li>
+                <li Class="JobGiver_ExitMapBest">
+                    <defaultLocomotion>Jog</defaultLocomotion>
+                    <jobMaxDuration>500</jobMaxDuration>
+                    <forceCanDigIfAnyHostileActiveThreat>true</forceCanDigIfAnyHostileActiveThreat>
+                    <forceCanDigIfCantReachMapEdge>true</forceCanDigIfCantReachMapEdge>
+                </li>
+            </subNodes>
+        </thinkNode>
+    </DutyDef>
+    <!--掠夺派系-->
+    <DutyDef>
+        <defName>DDSrPlunderFaction</defName>
+        <thinkNode Class="ThinkNode_Priority">
+            <subNodes>
+                <li Class="DynamicDiplomacy.JobGiverDestroyDoor"/>
+                <li Class="JobGiver_TakeWoundedGuest"/>
+                <li Class="DynamicDiplomacy.JobGiverKidnapFaction"/>
+                <li Class="DynamicDiplomacy.JobGiverTakeBestThing"/>
+                <li Class="JobGiver_AIDefendSelf">
+                    <targetAcquireRadius>35</targetAcquireRadius>
+                    <targetKeepRadius>40</targetKeepRadius>
+                </li>
+                <li Class="JobGiver_ExitMapBest">
+                    <defaultLocomotion>Jog</defaultLocomotion>
+                    <jobMaxDuration>500</jobMaxDuration>
+                    <forceCanDigIfAnyHostileActiveThreat>true</forceCanDigIfAnyHostileActiveThreat>
+                    <forceCanDigIfCantReachMapEdge>true</forceCanDigIfCantReachMapEdge>
+                </li>
+            </subNodes>
+        </thinkNode>
+    </DutyDef>
+</Defs>

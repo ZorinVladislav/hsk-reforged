@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FTND_SettingMenu.label>Укрепления — Ядерный рассвет</FTND_SettingMenu.label>
+  <FTND_SettingMenu.settings.0.text>Изменения вступят в силу после перезапуска игры.</FTND_SettingMenu.settings.0.text>
+  <FTND_SettingMenu.settings.1.label>Убрать ядерную пусковую установку</FTND_SettingMenu.settings.1.label>
+  <FTND_SettingMenu.settings.2.label>Ослабить побочные эффекты ядерных взрывов</FTND_SettingMenu.settings.2.label>
+  <FTND_SettingMenu.settings.3.text>Даже без пусковой установки ядерные миномётные снаряды останутся доступны вам и противнику.</FTND_SettingMenu.settings.3.text>
+</LanguageData>

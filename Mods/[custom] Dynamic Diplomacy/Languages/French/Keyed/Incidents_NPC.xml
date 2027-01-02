@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <LabelDCPeace>Nouvelle de la Paix</LabelDCPeace>
+  <LabelDCWar>Nouvelle de la Guerre</LabelDCWar>
+  <DescDCPeace>Après plusieurs démarches diplomatiques, {0} et {1} ont décidé de cesser toutes les hostilités entre eux.</DescDCPeace>
+  <DescDCWar>Après plusieurs incidents diplomatiques, {0} et {1} sont devenus hostiles l'un envers l'autre.</DescDCWar>
+  <LabelConquest>Conquête !</LabelConquest>
+  <DescConquest>{0} a perdu {1} contre {2} après avoir échoué à repousser les offenseurs.</DescConquest>
+  <LabelConquestRaze>Colonie rasée !</LabelConquestRaze>
+  <DescConquestRaze>{1} a conquis et rasé l'un des colonies de {0} !</DescConquestRaze>
+  <LabelAlliance>Grande Alliance</LabelAlliance>
+  <DescAlliance>{0} se sont unis pour former une alliance militaire contre {1} à cause de sa domination potentielle.</DescAlliance>
+  <LabelRebellion>Rébellion</LabelRebellion>
+  <DescRebellion>Les membres de {0} opprimés par le gouvernement de {1} se révoltent en masse !</DescRebellion>
+  <LabelHisGen>L'histoire généré</LabelHisGen>
+  <DescHisGen>La génération de l'histoire est terminée.</DescHisGen>
+  <LabelExpansion>Expansion</LabelExpansion>
+  <DescExpansion>{0} colons de {1} ont fondé avec succès {2}.</DescExpansion>
+  <LabelDDProselytization>Proselélytisme</LabelDDProselytization>
+  <DescDDProselytization>{0} ont été inspirés par la foi de {1} de {2} comme moyen innovant de poursuivre leur intérêt pour le mème {3}, et l'ont adopté comme leur idéologie officielle.</DescDDProselytization>
+  <LabelDDFoundation>Nouvelle Idéologie</LabelDDFoundation>
+  <DescDDFoundation>{0} a adopté {1} comme leur idéologie officielle que la majorité de leur population croit maintenant.</DescDDFoundation>
+  <LabelDDSurrender>Reddition Idéologique</LabelDDSurrender>
+  <DescDDSurrender>{1} ont capitulé devant {0} et ont été contraints d'adopter leur foi {2}.</DescDDSurrender>
+  <LabelConquestBattleStart>Bataille de {0}</LabelConquestBattleStart>
+  <DescConquestBattleStart>Les forces de {0} s'apprêtent à affronter les forces de défense dans la colinie {1} de {2}, et son destin sera bientôt déterminé.</DescConquestBattleStart>
+  <LabelConquestBattleDefended>Conquérants Repoussés</LabelConquestBattleDefended>
+  <DescConquestBattleDefended>Les défenseurs de {0} ont réussi à défendre avec succès la colonie de {1} contre les offenseurs de {2} !</DescConquestBattleDefended>
+
+  <DescConquestBattleSimArenaDescription>Bataille en cours\n\nOffenseur:{0}\nDéfenseur:{1}\nColonie contestée:{2}</DescConquestBattleSimArenaDescription>
+</LanguageData>

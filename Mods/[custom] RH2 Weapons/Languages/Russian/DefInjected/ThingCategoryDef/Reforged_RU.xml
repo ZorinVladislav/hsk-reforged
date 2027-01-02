@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <RN_MeleeMain.label>римму-нация миле</RN_MeleeMain.label>
+  <RN_Pistols.label>пистолет</RN_Pistols.label>
+  <RN_Revolvers.label>револьвер</RN_Revolvers.label>
+  <RN_PDWMain.label>SMG и PDW</RN_PDWMain.label>
+  <RN_ShotgunsMain.label>ружье</RN_ShotgunsMain.label>
+  <RN_RangedMain.label>Оружие римму</RN_RangedMain.label>
+  <RN_AssaultRifle.label>штурмовая винтовка</RN_AssaultRifle.label>
+  <RN_ARStyle.label>Винтовка в стиле AR</RN_ARStyle.label>
+  <RN_AKStyle.label>Винтовка в стиле АК</RN_AKStyle.label>
+  <RN_BullpupStyle.label>винтовка-булл-ап</RN_BullpupStyle.label>
+  <RN_OldieRifle.label>старость</RN_OldieRifle.label>
+  <RN_BoltAction.label>действие болта</RN_BoltAction.label>
+  <RN_DMR.label>МДР</RN_DMR.label>
+  <RN_AMR.label>АМР</RN_AMR.label>
+  <RN_MiscRanged.label>лезвие и лук</RN_MiscRanged.label>
+  <RN_MGMain.label>LMG и GPMG</RN_MGMain.label>
+  <RN_GrenadeLaunchers.label>гранатомет</RN_GrenadeLaunchers.label>
+  <RN_RocketLaunchers.label>ракетный пусковой</RN_RocketLaunchers.label>
+  <RN_OneTimeUseLaunchers.label>одноразовая пусковая установка</RN_OneTimeUseLaunchers.label>
+  <RN_Grenades.label>смертоносная граната</RN_Grenades.label>
+  <RN_GrenadesNL.label>нелетальная граната</RN_GrenadesNL.label>
+  <RN_OneTimeUseThrown.label>взрывчатка одноразового использования</RN_OneTimeUseThrown.label>
+  <RN_Airstrikes.label>воздушная поддержка</RN_Airstrikes.label>
+  <RN_SpacerMain.label>прокладка</RN_SpacerMain.label>
+</LanguageData>

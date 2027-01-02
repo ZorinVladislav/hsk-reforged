@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 
+  <ThingDef ParentName="BaseGun">
+    <defName>Gun_AssaultRifle_AmmoSwitch</defName>
+    <label>assault rifle (ammo switch)</label>
+    <description>Assault rifle with switchable projectile presets.</description>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/AssaultRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <weaponTags>
+      <li>RangedLight</li>
+      <li>AssaultRifle</li>
+    </weaponTags>
+
+    <comps>
+      <li Class="Fortified.CompProperties_AmmoSwitch">
+        <defaultIndex>0</defaultIndex>
+        <switchCooldown>100</switchCooldown>
+        <ammos>
+          <li>
+            <label>Pellet</label>
+            <description>pellet round for close-range suppress and take down enemy.</description>
+            <projectileDef>FFF_Bullet_Shotgun</projectileDef>
+            <rangeFactor>0.5</rangeFactor>
+            <accuracyFactor>0.9</accuracyFactor>
+          </li>
+          <li>
+            <label>EMP</label>
+            <projectileDef>Bullet_EMPLauncher</projectileDef>
+            <burstShotCountOverride>1</burstShotCountOverride>
+          </li>
+        </ammos>
+      </li>
+    </comps>
+    <verbs>
+      <li>
+        <verbClass>Fortified.Verb_LaunchProjectile_AmmoSwitch</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_AssaultRifle</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>31.9</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>Shot_AssaultRifle</soundCast>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <statBases>
+      <WorkToMake>14000</WorkToMake>
+      <Mass>4.2</Mass>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.74</AccuracyShort>
+      <AccuracyMedium>0.62</AccuracyMedium>
+      <AccuracyLong>0.46</AccuracyLong>
+      <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </costList>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet" Name="FFF_BaseAmmoSwitchBullet" Abstract="True">
+    <comps>
+      <li Class="Fortified.CompProperties_SwitchableAmmo" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="FFF_BaseAmmoSwitchBullet">
+    <defName>FFF_Bullet_Rifle</defName>
+    <label>revolver bullet</label>
+    <description>Assault rifle with switchable projectile presets.</description>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>55</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="FFF_BaseAmmoSwitchBullet">
+    <defName>FFF_Bullet_Shotgun</defName>
+    <label>shotgun blast</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Shotgun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <stoppingPower>3</stoppingPower>
+      <armorPenetrationBase>0.14</armorPenetrationBase>
+      <speed>55</speed>
+    </projectile>
+  </ThingDef> -->
+
+</Defs>

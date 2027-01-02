@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AAVPE_VenomSpit.label>ядовитая коса</AAVPE_VenomSpit.label>
+  <AAVPE_VenomSpit.description>Генерирует небольшую каплю едкой жидкости, связывая микроскопический проскальзыватель с подземным резервуаром кислоты. Затем этот пузырь заряжен и ускорен в нужном направлении.</AAVPE_VenomSpit.description>
+  <AAVPE_SummonBlackScarab.label>Черный скарабей Black Scarab</AAVPE_SummonBlackScarab.label>
+  <AAVPE_SummonBlackScarab.description>Психически пропускает черный скарабей, чтобы помочь защитить колонию. Черный скарабей останется на один день, прежде чем исчезнет, и будет враждебен любому врагу из-за пределов колонии.</AAVPE_SummonBlackScarab.description>
+  <AAVPE_SummonBlackSpelopede.label>Черная Селопа</AAVPE_SummonBlackSpelopede.label>
+  <AAVPE_SummonBlackSpelopede.description>Психически пропускает черную спелопду, чтобы помочь защитить колонию. Черная спелопида останется на один день, прежде чем исчезнет, и будет враждебна любому врагу из-за пределов колонии.</AAVPE_SummonBlackSpelopede.description>
+  <AAVPE_StrengthenInsect.label>Укреплять насекомых</AAVPE_StrengthenInsect.label>
+  <AAVPE_StrengthenInsect.description>Создает ауру психической силы вокруг насекомого Черного Улья, что делает его более опытным в бою.</AAVPE_StrengthenInsect.description>
+  <AAVPE_SummonBlackSpider.label>Черный паук / Black Spider</AAVPE_SummonBlackSpider.label>
+  <AAVPE_SummonBlackSpider.description>Психически пропускает черного паука, чтобы помочь защитить колонию. Черный паук останется на один день, прежде чем исчезнет, и будет враждебен любому врагу из-за пределов колонии.</AAVPE_SummonBlackSpider.description>
+  <AAVPE_SummonMammothWorm.label>зовите мамонтового червя</AAVPE_SummonMammothWorm.label>
+  <AAVPE_SummonMammothWorm.description>Психически пропускает червя мамонта, чтобы помочь защитить колонию. Червь-мамонт останется на один день, прежде чем исчезнет, и будет враждебен любому врагу из-за пределов колонии.</AAVPE_SummonMammothWorm.description>
+  <AAVPE_SummonBlackQueen.label>Черная королева / Black Queen</AAVPE_SummonBlackQueen.label>
+  <AAVPE_SummonBlackQueen.description>Психически пропускает черную королеву, чтобы помочь защитить колонию. Черная королева останется здесь на день, прежде чем исчезнет, и будет враждебна любому врагу из-за пределов колонии.</AAVPE_SummonBlackQueen.description>
+  <AAVPE_SummonHive.label>Призывной вход в улей</AAVPE_SummonHive.label>
+  <AAVPE_SummonHive.description>Психически заставляет черного улья открыть соединение с глубокими подземными туннелями черного улей. Этот вход в улей будет периодически производить черную личинку, которая будет созревать в случайных черных ульевых насекомых. Они не временные, и колонисты могут приручить их как нормальных животных. В колонию может входить только один улей, и одновременно в ней будет присутствовать не более четырех насекомых.</AAVPE_SummonHive.description>
+  <AAVPE_ChemfuelNodules.label>узелки химического топлива</AAVPE_ChemfuelNodules.label>
+  <AAVPE_ChemfuelNodules.description>Пропускает небольшое количество химического топлива внутри кожи цели, тщательно покрывая психический барьер, чтобы избежать боли и отторжения органа. Когда цель погибнет, узелки химического топлива взорвутся. Это изменение цели является постоянным.</AAVPE_ChemfuelNodules.description>
+  <AAVPE_Hover.label>парить</AAVPE_Hover.label>
+  <AAVPE_Hover.description>Способность к ограниченному психическому полету позволяет цели прыгать и скользить на небольшие расстояния по местности. Цель будет игнорировать затраты на передвижение по местности на время действия способности.</AAVPE_Hover.description>
+  <AAVPE_FungalSkin.label>грибковая кожа</AAVPE_FungalSkin.label>
+  <AAVPE_FungalSkin.description>Вызывает появление нескольких гигантских грибов из кожи цели. Эти грибы не причиняют боли цели и обеспечивают значительное количество естественной брони, за счет чего цель становится очень уязвимой для огня.</AAVPE_FungalSkin.description>
+  <AAVPE_WebSlinging.label>веб-слинг</AAVPE_WebSlinging.label>
+  <AAVPE_WebSlinging.description>Психически генерирует нити чистой психической энергии в виде светящейся паутины. Эти паутины оглушат и сожгут цель.</AAVPE_WebSlinging.description>
+  <AAVPE_LightSustenance.label>светопродовольствие</AAVPE_LightSustenance.label>
+  <AAVPE_LightSustenance.description>Психологически изменяет кожу мишени, чтобы она была частью растения, устраняя почти полностью их потребность в еде, но требуя, чтобы они постоянно подвергались воздействию света для поддержания жизни. Это изменение цели является постоянным и довольно травмирующим.</AAVPE_LightSustenance.description>
+  <AAVPE_AcidSpit.label>кислотная коса</AAVPE_AcidSpit.label>
+  <AAVPE_AcidSpit.description>Создает очень мощный поток кислой жидкости, который не повредит заклинателю. Эта кислота вызовет ожоги на своей цели, а также остаточные повреждения после этого.</AAVPE_AcidSpit.description>
+  <AAVPE_Laser.label>концентрированный свет</AAVPE_Laser.label>
+  <AAVPE_Laser.description>Психически перенаправляет солнечный свет и концентрирует его в зверском лазерном взрыве.</AAVPE_Laser.description>
+  <AAVPE_Electrify.label>электрифицировать</AAVPE_Electrify.label>
+  <AAVPE_Electrify.description>Создает интенсивный психический разряд, который наполняет кровь цели потенциалом обратной энтропии, позволяя им перезаряжать электрические батареи, просто находясь рядом с ними. Это изменение цели является постоянным и довольно травмирующим.</AAVPE_Electrify.description>
+  <AAVPE_Regeneration.label>регенерация</AAVPE_Regeneration.label>
+  <AAVPE_Regeneration.description>Задевает мишень психически активным полем регенерации, позволяя ей заживлять раны гораздо быстрее, чем обычно.</AAVPE_Regeneration.description>
+  <AAVPE_Slice.label>дикий психический ломтик</AAVPE_Slice.label>
+  <AAVPE_Slice.description>Телепортируйте на короткое расстояние к цели и разрежьте случайную часть тела.</AAVPE_Slice.description>
+  <AAVPE_ClawFrenzy.label>неистовство</AAVPE_ClawFrenzy.label>
+  <AAVPE_ClawFrenzy.description>Огибает ближнее оружие заклинателя на ужасающе острых психических когтях, поражая цель тремя последовательными свирепыми атаками. Используется только на ближнем диапазоне.</AAVPE_ClawFrenzy.description>
+  <AAVPE_DisablingStrike.label>отключение забастовки</AAVPE_DisablingStrike.label>
+  <AAVPE_DisablingStrike.description>Психически заряжает рукоятку оружия заклинателя, чтобы нанести удар с ним, в попытке отключить цель для захвата. Неэффективна против бронетехники.</AAVPE_DisablingStrike.description>
+  <AAVPE_Skewer.label>дроссель</AAVPE_Skewer.label>
+  <AAVPE_Skewer.description>Психически заряжает оружие заклинателя непристойным количеством энергии, прокручивая цель прямо через туловище и нанося огромный урон.\n\nИмейте в виду, что этот псикаст не будет работать на животных, так как они считаются не имеющими туловища.</AAVPE_Skewer.description>
+  <AAVPE_Charge.label>скачок заряда</AAVPE_Charge.label>
+  <AAVPE_Charge.description>Каналы дикая энергия кошачьих, чтобы выполнить психический прыжок, который заряжает в цель, яростно ударяя его дважды.</AAVPE_Charge.description>
+  <AAVPE_ChargeAndSkewer.label>заряд и клещ</AAVPE_ChargeAndSkewer.label>
+  <AAVPE_ChargeAndSkewer.description>Заряжает оружие заклинателя непристойным количеством энергии, а затем совершает психический прыжок, который заряжается в цель, яростно ударяя ее дважды и пробирая ее прямо через туловище, нанося огромный ущерб.\n\nИмейте в виду, что этот псикаст не будет работать на животных, так как они считаются не имеющими туловища.</AAVPE_ChargeAndSkewer.description>
+  <AAVPE_EmpBlow.label>Удар по ЭМИ</AAVPE_EmpBlow.label>
+  <AAVPE_EmpBlow.description>Ударьте цель такой мощной психической энергией, что она посылает электромагнитный импульс через их тело. Механоиды адаптируются после одного удара.</AAVPE_EmpBlow.description>
+  <AAVPE_SpinCut.label>спин-порез</AAVPE_SpinCut.label>
+  <AAVPE_SpinCut.description>Кастер пропускает короткое расстояние и вращает свое оружие ближнего боя, разрезая любого, кто примыкает к первоначальной цели.</AAVPE_SpinCut.description>
+  <AAVPE_LegSkip.label>пропустить ногу</AAVPE_LegSkip.label>
+  <AAVPE_LegSkip.description>Заряжая свое оружие психической энергией, заклинатель телепортируется помимо цели и безжалостно ударяет по ногам, мгновенно уничтожая их. Вероятно, но не всегда - фатально.</AAVPE_LegSkip.description>
+  <AAVPE_KO.label>КО</AAVPE_KO.label>
+  <AAVPE_KO.description>Захватывает ближнее оружие заклинателя перегруженным импульсом психической энергии, который будет сбивать цель без сознания, с целью не оставить никакого длительного повреждения.</AAVPE_KO.description>
+  <AAVPE_FatalBlow.label>смертельный удар</AAVPE_FatalBlow.label>
+  <AAVPE_FatalBlow.description>Призывая к скрытым психическим потенциалам диких животных, заклинатель анализирует их цель, чтобы найти их самую слабую точку, безжалостно ударяя по ней и убивая их на месте.</AAVPE_FatalBlow.description>
+  <AAVPE_SummonEyeling.label>вызов глаз</AAVPE_SummonEyeling.label>
+  <AAVPE_SummonEyeling.description>Использует психический потенциал, чтобы проделать зияющую дыру между нашей реальностью и транспространственным царством чистого безумия, пропуская одного из его обитателей в нашу вселенную. Этот глаз останется на один день до исчезновения и будет враждебен любому врагу из-за пределов колонии.</AAVPE_SummonEyeling.description>
+  <AAVPE_OcularSprout.label>глазной росток</AAVPE_OcularSprout.label>
+  <AAVPE_OcularSprout.description>Создает рану в реальности, чтобы пропустить несколько деревьев из трансмерного царства чистого безумия.</AAVPE_OcularSprout.description>
+  <AAVPE_StrikeEyes.label>Разрушить глаза</AAVPE_StrikeEyes.label>
+  <AAVPE_StrikeEyes.description>Психологически вызывает стекловидный юмор в глазах цели, чтобы нагреться до точки кипения, уничтожая их и оставляя бедную жертву навсегда слепой.</AAVPE_StrikeEyes.description>
+  <AAVPE_EyeEruption.label>глазное извержение</AAVPE_EyeEruption.label>
+  <AAVPE_EyeEruption.description>Он направляет волну психической силы, чтобы разорвать плоть цели и связать ее с внепространственным царством чистого безумия. Вздутые, злобные глаза будут разрывать кожу в случайных местах, вызывая огромное количество боли и страданий.\nЭти глаза, однако, обеспечивают пострадавшему дополнительное зрение, что делает использование этого психаста на дружественной цели рискованной, но потенциально очень полезной стратегией, предполагая, что их можно лечить и удалять после этого.</AAVPE_EyeEruption.description>
+  <AAVPE_SummonOcularOriginator.label>оккультный инициатор</AAVPE_SummonOcularOriginator.label>
+  <AAVPE_SummonOcularOriginator.description>Использует психический потенциал, чтобы проделать зияющую дыру между нашей реальностью и транспространственным царством чистого безумия, пропуская ужасающего создателя глаз в нашу вселенную. Создатель не враждебен, и его должны будут сочинить колонисты. Только один глазной инициатор может быть на одной карте. Он будет производить полезные имплантаты глаз каждые 40 дней.</AAVPE_SummonOcularOriginator.description>
+  <AAVPE_SummonEyelingHorde.label>торпеда гладкая</AAVPE_SummonEyelingHorde.label>
+  <AAVPE_SummonEyelingHorde.description>Использует психический потенциал, чтобы проделать зияющую дыру между нашей реальностью и транспространственным царством чистого безумия, пропуская нескольких его обитателей в нашу вселенную. Эти очки останутся на один день, прежде чем исчезнут, и будут враждебны любому врагу из-за пределов колонии.</AAVPE_SummonEyelingHorde.description>
+  <AAVPE_GreaterOcularSprout.label>больше глазной капусты</AAVPE_GreaterOcularSprout.label>
+  <AAVPE_GreaterOcularSprout.description>Создает рану в реальности, чтобы пропустить старое глазное дерево из трансмерного царства чистого безумия. Это дерево превратит землю в глазной кошмар (если установить Альфа Биомс, то он преобразует местность, а также флору, и 30% каждый день это вызовет красную туманную погоду).\n\n&lt;color=#b51509&gt;Предупреждение:&lt;/color&gt; Это классная, но отсталая вещь, как и части корабля-дефолиатора в базовой игре.</AAVPE_GreaterOcularSprout.description>
+</LanguageData>

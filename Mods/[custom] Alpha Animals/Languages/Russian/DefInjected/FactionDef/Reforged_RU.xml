@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_BlackHive.label>черный улей</AA_BlackHive.label>
+  <AA_BlackHive.description>Все инсектоиды были созданы для борьбы с механоидами. Черный Улей был лучшим из лучших, инсектоидный улей, настолько порочный и настолько ужасающий, что любые механоиды с половиной мозга просто убегали, когда сталкивались с ними. Однако это было много лет назад. В настоящее время остатки черного улья бродят по мирам Рима, скрытая угроза для любого, кто использует передовые технологии.</AA_BlackHive.description>
+  <AA_BlackHive.pawnSingular>насекомое Черного улья</AA_BlackHive.pawnSingular>
+  <AA_BlackHive.pawnsPlural>насекомые Черного улья</AA_BlackHive.pawnsPlural>
+  <AA_BlackHive.fixedName>черный улей</AA_BlackHive.fixedName>
+</LanguageData>

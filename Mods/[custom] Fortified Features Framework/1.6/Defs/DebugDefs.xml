@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef Abstract="True" Name="Fortified_ExportToolBase">
+    <description>Export tool</description>
+    <altitudeLayer>Pawn</altitudeLayer>
+    <pathCost>0</pathCost>
+    <blockWind>false</blockWind>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0</fillPercent>
+    <receivesSignals>true</receivesSignals>
+    <forceDebugSpawnable>true</forceDebugSpawnable>
+    <graphicData>
+      <texPath>UI/Misc/BadTexture</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <size>(1,1)</size>
+    <selectable>true</selectable>
+    <drawerType>MapMeshOnly</drawerType>
+  </ThingDef>
+
+  <ThingDef ParentName="Fortified_ExportToolBase">
+    <defName>FFF_ExportTool_PawnGroup</defName>
+    <label>Pawn group tool</label>
+    <thingClass>Fortified.Structures.ExportTool_PawnGroup</thingClass>
+  </ThingDef>
+
+  <ThingDef ParentName="Fortified_ExportToolBase">
+    <defName>FFF_ExportTool_RandomStructure</defName>
+    <label>Random structure tool</label>
+    <thingClass>Fortified.Structures.ExportTool_RandomStructure</thingClass>
+  </ThingDef>
+
+  <ThingDef ParentName="Fortified_ExportToolBase">
+    <defName>FFF_ExportTool_LinkAccessKeyWanter</defName>
+    <label>Access link tool</label>
+    <thingClass>Fortified.Structures.ExportTool_LinkAccessKeyWanter</thingClass>
+  </ThingDef>
+
+  <ThingDef ParentName="Fortified_ExportToolBase">
+    <defName>FFF_ExportTool_ManTurret</defName>
+    <label>Man turret tool</label>
+    <thingClass>Fortified.Structures.ExportTool_ManTurret</thingClass>
+  </ThingDef>
+
+  <PawnKindDef>
+    <defName>FFF_Dummy</defName>
+    <label>dummy</label>
+    <apparelMoney>0~0</apparelMoney>
+    <race>Human</race>
+    <combatPower>85</combatPower>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Scientist</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelIgnorePollution MayRequire="Ludeon.RimWorld.Biotech">true</apparelIgnorePollution>
+    <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+    <techHediffsRequired>
+      <li MayRequire="Ludeon.RimWorld.Biotech">Mechlink</li>
+    </techHediffsRequired>
+    <combatEnhancingDrugsChance>0</combatEnhancingDrugsChance>
+    <combatEnhancingDrugsCount>0</combatEnhancingDrugsCount>
+    <initialWillRange>0</initialWillRange>
+    <initialResistanceRange>0</initialResistanceRange>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+    <disallowedTraitsWithDegree>
+      <PsychicSensitivity>-1</PsychicSensitivity>
+      <PsychicSensitivity>-2</PsychicSensitivity>
+    </disallowedTraitsWithDegree>
+  </PawnKindDef>
+
+</Defs>

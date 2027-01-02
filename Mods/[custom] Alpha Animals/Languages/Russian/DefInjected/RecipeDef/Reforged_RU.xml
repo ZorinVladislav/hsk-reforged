@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_ExtractUranium.label>переработать урановые кристаллы</AA_ExtractUranium.label>
+  <AA_ExtractUranium.description>Извлекать уран из</AA_ExtractUranium.description>
+  <AA_ExtractUranium.jobString>Перерабатывает урановые кристаллы</AA_ExtractUranium.jobString>
+  <AA_BlueGel_To_Hexagel.label>сжать синий гель до гексагеля</AA_BlueGel_To_Hexagel.label>
+  <AA_BlueGel_To_Hexagel.description>Сделать кристаллизированный куб гексагеля путем сжатия синего геля под высоким давлением.</AA_BlueGel_To_Hexagel.description>
+  <AA_BlueGel_To_Hexagel.jobString>Сжимает синий гель до гексагеля</AA_BlueGel_To_Hexagel.jobString>
+  <AA_Make_HexagelCore.label>сделать гексагелевые ядра</AA_Make_HexagelCore.label>
+  <AA_Make_HexagelCore.description>Создать гексагелевые ядра, используя гексагель и уран в качестве стабилизатора.</AA_Make_HexagelCore.description>
+  <AA_Make_HexagelCore.jobString>Создает гексагелевые ядра</AA_Make_HexagelCore.jobString>
+  <AA_InstallMutantLeg.label>вживить мутированную ногу</AA_InstallMutantLeg.label>
+  <AA_InstallMutantLeg.description>Вживить мутированную ногу.</AA_InstallMutantLeg.description>
+  <AA_InstallMutantLeg.jobString>Вживляет мутированную ногу</AA_InstallMutantLeg.jobString>
+  <AA_InstallMutantArm.label>вживить мутированную руку</AA_InstallMutantArm.label>
+  <AA_InstallMutantArm.description>Вживить мутированную руку.</AA_InstallMutantArm.description>
+  <AA_InstallMutantArm.jobString>Вживляет мутированную руку</AA_InstallMutantArm.jobString>
+  <AA_InstallMutantEye.label>вживить мутированный глаз</AA_InstallMutantEye.label>
+  <AA_InstallMutantEye.description>Вживить мутированный глаз.</AA_InstallMutantEye.description>
+  <AA_InstallMutantEye.jobString>Вживляет мутированный глаз</AA_InstallMutantEye.jobString>
+  <AA_ShutDownMechanoid.label>закрыть</AA_ShutDownMechanoid.label>
+  <AA_ShutDownMechanoid.description>Выключить механоида.</AA_ShutDownMechanoid.description>
+  <AA_ShutDownMechanoid.jobString>Выключает механоида</AA_ShutDownMechanoid.jobString>
+  <AA_InstallOmniscientEye.label>вживить всезнающий глаз</AA_InstallOmniscientEye.label>
+  <AA_InstallOmniscientEye.description>Вживить всезнающий глаз.</AA_InstallOmniscientEye.description>
+  <AA_InstallOmniscientEye.jobString>Вживляет всезнающий глаз</AA_InstallOmniscientEye.jobString>
+  <AA_InstallRecalcitrantEye.label>вживить непокорный глаз</AA_InstallRecalcitrantEye.label>
+  <AA_InstallRecalcitrantEye.description>Вживить непокорный глаз.</AA_InstallRecalcitrantEye.description>
+  <AA_InstallRecalcitrantEye.jobString>Вживляет непокорный глаз</AA_InstallRecalcitrantEye.jobString>
+  <AA_InstallQuiescentEye.label>вживить спокойный глаз</AA_InstallQuiescentEye.label>
+  <AA_InstallQuiescentEye.description>Вживить спокойный глаз.</AA_InstallQuiescentEye.description>
+  <AA_InstallQuiescentEye.jobString>Вживляет спокойный глаз</AA_InstallQuiescentEye.jobString>
+  <AA_InstallNumbingEye.label>вживить обезболивающий глаз</AA_InstallNumbingEye.label>
+  <AA_InstallNumbingEye.description>Вживить обезболивающий глаз.</AA_InstallNumbingEye.description>
+  <AA_InstallNumbingEye.jobString>Вживляет обезболивающий глаз</AA_InstallNumbingEye.jobString>
+  <AA_InstallSpasmodicEye.label>вживить спазматический глаз</AA_InstallSpasmodicEye.label>
+  <AA_InstallSpasmodicEye.description>Вживить спазматический глаз.</AA_InstallSpasmodicEye.description>
+  <AA_InstallSpasmodicEye.jobString>Вживляет спазматический глаз</AA_InstallSpasmodicEye.jobString>
+  <AA_InstallMeretriciousEye.label>вживить распутный глаз</AA_InstallMeretriciousEye.label>
+  <AA_InstallMeretriciousEye.description>Вживить распутный глаз.</AA_InstallMeretriciousEye.description>
+  <AA_InstallMeretriciousEye.jobString>Вживляет распутный глаз</AA_InstallMeretriciousEye.jobString>
+  <AA_InstallHeuristicEye.label>вживить эвристический глаз</AA_InstallHeuristicEye.label>
+  <AA_InstallHeuristicEye.description>Вживить эвристический глаз.</AA_InstallHeuristicEye.description>
+  <AA_InstallHeuristicEye.jobString>Вживляет эвристический глаз</AA_InstallHeuristicEye.jobString>
+  <VFEI2_AdministerBlackPherocore.label>администрирование черной ферокоры</VFEI2_AdministerBlackPherocore.label>
+  <VFEI2_AdministerBlackPherocore.description>Администрировать Черную Ферокору, чтобы превратить этого человека в Черную Императрицу.</VFEI2_AdministerBlackPherocore.description>
+  <VFEI2_AdministerBlackPherocore.jobString>Управляя черной ферокорой, чтобы превратить этого человека в черную императрицу.</VFEI2_AdministerBlackPherocore.jobString>
+</LanguageData>

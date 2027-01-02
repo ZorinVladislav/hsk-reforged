@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FT_FuelGenerator.label>Мобильный генератор на хемтопливе</FT_FuelGenerator.label>
+  <FT_FuelGenerator.description>Производит энергию, потребляя химическое топливо. Необходимо периодически заправляться вручную. Этот генератор можно переносить и переустанавливать в любом месте.</FT_FuelGenerator.description>
+  <FT_ENIAC.label>ЭНИАК</FT_ENIAC.label>
+  <FT_ENIAC.description>Также известный как электронный численный интегратор и компьютер, это массивный ранний электронный компьютер, используемый для сложных вычислений. потребляет огромное количество энергии.\nУвеличивает скорость исследования, когда он находится рядом с высокотехнологичной скамейкой для исследований и открывает новые исследовательские проекты от чтения диска. Каждая высокотехнологичная исследовательская скамья может подключать до 4 ENIAC.</FT_ENIAC.description>
+  <FT_AntennaTower.label>антенна-вышка</FT_AntennaTower.label>
+  <FT_AntennaTower.description>Антенная башня служит как маяком торговли, так и механоидальным командным реле.\n\nВнутренний круг, ответственный за действие в качестве торгового маяка, в то время как внешний круг является радиусом диапазона команд. Кроме того, он может передавать сигналы, чтобы привлечь орбитальные торговые суда к вашей колонии.</FT_AntennaTower.description>
+  <FT_Radio.label>радиостанция</FT_Radio.label>
+  <FT_Radio.description>Позволяет осуществлять радиоконтакт с другими фракциями и орбитальными торговцами. При размещении на некрытую плитку, он может искать минералы, такие как сканер минералов дальнего действия.\nОн должен быть напрямую подключен к трубопроводам, чтобы подключить его.</FT_Radio.description>
+  <FT_FirefoamPopper.label>гидрант</FT_FirefoamPopper.label>
+  <FT_FirefoamPopper.description>Когда он обнаруживает огонь, это устройство безопасности выскакивает и распыляет пену с огнезащитой в круговом поле вокруг себя. Также можно запускать вручную.</FT_FirefoamPopper.description>
+  <FT_BlocksConcrete.label>бетон</FT_BlocksConcrete.label>
+  <FT_BlocksConcrete.description>Мешки бетонной пыли. Бетон является очень прочным строительным материалом, используемым во многих промышленных применениях, но неприглядным.</FT_BlocksConcrete.description>
+  <FT_ReinforcedConcreteBag.label>бетонная арматура</FT_ReinforcedConcreteBag.label>
+  <FT_ReinforcedConcreteBag.description>Тяжелые мешки из бетонной пыли, усиленные стальными прутьями. Арматурный бетон является более прочным строительным материалом, чем бетон, но уродливо смотреть.</FT_ReinforcedConcreteBag.description>
+  <FT_WoodConcrete.label>сборный бетон</FT_WoodConcrete.label>
+  <FT_WoodConcrete.description>Бетонные блоки в форме планки, которые позволяют быстро строить, как дерево, но огнестойкие и долговечные.</FT_WoodConcrete.description>
+  <FT_ConcreteCompressed.label>упакованный бетон</FT_ConcreteCompressed.label>
+  <FT_ConcreteCompressed.description>Сжатые мешки из твердой бетонной пыли. Они упакованы вместе для более эффективного хранения. Трейдеры могут быть заинтересованы в этом.</FT_ConcreteCompressed.description>
+  <FT_Schematic.label>схематический</FT_Schematic.label>
+  <FT_Schematic.description>Книга, в которой описаны технологии и методы их создания и использования. Схемы чтения могут помочь разблокировать новые технологии.</FT_Schematic.description>
+  <FT_TableLathe.label>токарный станок</FT_TableLathe.label>
+  <FT_TableLathe.description>Машина, которая вращает заготовку вокруг оси вращения для выполнения различных операций.</FT_TableLathe.description>
+  <FT_TableChemistry.label>Химический стол</FT_TableChemistry.label>
+  <FT_TableChemistry.description>Таблица, которая может искусственно синтезировать соединения, такие как нейтроамин.</FT_TableChemistry.description>
+  <FT_TableConcreteMixer.label>Бетонный смеситель</FT_TableConcreteMixer.label>
+  <FT_TableConcreteMixer.description>Машина, которая измельчает и смешивает каменистые материалы в бетонную пыль</FT_TableConcreteMixer.description>
+  <FT_Sandbag.label>военный мешок с песком</FT_Sandbag.label>
+  <FT_Sandbag.description>Мешки из грязи или песка местного происхождения, сложенные для использования в качестве укрытия. Более укомплектованы, чем обычные мешки с песком, что приводит к дополнительной целостности.</FT_Sandbag.description>
+  <FT_WallSandbag.label>Военная песчаная мешка</FT_WallSandbag.label>
+  <FT_WallSandbag.description>Мешки из грязи или песка местного происхождения, сложенные для использования в качестве стен. Более укомплектованы, чем обычные мешки с песком, что приводит к дополнительной целостности. Невозможность держать крышу.</FT_WallSandbag.description>
+  <FT_TankTrap.label>ловушка танка</FT_TankTrap.label>
+  <FT_TankTrap.description>Пирамидное противотанковое препятствие, созданное для того, чтобы препятствовать движению танков и механизированной пехоты.</FT_TankTrap.description>
+  <FT_Tetrapods.label>четвероногий</FT_Tetrapods.label>
+  <FT_Tetrapods.description>Блока волнорассеивающего бетона, используемого для предотвращения эрозии, вызванной погодой и дрейфом на длинных берегах, в первую очередь для обеспечения соблюдения прибрежных структур, таких как морские стены и волнорезы.</FT_Tetrapods.description>
+  <FT_Barrier.label>бетонный барьер</FT_Barrier.label>
+  <FT_Barrier.description>Тяжелые, сборные бетонные стены, которые блокируют транспортные средства и обеспечивают укрытие. Прямая конфигурация.</FT_Barrier.description>
+  <FT_BarrierDiagonal.label>диагональный бетонный барьер</FT_BarrierDiagonal.label>
+  <FT_BarrierDiagonal.description>Тяжелые, сборные бетонные стены, которые блокируют транспортные средства и обеспечивают укрытие. Диагональная конфигурация.</FT_BarrierDiagonal.description>
+  <FT_PowerPole.label>столбец</FT_PowerPole.label>
+  <FT_PowerPole.description>Бетонный столб питания, использующий оловянные или медные кабели для переноса электрического тока. Подключитесь к другим полюсам питания, используя кнопку «ссылка», или выберите несколько полюсов питания и нажмите кнопку «автоссылка».</FT_PowerPole.description>
+  <FT_PowerPole_Lamp.label>Уличная лампа (Street Light)</FT_PowerPole_Lamp.label>
+  <FT_PowerPole_Lamp.description>Бетонный столб питания, использующий оловянные или медные кабели для переноса электрического тока. Подключитесь к другим полюсам питания, используя кнопку «ссылка», или выберите несколько полюсов питания и нажмите кнопку «автоссылка».</FT_PowerPole_Lamp.description>
+  <FT_Maxim4M.label>четырехорудийный пулемет</FT_Maxim4M.label>
+  <FT_Maxim4M.description>Античные пулеметы в связанной четырехместной конфигурации, установленные на штативе. В целом, он обладает очень высокой мощностью 800 выстрелов для устойчивого подавления огня.</FT_Maxim4M.description>
+  <FT_Gun_QuadMG.label>четверные пулеметы</FT_Gun_QuadMG.label>
+  <FT_Gun_QuadMG.description>Четыре пулемета Максима соединены вместе.</FT_Gun_QuadMG.description>
+  <FT_AutoCannon.label>автономная пушка</FT_AutoCannon.label>
+  <FT_AutoCannon.description>20-мм пушка, установленная на штативе.</FT_AutoCannon.description>
+  <FT_Gun_Autocannon.label>автономная пушка</FT_Gun_Autocannon.label>
+  <FT_Gun_Autocannon.description>20-мм пушка на штативе.</FT_Gun_Autocannon.description>
+  <FT_RecoillessGun.label>безоткатная винтовка</FT_RecoillessGun.label>
+  <FT_RecoillessGun.description>105-мм безоткатная винтовка, установленная на штативе. Легкое противоброневое решение.</FT_RecoillessGun.description>
+  <FT_Gun_Recoilless.label>безоткатная винтовка</FT_Gun_Recoilless.label>
+  <FT_Gun_Recoilless.description>Безоткатная винтовка М40 105 мм, установленная на штативе.</FT_Gun_Recoilless.description>
+  <FT_TurretAA.label>зенитное орудие</FT_TurretAA.label>
+  <FT_TurretAA.description>Одноствольная автопушка, предназначенная для противовоздушной обороны малой дальности. Эффективно против низколетящих самолетов и легкобронированных надводных целей.</FT_TurretAA.description>
+  <FT_Gun_TurretAA.label>зенитное орудие</FT_Gun_TurretAA.label>
+  <FT_Gun_TurretAA.description>20-мм автопушечная пушка, установленная на стационарном месте.</FT_Gun_TurretAA.description>
+  <FT_TurretQuadAA.label>Квадрокоптер противовоздушной пушки</FT_TurretQuadAA.label>
+  <FT_TurretQuadAA.description>Квадробаррельная противовоздушная автопушка, предназначенная для противовоздушной обороны малой дальности. Эффективно против низколетящих самолетов и легкобронированных надводных целей.</FT_TurretQuadAA.description>
+  <FT_Gun_TurretQuadAA.label>Квадрокоптер противовоздушной пушки</FT_Gun_TurretQuadAA.label>
+  <FT_Gun_TurretQuadAA.description>Квадратные 20-мм автопушки, установленные на стационарном месте.</FT_Gun_TurretQuadAA.description>
+  <FT_Bullet_AAShell.label>Урановый снаряд APT</FT_Bullet_AAShell.label>
+  <FT_TurretAT.label>37-мм противотанковая пушка</FT_TurretAT.label>
+  <FT_TurretAT.description>Универсальная, легкая противотанковая пушка, способная стрелять различными высокоскоростными снарядами.</FT_TurretAT.description>
+  <FT_Gun_TurretAT.label>37-мм противотанковая пушка</FT_Gun_TurretAT.label>
+  <FT_Gun_TurretAT.description>37-мм противотанковая пушка, установленная на стационарном месте.</FT_Gun_TurretAT.description>
+  <FT_Bullet_ATShell.label>бронебойный снаряд</FT_Bullet_ATShell.label>
+  <FT_TurretHexMortar.label>многоствольная ракетная установка</FT_TurretHexMortar.label>
+  <FT_TurretHexMortar.description>Пилотируемая, стационарная реактивная артиллерийская система для непрямого насыщенного огня. Запускает короткие, высокодисперсные ракетные залпы.</FT_TurretHexMortar.description>
+  <FT_Gun_TurretHexMortar.label>многоствольная ракетная установка</FT_Gun_TurretHexMortar.label>
+  <FT_Gun_TurretHexMortar.description>Многоствольная ракетная артиллерийская установка, устроенная для быстрого залпового огня.</FT_Gun_TurretHexMortar.description>
+  <FT_TurretPrince.label>полевая гаубица</FT_TurretPrince.label>
+  <FT_TurretPrince.description>Легкая 105-мм гаубица для непрямого огня на больших дальностях. Благодаря высокой скорости дульной системы оружия, она имеет достаточно большую минимальную дальность. \n\nНазванный НК-33Л «Принц», он был разработан компанией Interstellar Industries Complex Nara, где мобильность и точность необходимы в неровной, труднопроходимой местности.</FT_TurretPrince.description>
+  <FT_Gun_TurretPrince.label>105-мм гаубица</FT_Gun_TurretPrince.label>
+  <FT_Gun_TurretPrince.description>Артиллерийская пушка под патрон 105-мм гаубиц.</FT_Gun_TurretPrince.description>
+  <FT_TurretEmpero.label>Тяжелая гаубица</FT_TurretEmpero.label>
+  <FT_TurretEmpero.description>Тяжелая артиллерия для непрямого огня на экстремальных дистанциях. Благодаря очень высокой скорости дульной системы оружия, она имеет большую минимальную дальность. \n\n155-мм гаубица НК-30 «Эмперо» — надежная артиллерийская система, разработанная комплексом Interstellar Industries Complex Nara для обеспечения поддержки доиндустриальных миров, не способных противостоять механоидным вторжениям.</FT_TurretEmpero.description>
+  <FT_Gun_TurretEmpero.label>155-мм гаубица</FT_Gun_TurretEmpero.label>
+  <FT_Gun_TurretEmpero.description>Мощная 155-мм артиллерийская пушка.</FT_Gun_TurretEmpero.description>
+  <FT_Bullet_HeavyFlakShell.label>Тяжелый бронебойный снаряд</FT_Bullet_HeavyFlakShell.label>
+  <FT_Turret_BunkerL.label>гнездо для мешков с песком</FT_Turret_BunkerL.label>
+  <FT_Turret_BunkerL.description>Автоматическая башня, оснащенная полнофункциональным патронным пулеметом, заключена в базовую оборонительную позицию. Построен из кожаных материалов. \nЕго тупой мозг ИИ не может быть напрямую контролируемым, поэтому остерегайтесь дружественного огня.</FT_Turret_BunkerL.description>
+  <FT_Turret_BunkerM.label>бункер с автобашней</FT_Turret_BunkerM.label>
+  <FT_Turret_BunkerM.description>Автоматическая башня, оснащенная полнофункциональным патронным пулеметом, заключена в усиленное оборонительное положение. Построен из металлических материалов. \nЕго тупой мозг ИИ не может быть напрямую контролируемым, поэтому остерегайтесь дружественного огня.</FT_Turret_BunkerM.description>
+  <FT_Turret_BunkerC.label>бункер с автобашней</FT_Turret_BunkerC.label>
+  <FT_Turret_BunkerC.description>Автоматическая башня, оснащенная полнофункциональным патронным пулеметом, заключена в усиленное оборонительное положение. Построен из каменных материалов.\nЕго тупой мозг ИИ не может быть напрямую контролируемым, поэтому остерегайтесь дружественного огня.</FT_Turret_BunkerC.description>
+  <FT_Turret_BunkerF.label>военное гнездо с мешочками</FT_Turret_BunkerF.label>
+  <FT_Turret_BunkerF.description>Автоматическая башня, оснащенная полнофункциональным патронным пулеметом, заключена в базовую оборонительную позицию. Построен из тканевых материалов. Его тупой мозг ИИ не может быть напрямую контролируемым, поэтому остерегайтесь дружественного огня.</FT_Turret_BunkerF.description>
+  <FT_Gun_MG.label>среднее башенное орудие</FT_Gun_MG.label>
+  <FT_Gun_MG.description>Полнофункциональный патрон автоматизированной пушки внутри оборонительной конструкции.</FT_Gun_MG.description>
+  <FT_MinifiedTurret.label>минированная башня</FT_MinifiedTurret.label>
+  <FT_Turret_Mortar.label>60-мм пехотный миномет</FT_Turret_Mortar.label>
+  <FT_Turret_Mortar.description>Компактный и легкий 60-мм полевой миномет для непрямого огня. Он имеет более короткий диапазон по сравнению с эквивалентами большего калибра, но имеет повышенную скорость стрельбы и портативность.</FT_Turret_Mortar.description>
+  <FT_Artillery_Mortar.label>60-мм миномет</FT_Artillery_Mortar.label>
+  <FT_Artillery_Mortar.description>60-мм минометная пушка.</FT_Artillery_Mortar.description>
+  <Bullet_FT_105mmHowitzerShell_HE_directfire.label>105-мм гаубица (HE)</Bullet_FT_105mmHowitzerShell_HE_directfire.label>
+  <Bullet_FT_105mmHowitzerShell_Airburst_directfire.label>105-мм гаубица (Airburst)</Bullet_FT_105mmHowitzerShell_Airburst_directfire.label>
+  <Bullet_FT_105mmHowitzerShell_Incendiary_directfire.label>105-мм гаубица (зажигательная)</Bullet_FT_105mmHowitzerShell_Incendiary_directfire.label>
+  <Bullet_FT_105mmHowitzerShell_EMP_directfire.label>105-мм гаубица (EMP)</Bullet_FT_105mmHowitzerShell_EMP_directfire.label>
+  <Bullet_FT_105mmHowitzerShell_Smoke_directfire.label>105-мм гаубица (дым)</Bullet_FT_105mmHowitzerShell_Smoke_directfire.label>
+  <Bullet_FT_105mmHowitzerShell_Airburst.label>105-мм гаубица (Airburst)</Bullet_FT_105mmHowitzerShell_Airburst.label>
+  <FT_TurretAutoCannon_Twin.label>двухместная противовоздушная автопушка</FT_TurretAutoCannon_Twin.label>
+  <FT_TurretAutoCannon_Twin.description>Двуствольная автопушечная пушка, установленная на буксируемом месте, предназначена для защиты от низколетящих самолетов.</FT_TurretAutoCannon_Twin.description>
+  <FT_Gun_Autocannon_Twin.label>двухствольная автопушка</FT_Gun_Autocannon_Twin.label>
+  <FT_Gun_Autocannon_Twin.description>20-мм двухствольная автопушечная пушка, установленная на буксируемой карете.</FT_Gun_Autocannon_Twin.description>
+  <Ammo_128x958mmR_AP.label>128x958mmR пушечный снаряд (AP)</Ammo_128x958mmR_AP.label>
+  <Ammo_128x958mmR_APHE.label>128x958mmR пушечный снаряд (APHE)</Ammo_128x958mmR_APHE.label>
+  <Ammo_128x958mmR_HE.label>128x958mmR пушечный снаряд (HE)</Ammo_128x958mmR_HE.label>
+  <Ammo_128x958mmR_EMP.label>128x958mmR пушечный снаряд (EMP)</Ammo_128x958mmR_EMP.label>
+  <Bullet_128x958mmR_AP.label>128x958mmR пушечный снаряд (AP)</Bullet_128x958mmR_AP.label>
+  <Bullet_128x958mmR_APHE.label>128x958mmR пушечный снаряд (APHE)</Bullet_128x958mmR_APHE.label>
+  <Bullet_128x958mmR_HE.label>128x958mmR пушечный снаряд (HE)</Bullet_128x958mmR_HE.label>
+  <Bullet_128x958mmR_EMP.label>128x958mmR пушечный снаряд (EMP)</Bullet_128x958mmR_EMP.label>
+  <Bullet_128x958mmR_AP_HV.label>128x958mmR пушечный снаряд (AP)</Bullet_128x958mmR_AP_HV.label>
+  <Bullet_128x958mmR_APHE_HV.label>128x958mmR пушечный снаряд (APHE)</Bullet_128x958mmR_APHE_HV.label>
+  <FT_TurretAT_Plus.label>76-мм противотанковая пушка</FT_TurretAT_Plus.label>
+  <FT_TurretAT_Plus.description>Противотанковая пушка среднего калибра, способная проникать в толстую броню на дальних дистанциях.</FT_TurretAT_Plus.description>
+  <FT_Gun_TurretAT_Plus.label>76-мм противотанковая пушка</FT_Gun_TurretAT_Plus.label>
+  <FT_Gun_TurretAT_Plus.description>76-мм противотанковая пушка, установленная на стационарном месте.</FT_Gun_TurretAT_Plus.description>
+  <FT_TurretHeavyFlak.label>Тяжелая пушка</FT_TurretHeavyFlak.label>
+  <FT_TurretHeavyFlak.description>Старая школа тяжёлого зенитного орудия. Неэффективная против современной авиации, но все еще популярная в доиндустриальных мирах против закаленных целей, таких как бункеры и транспортные средства.</FT_TurretHeavyFlak.description>
+  <FT_Gun_TurretHeavyFlak.label>тяжелое пушечное орудие</FT_Gun_TurretHeavyFlak.label>
+  <FT_Gun_TurretHeavyFlak.description>128-мм пушка Flak на стационарном месте.</FT_Gun_TurretHeavyFlak.description>
+  <FT_TurretUltraHeavyAT.label>Тяжелая противотанковая пушка</FT_TurretUltraHeavyAT.label>
+  <FT_TurretUltraHeavyAT.description>Старая школа тяжёлого противотанкового орудия. Высокоэффективная против бронированных целей, она по-прежнему является одним из наиболее популярных вариантов для rimworlders, сражающихся против механизированных противников, несмотря на устаревшую конструкцию.</FT_TurretUltraHeavyAT.description>
+  <FT_Gun_TurretUltraHeavyAT.label>Тяжелая противотанковая пушка</FT_Gun_TurretUltraHeavyAT.label>
+  <FT_Gun_TurretUltraHeavyAT.description>128-мм противотанковая пушка на стационарном месте.</FT_Gun_TurretUltraHeavyAT.description>
+  <FTC_SpotterLight_Turret.label>портативный артиллерийский споттер</FTC_SpotterLight_Turret.label>
+  <FTC_SpotterLight_Turret.description>Пилотируемый артиллерийский прицел с радиоприемником. Полезно координировать артиллерийские удары.\n\nИспользование этого на цели будет означать его, устраняя непрямое огневое наказание от любых артиллерийских орудий, нацеленных на него. Кроме того, любой направленный огонь будет использовать точность прицеливания и эффективность стрелка, а не оператора артиллерии, чтобы определить окончательную точность.</FTC_SpotterLight_Turret.description>
+  <FTC_SpotterLight_Gun.label>портативный артиллерийский споттер</FTC_SpotterLight_Gun.label>
+  <FTC_SpotterLight_Gun.description>Пилотируемый артиллерийский прицел с радиоприемником. Полезно координировать артиллерийские удары.\n\nИспользование этого на цели будет означать его, устраняя непрямое огневое наказание от любых артиллерийских орудий, нацеленных на него. Кроме того, любой направленный огонь будет использовать точность прицеливания и эффективность стрелка, а не оператора артиллерии, чтобы определить окончательную точность.</FTC_SpotterLight_Gun.description>
+  <Ammo_15cmNebelwerfer_Smoke.label>15 см Небельверферская ракета (Дым)</Ammo_15cmNebelwerfer_Smoke.label>
+  <Ammo_15cmNebelwerfer_EMP.label>15 см Небельверферская ракета (EMP)</Ammo_15cmNebelwerfer_EMP.label>
+  <Ammo_15cmNebelwerfer_Toxic.label>15 см Небельверферская ракета (токсичный)</Ammo_15cmNebelwerfer_Toxic.label>
+  <Bullet_FT_15cmNebelwerfer_HE.label>15-сантиметровая ракета «Небельверфер» (HE)</Bullet_FT_15cmNebelwerfer_HE.label>
+  <Bullet_FT_15cmNebelwerfer_Smoke.label>15 см Небельверферская ракета (Дым)</Bullet_FT_15cmNebelwerfer_Smoke.label>
+  <Bullet_FT_15cmNebelwerfer_EMP.label>15 см Небельверферская ракета (EMP)</Bullet_FT_15cmNebelwerfer_EMP.label>
+  <Bullet_FT_15cmNebelwerfer_Toxic.label>15 см Небельверферская ракета (токсичный)</Bullet_FT_15cmNebelwerfer_Toxic.label>
+  <Bullet_FT_155mmHowitzerShell_HE_directfire.label>155-мм гаубица (HE)</Bullet_FT_155mmHowitzerShell_HE_directfire.label>
+  <Bullet_FT_155mmHowitzerShell_Airburst_directfire.label>155-мм гаубица (Airburst)</Bullet_FT_155mmHowitzerShell_Airburst_directfire.label>
+  <Bullet_FT_155mmHowitzerShell_Incendiary_directfire.label>155-мм гаубица (зажигательная)</Bullet_FT_155mmHowitzerShell_Incendiary_directfire.label>
+  <Bullet_FT_155mmHowitzerShell_EMP_directfire.label>155-мм гаубица (EMP)</Bullet_FT_155mmHowitzerShell_EMP_directfire.label>
+  <Bullet_FT_155mmHowitzerShell_Smoke_directfire.label>155-мм снаряд гаубицы (Дым)</Bullet_FT_155mmHowitzerShell_Smoke_directfire.label>
+  <FT_Bullet_NuclearWarhead_CE_directfire_II.label>155-мм гаубица (ядерная)</FT_Bullet_NuclearWarhead_CE_directfire_II.label>
+  <Bullet_FT_155mmHowitzerShell_Anti_directfire.label>155-мм гаубица (Anti)</Bullet_FT_155mmHowitzerShell_Anti_directfire.label>
+  <Bullet_FT_155mmHowitzerShell_Airburst.label>155-мм гаубица (Airburst)</Bullet_FT_155mmHowitzerShell_Airburst.label>
+  <Ammo_37x223mmR_Canister.label>37x223mmR патрон (канистра)</Ammo_37x223mmR_Canister.label>
+  <Ammo_37x223mmR_Shrapnel.label>37x223mmR патрон (шрапнель)</Ammo_37x223mmR_Shrapnel.label>
+  <Ammo_37x223mmR_APDS.label>37x223mmR патрон (сабот)</Ammo_37x223mmR_APDS.label>
+  <Ammo_37x223mmR_EMP.label>37x223mmR патрон (EMP)</Ammo_37x223mmR_EMP.label>
+  <Ammo_37x223mmR_AP-HE.label>Картридж 37x223mmR (AP-HE)</Ammo_37x223mmR_AP-HE.label>
+  <Ammo_37x223mmR_Incendiary.label>37x223mmR патрон (зажигательный)</Ammo_37x223mmR_Incendiary.label>
+  <Bullet_FT_37x223mmR_AP.label>37x223mmR снаряд (AP)</Bullet_FT_37x223mmR_AP.label>
+  <Bullet_FT_37x223mmR_HE.label>37x223mmR снаряд (HE)</Bullet_FT_37x223mmR_HE.label>
+  <Bullet_FT_37x223mmR_Canister.label>37x223mmR (Канистер)</Bullet_FT_37x223mmR_Canister.label>
+  <Bullet_FT_37x223mmR_Shrapnel.label>37x223mmR снаряд (шрапнель)</Bullet_FT_37x223mmR_Shrapnel.label>
+  <Bullet_FT_37x223mmR_APDS.label>37x223mmR снаряд (APDS)</Bullet_FT_37x223mmR_APDS.label>
+  <Bullet_FT_37x223mmR_EMP.label>37x223mmR снаряд (EMP)</Bullet_FT_37x223mmR_EMP.label>
+  <Bullet_FT_37x223mmR_AP-HE.label>Оболочка 37x223mmR (AP-HE)</Bullet_FT_37x223mmR_AP-HE.label>
+  <Bullet_FT_37x223mmR_Incendiary.label>37x223mmR снаряд (зажигательный)</Bullet_FT_37x223mmR_Incendiary.label>
+  <Fragment_FT_Spark.label>искра</Fragment_FT_Spark.label>
+  <Fragment_FT_ShrapnelPellet.label>осколочные гранулы</Fragment_FT_ShrapnelPellet.label>
+  <FT_Trench.label>укрепленная траншея</FT_Trench.label>
+  <FT_Trench.description>Траншея, усиленная железобетоном, способная быть построенной в большинстве местностей, с хорошим дренажом и аккуратно вылитыми стенами. Пересекая его, требуется подниматься вверх и вниз, поэтому он значительно замедляет скорость движения. Хотя для того, чтобы выбраться из него, требуется немного времени, солдаты внутри могут получить хорошее прикрытие и защиту от взрывных повреждений.</FT_Trench.description>
+  <FT_Platform.label>Укрепленная платформа</FT_Platform.label>
+  <FT_Platform.description>Чистая бетонная платформа, на которой можно получить некоторое преимущество в диапазоне. Пересекая его, требуется подниматься вверх и вниз, поэтому он значительно замедляет скорость движения. Нет прикрытия, но солдаты получают выгоду от увеличения дальности стрельбы.</FT_Platform.description>
+</LanguageData>

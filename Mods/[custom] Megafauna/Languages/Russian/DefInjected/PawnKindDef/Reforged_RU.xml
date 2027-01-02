@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Deinotherium.label>дейнотерий</Deinotherium.label>
+  <Deinotherium.labelPlural>дейнотерии</Deinotherium.labelPlural>
+  <Aurochs.label>тур</Aurochs.label>
+  <Aurochs.labelPlural>туры</Aurochs.labelPlural>
+  <Aurochs.labelMale>бык тур</Aurochs.labelMale>
+  <Aurochs.labelFemale>корова тур</Aurochs.labelFemale>
+  <Aurochs.labelMalePlural>быки тур</Aurochs.labelMalePlural>
+  <Aurochs.labelFemalePlural>коровы тур</Aurochs.labelFemalePlural>
+  <Megalochelys.label>мегалохелис</Megalochelys.label>
+  <Megalochelys.labelPlural>гигантские черепахи</Megalochelys.labelPlural>
+  <Palaeeudyptes.label>палеоэвдипт</Palaeeudyptes.label>
+  <Palaeeudyptes.labelPlural>поладиптисы</Palaeeudyptes.labelPlural>
+  <Josephoartigasia.label>хосефоартигасия</Josephoartigasia.label>
+  <Gigantophis.label>гигантофис</Gigantophis.label>
+  <Gigantophis.labelPlural>гигантофисы</Gigantophis.labelPlural>
+  <Meganeura.label>меганевра</Meganeura.label>
+  <Zygolophodon.label>зиголофодон</Zygolophodon.label>
+  <Platybelodon.label>платибелодон</Platybelodon.label>
+  <Purussaurus.label>пурусзавр</Purussaurus.label>
+  <Purussaurus.labelPlural>пурусзавры</Purussaurus.labelPlural>
+  <Uintatherium.label>уинтатерий</Uintatherium.label>
+  <Uintatherium.labelPlural>уинтатерии</Uintatherium.labelPlural>
+  <Pulmonoscorpius.label>пульмоноскорпион</Pulmonoscorpius.label>
+  <Pulmonoscorpius.labelPlural>пульмоноскорпионы</Pulmonoscorpius.labelPlural>
+  <Dinopithecus.label>динопитек</Dinopithecus.label>
+  <Dinopithecus.labelPlural>динопитеки</Dinopithecus.labelPlural>
+  <Castoroides.label>кастороидес</Castoroides.label>
+  <Castoroides.labelPlural>гигантские бобры</Castoroides.labelPlural>
+  <Enhydriodon.label>энгидриодон</Enhydriodon.label>
+  <Arthropleura.label>артроплевра</Arthropleura.label>
+  <Doedicurus.label>дедикурус</Doedicurus.label>
+  <Doedicurus.labelPlural>дедикурусы</Doedicurus.labelPlural>
+  <Daeodon.label>дэодон</Daeodon.label>
+  <Gigantopithecus.label>гигантопитек</Gigantopithecus.label>
+  <Paraceratherium.label>парацератерий</Paraceratherium.label>
+  <Paraceratherium.labelPlural>парацератерии</Paraceratherium.labelPlural>
+  <Titanis.label>титанис</Titanis.label>
+  <Titanis.labelPlural>титанисы</Titanis.labelPlural>
+  <Titanoboa.label>титанобоа</Titanoboa.label>
+  <WoollyMammoth.label>шерстистый мамонт</WoollyMammoth.label>
+  <Elasmotherium.label>эласмотерий</Elasmotherium.label>
+  <Elasmotherium.labelPlural>эласмотерии</Elasmotherium.labelPlural>
+  <Smilodon.label>смилодон</Smilodon.label>
+  <Chalicotherium.label>халикотерий</Chalicotherium.label>
+  <Chalicotherium.labelPlural>халикотерии</Chalicotherium.labelPlural>
+  <Megaloceros.label>большерогий олень</Megaloceros.label>
+  <Megaloceros.labelPlural>мегалоцеросы</Megaloceros.labelPlural>
+  <Procoptodon.label>прокоптодон</Procoptodon.label>
+  <Megalania.label>мегалания</Megalania.label>
+  <Gomphotaria.label>гомфотария</Gomphotaria.label>
+  <Diprotodon.label>дипротодон</Diprotodon.label>
+  <ShortfacedBear.label>короткомордый медведь</ShortfacedBear.label>
+  <Dinocrocuta.label>динокрокута</Dinocrocuta.label>
+  <Sivatherium.label>сиватерий</Sivatherium.label>
+  <Sivatherium.labelPlural>сиватерии</Sivatherium.labelPlural>
+  <Andrewsarchus.label>эндрюсарх</Andrewsarchus.label>
+  <Andrewsarchus.labelPlural>эндрюсархи</Andrewsarchus.labelPlural>
+  <Dinornis.label>динорнис</Dinornis.label>
+  <Dinornis.labelPlural>динорнисы</Dinornis.labelPlural>
+  <Macrauchenia.label>макраухения</Macrauchenia.label>
+  <Quinkana.label>квинкана</Quinkana.label>
+</LanguageData>

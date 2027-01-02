@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_ReturnTowCart.label>убрать тележки с буксиров</FFF_ReturnTowCart.label>
+  <FFF_ReturnTowCart.verb>убрать</FFF_ReturnTowCart.verb>
+  <FFF_ReturnTowCart.gerund>уходить</FFF_ReturnTowCart.gerund>
+  <FFF_Relocate.label>Подталкивайте здания к новым местам</FFF_Relocate.label>
+  <FFF_Relocate.verb>толкать</FFF_Relocate.verb>
+  <FFF_Relocate.gerund>толкать</FFF_Relocate.gerund>
+  <FFF_AssembleBallisticSilo.label>Сборка баллистических ракет</FFF_AssembleBallisticSilo.label>
+  <FFF_AssembleBallisticSilo.verb>собирать</FFF_AssembleBallisticSilo.verb>
+  <FFF_AssembleBallisticSilo.gerund>сборка</FFF_AssembleBallisticSilo.gerund>
+  <FFF_AssembleMissile.label>Сборка ракет</FFF_AssembleMissile.label>
+  <FFF_AssembleMissile.verb>собирать</FFF_AssembleMissile.verb>
+  <FFF_AssembleMissile.gerund>сборка</FFF_AssembleMissile.gerund>
+  <FFF_LoadMissileLauncher.label>пусковые установки ракетных установок</FFF_LoadMissileLauncher.label>
+  <FFF_LoadMissileLauncher.verb>груз</FFF_LoadMissileLauncher.verb>
+  <FFF_LoadMissileLauncher.gerund>погрузка</FFF_LoadMissileLauncher.gerund>
+  <FFF_UnloadMissileRack.label>Разгружать запрещенные ракеты</FFF_UnloadMissileRack.label>
+  <FFF_UnloadMissileRack.verb>разгрузить</FFF_UnloadMissileRack.verb>
+  <FFF_UnloadMissileRack.gerund>разгрузка</FFF_UnloadMissileRack.gerund>
+  <FFF_ComputeFiringSolution.label>Вычислительные огневые решения</FFF_ComputeFiringSolution.label>
+  <FFF_ComputeFiringSolution.verb>Вычислительные огневые решения на</FFF_ComputeFiringSolution.verb>
+  <FFF_ComputeFiringSolution.gerund>вычислительные решения для стрельбы</FFF_ComputeFiringSolution.gerund>
+  <FFF_RepairAerocraft.label>ремонт и капитальный ремонт самолетов</FFF_RepairAerocraft.label>
+  <FFF_RepairAerocraft.verb>ремонт</FFF_RepairAerocraft.verb>
+  <FFF_RepairAerocraft.gerund>ремонтировать</FFF_RepairAerocraft.gerund>
+  <FFF_PrepareSortie.label>Переместить самолеты в их пусковые установки</FFF_PrepareSortie.label>
+  <FFF_PrepareSortie.verb>двигаться</FFF_PrepareSortie.verb>
+  <FFF_PrepareSortie.gerund>двигаться</FFF_PrepareSortie.gerund>
+  <FFF_ArmAerocraft.label>Обновление жесткой точки самолета</FFF_ArmAerocraft.label>
+  <FFF_ArmAerocraft.verb>рука</FFF_ArmAerocraft.verb>
+  <FFF_ArmAerocraft.gerund>вооружение</FFF_ArmAerocraft.gerund>
+  <FFF_ConstructRemovePlatform.label>Удалить платформы</FFF_ConstructRemovePlatform.label>
+  <FFF_ConstructRemovePlatform.verb>Удалить платформу</FFF_ConstructRemovePlatform.verb>
+  <FFF_ConstructRemovePlatform.gerund>Удаление платформы</FFF_ConstructRemovePlatform.gerund>
+  <FFF_InitiateTransfer.label>Запуск трансферных процедур</FFF_InitiateTransfer.label>
+  <FFF_InitiateTransfer.verb>Процедура запуска в</FFF_InitiateTransfer.verb>
+  <FFF_InitiateTransfer.gerund>Процедура запуска в режиме</FFF_InitiateTransfer.gerund>
+  <FFF_DeliverPileBeamMaterials.label>доставить стальные балочные материалы</FFF_DeliverPileBeamMaterials.label>
+  <FFF_DeliverPileBeamMaterials.verb>доставлять материалы для</FFF_DeliverPileBeamMaterials.verb>
+  <FFF_DeliverPileBeamMaterials.gerund>доставлять материалы для</FFF_DeliverPileBeamMaterials.gerund>
+  <FFF_BuildPileBeam.label>строить стальные балки</FFF_BuildPileBeam.label>
+  <FFF_BuildPileBeam.verb>Работа над Beam At</FFF_BuildPileBeam.verb>
+  <FFF_BuildPileBeam.gerund>Работа над Beam At</FFF_BuildPileBeam.gerund>
+  <FFF_DoAutonomousBill.label>Использование автоматизированных производственных машин</FFF_DoAutonomousBill.label>
+  <FFF_DoAutonomousBill.verb>работать в</FFF_DoAutonomousBill.verb>
+  <FFF_DoAutonomousBill.gerund>работать в</FFF_DoAutonomousBill.gerund>
+  <FFF_RecycleWorkGiver.label>Утилизация сбитых или уничтоженных единиц</FFF_RecycleWorkGiver.label>
+  <FFF_RecycleWorkGiver.verb>перерабатывать</FFF_RecycleWorkGiver.verb>
+  <FFF_RecycleWorkGiver.gerund>переработка</FFF_RecycleWorkGiver.gerund>
+  <FFF_PaintMechWorkGiver.label>краска мех</FFF_PaintMechWorkGiver.label>
+  <FFF_PaintMechWorkGiver.verb>красить</FFF_PaintMechWorkGiver.verb>
+  <FFF_PaintMechWorkGiver.gerund>живопись</FFF_PaintMechWorkGiver.gerund>
+  <FFF_PaintBuildingWorkGiver.label>здание краски</FFF_PaintBuildingWorkGiver.label>
+  <FFF_PaintBuildingWorkGiver.verb>красить</FFF_PaintBuildingWorkGiver.verb>
+  <FFF_PaintBuildingWorkGiver.gerund>живопись</FFF_PaintBuildingWorkGiver.gerund>
+  <FFF_PaintItemWorkGiver.label>покрасочное оборудование</FFF_PaintItemWorkGiver.label>
+  <FFF_PaintItemWorkGiver.verb>красить</FFF_PaintItemWorkGiver.verb>
+  <FFF_PaintItemWorkGiver.gerund>живопись</FFF_PaintItemWorkGiver.gerund>
+</LanguageData>

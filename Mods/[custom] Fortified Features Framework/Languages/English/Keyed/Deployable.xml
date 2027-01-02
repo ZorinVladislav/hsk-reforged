@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Operator: -->
+  <FFF.CurrentOperator>Operator:</FFF.CurrentOperator>
+  <!-- EN: Requires operator -->
+  <FFF.RequireOperator>Requires operator</FFF.RequireOperator>
+  <!-- EN: Enter fortification -->
+  <FFF.BunkerFacility_EnterText>Enter fortification</FFF.BunkerFacility_EnterText>
+  <!-- EN: Exit fortification -->
+  <FFF.BunkerFacility_ExitText>Exit fortification</FFF.BunkerFacility_ExitText>
+  <!-- EN: Not drafted -->
+  <FFF.DisabledUndrafted>not drafted</FFF.DisabledUndrafted>
+
+  <FFF.MinifiedDeployable.SelectedAreaBlocked>area blocked</FFF.MinifiedDeployable.SelectedAreaBlocked>
+
+  <!-- EN: not owned by your faction -->
+  <FFF.MinifiedDeployable.NotOwned>not owned by your faction</FFF.MinifiedDeployable.NotOwned>
+
+  <!-- EN: Set up {0} -->
+  <FFF.DeployableGun.SetUp>Set up {0}</FFF.DeployableGun.SetUp>
+
+  <!-- EN: Set it up on an adjacent cell and man it. -->
+  <FFF.DeployableGun.SetUpDesc>Set it up on an adjacent cell and man it.</FFF.DeployableGun.SetUpDesc>
+
+</LanguageData>

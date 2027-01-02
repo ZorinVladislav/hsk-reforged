@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFED_ImperialPatrol.label>Имперский патруль</VFED_ImperialPatrol.label>
+  <VFED_PropagandaDrop.label>Имперская пропаганда упала</VFED_PropagandaDrop.label>
+  <VFED_PropagandaDrop.letterText>Грузовые контейнеры разбиваются поблизости. Они, кажется, содержат имперскую пропаганду, рекламирующую, как жизнь под имперским правлением полна чудес. В листовках, похоже, упоминается новая система отчетности о дезертирах с большими наградами. Уборка займет много времени, и любой, кто чистит эти листовки, пострадает от штрафа за настроение и потеряет уверенность на своем пути.</VFED_PropagandaDrop.letterText>
+  <VFED_PropagandaDrop.letterLabel>Пропаганда падает</VFED_PropagandaDrop.letterLabel>
+  <VFED_Raid_Absolver.label>рейд в Абсолвер</VFED_Raid_Absolver.label>
+  <VFED_GiveQuest_ChasedDeserter.label>императорский дезертир</VFED_GiveQuest_ChasedDeserter.label>
+</LanguageData>

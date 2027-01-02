@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FTND_NuclearFlare.label>электромагнитный импульс</FTND_NuclearFlare.label>
+  <FTND_NuclearFlare.description>В этом районе происходит ядерный электромагнитный импульс. Электромагнитные помехи не позволят большинству электрических устройств работать.</FTND_NuclearFlare.description>
+  <FTND_NuclearFlare.letterText>Произошел ядерный электромагнитный импульс.\n\nИнтенсивное излучение отключит все электрические устройства.\n\nОн должен пройти примерно через день.</FTND_NuclearFlare.letterText>
+  <FTND_NuclearFallout.label>ядерные осадки</FTND_NuclearFallout.label>
+  <FTND_NuclearFallout.description>Шлейф радиоактивных осадков медленно оседает над всем этим регионом. Любое живое существо, не находящееся под крышей, будет медленно отравлено, а предметы, оставленные снаружи, будут разъедать.</FTND_NuclearFallout.description>
+  <FTND_NuclearFallout.letterText>Над всем этим регионом оседает шлейф радиоактивных осадков.\n\nЛюбой человек или существо, не находящиеся под крышей, будут медленно болеть токсичной пылью, осевшей из атмосферы.\n\nОн будет длиться от нескольких дней до четырех.</FTND_NuclearFallout.letterText>
+  <FTND_NuclearWinter.label>Ядерная зима</FTND_NuclearWinter.label>
+  <FTND_NuclearWinter.description>Произошел ядерный взрыв, и в атмосферу было извержено огромное количество пепла, что значительно уменьшило количество света, достигающего поверхности. Температура будет более холодной, а растения будут расти медленнее.</FTND_NuclearWinter.description>
+  <FTND_NuclearWinter.letterText>Произошел ядерный взрыв, и в атмосферу выбросило огромное количество пепла.\n\nПепел в атмосфере затмевает солнце. Температура будет падать, и растения будут страдать от недостатка солнечного света. Это может пройти через несколько недель, или это может длиться много четверных.</FTND_NuclearWinter.letterText>
+  <FTND_Flashstorm.label>электромагнитная буря</FTND_Flashstorm.label>
+  <FTND_Flashstorm.description>Локализованный шторм взрывает небольшую область с повторяющимися ударами молнии.</FTND_Flashstorm.description>
+  <FTND_Flashstorm.letterText>Уродливый локализованный флешторм поражает молнией небольшую область. Это может привести к массовым пожарам.</FTND_Flashstorm.letterText>
+</LanguageData>

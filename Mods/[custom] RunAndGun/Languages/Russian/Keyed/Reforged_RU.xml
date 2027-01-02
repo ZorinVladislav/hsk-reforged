@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <RG_Dialog_CE_Title>Настройка RunAndGun для Combat Extended</RG_Dialog_CE_Title>
+  <RG_Dialog_CE_Description>RunAndGun впервые запущен вместе с Combat Extended. При стрельбе на ходу некоторые виды оружия работают некорректно. Разрешить Combat Extended настроить список запрещённого оружия? Это заменит только ранее заданный список запретов RunAndGun.</RG_Dialog_CE_Description>
+  <RG_Dialog_CE_ConfirmButton>Разрешить</RG_Dialog_CE_ConfirmButton>
+  <RG_Dialog_CE_DisallowButton>Запретить</RG_Dialog_CE_DisallowButton>
+</LanguageData>

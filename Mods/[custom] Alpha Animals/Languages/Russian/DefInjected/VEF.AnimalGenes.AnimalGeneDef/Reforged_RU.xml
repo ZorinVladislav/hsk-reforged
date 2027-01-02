@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VRE_Packbeast.description>Это существо обладает исключительной грузоподъемностью, позволяющей ему перевозить огромные грузы на караванах.</VRE_Packbeast.description>
+  <VRE_Packbeast.label>пачканный зверь</VRE_Packbeast.label>
+  <VRE_Strongbacked.description>Это существо может нести значительное количество веса, что делает его очень полезным для транспортировки припасов на караванах.</VRE_Strongbacked.description>
+  <VRE_Strongbacked.label>сильная спина</VRE_Strongbacked.label>
+  <VRE_AverageCarryingCapacity.description>Это существо обладает обычной грузоподъемностью, подходящей для рутинных караванных путешествий.</VRE_AverageCarryingCapacity.description>
+  <VRE_AverageCarryingCapacity.label>нормальная грузоподъемность</VRE_AverageCarryingCapacity.label>
+  <VRE_Lightbacked.description>Это существо имеет ограниченную грузоподъемность, ограничивая, сколько оно может перевозить.</VRE_Lightbacked.description>
+  <VRE_Lightbacked.label>легкосплавный</VRE_Lightbacked.label>
+  <VRE_Weakbacked.description>Это существо может нести очень мало веса, что делает его плохо подходящим для перевозки припасов на караванах.</VRE_Weakbacked.description>
+  <VRE_Weakbacked.label>слабый</VRE_Weakbacked.label>
+  <VRE_LegendaryBulkCarry.description>Носитель этого гена может нести огромное количество лишнего веса, как во время перевозки, так и на караванах, едва замедляясь под бременем, которое переполнило бы других существ.</VRE_LegendaryBulkCarry.description>
+  <VRE_LegendaryBulkCarry.label>легендарный балкер</VRE_LegendaryBulkCarry.label>
+  <VRE_ExcellentBulkCarry.description>Носитель этого гена может нести значительное количество лишнего веса, что делает его отличным транспортером и караванным животным.</VRE_ExcellentBulkCarry.description>
+  <VRE_ExcellentBulkCarry.label>Отличный объемный транспорт</VRE_ExcellentBulkCarry.label>
+  <VRE_NormalBulkCarry.description>Носитель этого гена может нести разумное количество лишнего веса как во время перевозки, так и на караванах.</VRE_NormalBulkCarry.description>
+  <VRE_NormalBulkCarry.label>нормальный объемный</VRE_NormalBulkCarry.label>
+  <VRE_PoorBulkCarry.description>Носитель этого гена может нести небольшое количество лишнего веса, но легко обременяется тяжелыми нагрузками.</VRE_PoorBulkCarry.description>
+  <VRE_PoorBulkCarry.label>плохой объемный</VRE_PoorBulkCarry.label>
+  <VRE_AwfulBulkCarry.description>Носитель этого гена может нести лишь немного лишнего веса, что делает его плохим транспортером и караванным животным.</VRE_AwfulBulkCarry.description>
+  <VRE_AwfulBulkCarry.label>ужасный объемный</VRE_AwfulBulkCarry.label>
+  <VRE_AbundantBeetleEggYield.description>Этот жук производит исключительное количество яиц, быстро расширяя свою популяцию, когда ему разрешено размножаться.</VRE_AbundantBeetleEggYield.description>
+  <VRE_AbundantBeetleEggYield.label>обильное яйцо жука</VRE_AbundantBeetleEggYield.label>
+  <VRE_ProlificBeetleEggYield.description>Этот жук откладывает яйца чаще, чем обычно, производя сцепления в более короткие промежутки времени.</VRE_ProlificBeetleEggYield.description>
+  <VRE_ProlificBeetleEggYield.label>плодовитое яйцо жука</VRE_ProlificBeetleEggYield.label>
+  <VRE_AverageBeetleEggYield.description>Этот жук откладывает среднее количество яиц.</VRE_AverageBeetleEggYield.description>
+  <VRE_AverageBeetleEggYield.label>средний урожай яиц жуков</VRE_AverageBeetleEggYield.label>
+  <VRE_SparseBeetleEggYield.description>Этот жук откладывает яйца реже, чем обычно.</VRE_SparseBeetleEggYield.description>
+  <VRE_SparseBeetleEggYield.label>редкий урожай жуков</VRE_SparseBeetleEggYield.label>
+  <VRE_BarrenBeetleEggYield.description>Этот жук производит яйца редко, что делает его плохо подходящим для размножения.</VRE_BarrenBeetleEggYield.description>
+  <VRE_BarrenBeetleEggYield.label>яичница бесплодного жука</VRE_BarrenBeetleEggYield.label>
+  <VRE_Tireless.description>Носитель этого гена почти не нуждается в сне по сравнению с другими животными.</VRE_Tireless.description>
+  <VRE_Tireless.label>неустанный</VRE_Tireless.label>
+  <VRE_Sleepless.description>Носитель этого гена требует значительно меньше сна, чем другие животные.</VRE_Sleepless.description>
+  <VRE_Sleepless.label>бессонный</VRE_Sleepless.label>
+  <VRE_ReducedRestRate.description>Носитель этого гена требует меньше сна, чем большинство животных.</VRE_ReducedRestRate.description>
+  <VRE_ReducedRestRate.label>Снижение сна</VRE_ReducedRestRate.label>
+  <VRE_MildlyEfficientSleeper.description>Носитель этого гена требует несколько меньше сна, чем другие животные.</VRE_MildlyEfficientSleeper.description>
+  <VRE_MildlyEfficientSleeper.label>Эффективный сонливый</VRE_MildlyEfficientSleeper.label>
+  <VRE_NormalSleeper.description>Носитель этого гена имеет нормальную потребность во сне.</VRE_NormalSleeper.description>
+  <VRE_NormalSleeper.label>нормальный сон</VRE_NormalSleeper.label>
+</LanguageData>

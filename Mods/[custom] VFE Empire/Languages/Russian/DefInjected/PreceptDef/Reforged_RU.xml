@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_ParadePrecept.label>парад</VFEE_ParadePrecept.label>
+  <VFEE_ParadePrecept.description>Традиционный парад вознесения, чтобы отправить стелларч!</VFEE_ParadePrecept.description>
+  <VFEE_RoyalAddress.label>королевский адрес</VFEE_RoyalAddress.label>
+  <VFEE_RoyalAddress.description>Инициировать королевское обращение с трона. {ORGANIZER_labelShort} Дает королевский адрес с трона.Если все пойдет хорошо, каждый титулованный участник получит небольшую сумму чести, и {ORGANIZER_labelShort} Он будет удостоен чести за каждого титулованного участника. Если это пойдет плохо, речь нанесет социальный ущерб и {ORGANIZER_labelShort} Он потеряет честь для каждого титулованного участника. Результат зависит от {ORGANIZER_labelShort}Социальные способности. Императорская знать, проживающая в настоящее время в этом районе, присоединится к речи и будет считаться титулованными участниками.</VFEE_RoyalAddress.description>
+  <VFEE_BestowTitle.label>титул дарить</VFEE_BestowTitle.label>
+  <VFEE_BestowTitle.description>Награждает королевский титул достойной пешкой</VFEE_BestowTitle.description>
+  <VFEE_BestowHonor.label>Почетная награда</VFEE_BestowHonor.label>
+  <VFEE_BestowHonor.description>Почетные звания на достойную пешку</VFEE_BestowHonor.description>
+</LanguageData>

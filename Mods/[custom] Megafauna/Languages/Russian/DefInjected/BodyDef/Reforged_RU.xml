@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Seal.label>печать</Seal.label>
+  <CentipedeLike.label>похожий на сосульку</CentipedeLike.label>
+  <QuadrupedAnimalWithPawsTailAndFangs.label>четвероногое животное</QuadrupedAnimalWithPawsTailAndFangs.label>
+  <QuadrupedAnimalWithCarapace.label>четвероногое животное с карапацей</QuadrupedAnimalWithCarapace.label>
+  <KangarooLike.label>кенгуру-подобный</KangarooLike.label>
+  <FlyingInsect.label>летающие насекомые</FlyingInsect.label>
+  <Scorpion.label>скорпион</Scorpion.label>
+</LanguageData>

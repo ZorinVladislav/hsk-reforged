@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_Wall_A.label>Внутренняя стена</FFF_Wall_A.label>
+  <FFF_Wall_A.description>Бетонная конструкционная стена с композитным покрытием, обычно встречающаяся в подземных сооружениях. Он был построен для того, чтобы нести структуру вокруг него, и фактически неразрушим.</FFF_Wall_A.description>
+  <FFF_Wall_B.label>Внутренняя стена</FFF_Wall_B.label>
+  <FFF_Wall_B.description>Бетонная конструкционная стена с композитным покрытием, обычно встречающаяся в подземных сооружениях. Он был построен для того, чтобы нести структуру вокруг него, и фактически неразрушим.</FFF_Wall_B.description>
+  <FFF_Wall_C.label>Внутренняя стена</FFF_Wall_C.label>
+  <FFF_Wall_C.description>Бетонная конструкционная стена с композитным покрытием, обычно встречающаяся в подземных сооружениях. Он был построен для того, чтобы нести структуру вокруг него, и фактически неразрушим.</FFF_Wall_C.description>
+  <FFF_Wall_Hull.label>стенка корпуса</FFF_Wall_Hull.label>
+  <FFF_Wall_Hull.description>Сборная панель с корпусом под давлением. Такие панели были соединены по сечению, чтобы выровнять глубокие уровни объекта, запечатав грунтовые воды и избыточное давление взрыва.</FFF_Wall_Hull.description>
+  <FFF_Wall_HullHatch.label>стенка для технического обслуживания корпуса</FFF_Wall_HullHatch.label>
+  <FFF_Wall_HullHatch.description>Панель корпуса под давлением, оснащенная герметичным люком для технического обслуживания. Люк ведет в пространство канала за панелью, хотя он был давно закрыт.</FFF_Wall_HullHatch.description>
+  <FFF_RCdoor.label>дверная дверь</FFF_RCdoor.label>
+  <FFF_RCdoor.description>Дверь, которая разделяет комнаты. Люди проходят через него, не замедляясь.</FFF_RCdoor.description>
+  <FFF_WallStructure_Corner.label>скошенный угол стены</FFF_WallStructure_Corner.label>
+  <FFF_WallStructure_Corner.description>Скошенный блок, который заполняет угол, где встречаются две стены, смягчая правильный угол в чистую диагональ.</FFF_WallStructure_Corner.description>
+  <FFF_WallStructure_CurveCornerL.label>Изогнутый угол стенки (слева)</FFF_WallStructure_CurveCornerL.label>
+  <FFF_WallStructure_CurveCornerL.description>Широкий изогнутый блок, который округляется от угла стены, поворачиваясь влево.</FFF_WallStructure_CurveCornerL.description>
+  <FFF_WallStructure_CurveCornerR.label>изогнутый угол стенки (справа)</FFF_WallStructure_CurveCornerR.label>
+  <FFF_WallStructure_CurveCornerR.description>Широкий изогнутый блок, который округляется от угла стены, поворачивая направо.</FFF_WallStructure_CurveCornerR.description>
+  <FFF_WallStructure_OctaEnd.label>восьмиугольная стенка конца</FFF_WallStructure_OctaEnd.label>
+  <FFF_WallStructure_OctaEnd.description>Широкая, скошенная крышка, которая завершает конец стены восьмиугольным профилем.</FFF_WallStructure_OctaEnd.description>
+  <FFF_WallStructure_SpikeEnd.label>кончик стенки</FFF_WallStructure_SpikeEnd.label>
+  <FFF_WallStructure_SpikeEnd.description>Конусообразная крышка, которая завершает конец стены с помощью точки сужения.</FFF_WallStructure_SpikeEnd.description>
+  <FFF_WallStructure_SpikeWideEnd.label>широкий кончик стенки</FFF_WallStructure_SpikeWideEnd.label>
+  <FFF_WallStructure_SpikeWideEnd.description>Двухширокий конический колпачок, который завершает конец двойной стены с точкой сужения.</FFF_WallStructure_SpikeWideEnd.description>
+  <FFF_Bullet_CEPointDefense.label>индикатор защиты точки</FFF_Bullet_CEPointDefense.label>
+  <FFF_InterceptDebrisChunk.label>перехватывать мусор</FFF_InterceptDebrisChunk.label>
+  <FFF_Filth_MetalScrap.label>Разбросанный металлический лом</FFF_Filth_MetalScrap.label>
+  <FFF_Missile_Hellfire.label>передовая ракета общего назначения</FFF_Missile_Hellfire.label>
+  <FFF_Missile_Hellfire.description>Компактная многоцелевая ракета с отличной точностью и полезной нагрузкой.\n\nПоставляется с тандемной боеголовкой и автоматическим искателем изображений.</FFF_Missile_Hellfire.description>
+  <FFF_Incoming_Hellfire.label>Передовая легкая ракета (вход)</FFF_Incoming_Hellfire.label>
+  <FFF_Launch_Hellfire.label>Передовая легкая ракета (запуск)</FFF_Launch_Hellfire.label>
+  <FFF_Missile_LightLoiter.label>легкий боеприпас</FFF_Missile_LightLoiter.label>
+  <FFF_Missile_LightLoiter.description>Запускной боеприпас с откидными крыльями и искателем распознавания изображений. Его можно обстреливать из легкой ракетной установки: он поднимается прямо вверх, спускается вниз над выбранным местом и ищет врагов поблизости. Если он не видит, он ненадолго слоняется, а затем падает на выбранное место, когда его время заканчивается.</FFF_Missile_LightLoiter.description>
+  <FFF_Incoming_LightLoiter.label>легкий боеприпас (входящий)</FFF_Incoming_LightLoiter.label>
+  <FFF_Launch_LightLoiter.label>легкий боеприпас (запуск)</FFF_Launch_LightLoiter.label>
+  <FFF_Projectile_LightLoiter.label>легкий боеприпас</FFF_Projectile_LightLoiter.label>
+  <FFF_Apparel_StingerLauncher.label>легкий ракетный пусковой</FFF_Apparel_StingerLauncher.label>
+  <FFF_Apparel_StingerLauncher.description>Плечевая пусковая установка для легких противовоздушных ракет с простой антенной «друг или противник». У него две ракеты.\n\nВ то время как на этой карте работает дружественный поисковый радар, вражеские стручки обнаруживаются до того, как они приземляются и могут быть сбиты. Без радара он может запускать ракеты только в их окончательном погружении. Также он может быть обстрелян по целям на земле.</FFF_Apparel_StingerLauncher.description>
+  <FFF_Projectile_Stinger.label>Легкая противовоздушная ракета</FFF_Projectile_Stinger.label>
+  <FFF_Missile_Stinger.label>Легкая противовоздушная ракета</FFF_Missile_Stinger.label>
+  <FFF_Missile_Stinger.description>Тонкие тепловые противовоздушные ракеты, которые может нести один человек, и стрелять. Он имеет небольшую дальность и небольшую боеголовку и борется с быстрыми целями.</FFF_Missile_Stinger.description>
+  <FFF_Incoming_Stinger.label>Легкая противовоздушная ракета (входящая)</FFF_Incoming_Stinger.label>
+  <FFF_Launch_Stinger.label>Легкая противовоздушная ракета (запуск)</FFF_Launch_Stinger.label>
+  <FFF_MinifiedTurret.label>Минифицированное здание</FFF_MinifiedTurret.label>
+  <FFF_MechCapsule_Small.label>деактивированный мех (маленький)</FFF_MechCapsule_Small.label>
+  <FFF_MechCapsule_Small.description>Деактивированный механоид в режиме спячки. Механик может попытаться взять его под контроль и активировать.</FFF_MechCapsule_Small.description>
+  <FFF_MechCapsule_Medium.label>деактивированный мех (средний)</FFF_MechCapsule_Medium.label>
+  <FFF_MechCapsule_Medium.description>Деактивированный механоид в режиме спячки. Механик может попытаться взять его под контроль и активировать.</FFF_MechCapsule_Medium.description>
+  <FFF_MechCapsule_Large.label>деактивированный мех (большой)</FFF_MechCapsule_Large.label>
+  <FFF_MechCapsule_Large.description>Деактивированный механоид в режиме спячки. Механик может попытаться взять его под контроль и активировать.</FFF_MechCapsule_Large.description>
+  <FFF_MechCapsule_Huge.label>Деактивированный мех (огромный)</FFF_MechCapsule_Huge.label>
+  <FFF_MechCapsule_Huge.description>Деактивированный механоид в режиме спячки. Механик может попытаться взять его под контроль и активировать.</FFF_MechCapsule_Huge.description>
+  <FFF_MechCapsule_Colossal.label>Деактивированный мех (колоссальный)</FFF_MechCapsule_Colossal.label>
+  <FFF_MechCapsule_Colossal.description>Деактивированный механоид в режиме спячки. Механик может попытаться взять его под контроль и активировать.</FFF_MechCapsule_Colossal.description>
+  <FFF_ExportTool_PawnGroup.label>Инструмент группы пешек</FFF_ExportTool_PawnGroup.label>
+  <FFF_ExportTool_RandomStructure.label>Инструмент случайной структуры</FFF_ExportTool_RandomStructure.label>
+  <FFF_ExportTool_LinkAccessKeyWanter.label>Инструментарий Access Link</FFF_ExportTool_LinkAccessKeyWanter.label>
+  <FFF_ExportTool_ManTurret.label>Инструмент для башен</FFF_ExportTool_ManTurret.label>
+  <FFF_WorldFlightLeaving.label>Flier (уход)</FFF_WorldFlightLeaving.label>
+  <FFF_WorldFlightIncoming.label>Flier (входящий)</FFF_WorldFlightIncoming.label>
+  <FFF_WorldFlightActive.label>летчик</FFF_WorldFlightActive.label>
+  <FFF_FlareShell.label>дымовой завесы</FFF_FlareShell.label>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_Interceptor.label>Ракета-перехватчик</FFF_Interceptor.label>
+  <FFF_Interceptor.description>Перехватчик «земля-воздух», направляющийся к прогнозируемой точке встречи.</FFF_Interceptor.description>
+  <FFF_BlockadeInterceptor.label>перехватчик блокады</FFF_BlockadeInterceptor.label>
+  <FFF_BlockadeInterceptor.description>Перехватчик «земля-воздух» стрелял по кораблю, пролетавшему через закрытое воздушное пространство.</FFF_BlockadeInterceptor.description>
+  <FFF_DropPodTrack.label>входящие капли</FFF_DropPodTrack.label>
+  <FFF_DropPodTrack.description>Враждебные капельницы, отслеживаемые мировым радаром, на пути внутрь.</FFF_DropPodTrack.description>
+  <FFF_Aerocraft.label>самолет</FFF_Aerocraft.label>
+  <FFF_Aerocraft.description>Самолет в полете.</FFF_Aerocraft.description>
+  <FFF_TransferShip.label>трансферный корабль</FFF_TransferShip.label>
+  <FFF_TransferShip.description>Часть земли, унесенная структурной сетью, теперь является собственным кораблем.</FFF_TransferShip.description>
+</LanguageData>

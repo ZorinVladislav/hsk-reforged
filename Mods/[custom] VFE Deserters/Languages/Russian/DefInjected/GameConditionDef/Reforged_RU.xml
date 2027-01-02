@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFED_MissileRain.label>Ракетный дождь</VFED_MissileRain.label>
+  <VFED_MissileRain.description>Происходит забастовка с применением аэродрона. Укройся!</VFED_MissileRain.description>
+  <VFED_DivineInferno.label>Божественный ад</VFED_DivineInferno.label>
+  <VFED_DivineInferno.description>Империя инициировала протокол Божественного Ада на вашей колонии и перемещает все необходимые спутники луча слайсера в положение. Когда они встретятся над вашей колонией, они остекят ее многочисленными огненными столбами. Этого можно избежать, уменьшив видимость до уровня скрытой видимости.</VFED_DivineInferno.description>
+</LanguageData>

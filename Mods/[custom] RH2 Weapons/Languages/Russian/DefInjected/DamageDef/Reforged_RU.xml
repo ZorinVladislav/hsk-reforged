@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <RNBullet_Charge.label>заряд</RNBullet_Charge.label>
+  <RNBullet_Charge.deathMessage>{0} погибает от огнестрельного ранения.</RNBullet_Charge.deathMessage>
+  <RN2Bomb.label>бомба</RN2Bomb.label>
+  <RN2Bomb.deathMessage>{0} Он погиб при взрыве.</RN2Bomb.deathMessage>
+  <RN2FragBomb.label>бомба</RN2FragBomb.label>
+  <RN2FragBomb.deathMessage>{0} Он погиб при взрыве.</RN2FragBomb.deathMessage>
+</LanguageData>

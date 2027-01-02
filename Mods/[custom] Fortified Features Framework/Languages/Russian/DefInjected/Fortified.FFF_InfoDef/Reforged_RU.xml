@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_Info_DronePlatform.label>платформа для дронов</FFF_Info_DronePlatform.label>
+  <FFF_Info_DronePlatform.description>Хранит материал и тратит его на развертывание дронов.\n\nУдаление дрона возвращает его на платформу и возвращает материал, который он стоил. Развернутые дроны подчиняются разрешенной зоне, установленной на платформе, и каждый беспилотник, управляемый платформой, отключается, если платформа будет уничтожена. Платформы, поддерживающие несколько типов блоков, позволяют выбирать, какой из них развертывать, и могут быть настроены на автоматическое развертывание и отзыв на фиксированном интервале.</FFF_Info_DronePlatform.description>
+  <FFF_Info_Drone.label>дрон</FFF_Info_Drone.label>
+  <FFF_Info_Drone.description>Удалённо управляемый блок, привязанный к своей платформе развертывания.\n\nОн может быть разработан только в то время, когда платформа работает и находится под вашим контролем, или для носимой платформы, в то время как пользователь составлен на той же карте. Он работает на внутренней батарее и автоматически возвращается на платформу, когда заряд работает низко; используйте команду возврата, чтобы быстро отозвать его и восстановить материал, который он стоит. Дроны, развернутые вами, сбрасывают свое оборудование при уничтожении.</FFF_Info_Drone.description>
+  <FFF_Info_DronePack.label>пачка дронов</FFF_Info_DronePack.label>
+  <FFF_Info_DronePack.description>Носимая пусковая установка. Носитель может заставить его выпустить беспилотники; пользователи, контролируемые NPC, используют его самостоятельно, когда на карте присутствуют враги.</FFF_Info_DronePack.description>
+  <FFF_Info_ExplosiveOnMelee.label>контактная детонация</FFF_Info_ExplosiveOnMelee.label>
+  <FFF_Info_ExplosiveOnMelee.description>Когда это подразделение совершает нападение ближнего боя, оно взрывает каждую взрывчатку, которую оно несет или держит, уничтожая себя в процессе. Враждебные единицы этого типа могут нереститься с перевозящими взрывчатку.</FFF_Info_ExplosiveOnMelee.description>
+  <FFF_Info_Recycleable.label>полевая переработка</FFF_Info_Recycleable.label>
+  <FFF_Info_Recycleable.description>После того, как это устройство сбито или уничтожено, его можно демонтировать там, где оно лежит. Отметьте его для переработки или закажите колониста напрямую, и они разберут его на месте, сбросив любое снаряжение, которое он перевозил, и оставив часть материалов, из которых он был построен. Разрушения дают меньше, чем сбитые единицы.</FFF_Info_Recycleable.description>
+  <FFF_Info_HumanlikeMech.label>человекоподобный механоид</FFF_Info_HumanlikeMech.label>
+  <FFF_Info_HumanlikeMech.description>Механоид, построенный на эргономичной человекоподобной раме. Он может носить одежду и пользоваться ее эффектами, при этом все еще считается механоидом для управления, ремонта и пропускной способности.</FFF_Info_HumanlikeMech.description>
+  <FFF_Info_MechWeaponUsable.label>системы вооружения</FFF_Info_MechWeaponUsable.label>
+  <FFF_Info_MechWeaponUsable.description>Этот механоид может подобрать и применить оружие. Оружие, которое он принимает, ограничено фильтрами его модели — тегами оружия, техническим уровнем, классом оружия или явным белым списком — или требованием собственного размера тела оружия. Полный список показан под записью систем оружия механоида.</FFF_Info_MechWeaponUsable.description>
+  <FFF_Info_TurretMannable.label>башенная операция</FFF_Info_TurretMannable.label>
+  <FFF_Info_TurretMannable.description>Этот механоид может управлять башенками и другими местами с экипажем, как колонист; может ли данное место быть управляемым, определяется его системами оружия.</FFF_Info_TurretMannable.description>
+  <FFF_Info_MechMothball.label>спячка</FFF_Info_MechMothball.label>
+  <FFF_Info_MechMothball.description>Механоиды колоний этой модели могут быть введены в спячку. Мех становится дремлющей структурой, которая больше не использует полосу пропускания и может быть позже повторно активирована механиком с достаточной свободной полосой пропускания. Он не может впадать в спячку, когда его стягивают или сбивают.</FFF_Info_MechMothball.description>
+  <FFF_Info_DeactivatedMech.label>дезактивированный механоид</FFF_Info_DeactivatedMech.label>
+  <FFF_Info_DeactivatedMech.description>Деактивированный механоид в хранилище. Механик с достаточной свободной пропускной способностью может взять под свой контроль непосредственно; враждебные или непринадлежащие единицы могут быть взломаны колонистом с включенной исследовательской работой. Неудачный взлом разбудил меха враждебным. Его также можно сломать.</FFF_Info_DeactivatedMech.description>
+  <FFF_Info_MechCapsule.label>гибернабельный механоид</FFF_Info_MechCapsule.label>
+  <FFF_Info_MechCapsule.description>Механоид во временной спячке. Спящие мехи не используют контрольную полосу пропускания и могут быть перезапущены механиком с достаточной полосой пропускания; если он принадлежит кому-то другому, он может быть взломан колонистом. Мотоболизированные мехи, найденные в дикой природе, иногда все еще держат свое оружие.</FFF_Info_MechCapsule.description>
+  <FFF_Info_OverseerMech.label>подразделение надзора</FFF_Info_OverseerMech.label>
+  <FFF_Info_OverseerMech.description>Механоид, который самостоятельно управляет другими механоидами, имеет собственную полосу пропускания и контрольные группы и не нуждается в механике. Механоиды, находящиеся под его контролем, подчиняются ему, как механику, и следуют за ним в поле. Он может перезапустить законсервированные механоиды и отремонтировать мехов, которые он контролирует.</FFF_Info_OverseerMech.description>
+  <FFF_Info_OverseerBuilding.label>ядро наблюдателя</FFF_Info_OverseerBuilding.label>
+  <FFF_Info_OverseerBuilding.description>Стационарная командная структура со своей собственной пропускной способностью и группами управления. Механоиды, назначенные ему, подчиняются ему, как если бы они были механиком в пределах его командного диапазона. Связанные объекты расширяют свои возможности.</FFF_Info_OverseerBuilding.description>
+  <FFF_Info_DeadManSwitch.label>Переключатель мертвеца</FFF_Info_DeadManSwitch.label>
+  <FFF_Info_DeadManSwitch.description>Этот механоид несет отказоустойчивую защиту, которая прекращает его, если он когда-либо отрезан от своего надзирателя. Установки, которые потеряны или скитаются, все еще могут найти дорогу домой, но иногда переключатель не сбрасывает.</FFF_Info_DeadManSwitch.description>
+  <FFF_Info_ArtificialOrganism.label>Искусственная жизнь</FFF_Info_ArtificialOrganism.label>
+  <FFF_Info_ArtificialOrganism.description>Биоинженерная искусственная живая конструкция. Его раны со временем восстанавливаются сами по себе, и когда его энергия снижается, он может есть, чтобы зарядиться, а не нуждаться в зарядном устройстве.</FFF_Info_ArtificialOrganism.description>
+  <FFF_Info_MechHeal.label>саморемонт</FFF_Info_MechHeal.label>
+  <FFF_Info_MechHeal.description>В то время как это состояние присутствует, механоид медленно восстанавливает свои собственные повреждения с течением времени без механика.</FFF_Info_MechHeal.description>
+  <FFF_Info_ProtectiveShield.label>керамическая покрытие</FFF_Info_ProtectiveShield.label>
+  <FFF_Info_ProtectiveShield.description>Броня с собственными точками поражения. Входящие повреждения поглощаются броневыми пластинами до тех пор, пока их долговечность не исчерпается, после чего они ломаются и должны быть заменены. Более крупные мехи могут нести больше пластин.</FFF_Info_ProtectiveShield.description>
+  <FFF_Info_MechModification.label>модификация меха</FFF_Info_MechModification.label>
+  <FFF_Info_MechModification.description>Данный элемент является модулем модификации для механоидов. Откройте окно модификации меха, выберите слот для тела и очередь установки; затем колонист подходит к нему. Каждый слот содержит один модуль, а некоторые модули могут быть сложены или объединены до предела. Модули могут быть удалены позже.</FFF_Info_MechModification.description>
+  <FFF_Info_CommandRelay.label>командный реле</FFF_Info_CommandRelay.label>
+  <FFF_Info_CommandRelay.description>Командный отряд. Он полностью игнорирует диапазон управления своего механика, а другие механоиды рядом с ним также рассматриваются как в пределах диапазона. В экспедициях вдали от механика радиус реле уменьшается с расстоянием на карте мира, до минимума, когда он слишком далеко. Пока он составлен, он показывает его текущее покрытие на карте.</FFF_Info_CommandRelay.description>
+  <FFF_Info_SubRelay.label>контрольная реле</FFF_Info_SubRelay.label>
+  <FFF_Info_SubRelay.description>Расширяет диапазон управления механоидами вокруг него и не ограничивается одним механиком. Как здание, оно должно быть приведено в действие, в рабочем состоянии и принадлежать вашей колонии; как одеяние оно должно носиться одной из ваших пешек. Некоторые реле охватывают всю карту. Область покрытия показана, когда выбрана чертежная меха.</FFF_Info_SubRelay.description>
+  <FFF_Info_MechanitorRange.label>ослабление сигнала</FFF_Info_MechanitorRange.label>
+  <FFF_Info_MechanitorRange.description>Пока этот механоидальный механизм был разработан, его производительность зависит от того, насколько он далек от своего механика. Близко от него страдает мало; чем дальше, тем тяжелее пенальти, достигая худшего, когда механик находится на другой карте. Штраф проясняется, как только мех не обернут.</FFF_Info_MechanitorRange.description>
+  <FFF_Info_WeaponImprint.label>Отпечаток оружия</FFF_Info_WeaponImprint.label>
+  <FFF_Info_WeaponImprint.description>Первое оружие, которое этот механоид оснащает, запечатлено в его адаптивных системах. Чем дольше он продолжает использовать этот тип оружия, тем выше растет его уровень отпечатков, предоставляя все больше бонусов; переход на другой тип оружия отбрасывает отпечаток.</FFF_Info_WeaponImprint.description>
+  <FFF_Info_MechApparel.label>поддержка одежды</FFF_Info_MechApparel.label>
+  <FFF_Info_MechApparel.description>Этот механоид может носить одежду. Некоторые слои одежды блокируются его рамой и не могут быть оборудованы.</FFF_Info_MechApparel.description>
+  <FFF_Info_ClusterBomb.label>кассетный боеприпас</FFF_Info_ClusterBomb.label>
+  <FFF_Info_ClusterBomb.description>На полпути через свой полет этот снаряд разламывается и выпускает распространение суббоеприпасов, которые опускаются вокруг цели, а не поражают одну ячейку. В зависимости от боеприпаса он может также взорваться в момент его расщепления. Он не будет разделен, пока не будет безопасно удален от стрелка.</FFF_Info_ClusterBomb.description>
+  <FFF_Info_ConeExplosive.label>направленный взрыв</FFF_Info_ConeExplosive.label>
+  <FFF_Info_ConeExplosive.description>При ударе этот снаряд взрывается в конусе, указывающем вдоль его направления движения, а не полный круг. Все, что находится в дуге перед точкой удара, попадает в нее; вещи позади или рядом с ней избавляются.</FFF_Info_ConeExplosive.description>
+  <FFF_Info_AmmoSwitch.label>переключение боеприпасов</FFF_Info_AmmoSwitch.label>
+  <FFF_Info_AmmoSwitch.description>Это оружие может переключаться между несколькими предустановками боеприпасов. Используйте гизмо, чтобы поставить в очередь выключатель; владелец идет, чтобы изменить боеприпасы, и после этого применяется короткое охлаждение. Каждый предустановленный снаряд может изменять дальность и точность.</FFF_Info_AmmoSwitch.description>
+  <FFF_Info_DamageBlocker.label>пороговая защита</FFF_Info_DamageBlocker.label>
+  <FFF_Info_DamageBlocker.description>Входящие удары сравниваются с порогом повреждения. В зависимости от конфигурации, удары выше или ниже порога могут быть полностью заблокированы, зажаты или пропущены, и каждый блок может потреблять заряд защиты. Заряды могут пополняться материалами или перезаряжаться с течением времени.</FFF_Info_DamageBlocker.description>
+  <FFF_Info_EnvironmentalBill.label>Экологическая потребность</FFF_Info_EnvironmentalBill.label>
+  <FFF_Info_EnvironmentalBill.description>Этот рецепт может быть использован только тогда, когда комната рабочего стола отвечает определенным условиям окружающей среды, таким как чистота, уровень освещенности, температура, давление или гравитация. Законопроекты приостанавливаются, пока условия не выполняются. Некоторые связанные объекты могут отказаться от этих требований.</FFF_Info_EnvironmentalBill.description>
+  <FFF_Info_HeavyEquippable.label>тяжелое оборудование</FFF_Info_HeavyEquippable.label>
+  <FFF_Info_HeavyEquippable.description>Только пешки, которые соответствуют требованиям размера тела или принадлежат к перечисленным расам, носят указанную одежду или несут перечисленные имплантаты или гены, могут оборудовать это. Другие не могут использовать его в качестве оружия.</FFF_Info_HeavyEquippable.description>
+  <FFF_Info_MultiTurret.label>несколько башен</FFF_Info_MultiTurret.label>
+  <FFF_Info_MultiTurret.description>Этот блок устанавливает одну или несколько подбашен, которые приобретают и стреляют по целям независимо от его основного оружия. Каждая башня может быть поставлена в принудительную цель, переключаться между автоматическим и ручным огнем и может принимать собственное оружие или боеприпасы.</FFF_Info_MultiTurret.description>
+  <FFF_Info_InternalBattery.label>Внутренняя батарея</FFF_Info_InternalBattery.label>
+  <FFF_Info_InternalBattery.description>Это здание имеет собственную батарею. При подключении к электрической сети он заряжает батарею; если сеть теряет мощность, она продолжает работать на батарее, пока она не разрядится. Отключение здания ставит его в режим ожидания, где он перестает работать, но заряжается быстрее.</FFF_Info_InternalBattery.description>
+  <FFF_Info_Deployable.label>развертываемый</FFF_Info_Deployable.label>
+  <FFF_Info_Deployable.description>Этот предмет может быть доставлен пешкой и развернут на месте в качестве здания. Пешку с его помощью можно заказать, чтобы разместить ее прямо на открытой местности.</FFF_Info_Deployable.description>
+  <FFF_Info_BiochemicalProtection.label>биохимическая защита</FFF_Info_BiochemicalProtection.label>
+  <FFF_Info_BiochemicalProtection.description>Во время ношения эта одежда предотвращает владельца от заражения болезнями и инфекциями из окружающей среды или от ран.</FFF_Info_BiochemicalProtection.description>
+  <FFF_Info_Camouflage.label>маскировка</FFF_Info_Camouflage.label>
+  <FFF_Info_Camouflage.description>Может переключать камуфляж, который делает его невидимым для врагов. Враги, которые подбираются достаточно близко или стреляют, когда замаскированы, имеют шанс раскрыть его; как только он обнаруживает камуфляж падает и нуждается во времени, чтобы сбросить его, прежде чем он может быть использован снова.</FFF_Info_Camouflage.description>
+  <FFF_Info_PerimeterScanner.label>сканер периметра</FFF_Info_PerimeterScanner.label>
+  <FFF_Info_PerimeterScanner.description>Наблюдает за областью вокруг него для невидимых или замаскированных существ и предупреждает, когда человек обнаружен.</FFF_Info_PerimeterScanner.description>
+  <FFF_Info_ShieldingDevice.label>экранирующее устройство</FFF_Info_ShieldingDevice.label>
+  <FFF_Info_ShieldingDevice.description>При работе на энергии, это устройство перехватывает определенные события, такие как рейды, прежде чем они достигают колонии. Его сила растет с количеством колонистов на карте. Каждый перехват приводит устройство в длительное охлаждение, во время которого оно не обеспечивает защиту, хотя ему все еще нужна мощность для охлаждения.</FFF_Info_ShieldingDevice.description>
+  <FFF_Info_SignalTower.label>сигнальная передача</FFF_Info_SignalTower.label>
+  <FFF_Info_SignalTower.description>При включении это устройство может вызвать торговое судно для посещения через кнопку команды. Он должен остыть между использованиями.</FFF_Info_SignalTower.description>
+  <FFF_Info_AlertScanner.label>Сканирующая сигнализация</FFF_Info_AlertScanner.label>
+  <FFF_Info_AlertScanner.description>Повышает тревогу, когда в поле зрения находится враждебная цель, заставляя другие устройства, слушающие этот сигнал, реагировать. Каждое обнаружение повышает уровень безопасности карты; отключите или уничтожьте сканер, чтобы избежать его запуска.</FFF_Info_AlertScanner.description>
+  <FFF_Info_AlertEffector.label>сигнализация</FFF_Info_AlertEffector.label>
+  <FFF_Info_AlertEffector.description>Реагирует, когда срабатывает сигнализация на карте, включая, но не ограничиваясь этим, освобождение защитников, активацию устройств или иное реагирование на злоумышленников. Некоторые ответы горят только один раз.</FFF_Info_AlertEffector.description>
+  <FFF_Info_SignalAreaTrigger.label>вызвать тревогу</FFF_Info_SignalAreaTrigger.label>
+  <FFF_Info_SignalAreaTrigger.description>Отправляет сигнал, когда его состояние выполнено, заставляя другие устройства прослушивать этот сигнал, чтобы реагировать. Каждое обнаружение повышает уровень безопасности карты.</FFF_Info_SignalAreaTrigger.description>
+  <FFF_Info_SignalRemote.label>пульт дистанционной</FFF_Info_SignalRemote.label>
+  <FFF_Info_SignalRemote.description>Переносит одну или несколько кнопок, каждая из которых способна транслировать сигнал, на который реагируют подключенные устройства.</FFF_Info_SignalRemote.description>
+  <FFF_Info_AccessKeyActivatable.label>Заблокировать ключ доступа</FFF_Info_AccessKeyActivatable.label>
+  <FFF_Info_AccessKeyActivatable.description>Запечатано до тех пор, пока колонист не использует на нем необходимый ключ доступа. Активация может разблокировать соответствующие защитные двери или освободить содержимое, хранящееся внутри.</FFF_Info_AccessKeyActivatable.description>
+  <FFF_Info_AccessKeyDoor.label>дверь охраны</FFF_Info_AccessKeyDoor.label>
+  <FFF_Info_AccessKeyDoor.description>Эта дверь остается заблокированной, будучи подключенной к замку ключа доступа. Как только замок активируется, дверь открывается и становится пригодной для использования колонистом, который открыл ее и их фракцию.</FFF_Info_AccessKeyDoor.description>
+  <FFF_Info_BuildingMover.label>мобильная структура</FFF_Info_BuildingMover.label>
+  <FFF_Info_BuildingMover.description>Эта структура может двигаться вдоль своей оси, вращаться на месте или шатл туда и обратно на трассе, вызванной командой, сигналом или близостью. В зависимости от его строения он может сокрушать препятствия на своем пути и минировать руду.</FFF_Info_BuildingMover.description>
+  <FFF_Info_ContinuousDamager.label>одноразовый термитный резак</FFF_Info_ContinuousDamager.label>
+  <FFF_Info_ContinuousDamager.description>После активации это устройство наносит непрерывный тепловой ущерб всему, что находится перед ним, в течение установленного времени. Эффективно для прорезания стен и укреплений.</FFF_Info_ContinuousDamager.description>
+  <FFF_Info_SelfDestruct.label>последовательность самоуничтожения</FFF_Info_SelfDestruct.label>
+  <FFF_Info_SelfDestruct.description>При получении сигнала триггера этот объект взрывается при большом взрыве после короткой задержки.</FFF_Info_SelfDestruct.description>
+  <FFF_Info_Substation.label>центр электроснабжения</FFF_Info_Substation.label>
+  <FFF_Info_Substation.description>Поставляет электроэнергию в локальную сеть и может быть отключена путем взлома. Концентратор, удерживаемый враждебной фракцией, автоматически отключается после того, как подразделения на этой карте будут побеждены. Пешки без достаточного интеллектуального мастерства рискуют получить электрический ток при эксплуатации.</FFF_Info_Substation.description>
+  <FFF_Info_TurretCapacity.label>место для экипажа</FFF_Info_TurretCapacity.label>
+  <FFF_Info_TurretCapacity.description>Укрепленная башня, в которую взбирается пешка. Оккупант управляет оружием изнутри и защищен конструкцией; башня ничего не делает без экипажа.</FFF_Info_TurretCapacity.description>
+  <FFF_Info_AutoWorkTable.label>автоматизированный рабочий стол</FFF_Info_AutoWorkTable.label>
+  <FFF_Info_AutoWorkTable.description>Производственная машина, которая выполняет свой рабочий процесс полуавтоматически. Колонисту с необходимыми навыками нужно выполнить только одно действие на каждом этапе; скамейка затем работает без присмотра, потребляя энергию. Некоторые скамейки выбрасывают готовый продукт автоматически, другим нужен колонист, чтобы собрать его.</FFF_Info_AutoWorkTable.description>
+  <FFF_Info_QualityChance.label>оптимизация качества</FFF_Info_QualityChance.label>
+  <FFF_Info_QualityChance.description>Автоматизированные рабочие места, связанные с этим зданием, имеют фиксированный шанс на производство высококачественной продукции, независимо от квалификации рабочего.</FFF_Info_QualityChance.description>
+  <FFF_Info_EnvironmentExemption.label>экологическое исключение</FFF_Info_EnvironmentExemption.label>
+  <FFF_Info_EnvironmentExemption.description>При подключении к рабочей скамье это средство отменяет или ослабляет экологические требования рецептов этой скамейки - чистота, свет, температура, давление или гравитация. Слабость от нескольких связанных объектов складывается.</FFF_Info_EnvironmentExemption.description>
+  <FFF_Info_FueledSpawner.label>подпитываемое производство</FFF_Info_FueledSpawner.label>
+  <FFF_Info_FueledSpawner.description>Потребляет топливо для производства изделий периодически. Производство прекращается, когда топливо заканчивается или когда слишком много продуктов накапливается поблизости.</FFF_Info_FueledSpawner.description>
+  <FFF_Info_LogisticTerminal.label>Логистический терминал</FFF_Info_LogisticTerminal.label>
+  <FFF_Info_LogisticTerminal.description>Взаимодействуйте с терминалом, чтобы запросить доставку. После задержки прибывает грузовая тележка с частью запаса терминала; запас ограничен, и терминал закрывается после его исчерпания.</FFF_Info_LogisticTerminal.description>
+  <FFF_Info_ListedContainer.label>складированный контейнер</FFF_Info_ListedContainer.label>
+  <FFF_Info_ListedContainer.description>Контейнер, в котором хранятся запасы. Осмотрите его, чтобы увидеть содержимое, а затем взаимодействовать с ним, чтобы разгрузить их.</FFF_Info_ListedContainer.description>
+  <FFF_Info_Lootbox.label>запечатанный тайник</FFF_Info_Lootbox.label>
+  <FFF_Info_Lootbox.description>Запечатанный контейнер. Открытие дает случайный выбор товаров — или иногда ничего.</FFF_Info_Lootbox.description>
+  <FFF_Info_TrampleBuildings.label>попирать</FFF_Info_TrampleBuildings.label>
+  <FFF_Info_TrampleBuildings.description>Этот агрегат достаточно тяжелый, чтобы раздавить конструкции на своем пути. Здания, находящиеся в пределах его зоны действия, которые не принадлежат его фракции, получают повреждения при прохождении через них.</FFF_Info_TrampleBuildings.description>
+  <FFF_Info_MeleeSweep.label>массовый удар</FFF_Info_MeleeSweep.label>
+  <FFF_Info_MeleeSweep.description>Атаки Мели ударили по всему в конусе перед нападающим, а не по одной цели.</FFF_Info_MeleeSweep.description>
+  <FFF_Info_BulletproofPlate.label>броневые пластины</FFF_Info_BulletproofPlate.label>
+  <FFF_Info_BulletproofPlate.description>Приспособлены сменные броневые пластины, которые добавляют защиту к частям тела, которые они покрывают. Пластины теряют долговечность при ударе и перестают защищать после износа; пополняют их соответствующим материалом пластины. Высокое качество одежды получает больше от своих тарелок.</FFF_Info_BulletproofPlate.description>
+  <FFF_Info_ActiveProtectionSystem.label>Активная защита</FFF_Info_ActiveProtectionSystem.label>
+  <FFF_Info_ActiveProtectionSystem.description>Развертывание поля перехвата вокруг пользователя в течение ограниченного времени. Входящие в поле снаряды имеют шанс быть сбитыми до приземления; лишь немногие могут быть перехвачены сразу.</FFF_Info_ActiveProtectionSystem.description>
+  <FFF_Info_AntiBlasterSmoke.label>неясный дым</FFF_Info_AntiBlasterSmoke.label>
+  <FFF_Info_AntiBlasterSmoke.description>Заполняет свою область дымом, который имеет шанс остановить определенные снаряды, проходящие через него, пока он длится.</FFF_Info_AntiBlasterSmoke.description>
+  <FFF_Info_CausePanic.label>Устрашающее присутствие</FFF_Info_CausePanic.label>
+  <FFF_Info_CausePanic.description>Его присутствие расстраивает близлежащие пешки. Часто люди, находящиеся в пределах досягаемости, могут ворваться в психическое состояние — наиболее уязвимыми являются более мелкие пешки и пешки, которые уже близки к разрыву. Эффект исчезает, пока он ошеломлен.</FFF_Info_CausePanic.description>
+  <FFF_Info_Floating.label>парящий</FFF_Info_Floating.label>
+  <FFF_Info_Floating.description>Этот блок парит над землей. Он игнорирует местность, которая замедляет ходунка и может пересекать глубокую воду.</FFF_Info_Floating.description>
+  <FFF_Info_AirSupportSummoner.label>воздушная поддержка</FFF_Info_AirSupportSummoner.label>
+  <FFF_Info_AirSupportSummoner.description>Звонки в авиаудар или полет с базы союзников. Выберите цель на карте, и поддержка придет после короткой задержки; точный эффект зависит от типа поддержки, на который настроен этот элемент.</FFF_Info_AirSupportSummoner.description>
+  <FFF_Info_WeaponReloadable.label>перезаряжаемое оружие</FFF_Info_WeaponReloadable.label>
+  <FFF_Info_WeaponReloadable.description>Это оружие несет ограниченное количество зарядов и должно быть перезагружено соответствующим боеприпасом после их использования.</FFF_Info_WeaponReloadable.description>
+  <FFF_Info_Paintable.label>лакокрасочный</FFF_Info_Paintable.label>
+  <FFF_Info_Paintable.description>Можно перекрасить. Выберите цвет или камуфляж из команды краски; некоторые модели по умолчанию для цветов их фракции.</FFF_Info_Paintable.description>
+</LanguageData>

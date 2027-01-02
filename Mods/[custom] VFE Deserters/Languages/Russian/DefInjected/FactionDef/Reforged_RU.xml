@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFED_NewSafehaven.label>Новый Safehaven</VFED_NewSafehaven.label>
+  <VFED_NewSafehaven.description>Клетка дезертира, лежащая низко.</VFED_NewSafehaven.description>
+  <VFED_NewSafehaven.pawnSingular>дезертир</VFED_NewSafehaven.pawnSingular>
+  <VFED_NewSafehaven.pawnsPlural>дезертир</VFED_NewSafehaven.pawnsPlural>
+</LanguageData>

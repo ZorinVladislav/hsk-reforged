@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Infusion_RemoveInfusions.label>удалять инфузии</Infusion_RemoveInfusions.label>
+  <Infusion_RemoveInfusions.verb>удалять</Infusion_RemoveInfusions.verb>
+  <Infusion_RemoveInfusions.gerund>удаление инфузий</Infusion_RemoveInfusions.gerund>
+  <Infusion_ApplyInfuser.label>применять инфузорию</Infusion_ApplyInfuser.label>
+  <Infusion_ApplyInfuser.verb>применять</Infusion_ApplyInfuser.verb>
+  <Infusion_ApplyInfuser.gerund>нанесение инфузории</Infusion_ApplyInfuser.gerund>
+  <Infusion_ExtractInfusion.label>инфузия экстракта</Infusion_ExtractInfusion.label>
+  <Infusion_ExtractInfusion.verb>экстракт</Infusion_ExtractInfusion.verb>
+  <Infusion_ExtractInfusion.gerund>экстрагирование инфузии</Infusion_ExtractInfusion.gerund>
+</LanguageData>

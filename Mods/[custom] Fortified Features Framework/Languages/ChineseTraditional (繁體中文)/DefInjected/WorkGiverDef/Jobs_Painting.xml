@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: paint building -->
+  <FFF_PaintBuildingWorkGiver.label>塗裝建築</FFF_PaintBuildingWorkGiver.label>
+  <!-- EN: painting -->
+  <FFF_PaintBuildingWorkGiver.gerund>塗裝中</FFF_PaintBuildingWorkGiver.gerund>
+  <!-- EN: paint -->
+  <FFF_PaintBuildingWorkGiver.verb>塗裝</FFF_PaintBuildingWorkGiver.verb>
+  
+  <!-- EN: paint mech -->
+  <FFF_PaintMechWorkGiver.label>塗裝機械體</FFF_PaintMechWorkGiver.label>
+  <!-- EN: painting -->
+  <FFF_PaintMechWorkGiver.gerund>塗裝中</FFF_PaintMechWorkGiver.gerund>
+  <!-- EN: paint -->
+  <FFF_PaintMechWorkGiver.verb>塗裝</FFF_PaintMechWorkGiver.verb>
+  
+  <!-- EN: paint equipment -->
+  <FFF_PaintItemWorkGiver.label>塗裝裝備</FFF_PaintItemWorkGiver.label>
+  <!-- EN: painting -->
+  <FFF_PaintItemWorkGiver.gerund>塗裝中</FFF_PaintItemWorkGiver.gerund>
+  <!-- EN: paint -->
+  <FFF_PaintItemWorkGiver.verb>塗裝</FFF_PaintItemWorkGiver.verb>
+  
+</LanguageData>

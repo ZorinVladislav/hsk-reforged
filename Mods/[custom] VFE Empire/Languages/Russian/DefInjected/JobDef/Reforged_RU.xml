@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_DefuseBomb.reportString>Обезвреживание TargetA.</VFEE_DefuseBomb.reportString>
+  <VFEE_PlaceBomb.reportString>размещение бомбы</VFEE_PlaceBomb.reportString>
+  <VFEE_PoisonMeal.reportString>отравление мишенью</VFEE_PoisonMeal.reportString>
+  <VFEE_DiscardMeal.reportString>Отказ от TargetA</VFEE_DiscardMeal.reportString>
+  <VFEE_WaltzGoTo.reportString>Танцы с TargetA.</VFEE_WaltzGoTo.reportString>
+  <VFEE_WaltzDip.reportString>Танцы с TargetB.</VFEE_WaltzDip.reportString>
+  <VFEE_WaltzGoToStart.reportString>Иду на свою позицию.</VFEE_WaltzGoToStart.reportString>
+  <VFEE_WaltzWait.reportString>Танцы с TargetA.</VFEE_WaltzWait.reportString>
+  <VFEE_WaltzDipped.reportString>Танцы с TargetA.</VFEE_WaltzDipped.reportString>
+  <VFEE_ArtPresent.reportString>Представляем TargetB.</VFEE_ArtPresent.reportString>
+  <VFEE_ArtStandBy.reportString>Ждать.</VFEE_ArtStandBy.reportString>
+  <VFEE_ArtSpectate.reportString>Посмотреть TargetB</VFEE_ArtSpectate.reportString>
+  <VFEE_GiveHonor.reportString>Поздравляю TargetB.</VFEE_GiveHonor.reportString>
+  <VFEE_ParadeGuardGoto.reportString>Охрана.</VFEE_ParadeGuardGoto.reportString>
+</LanguageData>

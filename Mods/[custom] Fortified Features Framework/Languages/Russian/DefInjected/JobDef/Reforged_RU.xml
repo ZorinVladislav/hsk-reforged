@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_RelocateBuilding.reportString>Перемещение TargetA.</FFF_RelocateBuilding.reportString>
+  <FFF_ReturnTowCart.reportString>Убрать TargetA.</FFF_ReturnTowCart.reportString>
+  <FFF_AssembleBallisticSilo.reportString>Сборка баллистической ракеты в TargetA.</FFF_AssembleBallisticSilo.reportString>
+  <FFF_DeliverMissileResource.reportString>доставка деталей в TargetA.</FFF_DeliverMissileResource.reportString>
+  <FFF_AssembleMissile.reportString>Сборка TargetA.</FFF_AssembleMissile.reportString>
+  <FFF_LoadMissileLauncher.reportString>Загрузка ракеты в TargetA.</FFF_LoadMissileLauncher.reportString>
+  <FFF_HaulMissileToRack.reportString>Вытаскивание ракеты в TargetA.</FFF_HaulMissileToRack.reportString>
+  <FFF_UnloadMissileRack.reportString>Разгрузка ракеты из TargetA.</FFF_UnloadMissileRack.reportString>
+  <FFF_ManMissileLauncher.reportString>Операционная ракетная установка.</FFF_ManMissileLauncher.reportString>
+  <FFF_ComputeFiringSolution.reportString>Компьютерные огневые решения на TargetA.</FFF_ComputeFiringSolution.reportString>
+  <FFF_FireManPortableSAM.reportString>Нацеливание ракеты земля-воздух.</FFF_FireManPortableSAM.reportString>
+  <FFF_OperateWarRoom.reportString>Операционная консоль военного кабинета.</FFF_OperateWarRoom.reportString>
+  <FFF_ArmAerocraft.reportString>Вооружение TargetA.</FFF_ArmAerocraft.reportString>
+  <FFF_UnarmAerocraft.reportString>Разгрузка TargetA.</FFF_UnarmAerocraft.reportString>
+  <FFF_RepairAerocraft.reportString>Ремонт TargetA.</FFF_RepairAerocraft.reportString>
+  <FFF_OverhaulAerocraft.reportString>Переоборудование TargetA.</FFF_OverhaulAerocraft.reportString>
+  <FFF_RemovePlatformJob.reportString>Удаление платформы.</FFF_RemovePlatformJob.reportString>
+  <FFF_BuildPileBeam.reportString>Строительный стальной балка в TargetA.</FFF_BuildPileBeam.reportString>
+  <FFF_InitiateTransfer.reportString>Запуск трансферной программы в TargetA.</FFF_InitiateTransfer.reportString>
+  <FFF_HackMechCapsule.reportString>управляющий меха</FFF_HackMechCapsule.reportString>
+  <FFF_EjectMechCapsule.reportString>отключающий мех</FFF_EjectMechCapsule.reportString>
+  <FFF_DoAutonomousBill.reportString>Работаю.</FFF_DoAutonomousBill.reportString>
+  <FFF_FinishAutonomousBill.reportString>Заканчивая производство.</FFF_FinishAutonomousBill.reportString>
+  <FFF_EquipDeployable.reportString>Оборудование TargetA.</FFF_EquipDeployable.reportString>
+  <FFF_RepairSelf.reportString>Ремонт TargetA.</FFF_RepairSelf.reportString>
+  <FFF_MechLeave.reportString>Уезжаю.</FFF_MechLeave.reportString>
+  <FFF_EnterBunkerFacility.reportString>въезд в объект</FFF_EnterBunkerFacility.reportString>
+  <FFF_ReturnToDronePlatform.reportString>Возвращение на платформу</FFF_ReturnToDronePlatform.reportString>
+  <FFF_Modification.reportString>Изменение TargetA.</FFF_Modification.reportString>
+  <FFF_ModificationRemove.reportString>Удаление модификации из TargetA.</FFF_ModificationRemove.reportString>
+  <FFF_EjectDeactivatedMech.reportString>отключающий мех</FFF_EjectDeactivatedMech.reportString>
+  <FFF_HackDeactivatedMech.reportString>взломщик</FFF_HackDeactivatedMech.reportString>
+  <FFF_ResurrectMech.reportString>Перезагрузка TargetA.</FFF_ResurrectMech.reportString>
+  <FFF_Replenish.reportString>пополнение</FFF_Replenish.reportString>
+  <FFF_SwitchAmmo.reportString>Переключение боеприпасов.</FFF_SwitchAmmo.reportString>
+  <FFF_EquipTurret.reportString>оснащение башни</FFF_EquipTurret.reportString>
+  <FFF_UseAccessKey.reportString>Активация TargetA.</FFF_UseAccessKey.reportString>
+  <FFF_ControlMech_Overseer.reportString>Контроль над TargetA.</FFF_ControlMech_Overseer.reportString>
+  <FFF_RepairMech_Overseer.reportString>Ремонт TargetA.</FFF_RepairMech_Overseer.reportString>
+  <FFF_LockdownOverride.reportString>Преодоление блокировки TargetA.</FFF_LockdownOverride.reportString>
+  <FFF_Use_AMO.reportString>Использование TargetA.</FFF_Use_AMO.reportString>
+  <FFF_Ingest_AMO.reportString>Потребляем TargetA</FFF_Ingest_AMO.reportString>
+  <FFF_PredatorHunt_AMO.reportString>Охота на TargetA.</FFF_PredatorHunt_AMO.reportString>
+  <FFF_Recycle.reportString>Утилизация TargetA.</FFF_Recycle.reportString>
+  <FFF_PaintMech.reportString>Рисуем для мехов.</FFF_PaintMech.reportString>
+  <FFF_WaitForPainting.reportString>Ждем краски</FFF_WaitForPainting.reportString>
+  <FFF_PaintItem.reportString>Покрасить TargetA.</FFF_PaintItem.reportString>
+</LanguageData>

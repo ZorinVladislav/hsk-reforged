@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Inspect strings -->
+  <FFF_Substation_Online>Status: Online</FFF_Substation_Online>
+  <FFF_Substation_Offline>Status: Offline (manually shut down)</FFF_Substation_Offline>
+  <FFF_Substation_EMPDisabled>Status: Disabled by EMP</FFF_Substation_EMPDisabled>
+
+  <!-- Event messages -->
+  <FFF_Substation_ShockMessage>{PAWN_labelShort} was shocked while shutting down the substation!</FFF_Substation_ShockMessage>
+  <FFF_Substation_FlickedOffMessage>With {SUBSTATION_label} down, {BUILDING_label} has switched off.</FFF_Substation_FlickedOffMessage>
+</LanguageData>

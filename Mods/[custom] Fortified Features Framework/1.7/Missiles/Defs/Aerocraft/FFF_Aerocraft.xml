@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 飛行器（docs: DMSE 固定翼UAV_出擊回收_實作計畫.md §3–§4）。 -->
+
+  <Fortified.AerocraftTuningDef>
+    <defName>FFF_AerocraftTuning</defName>
+  </Fortified.AerocraftTuningDef>
+
+  <WorldObjectDef>
+    <defName>FFF_Aerocraft</defName>
+    <label>aircraft</label>
+    <description>An aircraft in flight.</description>
+    <worldObjectClass>Fortified.WorldObject_Aerocraft</worldObjectClass>
+    <texture>UI/Fortified/BVR/Interceptor</texture>
+    <expandingIconTexture>UI/Fortified/BVR/Interceptor</expandingIconTexture>
+    <useDynamicDrawer>true</useDynamicDrawer>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconPriority>105</expandingIconPriority>
+    <fullyExpandedInSpace>true</fullyExpandedInSpace>
+    <validLaunchTarget>false</validLaunchTarget>
+    <canHaveFaction>true</canHaveFaction>
+    <saved>true</saved>
+    <selectable>true</selectable>
+  </WorldObjectDef>
+
+  <!-- 整補（§5.7）：發射架上的機體與停在地上的飛機，殖民者照每個掛點的指定掛彈、裝砲莢、補彈藥、卸下。 -->
+  <JobDef>
+    <defName>FFF_ArmAerocraft</defName>
+    <driverClass>Fortified.JobDriver_ArmAerocraft</driverClass>
+    <reportString>arming TargetA.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>FFF_UnarmAerocraft</defName>
+    <driverClass>Fortified.JobDriver_UnarmAerocraft</driverClass>
+    <reportString>unloading TargetA.</reportString>
+  </JobDef>
+
+  <!-- 修理發射架上的物品機體、大修（清掉磨損）。 -->
+  <JobDef>
+    <defName>FFF_RepairAerocraft</defName>
+    <driverClass>Fortified.JobDriver_RepairAerocraft</driverClass>
+    <reportString>repairing TargetA.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>FFF_OverhaulAerocraft</defName>
+    <driverClass>Fortified.JobDriver_RepairAerocraft</driverClass>
+    <reportString>overhauling TargetA.</reportString>
+  </JobDef>
+
+  <WorkGiverDef>
+    <defName>FFF_RepairAerocraft</defName>
+    <label>repair and overhaul aircraft</label>
+    <giverClass>Fortified.WorkGiver_RepairAerocraft</giverClass>
+    <workType>Construction</workType>
+    <verb>repair</verb>
+    <gerund>repairing</gerund>
+    <scanThings>true</scanThings>
+    <scanCells>false</scanCells>
+    <priorityInType>60</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>FFF_PrepareSortie</defName>
+    <label>move aircraft to their sortie launchers</label>
+    <giverClass>Fortified.WorkGiver_PrepareSortie</giverClass>
+    <workType>Hauling</workType>
+    <verb>move</verb>
+    <gerund>moving</gerund>
+    <scanThings>true</scanThings>
+    <scanCells>false</scanCells>
+    <priorityInType>86</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>FFF_ArmAerocraft</defName>
+    <label>refit aircraft hardpoints</label>
+    <giverClass>Fortified.WorkGiver_ArmAerocraft</giverClass>
+    <workType>Hauling</workType>
+    <verb>arm</verb>
+    <gerund>arming</gerund>
+    <scanThings>true</scanThings>
+    <scanCells>false</scanCells>
+    <priorityInType>84</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+</Defs>

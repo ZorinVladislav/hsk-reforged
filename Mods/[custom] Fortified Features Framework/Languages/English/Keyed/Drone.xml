@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <FFF.Drone.NoRestrict>Unrestricted</FFF.Drone.NoRestrict>
+  <FFF.Drone.AllowedAreaDesc>Set the allowed area for drones. Newly deployed and active drones automatically follow the platform's area setting.</FFF.Drone.AllowedAreaDesc>
+
+  <FFF.Drone.NoControlPlatform>control platform unavailable</FFF.Drone.NoControlPlatform>
+  <FFF.Drone.NoController>No control</FFF.Drone.NoController>
+  <FFF.Drone.ControllerNotInControl>platform not controlled</FFF.Drone.ControllerNotInControl>
+  <FFF.Drone.ControllerNotDrafted>platform not drafted</FFF.Drone.ControllerNotDrafted>
+  <FFF.Drone.ControllerNotInMap>platform is not on this map</FFF.Drone.ControllerNotInMap>
+
+  <FFF.ExplosiveOnDead>Detonates its explosive payload on collision</FFF.ExplosiveOnDead>
+
+  <FFF.FillMechPlatform>Prioritize filling {0}x{1}</FFF.FillMechPlatform>
+
+  <FFF.Drone.Return>Return to platform</FFF.Drone.Return>
+  <FFF.Drone.ReturnDesc>Return to the deployment platform and shut down, recovering the deployment cost.</FFF.Drone.ReturnDesc>
+
+  <FFF.Drone.NoPlatform>The deployment platform for {0} is unavailable</FFF.Drone.NoPlatform>
+
+  <FFF.DeployDrone>Deploy {0}</FFF.DeployDrone>
+  <FFF.DeployDroneDesc>Consume stored {0} to deploy up to {1} {2} drones. They all shut down if the platform is destroyed. When low on charge they return to the platform on their own, recovering the deployment cost.</FFF.DeployDroneDesc>
+
+  <FFF.AutoDeploy>Auto Deploy</FFF.AutoDeploy>
+  <FFF.AutoDeployDesc>Command this platform to automatically deploy and undeploy drones at a stable interval.</FFF.AutoDeployDesc>
+  <FFF.AutoDeployEnabled>Auto deploy enabled</FFF.AutoDeployEnabled>
+
+  <FFF.RetractDrones>Retract all {0}</FFF.RetractDrones>
+  <FFF.RetractDronesDesc>Recall all {0} controlled by this platform, recovering the {1} spent to deploy them.</FFF.RetractDronesDesc>
+
+
+  <FFF.Drone.SelectKind>Deploy type: {0}</FFF.Drone.SelectKind>
+  <FFF.Drone.SelectKindDesc>Choose which unit type this platform deploys. Units already in the field are not affected.</FFF.Drone.SelectKindDesc>
+  <FFF.Drone.KindLocked>requires {0}</FFF.Drone.KindLocked>
+  <FFF.Drone.NoSpawnKind>No deployable unit type available</FFF.Drone.NoSpawnKind>
+  <FFF.Drone.GenericPlural>drones</FFF.Drone.GenericPlural>
+
+</LanguageData>

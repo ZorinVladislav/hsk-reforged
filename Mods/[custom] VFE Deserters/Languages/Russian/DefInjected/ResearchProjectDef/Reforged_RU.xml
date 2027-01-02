@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFED_ImperialDefenses.label>Имперская оборона</VFED_ImperialDefenses.label>
+  <VFED_ImperialDefenses.description>Создавайте имперские мегатуреты: Контарион, Онагер и Палинтон, а также их боеприпасы.</VFED_ImperialDefenses.description>
+  <VFED_ImperialWarSolutions.label>Имперские военные решения</VFED_ImperialWarSolutions.label>
+  <VFED_ImperialWarSolutions.description>Ремесло мощных имперских минометных снарядов, таких как осколки, бронебойное прокалывание и кластер.</VFED_ImperialWarSolutions.description>
+  <VFED_RemoteDemolition.label>Имперские военные решения</VFED_RemoteDemolition.label>
+  <VFED_RemoteDemolition.description>Построить передовые взрывные ловушки с механизмом дистанционного взрыва.</VFED_RemoteDemolition.description>
+</LanguageData>

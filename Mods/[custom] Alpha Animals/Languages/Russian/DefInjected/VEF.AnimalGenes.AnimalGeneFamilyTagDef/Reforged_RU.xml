@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VRE_BulkCarry.label>объемный</VRE_BulkCarry.label>
+  <VRE_CarryingCapacity.label>несущая способность</VRE_CarryingCapacity.label>
+  <VRE_BeetleEggsYield.label>Яйца жуков дают</VRE_BeetleEggsYield.label>
+  <VRE_RestRate.label>ставка</VRE_RestRate.label>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_NormalFleetDrop.label>Вызвать флитподдержку</AA_NormalFleetDrop.label>
+  <AA_NormalFleetDrop.description>Грузовой контейнер вызывает 5 прирученных аэрофлит</AA_NormalFleetDrop.description>
+  <AA_NormalLiskSquad.label>Вызвать отряд лисков</AA_NormalLiskSquad.label>
+  <AA_NormalLiskSquad.description>Грузовые контейнеры 2 прирученные "лиски"</AA_NormalLiskSquad.description>
+  <AA_ExcellentFleetDrop.label>Вызвать флитподдержку</AA_ExcellentFleetDrop.label>
+  <AA_ExcellentFleetDrop.description>Грузовой контейнер вызвал 10 прирученных Aerofleet и 5 колоссальных Aeroflet</AA_ExcellentFleetDrop.description>
+  <AA_ExcellentLiskSquad.label>Вызвать отряд лисков</AA_ExcellentLiskSquad.label>
+  <AA_ExcellentLiskSquad.description>Грузовые контейнеры 8 прирученных "лисков"</AA_ExcellentLiskSquad.description>
+  <AA_GallatrossDrop.label>Вызвать галлатросса</AA_GallatrossDrop.label>
+  <AA_GallatrossDrop.description>Грузовая капсула капает 1 прирученный галлатросс</AA_GallatrossDrop.description>
+  <AA_GoodFleetDrop.label>Вызвать флитподдержку</AA_GoodFleetDrop.label>
+  <AA_GoodFleetDrop.description>Грузовой контейнер вызов 10 прирученных самолетов</AA_GoodFleetDrop.description>
+  <AA_GoodLiskSquad.label>Вызвать отряд лисков</AA_GoodLiskSquad.label>
+  <AA_GoodLiskSquad.description>Грузовые контейнеры вызывают 5 прирученных "лисков"</AA_GoodLiskSquad.description>
+</LanguageData>

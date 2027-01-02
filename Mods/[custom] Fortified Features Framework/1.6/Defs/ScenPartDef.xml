@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 原本的 PrefabGen -->
+  <ScenPartDef>
+    <defName>FFF_PrefabGen</defName>
+    <label>start with prefab</label>
+    <category>Misc</category>
+    <scenPartClass>Fortified.ScenPart_GeneratePrefab</scenPartClass>
+    <maxUses>1</maxUses>
+    <summaryPriority>400</summaryPriority>
+  </ScenPartDef>
+
+  <!-- 对应 VFEC_AddStartingStructure -->
+  <ScenPartDef>
+    <defName>FFF_AddStartingStructure</defName>
+    <label>add custom structure to starting map</label>
+    <category>Misc</category>
+    <scenPartClass>Fortified.Structures.ScenPart_AddStartingStructure</scenPartClass>
+    <maxUses>1</maxUses>
+  </ScenPartDef>
+
+  <!-- 对应 VFEC_ForcedFactionGoodwill -->
+  <ScenPartDef>
+    <defName>FFF_ForcedFactionGoodwill</defName>
+    <label>forced faction relations</label>
+    <scenPartClass>Fortified.Structures.ScenPart_ForcedFactionGoodwill</scenPartClass>
+    <category>Misc</category>
+    <selectionWeight>1.0</selectionWeight>
+    <summaryPriority>340</summaryPriority>
+  </ScenPartDef>
+
+  <!--Arrive on Gravship-->
+  <ScenPartDef>
+    <defName>FFF_PlayerPawnsArriveGravship</defName>
+    <label>arrive on gravship</label>
+    <category>Fixed</category>
+    <scenPartClass>Fortified.ScenPart_PlayerPawnsArriveGravship</scenPartClass>
+    <summaryPriority>470</summaryPriority>
+  </ScenPartDef>
+
+  <!-- 追緝：開局即被某派系追殺（設定見 HuntdownDef）。Huntdown: hunted from game start, see HuntdownDef. -->
+  <ScenPartDef>
+    <defName>FFF_Huntdown</defName>
+    <label>huntdown</label>
+    <category>Misc</category>
+    <scenPartClass>Fortified.ScenPart_Huntdown</scenPartClass>
+    <maxUses>1</maxUses>
+    <selectionWeight>0</selectionWeight>
+    <summaryPriority>300</summaryPriority>
+  </ScenPartDef>
+</Defs>

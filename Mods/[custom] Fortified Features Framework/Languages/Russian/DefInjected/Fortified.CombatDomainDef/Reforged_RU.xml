@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Air.label>воздух</Air.label>
+  <Air.description>Самолеты, ракеты, струи и перехватчики.</Air.description>
+  <Underwater.label>подводный</Underwater.label>
+  <Underwater.description>Торпеды и подводные аппараты.</Underwater.description>
+</LanguageData>

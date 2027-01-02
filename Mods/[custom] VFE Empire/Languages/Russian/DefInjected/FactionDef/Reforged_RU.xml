@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_Deserters.label>дезертир</VFEE_Deserters.label>
+  <VFEE_Deserters.description>Организованная группа имперских дезертиров, решивших активно сорвать организацию империи.</VFEE_Deserters.description>
+  <VFEE_Deserters.pawnSingular>дезертир</VFEE_Deserters.pawnSingular>
+  <VFEE_Deserters.pawnsPlural>дезертир</VFEE_Deserters.pawnsPlural>
+  <VFEE_Deserters.fixedName>дезертиры</VFEE_Deserters.fixedName>
+  <VFEE_NewFamily.label>Новая семья</VFEE_NewFamily.label>
+  <VFEE_NewFamily.description>Колония королевской семьи.</VFEE_NewFamily.description>
+  <VFEE_NewFamily.pawnSingular>император</VFEE_NewFamily.pawnSingular>
+  <VFEE_NewFamily.pawnsPlural>императоры</VFEE_NewFamily.pawnsPlural>
+</LanguageData>

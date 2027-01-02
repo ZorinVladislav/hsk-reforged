@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_OverpoweringSecondaryAcidBurn.label>кислота жжет</AA_OverpoweringSecondaryAcidBurn.label>
+  <AA_OverpoweringSecondaryAcidBurn.deathMessage>{0} Он был разъеден до смерти.</AA_OverpoweringSecondaryAcidBurn.deathMessage>
+  <AA_ToxicSting.label>ядовитое жало</AA_ToxicSting.label>
+  <AA_ToxicSting.deathMessage>{0} Его ужалили до смерти.</AA_ToxicSting.deathMessage>
+  <AA_ToxicBite.label>ядовитый укус</AA_ToxicBite.label>
+  <AA_ToxicBite.deathMessage>{0} Его укусили до смерти.</AA_ToxicBite.deathMessage>
+  <AA_InfectedClaws.label>зараженные когти</AA_InfectedClaws.label>
+  <AA_ExtraDamageInsectoidsClaws.label>раздирающие когти</AA_ExtraDamageInsectoidsClaws.label>
+  <AA_ExtraDamageMechanoidsClaws.label>ломать когти</AA_ExtraDamageMechanoidsClaws.label>
+  <AA_ExtraDamageMechanoidsTusk.label>бивень</AA_ExtraDamageMechanoidsTusk.label>
+  <AA_ExtraDamageMechanoidsBite.label>кусать кусать</AA_ExtraDamageMechanoidsBite.label>
+  <AA_BlackHiveBolt.label>мерзкая плевка</AA_BlackHiveBolt.label>
+  <AA_BlackHiveBolt.deathMessage>{0} Он был отравлен до смерти.</AA_BlackHiveBolt.deathMessage>
+  <AA_EMPBlunt.label>Импульс ЭМИ</AA_EMPBlunt.label>
+  <AA_EMPSlash.label>EMP Slash</AA_EMPSlash.label>
+  <AA_ToxicBolt.label>ядовитое жало</AA_ToxicBolt.label>
+  <AA_ToxicBolt.deathMessage>{0} Его ужалили до смерти.</AA_ToxicBolt.deathMessage>
+  <AA_AcidSpit.label>кислотный плевок</AA_AcidSpit.label>
+  <AA_AcidSpit.deathMessage>{0} Он был разъеден до смерти.</AA_AcidSpit.deathMessage>
+  <AA_LuciferiumExplosion.label>люцифериумный взрыв</AA_LuciferiumExplosion.label>
+  <AA_LuciferiumExplosion.deathMessage>{0} Он был переусердствовал до смерти.</AA_LuciferiumExplosion.deathMessage>
+  <AA_AcidRainDamage.label>кислотный дождь</AA_AcidRainDamage.label>
+  <AA_AcidRainDamage.deathMessage>{0} Он был разъеден до смерти.</AA_AcidRainDamage.deathMessage>
+  <AA_VeryToxicSting.label>очень ядовитое жало</AA_VeryToxicSting.label>
+  <AA_VeryToxicSting.deathMessage>{0} Его ужалили до смерти.</AA_VeryToxicSting.deathMessage>
+  <AA_ParalysingBite.label>парализующий укус</AA_ParalysingBite.label>
+  <AA_Electric.label>электрошок</AA_Electric.label>
+  <AA_Electric.deathMessage>{0} Был убит электрическим током.</AA_Electric.deathMessage>
+  <AA_FrostBomb.label>морозный взрыв</AA_FrostBomb.label>
+  <AA_FrostBomb.deathMessage>{0} Он был заморожен до смерти.</AA_FrostBomb.deathMessage>
+  <AA_SiegeBlunt.label>давка</AA_SiegeBlunt.label>
+  <AA_SiegeBlunt.deathMessage>{0} Он был раздавлен до смерти.</AA_SiegeBlunt.deathMessage>
+  <AA_PermanentBurn.label>постоянное горение</AA_PermanentBurn.label>
+  <AA_PermanentBurn.deathMessage>{0} Он был убит при сжигании.</AA_PermanentBurn.deathMessage>
+  <AA_BoulderScratch.label>рваная рана</AA_BoulderScratch.label>
+  <AA_BoulderScratch.deathMessage>{0} Он был убит дроблением.</AA_BoulderScratch.deathMessage>
+  <AA_LockJawDamage.label>укус челюстяна</AA_LockJawDamage.label>
+  <AA_Pierce.label>пирс</AA_Pierce.label>
+  <AA_Pierce.deathMessage>{0} Он был предан смерти.</AA_Pierce.deathMessage>
+  <AA_BurningBite.label>обжигающий укус</AA_BurningBite.label>
+  <AA_BurningBite.deathMessage>{0} Его укусили до смерти.</AA_BurningBite.deathMessage>
+  <Frostbite.label>морозный укус</Frostbite.label>
+  <Frostbite.deathMessage>{0} Он поддался обморожениям.</Frostbite.deathMessage>
+  <AA_FrostClaws.label>морозные когти</AA_FrostClaws.label>
+  <AA_FrostClaws.deathMessage>{0} Он был заморожен до смерти.</AA_FrostClaws.deathMessage>
+  <AA_FrostBite.label>морозный укус</AA_FrostBite.label>
+  <AA_FrostBite.deathMessage>{0} Он был заморожен до смерти.</AA_FrostBite.deathMessage>
+  <AA_BurningAndFeedingBite.label>обжигающая атака</AA_BurningAndFeedingBite.label>
+  <AA_BurningAndFeedingBite.deathMessage>{0} Он был сожжен и умерщвлен.</AA_BurningAndFeedingBite.deathMessage>
+  <AA_RegenerativePierce.label>вампирский укол</AA_RegenerativePierce.label>
+  <AA_RegenerativePierce.deathMessage>{0} Он был предан смерти.</AA_RegenerativePierce.deathMessage>
+  <AA_SwallowWhole.label>проглочен</AA_SwallowWhole.label>
+  <AA_SwallowWhole.deathMessage>{0} Его укусили до смерти.</AA_SwallowWhole.deathMessage>
+  <BodyCrush.label>давка</BodyCrush.label>
+  <BodyCrush.deathMessage>{0} Он был раздавлен до смерти.</BodyCrush.deathMessage>
+  <AA_SwarmlingClaws.label>когти свармлинга</AA_SwarmlingClaws.label>
+  <AA_FungalClaws.label>зараженные когти</AA_FungalClaws.label>
+  <FO_PlaguedBite.label>чумной укус</FO_PlaguedBite.label>
+  <AAVPE_InfectedMandibles.label>инфицированные мандибулы</AAVPE_InfectedMandibles.label>
+</LanguageData>

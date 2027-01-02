@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ConceptDef>
+    <defName>FFF_NPCAirDefenseCircles</defName>
+    <label>NPC radar detection and air-defense ranges</label>
+    <priority>10</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Once the radar detection network is complete, hostile factions can detect long-range strikes, raise their alert level, and intercept missiles from sites with air defenses. Detection, interception, alert, and blockade circles are now shown on the world map. This research does not change air-defense behavior on local maps.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_BVRChain</defName>
+    <label>Air-defense chain</label>
+    <priority>11</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Search radars detect incoming waves and set the warning time. Fire-control radars lock targets, one channel per lock, and SAM launchers fire real interceptor missiles. CIWS is the last line, and artillery borrows the same channels. If any link is missing, the wave lands.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_SeekerTargeting</defName>
+    <label>Seeker target selection</label>
+    <priority>12</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>A strike missile chooses its target after arrival, not at launch. Each seeker has its own rule: inertial seeks nothing and scatters around the map center, heat seeks the hottest room or largest pawn, anti-radiation hunts operating radars, and TV lets you choose. If it finds nothing, it falls back to inertial. In a salvo, seekers of the same type prefer different targets.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_ElectronicWarfare</defName>
+    <label>Electronic warfare</label>
+    <priority>13</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Anti-radiation missiles home on operating radars. Shut a radar down, or use a passive acoustic radar they cannot see. Chaff is a finite countermeasure: it can break a fire-control lock or lower hit chance, but it never reloads in flight. Stealth shortens search range and lowers fire-control hit chance.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_MissileAssembly</defName>
+    <label>Missile assembly</label>
+    <priority>14</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>A missile is a body plus parts. The body sets size class, launch mode, fuel and slots; parts set range, damage, accuracy and countermeasures. Item missiles come with default parts already paid for. Silos and racks start empty and charge for every part.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_StrikePlanning</defName>
+    <label>Strike planning</label>
+    <priority>15</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Strike missiles are launched in waves, not one at a time. Radio-command, semi-active and TV-guided missiles need a fire-control channel to guide them (ballistic missiles two, TV guidance one extra); autonomous seekers do not. Auto-assign sends cheap missiles first to draw interceptors.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_BallisticPlatforms</defName>
+    <label>Ballistic launch platforms</label>
+    <priority>16</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Ballistic missiles are assembled on the platform and never exist as items. The sealed silo launches safely; the open tower rack burns pawns and ignites flammables within 3.5 tiles without damaging buildings. Both accept any fitting ballistic body, and swapping one charges a new assembly.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_EnemyMissileBases</defName>
+    <label>Enemy missile bases</label>
+    <priority>17</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Some hostile sites are mobile missile bases. They fire at your colony, resupply by drop pod, and relocate. Destroy every fire-control radar to neutralize the site; killing only the crew is not enough.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_FirstAirDefense</defName>
+    <label>First air defense system</label>
+    <priority>9</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Enemies may now strike you with missiles from far away. Air defense is a chain: search radar gives warning, fire control locks targets, launchers fire interceptors, and terminal defense handles whatever leaks through. Build a terminal defense gun first; it needs no radar. The Air defense alert on the right lists what is still missing. Click it to open the guide.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_AirDefenseCrew</defName>
+    <label>Manning air defense</label>
+    <priority>9</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>Some air defense devices need an operator and do nothing without one. Select a colonist, right-click the device and choose to man it. Nobody has to stand guard all day: send crews when the incoming alert sounds. Its description lists the vacant posts.</helpText>
+  </ConceptDef>
+
+  <ConceptDef>
+    <defName>FFF_InterceptorSupply</defName>
+    <label>Interceptor supply</label>
+    <priority>9</priority>
+    <needsOpportunity>true</needsOpportunity>
+    <helpText>A launcher is useless without interceptors. Make them at a workbench that can build missiles; haulers carry them to launchers and racks that allow them. Every interception uses one up, and missiles left in the open slowly deteriorate.</helpText>
+  </ConceptDef>
+
+</Defs>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_GreatHierarchy.label>Великая Иерархия</VFEE_GreatHierarchy.label>
+  <VFEE_GreatHierarchy.description>Этот экран позволяет просматривать всех членов фракции Империи. Вы можете потратить честь, чтобы пригласить их в качестве посетителей.</VFEE_GreatHierarchy.description>
+  <VFEE_Permits.label>Разрешения</VFEE_Permits.label>
+  <VFEE_Permits.description>Этот экран позволяет настраивать и выбирать разрешения для каждого из ваших благородных людей.</VFEE_Permits.description>
+  <VFEE_Vassalage.label>Вассалаж</VFEE_Vassalage.label>
+  <VFEE_Vassalage.description>Этот экран позволяет вассализировать близлежащие имперские базы, чтобы получить от них регулярную десятину.</VFEE_Vassalage.description>
+  <VFEE_Honors.label>Награды</VFEE_Honors.label>
+  <VFEE_Honors.description>Этот экран позволяет применять ранее разблокированные почетные титулы к своим колонистам, предоставляя им уникальные, но очень специфические льготы.</VFEE_Honors.description>
+</LanguageData>

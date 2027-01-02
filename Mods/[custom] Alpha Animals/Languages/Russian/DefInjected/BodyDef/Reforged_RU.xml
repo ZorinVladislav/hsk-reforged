@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_RedSporeBody.label>красная спора</AA_RedSporeBody.label>
+  <AA_Atispec.label>тело</AA_Atispec.label>
+  <AA_SixEyedGoat.label>шестиглазый козел</AA_SixEyedGoat.label>
+  <FO_ShadowChargerBody.label>теневой бодальщик</FO_ShadowChargerBody.label>
+  <AA_Arachnid.label>паукообразное тело</AA_Arachnid.label>
+  <AA_GooBody.label>слизь</AA_GooBody.label>
+  <AA_TentacledSlug.label>щупальца</AA_TentacledSlug.label>
+  <AA_JellyfishBoatBody.label>медуза</AA_JellyfishBoatBody.label>
+  <AA_NautiloidBody.label>тело наутилоида</AA_NautiloidBody.label>
+  <AA_SlurrypedeBody.label>механическая многоножка</AA_SlurrypedeBody.label>
+  <AA_Squid.label>кальмар</AA_Squid.label>
+  <AA_Squid_NoShell.label>кальмар</AA_Squid_NoShell.label>
+  <AA_Butterfly.label>тело бабочки</AA_Butterfly.label>
+  <AA_Locusts.label>саранча</AA_Locusts.label>
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.label>крылатое четвероногое животное</AA_WingedQuadrupedAnimalWithPawsAndTail.label>
+  <AA_Hexapod.label>шестиногое животное</AA_Hexapod.label>
+  <AA_RaptorBody.label>раптор</AA_RaptorBody.label>
+  <AA_ScorpionLike.label>скорпионоподобный</AA_ScorpionLike.label>
+  <AA_SentientPlant.label>тело разумного растения</AA_SentientPlant.label>
+  <AA_JellyfishBody.label>медуза</AA_JellyfishBody.label>
+  <AA_Slug.label>слизень</AA_Slug.label>
+  <AA_ClawedSlug.label>слизень</AA_ClawedSlug.label>
+  <AA_ExtraClawedQuadruped.label>четвероногое животное с дополнительными когтями</AA_ExtraClawedQuadruped.label>
+  <AA_GooWithTeethBody.label>слизь</AA_GooWithTeethBody.label>
+  <AA_WormWithArmorAndTusks.label>бронированный червь с бивнями</AA_WormWithArmorAndTusks.label>
+  <AA_SmallButterfly.label>бабочки</AA_SmallButterfly.label>
+  <AA_DualJawedQuadruped.label>четвероногое животное с двумя челюстями</AA_DualJawedQuadruped.label>
+  <AA_TentacledQuadruped.label>четвероногое животное с щупальцами</AA_TentacledQuadruped.label>
+  <AA_NightRamBody.label>найтрам</AA_NightRamBody.label>
+  <AA_NightMuleBody.label>найтмул</AA_NightMuleBody.label>
+  <AA_DualTentacledQuadrupedWithJowl.label>четвероногое животное с двумя щупальцами и челюстью</AA_DualTentacledQuadrupedWithJowl.label>
+  <FO_Nightcallerbody.label>ночной ревун</FO_Nightcallerbody.label>
+  <AA_OcularJellyBody.label>окулярная медуза</AA_OcularJellyBody.label>
+  <AA_WormWithArmor.label>бронированный червь</AA_WormWithArmor.label>
+  <AA_FourEyedQuadruped.label>четырехглазое четвероногое животное</AA_FourEyedQuadruped.label>
+  <AA_Snail.label>улитка</AA_Snail.label>
+  <AA_SnakeWithTwoLimbs.label>змея с двумя конечностями</AA_SnakeWithTwoLimbs.label>
+  <AA_Assembler.label>механический парящий</AA_Assembler.label>
+  <AA_EyelessQuadruped.label>безглазое четвероногое животное</AA_EyelessQuadruped.label>
+  <AA_ArmouredSlug.label>бронированный слизень</AA_ArmouredSlug.label>
+  <AA_TentacledQuadrupedEyeless.label>безглазое четвероногое животное с щупальцами</AA_TentacledQuadrupedEyeless.label>
+  <AA_Wasp.label>тело осы</AA_Wasp.label>
+  <AA_EyeBody.label>глаз</AA_EyeBody.label>
+  <AA_FlyTrap.label>тело мухоловки</AA_FlyTrap.label>
+  <AA_Crocodile.label>крокодил</AA_Crocodile.label>
+  <AA_DaggerSnoutBody.label>джаггернаут</AA_DaggerSnoutBody.label>
+  <AA_SiegebreakerBody.label>осадник</AA_SiegebreakerBody.label>
+  <AA_AuraBody.label>аура</AA_AuraBody.label>
+  <AA_DemolisherBody.label>разрушитель</AA_DemolisherBody.label>
+</LanguageData>

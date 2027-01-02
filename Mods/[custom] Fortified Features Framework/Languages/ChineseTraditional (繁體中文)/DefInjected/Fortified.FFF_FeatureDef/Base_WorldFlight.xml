@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: world flight -->
+  <FFF_Feature_WorldFlight.label>大地圖飛行</FFF_Feature_WorldFlight.label>
+  <!-- EN: Apparel or equipment that lets its wearer or wielder fly long distances, including takeoff and landing. Flight conditions and range depend on the equipment and the user's psychic abilities. Caravans with a member who can fly show a fly command on the world map. -->
+  <FFF_Feature_WorldFlight.description>讓穿戴者或持有者能夠進行長距離飛行的服裝或裝備，包括起飛及降落。飛行條件及航程由裝備及持有者的靈能所決定。旅隊中有可飛行者時能夠在大地圖旅隊上顯示飛行命令。</FFF_Feature_WorldFlight.description>
+</LanguageData>

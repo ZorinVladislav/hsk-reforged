@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Mounted weapon -->
+    <FFF.MountedWeapon>Mounted weapon</FFF.MountedWeapon>
+    <!-- EN: This mounted weapon can only be used by the mechanoids listed below, or by pawns with the listed apparel or bionics -->
+    <FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>This mounted weapon can only be used by the mechanoids listed below, or by pawns with the listed apparel or bionics</FFF.MountedWeaponCanOnlyBeEquippedBySpecificApparelOrRaces>
+    <!-- EN: This weapon can also be used by the mechanoids listed below, or by pawns with the listed apparel or bionics -->
+    <FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>This weapon can also be used by the mechanoids listed below, or by pawns with the listed apparel or bionics</FFF.WeaponCanBeEquippedBySpecificApparelOrRaces>
+
+    <FFF.Req_TechLevel>Must be equipment of the following tech levels:</FFF.Req_TechLevel>
+
+    <FFF.Req_BodySize>Can directly equip heavy weapons with a supported body size requirement of at most: {0}</FFF.Req_BodySize>
+
+    <FFF.Req_WeaponFilter>Can only use the weapons listed below</FFF.Req_WeaponFilter>
+
+    <FFF.Req_NoWeaponFilter>No other weapon restrictions</FFF.Req_NoWeaponFilter>
+
+    <!-- EN: body size not supported (needs: {0}) -->
+    <FFF.BodysizeNotSupported>body size not supported (needs: {0})</FFF.BodysizeNotSupported>
+
+    <!-- EN: mounted weapon, needs a supporting frame, apparel or bionics -->
+    <FFF.MountedWeaponNotSupported>mounted weapon, needs a supporting frame, apparel or bionics</FFF.MountedWeaponNotSupported>
+    
+    <FFF.ViewUsableWeapons>View Usable Weapons</FFF.ViewUsableWeapons>
+
+    <!-- Used in CanEquip failure: weapon type not supported by this frame -->
+    <FFF.WeaponNotSupported>Weapon not supported</FFF.WeaponNotSupported>
+    <!-- Used in float menu option when mech frame cannot mount the weapon -->
+    <FFF.FrameNotSupported>Mech frame not supported</FFF.FrameNotSupported>
+</LanguageData>

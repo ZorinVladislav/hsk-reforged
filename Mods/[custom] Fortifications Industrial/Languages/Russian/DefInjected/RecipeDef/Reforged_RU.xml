@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FT_Make_ConcreteCompressed.label>Упаковка бетона</FT_Make_ConcreteCompressed.label>
+  <FT_Make_ConcreteCompressed.description>Упакуйте бетонные сумки для хранения и передовых строительных целей.</FT_Make_ConcreteCompressed.description>
+  <FT_Make_ConcreteCompressed.jobString>Упаковка бетона.</FT_Make_ConcreteCompressed.jobString>
+  <FT_Unpack_ConcreteCompressed.label>Распаковать бетон</FT_Unpack_ConcreteCompressed.label>
+  <FT_Unpack_ConcreteCompressed.description>Разпакуйте бетонные сумки для общего использования.</FT_Unpack_ConcreteCompressed.description>
+  <FT_Unpack_ConcreteCompressed.jobString>Разбор бетона.</FT_Unpack_ConcreteCompressed.jobString>
+  <FT_Make_ConcreteByStonyJunks.label>Делать бетон из мусора</FT_Make_ConcreteByStonyJunks.label>
+  <FT_Make_ConcreteByStonyJunks.description>Раздавить каменистый хлам, чтобы превратить его в бетон. Нежелательный материал не должен быть горючим или плавленым.</FT_Make_ConcreteByStonyJunks.description>
+  <FT_Make_ConcreteByChunk.label>Изготовить бетон из каменного куска</FT_Make_ConcreteByChunk.label>
+  <FT_Make_ConcreteByChunk.description>Раздавить куски камня в пыль, чтобы сделать его бетоном.</FT_Make_ConcreteByChunk.description>
+  <FT_Make_ConcreteByBlock.label>Изготовить бетон из каменных блоков</FT_Make_ConcreteByBlock.label>
+  <FT_Make_ConcreteByBlock.description>Раздавить различные каменные блоки в пыль, чтобы сделать их бетонными.</FT_Make_ConcreteByBlock.description>
+  <FT_Make_ConcreteWood.label>Делать префаб бетон</FT_Make_ConcreteWood.label>
+  <FT_Make_ConcreteWood.description>Смешивает ткани волокна с бетоном для производства легких цементных досок. Огнестойкий, но менее прочный, чем твердый бетон.</FT_Make_ConcreteWood.description>
+  <FT_Make_ConcreteWood.jobString>Делать бетон.</FT_Make_ConcreteWood.jobString>
+  <FT_Make_ReinforcedConcrete.label>сделать бетон</FT_Make_ReinforcedConcrete.label>
+  <FT_Make_ReinforcedConcrete.description>Укрепляйте бетон стальной арматурой, чтобы создать более прочный материал, служащий альтернативой металлическому материалу.</FT_Make_ReinforcedConcrete.description>
+  <FT_Make_ReinforcedConcrete.jobString>Делаем бетон из арматуры.</FT_Make_ReinforcedConcrete.jobString>
+  <FT_Make_ReinforcedBarrel.label>Изготовить армированный ствол</FT_Make_ReinforcedBarrel.label>
+  <FT_Make_ReinforcedBarrel.description>Машины с усиленным стволом орудия, предназначенные для выдерживания высоких давлений с использованием токарного станка.</FT_Make_ReinforcedBarrel.description>
+  <FT_Make_ReinforcedBarrel.jobString>Обрабатывая армированный ствол.</FT_Make_ReinforcedBarrel.jobString>
+  <FT_Make_ComponentIndustrial.label>сделать компонент</FT_Make_ComponentIndustrial.label>
+  <FT_Make_ComponentIndustrial.description>Машины - компонент на токарном станке. Требуется больше времени и ресурсов, чем стандартная фабрикация.</FT_Make_ComponentIndustrial.description>
+  <FT_Make_ComponentIndustrial.jobString>Обрабатывающий компонент.</FT_Make_ComponentIndustrial.jobString>
+  <FT_Make_ComponentIndustrial_Bulk.label>Компонент x4</FT_Make_ComponentIndustrial_Bulk.label>
+  <FT_Make_ComponentIndustrial_Bulk.description>Машины четыре компонента на токарном станке. Требуется больше времени и ресурсов, чем стандартная фабрикация.</FT_Make_ComponentIndustrial_Bulk.description>
+  <FT_Make_ComponentIndustrial_Bulk.jobString>Обрабатывающий компонент.</FT_Make_ComponentIndustrial_Bulk.jobString>
+  <FT_Make_Neutroamine.label>синтезировать 5 нейтроаминов</FT_Make_Neutroamine.label>
+  <FT_Make_Neutroamine.description>Синтезировать нейтроамин из сырого мяса.</FT_Make_Neutroamine.description>
+  <FT_Make_Neutroamine.jobString>Синтезирующий нейтроамин.</FT_Make_Neutroamine.jobString>
+  <FT_Make_Dye.label>синтезировать 5 красителей</FT_Make_Dye.label>
+  <FT_Make_Dye.description>Синтез красителя из химического топлива.</FT_Make_Dye.description>
+  <FT_Make_Dye.jobString>Синтезирующий краситель.</FT_Make_Dye.jobString>
+  <MakeAmmo_128x958mmR_AP.label>128x958mmR (AP) пушечные снаряды x2</MakeAmmo_128x958mmR_AP.label>
+  <MakeAmmo_128x958mmR_AP.description>Пушка Craft 2 128x958mmR (AP)</MakeAmmo_128x958mmR_AP.description>
+  <MakeAmmo_128x958mmR_AP.jobString>Изготовление 128-мм (AP) пушечных снарядов.</MakeAmmo_128x958mmR_AP.jobString>
+  <MakeAmmo_128x958mmR_APHE.label>128x958mmR (APHE) пушечные снаряды x2</MakeAmmo_128x958mmR_APHE.label>
+  <MakeAmmo_128x958mmR_APHE.description>Пушка Craft 2 128x958mmR (APHE)</MakeAmmo_128x958mmR_APHE.description>
+  <MakeAmmo_128x958mmR_APHE.jobString>Изготовление 128x958mmR (APHE) пушечных снарядов.</MakeAmmo_128x958mmR_APHE.jobString>
+  <MakeAmmo_128x958mmR_HE.label>128x958mmR (HE) пушечные снаряды x2</MakeAmmo_128x958mmR_HE.label>
+  <MakeAmmo_128x958mmR_HE.description>Пушка Craft 2 128x958mmR (HE)</MakeAmmo_128x958mmR_HE.description>
+  <MakeAmmo_128x958mmR_HE.jobString>Изготовление 128x958mmR (HE) пушечных снарядов.</MakeAmmo_128x958mmR_HE.jobString>
+  <MakeAmmo_128x958mmR_EMP.label>128x958mmR (EMP) пушечные снаряды x2</MakeAmmo_128x958mmR_EMP.label>
+  <MakeAmmo_128x958mmR_EMP.description>Пушка Craft 2 128x958mmR (EMP)</MakeAmmo_128x958mmR_EMP.description>
+  <MakeAmmo_128x958mmR_EMP.jobString>Изготовление 128x958mmR (EMP) пушечных снарядов.</MakeAmmo_128x958mmR_EMP.jobString>
+  <MakeAmmo_15cmNebelwerfer_Smoke.label>15см Небелверфер дым ракета</MakeAmmo_15cmNebelwerfer_Smoke.label>
+  <MakeAmmo_15cmNebelwerfer_Smoke.description>Ремесло 15-сантиметровой ракеты Nebelwerfer дым.</MakeAmmo_15cmNebelwerfer_Smoke.description>
+  <MakeAmmo_15cmNebelwerfer_Smoke.jobString>Изготовление 15-сантиметровых дымовых ракет.</MakeAmmo_15cmNebelwerfer_Smoke.jobString>
+  <MakeAmmo_15cmNebelwerfer_EMP.label>15-см ракета Nebelwerfer EMP</MakeAmmo_15cmNebelwerfer_EMP.label>
+  <MakeAmmo_15cmNebelwerfer_EMP.description>Ремешок 15-сантиметровых ракет Nebelwerfer EMP.</MakeAmmo_15cmNebelwerfer_EMP.description>
+  <MakeAmmo_15cmNebelwerfer_EMP.jobString>Изготовление 15-сантиметровых ракет Nebelwerfer EMP.</MakeAmmo_15cmNebelwerfer_EMP.jobString>
+  <MakeAmmo_15cmNebelwerfer_Toxic.label>15-см Небелверфер токсичная ракета</MakeAmmo_15cmNebelwerfer_Toxic.label>
+  <MakeAmmo_15cmNebelwerfer_Toxic.description>Разместите 15-сантиметровые токсичные ракеты.</MakeAmmo_15cmNebelwerfer_Toxic.description>
+  <MakeAmmo_15cmNebelwerfer_Toxic.jobString>Изготовление 15-сантиметровых токсичных ракет.</MakeAmmo_15cmNebelwerfer_Toxic.jobString>
+  <MakeAmmo_37x223mmR_Canister.label>Изготовить 37x223mmR (канистра) картридж x25</MakeAmmo_37x223mmR_Canister.label>
+  <MakeAmmo_37x223mmR_Canister.description>Ремесло 25 37x223mmR (канистерные) патроны.</MakeAmmo_37x223mmR_Canister.description>
+  <MakeAmmo_37x223mmR_Canister.jobString>Изготовление картриджей 37x223mmR (канистер).</MakeAmmo_37x223mmR_Canister.jobString>
+  <MakeAmmo_37x223mmR_Shrapnel.label>сделать 37x223mmR (шрапнельный) картридж x25</MakeAmmo_37x223mmR_Shrapnel.label>
+  <MakeAmmo_37x223mmR_Shrapnel.description>Картриджи Craft 25 37x223mmR (шрапнель).</MakeAmmo_37x223mmR_Shrapnel.description>
+  <MakeAmmo_37x223mmR_Shrapnel.jobString>Изготовление 37x223mmR (шрапнель) патронов.</MakeAmmo_37x223mmR_Shrapnel.jobString>
+  <MakeAmmo_37x223mmR_APDS.label>сделать 37x223mmR (сабот) картридж x25</MakeAmmo_37x223mmR_APDS.label>
+  <MakeAmmo_37x223mmR_APDS.description>Картриджи Craft 25 37x223mmR (сабот).</MakeAmmo_37x223mmR_APDS.description>
+  <MakeAmmo_37x223mmR_APDS.jobString>Изготовление картриджей 37x223mmR (сабот).</MakeAmmo_37x223mmR_APDS.jobString>
+  <MakeAmmo_37x223mmR_EMP.label>Изготовить 37x223mmR (EMP) картридж x25</MakeAmmo_37x223mmR_EMP.label>
+  <MakeAmmo_37x223mmR_EMP.description>Картриджи Craft 25 37x223mmR (EMP).</MakeAmmo_37x223mmR_EMP.description>
+  <MakeAmmo_37x223mmR_EMP.jobString>Изготовление картриджей 37x223mmR (EMP).</MakeAmmo_37x223mmR_EMP.jobString>
+  <MakeAmmo_37x223mmR_AP-HE.label>Изготовить 37x223mmR (AP-HE) картридж x25</MakeAmmo_37x223mmR_AP-HE.label>
+  <MakeAmmo_37x223mmR_AP-HE.description>Картриджи Craft 25 37x223mmR (AP-HE).</MakeAmmo_37x223mmR_AP-HE.description>
+  <MakeAmmo_37x223mmR_AP-HE.jobString>Изготовление картриджей 37x223mmR (AP-HE).</MakeAmmo_37x223mmR_AP-HE.jobString>
+  <MakeAmmo_37x223mmR_Incendiary.label>сделать 37x223mmR (зажигательный) картридж x25</MakeAmmo_37x223mmR_Incendiary.label>
+  <MakeAmmo_37x223mmR_Incendiary.description>Ремесло 25 37x223mmR (зажигательные) патроны.</MakeAmmo_37x223mmR_Incendiary.description>
+  <MakeAmmo_37x223mmR_Incendiary.jobString>Изготовление 37x223mmR (зажигательных) патронов.</MakeAmmo_37x223mmR_Incendiary.jobString>
+</LanguageData>

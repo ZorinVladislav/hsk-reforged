@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AA_Web.label>"Сеть Лиска"</AA_Web.label>
+  <AA_Web.description>Бросьте паутину липкого шелка, которая может ошеломить цель.</AA_Web.description>
+  <AA_BarbedQuills.label>колючие перья</AA_BarbedQuills.label>
+  <AA_BarbedQuills.description>Бросьте три перила, характеризующиеся микроскопическими, обращенными назад заусеницами, которые затрудняют их удаление, когда-то встроенные в плоть.</AA_BarbedQuills.description>
+  <AA_FlameBreathAnimated.label>пламенное дыхание</AA_FlameBreathAnimated.label>
+  <AA_FlameBreathAnimated.description>Выдохните конус перегретого пламени, который воспламеняет легковоспламеняющиеся предметы и обжигает все, что попало на его пути.</AA_FlameBreathAnimated.description>
+  <AA_BlackHiveBolt.label>мерзкая плевка</AA_BlackHiveBolt.label>
+  <AA_BlackHiveBolt.description>Выплюнуть шарик яда, который сжигает плоть и увеличивает токсичное накопление в мишени. Очень эффективен против механоидов.</AA_BlackHiveBolt.description>
+  <AA_FrostWeb.label>Морозная сеть Lisk Web</AA_FrostWeb.label>
+  <AA_FrostWeb.description>Бросьте паутину липкого шелка, которая может оглушить его цель и вызвать обморожение ран.</AA_FrostWeb.description>
+  <AA_FireWeb.label>Огневая сеть</AA_FireWeb.label>
+  <AA_FireWeb.description>Бросьте паутину липкого шелка, которая может оглушить его цель и вызвать ожоги.</AA_FireWeb.description>
+  <AA_LaserBullet.label>лазерный взрыв</AA_LaserBullet.label>
+  <AA_LaserBullet.description>Огонь — это концентрированный всплеск розовой лазерной энергии, которая проходит через цели с точностью и скоростью.</AA_LaserBullet.description>
+  <AA_DarkBolt.label>темный болт</AA_DarkBolt.label>
+  <AA_DarkBolt.description>Огонь — это болт концентрированной темной энергии, которая сжигает все, к чему прикасается.</AA_DarkBolt.description>
+  <AA_AcidicVomit.label>кислотная рвота</AA_AcidicVomit.label>
+  <AA_AcidicVomit.description>Извергнуть коррозионную, кислую желчь, которая тает сквозь броню и плоть, оставляя шипящий след разрушения.</AA_AcidicVomit.description>
+  <AA_Bullet_Rock.label>псих-заряженный рок</AA_Bullet_Rock.label>
+  <AA_Bullet_Rock.description>Погрузитесь в массивный, психически заряженный камень, который трещит энергией, взрывается при ударе и посылает ударные волны по воздуху.</AA_Bullet_Rock.description>
+  <AA_PoisonBolt.label>ядовитый слюна</AA_PoisonBolt.label>
+  <AA_PoisonBolt.description>Выплюнуть шар ядовитой желчи, что увеличивает токсичное накопление в мишени.</AA_PoisonBolt.description>
+  <AA_AcidicWeb.label>кислая сеть «lisk web»</AA_AcidicWeb.label>
+  <AA_AcidicWeb.description>Бросьте паутину липкого шелка, которая может оглушить его цель и вызвать периодические кислотные ожоги.</AA_AcidicWeb.description>
+  <AA_AcidBolt.label>кислотная коса</AA_AcidBolt.label>
+  <AA_AcidBolt.description>Выплюнуть шарик кислой желчи, которая вызывает периодические кислотные ожоги в течение длительного времени.</AA_AcidBolt.description>
+  <AA_Bullet_VenomBarb.label>ядовитый барб</AA_Bullet_VenomBarb.label>
+  <AA_Bullet_VenomBarb.description>Запустите ядовитый барб, который прокалывает плоть и доставляет мощный токсин.</AA_Bullet_VenomBarb.description>
+  <AA_Bullet_VenomBarb_Minor.label>ядовитый барб</AA_Bullet_VenomBarb_Minor.label>
+  <AA_Bullet_VenomBarb_Minor.description>Запустите ядовитый барб, который прокалывает плоть и доставляет мощный токсин.</AA_Bullet_VenomBarb_Minor.description>
+  <AA_Quill.label>колючие перья</AA_Quill.label>
+  <AA_Quill.description>Бросьте три перила, характеризующиеся микроскопическими, обращенными назад заусеницами, которые затрудняют их удаление, когда-то встроенные в плоть.</AA_Quill.description>
+  <AA_RedPoisonBolt.label>ядовитый барб</AA_RedPoisonBolt.label>
+  <AA_RedPoisonBolt.description>Запустите ядовитый барб, который прокалывает плоть и доставляет мощный токсин.</AA_RedPoisonBolt.description>
+  <AA_FireSpit.label>огненная коса</AA_FireSpit.label>
+  <AA_FireSpit.description>Выплюнь шар самовоспламеняющейся жидкости, которая сжигает свою цель.</AA_FireSpit.description>
+  <AA_Plasma.label>пушка четвертая тесла</AA_Plasma.label>
+  <AA_Plasma.description>Огонь из ионизированных плазменных снарядов. В основном используется в обороне.</AA_Plasma.description>
+  <AA_IncendiaryMote.label>тепловой взрывной шлейф</AA_IncendiaryMote.label>
+  <AA_IncendiaryMote.description>Выплюнуть летучий шарик, который прилипает к поверхностям и взрывается через несколько минут в результате всплеска жгучего тепла.</AA_IncendiaryMote.description>
+  <AA_ElectricBolt.label>электрический болт</AA_ElectricBolt.label>
+  <AA_ElectricBolt.description>Разблокируйте жгучий электрический болт, который обжигает плоть и оставляет воздух трескающимся с остаточной жарой.</AA_ElectricBolt.description>
+  <AA_FrostBolt.label>морозный болт</AA_FrostBolt.label>
+  <AA_FrostBolt.description>Огонь ледяной болт, который замораживает плоть при контакте и замедляет цель обморожением.</AA_FrostBolt.description>
+  <AA_GazeAttack.label>нападение</AA_GazeAttack.label>
+  <AA_GazeAttack.description>Излучите тающий взгляд, который заставляет плоть и броню волдыри и разжижаться под интенсивным, сфокусированным теплом.</AA_GazeAttack.description>
+  <AA_WindBolt.label>ветер</AA_WindBolt.label>
+  <AA_WindBolt.description>Выпустить мощный взрыв ветра, который вызывает тупую травму силы.</AA_WindBolt.description>
+  <AA_GreaterVileSpit.label>более гнусная плюнь</AA_GreaterVileSpit.label>
+  <AA_GreaterVileSpit.description>Выбросьте поток мерзкой вредной косы, которая отравляет мясистые мишени, действуя в качестве мощной кислоты против механоидов, растворяя их карапачи штукатурки.</AA_GreaterVileSpit.description>
+</LanguageData>

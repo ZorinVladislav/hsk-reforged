@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Common.label>общий</Common.label>
+  <Uncommon.label>редкость</Uncommon.label>
+  <Rare.label>редкий</Rare.label>
+  <Legendary.label>легендарный</Legendary.label>
+</LanguageData>

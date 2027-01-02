@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <NPC_DiploChange.label>Изменение отношений между фракциями</NPC_DiploChange.label>
+  <NPC_Conquest.label>Захват поселения</NPC_Conquest.label>
+  <NPC_Expansion.label>Расширение территории</NPC_Expansion.label>
+  <NPC_Convert.label>Обращение поселения</NPC_Convert.label>
+</LanguageData>

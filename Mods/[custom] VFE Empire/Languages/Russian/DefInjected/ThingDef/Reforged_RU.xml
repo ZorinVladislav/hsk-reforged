@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_OrbitalSlicer.label>орбитальный слайсер</VFEE_OrbitalSlicer.label>
+  <VFEE_Poison.label>яд</VFEE_Poison.label>
+  <VFEE_UnfinishedOrgan.label>незавершенный орган</VFEE_UnfinishedOrgan.label>
+  <VFEE_UnfinishedOrgan.description>Незаконченный орган.</VFEE_UnfinishedOrgan.description>
+  <VFEE_PipeOrgan.label>орган</VFEE_PipeOrgan.label>
+  <VFEE_PipeOrgan.description>Очень сложный стационарный музыкальный инструмент, созданный в кузнице. Серия настроенных труб воспроизводится с клавиатуры, которая выпускает воздух под давлением для получения желаемого шага, который длится до тех пор, пока нажата клавиша. Сложный и сложный дизайн, наряду с уникальным звуком, который он производит, делают его идеальным аппаратом для подстрекательства концертов дворянства, поскольку его музыка достигает далеко и широко.</VFEE_PipeOrgan.description>
+  <VFEI_ArmoredShuttle.label>бронированный шаттл</VFEI_ArmoredShuttle.label>
+  <VFEI_ArmoredShuttle.description>Имперский корабль, предназначенный для транзита между поверхностью и орбитой или между спутниками планетной системы. Оснащенные двухзвенной автопушкой для наземной поддержки, эти бронированные шаттлы часто приземляются в середине поля боя, чтобы извлечь застрявшие войска.</VFEI_ArmoredShuttle.description>
+  <VFEI_TurretArmoredShuttle.label>Двойная автономная пушка</VFEI_TurretArmoredShuttle.label>
+  <VFEI_TurretArmoredShuttle.description>Мощная, двойная автопушка.</VFEI_TurretArmoredShuttle.description>
+  <VFEE_RoyalSculptureSmall.label>Маленькая императорская скульптура</VFEE_RoyalSculptureSmall.label>
+  <VFEE_RoyalSculptureSmall.description>Кусок материала размером с туловище, вылепленный в художественную форму.</VFEE_RoyalSculptureSmall.description>
+  <VFEE_RoyalSculptureLarge.label>Большая императорская скульптура</VFEE_RoyalSculptureLarge.label>
+  <VFEE_RoyalSculptureLarge.description>Человек-размер кусок материала, вылепленный в художественной форме.</VFEE_RoyalSculptureLarge.description>
+  <VFEE_RoyalSculptureGrand.label>Великая императорская скульптура</VFEE_RoyalSculptureGrand.label>
+  <VFEE_RoyalSculptureGrand.description>Огромная скульптура размером с доминанту в комнате.</VFEE_RoyalSculptureGrand.description>
+  <VFEE_SteleSmall.label>Маленькая стела</VFEE_SteleSmall.label>
+  <VFEE_SteleSmall.description>Тонкая, скромная плита с ограниченными гравюрами по бокам. Стелы использовались с древних времен для увековечения памяти людей, сражений и других важных событий.</VFEE_SteleSmall.description>
+  <VFEE_Bomb.label>бомба</VFEE_Bomb.label>
+  <VFEE_Bomb.description>Маленькая самодельная бомба. Его можно легко обезвредить, если вовремя найти.</VFEE_Bomb.description>
+  <VFEE_Turret_StrikerTurret.label>башня нападающего</VFEE_Turret_StrikerTurret.label>
+  <VFEE_Turret_StrikerTurret.description>Перепроектированный грузовой контейнер, предназначенный для захоронения стабилизирующих ног при ударе и развертывания мощной башни. Имеет ограниченный запас батарей и боеприпасов и самоуничтожается, если он либо иссякнет, либо будет достаточно поврежден.</VFEE_Turret_StrikerTurret.description>
+  <VFEE_Gun_StrikerTurret.label>пушка для нападающих</VFEE_Gun_StrikerTurret.label>
+  <VFEE_Gun_StrikerTurret.description>Мощная башня, установленная на падении падежника.</VFEE_Gun_StrikerTurret.description>
+  <VFEE_GrandTable.label>Большой стол</VFEE_GrandTable.label>
+  <VFEE_GrandTable.description>Роскошный, красивый золотой стол, подходящий для высокорожденных, сам по себе является произведением искусства. Люди едят со столов, когда стулья стоят перед ними.</VFEE_GrandTable.description>
+  <VFEE_GrandChair.label>Большой стул</VFEE_GrandChair.label>
+  <VFEE_GrandChair.description>Удобный и элегантный стул, он сам по себе является произведением искусства. Может использоваться на столах, рабочих станциях и в других местах.</VFEE_GrandChair.description>
+  <VFEE_ImperialBanner.label>Императорский флаг</VFEE_ImperialBanner.label>
+  <VFEE_ImperialBanner.description>Декоративная полоса ткани, свисающая с вертикальной деревянной рамы. Подходит для королевских комнат.</VFEE_ImperialBanner.description>
+  <VFEE_RoyalStool.label>королевский стул</VFEE_RoyalStool.label>
+  <VFEE_RoyalStool.description>Роскошный золотой инкрустированный стул, подходящий для дворянства. Может использоваться на столах, рабочих станциях и в других местах.</VFEE_RoyalStool.description>
+  <VFEE_StellicThrone.label>Стеллический трон медитации</VFEE_StellicThrone.label>
+  <VFEE_StellicThrone.description>Титанический, богато украшенный стул, предназначенный для псикастера, ориентированного на достоинство, чтобы сидеть и медитировать. Царствование на троне — это форма медитации, которая создает психоцентр. Для любителей псикастеров более впечатляющие медитативные троны и тронные залы увеличивают скорость усиления псифокуса.</VFEE_StellicThrone.description>
+  <VFEE_Candelabra.label>канделябра</VFEE_Candelabra.label>
+  <VFEE_Candelabra.description>Искусственная, художественная электрическая стоячая лампа, которая освещает область. Людям нужен свет, чтобы двигаться и работать на полной скорости.</VFEE_Candelabra.description>
+  <VFEE_RoyalMirror.label>Королевское зеркало</VFEE_RoyalMirror.label>
+  <VFEE_RoyalMirror.description>Красивое и элегантное зеркало. Предоставляет небольшой бонус за комфорт на всех близлежащих кроватях. Размещение более одного зеркала рядом с одной кроватью не имеет никакого эффекта.</VFEE_RoyalMirror.description>
+  <VFEE_Aperitif.label>аперитив</VFEE_Aperitif.label>
+  <VFEE_Aperitif.description>Безалкогольный, приятно легкий, цитрусовый и слегка горький аперитив, который обязан своим ароматом и ароматами сладким и горьким апельсинам, ревеню и императорскому мастерству. Питье его вызывает тяжелую, но безболезненную рвоту, полностью очищая желудок и вкусовые рецепторы. Рецепт аперитива хранится в секрете гильдий гостеприимства Империи, и никто не смог воссоздать этот прекрасный деликатес на поверхности райского мира.\n\nИмператорское дворянство любит аперитив за его способность очищать пищу от пищеварительной системы, позволяя им потреблять еще больше самой лучшей имперской пищи.</VFEE_Aperitif.description>
+  <VFEI_ArmoredShuttleIncoming.label>Бронированный шаттл (входящий)</VFEI_ArmoredShuttleIncoming.label>
+  <VFEI_ArmoredShuttleLeaving.label>Бронированный шаттл (уход)</VFEI_ArmoredShuttleLeaving.label>
+  <VFEE_DropPodIncoming_Building.label>стручковый (входящий)</VFEE_DropPodIncoming_Building.label>
+  <VFEE_Apparel_ArmorDeserter.label>броня дезертира</VFEE_Apparel_ArmorDeserter.label>
+  <VFEE_Apparel_ArmorDeserter.description>Костюм из брони с тяжелым двигателем, построенный для максимальной защиты за счет мобильности. Тяжелые слоистые пластины с твердыми абляционными покрытиями останавливают все, кроме самых хорошо продуманных или мощных атак. Нейро-метические помощники не позволяют массовому весу костюма полностью обездвижить владельца, но костюм все еще довольно громоздкий.\n\nПервоначально сложный костюм престижных доспехов, он был модифицирован для более широкого использования эльтексного плетения, чтобы улучшить производительность псикастеров. Это происходит за счет удаления помех броневой обшивки, но усиливает психическую чувствительность и рассеивание нервного тепла.</VFEE_Apparel_ArmorDeserter.description>
+  <VFEE_Apparel_ArmorAbsolver.label>броня абсолвера</VFEE_Apparel_ArmorAbsolver.label>
+  <VFEE_Apparel_ArmorAbsolver.description>Высокотехнологичный костюм с мощной броней с слоистыми пластинами из пластилина и датчиками с несколькими спектрами, которые подают телеметрические данные пользователю и внешней оболочке. Хотя он обеспечивает отличную защиту, его основная цель состоит в том, чтобы скрыть пользователя, используя сложную оптическую камуфляжную систему при настройке и оказании помощи в их движении. Такая броня доступна только элитным убийцам Софийской империи из-за ограниченного производства.</VFEE_Apparel_ArmorAbsolver.description>
+  <VFEE_Apparel_JanissaryCuirass.label>Яниссарский кирас</VFEE_Apparel_JanissaryCuirass.label>
+  <VFEE_Apparel_JanissaryCuirass.description>Набор поддонов и шейной щитки, которая простирается вниз по груди владельца, сделанная из слоистых пластинок из пластыря. Хотя он обеспечивает высокую защиту для этих областей, он больше похож на символ статуса и предназначен для ношения поверх одежды и под броней, не влияя на мобильность.</VFEE_Apparel_JanissaryCuirass.description>
+  <VFE_Apparel_StellicRobe.label>чешуйчатый халат</VFE_Apparel_StellicRobe.label>
+  <VFE_Apparel_StellicRobe.description>Славный, длинный и плавный халат, вышитый сложными декоративными конструкциями.</VFE_Apparel_StellicRobe.description>
+  <VFEE_Apparel_TechfriarCrown.label>Технопарк Crown</VFEE_Apparel_TechfriarCrown.label>
+  <VFEE_Apparel_TechfriarCrown.description>Очень сложная маска, оснащенная передовыми технологиями, которая известна только высокопоставленным софийским протоиереям. Разработан для ношения назначенными исследователями, чтобы они могли продвигать потребности империи без отдыха.\n\nИнкрустированный техпринт будет синхронизировать и стимулировать мозг пользователя, когда он выполняет исследования, эффективно удваивая скорость исследования, а также восстанавливая его потребности в отдыхе и отдыхе.</VFEE_Apparel_TechfriarCrown.description>
+  <VFEE_Apparel_AbsolverHelmet.label>шлем с отпущением грехов</VFEE_Apparel_AbsolverHelmet.label>
+  <VFEE_Apparel_AbsolverHelmet.description>Высокотехнологичный шлем с твердой оболочкой из пластилина и датчиками многоспектрального действия, которые подают телеметрические данные пользователю и внешней оболочке. Хотя он обеспечивает отличную защиту, его основная цель состоит в том, чтобы скрыть пользователя, используя сложную оптическую камуфляжную систему, в то же время предоставляя решения для стрельбы с использованием стратегической информации в режиме реального времени. Такая броня доступна только элитным убийцам Софийской империи из-за ограниченного производства.</VFEE_Apparel_AbsolverHelmet.description>
+  <VFEE_Apparel_DeserterHelmet.label>шлем дезертира</VFEE_Apparel_DeserterHelmet.label>
+  <VFEE_Apparel_DeserterHelmet.description>Тяжело бронированный высокотехнологичный шлем, с твердой штукатуркой и косвенной визуальной системой для углов нефронтального обзора. Он защищает от всех, кроме самых мощных или к счастью направленных выстрелов.\n\nПервоначально стандартный шлем катафракта, он был модифицирован, чтобы включать в себя линию стрельбы за счет удаления накладки, жертвуя защитой для улучшения наступательных возможностей.</VFEE_Apparel_DeserterHelmet.description>
+  <VFEE_Apparel_JanissaryHelmet.label>шлем янычара</VFEE_Apparel_JanissaryHelmet.label>
+  <VFEE_Apparel_JanissaryHelmet.description>Высокотехнологичный бронированный шлем со встроенным статусным компьютером и защитной пластиной-пластиком.\n\nВключает в себя позолоченный противогаз, который обеспечивает полную защиту от газовых атак, таких как токсичные среды.</VFEE_Apparel_JanissaryHelmet.description>
+  <VFEE_ImperialSlab.label>императорская плита</VFEE_ImperialSlab.label>
+  <VFEE_ImperialSlab.description>Каменный барельеф императорских образов для украшения пола.</VFEE_ImperialSlab.description>
+  <VFEE_LargeRoyalRug.label>Большой королевский ковер</VFEE_LargeRoyalRug.label>
+  <VFEE_LargeRoyalRug.description>Затейливый коврик с узором в имперском стиле, для украшения пола.</VFEE_LargeRoyalRug.description>
+  <VFEE_GrandRoyalRug.label>Большой королевский ковер</VFEE_GrandRoyalRug.label>
+  <VFEE_GrandRoyalRug.description>Величественный ковер с узором в имперском стиле, для украшения пола.</VFEE_GrandRoyalRug.description>
+  <VFEE_MeleeWeapon_ToxbladeBladelink.label>персонифицированный токсический клинок</VFEE_MeleeWeapon_ToxbladeBladelink.label>
+  <VFEE_MeleeWeapon_ToxbladeBladelink.description>Оборонительное оружие ближнего боя, обычно присваиваемое каждому императорскому дворянину ранга Йоман или выше. В то время как бронепробиваемость сравнима с пластичными лезвиями, основная функция заключается в раздаче кислотоносных жидкостей и токсичных паров при наносимых порезах. Эффект длится всего несколько секунд и наносится примерно половину времени из-за ограниченных размеров оружия.</VFEE_MeleeWeapon_ToxbladeBladelink.description>
+  <VFEE_MeleeWeapon_Toxblade.label>токсический клинок</VFEE_MeleeWeapon_Toxblade.label>
+  <VFEE_MeleeWeapon_Toxblade.description>Оборонительное оружие ближнего боя, обычно присваиваемое каждому императорскому дворянину ранга Йоман или выше. В то время как бронепробиваемость сравнима с пластичными лезвиями, основная функция заключается в раздаче кислотоносных жидкостей и токсичных паров при наносимых порезах. Эффект длится всего несколько секунд и наносится примерно половину времени из-за ограниченных размеров оружия.</VFEE_MeleeWeapon_Toxblade.description>
+  <VEE_Gun_Fletcher.label>флэтчер</VEE_Gun_Fletcher.label>
+  <VEE_Gun_Fletcher.description>Снайперская винтовка сверхдлинной дальности, которая стреляет стабилизированными плавниками флешетками с подкисляющими инжекторами. Из-за их смертоносности и опасности попасть в руки врага, они всегда биокодированы и будут самоуничтожаться, если их владелец либо умрет, либо будет разоружен. Смертельно для органики и почти бесполезно против неорганических веществ, таких как механоиды.\n\nЦели, поражаемые этими флешетами, будут наноситься неустойчивым вариантом подкисляющих жидкостей, предназначенных для растворения цели изнутри, а не уничтожения их оборудования. Кислота будет бушевать в организме цели и обычно приводит к растворению жизненно важных органов, однако летальность не гарантируется.</VEE_Gun_Fletcher.description>
+  <VFEE_Bullet_FletcherDart.label>Флетчер Дарт</VFEE_Bullet_FletcherDart.label>
+  <VFEE_Gun_ChargeThumper.label>хулиган</VFEE_Gun_ChargeThumper.label>
+  <VFEE_Gun_ChargeThumper.description>Модифицированный штурмовой дробовик с заряженным выстрелом, который включает в себя механоидальную технологию. Восстановленные пушки были переделаны, чтобы произвести портативное оружие дальнего радиуса действия, способное стрелять тупыми снарядами. Довольно мощные, но малой дальности, с высокими характеристиками против конструкций и сильно бронированных целей.</VFEE_Gun_ChargeThumper.description>
+  <VFEE_Bullet_ChargeThumper.label>хламовый заряд</VFEE_Bullet_ChargeThumper.label>
+</LanguageData>

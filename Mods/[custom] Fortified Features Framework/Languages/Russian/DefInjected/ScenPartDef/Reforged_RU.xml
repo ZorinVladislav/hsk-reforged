@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_PrefabGen.label>Начнем с префаба</FFF_PrefabGen.label>
+  <FFF_AddStartingStructure.label>Добавить пользовательскую структуру в стартовую карту</FFF_AddStartingStructure.label>
+  <FFF_ForcedFactionGoodwill.label>Принудительные фракционные отношения</FFF_ForcedFactionGoodwill.label>
+  <FFF_PlayerPawnsArriveGravship.label>Прибытие в Гравий</FFF_PlayerPawnsArriveGravship.label>
+  <FFF_Huntdown.label>охота</FFF_Huntdown.label>
+</LanguageData>

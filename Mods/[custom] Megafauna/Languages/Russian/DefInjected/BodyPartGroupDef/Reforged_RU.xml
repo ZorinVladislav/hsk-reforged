@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FangsAttackTool.label>клыки</FangsAttackTool.label>
+  <TailWeapon.label>хвостовой клуб</TailWeapon.label>
+  <GlyptodonShellGroup.label>снаряд</GlyptodonShellGroup.label>
+  <FeetGroup.label>ноги</FeetGroup.label>
+  <LeftPincer.label>левый пинсер</LeftPincer.label>
+  <LeftPincer.labelShort>клешня</LeftPincer.labelShort>
+  <RightPincer.label>правый пинсер</RightPincer.label>
+  <RightPincer.labelShort>клешня</RightPincer.labelShort>
+  <Stinger.label>жало</Stinger.label>
+  <Stinger.labelShort>жало</Stinger.labelShort>
+</LanguageData>

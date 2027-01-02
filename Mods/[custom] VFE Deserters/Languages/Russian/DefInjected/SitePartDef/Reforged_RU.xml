@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFED_PlotMission_Raid.label>благородный особняк</VFED_PlotMission_Raid.label>
+  <VFED_PlotMission_Raid.description>Особняк для благородного.</VFED_PlotMission_Raid.description>
+  <VFED_PlotMission_DownedShuttle.label>сбитый шаттл</VFED_PlotMission_DownedShuttle.label>
+  <VFED_PlotMission_DownedShuttle.description>Сбитый шаттл с благородным грузом.</VFED_PlotMission_DownedShuttle.description>
+  <VFED_TechPrinter.label>Центр техпринтеров</VFED_TechPrinter.label>
+  <VFED_TechPrinter.description>Имперский центр техпринтеров.</VFED_TechPrinter.description>
+  <VFED_AerodroneStation.label>станция аэродрона</VFED_AerodroneStation.label>
+  <VFED_AerodroneStation.description>Имперская станция аэродрона.</VFED_AerodroneStation.description>
+  <VFED_ControlStation.label>станция управления</VFED_ControlStation.label>
+  <VFED_ControlStation.description>Имперская станция управления.</VFED_ControlStation.description>
+  <VFED_ZeusCannonComplex.label>комплекс пушек зевса</VFED_ZeusCannonComplex.label>
+  <VFED_ZeusCannonComplex.description>Тайная имперская установка, оснащенная большим количеством мощных зевсовых пушек, способна сбивать с орбиты крупные объекты.</VFED_ZeusCannonComplex.description>
+  <VFED_DeadDrop.label>мертвый</VFED_DeadDrop.label>
+  <VFED_DeadDrop.description>Мертвая капля от нашего контакта с дезертиром.</VFED_DeadDrop.description>
+  <VFED_ImperialConvoy.label>Имперский конвой</VFED_ImperialConvoy.label>
+  <VFED_ImperialConvoy.description>Имперский конвой.</VFED_ImperialConvoy.description>
+  <VFED_EmpireRuins.label>Разбитый имперский флагман</VFED_EmpireRuins.label>
+  <VFED_EmpireRuins.description>Бывший флагман Империи, теперь разбившийся.</VFED_EmpireRuins.description>
+  <VFED_ShuttleStagingPost.label>Пост для шаттлов</VFED_ShuttleStagingPost.label>
+  <VFED_ShuttleStagingPost.description>Имперский челночный постановочный пост.</VFED_ShuttleStagingPost.description>
+  <VFED_Underfarm.label>Императорское подсобное хозяйство</VFED_Underfarm.label>
+  <VFED_Underfarm.description>Императорское подсобное хозяйство.</VFED_Underfarm.description>
+  <VFED_SupplyDepot.label>склад снабжения</VFED_SupplyDepot.label>
+  <VFED_SupplyDepot.description>Имперский склад снабжения.</VFED_SupplyDepot.description>
+</LanguageData>

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <FFF.Message.BillSuspended>{1} cannot perform {0} in the current environment</FFF.Message.BillSuspended>
+
+  <FFF.Cannot.TableNotInCleanRoom>Requires a dust-free environment with cleanliness above {1}. Current: {0}</FFF.Cannot.TableNotInCleanRoom>
+  <FFF.Cannot.TableNotInTemperatureBetween>Requires a stable room temperature between {1} and {2}. Current: {0}</FFF.Cannot.TableNotInTemperatureBetween>
+
+  <FFF.Cannot.TableNotInLightnessBetween>Requires steady light between {1} and {2}. Current: {0}</FFF.Cannot.TableNotInLightnessBetween>
+  <FFF.Cannot.TableNotInLightness>Requires a bright environment with light above {1}. Current: {0}</FFF.Cannot.TableNotInLightness>
+  <FFF.Cannot.TableNotInDarkness>Requires a dark environment with light below {1}. Current: {0}</FFF.Cannot.TableNotInDarkness>
+
+  <FFF.Cannot.TableNotInPressureBetween>Requires a pressurized environment with vacuum between {1} and {2}. Current: {0}</FFF.Cannot.TableNotInPressureBetween>
+  <FFF.Cannot.TableNotInPressure>Requires a pressurized environment with vacuum below {1}. Current: {0}</FFF.Cannot.TableNotInPressure>
+  <FFF.Cannot.TableNotInVacuum>Requires a low-pressure environment with vacuum above {1}. Current: {0}</FFF.Cannot.TableNotInVacuum>
+
+  <FFF.Cannot.TableNotInMicroGravity>Requires a microgravity environment</FFF.Cannot.TableNotInMicroGravity>
+
+  <FFF.EnvironmentRestriction>required environment</FFF.EnvironmentRestriction>
+
+  <FFF.CleanRoom>Indoor cleanliness above: {0}</FFF.CleanRoom>
+  <FFF.Temperature>Indoor temperature between: {0} ~ {1}</FFF.Temperature>
+
+  <FFF.LightnessDarkness>indoor brightness between: {0} ~ {1}</FFF.LightnessDarkness>
+  <FFF.Lightness>Indoor brightness above: {0}</FFF.Lightness>
+  <FFF.Darkness>Indoor brightness below: {0}</FFF.Darkness>
+
+  <FFF.PressureVacuum>Vacuum between: {0} ~ {1}</FFF.PressureVacuum>
+  <FFF.Vacuum>Vacuum above: {0}</FFF.Vacuum>
+
+  <FFF.MicroGravity>Microgravity</FFF.MicroGravity>
+
+  <!-- Used in ModExt_EnvironmentalBill.ValidateBillOnce with pressure percentage arg -->
+  <FFF.PressureRestriction>Requires pressure: {0}</FFF.PressureRestriction>
+
+  <FFF.Cannot.TableEnvironmentUnknown>the environment around the workbench cannot be determined.</FFF.Cannot.TableEnvironmentUnknown>
+
+  <!-- ===== Facility-granted environmental exemptions (CompEnvironmentExemption) ===== -->
+  <FFF.EnvironmentExemption.Label>Environmental exemption</FFF.EnvironmentExemption.Label>
+  <FFF.EnvironmentExemption.Desc>While linked and active, this facility waives or relaxes the environmental requirements of recipes crafted at the connected workbench.</FFF.EnvironmentExemption.Desc>
+  <FFF.EnvironmentExemption.Inactive>inactive</FFF.EnvironmentExemption.Inactive>
+  <FFF.EnvironmentExemption.NoneLabel>none</FFF.EnvironmentExemption.NoneLabel>
+  <FFF.EnvironmentExemption.StatusLine>Exempted: {0}</FFF.EnvironmentExemption.StatusLine>
+  <FFF.EnvironmentExemption.RecipeNote>(may be waived by a linked facility)</FFF.EnvironmentExemption.RecipeNote>
+
+  <FFF.EnvironmentExemption.Cleanliness>cleanliness</FFF.EnvironmentExemption.Cleanliness>
+  <FFF.EnvironmentExemption.Temperature>temperature</FFF.EnvironmentExemption.Temperature>
+  <FFF.EnvironmentExemption.Lightness>minimum light</FFF.EnvironmentExemption.Lightness>
+  <FFF.EnvironmentExemption.Darkness>maximum light</FFF.EnvironmentExemption.Darkness>
+  <FFF.EnvironmentExemption.Pressure>pressure</FFF.EnvironmentExemption.Pressure>
+  <FFF.EnvironmentExemption.Vacuum>vacuum</FFF.EnvironmentExemption.Vacuum>
+  <FFF.EnvironmentExemption.MicroGravity>microgravity</FFF.EnvironmentExemption.MicroGravity>
+
+  <FFF.EnvironmentExemption.CleanlinessOffset>cleanliness -{0}</FFF.EnvironmentExemption.CleanlinessOffset>
+  <FFF.EnvironmentExemption.TemperatureOffset>temperature ±{0}</FFF.EnvironmentExemption.TemperatureOffset>
+  <FFF.EnvironmentExemption.LightnessOffset>minimum light -{0}</FFF.EnvironmentExemption.LightnessOffset>
+  <FFF.EnvironmentExemption.DarknessOffset>maximum light +{0}</FFF.EnvironmentExemption.DarknessOffset>
+  <FFF.EnvironmentExemption.PressureOffset>maximum vacuum +{0}</FFF.EnvironmentExemption.PressureOffset>
+  <FFF.EnvironmentExemption.VacuumOffset>minimum vacuum -{0}</FFF.EnvironmentExemption.VacuumOffset>
+
+</LanguageData>

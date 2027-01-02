@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_Hellfire_Warhead_HEAT.label>тандемная боеголовка с формами заряда</FFF_Hellfire_Warhead_HEAT.label>
+  <FFF_Hellfire_Warhead_HEAT.description>Тандемная боеголовка с заряженной формой. Небольшой первый заряд побеждает реактивную броню, поэтому основной заряд может нанести ущерб внутри цели. Небольшой взрыв, концентрированные повреждения.</FFF_Hellfire_Warhead_HEAT.description>
+  <FFF_Hellfire_Warhead_BlastFrag.label>взрывоопасная боевая часть</FFF_Hellfire_Warhead_BlastFrag.label>
+  <FFF_Hellfire_Warhead_BlastFrag.description>Боеголовка с осколочной осколочной частью. Она отказывается от проникновения для более эффективного смертельного радиуса против пехоты.</FFF_Hellfire_Warhead_BlastFrag.description>
+  <FFF_Hellfire_Warhead_Thermobaric.label>термобарическая боеголовка</FFF_Hellfire_Warhead_Thermobaric.label>
+  <FFF_Hellfire_Warhead_Thermobaric.description>Термобарическая боеголовка, которая горит вместо того, чтобы раздробиться. Взрыв небольшой, но он очень эффективен против врагов в помещении и в бункерах.</FFF_Hellfire_Warhead_Thermobaric.description>
+  <FFF_Hellfire_Warhead_Kinetic.label>кинетическая боеголовка клинка</FFF_Hellfire_Warhead_Kinetic.label>
+  <FFF_Hellfire_Warhead_Kinetic.description>Инертная боеголовка с выскочившими лезвиями и почти без взрывчатки. Отличное отношение к персоналу.</FFF_Hellfire_Warhead_Kinetic.description>
+  <FFF_Hellfire_Guidance_Inertial.label>инерционное руководство</FFF_Hellfire_Guidance_Inertial.label>
+  <FFF_Hellfire_Guidance_Inertial.description>Инерциальное руководство без распознавания цели и без терминального руководства. Воздействие рассеивается вокруг центра карты цели. Он не запирается на здания или существа.</FFF_Hellfire_Guidance_Inertial.description>
+  <FFF_Hellfire_Guidance_Imaging.label>автоматический поиск изображений</FFF_Hellfire_Guidance_Imaging.label>
+  <FFF_Hellfire_Guidance_Imaging.description>Автоматический искатель изображений, который нацелен на вражеских существ на открытом воздухе, выбирая сначала наиболее опасные, а затем самые большие. Он игнорирует кого-либо под крышей и возвращается к инерционному руководству, если не находит цели.</FFF_Hellfire_Guidance_Imaging.description>
+  <FFF_Hellfire_Guidance_IIR.label>Искатель инфракрасного излучения</FFF_Hellfire_Guidance_IIR.label>
+  <FFF_Hellfire_Guidance_IIR.description>Искатель инфракрасного изображения. Он нацелен на самое горячее закрытое помещение, если оно по крайней мере на 15 ° C теплее, чем снаружи, в противном случае это самое большое существо на карте цели. Огонь и забвение: не требуется оператор, линия обзора или лазер.</FFF_Hellfire_Guidance_IIR.description>
+  <FFF_Hellfire_Guidance_Laser.label>лазерный искатель</FFF_Hellfire_Guidance_Laser.label>
+  <FFF_Hellfire_Guidance_Laser.description>Полуактивный лазерный искатель. Он находится на точке, отмеченной на карте цели лазерным указателем, и попадает на инерционное наведение, если нет действительной цели.</FFF_Hellfire_Guidance_Laser.description>
+  <FFF_Hellfire_Guidance_MMW.label>радар-искатель миллиметровой волны</FFF_Hellfire_Guidance_MMW.label>
+  <FFF_Hellfire_Guidance_MMW.description>Радар-искатель миллиметровой волны. Он нацелен на самое большое вражеское здание или самое большое вражеские существа, если нет зданий. Не нужно ни оператора, ни четкой погоды.</FFF_Hellfire_Guidance_MMW.description>
+  <FFF_Hellfire_Payload_None.label>без полезной нагрузки</FFF_Hellfire_Payload_None.label>
+  <FFF_Hellfire_Payload_None.description>Никакого вторичного заряда. Боеголовка делает всю работу.</FFF_Hellfire_Payload_None.description>
+  <FFF_Hellfire_Payload_HE.label>вторичный взрывоопасный заряд</FFF_Hellfire_Payload_HE.label>
+  <FFF_Hellfire_Payload_HE.description>Небольшой второй заряд, который взрывается после боеголовки, немного расширяя радиус поражения.</FFF_Hellfire_Payload_HE.description>
+  <FFF_Hellfire_Payload_FragSleeve.label>рукав фрагментации</FFF_Hellfire_Payload_FragSleeve.label>
+  <FFF_Hellfire_Payload_FragSleeve.description>Предварительно фрагментированный рукав, обмотанный вокруг боеголовки. Он распыляет плотные осколки над районом удара, сильно раня выставленную пехоту, но его вес стоит четверти дальности ракеты.</FFF_Hellfire_Payload_FragSleeve.description>
+  <FFF_Hellfire_Payload_Chaff.label>распределитель</FFF_Hellfire_Payload_Chaff.label>
+  <FFF_Hellfire_Payload_Chaff.description>Дозатор из мягких и радиолокационных стримеров. Каждый связки может сломать один вражеский блок управления огнем, но поставки ограничены.</FFF_Hellfire_Payload_Chaff.description>
+  <FFF_LightLoiter_Guidance_Imaging.label>искатель распознавания изображений</FFF_LightLoiter_Guidance_Imaging.label>
+  <FFF_LightLoiter_Guidance_Imaging.description>Компактный искатель камеры с бортовым распознаванием цели. Он запирается на вражеских существ в открытом воздухе и отслеживает их по мере движения. Если он не найдет цель, управление полетом мародера может удерживать над головой и продолжать поиск.</FFF_LightLoiter_Guidance_Imaging.description>
+  <FFF_Payload_Loiter.label>Управление полетом шлюпки</FFF_Payload_Loiter.label>
+  <FFF_Payload_Loiter.description>Программное обеспечение для управления полетом и дополнительный запас топлива для размещаемых боеприпасов. Если искатель ничего не находит, дрон машет над целью и продолжает поиск, погружаясь на инерциальную точку удара только тогда, когда его время иссякнет.\n\nЗащита терминала может сбить его, пока он не сойдет с дистанции.</FFF_Payload_Loiter.description>
+  <FFF_Light_Warhead_HE.label>Светлая головная часть</FFF_Light_Warhead_HE.label>
+  <FFF_Light_Warhead_HE.description>Компактная взрывоопасная боеголовка размером со легкие ракеты.</FFF_Light_Warhead_HE.description>
+  <FFF_Light_Guidance_IR.label>искатель тепловой подписи</FFF_Light_Guidance_IR.label>
+  <FFF_Light_Guidance_IR.description>Пассивный инфракрасный искатель, который живет на жаре. Он нацелен на самую горячую комнату в помещении, если она по крайней мере на 15 ° C теплее, чем снаружи, и попадает на инерционное наведение, если нет действительной цели.</FFF_Light_Guidance_IR.description>
+</LanguageData>

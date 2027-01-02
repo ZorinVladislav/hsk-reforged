@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <FFF.ColonistCount>Colonists on this map: {0}</FFF.ColonistCount>
+
+  <FFF.MessageCooldownRemaining>Device cooling down: {0} remaining</FFF.MessageCooldownRemaining>
+
+  <FFF.MessageDeviceReady>{0} has finished cooling down and is operational again.</FFF.MessageDeviceReady>
+
+  <FFF.DeviceIntercepted>Shielding device intercepted: {0}</FFF.DeviceIntercepted>
+  
+  <FFF.Shielded>Shielded</FFF.Shielded>
+  
+</LanguageData>

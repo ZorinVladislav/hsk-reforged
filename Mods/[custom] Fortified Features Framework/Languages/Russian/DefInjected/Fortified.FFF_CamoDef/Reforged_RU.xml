@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FFF_Camo_Army.label>армейское камуфляжное</FFF_Camo_Army.label>
+  <FFF_Camo_ArmyDark.label>Армейское камуфляжное тёмное</FFF_Camo_ArmyDark.label>
+  <FFF_Camo_Digital.label>Цифровое камуфляжное</FFF_Camo_Digital.label>
+  <FFF_Camo_DigitalDark.label>Цифровое камуфляжное тёмное</FFF_Camo_DigitalDark.label>
+  <FFF_Camo_Hex.label>камуфляж шестиугольника</FFF_Camo_Hex.label>
+  <FFF_Camo_Marine.label>Морской камуфляж</FFF_Camo_Marine.label>
+</LanguageData>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Unrestricted -->
+  <FFF.Drone.NoRestrict>无限制</FFF.Drone.NoRestrict>
+  <!-- EN: Set the allowed area for drones. Newly deployed and active drones automatically follow the platform's area setting. -->
+  <FFF.Drone.AllowedAreaDesc>设置许可活动区域，新部署以及部署中的无人机将自动同步平台的活动区设置。</FFF.Drone.AllowedAreaDesc>
+
+  <!-- EN: control platform unavailable -->
+  <FFF.Drone.NoControlPlatform>主控平台不可用</FFF.Drone.NoControlPlatform>
+  <!-- EN: No control -->
+  <FFF.Drone.NoController>没有主控</FFF.Drone.NoController>
+  <!-- EN: platform not controlled -->
+  <FFF.Drone.ControllerNotInControl>主控不受控制</FFF.Drone.ControllerNotInControl>
+  <!-- EN: platform not drafted -->
+  <FFF.Drone.ControllerNotDrafted>主控未受征召</FFF.Drone.ControllerNotDrafted>
+  <!-- EN: platform is not on this map -->
+  <FFF.Drone.ControllerNotInMap>主控不存在于地图内</FFF.Drone.ControllerNotInMap>
+
+  <!-- EN: Detonates its explosive payload on collision -->
+  <FFF.ExplosiveOnDead>机体在碰撞后会引爆携带的爆炸物</FFF.ExplosiveOnDead>
+
+  <!-- EN: Prioritize filling {0}x{1} -->
+  <FFF.FillMechPlatform>优先填充{0}x{1}</FFF.FillMechPlatform>
+
+  <!-- EN: Return to platform -->
+  <FFF.Drone.Return>返回部署平台</FFF.Drone.Return>
+  <!-- EN: Return to the deployment platform and shut down, recovering the deployment cost. -->
+  <FFF.Drone.ReturnDesc>返回部署平台并关机，退回部署时的消耗。</FFF.Drone.ReturnDesc>
+
+  <!-- EN: The deployment platform for {0} is unavailable -->
+  <FFF.Drone.NoPlatform>{0}的部署平台不可用</FFF.Drone.NoPlatform>
+
+  <!-- EN: Deploy {0} -->
+  <FFF.DeployDrone>部署 {0}</FFF.DeployDrone>
+  <!-- EN: Consume stored {0} to deploy up to {1} {2} drones. They all shut down if the platform is destroyed. When low on charge they return to the platform on their own, recovering the deployment cost. -->
+  <FFF.DeployDroneDesc>消耗存储的{0}，部署最多{1}架{2}无人机。平台被破坏时它们会全部关停；电量不足时会自动返回平台，并退回部署时的消耗。</FFF.DeployDroneDesc>
+
+  <!-- EN: Auto Deploy -->
+  <FFF.AutoDeploy>自动部署</FFF.AutoDeploy>
+  <!-- EN: Command this platform to automatically deploy and undeploy drones at a stable interval. -->
+  <FFF.AutoDeployDesc>命令此平台以稳定的间隔自动部署与回收无人机。</FFF.AutoDeployDesc>
+  <!-- EN: Auto deploy enabled -->
+  <FFF.AutoDeployEnabled>自动部署激活</FFF.AutoDeployEnabled>
+
+  <!-- EN: Retract all {0} -->
+  <FFF.RetractDrones>收回所有 {0}</FFF.RetractDrones>
+  <!-- EN: Recall all {0} controlled by this platform, recovering the {1} spent to deploy them. -->
+  <FFF.RetractDronesDesc>让此平台控制的所有{0}返回，并退回部署时消耗的{1}。</FFF.RetractDronesDesc>
+
+
+  <!-- EN: Deploy type: {0} -->
+  <FFF.Drone.SelectKind>部署型号：{0}</FFF.Drone.SelectKind>
+  <!-- EN: Choose which unit type this platform deploys. Units already in the field are not affected. -->
+  <FFF.Drone.SelectKindDesc>选择这座平台要部署的无人机型号。已经在场上的单位不受影响。</FFF.Drone.SelectKindDesc>
+  <!-- EN: requires {0} -->
+  <FFF.Drone.KindLocked>需要 {0}</FFF.Drone.KindLocked>
+  <!-- EN: No deployable unit type available -->
+  <FFF.Drone.NoSpawnKind>没有可部署的型号</FFF.Drone.NoSpawnKind>
+  <!-- EN: drones -->
+  <FFF.Drone.GenericPlural>无人机</FFF.Drone.GenericPlural>
+
+</LanguageData>

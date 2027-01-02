@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FTF_CurrentOperator>Оператор:</FTF_CurrentOperator>
+  <FTF_RequireOperator>Требуется оператор</FTF_RequireOperator>
+  <FT_BunkerFacility_EnterText>Занять укрепление</FT_BunkerFacility_EnterText>
+  <FT_BunkerFacility_ExitText>Покинуть укрепление</FT_BunkerFacility_ExitText>
+  <FT_DisabledUndrafted>Не составленный</FT_DisabledUndrafted>
+  <FT_BillRequires_Mass>требует превышения общего качества {0}</FT_BillRequires_Mass>
+  <FT_BillRequires_MarketValue>Требует, чтобы общая цена превысила {0}</FT_BillRequires_MarketValue>
+  <FT_CannotPlaceWithoutWall>Его нужно поместить на стену или дверь.</FT_CannotPlaceWithoutWall>
+  <FT_MustOnACoverBuilding>Его нужно поместить на укрытие.</FT_MustOnACoverBuilding>
+  <FT_StopWarmup>Прекратить трансляцию</FT_StopWarmup>
+  <FT_StartWarmup>Начало трансляции</FT_StartWarmup>
+  <FT_NotCooldown>Невозможно начать: охлаждение в процессе</FT_NotCooldown>
+  <FT_WillReadyAt>Будет завершена трансляция на:</FT_WillReadyAt>
+  <FT_WillCooldownAt>Полностью остынет при:</FT_WillCooldownAt>
+  <FT_NoEnoughFuel>Не хватает топлива</FT_NoEnoughFuel>
+  <FT_NotFueled>Нет топлива</FT_NotFueled>
+  <FT_MinifiedDeployable_Selected_area_blocked>Позиция заблокирована</FT_MinifiedDeployable_Selected_area_blocked>
+</LanguageData>

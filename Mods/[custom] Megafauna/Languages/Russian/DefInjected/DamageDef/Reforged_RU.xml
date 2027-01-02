@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ToxicSting.label>токсичное жало</ToxicSting.label>
+  <ToxicSting.deathMessage>{0} он/она был укушен до смерти/a.</ToxicSting.deathMessage>
+</LanguageData>

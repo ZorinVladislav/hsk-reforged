@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: History Generation -->
+  <GenerateHistory.label>生成历史</GenerateHistory.label>
+  <!-- EN: Dynamic Diplomacy event will trigger in high frequency for predetermined hours, creating a unique world. If conquest is enabled, will use distance-based algorithm regardless of the settings.\n\nHistory Generation cause significant lag so recommendation is to wait for this to finish on 'World' screen before playing. -->
+  <GenerateHistory.description>在3小时内，外交事件会以极高的频率触发，用以创造一个更加独特的世界。不论其它设定如何，在此期间都会基于距离的算法。\n\n在生成历史期间电脑负担极重，建议把画面开在世界地图直到它结束。</GenerateHistory.description>
+  <!-- EN: History generaton completed -->
+  <GenerateHistory.endMessage>历史生成完毕</GenerateHistory.endMessage>
+  
+</LanguageData>

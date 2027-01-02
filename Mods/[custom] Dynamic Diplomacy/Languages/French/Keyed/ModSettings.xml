@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <NPCRestartWarning>REDÉMARRAGE NÉCESSAIRE POUR QUE LES NOUVELLES CONFIG FONCTIONNENT.</NPCRestartWarning>
+  <RepEnableDiploExp>Activer l'événement de changement de diplomatie</RepEnableDiploExp>
+  <RepEnableExpansionExp>Activer l'événement d'expansion</RepEnableExpansionExp>
+  <RepEnableExpansionExpTip>Autorise les factions NPC à créer de nouvelles colonies sur des tuiles vides à proximité, avec le biome affectant leurs chances de placement.</RepEnableExpansionExpTip>
+  <RepMaxExpansionLimitExp>Empêcher l'événement d'expansion s'il y a déjà plus de {0} colonies en total sur la carte.</RepMaxExpansionLimitExp>
+  <RepExpansionRadiusExp>Si l'expansion est activée, la faction NPC peut former de nouvelles colonies jusqu'à {0} tuiles de distance de leurs colonies existants.</RepExpansionRadiusExp>
+  <RepEnableConquestExp>Activer l'événement de conquête</RepEnableConquestExp>
+  <RepAllowPermExp>Autoriser les factions hostiles en permanence à changer de relations</RepAllowPermExp>
+  <RepAllowDistanceCalcExp>Autoriser la conquête à calculer à la base de la distance. Si activé, l'événement de conquête causera un lag léger avant de se déclencher.</RepAllowDistanceCalcExp>
+  <RepAllowDistanceCalcExpTip>Le paramètre basé sur la distance sélectionne d'abord la colonie de l'offenseur , puis celle à attaquer en fonction de sa proximité. La faction avec le plus nombreux de colonies a plus de chance d'être l'offenseur, et la planète sera naturellement distribuée par des blocs de factions puissantes. Cette option activera les événements "Alliance" et "Rébellion". Peut causer un lag léger en fonction du nombre total de colonies sur la carte.\n\nSi désactivé, la colonie conquise sera choisie complètement au hasard, et toutes les factions auront une chance égale d'être offenseur, quel que soit la situation.</RepAllowDistanceCalcExpTip>
+  <RepAllowAllianceExp>Autoriser l'alliance. Exclusif à la conquête basée sur la distance</RepAllowAllianceExp>
+  <RepAllowAllianceExpTip>Lorsqu'une faction avec plus de 10 colonies contrôle 40 à 60 % de la planète, chaque faction a 80 % de chances de rejoindre une alliance contre cette faction dominante. Chaque membre de l'alliance déclarera la guerre à la faction dominante et conclura la paix entre eux. Cet évenement a un temps de recharge de 10 événements de conquête. Les colonies excluses de l'événement de conquête (comme celles de RimCities) ne sont pas comptabilisés dans le calcul des prérequis d'alliance.\n\nCet événement réduit les chances pour une faction "forte" avec un nombre dominant de colonies de conquérir toute la planète lorsqu'on utilise la conquête basée sur la distance. Cette option est initialement désactivée car la création d'une alliance entraînera de nombreuses factions NPC à s'allier entre eux, ce qui affectera significativement le gameplay des joueurs qui utilisent souvent des aides militaires.</RepAllowAllianceExpTip>
+  <RepGenerateHistoryLengthExp>Longueur de la génération d'histoire (2500 ticks = 1 heure) : </RepGenerateHistoryLengthExp>
+  <RepDefeatChanceExp>Les factions non clonées qui perdent leur dernière colonie à la suite d'une conquête NPC ont {0}% de chance d'être définitivement vaincues</RepDefeatChanceExp>
+  <RepRazeChanceExp>Les colonies conquis par les NPC ont {0}% de chance d'être rasées</RepRazeChanceExp>
+  <RepIdeoSurrenderChanceExp>Chance de reddition idéologique : {0}%</RepIdeoSurrenderChanceExp>
+  <RepIdeoSurrenderChanceExpTip>Lorsqu'une faction inférieure signe la paix avec une faction supérieure qui a plus du double de ses colonies avec une différence de 5+, la première a {0}% de chances d'adopter l'idéologie de la dernière.</RepIdeoSurrenderChanceExpTip>
+  <RepAllowRazeClearExp>L'événement de rasage efface les colonies déjà détruites pour éviter l'encombrement de la carte mondiale</RepAllowRazeClearExp>
+  <RepExcludeEmpireExp>Interdire à la faction d'Empire de changer de relations</RepExcludeEmpireExp>
+  <RepAllowIdeoBlocExp>Autoriser le bloc idéologique</RepAllowIdeoBlocExp>
+  <RepAllowIdeoBlocExpTip>Les factions NPC partageant les mêmes idéologies ne se déclareront pas la guerre si elles ont des relations non hostiles, sauf lorsqu'elles forment une alliance contre la faction prédominante.</RepAllowIdeoBlocExpTip>
+  <RepAllowDDConvertExp>Autoriser l'événement de changement d'idéologie à se produire</RepAllowDDConvertExp>
+  <RepAllowDDConvertExpTip>Permet les événements de prosélytisme et de nouvelle idéologie. Les factions NPC peuvent adopter une idéologie provenant de factions non hostiles partageant au moins un mème à fort impact de leur croyance d'origine. Elles peuvent également créer une toute nouvelle idéologie qui respecte toujours les limites fixées par le créateur de la faction. Les croyances qui ne sont pratiquées par personne seront supprimées lorsque l'événement est déclenché.</RepAllowDDConvertExpTip>
+  <RepAllowCloneFactionExp>Autoriser la formation de nouvelles factions</RepAllowCloneFactionExp>
+  <RepAllowCloneFactionExpTip>Permet à l'événement de rébellion de former une nouvelle faction clone. Les factions clones sont toujours définitivement vaincues lorsque leur homologue est en vie.</RepAllowCloneFactionExpTip>
+  <RepNPCBattleExp>Simuler une bataille In-Game pour déterminer le résultat de la conquête</RepNPCBattleExp>
+  <RepNPCBattleExpSemiSim>La simulation exige la présence du joueur</RepNPCBattleExpSemiSim>
+  <RepNPCBattleExpSemiSimTip>Nouveuté de la version continue 1.5. Lorsqu'une bataille commence, elle n'est simulée que dans le cas où au moins un coloniste du joueur arrive sur les lieux. Sinon après le timeout, le champ de bataille disparaîtra et le résultat sera déterminé au hasard comme si la simulation n'était pas activée. Cette option est pour la faciliter de l'intervention des joueurs dans les batailles qui leur semblent intéressantes. Pour des raisons de performances, le timeout n'est que de 2 jours, ce qui implique qu'il est normalement impossible pour les caravanes régulières d'arriver au temps. Il est donc recommandé d'utiliser des drop pods, des navettes impériales ou un mod permettant aux joueurs de posséder une navette (SRTS, SOS2 etc.). Remarque : Évitez de changer ce paramètre pendant qu'au moins une batille simulée est en cours, sinon cela entraînera des résultats imprévisibles.</RepNPCBattleExpSemiSimTip>
+  <RepNPCBattleThreatExp>La bataille simulée utilisera {0} puissance de combat des deux côtés</RepNPCBattleThreatExp>
+  
+  <RepExtraIncidentChanceNPCDiploChange>Chance supplémentaire d'événement de changement de diplomatie toutes les 6 heures : {0}%</RepExtraIncidentChanceNPCDiploChange>
+  <RepExtraIncidentChanceNPCDiploChangeTip>Cette probabilité est ajoutée par ce mod lui-même et est indépendente du narrateur, permettant aux joueurs d'avoir leurs événements souhaités plus fréquemment sans changer la logique du narrateur. Cependant, si l'événement est désactivé, cette option sera ignorée.</RepExtraIncidentChanceNPCDiploChangeTip>
+  <RepExtraIncidentChanceNPCConquest>Chance supplémentaire d'événement de conquête toutes les 6 heures : {0}%</RepExtraIncidentChanceNPCConquest>
+  <RepExtraIncidentChanceNPCConquestTip>Cette probabilité est ajoutée par ce mod lui-même et est indépendente du narrateur, permettant aux joueurs d'avoir leurs événements souhaités plus fréquemment sans changer la logique du narrateur. Cependant, si l'événement est désactivé, cette option sera ignorée.</RepExtraIncidentChanceNPCConquestTip>
+  <RepExtraIncidentChanceNPCExpansion>Chance supplémentaire d'événement d'expansion toutes les 6 heures : {0}%</RepExtraIncidentChanceNPCExpansion>
+  <RepExtraIncidentChanceNPCExpansionTip>Cette probabilité est ajoutée par ce mod lui-même et est indépendente du narrateur, permettant aux joueurs d'avoir leurs événements souhaités plus fréquemment sans changer la logique du narrateur. Cependant, si l'événement est désactivé, cette option sera ignorée.</RepExtraIncidentChanceNPCExpansionTip>
+  <RepExtraIncidentChanceNPCConvert>Chance supplémentaire d'événement de changement d'idéologie toutes les 6 heures : {0}%</RepExtraIncidentChanceNPCConvert>
+  <RepExtraIncidentChanceNPCConvertTip>Cette probabilité est ajoutée par ce mod lui-même et est indépendente du narrateur, permettant aux joueurs d'avoir leurs événements souhaités plus fréquemment sans changer la logique du narrateur. Cependant, si l'événement est désactivé, cette option sera ignorée.</RepExtraIncidentChanceNPCConvertTip>
+
+</LanguageData>

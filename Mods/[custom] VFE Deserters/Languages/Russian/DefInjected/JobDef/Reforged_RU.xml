@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFED_ExtractIntel.reportString>Получение информации из TargetA.</VFED_ExtractIntel.reportString>
+  <VFED_ExtractIntelPawn.reportString>Получение информации из TargetA.</VFED_ExtractIntelPawn.reportString>
+  <VFED_UseItemOn.reportString>Использование TargetA в TargetB.</VFED_UseItemOn.reportString>
+  <VFED_FleeEnemies.reportString>Бежать.</VFED_FleeEnemies.reportString>
+</LanguageData>

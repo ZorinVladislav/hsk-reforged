@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_AcidifierFletcher.label>подкислитель</VFEE_AcidifierFletcher.label>
+  <VFEE_AcidifierFletcher.description>Смесь окислителя, вводимая в вены через дротик. Вызывает сильную боль и почти мгновенную смерть через внутренние кислотные ожоги.</VFEE_AcidifierFletcher.description>
+  <VFEE_AcidifierToxblade.label>подкислитель</VFEE_AcidifierToxblade.label>
+  <VFEE_AcidifierToxblade.description>Смесь окислителя, вводимая в вены через дротик. Вызывает сильную боль и почти мгновенную смерть через внутренние кислотные ожоги.</VFEE_AcidifierToxblade.description>
+  <VFEE_CourtStimulant.label>стимулятор суда</VFEE_CourtStimulant.label>
+  <VFEE_CourtStimulant.description>Стимулятор, который императорская знать принимает, чтобы оставаться резким во время долгой церемонии. Пока они не покинут церемонию, им не нужно спать.</VFEE_CourtStimulant.description>
+  <VFEE_IngestedAperitif.label>проглоченный аперитив</VFEE_IngestedAperitif.label>
+  <VFEE_IngestedAperitif.labelNoun>аперитивный прием пищи</VFEE_IngestedAperitif.labelNoun>
+  <VFEE_IngestedAperitif.description>Инфекция и защита от яда в желудке, а также способность потреблять дополнительные блюда для более высокого настроения.</VFEE_IngestedAperitif.description>
+</LanguageData>

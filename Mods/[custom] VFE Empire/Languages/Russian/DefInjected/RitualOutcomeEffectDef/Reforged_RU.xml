@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_GrandBall_Outcome.description>В зависимости от качества ритуала, участники будут находиться между {MINMOOD} и {MAXMOOD} настроение для {MOODDAYS} дней.</VFEE_GrandBall_Outcome.description>
+  <VFEE_Parade_Outcome.description>После завершения Парада Стелларх и их избранные спутники поднимутся на службу империи!</VFEE_Parade_Outcome.description>
+  <VFEE_ArtExhibit_Outcome.description>В зависимости от качества ритуала, участники будут находиться между {MINMOOD} и {MAXMOOD} настроение для {MOODDAYS} дней.</VFEE_ArtExhibit_Outcome.description>
+  <VFEE_RoyalAddres_Outcome.description>В зависимости от качества ритуала, участники будут находиться между {MINMOOD} и {MAXMOOD} настроение для {MOODDAYS} дней.</VFEE_RoyalAddres_Outcome.description>
+  <VFEE_BestowTitle_Outcome.description>В зависимости от качества ритуала, участники будут находиться между {MINMOOD} и {MAXMOOD} настроение для {MOODDAYS} дней.</VFEE_BestowTitle_Outcome.description>
+  <VFEE_BestowHonor_Outcome.description>{ORGANIZER} будет выигрывать {HONORS}.</VFEE_BestowHonor_Outcome.description>
+</LanguageData>

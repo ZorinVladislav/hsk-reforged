@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Warhead.label>боеголовка</Warhead.label>
+  <Guidance.label>руководствоваться</Guidance.label>
+  <Propulsion.label>движитель</Propulsion.label>
+  <Payload.label>грузоподъемность</Payload.label>
+</LanguageData>

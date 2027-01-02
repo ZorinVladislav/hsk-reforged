@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: RESTART NEEDED FOR THE NEW SETTINGS TO WORK. -->
+  <NPCRestartWarning>需要重启游戏来使改变生效。</NPCRestartWarning>
+  <!-- EN: Allow diplomacy change event to occur -->
+  <RepEnableDiploExp>允许外交关系改变事件发生</RepEnableDiploExp>
+  <!-- EN: Allow expansion event to occur -->
+  <RepEnableExpansionExp>允许扩张事件发生</RepEnableExpansionExp>
+  <!-- EN: Allows NPC faction to create new settlement on nearby empty tile, with biome affecting their placement chance. -->
+  <RepEnableExpansionExpTip>允许NPC派系在附近的一个空地块上创建新领地，生物群系会影响这事件的概率。</RepEnableExpansionExpTip>
+  <!-- EN: Prevent Expansion event if there are already more than {0} settlements on the map. -->
+  <RepMaxExpansionLimitExp>如果地图上已经有{0}个聚落的话，停止生成扩张事件。</RepMaxExpansionLimitExp>
+  <!-- EN: If Expansion is enabled, NPC faction can form new settlement up to {0} tiles away from their existing settlements. -->
+  <RepExpansionRadiusExp>激活扩张事件后，NPC派系能在离已有聚落周围的{0}格之内创建新聚落。</RepExpansionRadiusExp>
+  <!-- EN: Allow conquest event to occur -->
+  <RepEnableConquestExp>允许征服事件发生</RepEnableConquestExp>
+  <!-- EN: Allow "permanent enemy" factions to change relationships -->
+  <RepAllowPermExp>允许“固定敌人”的派系改变关系</RepAllowPermExp>
+  <!-- EN: Allow conquest to use distance-based calculation. If enabled, conquest event will cause momentary lag before firing. -->
+  <RepAllowDistanceCalcExp>允许征服事件使用基于距离的算法。如果开启会在触发前造成轻微卡顿</RepAllowDistanceCalcExp>
+  <!-- EN: Distance-based setting selects aggressor settlement then selects conquered settlement based on proximity. Faction with more settlements have greater chance to be aggressor, and planet will naturally be divided into blocs of powerful factions. This setting enables 'Alliance' and 'Rebellion' event. Can cause small lag depending on number of settlements on the map.\n\nIf disabled, conquered settlement will be chosen completely at random, and all faction will have equal chance to be an aggressor regardless of the situation. -->
+  <RepAllowDistanceCalcExpTip>基于距离算法会先选择进攻的聚落，然后再依据距离选择被征服的聚落，有更多领土的派系更容易成为进攻者，并且随着时间推动整颗星球会自然形成几大派系各自盘踞一方的形势。该设定会开启“联盟”和“起义”事件。根据地图上已有的聚落数量可能会造成些许卡顿。\n\n如果关闭，则进攻者和防御者会被随机选择。</RepAllowDistanceCalcExpTip>
+  <!-- EN: Allow alliance. Distance-based conquest exclusive -->
+  <RepAllowAllianceExp>允许同盟，仅限距离算法</RepAllowAllianceExp>
+  <!-- EN: When a faction with more than 10 settlements controls 40~60% of the planet, each faction has 80% chance to join an alliance against that faction. Every alliance member will declare war against the dominant faction, and declare peace with each other. Has cooldown of 10 conquest events. Settlements that are excluded from conquest event (such as RimCities) are not counted in alliance requirement calculation.\n\nThis event reduces chance for "strong" faction with critical number of settlements to steamroll the entire planet when using disance-based conquest. This option is initially disabled because creation of alliance will cause many NPC factions to become friendly to each other, which will significantly affect the gameplay of players who utilize military aids. -->
+  <RepAllowAllianceExpTip>当一个拥有多余10个聚落的派系控制了整个星球40~60%的土地，每个派系都有80%的几率加入一个反对它的同盟。同盟的每个成员都会向霸权派系宣战，并与彼此议和。冷却时间是10个征服事件。那些不受征服事件影响的聚落（如RimCities）不会记入同盟事件的需求。\n\n这个事件防止拥有大量聚落的强大派系在距离算法下轻松掌控全球。该选项默认关闭，因为同盟会使许多NPC派系彼此友好，因此会严重影响到玩家使用派系援军的游戏体验</RepAllowAllianceExpTip>
+  <!-- EN: Length of History Generation (2500 ticks = 1 hour):  -->
+  <RepGenerateHistoryLengthExp>生成历史的长度（2500个tick = 1小时）: </RepGenerateHistoryLengthExp>
+  <!-- EN: Non-clone faction who lose their last settlement from NPC conquest have {0}% chance to be permanently defeated -->
+  <RepDefeatChanceExp>因NPC征服而失去最后一个聚落的派系有{0}%几率永久消失</RepDefeatChanceExp>
+  <!-- EN: Settlements conquered by NPC have {0}% chance to be razed -->
+  <RepRazeChanceExp>被npc占领的聚落有{0}%几率被直接摧毁：</RepRazeChanceExp>
+  <!-- EN: Ideological Surrender Chance: {0}% -->
+  <RepIdeoSurrenderChanceExp>文化皈依几率：{0}%</RepIdeoSurrenderChanceExp>
+  <!-- EN: When inferior faction signs peace with superior faction that have more than twice its settlements with difference of 5+, the former have {0}% chance of adopting the latter's ideology as concession. -->
+  <RepIdeoSurrenderChanceExpTip>当两个派系签订和平条约时，如果一方领地数量是另一方的两倍，而且差距不少于5，弱势一方有{0}%的几率选择皈依强势一方的文化作为妥协。</RepIdeoSurrenderChanceExpTip>
+  <!-- EN: Raze event clears pre-existing destroyed settlements to prevent world map clutter -->
+  <RepAllowRazeClearExp>“摧毁”事件会防止世界地图上挤着一堆废弃聚落。</RepAllowRazeClearExp>
+  <!-- EN: Forbid Empire from changing relationships -->
+  <RepExcludeEmpireExp>禁止皇权dlc的帝国改变外交关系</RepExcludeEmpireExp>
+  <!-- EN: Allow Ideology Bloc -->
+  <RepAllowIdeoBlocExp>允许文化同盟</RepAllowIdeoBlocExp>
+  <!-- EN: NPC factions sharing same ideologies will not declare war against each other if they have non-hostile relationship, except when forming alliance against predominant faction. -->
+  <RepAllowIdeoBlocExpTip>拥有相同文化的非敌对NPC派系不会相互宣战，除非出现伟大同盟事件。</RepAllowIdeoBlocExpTip>
+  <!-- EN: Allow ideology change event to occur -->
+  <RepAllowDDConvertExp>允许文化转变事件发生</RepAllowDDConvertExp>
+  <!-- EN: Allows Proselytization and New Ideology event. NPC factions can adopt ideology from non-hostile factions that share at least one high-impact meme from their original belief. They can also create completely new ideology which still respects the limitation set by the faction's creator. Beliefs that aren't practiced by anyone will be deleted when the event is triggered. -->
+  <RepAllowDDConvertExpTip>允许传教事件和新文化事件。如果两个文化拥有至少一个相同的高影响模因，NPC派系有几率接纳来自非敌对派系的文化。它们也可以在原本的限制内创建全新的文化。不再有人信仰的文化会在触发的事件中被删除。</RepAllowDDConvertExpTip>
+  <!-- EN: Allow formation of new factions -->
+  <RepAllowCloneFactionExp>允许建立新派系</RepAllowCloneFactionExp>
+  <!-- EN: Allows Rebellion event to form new clone faction. Clone factions are always permanently defeated when their counterpart is alive. -->
+  <RepAllowCloneFactionExpTip>允许起义事件生成克隆派系。只要本体还存在，克隆派系永远会被击败。</RepAllowCloneFactionExpTip>
+  <!-- EN: Simulate in-game battle to determine conquest result -->
+  <RepNPCBattleExp>在游戏内模拟战斗决出事件结果</RepNPCBattleExp>
+  <RepNPCBattleExpSemiSim>玩家入场后开始模拟战斗</RepNPCBattleExpSemiSim>
+  <RepNPCBattleExpSemiSimTip>1.5复活版新增功能。在开启模拟战斗时，仅在玩家的小人进入该地图时才开始模拟战斗，否则时间一到战场会自己消失，双方随机定胜负，如同战斗模拟没有开启一样。该功能是为了方便玩家在限定时间内干预自己想要的战斗。注意为了避免地图上战斗地点过多造成性能问题，限定时间仅为2天，常规的远行队很难及时赶到。建议使用空投，帝国穿梭机或某个允许玩家自己拥有穿梭机的模组（SRTS，SOS2等）。注意：请在NPC派系当前没有模拟战斗时更改该设置，否则会导致无法预测的结果。</RepNPCBattleExpSemiSimTip>
+  <!-- EN: Simulated in-game battle will use {0} combat power from both sides -->
+  <RepNPCBattleThreatExp>游戏内模拟战斗会使用双方{0}点战斗力的军队</RepNPCBattleThreatExp>
+  
+  <RepExtraIncidentChanceNPCDiploChange>外交改变事件每6小时额外概率：{0}%</RepExtraIncidentChanceNPCDiploChange>
+  <RepExtraIncidentChanceNPCDiploChangeTip>该概率为本模组额外增加的，和叙事者无关，为了让玩家让自己想要的事件更频繁地发生而无须改变叙事者的逻辑。但如果该事件被关闭，则该选项会被忽略。</RepExtraIncidentChanceNPCDiploChangeTip>
+  <RepExtraIncidentChanceNPCConquest>征服事件每6小时额外概率：{0}%</RepExtraIncidentChanceNPCConquest>
+  <RepExtraIncidentChanceNPCConquestTip>该概率为本模组额外增加的，和叙事者无关，为了让玩家让自己想要的事件更频繁地发生而无须改变叙事者的逻辑。但如果该事件被关闭，则该选项会被忽略。</RepExtraIncidentChanceNPCConquestTip>
+  <RepExtraIncidentChanceNPCExpansion>扩张事件每6小时额外概率：{0}%</RepExtraIncidentChanceNPCExpansion>
+  <RepExtraIncidentChanceNPCExpansionTip>该概率为本模组额外增加的，和叙事者无关，为了让玩家让自己想要的事件更频繁地发生而无须改变叙事者的逻辑。但如果该事件被关闭，则该选项会被忽略。</RepExtraIncidentChanceNPCExpansionTip>
+  <RepExtraIncidentChanceNPCConvert>文化转变事件每6小时额外概率：{0}%</RepExtraIncidentChanceNPCConvert>
+  <RepExtraIncidentChanceNPCConvertTip>该概率为本模组额外增加的，和叙事者无关，为了让玩家让自己想要的事件更频繁地发生而无须改变叙事者的逻辑。但如果该事件被关闭，则该选项会被忽略。</RepExtraIncidentChanceNPCConvertTip>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Infusion_RemoveInfusions.reportString>Удаление настоев TargetA.</Infusion_RemoveInfusions.reportString>
+  <Infusion_ApplyInfuser.reportString>Использование TargetB в TargetA.</Infusion_ApplyInfuser.reportString>
+  <Infusion_ExtractInfusion.reportString>извлечение инфузии из TargetA.</Infusion_ExtractInfusion.reportString>
+</LanguageData>

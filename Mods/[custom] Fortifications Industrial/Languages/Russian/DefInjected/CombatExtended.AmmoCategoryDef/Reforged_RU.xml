@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <FT_HESH.label>Щепотка</FT_HESH.label>
+  <FT_HESH.description>Щепотка</FT_HESH.description>
+  <FT_Shrapnel.label>шрапнель</FT_Shrapnel.label>
+  <FT_Shrapnel.description>шрапнель</FT_Shrapnel.description>
+  <FT_Canister.label>Канистер</FT_Canister.label>
+  <FT_Canister.description>Канистер</FT_Canister.description>
+  <FT_SAPHE.label>САФИ</FT_SAPHE.label>
+  <FT_SAPHE.description>САФИ</FT_SAPHE.description>
+</LanguageData>

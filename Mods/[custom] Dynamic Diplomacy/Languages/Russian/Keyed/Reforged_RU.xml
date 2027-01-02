@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LabelDCPeace>Заключение мира</LabelDCPeace>
+  <LabelDCWar>Вести о войне</LabelDCWar>
+  <DescDCPeace>После переговоров фракции {0} и {1} договорились прекратить боевые действия.</DescDCPeace>
+  <DescDCWar>После нескольких дипломатических инцидентов фракции {0} и {1} объявили друг другу войну.</DescDCWar>
+  <LabelConquest>Захват поселения</LabelConquest>
+  <DescConquest>Фракция {0} потеряла поселение {1}. Теперь его контролирует фракция {2}.</DescConquest>
+  <LabelConquestRaze>Поселение уничтожено</LabelConquestRaze>
+  <DescConquestRaze>Фракция {1} захватила и уничтожила одно из поселений фракции {0}.</DescConquestRaze>
+  <LabelAlliance>Великий союз</LabelAlliance>
+  <DescAlliance>Опасаясь усиления фракции {1}, фракции {0} заключили военный союз против неё.</DescAlliance>
+  <LabelRebellion>Восстание</LabelRebellion>
+  <DescRebellion>Представители фракции {0} подняли массовое восстание против власти фракции {1}!</DescRebellion>
+  <LabelHisGen>История создана</LabelHisGen>
+  <DescHisGen>Генерация истории завершена.</DescHisGen>
+  <LabelExpansion>Новое поселение</LabelExpansion>
+  <DescExpansion>Переселенцы ({0}) из фракции {1} основали поселение {2}.</DescExpansion>
+  <LabelDDProselytization>Обращение в другую веру</LabelDDProselytization>
+  <DescDDProselytization>Фракция {0} приняла веру «{1}» фракции {2}, увидев в ней новый подход к идее «{3}».</DescDDProselytization>
+  <LabelDDFoundation>Новая идеология</LabelDDFoundation>
+  <DescDDFoundation>Фракция {0} официально приняла идеологию «{1}», которую уже исповедует большинство её жителей.</DescDDFoundation>
+  <LabelDDSurrender>Вынужденная смена веры</LabelDDSurrender>
+  <DescDDSurrender>Фракция {1} сдалась фракции {0} и приняла навязанную ей веру «{2}».</DescDDSurrender>
+  <LabelConquestBattleStart>Битва за {0}</LabelConquestBattleStart>
+  <DescConquestBattleStart>Войска фракции {0} готовятся атаковать поселение {1} фракции {2}.</DescConquestBattleStart>
+  <LabelConquestBattleDefended>Нападение отбито</LabelConquestBattleDefended>
+  <DescConquestBattleDefended>Защитники фракции {0} удержали поселение {1} и отбили атаку фракции {2}!</DescConquestBattleDefended>
+  <DescConquestBattleSimArenaDescription>Текущая битва\\n\\nАтакует: {0}\\nОбороняется: {1}\\nПоселение: {2}</DescConquestBattleSimArenaDescription>
+  <SrFactionShellBegin>{0} из фракции {1} начинают обстрел фракции {2}.</SrFactionShellBegin>
+  <SrIrritateFaction>Ваша атака разозлила {0} из фракции {1}. Теперь вы их цель!</SrIrritateFaction>
+  <SrAssaultFactionVictory>{0} из фракции {1} готовятся добить остатки отряда {2} фракции {3}.</SrAssaultFactionVictory>
+  <SrClearBattlefiled>{0} из фракции {1} собирают трофеи и уходят.</SrClearBattlefiled>
+  <SrLabelFactionWarTempCamp>Фракция обороны</SrLabelFactionWarTempCamp>
+  <SrDescFactionWarTempCamp>Временный лагерь конкурирующей фракции находится под атакой.</SrDescFactionWarTempCamp>
+  <NPCRestartWarning>Для новых рабочих мест нужен старт.</NPCRestartWarning>
+  <RepEnableDiploExp>Позволить дипломатии изменить ситуацию</RepEnableDiploExp>
+  <RepEnableExpansionExp>Разрешить событие расширения</RepEnableExpansionExp>
+  <RepEnableExpansionExpTip>Позволяет фракции NPC создать новое поселение на соседней пустой плитке, а биом влияет на их шансы на размещение.</RepEnableExpansionExpTip>
+  <RepMaxExpansionLimitExp>Предотвратить экспансию, если уже есть больше, чем {0} поселения на карте.</RepMaxExpansionLimitExp>
+  <RepExpansionRadiusExp>Если расширение будет включено, фракция NPC может сформировать новое поселение до начала войны. {0} Они находятся вдали от существующих поселений.</RepExpansionRadiusExp>
+  <RepEnableConquestExp>Позволить событию завоевания произойти</RepEnableConquestExp>
+  <RepAllowPermExp>Позволить фракциям «постоянного врага» изменить отношения</RepAllowPermExp>
+  <RepAllowDistanceCalcExp>Позволяет завоеванию использовать расчёты на основе расстояний. Если это будет возможно, то событие завоевания вызовет кратковременное отставание перед выстрелом.</RepAllowDistanceCalcExp>
+  <RepAllowDistanceCalcExpTip>Дистанционное урегулирование выбирает урегулирование агрессора, затем выбирает завоеванное урегулирование, основанное на близости. Фракция с большим количеством поселений имеет больше шансов стать агрессором, и планета естественным образом будет разделена на блоки мощных фракций. Это позволяет проводить мероприятия «Альянс» и «Восстание». Может вызвать небольшое отставание в зависимости от количества населенных пунктов на карте.\n\nЕсли они будут инвалидами, завоеванное поселение будет выбрано совершенно случайно, и все фракции будут иметь равные шансы стать агрессором независимо от ситуации.</RepAllowDistanceCalcExpTip>
+  <RepAllowAllianceExp>Разрешите союз. Завоевание на расстоянии эксклюзивное</RepAllowAllianceExp>
+  <RepAllowAllianceExpTip>Когда фракция с более чем 10 поселениями контролирует 40-60% планеты, каждая фракция имеет 80% шансов присоединиться к альянсу против этой фракции. Каждый член альянса объявит войну господствующей фракции и объявит мир друг другу. Охлаждение 10 событий завоевания. Поселения, которые исключены из завоевательных событий (например, RimCities), не учитываются при расчете требований альянса.\n\nЭто событие уменьшает вероятность того, что «сильная» фракция с критическим количеством поселений будет прогуливаться по всей планете при использовании завоевания на основе диссонанса. Этот вариант изначально отключен, поскольку создание альянса заставит многие фракции NPC стать дружелюбными друг к другу, что существенно повлияет на игровой процесс игроков, использующих военные средства.</RepAllowAllianceExpTip>
+  <RepGenerateHistoryLengthExp>Длина истории поколения (2500 клещей = 1 час):</RepGenerateHistoryLengthExp>
+  <RepDefeatChanceExp>Неклонная фракция, потерявшая свое последнее поселение после завоевания NPC, {0}% шанс быть окончательно побежденным</RepDefeatChanceExp>
+  <RepRazeChanceExp>Поселения, завоеванные NPC, имеют {0}% шанс быть стертым</RepRazeChanceExp>
+  <RepIdeoSurrenderChanceExp>Идеологический шанс капитуляции: {0}%</RepIdeoSurrenderChanceExp>
+  <RepIdeoSurrenderChanceExpTip>Когда низшая фракция подписывает мир с превосходящей фракцией, у которой более чем в два раза больше поселений с разницей 5+, первая имеет более чем два поселения, чем у других. {0}% вероятность принятия идеологии последнего в качестве уступки.</RepIdeoSurrenderChanceExpTip>
+  <RepAllowRazeClearExp>Разрыв очищает ранее существовавшие разрушенные поселения, чтобы предотвратить беспорядки на карте мира</RepAllowRazeClearExp>
+  <RepExcludeEmpireExp>Запретить Империи менять отношения</RepExcludeEmpireExp>
+  <RepAllowIdeoBlocExp>Разрешить идеологический блок</RepAllowIdeoBlocExp>
+  <RepAllowIdeoBlocExpTip>Фракции NPC, разделяющие одни и те же идеологии, не объявят войну друг другу, если у них не враждебные отношения, за исключением случаев, когда они формируют альянс против преобладающей фракции.</RepAllowIdeoBlocExpTip>
+  <RepAllowDDConvertExp>Позволить произойти изменению идеологии</RepAllowDDConvertExp>
+  <RepAllowDDConvertExpTip>Позволяет проводить прозелитизацию и новую идеологию. Фракции NPC могут принять идеологию от невраждебных фракций, которые разделяют по крайней мере один мем высокого воздействия от их первоначальной веры. Они также могут создать совершенно новую идеологию, которая по-прежнему уважает ограничения, установленные создателем фракции. Вера, которая не практикуется кем-либо, будет удалена, когда событие сработает.</RepAllowDDConvertExpTip>
+  <RepAllowCloneFactionExp>Разрешить формирование новых фракций</RepAllowCloneFactionExp>
+  <RepAllowCloneFactionExpTip>Позволяет восстанию сформировать новую фракцию клонов. Фракции клонов всегда терпят поражение, когда их коллега жив.</RepAllowCloneFactionExpTip>
+  <RepNPCBattleExp>Симулируйте внутриигровую битву, чтобы определить результат завоевания</RepNPCBattleExp>
+  <RepNPCBattleExpSemiSim>Моделирование начинается только с присутствия игрока.</RepNPCBattleExpSemiSim>
+  <RepNPCBattleExpSemiSimTip>Новая функция 1.5-го продолженного варианта. Когда происходит битва, она симулируется только тогда, когда на сцену выходит хотя бы одна пешка игрока. В противном случае после тайм-аута поле битвы исчезнет, и результат будет рандомизирован, как если бы симуляция не была активирована. Этот вариант для удобства игрока вмешательством в интересующие его сражения. По причине производительности тайм-аут составляет всего 2 дня, что означает, что обычные караваны обычно не могут прибыть вовремя. Поэтому рекомендуется использовать капельницы, имперские шаттлы или любые модифицирующие устройства, позволяющие игрокам владеть шаттлом (SRTS, SOS2 и т. Д.). Примечание: не меняйте настройки, пока на карте есть хотя бы один смоделированный бой, иначе это может привести к неожиданному результату.</RepNPCBattleExpSemiSimTip>
+  <RepNPCBattleThreatExp>Имитация внутриигровой битвы будет использоваться {0} боевая мощь с обеих сторон</RepNPCBattleThreatExp>
+  <RepExtraIncidentChanceNPCDiploChange>Дополнительные шансы на изменение дипломатии каждые 6 часов: {0}%</RepExtraIncidentChanceNPCDiploChange>
+  <RepExtraIncidentChanceNPCDiploChangeTip>Эта вероятность добавляется самим модом и не связана с рассказчиком, позволяя игрокам чаще совершать желаемые события, не изменяя логику рассказчика. Однако, если мероприятие будет отключено, этот вариант будет проигнорирован.</RepExtraIncidentChanceNPCDiploChangeTip>
+  <RepExtraIncidentChanceNPCConquest>Дополнительные шансы на завоевание каждые 6 часов: {0}%</RepExtraIncidentChanceNPCConquest>
+  <RepExtraIncidentChanceNPCConquestTip>Эта вероятность добавляется самим модом и не связана с рассказчиком, позволяя игрокам чаще совершать желаемые события, не изменяя логику рассказчика. Однако, если мероприятие будет отключено, этот вариант будет проигнорирован.</RepExtraIncidentChanceNPCConquestTip>
+  <RepExtraIncidentChanceNPCExpansion>Дополнительные возможности расширения каждые 6 часов: {0}%</RepExtraIncidentChanceNPCExpansion>
+  <RepExtraIncidentChanceNPCExpansionTip>Эта вероятность добавляется самим модом и не связана с рассказчиком, позволяя игрокам чаще совершать желаемые события, не изменяя логику рассказчика. Однако, если мероприятие будет отключено, этот вариант будет проигнорирован.</RepExtraIncidentChanceNPCExpansionTip>
+  <RepExtraIncidentChanceNPCConvert>Дополнительные шансы на изменение идеологии каждые 6 часов: {0}%</RepExtraIncidentChanceNPCConvert>
+  <RepExtraIncidentChanceNPCConvertTip>Эта вероятность добавляется самим модом и не связана с рассказчиком, позволяя игрокам чаще совершать желаемые события, не изменяя логику рассказчика. Однако, если мероприятие будет отключено, этот вариант будет проигнорирован.</RepExtraIncidentChanceNPCConvertTip>
+  <SrFactionAssaultBegin>{0} из {1} Начали атаковать конкурирующую фракцию {2}.</SrFactionAssaultBegin>
+  <SrLabelFactionWarContention>фракционное сражение</SrLabelFactionWarContention>
+  <SrDescFactionWarContention>Рядом высадилась партия драгоценных ресурсов, в результате чего две фракции соревновались.</SrDescFactionWarContention>
+  <SrLabelFactionWarShelling>Фракционная бомбардировка</SrLabelFactionWarShelling>
+  <SrDescFactionWarShelling>Две неизвестные группировки ведут ожесточенный обстрел неподалеку.</SrDescFactionWarShelling>
+</LanguageData>

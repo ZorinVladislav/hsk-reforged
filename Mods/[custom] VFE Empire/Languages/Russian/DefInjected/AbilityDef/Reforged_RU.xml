@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFEE_RoyalAddress.label>королевский адрес</VFEE_RoyalAddress.label>
+  <VFEE_RoyalAddress.description>Если все пойдет хорошо, каждый титулованный участник получит небольшую честь, и они получат честь для каждого титулованного участника. Если это пойдет плохо, речь нанесет социальный ущерб и потеряет честь для каждого титулованного участника. Результат зависит от их социальных способностей. Императорская знать, проживающая в настоящее время в этом районе, присоединится к речи и будет считаться титулованными участниками.</VFEE_RoyalAddress.description>
+  <VFEE_BestowFreeholder.label>Благотворитель: Freeholder</VFEE_BestowFreeholder.label>
+  <VFEE_BestowFreeholder.description>Наделяет титул Freeholder на выбранной пешке. Эта пешка получает 1 Честь. Нельзя бросать на пешку, которая уже является держателем или выше. У него 3-дневный перерыв.</VFEE_BestowFreeholder.description>
+  <VFEE_BestowYeoman.label>Исполнитель: Yeoman</VFEE_BestowYeoman.label>
+  <VFEE_BestowYeoman.description>Наделяет титул йомана выбранной пешкой. Теперь у этой пешки 7 чести. Нельзя бросать на пешку, которая уже йоманская или выше. У него 3-дневный перерыв.</VFEE_BestowYeoman.description>
+  <VFEE_BestowAcolyte.label>Исполнитель: Acolyte</VFEE_BestowAcolyte.label>
+  <VFEE_BestowAcolyte.description>Наделяет титул Аколита выбранной пешкой. Теперь у этой пешки 13 чести. Нельзя бросать на пешку, которая уже является аколитом или выше. У него 3-дневный перерыв.</VFEE_BestowAcolyte.description>
+  <VFEE_BestowKnight.label>Исполнитель: Knight</VFEE_BestowKnight.label>
+  <VFEE_BestowKnight.description>Наделяет титул Рыцаря/Дама выбранной пешкой. Теперь у этой пешки 21 честь. Нельзя бросать на пешку, которая уже является рыцарем или дамой. У него 3-дневный перерыв.</VFEE_BestowKnight.description>
+  <VFEE_BestowPraetor.label>Благодать: претор</VFEE_BestowPraetor.label>
+  <VFEE_BestowPraetor.description>Наделяет титул претора на выбранной пешке. Теперь у этой пешки 31 честь. Нельзя бросать на пешку, которая уже является претором или выше. У него 3-дневный перерыв.</VFEE_BestowPraetor.description>
+  <VFEE_BestowBaron.label>Благодать: барон</VFEE_BestowBaron.label>
+  <VFEE_BestowBaron.description>Наделяет титул барона/баронессы выбранной пешкой. Теперь у этой пешки 45 чести. Нельзя бросать на пешку, которая уже является бароном или баронессой. У него 3-дневный перерыв.</VFEE_BestowBaron.description>
+  <VFEE_BestowCount.label>Благодать: Граф</VFEE_BestowCount.label>
+  <VFEE_BestowCount.description>Наделяет графа/графинку титулом на выбранной пешке. Теперь у этой пешки 45 чести. Нельзя бросать на пешку, которая уже является графом или графиней. У него 3-дневный перерыв.</VFEE_BestowCount.description>
+</LanguageData>
