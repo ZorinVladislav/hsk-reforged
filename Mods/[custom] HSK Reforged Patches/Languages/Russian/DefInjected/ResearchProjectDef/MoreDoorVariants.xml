@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MDV_ProtectiveDoors.label>Защитные переборки</MDV_ProtectiveDoors.label>
+  <MDV_ProtectiveDoors.description>Позволяет строить ремонтируемые защитные переборки, корабельные двери с управлением доступом и арку со встроенным освещением.</MDV_ProtectiveDoors.description>
+  <MDV_ProtectiveDoors.generalRules.rulesStrings.0>subject-&gt;защитные переборки</MDV_ProtectiveDoors.generalRules.rulesStrings.0>
+  <MDV_ProtectiveDoors.generalRules.rulesStrings.1>subject_gerund-&gt;разрабатывали защитные переборки</MDV_ProtectiveDoors.generalRules.rulesStrings.1>
+  <MDV_ProtectiveDoors.generalRules.rulesStrings.2>subject_story-&gt;испытывали способы перекрыть защищённые помещения при аварийном разрушении двери</MDV_ProtectiveDoors.generalRules.rulesStrings.2>
+  <MDV_ProtectiveDoors.generalRules.rulesStrings.3>subject_story-&gt;осматривали заклинившие переборки и искали способ их восстановить</MDV_ProtectiveDoors.generalRules.rulesStrings.3>
+  <MDV_ProtectiveDoors.generalRules.rulesStrings.4>subject_story-&gt;размечали переборки, ведущие в опасные отсеки</MDV_ProtectiveDoors.generalRules.rulesStrings.4>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MDV_RepairDoor.label>осмотр повреждённых переборок</MDV_RepairDoor.label>
+  <MDV_RepairDoor.verb>осматривать</MDV_RepairDoor.verb>
+  <MDV_RepairDoor.gerund>осматривает</MDV_RepairDoor.gerund>
+</LanguageData>

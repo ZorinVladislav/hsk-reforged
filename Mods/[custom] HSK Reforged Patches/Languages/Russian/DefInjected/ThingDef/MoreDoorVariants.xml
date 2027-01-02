@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MDV_HayFlap.label>Соломенный полог</MDV_HayFlap.label>
+  <MDV_HayFlap.description>Простой полог из сена на раме из хвороста. Его можно легко снять.</MDV_HayFlap.description>
+  <MDV_DoorCurtain.label>Дверная занавесь</MDV_DoorCurtain.label>
+  <MDV_DoorCurtain.description>Две шторы на металлической перекладине. Занавесь не разделяет комнаты и не будит спящих по другую сторону.</MDV_DoorCurtain.description>
+  <MDV_SingleDoor.label>Одностворчатая дверь</MDV_SingleDoor.label>
+  <MDV_SingleDoor.description>Дверь с одной сдвижной створкой.</MDV_SingleDoor.description>
+  <MDV_LouverDoor.label>Жалюзийная дверь</MDV_LouverDoor.label>
+  <MDV_LouverDoor.description>Дверь с поворотными ламелями. Через открытые ламели проходят тепло и газы.</MDV_LouverDoor.description>
+  <MDV_SmallOrnateDoor.label>Резная дверь с позолотой</MDV_SmallOrnateDoor.label>
+  <MDV_SmallOrnateDoor.description>Небольшая дверь с декоративной отделкой и золотыми вставками.</MDV_SmallOrnateDoor.description>
+  <MDV_WoodyArchway.label>Деревянная арка</MDV_WoodyArchway.label>
+  <MDV_WoodyArchway.description>Дощатая арка с крепежом. Поддерживает крышу и оставляет проход открытым.</MDV_WoodyArchway.description>
+  <MDV_StonyArchway.label>Каменная арка</MDV_StonyArchway.label>
+  <MDV_StonyArchway.description>Каменная арка с факелами. Поддерживает крышу.</MDV_StonyArchway.description>
+  <MDV_SpaceshipArchway.label>Корабельная арка</MDV_SpaceshipArchway.label>
+  <MDV_SpaceshipArchway.description>Металлическая корабельная арка со встроенным освещением. Поддерживает крышу.</MDV_SpaceshipArchway.description>
+  <MDV_BulkheadDoor.label>Усиленная переборка</MDV_BulkheadDoor.label>
+  <MDV_BulkheadDoor.description>Прочная защитная дверь. При разрушении створка блокирует проход. Повреждённую переборку можно осмотреть и восстановить.</MDV_BulkheadDoor.description>
+  <MDV_BulkheadDoorDestroyed.label>Повреждённая переборка</MDV_BulkheadDoorDestroyed.label>
+  <MDV_BulkheadDoorDestroyed.description>Заклинившая створка перекрывает проход. Назначьте осмотр, чтобы восстановить переборку.</MDV_BulkheadDoorDestroyed.description>
+  <MDV_FleshmassDoor.label>Дверь из плотемассы</MDV_FleshmassDoor.label>
+  <MDV_FleshmassDoor.description>Дверь из живой плоти. Пока она удерживается открытой, она кусает проходящих врагов. После разрушения остаётся плоть, из которой дверь со временем восстанавливается.</MDV_FleshmassDoor.description>
+  <MDV_FleshmassDoorRemains.label>Остатки двери из плотемассы</MDV_FleshmassDoorRemains.label>
+  <MDV_FleshmassDoorRemains.description>Из этих остатков со временем вырастет новая дверь.</MDV_FleshmassDoorRemains.description>
+  <MDV_SpaceshipBulwarkDoorA.label>Корабельная переборка 1×1</MDV_SpaceshipBulwarkDoorA.label>
+  <MDV_SpaceshipBulwarkDoorA.description>Малая герметичная переборка с усиленной защитой. Доступ можно ограничить для отдельных групп и колонистов.</MDV_SpaceshipBulwarkDoorA.description>
+  <MDV_SpaceshipBulwarkDoorB.label>Корабельная переборка 2×1</MDV_SpaceshipBulwarkDoorB.label>
+  <MDV_SpaceshipBulwarkDoorB.description>Средняя герметичная переборка с усиленной защитой. Доступ можно ограничить для отдельных групп и колонистов.</MDV_SpaceshipBulwarkDoorB.description>
+  <MDV_SpaceshipBulwarkDoorC.label>Корабельная переборка 3×1</MDV_SpaceshipBulwarkDoorC.label>
+  <MDV_SpaceshipBulwarkDoorC.description>Большая герметичная переборка с усиленной защитой. Доступ можно ограничить для отдельных групп и колонистов.</MDV_SpaceshipBulwarkDoorC.description>
+</LanguageData>

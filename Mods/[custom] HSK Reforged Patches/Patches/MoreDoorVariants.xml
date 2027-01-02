@@ -1,0 +1,473 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[DG]More Door Variants</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- Early construction uses the same processed materials and research as Core SK. -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_HayFlap"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Hay>20</Hay>
+              <Kindling>5</Kindling>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_HayFlap"]</xpath>
+          <value>
+            <researchPrerequisites Inherit="False"/>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_DoorCurtain"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Steel>4</Steel>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_DoorCurtain"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>20</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_DoorCurtain"]/constructionSkillPrerequisite</xpath>
+          <value>
+            <constructionSkillPrerequisite>2</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_DoorCurtain"]</xpath>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Construction_B1</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_DoorCurtain"]/statBases/WorkToBuild</xpath>
+          <value>
+            <WorkToBuild>400</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_WoodyArchway"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <WoodPlank>22</WoodPlank>
+              <ComponentMedieval>1</ComponentMedieval>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_WoodyArchway"]/constructionSkillPrerequisite</xpath>
+          <value>
+            <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_WoodyArchway"]</xpath>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Construction_B1</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_WoodyArchway"]/statBases/WorkToBuild</xpath>
+          <value>
+            <WorkToBuild>900</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_StonyArchway"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>45</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_StonyArchway"]/researchPrerequisites</xpath>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Construction_B2</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_StonyArchway"]/constructionSkillPrerequisite</xpath>
+          <value>
+            <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_StonyArchway"]</xpath>
+          <value>
+            <costList Inherit="False">
+              <ComponentMedieval>1</ComponentMedieval>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_StonyArchway"]/statBases/WorkToBuild</xpath>
+          <value>
+            <WorkToBuild>1500</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SingleDoor"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>18</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SingleDoor"]/researchPrerequisites</xpath>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Construction_B1</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_SingleDoor"]</xpath>
+          <value>
+            <costList Inherit="False">
+              <ComponentMedieval>1</ComponentMedieval>
+            </costList>
+            <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_LouverDoor"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>20</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_LouverDoor"]/researchPrerequisites</xpath>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Construction_B2</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_LouverDoor"]/constructionSkillPrerequisite</xpath>
+          <value>
+            <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_LouverDoor"]</xpath>
+          <value>
+            <costList Inherit="False">
+              <ComponentMedieval>1</ComponentMedieval>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SmallOrnateDoor"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>30</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SmallOrnateDoor"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Gold>8</Gold>
+              <ComponentMedieval>2</ComponentMedieval>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SmallOrnateDoor"]/researchPrerequisites</xpath>
+          <value>
+            <researchPrerequisites Inherit="False">
+              <li>Construction_B3</li>
+            </researchPrerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SmallOrnateDoor"]/constructionSkillPrerequisite</xpath>
+          <value>
+            <constructionSkillPrerequisite>7</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SmallOrnateDoor"]/statBases/WorkToBuild</xpath>
+          <value>
+            <WorkToBuild>2400</WorkToBuild>
+          </value>
+        </li>
+        <!-- Protective doors extend the Core SK fortification branch and require an equipped industrial laboratory. -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ResearchProjectDef[defName="MDV_ProtectiveDoors"]/baseCost</xpath>
+          <value>
+            <baseCost>1400</baseCost>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ResearchProjectDef[defName="MDV_ProtectiveDoors"]/prerequisites</xpath>
+          <value>
+            <prerequisites>
+              <li>Fortification_C2</li>
+            </prerequisites>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ResearchProjectDef[defName="MDV_ProtectiveDoors"]/researchViewX</xpath>
+          <value>
+            <researchViewX>11</researchViewX>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ResearchProjectDef[defName="MDV_ProtectiveDoors"]/researchViewY</xpath>
+          <value>
+            <researchViewY>14</researchViewY>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="MDV_ProtectiveDoors"]</xpath>
+          <value>
+            <tab>Buildings_SK</tab>
+            <requiredResearchBuilding>SimpleResearchBench</requiredResearchBuilding>
+            <requiredResearchFacilities>
+              <li>LabTerminal</li>
+            </requiredResearchFacilities>
+            <modExtensions>
+              <li Class="SK.AdvancedResearchExtension">
+                <requiredResearchBuildings>
+                  <li>SimpleResearchBench</li>
+                  <li>HiTechResearchBench</li>
+                </requiredResearchBuildings>
+              </li>
+              <li Class="ResearchTreeSK.ResearchTreeSKModExtension"/>
+            </modExtensions>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[@Name="MDV_SpaceshipBulwarkDoorBase"]/designatorDropdown</xpath>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[@Name="MDV_SpaceshipBulwarkDoorBase"]/comps/li[@Class="CompProperties_Power"]/basePowerConsumption</xpath>
+          <value>
+            <basePowerConsumption>180</basePowerConsumption>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_BulkheadDoor"]/comps/li[@Class="CompProperties_Power"]/basePowerConsumption</xpath>
+          <value>
+            <basePowerConsumption>150</basePowerConsumption>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_BulkheadDoor"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>70</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_BulkheadDoor"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Plasteel>12</Plasteel>
+              <ReinforcedConcrete>6</ReinforcedConcrete>
+              <ComponentIndustrial>3</ComponentIndustrial>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_BulkheadDoorDestroyed"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>70</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_BulkheadDoorDestroyed"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Plasteel>12</Plasteel>
+              <ReinforcedConcrete>6</ReinforcedConcrete>
+              <ComponentIndustrial>3</ComponentIndustrial>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_BulkheadDoor"]/constructionSkillPrerequisite</xpath>
+          <value>
+            <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipArchway"]/costStuffCount</xpath>
+          <value>
+            <costStuffCount>40</costStuffCount>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipArchway"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <ComponentIndustrial>2</ComponentIndustrial>
+              <ElectronicComponents>1</ElectronicComponents>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipArchway"]/constructionSkillPrerequisite</xpath>
+          <value>
+            <constructionSkillPrerequisite>9</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipArchway"]/statBases/WorkToBuild</xpath>
+          <value>
+            <WorkToBuild>1800</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorA"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Steel>65</Steel>
+              <Plasteel>18</Plasteel>
+              <ReinforcedConcrete>6</ReinforcedConcrete>
+              <ComponentIndustrial>3</ComponentIndustrial>
+              <ElectronicComponents>1</ElectronicComponents>
+              <RB_BallisticGlass MayRequire="ReBuild.COTR.DoorsAndCorners">1</RB_BallisticGlass>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorA"]</xpath>
+          <value>
+            <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorA"]/statBases/MaxHitPoints</xpath>
+          <value>
+            <MaxHitPoints>620</MaxHitPoints>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorA"]/statBases</xpath>
+          <value>
+            <WorkToBuild>4400</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorA"]/statBases/MarketValue</xpath>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorB"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Steel>95</Steel>
+              <Plasteel>27</Plasteel>
+              <ReinforcedConcrete>10</ReinforcedConcrete>
+              <ComponentIndustrial>4</ComponentIndustrial>
+              <ElectronicComponents>2</ElectronicComponents>
+              <RB_BallisticGlass MayRequire="ReBuild.COTR.DoorsAndCorners">3</RB_BallisticGlass>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorB"]</xpath>
+          <value>
+            <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorB"]/statBases/MaxHitPoints</xpath>
+          <value>
+            <MaxHitPoints>820</MaxHitPoints>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorB"]/statBases</xpath>
+          <value>
+            <WorkToBuild>5700</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorB"]/statBases/MarketValue</xpath>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorC"]/costList</xpath>
+          <value>
+            <costList Inherit="False">
+              <Steel>125</Steel>
+              <Plasteel>36</Plasteel>
+              <ReinforcedConcrete>14</ReinforcedConcrete>
+              <ComponentIndustrial>5</ComponentIndustrial>
+              <ElectronicComponents>2</ElectronicComponents>
+              <RB_BallisticGlass MayRequire="ReBuild.COTR.DoorsAndCorners">5</RB_BallisticGlass>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorC"]</xpath>
+          <value>
+            <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorC"]/statBases/MaxHitPoints</xpath>
+          <value>
+            <MaxHitPoints>1020</MaxHitPoints>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorC"]/statBases</xpath>
+          <value>
+            <WorkToBuild>7000</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="MDV_SpaceshipBulwarkDoorC"]/statBases/MarketValue</xpath>
+        </li>
+        <!-- Keep the Anomaly technology and materials for the regenerating door. -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="MDV_FleshmassDoor"]</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="MDV_FleshmassDoor"]/constructionSkillPrerequisite</xpath>
+            <value>
+              <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+            </value>
+          </match>
+        </li>
+        <!-- Reuse the Core SK groups consumed by both ArchitectSense and UI Rethemed. -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_Doors"]/defNames</xpath>
+          <value>
+            <li>MDV_HayFlap</li>
+            <li>MDV_DoorCurtain</li>
+            <li>MDV_SingleDoor</li>
+            <li>MDV_LouverDoor</li>
+            <li>MDV_SmallOrnateDoor</li>
+            <li>MDV_WoodyArchway</li>
+            <li>MDV_StonyArchway</li>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">MDV_FleshmassDoor</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ArchitectSense.DesignationSubCategoryDef[defName="SubCategory_AutoDoors"]/defNames</xpath>
+          <value>
+            <li>MDV_BulkheadDoor</li>
+            <li>MDV_SpaceshipArchway</li>
+            <li>MDV_SpaceshipBulwarkDoorA</li>
+            <li>MDV_SpaceshipBulwarkDoorB</li>
+            <li>MDV_SpaceshipBulwarkDoorC</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

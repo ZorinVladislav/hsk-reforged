@@ -25,6 +25,7 @@
     </li>
   </modDependencies>
   <loadAfter>
+    <li>local.moredoorvariants</li>
     <li>adaptive.storage.framework</li>
     <li>lwm.deepstorage</li>
     <li>skyarkhangel.hsk</li>

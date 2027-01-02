@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MDV_DoorRepair>Осмотреть переборку</MDV_DoorRepair>
+  <MDV_RepairQueued>Осмотр переборки уже назначен.</MDV_RepairQueued>
+  <MDV_SecurityDoorEffect>Защитная дверь</MDV_SecurityDoorEffect>
+  <MDV_CurtainMaterialValueAdjustment>Поправка на стоимость материала</MDV_CurtainMaterialValueAdjustment>
+  <MDV_CurtainFixedMaterialStat>Значение не зависит от материала</MDV_CurtainFixedMaterialStat>
+  <MDV_FleshmassRegrowthRemaining>До восстановления: {0}</MDV_FleshmassRegrowthRemaining>
+  <MDV_EnableVacuumBarriers>Включить вакуумные барьеры корабельных переборок</MDV_EnableVacuumBarriers>
+  <MDV_MaterialValueDifference>Разница в стоимости материалов и работ</MDV_MaterialValueDifference>
+  <MDV_EnableAccessPermissions>Включить настройки доступа для корабельных переборок</MDV_EnableAccessPermissions>
+  <MDV_DoorAccess>Настройки доступа</MDV_DoorAccess>
+  <MDV_AllowVisitors>Пропускать посетителей</MDV_AllowVisitors>
+  <MDV_AllowPrisoners>Пропускать заключённых</MDV_AllowPrisoners>
+  <MDV_AllowSlaves>Пропускать рабов</MDV_AllowSlaves>
+  <MDV_AllowAnimals>Пропускать животных</MDV_AllowAnimals>
+  <MDV_AllowMechanoids>Пропускать механоидов</MDV_AllowMechanoids>
+  <MDV_RequiresSideWalls>Требуются стены с обеих сторон.</MDV_RequiresSideWalls>
+  <MDV_AccessColonists>Колонисты</MDV_AccessColonists>
+</LanguageData>
